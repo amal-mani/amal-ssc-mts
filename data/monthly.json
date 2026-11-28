@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-11",
-   "name": "November 2026 (till 27 Nov)",
+   "name": "November 2026 (till 28 Nov)",
    "items": [
     {
      "cat": "States",
@@ -110,6 +110,24 @@
      "cat": "Awards",
      "title": "Miss Universe 2026: Jennifer Barreto",
      "text": "Jennifer Barreto of Puerto Rico won the 75th Miss Universe. She is the first married woman and mother to win. India's contestant Kaziah Liz Mejo, from Mavelikkara in Kerala, is the first woman from Kerala to become Miss Universe India."
+    },
+    {
+     "cat": "National",
+     "title": "Cabinet clears new Women's Reservation Bill",
+     "text": "On 27 November 2026, the Union Cabinet approved a Constitution Amendment Bill for women's reservation. It proposes 50% more Lok Sabha seats (up to 850) and 33% seats for women before the 2029 elections. Parliament still has to pass it.",
+     "gk": "The Lok Sabha is the lower house of Parliament."
+    },
+    {
+     "cat": "International",
+     "title": "India will host ITU PP-30 in 2030",
+     "text": "India's bid to host the ITU Plenipotentiary Conference in 2030 was accepted at the meeting in Doha, Qatar. India was also elected to the ITU Council for 2027–2030.",
+     "gk": "The ITU (International Telecommunication Union) is the UN body for telecom. The Plenipotentiary Conference is its highest policy body."
+    },
+    {
+     "cat": "Defence",
+     "title": "INS Vindhyagiri delivered",
+     "text": "The Navy received INS Vindhyagiri from GRSE Kolkata on 27 November 2026. It is the 7th and last Project 17A (Nilgiri-class) stealth frigate, about 75% made in India.",
+     "gk": "The first Project 17A ship was INS Nilgiri, delivered in December 2024."
     }
    ],
    "quiz": [
@@ -266,6 +284,44 @@
       "",
       "That number is not in the rules."
      ]
+    },
+    {
+     "q": "Under the new Women's Reservation Bill, what is the proposed maximum strength of the Lok Sabha?",
+     "o": [
+      "850",
+      "543",
+      "552",
+      "750"
+     ],
+     "a": 0,
+     "e": "The Bill proposes a 50% rise in seats, with a maximum Lok Sabha strength of 850.",
+     "t": "Current affairs",
+     "ml": "ലോക്സഭയുടെ പരമാവധി അംഗസംഖ്യ 850 ആക്കാനാണ് നിർദേശം.",
+     "w": [
+      "",
+      "543 is the present number of elected seats.",
+      "552 is the present upper limit in the Constitution.",
+      "That number is not in the Bill."
+     ]
+    },
+    {
+     "q": "INS Vindhyagiri is the last frigate of which project?",
+     "o": [
+      "Project 17A",
+      "Project 15B",
+      "Project 75",
+      "Project 28"
+     ],
+     "a": 0,
+     "e": "Vindhyagiri is the 7th and last Project 17A (Nilgiri-class) stealth frigate.",
+     "t": "Current affairs",
+     "ml": "വിന്ധ്യഗിരി പ്രോജക്റ്റ് 17A-യിലെ അവസാന ഫ്രിഗേറ്റ്.",
+     "w": [
+      "",
+      "Project 15B is for destroyers.",
+      "Project 75 is for submarines.",
+      "Project 28 is for corvettes."
+     ]
     }
    ],
    "sources": [
@@ -300,6 +356,14 @@
     {
      "name": "JKAD World, Daily Current Affairs 27 Nov 2026",
      "url": "https://jkadworld.com/next-exam/daily-current-affairs/daily-current-affairs-27-nov-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 28 November 2026",
+     "url": "https://cracktarget.com/current-affairs-28-november-2026/"
+    },
+    {
+     "name": "Bankersadda, Daily Current Affairs 28th November 2026",
+     "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-28th-november-2026/"
     }
    ],
    "videos": [
