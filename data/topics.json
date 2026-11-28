@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "daily": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "× 11 in one step",
+     "text": "For a 2-digit number, put the sum of its digits in the middle. 45 × 11 = 4 (4+5) 5 = 495."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Young ones of animals",
+     "text": "Cow → calf, dog → puppy, cat → kitten, lion → cub, horse → foal. These come in analogy questions."
+    },
+    {
+     "s": "English",
+     "title": "Now = is/are + -ing",
+     "text": "Words like now, look and listen show the action is happening now. Use present continuous: Look! The baby is sleeping."
+    },
+    {
+     "s": "GA",
+     "title": "Stone Age names",
+     "text": "Palaeo = old, Meso = middle, Neo = new. Palaeolithic = Old Stone Age, Neolithic = New Stone Age."
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "items": [
@@ -322,6 +347,34 @@
     "Can you touch it? No → abstract noun.",
     "Group words: herd of cattle, flock of birds, school of fish, pride of lions, swarm of bees.",
     "Collective noun as one unit → singular verb: The team has won."
+   ]
+  },
+  "Quant6": {
+   "points": [
+    "Two changes one after another: total = a + b + ab/100.",
+    "For a decrease, use a minus sign: +20 and −20 give 20 − 20 − 4 = −4%.",
+    "If A is x% more than B, B is less than A by x/(100 + x) × 100.",
+    "If A is x% less than B, B is more than A by x/(100 − x) × 100.",
+    "Population growth each year: multiply by (1 + r/100) for each year."
+   ],
+   "tricks": [
+    "+10% twice = 21%, not 20%. The extra 1 is 10 × 10 / 100.",
+    "25% more → 20% less (1/4 up → 1/5 down). 20% less → 25% more.",
+    "Take 100 as the starting value. It makes every percent sum easy."
+   ]
+  },
+  "GA4": {
+   "points": [
+    "Buddha: born at Lumbini, enlightenment at Bodh Gaya, first sermon at Sarnath, died at Kushinagar.",
+    "Mahavira was the 24th Tirthankara of Jainism. Rishabhanatha was the 1st.",
+    "Jain Triratna: right faith, right knowledge, right conduct.",
+    "Chandragupta Maurya founded the Maurya Empire. The capital was Pataliputra.",
+    "Ashoka followed Buddhism after the Kalinga War. The Third Buddhist Council was held in his time."
+   ],
+   "tricks": [
+    "Buddha's life places, in order: L-B-S-K (Lumbini, Bodh Gaya, Sarnath, Kushinagar).",
+    "Maurya kings in order: Chandragupta → Bindusara → Ashoka (C-B-A, the alphabet backwards).",
+    "Books: Arthashastra = Kautilya, Indica = Megasthenes."
    ]
   }
  }
