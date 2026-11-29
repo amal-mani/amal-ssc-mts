@@ -2010,6 +2010,36 @@ document.querySelectorAll('nav button[data-tab=ca]').forEach(b=>b.addEventListen
 
 document.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(b){const t=document.getElementById(b.dataset.jump);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}});
 
+/* ---------- State news: current affairs grouped by state (SSC asks state-level news too) ---------- */
+const ST_NAMES=['Kerala','Tamil Nadu','Karnataka','Andhra Pradesh','Telangana','Maharashtra','Gujarat','Rajasthan','Madhya Pradesh','Uttar Pradesh','Bihar','West Bengal','Odisha','Assam','Punjab','Haryana','Himachal Pradesh','Uttarakhand','Jharkhand','Chhattisgarh','Goa','Sikkim','Arunachal Pradesh','Nagaland','Manipur','Mizoram','Tripura','Meghalaya','Delhi','Jammu and Kashmir','Ladakh','Puducherry','Chandigarh','Lakshadweep','Andaman and Nicobar','Dadra and Nagar Haveli and Daman and Diu'];
+const ST_ALIAS={'Keralam':'Kerala','Paschim Banga':'West Bengal','J&K':'Jammu and Kashmir','Wayanad':'Kerala','Thrissur':'Kerala','Idukki':'Kerala','Kochi':'Kerala','Thiruvananthapuram':'Kerala','Sanchi':'Madhya Pradesh','Varanasi':'Uttar Pradesh','Kashi':'Uttar Pradesh'};
+let stSel='';
+function stOf(it){if(it.state)return String(it.state).split(/\s*,\s*/);const t=(it.title||'')+' '+(it.text||'');const out=[];
+  ST_NAMES.forEach(n=>{if(new RegExp('\\b'+n.replace(/ /g,'\\s+')+'\\b','i').test(t))out.push(n)});
+  if(!out.length)Object.keys(ST_ALIAS).forEach(a=>{if(t.includes(a)&&!out.includes(ST_ALIAS[a]))out.push(ST_ALIAS[a])});return out}
+function stItems(){const seen=new Set(),all=[];const add=(it,when)=>{const k=(it.title||'').toLowerCase().slice(0,60);if(seen.has(k))return;
+  const ss=stOf(it);if(it.cat!=='States'&&!it.state)return;if(!ss.length)ss.push('Other states');seen.add(k);all.push({it,when,ss})};
+  try{(CA&&CA.days||[]).forEach(d=>(d.items||[]).forEach(it=>add(it,d.date)))}catch(e){}
+  try{(MON.months||[]).forEach(m=>(m.items||[]).forEach(it=>add(it,m.name.split(' (')[0])))}catch(e){}
+  return all}
+function drawStates(){const mb=$('monthBox');if(!mb)return;let el=$('stateBox');if(!el){el=document.createElement('div');el.id='stateBox';mb.insertAdjacentElement('afterend',el)}
+  const all=stItems();if(!all.length){el.innerHTML='';return}
+  const cnt={};all.forEach(x=>x.ss.forEach(s=>cnt[s]=(cnt[s]||0)+1));
+  const states=Object.keys(cnt).sort((a,b)=>a==='Kerala'?-1:b==='Kerala'?1:cnt[b]-cnt[a]);if(!stSel||!cnt[stSel])stSel=states[0];
+  const list=all.filter(x=>x.ss.includes(stSel));
+  const nq=(BANK.q||[]).filter(q=>q.t==='State news').length;
+  el.innerHTML=`<div class="panel" style="margin-bottom:24px;border-top:4px solid #59d499"><h2>State news</h2>
+   <p class="small" style="margin-top:-6px">SSC also asks about news from the states: new schemes, firsts, festivals, records. Pick a state.</p>
+   <div class="chips" style="flex-wrap:wrap">${states.map(s=>`<button class="chip" type="button" data-stsel="${esc(s)}" aria-pressed="${s===stSel}">${esc(s)} (${cnt[s]})</button>`).join('')}</div>
+   <div class="cards" style="margin-top:12px">${list.map(x=>`<div class="fc" style="--c:#59d499"><span class="k">${esc(stSel)} · ${esc(String(x.when).length===10?fmtDate(x.when):x.when)}</span><span class="f">${esc(x.it.title)}</span><span class="ex">${esc(x.it.text||'')}${x.it.gk?`<br><b>GK:</b> ${esc(x.it.gk)}`:''}</span><button class="speak" type="button" data-stsay="${esc(x.it.title+'. '+(x.it.text||''))}">🔊 Read</button></div>`).join('')}</div>
+   ${nq>=5?`<div class="row" style="justify-content:flex-start;margin-top:12px"><button class="btn" type="button" id="stQuiz">Quiz me on state news (${Math.min(nq,10)} questions)</button></div>`:''}</div>`}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-stsel],[data-stsay],#stQuiz');if(!t)return;
+  if(t.dataset.stsel){stSel=t.dataset.stsel;drawStates();return}
+  if(t.dataset.stsay){speak(t.dataset.stsay);return}
+  if(t.id==='stQuiz'){const qs=shuffle((BANK.q||[]).filter(q=>q.t==='State news')).slice(0,10).map((q,i)=>({id:q.id||('st-'+i),s:'GA',t:'State news',q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||''),ml:q.ml}));goPractice();startQuiz(qs,true)}});
+const _drawMonSt=drawMonthly;drawMonthly=function(){_drawMonSt.apply(this,arguments);try{drawStates()}catch(e){}};
+const _drawCASt=drawCA;drawCA=function(){_drawCASt.apply(this,arguments);try{drawStates()}catch(e){}};
+
 /* ================= LISTEN MODE: study notes read aloud like an audiobook ================= */
 let LS={list:[],i:0,name:'',playing:false,rate:+(st.lsRate||0.9)};
 const nativeLS=()=>!!(window.AndroidApp&&AndroidApp.listen);

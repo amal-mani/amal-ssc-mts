@@ -7220,6 +7220,198 @@
    ],
    "id": "bk-20261129-81",
    "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Which district became Kerala's first e-waste-free district in November 2026?",
+   "o": [
+    "Idukki",
+    "Wayanad",
+    "Kannur",
+    "Palakkad"
+   ],
+   "a": 1,
+   "e": "Wayanad finished a three-month e-waste collection drive. Its headquarters is Kalpetta.",
+   "ml": "വയനാട് കേരളത്തിലെ ആദ്യ ഇ-മാലിന്യ മുക്ത ജില്ലയായി.",
+   "id": "bk-st-20261129-0",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Kerala's 'Avalkkoppam' (With Her) project fights which problem?",
+   "o": [
+    "Child labour",
+    "Domestic and cyber violence against women",
+    "Drug abuse in schools",
+    "Plastic waste"
+   ],
+   "a": 1,
+   "e": "Kerala's Women and Child Development Department started Avalkkoppam against domestic and cyber violence against women.",
+   "ml": "അവൾക്കൊപ്പം: സ്ത്രീകൾക്കെതിരായ ഗാർഹിക, സൈബർ അതിക്രമങ്ങൾക്കെതിരെ.",
+   "id": "bk-st-20261129-1",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Which is Kerala's first tribal grama panchayat?",
+   "o": [
+    "Attappadi",
+    "Edamalakkudy",
+    "Aralam",
+    "Thirunelli"
+   ],
+   "a": 1,
+   "e": "Edamalakkudy in Idukki district is Kerala's first tribal grama panchayat. The main community is the Muthuvan tribe.",
+   "ml": "ഇടമലക്കുടി (ഇടുക്കി) ആണ് കേരളത്തിലെ ആദ്യ ആദിവാസി ഗ്രാമപഞ്ചായത്ത്.",
+   "id": "bk-st-20261129-2",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "In November 2026, the West Bengal Cabinet approved which new name for the state?",
+   "o": [
+    "Bangla",
+    "Paschim Banga",
+    "Banga Pradesh",
+    "Gaur Banga"
+   ],
+   "a": 1,
+   "e": "The Cabinet approved 'Paschim Banga'. Parliament must approve it before the name changes (Article 3).",
+   "ml": "പശ്ചിമ ബംഗ എന്ന പേര്; പാർലമെന്റ് അംഗീകരിക്കണം.",
+   "id": "bk-st-20261129-3",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Under which Article of the Constitution can Parliament change the name of a state?",
+   "o": [
+    "Article 1",
+    "Article 3",
+    "Article 356",
+    "Article 370"
+   ],
+   "a": 1,
+   "e": "Article 3 lets Parliament form new states and change the area, boundaries or name of a state.",
+   "ml": "ആർട്ടിക്കിൾ 3.",
+   "id": "bk-st-20261129-4",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The Mahabodhi Festival held in November 2026 took place at Sanchi, in which state?",
+   "o": [
+    "Bihar",
+    "Madhya Pradesh",
+    "Uttar Pradesh",
+    "Odisha"
+   ],
+   "a": 1,
+   "e": "Sanchi is in Raisen district, Madhya Pradesh. Its Buddhist monuments are a UNESCO World Heritage Site (1989).",
+   "ml": "സാഞ്ചി മധ്യപ്രദേശിലാണ്.",
+   "id": "bk-st-20261129-5",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "National Gopal Ratna Awards are given under which mission?",
+   "o": [
+    "National Livestock Mission",
+    "Rashtriya Gokul Mission",
+    "Blue Revolution",
+    "PM-KISAN"
+   ],
+   "a": 1,
+   "e": "Gopal Ratna Awards (for dairy) are given under the Rashtriya Gokul Mission. A Kerala farmer won a first prize in 2026.",
+   "ml": "രാഷ്ട്രീയ ഗോകുൽ മിഷൻ.",
+   "id": "bk-st-20261129-6",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Kerala's HAWK system, started in 2026, is meant to track what?",
+   "o": [
+    "Cyber crime",
+    "Wildlife crime",
+    "Traffic offences",
+    "Tax evasion"
+   ],
+   "a": 1,
+   "e": "HAWK (Hostile Activity Watch Kernel) is India's first wildlife-crime system linked with the courts.",
+   "ml": "വന്യജീവി കുറ്റകൃത്യങ്ങൾ.",
+   "id": "bk-st-20261129-7",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Kerala's Priyadarshini scheme gives free KSRTC bus travel to whom?",
+   "o": [
+    "Students",
+    "Senior citizens",
+    "Women and transgender persons",
+    "Government staff"
+   ],
+   "a": 2,
+   "e": "The Priyadarshini scheme gives free KSRTC bus travel to women and transgender persons.",
+   "ml": "സ്ത്രീകൾക്കും ട്രാൻസ്ജെൻഡർ വ്യക്തികൾക്കും സൗജന്യ യാത്ര.",
+   "id": "bk-st-20261129-8",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Which state became the fourth to approve a Uniform Civil Code, in July 2026?",
+   "o": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Haryana"
+   ],
+   "a": 1,
+   "e": "Madhya Pradesh was the fourth state, after Uttarakhand, Gujarat and Assam.",
+   "ml": "മധ്യപ്രദേശ്; ഉത്തരാഖണ്ഡ്, ഗുജറാത്ത്, അസം എന്നിവയ്ക്ക് ശേഷം.",
+   "id": "bk-st-20261129-9",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Who became the 18th Chief Minister of Karnataka in June 2026?",
+   "o": [
+    "Siddaramaiah",
+    "D. K. Shivakumar",
+    "B. S. Yediyurappa",
+    "H. D. Kumaraswamy"
+   ],
+   "a": 1,
+   "e": "D. K. Shivakumar became Karnataka's 18th Chief Minister, after Siddaramaiah.",
+   "ml": "ഡി. കെ. ശിവകുമാർ.",
+   "id": "bk-st-20261129-10",
+   "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Wayanad district headquarters is:",
+   "o": [
+    "Mananthavady",
+    "Sulthan Bathery",
+    "Kalpetta",
+    "Vythiri"
+   ],
+   "a": 2,
+   "e": "Kalpetta is the headquarters of Wayanad district.",
+   "ml": "കൽപ്പറ്റ.",
+   "id": "bk-st-20261129-11",
+   "added": "2026-11-29"
   }
  ],
  "vocab": [
