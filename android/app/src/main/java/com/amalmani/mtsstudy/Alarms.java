@@ -94,6 +94,10 @@ public class Alarms extends BroadcastReceiver {
             ch.enableVibration(true);
             nm.createNotificationChannel(ch);
         }
+        // Night plan: Saturday night is a full-sleep rest night, so no 1 AM study reminder on Sunday
+        boolean night = false; JSONArray all = saved(c);
+        for (int k = 0; k < all.length(); k++) { JSONObject o = all.optJSONObject(k); if (o != null && "sleep".equals(o.optString("id"))) night = true; }
+        if (night && "am".equals(id) && Calendar.getInstance().get(Calendar.DAY_OF_WEEK) == Calendar.SUNDAY) { scheduleSaved(c); return; }
         String hash = "am".equals(id) ? "wake" : "mock".equals(id) ? "practice" : "myday";
         Intent open = new Intent(c, MainActivity.class).putExtra("hash", hash)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
@@ -101,6 +105,8 @@ public class Alarms extends BroadcastReceiver {
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         String text = "am".equals(id) ? "Wake up! Answer the 3-question wake check and start studying (" + from + "–" + to + ")."
                 : "mock".equals(id) ? "Time for today's compulsory mock test (" + from + ")."
+                : "sleep".equals(id) ? "Time to sleep. Phone away, lights off. Sleep saves what you studied. Wake at " + to + "."
+                : "pm".equals(id) && night ? "Night study part 2 (" + from + "–" + to + "): mistakes, revision and the State GK quiz."
                 : "Evening study time (" + from + "–" + to + "). Open the app and press Start.";
         Notification.Builder nb = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(c, CHANNEL) : new Notification.Builder(c);
         nb.setSmallIcon(android.R.drawable.ic_lock_idle_alarm).setContentTitle("MTS Study: " + (label == null ? "Study time" : label))

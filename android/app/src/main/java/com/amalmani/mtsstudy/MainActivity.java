@@ -124,6 +124,26 @@ public class MainActivity extends Activity {
                 Alarms.scheduleSaved(MainActivity.this);
             });
         }
+        /** Put a real repeating alarm in the phone's own Clock app (rings until switched off). days: "2,3,4,5,6,7" (Calendar: 1=Sun … 7=Sat), "" = every day. */
+        @JavascriptInterface
+        public boolean clockAlarm(int hour, int minute, String message, String days) {
+            try {
+                Intent it = new Intent(android.provider.AlarmClock.ACTION_SET_ALARM)
+                        .putExtra(android.provider.AlarmClock.EXTRA_HOUR, hour)
+                        .putExtra(android.provider.AlarmClock.EXTRA_MINUTES, minute)
+                        .putExtra(android.provider.AlarmClock.EXTRA_MESSAGE, message)
+                        .putExtra(android.provider.AlarmClock.EXTRA_VIBRATE, true)
+                        .putExtra(android.provider.AlarmClock.EXTRA_SKIP_UI, true)
+                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                if (days != null && !days.trim().isEmpty()) {
+                    java.util.ArrayList<Integer> d = new java.util.ArrayList<>();
+                    for (String x : days.split(",")) { try { d.add(Integer.parseInt(x.trim())); } catch (NumberFormatException e) { } }
+                    if (!d.isEmpty()) it.putExtra(android.provider.AlarmClock.EXTRA_DAYS, d);
+                }
+                startActivity(it);
+                return true;
+            } catch (Exception e) { return false; }
+        }
         @JavascriptInterface
         public void quickSet(String cfg, String qs) {
             runOnUiThread(() -> {
