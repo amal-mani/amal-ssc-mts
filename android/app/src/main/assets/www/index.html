@@ -286,6 +286,7 @@ html.examlook #simBox .qimg,html.examlook #simBox .opt .pfig{color:#111}
 .hbRow{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0}.hb{width:26px;height:26px;border-radius:6px;display:grid;place-items:center;font-size:13px;background:rgba(255,255,255,.06)}
 .hb-done{background:rgba(89,212,153,.25);color:#59d499}.hb-miss{background:rgba(255,107,107,.18);color:#ff8f8f}.hb-rest{background:rgba(138,180,255,.15)}
 .hbBar{height:8px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}.hbBar i{display:block;height:100%;background:#8ab4ff}
+.s1Bars{display:flex;gap:6px;align-items:flex-end;height:84px;margin:8px 0}.s1b{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;width:30px}.s1b i{display:block;width:22px;border-radius:4px 4px 0 0}.s1b em{font-style:normal;font-size:12px}
 </style>
 </head>
 <body>
@@ -1302,10 +1303,10 @@ function drawSmart(){const el=$('smart');if(!el)return;const w=weakTopics().slic
 const FULL=[{s:'Quant',sess:1,n:20},{s:'Reasoning',sess:1,n:20},{s:'GA',sess:2,n:25},{s:'English',sess:2,n:25}];
 const PNAME={Quant:'Numerical & Mathematical Ability',Reasoning:'Reasoning & Problem Solving',GA:'General Awareness',English:'English Language',CA:'Current Affairs (last 6 months)'};
 let fm=null,fmTick=null;
-function buildMock(kind,subj){const parts=kind==='full'?FULL:[{s:subj,sess:['GA','English','CA'].includes(subj)?2:1,n:['GA','English','CA'].includes(subj)?25:20}];
+function buildMock(kind,subj){const parts=kind==='full'?FULL:kind==='s1'?FULL.slice(0,2):[{s:subj,sess:['GA','English','CA'].includes(subj)?2:1,n:['GA','English','CA'].includes(subj)?25:20}];
   const P=parts.map(p=>({s:p.s,sess:p.sess,qs:((typeof bpSet==='function'&&bpSet(p.s))||fresh(p.s,p.n)).slice(0,p.n).map(q=>({id:q.id,s:q.s,t:topicOf(q),q:q.q,o:q.o,a:q.a,e:q.e,ml:q.ml,gen:q.gen,w:q.w||undefined,img:q.img||undefined,oh:q.oh||undefined}))}));
-  const sessions=[...new Set(P.map(p=>p.sess))],per=st.set.extra?60:45,mins=kind==='full'?per:Math.round(P[0].qs.length*(per/(P[0].sess===1?40:50)));
-  return{kind,title:kind==='full'?'App full mock '+(st.fmHist.filter(r=>r.kind==='full').length+1):SL(subj)+' sectional mock',parts:P,sessions,si:0,mins,ans:{},mark:{},guess:{},vis:{},cur:{p:P.findIndex(p=>p.sess===sessions[0]),i:0},end:null,start:Date.now(),used:{}}}
+  const sessions=[...new Set(P.map(p=>p.sess))],per=st.set.extra?60:45,mins=kind==='full'||kind==='s1'?per:Math.round(P[0].qs.length*(per/(P[0].sess===1?40:50)));
+  return{kind,title:kind==='full'?'App full mock '+(st.fmHist.filter(r=>r.kind==='full').length+1):kind==='s1'?'Session 1 test '+(st.fmHist.filter(r=>r.kind==='s1').length+1):SL(subj)+' sectional mock',parts:P,sessions,si:0,mins,ans:{},mark:{},guess:{},vis:{},cur:{p:P.findIndex(p=>p.sess===sessions[0]),i:0},end:null,start:Date.now(),used:{}}}
 function fmStart(kind,subj){if(st.fmRun){fmResume();return}fm=buildMock(kind,subj);if(fm.parts.some(p=>!p.qs.length)){alert('Questions are still loading. Try again in a moment.');fm=null;return}st.fmRun=fm;fmSession();}
 function fmSession(){fm.end=Date.now()+fm.mins*60000;fm.sessStart=Date.now();fm.cur={p:fm.parts.findIndex(p=>p.sess===fm.sessions[fm.si]),i:0};save();fmOpen()}
 function fmOpen(){let b=$('simBox');if(!b){b=document.createElement('div');b.id='simBox';document.body.appendChild(b)}b.hidden=false;keepOn(true);clearInterval(fmTick);fmTick=setInterval(fmTimer,1000);fmDraw()}
@@ -1343,7 +1344,7 @@ function fmFinish(){const r={id:'fm'+Date.now(),date:dkey,kind:fm.kind,title:fm.
    r.parts.push(x);r.score+=x.score;r.max+=x.max});
   const L=lg();L.fmMin=(L.fmMin||0)+r.minutes;st.fmHist.unshift(r);st.fmHist=st.fmHist.slice(0,80);
   st.fmLast={r,parts:fm.parts,ans:fm.ans,guess:fm.guess};
-  st.myMocks.push({date:dkey,name:fm.title,type:fm.kind==='full'?'Full mock':'Sectional',subject:fm.kind==='full'?undefined:fm.parts[0].s,score:r.score,max:r.max,attempt:'first',source:'App'});
+  st.myMocks.push({date:dkey,name:fm.title,type:fm.kind==='full'?'Full mock':fm.kind==='s1'?'Session 1 test':'Sectional',subject:fm.kind==='full'?undefined:fm.parts[0].s,score:r.score,max:r.max,attempt:'first',source:'App'});
   st.fmRun=null;fm=null;save();keepOn(false);const b=$('simBox');if(b)b.hidden=true;
   location.hash='exam';const nb=document.querySelector('nav button[data-tab=exam]');if(nb)nb.click();drawExam(true);try{drawMocks()}catch(e){}refreshAll()}
 function guessAdvice(r){const g=r.guess,t=[];
@@ -1914,7 +1915,7 @@ function mfCard(n){const M=marksFinder().slice(0,n||3);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-mf]');if(b){e.preventDefault();const [s,t]=b.dataset.mf.split('|');mfStart(s,t)}});
 
 /* ---------- 2. Target score from the cut-off ---------- */
-function lastMock(){const L=st.fmLast;return L&&L.r?L.r:null}
+function lastMock(){const L=st.fmLast;return L&&L.r&&L.r.kind!=='s1'?L.r:null}
 function targetBox(){const P=(typeof PWD!=='undefined'&&PWD)||{},co=P.cutoff;const T=st.target||(co&&co.marks?Math.ceil(co.marks):0),r=lastMock();
   let gap='';if(T&&r){const need=Math.max(0,Math.ceil(T-r.score));
     if(!need)gap=`<p><b style="color:#59d499">Your last full mock (${r.score}) is above your target. Keep it there.</b></p>`;
@@ -1980,6 +1981,31 @@ function drawProgPlus(){try{const sec=$('progress');if(!sec)return;['wkRev2','mf
   t.innerHTML=`<h2>All topics by marks to gain</h2><p class="small" style="margin-top:-6px">Questions in the exam × how often you get it wrong. Top of the list = best use of your time.</p>${M.map(m=>`<div class="mfRow"><div style="min-width:0"><b>${esc(SUBN[m.s])}: ${esc(m.t)}</b><div class="small">${m.n} in exam · ${m.acc==null?'not practised':Math.round(m.acc*100)+'% right'} · ${m.gain} marks to gain</div></div><button class="btn ghost" type="button" data-mf="${esc(m.s)}|${esc(m.t)}">Practise</button></div>`).join('')}`;h.insertAdjacentElement('afterend',t)}catch(e){}}
 window.addEventListener('hashchange',()=>{if(location.hash==='#progress')drawProgPlus()});
 try{drawPlusToday()}catch(e){}if(location.hash==='#progress')drawProgPlus();
+
+/* ---------- Score 100+ in Session 1 (Maths + Reasoning: 40 questions × 3 = 120, no minus marks) ---------- */
+const S1_T=100;
+function s1Hist(){return(st.fmHist||[]).filter(r=>r.kind==='s1'||r.kind==='full').map(r=>{const p=(r.parts||[]).filter(x=>x.sess===1);return{date:r.date,kind:r.kind,score:p.reduce((a,x)=>a+x.score,0),max:p.reduce((a,x)=>a+x.max,0),c:p.reduce((a,x)=>a+x.c,0),sk:p.reduce((a,x)=>a+x.sk,0)}}).filter(x=>x.max===120)}
+function s1W(s,t){const b=(typeof BLUEPRINT!=='undefined'&&BLUEPRINT&&BLUEPRINT[s])||[];const f=b.find(x=>x[0]===t);return f?f[1]:0.5}
+function s1Topics(){const T={};for(const d in(st.tw||{}))for(const k in st.tw[d]){const[s,t]=k.split('|');if(s!=='Quant'&&s!=='Reasoning')continue;const x=T[k]||(T[k]={s,t,a:0,c:0});x.a+=st.tw[d][k].a;x.c+=st.tw[d][k].c}
+  const seen=Object.values(T).filter(x=>x.a>=3).map(x=>Object.assign(x,{acc:x.c/x.a,lost:(1-x.c/x.a)*s1W(x.s,x.t)*3})).filter(x=>x.acc<0.85).sort((a,b)=>b.lost-a.lost);
+  const not=[];['Quant','Reasoning'].forEach(s=>((typeof BLUEPRINT!=='undefined'&&BLUEPRINT&&BLUEPRINT[s])||[]).forEach(([t,n])=>{const x=T[s+'|'+t];if(!x||x.a<3)not.push({s,t,n})}));not.sort((a,b)=>b.n-a.n);
+  return{weak:seen,not}}
+function s1Box(){const H=s1Hist(),last=H[0],best=H.reduce((m,x)=>Math.max(m,x.score),0),T=s1Topics(),mins=st.set.extra?60:45;
+  const bars=H.slice(0,8).reverse().map(x=>`<span class="s1b" title="${esc(fmtDate(x.date))}: ${x.score}/120"><i style="height:${Math.max(4,Math.round(x.score/120*60))}px;background:${x.score>=S1_T?'#59d499':x.score>=80?'#f0c674':'#ff7a59'}"></i><em>${x.score}</em></span>`).join('');
+  const need=last?Math.max(0,Math.ceil((S1_T-last.score)/3)):null;
+  const row=x=>`<div class="exRow"><span>${esc(x.t)}<br><span class="small">${x.s==='Quant'?'Maths':'Reasoning'}</span></span><div>${x.acc!=null?`${Math.round(x.acc*100)}% correct · about <b>${Math.max(1,Math.round(x.lost))} marks</b> lost per paper`:`Comes ~${x.n}× per paper · not practised yet`}<br><button class="btn ghost" type="button" style="margin-top:6px;padding:6px 12px" data-s1d="${esc(x.s)}|${esc(x.t)}">Drill 10 questions</button></div></div>`;
+  return `<div class="panel" id="s1Box" style="margin:12px 0;border-left:4px solid #59d499"><b>🎯 Score 100+ in Session 1</b>
+   <p class="small" style="margin:6px 0">Maths 20 + Reasoning 20 = 40 questions × 3 marks = 120. <b>100+ means about 34 correct.</b> No minus marks in Session 1, so <b>never leave a question blank</b>.</p>
+   ${last?`<p style="margin:6px 0">Last Session 1: <b>${last.score} / 120</b> (${last.c} correct)${best>last.score?` · best ${best}`:''}. ${need?`You need <b>${need} more correct answers</b> to reach 100.`:'<b style="color:#59d499">Above 100. Keep it there.</b>'}${last.sk?` You left <b>${last.sk} blank</b>: a guess could give free marks.`:''}</p><div class="s1Bars">${bars}</div>`:'<p class="small">Take your first Session 1 test to see your score.</p>'}
+   <div class="row" style="justify-content:flex-start;margin:8px 0"><button class="btn" type="button" id="s1Go">Start Session 1 test (${mins} min)</button></div>
+   ${T.weak.length?`<p class="small" style="margin:10px 0 4px"><b>Where you lose marks</b> (last 4 weeks)</p>${T.weak.slice(0,4).map(row).join('')}`:''}
+   ${T.not.length?`<p class="small" style="margin:10px 0 4px"><b>Exam topics you have not practised yet</b></p>${T.not.slice(0,3).map(row).join('')}`:''}
+   <p class="small" style="margin-top:8px">Plan: one drill on the top topic every night · a Session 1 test every Wednesday and Saturday.</p></div>`}
+const _s1Tod=drawPlusToday;drawPlusToday=function(){_s1Tod();try{const o=$('s1Box');if(o)o.remove();const a=$('habitBox')||$('nightAsk')||document.querySelector('#today .hello');if(a)a.insertAdjacentHTML('afterend',s1Box())}catch(e){}};
+document.addEventListener('click',e=>{const t=e.target.closest('#s1Go,[data-s1d]');if(!t)return;
+  if(t.id==='s1Go'){fmStart('s1');return}
+  const[s,tp]=t.dataset.s1d.split('|');const qs=fresh(s,10,tp);if(qs.length){goPractice();startQuiz(qs,true)}});
+try{window.__fm={get:()=>fm,sub:t=>fmSubmitSession(t),qk:(a,b)=>qk(a,b)}}catch(e){}
 
 /* ================= MONTHLY CURRENT AFFAIRS (last 6 months) + YouTube videos ================= */
 let MON={months:[]},monSel=0;
