@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "passMark": 60,
  "quizzes": {
   "Quant0": [
@@ -2434,6 +2434,410 @@
      "Taxila was a centre of learning.",
      "Ujjain was a provincial centre.",
      "Rajgir was the older capital of Magadha."
+    ]
+   }
+  ],
+  "Reasoning4": [
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If CAT is coded as DBU, how is DOG coded?",
+    "o": [
+     "EPH",
+     "CNF",
+     "EPI",
+     "DPH"
+    ],
+    "a": 0,
+    "e": "Each letter moves 1 step forward: C→D, A→B, T→U. So D→E, O→P, G→H.",
+    "ml": "ഓരോ അക്ഷരവും +1: DOG → EPH.",
+    "w": [
+     "",
+     "That is −1, not +1.",
+     "G + 1 is H, not I.",
+     "You did not change the first letter."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If RAIN is written as QZHM, how is SUN written?",
+    "o": [
+     "RTM",
+     "TVO",
+     "RTO",
+     "QSM"
+    ],
+    "a": 0,
+    "e": "Each letter moves 1 step back: R→Q, A→Z, I→H, N→M. So S→R, U→T, N→M.",
+    "ml": "ഓരോ അക്ഷരവും −1: SUN → RTM.",
+    "w": [
+     "",
+     "That is +1, not −1.",
+     "N − 1 is M, not O.",
+     "That is −2."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If TABLE is written as ELBAT, how is CHAIR written?",
+    "o": [
+     "RIAHC",
+     "RIACH",
+     "CHAIR",
+     "HCRIA"
+    ],
+    "a": 0,
+    "e": "The word is written in reverse order. CHAIR backwards is RIAHC.",
+    "ml": "വാക്ക് തിരിച്ചെഴുതുന്നു: CHAIR → RIAHC.",
+    "w": [
+     "",
+     "Check the order of the last letters again.",
+     "That is the same word, not reversed.",
+     "The letters are mixed, not reversed."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If ABC is coded as ZYX (opposite letters), how is MILK coded?",
+    "o": [
+     "NROP",
+     "NRPO",
+     "OPRN",
+     "LHKJ"
+    ],
+    "a": 0,
+    "e": "Opposite letter pairs add to 27: A↔Z, B↔Y. M↔N, I↔R, L↔O, K↔P. So MILK → NROP.",
+    "ml": "എതിർ അക്ഷരം (A↔Z): MILK → NROP.",
+    "w": [
+     "",
+     "The last two letters are in the wrong order.",
+     "The letters are mixed up.",
+     "That is −1, not the opposite letter."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If A = 1, B = 2, C = 3, what is the total of the word BAD?",
+    "o": [
+     "7",
+     "6",
+     "8",
+     "10"
+    ],
+    "a": 0,
+    "e": "B = 2, A = 1, D = 4. So 2 + 1 + 4 = 7.",
+    "ml": "B(2) + A(1) + D(4) = 7.",
+    "w": [
+     "",
+     "That is the total of CAB.",
+     "You took D as 5.",
+     "You may have taken D as 7."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If A = 1, B = 2 … Z = 26, which word is 8, 5, 1, 4?",
+    "o": [
+     "HEAD",
+     "HEAL",
+     "HERD",
+     "HAND"
+    ],
+    "a": 0,
+    "e": "8 = H, 5 = E, 1 = A, 4 = D. So the word is HEAD.",
+    "ml": "8-H, 5-E, 1-A, 4-D: HEAD.",
+    "w": [
+     "",
+     "L is 12, not 4.",
+     "R is 18, not 1.",
+     "A is 1 but N is 14, not 5."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If GOLD is coded as JROG, how is IRON coded?",
+    "o": [
+     "LURQ",
+     "KTQP",
+     "LURP",
+     "JSPO"
+    ],
+    "a": 0,
+    "e": "Each letter moves 3 steps forward: G→J, O→R, L→O, D→G. So I→L, R→U, O→R, N→Q.",
+    "ml": "ഓരോ അക്ഷരവും +3: IRON → LURQ.",
+    "w": [
+     "",
+     "That is +2, not +3.",
+     "N + 3 is Q, not P.",
+     "That is +1."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If BOOK is coded as CNPJ (+1, −1, +1, −1), how is LAMP coded?",
+    "o": [
+     "MZNO",
+     "MBNQ",
+     "KZLO",
+     "MZNQ"
+    ],
+    "a": 0,
+    "e": "Letters go +1, −1, +1, −1: L→M, A→Z, M→N, P→O. So LAMP → MZNO.",
+    "ml": "+1, −1, +1, −1: LAMP → MZNO.",
+    "w": [
+     "",
+     "That is +1 for all letters.",
+     "That is −1 for the first letter.",
+     "The last letter should be −1 (P→O)."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "Which pair of letters are opposites (their positions add to 27)?",
+    "o": [
+     "D and W",
+     "D and V",
+     "E and W",
+     "C and W"
+    ],
+    "a": 0,
+    "e": "D = 4 and W = 23. 4 + 23 = 27, so they are opposites.",
+    "ml": "D(4) + W(23) = 27.",
+    "w": [
+     "",
+     "4 + 22 = 26, not 27.",
+     "5 + 23 = 28, not 27.",
+     "3 + 23 = 26, not 27."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "In a code, \"sun is hot\" = \"ka pa ta\" and \"sun is bright\" = \"pa ka ma\". What is the code for \"hot\"?",
+    "o": [
+     "ta",
+     "ka",
+     "pa",
+     "ma"
+    ],
+    "a": 0,
+    "e": "\"sun\" and \"is\" are in both sentences, so they are \"ka\" and \"pa\". \"hot\" is left, so hot = ta.",
+    "ml": "രണ്ടിലും ഉള്ളത് sun, is = ka, pa. ബാക്കി hot = ta.",
+    "w": [
+     "",
+     "\"ka\" is common to both, so it is sun or is.",
+     "\"pa\" is common to both, so it is sun or is.",
+     "\"ma\" means bright."
+    ]
+   }
+  ],
+  "English4": [
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "The plural of \"child\" is:",
+    "o": [
+     "children",
+     "childs",
+     "childrens",
+     "childes"
+    ],
+    "a": 0,
+    "e": "\"Child\" has a special plural: children. Do not add -s.",
+    "ml": "child → children.",
+    "w": [
+     "",
+     "We do not add -s to child.",
+     "Children is already plural; no extra -s.",
+     "We do not add -es to child."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "The plural of \"box\" is:",
+    "o": [
+     "boxes",
+     "boxs",
+     "boxen",
+     "boxies"
+    ],
+    "a": 0,
+    "e": "Nouns ending in -x, -s, -ch, -sh take -es. So box → boxes.",
+    "ml": "-x ൽ അവസാനിച്ചാൽ -es: boxes.",
+    "w": [
+     "",
+     "After -x we add -es, not -s.",
+     "Boxen is not a real plural.",
+     "We change y to -ies, but box has no y."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "The plural of \"baby\" is:",
+    "o": [
+     "babies",
+     "babys",
+     "babyes",
+     "babeis"
+    ],
+    "a": 0,
+    "e": "If a noun ends in consonant + y, change y to i and add -es. Baby → babies.",
+    "ml": "consonant + y → ies: babies.",
+    "w": [
+     "",
+     "Change y to i first.",
+     "Change y to i, then add -es.",
+     "The spelling is wrong."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "Which of these nouns is uncountable?",
+    "o": [
+     "Water",
+     "Book",
+     "Chair",
+     "Pen"
+    ],
+    "a": 0,
+    "e": "We cannot count water as 1, 2, 3. So it is uncountable. Book, chair and pen can be counted.",
+    "ml": "Water എണ്ണാൻ പറ്റില്ല: uncountable.",
+    "w": [
+     "",
+     "We can count books.",
+     "We can count chairs.",
+     "We can count pens."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Error spotting",
+    "q": "Find the error: \"He gave me many informations.\"",
+    "o": [
+     "informations",
+     "He gave",
+     "me",
+     "He"
+    ],
+    "a": 0,
+    "e": "\"Information\" is uncountable. It has no plural. Say \"a lot of information\".",
+    "ml": "Information ന് plural ഇല്ല.",
+    "w": [
+     "",
+     "\"He gave\" is correct.",
+     "\"me\" is correct.",
+     "\"He\" is correct."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "Ravi and I are friends. ____ go to school together.",
+    "o": [
+     "We",
+     "Us",
+     "They",
+     "He"
+    ],
+    "a": 0,
+    "e": "\"Ravi and I\" = we. We is the subject of \"go\".",
+    "ml": "Ravi and I = We.",
+    "w": [
+     "",
+     "\"Us\" is used after a verb or preposition.",
+     "\"They\" does not include me.",
+     "\"He\" is only one person."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "This book is ____. (belongs to me)",
+    "o": [
+     "mine",
+     "my",
+     "me",
+     "I"
+    ],
+    "a": 0,
+    "e": "\"Mine\" stands alone without a noun: This book is mine.",
+    "ml": "സ്വന്തം: mine.",
+    "w": [
+     "",
+     "\"My\" needs a noun after it (my book).",
+     "\"Me\" is an object pronoun.",
+     "\"I\" is a subject pronoun."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "The teacher called Meena and ____.",
+    "o": [
+     "me",
+     "I",
+     "my",
+     "mine"
+    ],
+    "a": 0,
+    "e": "After a verb (called), use the object pronoun: me.",
+    "ml": "Verb നു ശേഷം object: me.",
+    "w": [
+     "",
+     "\"I\" is used as the subject, before the verb.",
+     "\"My\" needs a noun after it.",
+     "\"Mine\" means belonging to me."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "Each of the boys ____ a bat.",
+    "o": [
+     "has",
+     "have",
+     "are having",
+     "were having"
+    ],
+    "a": 0,
+    "e": "\"Each\" is singular. So use the singular verb: has.",
+    "ml": "Each singular ആണ്: has.",
+    "w": [
+     "",
+     "\"Have\" is plural.",
+     "\"Are\" is plural.",
+     "\"Were\" is plural and past."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Fill in the blanks",
+    "q": "The cattle ____ grazing in the field.",
+    "o": [
+     "are",
+     "is",
+     "was",
+     "has"
+    ],
+    "a": 0,
+    "e": "\"Cattle\" is always plural. So use \"are\".",
+    "ml": "Cattle എപ്പോഴും plural: are.",
+    "w": [
+     "",
+     "\"Is\" is singular, but cattle is plural.",
+     "\"Was\" is singular.",
+     "\"Has\" is singular."
     ]
    }
   ]

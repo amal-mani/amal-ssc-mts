@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "daily": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "× 25 in one step",
+     "text": "25 = 100 ÷ 4. Add two zeros, then divide by 4. 64 × 25 = 6400 ÷ 4 = 1600."
+    },
+    {
+     "s": "Reasoning",
+     "title": "EJOTY for letter positions",
+     "text": "E = 5, J = 10, O = 15, T = 20, Y = 25. Count from the nearest one. Example: Q = O(15) + 2 = 17."
+    },
+    {
+     "s": "English",
+     "title": "Plural of words ending in -y",
+     "text": "Consonant + y → ies (city → cities). Vowel + y → just add s (key → keys, day → days)."
+    },
+    {
+     "s": "GA",
+     "title": "Indus sites in one line",
+     "text": "Great Bath → Mohenjo-daro. Dockyard → Lothal. Water tanks + signboard → Dholavira. Ploughed field → Kalibangan."
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "items": [
@@ -375,6 +400,34 @@
     "Buddha's life places, in order: L-B-S-K (Lumbini, Bodh Gaya, Sarnath, Kushinagar).",
     "Maurya kings in order: Chandragupta → Bindusara → Ashoka (C-B-A, the alphabet backwards).",
     "Books: Arthashastra = Kautilya, Indica = Megasthenes."
+   ]
+  },
+  "Reasoning4": {
+   "points": [
+    "Coding means each letter is changed by a fixed rule. Find the rule from the example, then use it.",
+    "Common rules: move each letter forward (+1, +2, +3) or back (−1, −2). After Z comes A again.",
+    "Other rules: write the word backwards, or use opposite letters (A↔Z, B↔Y: positions add to 27).",
+    "Number coding: A = 1, B = 2 … Z = 26. Words can be coded as numbers or their total.",
+    "Sentence coding: find the word that is common in two sentences; its code is the common code."
+   ],
+   "tricks": [
+    "Remember EJOTY = 5, 10, 15, 20, 25 (E J O T Y). From these you can find any letter fast. Example: R = T(20) − 2 = 18.",
+    "Opposite letters: \"AZ BY CX DW EV\" — say it like a chant. Positions always add to 27.",
+    "Write the alphabet with numbers in the margin before you start. Then just read off the shifts."
+   ]
+  },
+  "English4": {
+   "points": [
+    "Most nouns take -s for plural (book → books).",
+    "Nouns ending in -s, -x, -ch, -sh take -es (box → boxes, bench → benches).",
+    "Consonant + y → ies (baby → babies); vowel + y → just -s (boy → boys).",
+    "Some nouns have special plurals: child → children, man → men, foot → feet, mouse → mice.",
+    "Uncountable nouns (water, information, advice, furniture) have no plural. Use much / a lot of."
+   ],
+   "tricks": [
+    "\"I\" before the verb, \"me\" after: I called him. He called me.",
+    "Possessive pronouns stand alone: my book → the book is mine; your pen → the pen is yours.",
+    "Each / every / either / neither → singular verb (has, is). Cattle, police, people → plural verb (are)."
    ]
   }
  }
