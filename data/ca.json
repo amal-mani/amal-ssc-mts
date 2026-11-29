@@ -1,6 +1,275 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "days": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "cat": "Awards",
+     "title": "IFFI 2026: Golden Peacock to \"Aquí\"",
+     "text": "The 57th International Film Festival of India ended in Goa on 28 November. The Golden Peacock for Best Film went to \"Aquí\", a Portugal–France film by Tiago Guedes.",
+     "gk": "IFFI is held in Goa. The 2026 theme was \"Stories Without Borders\"."
+    },
+    {
+     "cat": "Awards",
+     "title": "Rishab Shetty wins Best Actor at IFFI",
+     "text": "Rishab Shetty won the Silver Peacock for Best Actor (Male) for \"Kantara: A Legend – Chapter 1\". Volker Schlöndorff won Best Director for \"Visitation\".",
+     "gk": "Golden Peacock = Best Film; Silver Peacock = Best Director, Best Actor and other awards."
+    },
+    {
+     "cat": "States",
+     "title": "President reviews passing out parade at Ezhimala",
+     "text": "President Droupadi Murmu reviewed the Autumn Term 2026 passing out parade at the Indian Naval Academy, Ezhimala, on 28 November. 427 trainees passed out, including 69 women.",
+     "gk": "The Indian Naval Academy is at Ezhimala in Kannur district, Kerala.",
+     "state": "Kerala"
+    },
+    {
+     "cat": "States",
+     "title": "NDA 151st course: Rajnath Singh meets cadets",
+     "text": "Defence Minister Rajnath Singh met the cadets of the 151st course of the National Defence Academy at Khadakwasla before their passing out parade.",
+     "gk": "The National Defence Academy is at Khadakwasla, near Pune.",
+     "state": "Maharashtra"
+    },
+    {
+     "cat": "States",
+     "title": "All 14 tunnels done on Sivok–Rangpo rail line",
+     "text": "Tunnel No. 10 (5.3 km, the longest) broke through on 27 November, so all 14 tunnels of the 45 km Sivok–Rangpo line are dug. It will give Sikkim its first rail link.",
+     "gk": "About 86% of this line runs inside tunnels. Sivok is in West Bengal; Rangpo is in Sikkim.",
+     "state": "Sikkim"
+    },
+    {
+     "cat": "States",
+     "title": "Second container terminal at Kamarajar Port",
+     "text": "A second container terminal was approved at Kamarajar Port near Chennai. It adds 2 million TEUs of yearly capacity.",
+     "gk": "Kamarajar Port was earlier called Ennore Port. It is one of India's 12 major ports.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "States",
+     "title": "\"Western Ghats on Wheels\" in Karnataka",
+     "text": "Karnataka started a zero-carbon mobile biodiversity museum for schoolchildren. It will visit all 31 districts of the state.",
+     "gk": "The Western Ghats are a UNESCO World Heritage Site (2012).",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "Bhupen Hazarika centenary ends",
+     "text": "PM Modi addressed the closing ceremony of Dr Bhupen Hazarika's birth centenary at Bharat Mandapam, New Delhi, on 29 November. Hazarika was born on 8 September 1926 at Sadiya, Assam.",
+     "gk": "Bhupen Hazarika: \"Sudhakantha\"; Dadasaheb Phalke Award; Bharat Ratna (2019, after death).",
+     "state": "Assam"
+    },
+    {
+     "cat": "Sports",
+     "title": "India win Women's Asian Champions Trophy",
+     "text": "India beat China 3–1 in the final at Bhopal on 28 November. It is India's fourth title, after 2016, 2023 and 2024. Deepika scored two goals.",
+     "gk": "This is a women's hockey tournament. Bhopal is the capital of Madhya Pradesh."
+    },
+    {
+     "cat": "Sports",
+     "title": "Double gold at World Junior Chess",
+     "text": "Ethan Vaz won the Open title and B. Savitha Sri won the Girls' title at the World Junior (Under-20) Chess Championship in Caracas, Venezuela.",
+     "gk": "Caracas is the capital of Venezuela."
+    },
+    {
+     "cat": "Sports",
+     "title": "Fit India Sundays on Cycle: 100th edition",
+     "text": "Union Minister Mansukh Mandaviya marked the 100th edition in Pune on 29 November. He also launched India's first \"Olympic Film\".",
+     "gk": "Fit India Movement started on 29 August 2019 (National Sports Day)."
+    },
+    {
+     "cat": "National",
+     "title": "Supreme Court: no change in election age",
+     "text": "The Supreme Court refused to hear a plea to lower the minimum age to contest elections. The petitioner withdrew the plea on 28 November.",
+     "gk": "Minimum age: 25 for Lok Sabha and State Assembly, 30 for Rajya Sabha. The 61st Amendment lowered the voting age from 21 to 18."
+    },
+    {
+     "cat": "Economy",
+     "title": "eSankhyiki State Dashboard launched",
+     "text": "The Statistics Ministry (MoSPI) launched a State Dashboard on its eSankhyiki portal. It has 283 indicators in 10 themes.",
+     "gk": "MoSPI = Ministry of Statistics and Programme Implementation."
+    },
+    {
+     "cat": "International",
+     "title": "India–Denmark Joint Commission meets",
+     "text": "S. Jaishankar and Danish Foreign Minister Lars Løkke Rasmussen held the 5th Joint Commission meeting in New Delhi on 28 November, under the Green Strategic Partnership.",
+     "gk": "Capital of Denmark: Copenhagen. Currency: Danish krone."
+    },
+    {
+     "cat": "International",
+     "title": "Direct ship service: Ranong (Thailand) to Chennai",
+     "text": "A direct container service from Ranong Port in Thailand to Chennai started on 28 November. The first ship, MV TCI Surya, carries 200 TEUs.",
+     "gk": "BIMSTEC has 7 members, including India and Thailand. Its secretariat is in Dhaka."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which film won the Golden Peacock (Best Film) at IFFI 2026?",
+     "o": [
+      "Aquí",
+      "Visitation",
+      "The Meltdown",
+      "Hanuman Ansh"
+     ],
+     "a": 0,
+     "e": "\"Aquí\" from Portugal and France won the Golden Peacock. IFFI 2026 ended in Goa on 28 November.",
+     "t": "Current affairs",
+     "ml": "IFFI 2026-ൽ മികച്ച ചിത്രത്തിനുള്ള ഗോൾഡൻ പീകോക്ക് \"Aquí\" നേടി.",
+     "w": [
+      "",
+      "Visitation won Best Director, not Best Film.",
+      "The Meltdown won Best Actress.",
+      "Hanuman Ansh won the Best Debut Indian Director award."
+     ]
+    },
+    {
+     "q": "Where is the Indian Naval Academy, whose parade the President reviewed in November 2026?",
+     "o": [
+      "Ezhimala, Kerala",
+      "Khadakwasla, Maharashtra",
+      "Dehradun, Uttarakhand",
+      "Visakhapatnam, Andhra Pradesh"
+     ],
+     "a": 0,
+     "e": "The Indian Naval Academy is at Ezhimala in Kannur district, Kerala. 427 trainees passed out.",
+     "t": "Current affairs",
+     "ml": "ഇന്ത്യൻ നാവിക അക്കാദമി കേരളത്തിലെ കണ്ണൂർ ജില്ലയിലെ ഏഴിമലയിലാണ്.",
+     "w": [
+      "",
+      "Khadakwasla has the National Defence Academy (NDA).",
+      "Dehradun has the Indian Military Academy.",
+      "Visakhapatnam has the Eastern Naval Command."
+     ]
+    },
+    {
+     "q": "The Sivok–Rangpo rail line will give which state its first rail link?",
+     "o": [
+      "Sikkim",
+      "Meghalaya",
+      "Mizoram",
+      "Arunachal Pradesh"
+     ],
+     "a": 0,
+     "e": "All 14 tunnels of the Sivok–Rangpo line are now dug. It will give Sikkim its first rail link.",
+     "t": "Current affairs",
+     "ml": "ശിവോക്–രംഗ്പോ റെയിൽപാത സിക്കിമിന് ആദ്യ റെയിൽ ബന്ധം നൽകും.",
+     "w": [
+      "",
+      "Meghalaya is not on this line.",
+      "Mizoram got Sairang rail link in another project.",
+      "Arunachal Pradesh already has rail at Naharlagun."
+     ]
+    },
+    {
+     "q": "Kamarajar Port, which got a second container terminal, was earlier called:",
+     "o": [
+      "Ennore Port",
+      "Tuticorin Port",
+      "Paradip Port",
+      "Haldia Port"
+     ],
+     "a": 0,
+     "e": "Kamarajar Port near Chennai was earlier called Ennore Port. It is one of India's 12 major ports.",
+     "t": "Current affairs",
+     "ml": "കാമരാജർ തുറമുഖത്തിന്റെ പഴയ പേര് എണ്ണൂർ തുറമുഖം.",
+     "w": [
+      "",
+      "Tuticorin Port is now V.O. Chidambaranar Port.",
+      "Paradip Port is in Odisha.",
+      "Haldia is part of Kolkata port in West Bengal."
+     ]
+    },
+    {
+     "q": "India won the Women's Asian Champions Trophy 2026 by beating which team in the final?",
+     "o": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Malaysia"
+     ],
+     "a": 0,
+     "e": "India beat China 3–1 in Bhopal. It is India's fourth title.",
+     "t": "Current affairs",
+     "ml": "ഫൈനലിൽ ഇന്ത്യ ചൈനയെ 3–1ന് തോൽപ്പിച്ചു.",
+     "w": [
+      "",
+      "Japan was not the final opponent.",
+      "South Korea was not the final opponent.",
+      "Malaysia was not the final opponent."
+     ]
+    },
+    {
+     "q": "Which Indian won the Open title at the World Junior Chess Championship 2026?",
+     "o": [
+      "Ethan Vaz",
+      "D. Gukesh",
+      "R. Praggnanandhaa",
+      "Arjun Erigaisi"
+     ],
+     "a": 0,
+     "e": "Ethan Vaz won the Open title in Caracas. B. Savitha Sri won the Girls' title.",
+     "t": "Current affairs",
+     "ml": "വേൾഡ് ജൂനിയർ ചെസ് ഓപ്പൺ കിരീടം എതാൻ വാസ് നേടി.",
+     "w": [
+      "",
+      "Gukesh is the senior World Champion, not a junior.",
+      "Praggnanandhaa is a senior player now.",
+      "Arjun Erigaisi is a senior player."
+     ]
+    },
+    {
+     "q": "What is the minimum age to become a member of the Rajya Sabha?",
+     "o": [
+      "30 years",
+      "25 years",
+      "21 years",
+      "35 years"
+     ],
+     "a": 0,
+     "e": "Rajya Sabha needs 30 years. Lok Sabha and State Assembly need 25.",
+     "t": "Current affairs",
+     "ml": "രാജ്യസഭാംഗമാകാൻ കുറഞ്ഞ പ്രായം 30 വയസ്സ്.",
+     "w": [
+      "",
+      "25 is for Lok Sabha and State Assembly.",
+      "21 was the old voting age.",
+      "35 is for President and Vice-President."
+     ]
+    },
+    {
+     "q": "Bhupen Hazarika, whose birth centenary ended in November 2026, was from which state?",
+     "o": [
+      "Assam",
+      "West Bengal",
+      "Odisha",
+      "Tripura"
+     ],
+     "a": 0,
+     "e": "Bhupen Hazarika was born at Sadiya, Assam, in 1926. He got the Bharat Ratna in 2019.",
+     "t": "Current affairs",
+     "ml": "ഭൂപൻ ഹസാരിക അസമിലെ സാദിയയിൽ ജനിച്ചു.",
+     "w": [
+      "",
+      "He sang in Bengali too, but was born in Assam.",
+      "He was not from Odisha.",
+      "He was not from Tripura."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 29 November 2026",
+     "url": "https://cracktarget.com/current-affairs-29-november-2026/"
+    },
+    {
+     "name": "Topprs, Daily Current Affairs Notes 29 November 2026",
+     "url": "https://www.topprs.in/2026/11/daily-current-affairs-notes-29-november.html"
+    },
+    {
+     "name": "Teaching Pariksha, Current Affairs 29 November 2026",
+     "url": "https://blog.teachingpariksha.com/daily-current-affairs/29-november-2026"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "items": [

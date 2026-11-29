@@ -7412,6 +7412,72 @@
    "ml": "കൽപ്പറ്റ.",
    "id": "bk-st-20261129-11",
    "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The Indian Naval Academy is at Ezhimala, in which district of Kerala?",
+   "o": [
+    "Kannur",
+    "Kasaragod",
+    "Kozhikode",
+    "Malappuram"
+   ],
+   "a": 0,
+   "e": "Ezhimala is in Kannur district. The President reviewed the Academy's parade there in November 2026.",
+   "ml": "ഏഴിമല കണ്ണൂർ ജില്ലയിലാണ്.",
+   "w": [
+    "",
+    "Kasaragod is north of Kannur, but Ezhimala is in Kannur.",
+    "Kozhikode is south of Kannur.",
+    "Malappuram is further south."
+   ],
+   "id": "bk-st-20261130-0",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "\"Western Ghats on Wheels\", a mobile biodiversity museum for schools, was started in which state?",
+   "o": [
+    "Karnataka",
+    "Kerala",
+    "Goa",
+    "Maharashtra"
+   ],
+   "a": 0,
+   "e": "Karnataka started it. It will visit all 31 districts of the state.",
+   "ml": "\"വെസ്റ്റേൺ ഘാട്സ് ഓൺ വീൽസ്\" കർണാടകയിലാണ് തുടങ്ങിയത്.",
+   "w": [
+    "",
+    "Kerala has the Western Ghats too, but this was Karnataka.",
+    "Goa was not the state.",
+    "Maharashtra was not the state."
+   ],
+   "id": "bk-st-20261130-1",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Kamarajar Port, which is getting a second container terminal, is in which state?",
+   "o": [
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Odisha",
+    "Kerala"
+   ],
+   "a": 0,
+   "e": "Kamarajar Port (old name Ennore Port) is about 24 km north of Chennai, Tamil Nadu.",
+   "ml": "കാമരാജർ തുറമുഖം തമിഴ്നാട്ടിലാണ്.",
+   "w": [
+    "",
+    "Andhra Pradesh has Visakhapatnam port.",
+    "Odisha has Paradip port.",
+    "Kerala has Kochi port."
+   ],
+   "id": "bk-st-20261130-2",
+   "added": "2026-11-30"
   }
  ],
  "vocab": [

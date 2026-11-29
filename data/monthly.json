@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-11",
-   "name": "November 2026 (till 28 Nov)",
+   "name": "November 2026 (till 29 Nov)",
    "items": [
     {
      "cat": "States",
@@ -128,6 +128,25 @@
      "title": "INS Vindhyagiri delivered",
      "text": "The Navy received INS Vindhyagiri from GRSE Kolkata on 27 November 2026. It is the 7th and last Project 17A (Nilgiri-class) stealth frigate, about 75% made in India.",
      "gk": "The first Project 17A ship was INS Nilgiri, delivered in December 2024."
+    },
+    {
+     "cat": "States",
+     "title": "All 14 tunnels done on Sivok–Rangpo rail line",
+     "text": "Tunnel No. 10 (5.3 km, the longest) broke through on 27 November, so all 14 tunnels of the 45 km Sivok–Rangpo line are dug. It will give Sikkim its first rail link.",
+     "gk": "About 86% of this line runs inside tunnels. Sivok is in West Bengal; Rangpo is in Sikkim.",
+     "state": "Sikkim"
+    },
+    {
+     "cat": "Awards",
+     "title": "IFFI 2026: Golden Peacock to \"Aquí\"",
+     "text": "The 57th International Film Festival of India ended in Goa on 28 November. The Golden Peacock for Best Film went to \"Aquí\", a Portugal–France film by Tiago Guedes.",
+     "gk": "IFFI is held in Goa. The 2026 theme was \"Stories Without Borders\"."
+    },
+    {
+     "cat": "Sports",
+     "title": "India win Women's Asian Champions Trophy",
+     "text": "India beat China 3–1 in the final at Bhopal on 28 November. It is India's fourth title, after 2016, 2023 and 2024. Deepika scored two goals.",
+     "gk": "This is a women's hockey tournament. Bhopal is the capital of Madhya Pradesh."
     }
    ],
    "quiz": [
@@ -322,6 +341,44 @@
       "Project 75 is for submarines.",
       "Project 28 is for corvettes."
      ]
+    },
+    {
+     "q": "The Sivok–Rangpo rail line will give which state its first rail link?",
+     "o": [
+      "Sikkim",
+      "Meghalaya",
+      "Mizoram",
+      "Arunachal Pradesh"
+     ],
+     "a": 0,
+     "e": "All 14 tunnels of the Sivok–Rangpo line are now dug. It will give Sikkim its first rail link.",
+     "t": "Current affairs",
+     "ml": "ശിവോക്–രംഗ്പോ റെയിൽപാത സിക്കിമിന് ആദ്യ റെയിൽ ബന്ധം നൽകും.",
+     "w": [
+      "",
+      "Meghalaya is not on this line.",
+      "Mizoram got Sairang rail link in another project.",
+      "Arunachal Pradesh already has rail at Naharlagun."
+     ]
+    },
+    {
+     "q": "India won the Women's Asian Champions Trophy 2026 by beating which team in the final?",
+     "o": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Malaysia"
+     ],
+     "a": 0,
+     "e": "India beat China 3–1 in Bhopal. It is India's fourth title.",
+     "t": "Current affairs",
+     "ml": "ഫൈനലിൽ ഇന്ത്യ ചൈനയെ 3–1ന് തോൽപ്പിച്ചു.",
+     "w": [
+      "",
+      "Japan was not the final opponent.",
+      "South Korea was not the final opponent.",
+      "Malaysia was not the final opponent."
+     ]
     }
    ],
    "sources": [
@@ -364,6 +421,14 @@
     {
      "name": "Bankersadda, Daily Current Affairs 28th November 2026",
      "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-28th-november-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 29 November 2026",
+     "url": "https://cracktarget.com/current-affairs-29-november-2026/"
+    },
+    {
+     "name": "Topprs, Daily Current Affairs Notes 29 November 2026",
+     "url": "https://www.topprs.in/2026/11/daily-current-affairs-notes-29-november.html"
     }
    ],
    "videos": [
