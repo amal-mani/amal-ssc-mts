@@ -283,6 +283,9 @@ html.examlook #simBox .qimg,html.examlook #simBox .opt .pfig{color:#111}
 .elSum{margin:10px 0 2px;font-size:15px}.elWhy{color:var(--mute,#aaa);margin-top:4px}
 .exNo{background:rgba(255,107,107,.15);color:#ff8f8f}.exChk{background:rgba(240,198,116,.15);color:#f0c674}
 .el-no{opacity:.75}
+.hbRow{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0}.hb{width:26px;height:26px;border-radius:6px;display:grid;place-items:center;font-size:13px;background:rgba(255,255,255,.06)}
+.hb-done{background:rgba(89,212,153,.25);color:#59d499}.hb-miss{background:rgba(255,107,107,.18);color:#ff8f8f}.hb-rest{background:rgba(138,180,255,.15)}
+.hbBar{height:8px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}.hbBar i{display:block;height:100%;background:#8ab4ff}
 </style>
 </head>
 <body>
@@ -1191,7 +1194,7 @@ function drawMyDay(){const el=$('mydayBody');if(!el)return;const sk=streak(),r=r
   const lessonsDone=Object.keys(st.course).length,qTot=Object.values(st.log).reduce((a,L)=>a+(L.q||0),0),daysOn=Object.keys(st.log).filter(d=>['done','min'].includes(dayStatus(d))).length;
   el.innerHTML=`<div class="grid2"><div>
    <h2>Daily routine</h2><p class="small">Ticks come automatically when you really do the work. Today's target: <b>${tm} minutes</b> (it grows by 15 minutes every week, up to 3½ hours on weekdays).</p>
-   <ul class="plan">${st.set.blocks.map(b=>{const dn=blockDone(dkey,b.id),L=lg();const how=b.id==='am'?(st.rtWake[dkey]?`Woke on time ✓ · ${L.am} min studied (need 30)`:'Start with the 3-question wake check, then study.'):b.id==='pm'?`${L.pm} min studied (need 30)`:mockOn(dkey)?'Mock done ✓':'Take today\'s 20-question mock.';
+   <ul class="plan">${st.set.blocks.map(b=>{if(b.id==='sleep')return rtSleepLi(b);const dn=blockDone(dkey,b.id),L=lg();const how=b.id==='am'?(st.rtWake[dkey]?`Woke on time ✓ · ${L.am} min studied (need 30)`:'Start with the 3-question wake check, then study.'):b.id==='pm'?`${L.pm} min studied (need 30)`:mockOn(dkey)?'Mock done ✓':'Take today\'s 20-question mock.';
      return `<li style="--c:${dn?'#59d499':'#ff7a59'}"><span class="t">${esc(b.from)}–${esc(b.to)}</span><span class="what">${esc(b.label)}<span class="how">${how}</span></span>${dn?'<span class="tick" aria-pressed="true">✓</span>':`<button class="btn" style="padding:8px 14px" data-px="blk" data-b="${b.id}">Start</button>`}</li>`}).join('')}</ul>
    <div class="row" style="justify-content:flex-start;margin-top:12px"><button class="btn ghost" data-px="minday">Bad day? Do the minimum</button><button class="btn ghost" data-px="alarms">Set reminders</button></div>
    <p class="small" id="alarmMsg"></p>
@@ -2498,6 +2501,30 @@ if(st.fmRun){fm=st.fmRun;if(Date.now()>fm.end+6*3600e3){st.fmRun=null;fm=null;sa
 if(st.focusRun&&st.focusRun.left>0)fLen=st.focusRun.len||25;
 drawCurTab();
 window.__mts={any:(a)=>any(a),startQuiz:(a,b,c)=>startQuiz(a,b,c),score:()=>({...score,n:set.length}),buildMock,bpSet:s=>bpSet(s),fixAfter,fixAuto,fixStart,GEN,fresh,smartSet,weakTopics,bank:()=>BANK,mockBlock,dmBlock,streak,dayStatus,targetMin};
+
+/* ---------- Night plan + habit builder (sleep 7 PM, study 1–6 AM; Saturday night = full sleep) ---------- */
+st.sleepOn=st.sleepOn||{};
+const RT_NIGHT=[{id:'sleep',label:'Go to sleep (wake at 1 AM)',from:'19:00',to:'01:00'},{id:'am',label:'Night study 1: wake check + new topics',from:'01:00',to:'03:15'},{id:'mock',label:'Daily mock test',from:'03:30',to:'04:00'},{id:'pm',label:'Night study 2: Mentor mistakes + revision + State GK quiz',from:'04:00',to:'06:00'}];
+const RT_DAY=[{id:'am',label:'Morning study',from:'04:00',to:'07:00'},{id:'mock',label:'Daily mock test',from:'18:00',to:'18:30'},{id:'pm',label:'Evening study',from:'20:00',to:'23:00'}];
+const isNight=()=>!!(st.set.blocks||[]).find(b=>b.id==='sleep');
+const isRest=d=>isNight()&&new Date(d+'T12:00:00').getDay()===0;
+function rtUse(night){st.set.blocks=JSON.parse(JSON.stringify(night?RT_NIGHT:RT_DAY));st.set.nightAsked=true;if(night&&!st.habitStart)st.habitStart=dkey;save();try{setAlarms(true)}catch(e){}refreshAll()}
+function rtSleepLi(b){const y=new Date(Date.now()).getHours()>=17,dn=!!st.sleepOn[dkey];
+  return `<li style="--c:#8ab4ff"><span class="t">${esc(b.from)}</span><span class="what">${esc(b.label)}<span class="how">${isRest(addD(dkey,1))?'Tonight is Saturday: sleep the full night. No 1 AM alarm needed.':'Phone away, lights off. Sleep is when the brain saves what you studied.'}</span></span>${dn?'<span class="tick" aria-pressed="true">✓</span>':`<button class="btn ghost" style="padding:8px 14px" type="button" data-rtsleep="1">Going to sleep</button>`}</li>`}
+function habitDay(d){if(isRest(d))return'rest';if(d>dkey)return'none';const ok=blockDone(d,'am')||(st.log[d]&&((st.log[d].am||0)+(st.log[d].pm||0))>=60);if(ok)return'done';return d===dkey?'open':'miss'}
+function habitBox(){if(!isNight()||!st.habitStart)return'';let n=0,d=st.habitStart;while(d<=dkey){if(habitDay(d)==='done')n++;d=addD(d,1)}
+  const days=[];for(let i=13;i>=0;i--){const x=addD(dkey,-i);if(x<st.habitStart)continue;days.push(x)}
+  const y=addD(dkey,-1),missY=habitDay(y)==='miss',missY2=habitDay(addD(dkey,-2))==='miss';
+  const msg=missY&&missY2?'You missed 2 nights. That is OK. Start again tonight with just 30 minutes. Small and every day beats big and sometimes.':missY?'You missed last night. <b>Never miss twice</b>: tonight even 30 minutes keeps the habit alive.':habitDay(dkey)==='done'?'Tonight is done ✓. Same time tomorrow.':'Same time every night makes it automatic. After about 2 months it feels normal.';
+  return `<div class="panel" id="habitBox" style="margin:12px 0;border-left:4px solid #8ab4ff"><b>🌙 Night study habit: ${n} of 66 nights</b>
+   <div class="hbRow">${days.map(x=>{const s=habitDay(x);return `<span class="hb hb-${s}" title="${esc(fmtDate(x))}">${s==='done'?'✓':s==='rest'?'😴':s==='miss'?'✗':'·'}</span>`}).join('')}</div>
+   <div class="hbBar"><i style="width:${Math.min(100,Math.round(n/66*100))}%"></i></div><p class="small" style="margin:6px 0 0">${msg}</p></div>`}
+function nightAsk(){if(st.set.nightAsked||isNight())return'';return `<div class="panel" id="nightAsk" style="margin:12px 0;border-left:4px solid #8ab4ff"><b>🌙 Switch to the Night plan?</b><p class="small" style="margin:6px 0">Sleep 7 PM → wake 1 AM → study 1–6 AM (mock at 3:30). Saturday night: sleep fully. Reminders change too.</p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" type="button" data-rtuse="night">Use Night plan</button><button class="btn ghost" type="button" data-rtuse="no">Not now</button></div></div>`}
+const _rtTod=drawPlusToday;drawPlusToday=function(){_rtTod();try{['habitBox','nightAsk'].forEach(id=>{const o=$(id);if(o)o.remove()});const h=document.querySelector('#today .hello');if(h)h.insertAdjacentHTML('afterend',nightAsk()+habitBox())}catch(e){}};
+const _rtMy=drawMyDay;drawMyDay=function(){_rtMy.apply(this,arguments);try{const f=$('rtForm');if(f&&!$('rtPreset')){(f.closest('details')||f).insertAdjacentHTML('beforebegin',`<div class="row" id="rtPreset" style="justify-content:flex-start;gap:8px;margin:10px 0"><button class="btn ${isNight()?'':'ghost'}" type="button" data-rtuse="night">🌙 Night plan (study 1–6 AM)</button><button class="btn ${isNight()?'ghost':''}" type="button" data-rtuse="day">☀️ Day plan (4–7 AM + evening)</button></div>`)}}catch(e){}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-rtuse],[data-rtsleep]');if(!t)return;
+  if(t.dataset.rtsleep){st.sleepOn[dkey]=true;save();try{speak('Good night. See you at 1 AM.')}catch(e){}refreshAll();return}
+  const v=t.dataset.rtuse;if(v==='no'){st.set.nightAsked=true;save();refreshAll();return}rtUse(v==='night')});
 
 /* ================= SYNC between phone and PC (phone/PC app only) =================
    Progress is saved in a private GitHub gist ("MTS Study sync") using the person's own GitHub key (gist scope only). */
