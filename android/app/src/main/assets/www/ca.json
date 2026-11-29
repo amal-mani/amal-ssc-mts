@@ -1,34 +1,1141 @@
 {
-  "updated": "2026-11-25",
-  "days": [
+ "updated": "2026-11-29",
+ "days": [
+  {
+   "date": "2026-11-28",
+   "items": [
     {
-      "date": "2026-11-24",
-      "items": [
-        {"cat": "Important days", "title": "Guru Nanak Jayanti (24 November)", "text": "Guru Nanak Jayanti fell on 24 November this year, the same day as Kartik Purnima. Guru Nanak Dev was born in 1469 at Rai Bhoi di Talwandi, now Nankana Sahib in Pakistan.", "gk": "Guru Nanak founded Sikhism and was the first of the ten Sikh Gurus."},
-        {"cat": "Important days", "title": "Lachit Divas in Assam (24 November)", "text": "Assam marks Lachit Divas to honour Lachit Borphukan, the Ahom army commander born in 1622.", "gk": "Lachit Borphukan defeated the Mughals in the Battle of Saraighat in 1671."},
-        {"cat": "Important days", "title": "Guru Tegh Bahadur martyrdom day", "text": "The 351st martyrdom anniversary of Guru Tegh Bahadur was observed on 24 November. He was executed in Delhi in 1675.", "gk": "Guru Tegh Bahadur was the ninth Sikh Guru and is called 'Hind di Chadar' (Shield of India)."},
-        {"cat": "National", "title": "National Milk Day on 26 November in Patna", "text": "The Department of Animal Husbandry and Dairying will hold National Milk Day 2026 in Patna, Bihar. The National Gopal Ratna Awards 2026 will be given there.", "gk": "National Milk Day marks the birth anniversary of Dr Verghese Kurien, the Father of the White Revolution."},
-        {"cat": "States", "title": "West Bengal Cabinet approves new name 'Paschim Banga'", "text": "On 23 November 2026 the West Bengal Cabinet approved renaming the state as Paschim Banga. The name is not changed yet: Parliament must approve it.", "gk": "Parliament can change the name of a state under Article 3 of the Constitution."},
-        {"cat": "States", "title": "Kerala: Edamalakkudy tribal panchayat", "text": "Edamalakkudy in Idukki district is Kerala's first tribal grama panchayat. It serves 26 tribal settlements and about 2,300 people.", "gk": "The main community there is the Muthuvan tribe."},
-        {"cat": "International", "title": "India–Nepal ₹15,000 crore development package", "text": "Nepal's Prime Minister Balendra Shah visited India on 22–23 November 2026. India announced a ₹15,000 crore package for railways, pipelines, bridges and the 669 MW Lower Arun hydro project.", "gk": "Capital of Nepal: Kathmandu. Currency: Nepalese rupee."},
-        {"cat": "Banking", "title": "RBI keeps SBI, HDFC Bank and ICICI Bank as D-SIBs", "text": "The RBI kept SBI, HDFC Bank and ICICI Bank on its 2026 list of Domestic Systemically Important Banks (D-SIBs), banks considered 'too big to fail'.", "gk": "RBI Governor: Sanjay Malhotra. RBI was set up in 1935; headquarters in Mumbai."},
-        {"cat": "Defence", "title": "JWALA MK-1 counter-drone missile tested", "text": "JWALA MK-1, an Indian counter-drone micro-missile system, was test-fired at Pokhran, Rajasthan, on 23 November 2026. Its range is up to 5 km.", "gk": "Pokhran is also where India held its nuclear tests in 1974 and 1998."},
-        {"cat": "Defence", "title": "GRSE delivers 'Ashank' to the Navy", "text": "Garden Reach Shipbuilders and Engineers (GRSE) delivered Ashank, an Arnala-class anti-submarine shallow-water craft, to the Indian Navy at Visakhapatnam. It has over 80% Indian-made content.", "gk": "GRSE is based in Kolkata."},
-        {"cat": "Science", "title": "BepiColombo enters Mercury's orbit", "text": "BepiColombo, a joint mission of the European (ESA) and Japanese (JAXA) space agencies, entered orbit around Mercury on 21 November 2026. It was launched in October 2018.", "gk": "Mercury is the smallest planet and the closest to the Sun."},
-        {"cat": "Science", "title": "India's first Human Metabolic Chamber", "text": "India's first Human Metabolic Chamber was opened at CMC Vellore, Tamil Nadu, set up with TIFR. It measures how much energy the human body uses.", "gk": "TIFR = Tata Institute of Fundamental Research, Mumbai."},
-        {"cat": "Sports", "title": "FIFA Women's World Cup hosts chosen", "text": "FIFA chose the USA, Mexico, Costa Rica and Jamaica to host the 2031 Women's World Cup, with 48 teams. The United Kingdom will host the 2035 edition.", "gk": "FIFA headquarters: Zurich, Switzerland."}
-      ],
-      "quiz": [
-        {"q": "National Milk Day is celebrated on the birth anniversary of whom?", "o": ["M. S. Swaminathan", "Verghese Kurien", "Norman Borlaug", "C. Subramaniam"], "a": 1, "e": "National Milk Day (26 November) marks the birth anniversary of Dr Verghese Kurien, Father of the White Revolution."},
-        {"q": "Lachit Borphukan defeated the Mughals in which battle?", "o": ["Battle of Plassey", "Battle of Haldighati", "Battle of Saraighat", "Battle of Talikota"], "a": 2, "e": "Ahom commander Lachit Borphukan won the Battle of Saraighat in 1671."},
-        {"q": "Under which Article can Parliament change the name of a state?", "o": ["Article 1", "Article 3", "Article 21", "Article 370"], "a": 1, "e": "Article 3 lets Parliament form new states and change the names or borders of states. West Bengal's 'Paschim Banga' proposal needs this approval."},
-        {"q": "The BepiColombo mission entered the orbit of which planet in November 2026?", "o": ["Venus", "Mars", "Mercury", "Jupiter"], "a": 2, "e": "BepiColombo, by ESA and JAXA, entered Mercury's orbit on 21 November 2026."},
-        {"q": "Where was the JWALA MK-1 counter-drone missile system test-fired?", "o": ["Sriharikota", "Pokhran", "Chandipur", "Balasore"], "a": 1, "e": "It was test-fired at Pokhran, Rajasthan, on 23 November 2026."},
-        {"q": "Which country will host the FIFA Women's World Cup 2035?", "o": ["United Kingdom", "Brazil", "Australia", "Spain"], "a": 0, "e": "FIFA chose the United Kingdom (England, Scotland, Wales, Northern Ireland) for 2035."}
-      ],
-      "sources": [
-        {"name": "Bankersadda, Daily current affairs 24 Nov 2026", "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-24th-november-2026/"}
-      ]
+     "cat": "National",
+     "title": "Cabinet clears new Women's Reservation Bill",
+     "text": "On 27 November 2026, the Union Cabinet approved a Constitution Amendment Bill for women's reservation. It proposes 50% more Lok Sabha seats (up to 850) and 33% seats for women before the 2029 elections. Parliament still has to pass it.",
+     "gk": "The Lok Sabha is the lower house of Parliament."
+    },
+    {
+     "cat": "International",
+     "title": "India will host ITU PP-30 in 2030",
+     "text": "India's bid to host the ITU Plenipotentiary Conference in 2030 was accepted at the meeting in Doha, Qatar. India was also elected to the ITU Council for 2027–2030.",
+     "gk": "The ITU (International Telecommunication Union) is the UN body for telecom. The Plenipotentiary Conference is its highest policy body."
+    },
+    {
+     "cat": "International",
+     "title": "25th IORA Council of Ministers in New Delhi",
+     "text": "India hosted the 25th IORA Council of Ministers meeting on 27 November 2026, chaired by S. Jaishankar. IORA has 23 member states, and India is the chair.",
+     "gk": "IORA stands for Indian Ocean Rim Association."
+    },
+    {
+     "cat": "Defence",
+     "title": "INS Vindhyagiri delivered",
+     "text": "The Navy received INS Vindhyagiri from GRSE Kolkata on 27 November 2026. It is the 7th and last Project 17A (Nilgiri-class) stealth frigate, about 75% made in India.",
+     "gk": "The first Project 17A ship was INS Nilgiri, delivered in December 2024."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI rules for White Label ATMs",
+     "text": "RBI issued White Label ATM Operators Directions, 2026. Non-bank ATM operators need a net worth of at least ₹100 crore.",
+     "gk": "White Label ATMs are run by non-bank companies, not by banks."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI eases daily CRR rule",
+     "text": "RBI cut the minimum daily CRR maintenance from 99% to 90%, from the fortnight starting 1 December 2026. The CRR rate itself did not change.",
+     "gk": "CRR means Cash Reserve Ratio: the share of deposits banks must keep with the RBI."
+    },
+    {
+     "cat": "Economy",
+     "title": "Forex reserves at USD 700.9 billion",
+     "text": "India's forex reserves fell by USD 4.44 billion to USD 700.898 billion in the week ended 20 November 2026."
+    },
+    {
+     "cat": "States",
+     "title": "President visits Kerala: Vaidyaratnam Ayurveda College",
+     "text": "President Droupadi Murmu spoke at the Golden Jubilee of Vaidyaratnam Ayurveda College, Thrissur. Her tour covers Keralam, Mizoram and Nagaland from 27 November to 2 December."
+    },
+    {
+     "cat": "Important days",
+     "title": "Kashi Tamil Sangamam 5.0",
+     "text": "Vice President C.P. Radhakrishnan opened the 5th Kashi Tamil Sangamam in Varanasi. It runs from 28 November to 12 December 2026, with the theme Thirukkural.",
+     "gk": "Thirukkural is a classical Tamil work on ethics, written by Thiruvalluvar."
+    },
+    {
+     "cat": "States",
+     "title": "Mahabodhi Festival at Sanchi",
+     "text": "The two-day Mahabodhi Festival began on 28 November 2026 at Sanchi in Raisen district, Madhya Pradesh.",
+     "gk": "Sanchi's Buddhist monuments became a UNESCO World Heritage Site in 1989."
+    },
+    {
+     "cat": "Schemes",
+     "title": "NAVYA 2.0 for young women",
+     "text": "The second phase of NAVYA, vocational training for young women and adolescent girls, was launched on 28 November 2026 in Haridwar, Uttarakhand. It covers 100 districts.",
+     "gk": "NAVYA is run by the Ministry of Women and Child Development with the Ministry of Skill Development."
+    },
+    {
+     "cat": "Important days",
+     "title": "G.V. Mavalankar remembered",
+     "text": "Lok Sabha Speaker Om Birla paid tribute to G.V. Mavalankar on his birth anniversary (27 November).",
+     "gk": "G.V. Mavalankar was the first Speaker of the Lok Sabha (1952–1956)."
+    },
+    {
+     "cat": "Important days",
+     "title": "Red Planet Day (28 November)",
+     "text": "Red Planet Day marks the launch of NASA's Mariner 4 to Mars in 1964.",
+     "gk": "India's Mangalyaan was launched on 5 November 2013 and reached Mars orbit on 24 September 2014."
+    },
+    {
+     "cat": "Sports",
+     "title": "Rishabh Pant: most sixes in WTC history",
+     "text": "Rishabh Pant hit his 89th World Test Championship six on 28 November 2026, passing Ben Stokes (88). He also crossed 3,000 WTC runs."
+    },
+    {
+     "cat": "Sports",
+     "title": "Rohit Sharma back as Mumbai Indians captain",
+     "text": "Rohit Sharma was made Mumbai Indians captain again for IPL 2027. He led the team from 2013 to 2023 and won five titles."
+    },
+    {
+     "cat": "Awards",
+     "title": "International Emmy Awards 2026",
+     "text": "At the 54th International Emmy Awards in New York, France's 'Carême' won Best Drama Series. India's nominees did not win."
     }
-  ]
+   ],
+   "quiz": [
+    {
+     "q": "Under the new Women's Reservation Bill, what is the proposed maximum strength of the Lok Sabha?",
+     "o": [
+      "850",
+      "543",
+      "552",
+      "750"
+     ],
+     "a": 0,
+     "e": "The Bill proposes a 50% rise in seats, with a maximum Lok Sabha strength of 850.",
+     "t": "Current affairs",
+     "ml": "ലോക്സഭയുടെ പരമാവധി അംഗസംഖ്യ 850 ആക്കാനാണ് നിർദേശം.",
+     "w": [
+      "",
+      "543 is the present number of elected seats.",
+      "552 is the present upper limit in the Constitution.",
+      "That number is not in the Bill."
+     ]
+    },
+    {
+     "q": "India will host the ITU Plenipotentiary Conference in which year?",
+     "o": [
+      "2030",
+      "2027",
+      "2028",
+      "2035"
+     ],
+     "a": 0,
+     "e": "India's bid to host PP-30 in 2030 was accepted at the Doha meeting.",
+     "t": "Current affairs",
+     "ml": "2030-ൽ ITU കോൺഫറൻസ് ഇന്ത്യ നടത്തും.",
+     "w": [
+      "",
+      "2027–2030 is India's term on the ITU Council, not the conference year.",
+      "No conference is set for 2028.",
+      "The year is 2030."
+     ]
+    },
+    {
+     "q": "INS Vindhyagiri is the last frigate of which project?",
+     "o": [
+      "Project 17A",
+      "Project 15B",
+      "Project 75",
+      "Project 28"
+     ],
+     "a": 0,
+     "e": "Vindhyagiri is the 7th and last Project 17A (Nilgiri-class) stealth frigate.",
+     "t": "Current affairs",
+     "ml": "വിന്ധ്യഗിരി പ്രോജക്റ്റ് 17A-യിലെ അവസാന ഫ്രിഗേറ്റ്.",
+     "w": [
+      "",
+      "Project 15B is for destroyers.",
+      "Project 75 is for submarines.",
+      "Project 28 is for corvettes."
+     ]
+    },
+    {
+     "q": "IORA stands for ____.",
+     "o": [
+      "Indian Ocean Rim Association",
+      "Indian Ocean Regional Alliance",
+      "International Ocean Rim Agency",
+      "Indian Oil Reserve Association"
+     ],
+     "a": 0,
+     "e": "IORA is the Indian Ocean Rim Association. India hosted its 25th Council of Ministers.",
+     "t": "Current affairs",
+     "ml": "IORA = ഇന്ത്യൻ ഓഷ്യൻ റിം അസോസിയേഷൻ.",
+     "w": [
+      "",
+      "The word is Association, not Alliance.",
+      "It is not an 'International Agency'.",
+      "It is not about oil reserves."
+     ]
+    },
+    {
+     "q": "RBI cut the minimum daily CRR maintenance from 99% to ____.",
+     "o": [
+      "90%",
+      "95%",
+      "80%",
+      "85%"
+     ],
+     "a": 0,
+     "e": "The minimum daily CRR maintenance was cut from 99% to 90%. The CRR rate did not change.",
+     "t": "Current affairs",
+     "ml": "ദിവസേനയുള്ള CRR പരിപാലനം 99%-ൽ നിന്ന് 90% ആക്കി.",
+     "w": [
+      "",
+      "The new figure is 90%, not 95%.",
+      "The new figure is 90%, not 80%.",
+      "The new figure is 90%, not 85%."
+     ]
+    },
+    {
+     "q": "Who was the first Speaker of the Lok Sabha?",
+     "o": [
+      "G.V. Mavalankar",
+      "Om Birla",
+      "Sardar Hukam Singh",
+      "M.A. Ayyangar"
+     ],
+     "a": 0,
+     "e": "G.V. Mavalankar was the first Lok Sabha Speaker, from 1952 to 1956.",
+     "t": "Current affairs",
+     "ml": "ആദ്യ ലോക്സഭാ സ്പീക്കർ ജി.വി. മാവ്ലങ്കർ.",
+     "w": [
+      "",
+      "Om Birla is the present Speaker.",
+      "Hukam Singh was a later Speaker.",
+      "M.A. Ayyangar became Speaker after Mavalankar."
+     ]
+    },
+    {
+     "q": "Kashi Tamil Sangamam 5.0 has which theme?",
+     "o": [
+      "Thirukkural",
+      "Silappatikaram",
+      "Tolkappiyam",
+      "Sangam poetry"
+     ],
+     "a": 0,
+     "e": "The 5th Kashi Tamil Sangamam celebrates the Thirukkural.",
+     "t": "Current affairs",
+     "ml": "കാശി തമിഴ് സംഗമം 5.0-ന്റെ വിഷയം തിരുക്കുറൾ.",
+     "w": [
+      "",
+      "Silappatikaram is a Tamil epic, but not this theme.",
+      "Tolkappiyam is a Tamil grammar book.",
+      "Sangam poetry is not the theme."
+     ]
+    },
+    {
+     "q": "Rishabh Pant passed which player for the most sixes in WTC history?",
+     "o": [
+      "Ben Stokes",
+      "Rohit Sharma",
+      "Joe Root",
+      "Travis Head"
+     ],
+     "a": 0,
+     "e": "Pant hit his 89th WTC six and passed Ben Stokes, who has 88.",
+     "t": "Current affairs",
+     "ml": "ബെൻ സ്റ്റോക്സിനെ പിന്നിലാക്കി പന്ത്.",
+     "w": [
+      "",
+      "Rohit Sharma is not the record he passed.",
+      "Joe Root is not the record he passed.",
+      "Travis Head is not the record he passed."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 28 November 2026",
+     "url": "https://cracktarget.com/current-affairs-28-november-2026/"
+    },
+    {
+     "name": "Bankersadda, Daily Current Affairs 28th November 2026",
+     "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-28th-november-2026/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "items": [
+    {
+     "cat": "Important days",
+     "title": "Constitution Day (26 November)",
+     "text": "India marked Constitution Day, also called Samvidhan Diwas. The Constitution was released in all 22 Scheduled Languages.",
+     "gk": "The Constituent Assembly adopted the Constitution on 26 November 1949. Dr. B.R. Ambedkar chaired the Drafting Committee."
+    },
+    {
+     "cat": "Important days",
+     "title": "National Milk Day (26 November)",
+     "text": "National Milk Day honours Dr. Verghese Kurien on his birth anniversary. The 2026 event was held in Patna, Bihar, with the National Gopal Ratna Awards.",
+     "gk": "Verghese Kurien is called the Father of the White Revolution. National Milk Day was first observed in 2014."
+    },
+    {
+     "cat": "Important days",
+     "title": "World Sustainable Transport Day (26 November)",
+     "text": "The UN day is about safe, cheap and clean transport. 2026 is its 4th observance.",
+     "gk": "Turkmenistan started this day. The first UN Global Sustainable Transport Conference was held in Ashgabat in 2016."
+    },
+    {
+     "cat": "Economy",
+     "title": "₹2,632 crore for India Post schemes",
+     "text": "The Union Cabinet approved two Department of Posts schemes, Postal Operations and Estates Management, for FY27 to FY31. The total cost is ₹2,632 crore.",
+     "gk": "The Department of Posts is under the Ministry of Communications."
+    },
+    {
+     "cat": "Economy",
+     "title": "₹11,000 crore scheme for construction machines",
+     "text": "The Cabinet approved a scheme to make more construction and infrastructure equipment (CIE) in India. The Ministry of Heavy Industries will run it."
+    },
+    {
+     "cat": "National",
+     "title": "New airport near Silchar, Assam",
+     "text": "The Cabinet approved a ₹2,014 crore greenfield airport at Doloo, near Silchar in Assam. The Airports Authority of India (AAI) will build it.",
+     "gk": "Greenfield means built on new land, not on an old site."
+    },
+    {
+     "cat": "Banking",
+     "title": "SBI Mutual Fund can buy 9.99% of South Indian Bank",
+     "text": "The RBI allowed SBI Mutual Fund to buy up to 9.99% of the shares or voting rights of South Indian Bank.",
+     "gk": "South Indian Bank has its head office in Thrissur, Kerala."
+    },
+    {
+     "cat": "Schemes",
+     "title": "ESIC benefits without filing claims",
+     "text": "ESIC notified new General Regulations 2026 from 21 November 2026. Sickness and maternity benefits can now reach workers by DBT without a separate claim. The wage limit is ₹21,000 a month, and ₹25,000 for persons with disabilities.",
+     "gk": "ESIC is under the Ministry of Labour and Employment."
+    },
+    {
+     "cat": "Awards",
+     "title": "Miss Universe 2026: Jennifer Barreto",
+     "text": "Jennifer Barreto of Puerto Rico won the 75th Miss Universe. She is the first married woman and mother to win. India's contestant Kaziah Liz Mejo, from Mavelikkara in Kerala, is the first woman from Kerala to become Miss Universe India."
+    },
+    {
+     "cat": "Defence",
+     "title": "Exercise SURYAKIRAN XX: India and Nepal",
+     "text": "The 20th India–Nepal army exercise SURYAKIRAN began on 25 November 2026 at Saljhandi, Nepal. It focuses on counter-terrorism and working together."
+    },
+    {
+     "cat": "Defence",
+     "title": "Bhargavastra counter-drone system",
+     "text": "India's own Bhargavastra counter-drone system finished development trials at the Pokhran ranges in Rajasthan."
+    },
+    {
+     "cat": "Science",
+     "title": "Satish Dhawan biography released",
+     "text": "The book 'Innovating for the Nation' about Satish Dhawan was released on 23 November 2026. The authors are S. Chandrashekar and Y.S. Rajan.",
+     "gk": "Satish Dhawan was ISRO Chairman from 1972 to 1984, after Vikram Sarabhai."
+    },
+    {
+     "cat": "Sports",
+     "title": "World Chess Championship: Gukesh vs Sindarov",
+     "text": "D. Gukesh and Javokhir Sindarov were level at 1.5–1.5 after the third game, which was drawn."
+    },
+    {
+     "cat": "Sports",
+     "title": "New Delhi to host Thomas and Uber Cup 2028",
+     "text": "New Delhi will host the 2028 Thomas and Uber Cup Finals.",
+     "gk": "The Thomas Cup (men) and Uber Cup (women) are world team championships in badminton."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Sampath Kumar: Meghalaya Chief Secretary",
+     "text": "Sampath Kumar, a 1997-batch IAS officer, will be Chief Secretary of Meghalaya from 1 December 2026.",
+     "gk": "The capital of Meghalaya is Shillong."
+    },
+    {
+     "cat": "International",
+     "title": "China launches Shenzhou-24",
+     "text": "China sent the Shenzhou-24 spacecraft with three astronauts to its Tiangong space station."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The Constitution of India was adopted on which date?",
+     "o": [
+      "26 January 1950",
+      "15 August 1947",
+      "26 November 1949",
+      "2 October 1949"
+     ],
+     "a": 2,
+     "e": "Constitution Day is on 26 November. On that day in 1949, the Constituent Assembly adopted the Constitution. It came into force later, on 26 January 1950.",
+     "t": "Current affairs",
+     "ml": "1949 നവംബർ 26-നാണ് ഭരണഘടന അംഗീകരിച്ചത്. അതുകൊണ്ടാണ് നവംബർ 26 ഭരണഘടനാ ദിനം.",
+     "w": [
+      "That is when it came into force (Republic Day), not when it was adopted.",
+      "That is Independence Day.",
+      "",
+      "That is Gandhi Jayanti, not linked to the Constitution."
+     ]
+    },
+    {
+     "q": "National Milk Day (26 November) honours whom?",
+     "o": [
+      "M.S. Swaminathan",
+      "Verghese Kurien",
+      "Norman Borlaug",
+      "C. Subramaniam"
+     ],
+     "a": 1,
+     "e": "National Milk Day is on Verghese Kurien's birth anniversary. He is the Father of the White Revolution.",
+     "t": "Current affairs",
+     "ml": "ദേശീയ ക്ഷീര ദിനം വർഗീസ് കുര്യന്റെ ജന്മദിനമാണ്. അദ്ദേഹം ധവള വിപ്ലവത്തിന്റെ പിതാവാണ്.",
+     "w": [
+      "He is linked to the Green Revolution in India, not milk.",
+      "",
+      "He was the father of the Green Revolution worldwide.",
+      "He was a minister linked to the Green Revolution, not milk."
+     ]
+    },
+    {
+     "q": "A new greenfield airport has been approved at Doloo, near which city?",
+     "o": [
+      "Silchar",
+      "Guwahati",
+      "Imphal",
+      "Agartala"
+     ],
+     "a": 0,
+     "e": "The airport will be at Doloo near Silchar in Assam. It will cost ₹2,014 crore.",
+     "t": "Current affairs",
+     "ml": "അസമിലെ സിൽചറിനടുത്തുള്ള ഡോലൂവിലാണ് പുതിയ വിമാനത്താവളം.",
+     "w": [
+      "",
+      "Guwahati is in Assam, but the new airport is near Silchar.",
+      "Imphal is in Manipur.",
+      "Agartala is in Tripura."
+     ]
+    },
+    {
+     "q": "RBI allowed SBI Mutual Fund to buy up to 9.99% of which bank? (Its head office is in Thrissur.)",
+     "o": [
+      "Federal Bank",
+      "CSB Bank",
+      "Dhanlaxmi Bank",
+      "South Indian Bank"
+     ],
+     "a": 3,
+     "e": "The bank is South Indian Bank. Its head office is in Thrissur, Kerala.",
+     "t": "Current affairs",
+     "ml": "സൗത്ത് ഇന്ത്യൻ ബാങ്കിന്റെ 9.99% ഓഹരി വാങ്ങാൻ SBI മ്യൂച്വൽ ഫണ്ടിന് RBI അനുമതി നൽകി.",
+     "w": [
+      "Federal Bank is in Aluva, Kerala, but it is not in this news.",
+      "CSB Bank is in Thrissur, but it is not in this news.",
+      "Dhanlaxmi Bank is in Thrissur, but it is not in this news.",
+      ""
+     ]
+    },
+    {
+     "q": "Under the new ESIC rules, what is the monthly wage limit for persons with disabilities?",
+     "o": [
+      "₹15,000",
+      "₹21,000",
+      "₹25,000",
+      "₹30,000"
+     ],
+     "a": 2,
+     "e": "The normal ESIC wage limit is ₹21,000 a month. For persons with disabilities it is higher: ₹25,000.",
+     "t": "Current affairs",
+     "ml": "ഭിന്നശേഷിക്കാർക്ക് ESIC വേതന പരിധി മാസം ₹25,000 ആണ്.",
+     "w": [
+      "That is too low. The normal limit is ₹21,000.",
+      "That is the limit for other workers, not for persons with disabilities.",
+      "",
+      "That number is not in the rules."
+     ]
+    },
+    {
+     "q": "Who won Miss Universe 2026?",
+     "o": [
+      "Fátima Bosch",
+      "Jennifer Barreto",
+      "Melissa Núñez",
+      "Kaziah Liz Mejo"
+     ],
+     "a": 1,
+     "e": "Jennifer Barreto of Puerto Rico won Miss Universe 2026. She is the first married woman and mother to win.",
+     "t": "Current affairs",
+     "ml": "പ്യൂർട്ടോ റിക്കോയുടെ ജെന്നിഫർ ബാരെറ്റോ ആണ് മിസ് യൂണിവേഴ്സ് 2026.",
+     "w": [
+      "She was Miss Universe 2025. She crowned the new winner.",
+      "",
+      "She was the 1st runner-up.",
+      "She was India's contestant, from Kerala."
+     ]
+    },
+    {
+     "q": "Exercise SURYAKIRAN is held between India and which country?",
+     "o": [
+      "Bhutan",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+     ],
+     "a": 2,
+     "e": "SURYAKIRAN is the India–Nepal army exercise. The 20th edition is at Saljhandi, Nepal.",
+     "t": "Current affairs",
+     "ml": "സൂര്യകിരൺ ഇന്ത്യയും നേപ്പാളും തമ്മിലുള്ള സൈനിക അഭ്യാസമാണ്.",
+     "w": [
+      "The India–Bhutan exercise is not SURYAKIRAN.",
+      "India–Sri Lanka army exercise is Mitra Shakti.",
+      "",
+      "India–Bangladesh army exercise is Sampriti."
+     ]
+    },
+    {
+     "q": "The Thomas Cup and Uber Cup are linked to which sport?",
+     "o": [
+      "Tennis",
+      "Table tennis",
+      "Hockey",
+      "Badminton"
+     ],
+     "a": 3,
+     "e": "The Thomas Cup (men) and Uber Cup (women) are world team championships in badminton. New Delhi will host them in 2028.",
+     "t": "Current affairs",
+     "ml": "തോമസ് കപ്പും ഊബർ കപ്പും ബാഡ്മിന്റൺ ടൂർണമെന്റുകളാണ്.",
+     "w": [
+      "Tennis team cups are the Davis Cup and Billie Jean King Cup.",
+      "Table tennis has the Swaythling Cup.",
+      "Hockey has the World Cup and Champions Trophy.",
+      ""
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "AffairsCloud, Current Affairs 27 November 2026",
+     "url": "https://affairscloud.com/current-affairs-27-november-2026/"
+    },
+    {
+     "name": "JKAD World, Daily Current Affairs 27 Nov 2026",
+     "url": "https://jkadworld.com/next-exam/daily-current-affairs/daily-current-affairs-27-nov-2026/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "items": [
+    {
+     "cat": "Important days",
+     "title": "77th Constitution Day (26 November)",
+     "text": "India marked Constitution Day (Samvidhan Divas) on 26 November 2026. The Constituent Assembly adopted the Constitution on this day in 1949. The day was officially declared in 2015.",
+     "gk": "The Constitution came into force on 26 January 1950 (Republic Day)."
+    },
+    {
+     "cat": "Economy",
+     "title": "₹11,000 crore scheme for building machines",
+     "text": "The Union Cabinet approved a ₹11,000 crore scheme to make construction and infrastructure equipment (like tunnel boring machines) in India. The Ministry of Heavy Industries will run it for eight years from 2026-27.",
+     "gk": "India now imports most tunnel boring machines, mainly from China and Europe."
+    },
+    {
+     "cat": "National",
+     "title": "New airport for Silchar, Assam",
+     "text": "On 25 November, the Cabinet Committee on Economic Affairs approved a new (greenfield) airport at Doloo in Cachar district, Assam, costing ₹2,014 crore. The Airports Authority of India will build it.",
+     "gk": "Silchar is the main city of Assam's Barak Valley."
+    },
+    {
+     "cat": "Economy",
+     "title": "Six urea plants to be expanded",
+     "text": "Six existing (brownfield) urea plants will get new units worth about ₹54,000 crore. Each will make 12.7 lakh tonnes a year. Sites include Nangal (Punjab), Shahjahanpur (UP) and Panagarh (West Bengal).",
+     "gk": "Urea is the most used nitrogen fertiliser in India."
+    },
+    {
+     "cat": "International",
+     "title": "US plans 25% tariff on Indian goods",
+     "text": "The US proposed a 25% tariff on Indian goods under Section 301 of its trade law. Among 14 economies, only Vietnam (35%) got a higher rate. India says it has no excess capacity and wants a trade deal with the US.",
+     "gk": "A tariff is a tax on goods coming from another country."
+    },
+    {
+     "cat": "Banking",
+     "title": "Retail inflation crosses 6%",
+     "text": "Retail inflation rose to 6.09% in October 2026. This is above the RBI's upper limit of 6% for the first time under the new CPI series (base year 2024). Food inflation was 8.94%.",
+     "gk": "The RBI's inflation target is 4%, with a band of 2% to 6%."
+    },
+    {
+     "cat": "Banking",
+     "title": "Forex reserves at US$ 737.78 billion",
+     "text": "India's foreign exchange reserves rose to US$ 737.78 billion by the end of September 2026, from US$ 691.11 billion, says the RBI's half-yearly report.",
+     "gk": "The RBI manages India's foreign exchange reserves."
+    },
+    {
+     "cat": "Defence",
+     "title": "Exercise Surya Kiran (India–Nepal)",
+     "text": "The 20th India–Nepal army exercise Surya Kiran began on 25 November 2026 at Saljhandi, Nepal. It runs till 8 December. India sent soldiers from the Kumaon Regiment.",
+     "gk": "Surya Kiran is the India–Nepal army exercise (also the name of the IAF aerobatic team)."
+    },
+    {
+     "cat": "Defence",
+     "title": "INS Ashank joins the Navy",
+     "text": "GRSE delivered INS Ashank to the Navy at Visakhapatnam on 23 November. It is the sixth of eight Arnala-class anti-submarine shallow water craft and GRSE's 120th warship.",
+     "gk": "GRSE (Garden Reach Shipbuilders and Engineers) is in Kolkata."
+    },
+    {
+     "cat": "Defence",
+     "title": "JWALA MK-1 anti-drone missile tested",
+     "text": "The JWALA MK-1 counter-drone micro-missile had its first flight test on 23 November at Pokhran, Rajasthan. It can hit drones up to 5 km away.",
+     "gk": "Pokhran is also where India did its nuclear tests (1974 and 1998)."
+    },
+    {
+     "cat": "Sports",
+     "title": "India to host 2028 Thomas and Uber Cup",
+     "text": "The Badminton World Federation gave New Delhi the 2028 Thomas Cup (men) and Uber Cup (women). India last hosted them in 2014.",
+     "gk": "Thomas Cup = men's team badminton; Uber Cup = women's team badminton."
+    },
+    {
+     "cat": "International",
+     "title": "India hosts IORA ministers' meeting",
+     "text": "India hosts the 25th Council of Ministers meeting of the Indian Ocean Rim Association (IORA) in New Delhi on 27 November 2026.",
+     "gk": "IORA's secretariat is in Mauritius."
+    },
+    {
+     "cat": "Schemes",
+     "title": "5th Kashi Tamil Sangamam",
+     "text": "The 5th Kashi Tamil Sangamam will be held in Varanasi from 28 November to 12 December 2026. Its theme is learning the Thirukkural.",
+     "gk": "The Thirukkural was written by the Tamil poet Thiruvalluvar."
+    },
+    {
+     "cat": "Awards",
+     "title": "India wins Visitors' Lion at Venice",
+     "text": "India's pavilion won the Visitors' Lion for Best National Participation at the 61st Venice Art Biennale in Italy.",
+     "gk": "The Venice Biennale is one of the world's oldest art exhibitions."
+    },
+    {
+     "cat": "States",
+     "title": "Kerala dairy farmer wins Gopal Ratna",
+     "text": "Muralidharan Nair from Kerala is among the first-prize winners of the National Gopal Ratna Award 2026 for dairy. The first prize is ₹5 lakh.",
+     "gk": "Gopal Ratna Awards are given under the Rashtriya Gokul Mission."
+    },
+    {
+     "cat": "Science",
+     "title": "Two new geckos found in Meghalaya",
+     "text": "Scientists described two new cave-dwelling bent-toed geckos from the Khasi Hills of Meghalaya.",
+     "gk": "Meghalaya's capital is Shillong."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "Current affairs",
+     "q": "On which date is Constitution Day (Samvidhan Divas) observed in India?",
+     "o": [
+      "26 January",
+      "26 November",
+      "15 August",
+      "2 October"
+     ],
+     "a": 1,
+     "e": "The Constitution was adopted on 26 November 1949. So Constitution Day is 26 November.",
+     "ml": "ഭരണഘടനാ ദിനം നവംബർ 26.",
+     "w": [
+      "26 January is Republic Day, when the Constitution came into force.",
+      "",
+      "15 August is Independence Day.",
+      "2 October is Gandhi Jayanti."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "The Cabinet approved a ₹11,000 crore scheme to make which items in India?",
+     "o": [
+      "Mobile phones",
+      "Electric buses",
+      "Construction and infrastructure equipment",
+      "Solar panels"
+     ],
+     "a": 2,
+     "e": "The scheme is for construction and infrastructure equipment, like tunnel boring machines. The Ministry of Heavy Industries runs it.",
+     "ml": "നിർമ്മാണ യന്ത്രങ്ങൾ (CIE) ഇന്ത്യയിൽ ഉണ്ടാക്കാൻ ₹11,000 കോടി.",
+     "w": [
+      "Mobile phones have a different PLI scheme.",
+      "Electric buses were not part of this news.",
+      "",
+      "Solar panels were not part of this news."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "Where will the new greenfield airport for Silchar be built?",
+     "o": [
+      "Agartala (Tripura)",
+      "Dibrugarh (Assam)",
+      "Doloo, Cachar (Assam)",
+      "Imphal (Manipur)"
+     ],
+     "a": 2,
+     "e": "The airport will be at Doloo in Cachar district, Assam. It costs ₹2,014 crore.",
+     "ml": "സിൽചറിനായി ദോലൂ (കച്ചാർ, അസം) വിമാനത്താവളം.",
+     "w": [
+      "Agartala is in Tripura.",
+      "Dibrugarh is in Assam but far from Silchar.",
+      "",
+      "Imphal is in Manipur; Silchar is in Assam."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "Retail inflation in October 2026 crossed the RBI's upper limit. What was it?",
+     "o": [
+      "6.09%",
+      "8.94%",
+      "5.3%",
+      "4%"
+     ],
+     "a": 0,
+     "e": "Retail inflation was 6.09%. The RBI's upper limit is 6%.",
+     "ml": "ചില്ലറ വിലക്കയറ്റം 6.09% — RBI പരിധി 6%.",
+     "w": [
+      "",
+      "8.94% was food inflation only.",
+      "5.3% was S&P's forecast for the whole year.",
+      "4% is the RBI's target, not the October figure."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "Exercise Surya Kiran is a joint military exercise between India and which country?",
+     "o": [
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh",
+      "Bhutan"
+     ],
+     "a": 1,
+     "e": "Surya Kiran is the India–Nepal army exercise. The 20th edition is at Saljhandi, Nepal.",
+     "ml": "സൂര്യ കിരൺ: ഇന്ത്യ–നേപ്പാൾ സൈനിക അഭ്യാസം.",
+     "w": [
+      "Mitra Shakti is the India–Sri Lanka exercise.",
+      "",
+      "Sampriti is the India–Bangladesh exercise.",
+      "Bhutan was not part of this exercise."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "Which city will host the 2028 Thomas and Uber Cup badminton finals?",
+     "o": [
+      "Bengaluru",
+      "New Delhi",
+      "Lucknow",
+      "Hyderabad"
+     ],
+     "a": 1,
+     "e": "The BWF gave New Delhi the 2028 Thomas and Uber Cup. India last hosted them in 2014.",
+     "ml": "2028 തോമസ്–ഊബർ കപ്പ് ന്യൂഡൽഹിയിൽ.",
+     "w": [
+      "Bengaluru was not named as the host.",
+      "",
+      "Lucknow hosts other badminton events, not this one.",
+      "Hyderabad was not named as the host."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "INS Ashank, delivered to the Navy, was built by which shipyard?",
+     "o": [
+      "Cochin Shipyard",
+      "Mazagon Dock, Mumbai",
+      "Goa Shipyard",
+      "GRSE, Kolkata"
+     ],
+     "a": 3,
+     "e": "GRSE built INS Ashank. It is GRSE's 120th warship.",
+     "ml": "INS അശാങ്ക് നിർമ്മിച്ചത് GRSE, കൊൽക്കത്ത.",
+     "w": [
+      "Cochin Shipyard built other Arnala-class ships, not INS Ashank.",
+      "Mazagon Dock builds submarines and destroyers; not this ship.",
+      "Goa Shipyard did not build this ship.",
+      ""
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "The 5th Kashi Tamil Sangamam (2026) has which theme?",
+     "o": [
+      "Silk",
+      "Millets",
+      "Thirukkural",
+      "Yoga"
+     ],
+     "a": 2,
+     "e": "The theme is learning the Thirukkural. It runs in Varanasi from 28 November to 12 December.",
+     "ml": "കാശി തമിഴ് സംഗമം: തിരുക്കുറൾ.",
+     "w": [
+      "Silk was not the theme.",
+      "Millets were not the theme.",
+      "",
+      "Yoga was not the theme."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "C4S Courses, Daily current affairs 26 Nov 2026",
+     "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-26-november-2026/"
+    },
+    {
+     "name": "Cracktarget, Current affairs 26 November 2026",
+     "url": "https://cracktarget.com/current-affairs-26-november-2026/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "items": [
+    {
+     "cat": "States",
+     "title": "Wayanad: Kerala's first e-waste-free district",
+     "text": "Wayanad finished a three-month drive to collect and safely process e-waste. CM V. D. Satheesan will announce it at Kalpetta on 27 November. The next goal is carbon neutrality.",
+     "gk": "Wayanad district headquarters: Kalpetta."
+    },
+    {
+     "cat": "States",
+     "title": "Kerala launches 'Avalkkoppam' (With Her)",
+     "text": "Kerala's Women and Child Development Department started Avalkkoppam to fight domestic and cyber violence against women. Budget: ₹40 lakh.",
+     "gk": "It is part of the UN 'Orange the World' campaign (till 10 December)."
+    },
+    {
+     "cat": "Important days",
+     "title": "Day for Elimination of Violence against Women (25 Nov)",
+     "text": "Observed on 25 November. It starts the '16 Days of Activism' (25 November to 10 December).",
+     "gk": "The date remembers the Mirabal sisters, killed in the Dominican Republic in 1960."
+    },
+    {
+     "cat": "National",
+     "title": "SAMAVESH portal launched",
+     "text": "The Ministry of Social Justice and Empowerment launched SAMAVESH in New Delhi. It joins 20+ portals with one login and an AI chatbot in many languages.",
+     "gk": "Minister of Social Justice and Empowerment: Dr Virendra Kumar."
+    },
+    {
+     "cat": "International",
+     "title": "Australia–Solomon Islands security treaty",
+     "text": "Signed on 25 November 2026. Australia becomes the main security partner of the Solomon Islands. The treaty does not allow foreign military bases.",
+     "gk": "Capital of Solomon Islands: Honiara."
+    },
+    {
+     "cat": "Awards",
+     "title": "Miss Universe 2026: Jennifer Barreto (Puerto Rico)",
+     "text": "She won the 75th Miss Universe in San Juan, Puerto Rico. It is Puerto Rico's sixth title. Costa Rica will host in 2027."
+    },
+    {
+     "cat": "Awards",
+     "title": "Javed Akhtar gets Mahatma Phule Samata Puraskar 2026",
+     "text": "The lyricist and poet will receive it in Pune on 28 November.",
+     "gk": "Javed Akhtar won the Sahitya Akademi Award (Urdu, 2013) for 'Lava'."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Kalyan Krishnamurthy steps down as Flipkart CEO",
+     "text": "He led Flipkart since January 2017. A new CEO will be named soon.",
+     "gk": "Flipkart is owned by Walmart (USA)."
+    },
+    {
+     "cat": "Science",
+     "title": "Voyager 1 reaches one light-day from Earth",
+     "text": "On 18 November 2026, NASA's Voyager 1 became about one light-day (25.9 billion km) away. Its Golden Record has an Indian raga by Kesarbai Kerkar.",
+     "gk": "Voyager 1 was launched on 5 September 1977."
+    },
+    {
+     "cat": "Science",
+     "title": "First industry-built PSLV by early 2027",
+     "text": "ISRO plans to launch PSLV-N1, built by HAL and L&T, in the first quarter of 2027.",
+     "gk": "ISRO Chairman: Dr V. Narayanan. ISRO headquarters: Bengaluru."
+    },
+    {
+     "cat": "Defence",
+     "title": "Exercise Harimau Shakti 2026",
+     "text": "6th India–Malaysia army exercise, held at Ipoh, Malaysia, from 18 to 30 November 2026.",
+     "gk": "India–Nepal army exercise is called Suryakiran."
+    },
+    {
+     "cat": "Sports",
+     "title": "Vaibhav Sooryavanshi: fastest List A double century",
+     "text": "He scored 204 off 52 balls for India A against UAE in Doha, hitting 27 sixes."
+    },
+    {
+     "cat": "Sports",
+     "title": "First BIMSTEC U-23 Athletics in Bhubaneswar",
+     "text": "Started on 25 November 2026 at Kalinga Stadium, Odisha, with athletes from six countries.",
+     "gk": "BIMSTEC has 7 members; its secretariat is in Dhaka."
+    },
+    {
+     "cat": "Economy",
+     "title": "Shiv Nadar tops Hurun Philanthropy List again",
+     "text": "Shiv Nadar and family gave ₹2,593 crore in 2025-26, topping the list for the fifth year. The Adani family was second."
+    },
+    {
+     "cat": "National",
+     "title": "Lonar Lake in world geological heritage list",
+     "text": "Lonar crater lake in Buldhana, Maharashtra, was added to the IUGS list of 100 more geological heritage sites.",
+     "gk": "Lonar Lake was made by a meteorite impact."
+    }
+   ],
+   "quiz": [
+    {
+     "t": "Current affairs",
+     "q": "Which became Kerala's first e-waste-free district?",
+     "o": [
+      "Wayanad",
+      "Idukki",
+      "Kasaragod",
+      "Pathanamthitta"
+     ],
+     "a": 0,
+     "e": "Wayanad finished a three-month drive to collect and safely process e-waste.",
+     "ml": "കേരളത്തിലെ ആദ്യത്തെ ഇ-മാലിന്യ രഹിത ജില്ല വയനാട്."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Kerala's 'Avalkkoppam' initiative fights:",
+     "o": [
+      "Domestic and cyber violence against women",
+      "Plastic waste",
+      "Child labour",
+      "Road accidents"
+     ],
+     "a": 0,
+     "e": "Avalkkoppam ('With Her') by Kerala's Women and Child Development Department targets domestic and cyber violence.",
+     "ml": "'അവൾക്കൊപ്പം' – സ്ത്രീകൾക്കെതിരായ ഗാർഹിക, സൈബർ അതിക്രമങ്ങൾ തടയാൻ."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Who won Miss Universe 2026 (75th edition)?",
+     "o": [
+      "Jennifer Barreto",
+      "Melissa Núñez",
+      "Clara Vegas",
+      "Harnaaz Sandhu"
+     ],
+     "a": 0,
+     "e": "Jennifer Barreto of Puerto Rico won in San Juan.",
+     "ml": "2026 മിസ് യൂണിവേഴ്സ്: ജെന്നിഫർ ബാരെറ്റോ (പോർട്ടോ റിക്കോ)."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Exercise Harimau Shakti is between India and:",
+     "o": [
+      "Malaysia",
+      "Nepal",
+      "Indonesia",
+      "Thailand"
+     ],
+     "a": 0,
+     "e": "Harimau Shakti is the India–Malaysia army exercise; the 2026 edition was at Ipoh.",
+     "ml": "ഹരിമൗ ശക്തി – ഇന്ത്യ, മലേഷ്യ സൈനിക അഭ്യാസം."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Australia signed a security treaty on 25 November 2026 with:",
+     "o": [
+      "Solomon Islands",
+      "Fiji",
+      "Papua New Guinea",
+      "New Zealand"
+     ],
+     "a": 0,
+     "e": "Australia became the Solomon Islands' main security partner.",
+     "ml": "ഓസ്ട്രേലിയ സോളമൻ ദ്വീപുകളുമായി സുരക്ഷാ കരാർ ഒപ്പുവെച്ചു."
+    },
+    {
+     "t": "Current affairs",
+     "q": "The International Day for the Elimination of Violence against Women is on:",
+     "o": [
+      "25 November",
+      "10 December",
+      "8 March",
+      "2 October"
+     ],
+     "a": 0,
+     "e": "25 November; it starts 16 Days of Activism till 10 December.",
+     "ml": "നവംബർ 25 – സ്ത്രീകൾക്കെതിരായ അതിക്രമ നിർമാർജന ദിനം."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Lonar Lake, added to a world geological heritage list, is in:",
+     "o": [
+      "Maharashtra",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Karnataka"
+     ],
+     "a": 0,
+     "e": "Lonar crater lake is in Buldhana district, Maharashtra.",
+     "ml": "ലോണാർ തടാകം മഹാരാഷ്ട്രയിലെ ബുൽധാനയിൽ."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bankersadda, Daily current affairs 25 Nov 2026",
+     "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-25th-november-2026/"
+    },
+    {
+     "name": "C4S Courses, Daily current affairs 25 Nov 2026",
+     "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-25-november-2026-2/"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "items": [
+    {
+     "cat": "Important days",
+     "title": "Guru Nanak Jayanti (24 November)",
+     "text": "Guru Nanak Jayanti fell on 24 November this year, the same day as Kartik Purnima. Guru Nanak Dev was born in 1469 at Rai Bhoi di Talwandi, now Nankana Sahib in Pakistan.",
+     "gk": "Guru Nanak founded Sikhism and was the first of the ten Sikh Gurus."
+    },
+    {
+     "cat": "Important days",
+     "title": "Lachit Divas in Assam (24 November)",
+     "text": "Assam marks Lachit Divas to honour Lachit Borphukan, the Ahom army commander born in 1622.",
+     "gk": "Lachit Borphukan defeated the Mughals in the Battle of Saraighat in 1671."
+    },
+    {
+     "cat": "Important days",
+     "title": "Guru Tegh Bahadur martyrdom day",
+     "text": "The 351st martyrdom anniversary of Guru Tegh Bahadur was observed on 24 November. He was executed in Delhi in 1675.",
+     "gk": "Guru Tegh Bahadur was the ninth Sikh Guru and is called 'Hind di Chadar' (Shield of India)."
+    },
+    {
+     "cat": "National",
+     "title": "National Milk Day on 26 November in Patna",
+     "text": "The Department of Animal Husbandry and Dairying will hold National Milk Day 2026 in Patna, Bihar. The National Gopal Ratna Awards 2026 will be given there.",
+     "gk": "National Milk Day marks the birth anniversary of Dr Verghese Kurien, the Father of the White Revolution."
+    },
+    {
+     "cat": "States",
+     "title": "West Bengal Cabinet approves new name 'Paschim Banga'",
+     "text": "On 23 November 2026 the West Bengal Cabinet approved renaming the state as Paschim Banga. The name is not changed yet: Parliament must approve it.",
+     "gk": "Parliament can change the name of a state under Article 3 of the Constitution."
+    },
+    {
+     "cat": "States",
+     "title": "Kerala: Edamalakkudy tribal panchayat",
+     "text": "Edamalakkudy in Idukki district is Kerala's first tribal grama panchayat. It serves 26 tribal settlements and about 2,300 people.",
+     "gk": "The main community there is the Muthuvan tribe."
+    },
+    {
+     "cat": "International",
+     "title": "India–Nepal ₹15,000 crore development package",
+     "text": "Nepal's Prime Minister Balendra Shah visited India on 22–23 November 2026. India announced a ₹15,000 crore package for railways, pipelines, bridges and the 669 MW Lower Arun hydro project.",
+     "gk": "Capital of Nepal: Kathmandu. Currency: Nepalese rupee."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI keeps SBI, HDFC Bank and ICICI Bank as D-SIBs",
+     "text": "The RBI kept SBI, HDFC Bank and ICICI Bank on its 2026 list of Domestic Systemically Important Banks (D-SIBs), banks considered 'too big to fail'.",
+     "gk": "RBI Governor: Sanjay Malhotra. RBI was set up in 1935; headquarters in Mumbai."
+    },
+    {
+     "cat": "Defence",
+     "title": "JWALA MK-1 counter-drone missile tested",
+     "text": "JWALA MK-1, an Indian counter-drone micro-missile system, was test-fired at Pokhran, Rajasthan, on 23 November 2026. Its range is up to 5 km.",
+     "gk": "Pokhran is also where India held its nuclear tests in 1974 and 1998."
+    },
+    {
+     "cat": "Defence",
+     "title": "GRSE delivers 'Ashank' to the Navy",
+     "text": "Garden Reach Shipbuilders and Engineers (GRSE) delivered Ashank, an Arnala-class anti-submarine shallow-water craft, to the Indian Navy at Visakhapatnam. It has over 80% Indian-made content.",
+     "gk": "GRSE is based in Kolkata."
+    },
+    {
+     "cat": "Science",
+     "title": "BepiColombo enters Mercury's orbit",
+     "text": "BepiColombo, a joint mission of the European (ESA) and Japanese (JAXA) space agencies, entered orbit around Mercury on 21 November 2026. It was launched in October 2018.",
+     "gk": "Mercury is the smallest planet and the closest to the Sun."
+    },
+    {
+     "cat": "Science",
+     "title": "India's first Human Metabolic Chamber",
+     "text": "India's first Human Metabolic Chamber was opened at CMC Vellore, Tamil Nadu, set up with TIFR. It measures how much energy the human body uses.",
+     "gk": "TIFR = Tata Institute of Fundamental Research, Mumbai."
+    },
+    {
+     "cat": "Sports",
+     "title": "FIFA Women's World Cup hosts chosen",
+     "text": "FIFA chose the USA, Mexico, Costa Rica and Jamaica to host the 2031 Women's World Cup, with 48 teams. The United Kingdom will host the 2035 edition.",
+     "gk": "FIFA headquarters: Zurich, Switzerland."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "National Milk Day is celebrated on the birth anniversary of whom?",
+     "o": [
+      "M. S. Swaminathan",
+      "Verghese Kurien",
+      "Norman Borlaug",
+      "C. Subramaniam"
+     ],
+     "a": 1,
+     "e": "National Milk Day (26 November) marks the birth anniversary of Dr Verghese Kurien, Father of the White Revolution."
+    },
+    {
+     "q": "Lachit Borphukan defeated the Mughals in which battle?",
+     "o": [
+      "Battle of Plassey",
+      "Battle of Haldighati",
+      "Battle of Saraighat",
+      "Battle of Talikota"
+     ],
+     "a": 2,
+     "e": "Ahom commander Lachit Borphukan won the Battle of Saraighat in 1671."
+    },
+    {
+     "q": "Under which Article can Parliament change the name of a state?",
+     "o": [
+      "Article 1",
+      "Article 3",
+      "Article 21",
+      "Article 370"
+     ],
+     "a": 1,
+     "e": "Article 3 lets Parliament form new states and change the names or borders of states. West Bengal's 'Paschim Banga' proposal needs this approval."
+    },
+    {
+     "q": "The BepiColombo mission entered the orbit of which planet in November 2026?",
+     "o": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+     ],
+     "a": 2,
+     "e": "BepiColombo, by ESA and JAXA, entered Mercury's orbit on 21 November 2026."
+    },
+    {
+     "q": "Where was the JWALA MK-1 counter-drone missile system test-fired?",
+     "o": [
+      "Sriharikota",
+      "Pokhran",
+      "Chandipur",
+      "Balasore"
+     ],
+     "a": 1,
+     "e": "It was test-fired at Pokhran, Rajasthan, on 23 November 2026."
+    },
+    {
+     "q": "Which country will host the FIFA Women's World Cup 2035?",
+     "o": [
+      "United Kingdom",
+      "Brazil",
+      "Australia",
+      "Spain"
+     ],
+     "a": 0,
+     "e": "FIFA chose the United Kingdom (England, Scotland, Wales, Northern Ireland) for 2035."
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bankersadda, Daily current affairs 24 Nov 2026",
+     "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-24th-november-2026/"
+    }
+   ]
+  }
+ ]
 }

@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "2026-11-29-boost",
+   "date": "29 Nov 2026",
+   "title": "New: speed, shortcuts, Session 2 plan, score report",
+   "text": "The Score 100+ box now shows topics where you are too slow (exam speed is about 90 seconds a question with your extra time), and a 'Shortcuts' button with 3 tricks + an example for each topic. A new Session 2 box tells you when to answer and when to leave blank. On Sundays the weekly review shows your score going up or down and next week's 3 topics."
+  },
+  {
+   "id": "2026-11-29-s1",
+   "date": "29 Nov 2026",
+   "title": "New: Score 100+ in Session 1",
+   "text": "On Today: a Session 1 test (20 Maths + 20 Reasoning, 120 marks, timed like the real exam). The box shows your last score, how many more correct answers you need for 100, which topics lose you the most marks, and a 'Drill 10 questions' button for each. Do a Session 1 test every Wednesday and Saturday."
+  },
+  {
+   "id": "2026-11-29-night",
+   "date": "29 Nov 2026",
+   "title": "New: Night plan + habit tracker",
+   "text": "On Today, tap 'Use Night plan': sleep 7 PM, wake 1 AM, study 1–6 AM, mock at 3:30. Saturday night you sleep fully. Tap 'Going to sleep' at 7 PM. The moon box counts your nights up to 66 — that is how long a habit takes to feel normal. Missed a night? Never miss twice."
+  },
+  {
+   "id": "2026-11-29-stategk",
+   "date": "29 Nov 2026",
+   "title": "New: State news and State GK",
+   "text": "Open Current affairs and scroll down. State news groups news by state (Kerala first). State GK has every Governor and Chief Minister, festivals, dances, national parks, governors' earlier jobs, 'first woman' facts and revolts. Tap 'Quiz me' for 10 new questions each time."
+  },
+  {
+   "id": "2026-11-29-elig",
+   "date": "29 Nov 2026",
+   "title": "New: only posts you can apply for",
+   "text": "Open More → SSC news → Exam alerts and tap 'Set my details' (education, community, date of birth, courses). The app hides Kerala PSC posts you can't apply for and tells you why. Your details stay only on this device."
+  },
+  {
    "id": "2026-11-27-mentor",
    "date": "27 Nov 2026",
    "title": "New: your Mentor",

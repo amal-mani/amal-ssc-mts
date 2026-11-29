@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "note": "Dates come from the official sites or from news pages that quote the official notice. Always read the official notice before you apply. Besides SSC, Railway and Kerala PSC, the app also tracks central bodies like CSIR and ISRO.",
  "items": [
   {
@@ -43,7 +43,21 @@
      "Revenue Surveyor Gr. II",
      "Kerala State Housing Board",
      "Open to all",
-     "en"
+     "en",
+     {
+      "edu": "10",
+      "also": [
+       {
+        "k": "survey",
+        "t": "Survey certificate (NTC Surveyor, VHSC in Survey or KGTE Survey)"
+       }
+      ],
+      "born": [
+       "1986-01-02",
+       "2008-01-01"
+      ],
+      "src": "https://entri.app/blog/kerala-psc-revenue-surveyor-grade-2-notification/"
+     }
     ],
     [
      "179/2026",
@@ -71,7 +85,27 @@
      "LD Clerk",
      "Travancore Sugars & Chemicals",
      "Open to all",
-     "em"
+     "em",
+     {
+      "edu": "12",
+      "also": [
+       {
+        "k": "dca",
+        "t": "DCA computer course (6 months or more, from a Government-approved institute)"
+       }
+      ],
+      "born": [
+       "1986-01-02",
+       "2008-01-01"
+      ],
+      "pwd": [
+       "b",
+       "d",
+       "l",
+       "m"
+      ],
+      "src": "https://entri.app/blog/kerala-psc-travancore-sugars-ld-clerk-notification/"
+     }
     ],
     [
      "183/2026",
@@ -162,7 +196,17 @@
      "Laboratory Assistant (Dairy/CFP), Part I",
      "Milma (KCMMF)",
      "Open to all",
-     "en"
+     "en",
+     {
+      "edu": "deg",
+      "also": [
+       {
+        "k": "bsc-chem",
+        "t": "B.Sc in Chemistry, Biochemistry, Biotechnology or Microbiology"
+       }
+      ],
+      "src": "https://www.mysarkarinaukri.com/find/kerala-public-service-commission-jobs/167731"
+     }
     ],
     [
      "163/2026",
