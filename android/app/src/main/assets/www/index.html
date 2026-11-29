@@ -2040,6 +2040,50 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-stsel],[da
 const _drawMonSt=drawMonthly;drawMonthly=function(){_drawMonSt.apply(this,arguments);try{drawStates()}catch(e){}};
 const _drawCASt=drawCA;drawCA=function(){_drawCASt.apply(this,arguments);try{drawStates()}catch(e){}};
 
+/* ---------- State GK: governors, CMs, festivals, dances, parks, earlier jobs, firsts, revolts + auto quiz ---------- */
+let SGK=null,sgTab='state';
+getData('stategk.json').then(r=>r.json()).then(d=>{SGK=d;try{drawSGK()}catch(e){}}).catch(()=>{});
+const sgPick=(arr,n,not)=>shuffle(arr.filter(x=>x&&!not.includes(x))).slice(0,n);
+function sgMk(q,ans,pool,e){const wrong=sgPick(Array.from(new Set(pool)),3,[ans]);if(wrong.length<3)return null;const o=shuffle([ans,...wrong]);return{id:'sg-'+q.slice(0,40),s:'GA',t:'State GK',q,o,a:o.indexOf(ans),e}}
+function sgQuiz(n){if(!SGK)return[];const S=Object.entries(SGK.states),out=[],st=S.filter(([k,v])=>v.type==='State');
+  const names=S.map(x=>x[0]),govs=S.map(x=>x[1].gov),cms=S.filter(x=>x[1].cm).map(x=>x[1].cm);
+  const gen=[
+   ()=>{const[k,v]=any(st);return sgMk(`Who is the Governor of ${k} (November 2026)?`,v.gov,govs,`${v.gov} is the Governor of ${k} since ${exNice(v.govSince)}.`)},
+   ()=>{const[k,v]=any(S.filter(x=>x[1].cm));return sgMk(`Who is the Chief Minister of ${k} (November 2026)?`,v.cm,cms,`${v.cm} became Chief Minister of ${k} on ${exNice(v.cmSince)}.`)},
+   ()=>{const[k,v]=any(st.filter(x=>x[1].fest.length));const f=any(v.fest);return sgMk(`'${f.replace(/ \(.*\)/,'')}' is a festival mainly of which state?`,k,names,`${f}: ${k}.`)},
+   ()=>{const[k,v]=any(st.filter(x=>x[1].dance.length));const f=any(v.dance);return sgMk(`'${f.replace(/ \(.*\)/,'')}' is a dance form of which state?`,k,names,`${f} is from ${k}.`)},
+   ()=>{const[k,v]=any(S.filter(x=>x[1].parks.length));const f=any(v.parks);return sgMk(`${f.replace(/ \(.*\)/,'')} is in which state/UT?`,k,names,`${f}: ${k}.`)},
+   ()=>{const p=any(SGK.people);return sgMk(`${p.before}. Where is this person now?`,p.now.replace(/ \(since.*\)/,''),SGK.people.map(x=>x.now.replace(/ \(since.*\)/,'')),`${p.name}: ${p.now}. Earlier: ${p.before}.`)},
+   ()=>{const p=any(SGK.people);return sgMk(`Who is now ${p.now.replace(/ \(since.*\)/,'')}?`,p.name,SGK.people.map(x=>x.name),`${p.name}. Earlier: ${p.before}.`)},
+   ()=>{const f=any(SGK.firsts);return sgMk(`${f.f}?`,f.who,SGK.firsts.map(x=>x.who),`${f.f}: ${f.who}.`)},
+   ()=>{const r=any(SGK.revolts);return sgMk(`In which year did the ${r.name} take place?`,r.year,SGK.revolts.map(x=>x.year),`${r.name}: ${r.year}, ${r.place}. ${r.who}.`)},
+   ()=>{const r=any(SGK.revolts);return sgMk(`Where did the ${r.name} take place?`,r.place,SGK.revolts.map(x=>x.place),`${r.name}: ${r.place}, ${r.year}.`)},
+   ()=>{const sh=x=>x.split(/[;(]/)[0].trim(),r=any(SGK.religion);return sgMk(`${r.fest} is a festival of which religion?`,sh(r.rel),SGK.religion.map(x=>sh(x.rel)),`${r.fest}: ${r.rel}.`)}];
+  let guard=0;const seen=new Set();while(out.length<n&&guard++<300){const q=any(gen)();if(q&&!seen.has(q.q)){seen.add(q.q);out.push(q)}}return out}
+function drawSGK(){const sb=$('stateBox')||$('monthBox');if(!sb||!SGK)return;let el=$('sgkBox');if(!el){el=document.createElement('div');el.id='sgkBox';sb.insertAdjacentElement('afterend',el)}
+  const tabs=[['state','By state'],['people','Earlier jobs'],['firsts','First woman / first'],['revolts','Revolts & riots'],['rel','Festivals by religion']];
+  let body='';
+  if(sgTab==='state'){const k=SGK.states[stSel]?stSel:'Kerala',v=SGK.states[k];
+    body=`<div class="chips" style="flex-wrap:wrap">${Object.keys(SGK.states).map(s=>`<button class="chip" type="button" data-sgst="${esc(s)}" aria-pressed="${s===k}">${esc(s)}</button>`).join('')}</div>
+    <div class="exRow"><span>${esc(v.govTitle)}</span><div><b>${esc(v.gov)}</b> (since ${esc(exNice(v.govSince))})</div></div>
+    ${v.cm?`<div class="exRow"><span>Chief Minister</span><div><b>${esc(v.cm)}</b> (since ${esc(exNice(v.cmSince))})</div></div>`:''}
+    ${v.fest.length?`<div class="exRow"><span>Festivals</span><div>${esc(v.fest.join(', '))}</div></div>`:''}
+    ${v.dance.length?`<div class="exRow"><span>Dances</span><div>${esc(v.dance.join(', '))}</div></div>`:''}
+    ${v.parks.length?`<div class="exRow"><span>National parks</span><div>${esc(v.parks.join(', '))}</div></div>`:''}`}
+  else if(sgTab==='people')body=SGK.people.map(p=>`<div class="exRow"><span>${esc(p.name)}</span><div><b>Now:</b> ${esc(p.now)}<br><b>Earlier:</b> ${esc(p.before)}</div></div>`).join('');
+  else if(sgTab==='firsts')body=SGK.firsts.map(f=>`<div class="exRow"><span>${esc(f.f)}</span><div><b>${esc(f.who)}</b></div></div>`).join('');
+  else if(sgTab==='revolts')body=SGK.revolts.map(r=>`<div class="exRow"><span>${esc(r.name)}</span><div><b>${esc(r.year)}</b> · ${esc(r.place)}<br>${esc(r.who)}</div></div>`).join('');
+  else body=SGK.religion.map(r=>`<div class="exRow"><span>${esc(r.fest)}</span><div>${esc(r.rel)}</div></div>`).join('');
+  el.innerHTML=`<div class="panel" style="margin-bottom:24px;border-top:4px solid #c39bff"><h2>State GK</h2>
+   <p class="small" style="margin-top:-6px">Governors, Chief Ministers, festivals, dances, national parks, earlier jobs of governors, firsts and revolts. Checked ${esc(exNice(SGK.updated))}.</p>
+   <div class="row" style="justify-content:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:10px">${tabs.map(([k,t])=>`<button class="chip" type="button" data-sgtab="${k}" aria-pressed="${k===sgTab}">${t}</button>`).join('')}</div>
+   ${body}<div class="row" style="justify-content:flex-start;margin-top:12px"><button class="btn" type="button" id="sgQuiz">Quiz me: 10 State GK questions</button></div></div>`}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-sgtab],[data-sgst],#sgQuiz');if(!t)return;
+  if(t.dataset.sgtab){sgTab=t.dataset.sgtab;drawSGK();return}
+  if(t.dataset.sgst){stSel=t.dataset.sgst;drawSGK();return}
+  if(t.id==='sgQuiz'){const qs=sgQuiz(10);if(qs.length){goPractice();startQuiz(qs,true)}}});
+const _drawStSg=drawStates;drawStates=function(){_drawStSg.apply(this,arguments);try{drawSGK()}catch(e){}};
+
 /* ================= LISTEN MODE: study notes read aloud like an audiobook ================= */
 let LS={list:[],i:0,name:'',playing:false,rate:+(st.lsRate||0.9)};
 const nativeLS=()=>!!(window.AndroidApp&&AndroidApp.listen);

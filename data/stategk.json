@@ -1,0 +1,964 @@
+{
+ "updated": "2026-11-29",
+ "note": "Governors and Chief Ministers checked from the Wikipedia lists of current governors and chief ministers on 29 Nov 2026. Festivals, dances, parks, revolts and firsts are fixed GK.",
+ "src": [
+  "https://en.wikipedia.org/wiki/List_of_current_Indian_governors",
+  "https://en.wikipedia.org/wiki/List_of_current_Indian_chief_ministers"
+ ],
+ "states": {
+  "Andhra Pradesh": {
+   "type": "State",
+   "gov": "S. Abdul Nazeer",
+   "govSince": "2023-02-24",
+   "govTitle": "Governor",
+   "cm": "N. Chandrababu Naidu",
+   "cmSince": "2024-06-12",
+   "fest": [
+    "Ugadi",
+    "Sankranti"
+   ],
+   "dance": [
+    "Kuchipudi"
+   ],
+   "parks": [
+    "Papikonda NP",
+    "Sri Venkateswara NP"
+   ]
+  },
+  "Arunachal Pradesh": {
+   "type": "State",
+   "gov": "K. T. Parnaik",
+   "govSince": "2023-02-16",
+   "govTitle": "Governor",
+   "cm": "Pema Khandu",
+   "cmSince": "2016-07-17",
+   "fest": [
+    "Losar",
+    "Solung",
+    "Mopin"
+   ],
+   "dance": [
+    "Bardo Chham"
+   ],
+   "parks": [
+    "Namdapha NP"
+   ]
+  },
+  "Assam": {
+   "type": "State",
+   "gov": "Lakshman Prasad Acharya",
+   "govSince": "2024-07-30",
+   "govTitle": "Governor",
+   "cm": "Himanta Biswa Sarma",
+   "cmSince": "2021-05-10",
+   "fest": [
+    "Bihu",
+    "Ambubachi Mela"
+   ],
+   "dance": [
+    "Bihu",
+    "Sattriya"
+   ],
+   "parks": [
+    "Kaziranga NP",
+    "Manas NP"
+   ]
+  },
+  "Bihar": {
+   "type": "State",
+   "gov": "Syed Ata Hasnain",
+   "govSince": "2026-03-14",
+   "govTitle": "Governor",
+   "cm": "Samrat Choudhary",
+   "cmSince": "2026-04-15",
+   "fest": [
+    "Chhath Puja",
+    "Sama Chakeva"
+   ],
+   "dance": [
+    "Jat-Jatin",
+    "Bidesia"
+   ],
+   "parks": [
+    "Valmiki NP"
+   ]
+  },
+  "Chhattisgarh": {
+   "type": "State",
+   "gov": "Ramen Deka",
+   "govSince": "2024-07-31",
+   "govTitle": "Governor",
+   "cm": "Vishnu Deo Sai",
+   "cmSince": "2023-12-13",
+   "fest": [
+    "Bastar Dussehra",
+    "Madai"
+   ],
+   "dance": [
+    "Panthi",
+    "Raut Nacha"
+   ],
+   "parks": [
+    "Kanger Valley NP",
+    "Indravati NP"
+   ]
+  },
+  "Goa": {
+   "type": "State",
+   "gov": "Ashok Gajapathi Raju",
+   "govSince": "2025-07-26",
+   "govTitle": "Governor",
+   "cm": "Pramod Sawant",
+   "cmSince": "2019-03-19",
+   "fest": [
+    "Goa Carnival",
+    "Shigmo"
+   ],
+   "dance": [
+    "Fugdi",
+    "Dekhni"
+   ],
+   "parks": [
+    "Mollem NP"
+   ]
+  },
+  "Gujarat": {
+   "type": "State",
+   "gov": "Acharya Devvrat",
+   "govSince": "2019-07-22",
+   "govTitle": "Governor",
+   "cm": "Bhupendra Patel",
+   "cmSince": "2021-09-13",
+   "fest": [
+    "Navratri",
+    "Rann Utsav",
+    "Modhera Dance Festival"
+   ],
+   "dance": [
+    "Garba",
+    "Dandiya Raas"
+   ],
+   "parks": [
+    "Gir NP (Asiatic lions)",
+    "Marine NP Gulf of Kutch"
+   ]
+  },
+  "Haryana": {
+   "type": "State",
+   "gov": "Ashim Kumar Ghosh",
+   "govSince": "2025-07-21",
+   "govTitle": "Governor",
+   "cm": "Nayab Singh Saini",
+   "cmSince": "2024-03-12",
+   "fest": [
+    "Teej",
+    "Surajkund Crafts Mela"
+   ],
+   "dance": [
+    "Phag",
+    "Saang"
+   ],
+   "parks": [
+    "Sultanpur NP"
+   ]
+  },
+  "Himachal Pradesh": {
+   "type": "State",
+   "gov": "Kavinder Gupta",
+   "govSince": "2026-03-10",
+   "govTitle": "Governor",
+   "cm": "Sukhvinder Singh Sukhu",
+   "cmSince": "2022-12-11",
+   "fest": [
+    "Kullu Dussehra",
+    "Minjar Mela"
+   ],
+   "dance": [
+    "Nati"
+   ],
+   "parks": [
+    "Great Himalayan NP",
+    "Pin Valley NP"
+   ]
+  },
+  "Jharkhand": {
+   "type": "State",
+   "gov": "Santosh Kumar Gangwar",
+   "govSince": "2024-07-31",
+   "govTitle": "Governor",
+   "cm": "Hemant Soren",
+   "cmSince": "2024-07-04",
+   "fest": [
+    "Sarhul",
+    "Karma",
+    "Sohrai"
+   ],
+   "dance": [
+    "Chhau (Seraikela)",
+    "Jhumar"
+   ],
+   "parks": [
+    "Betla NP"
+   ]
+  },
+  "Karnataka": {
+   "type": "State",
+   "gov": "Sudha Yadav",
+   "govSince": "2026-10-16",
+   "govTitle": "Governor",
+   "cm": "D. K. Shivakumar",
+   "cmSince": "2026-06-03",
+   "fest": [
+    "Mysuru Dasara",
+    "Ugadi",
+    "Hampi Utsav"
+   ],
+   "dance": [
+    "Yakshagana"
+   ],
+   "parks": [
+    "Bandipur NP",
+    "Nagarhole NP"
+   ]
+  },
+  "Kerala": {
+   "type": "State",
+   "gov": "Om Prakash Mathur",
+   "govSince": "2026-10-23",
+   "govTitle": "Governor",
+   "cm": "V. D. Satheesan",
+   "cmSince": "2026-05-18",
+   "fest": [
+    "Onam",
+    "Vishu",
+    "Thrissur Pooram"
+   ],
+   "dance": [
+    "Kathakali",
+    "Mohiniyattam",
+    "Theyyam"
+   ],
+   "parks": [
+    "Eravikulam NP",
+    "Silent Valley NP",
+    "Periyar Tiger Reserve"
+   ]
+  },
+  "Madhya Pradesh": {
+   "type": "State",
+   "gov": "Mangubhai C. Patel",
+   "govSince": "2021-07-08",
+   "govTitle": "Governor",
+   "cm": "Mohan Yadav",
+   "cmSince": "2023-12-13",
+   "fest": [
+    "Khajuraho Dance Festival",
+    "Lokrang"
+   ],
+   "dance": [
+    "Matki",
+    "Tertali"
+   ],
+   "parks": [
+    "Kanha NP",
+    "Bandhavgarh NP",
+    "Pench NP"
+   ]
+  },
+  "Maharashtra": {
+   "type": "State",
+   "gov": "Jishnu Dev Varma",
+   "govSince": "2026-03-10",
+   "govTitle": "Governor",
+   "cm": "Devendra Fadnavis",
+   "cmSince": "2024-12-05",
+   "fest": [
+    "Ganesh Chaturthi",
+    "Gudi Padwa"
+   ],
+   "dance": [
+    "Lavani",
+    "Tamasha"
+   ],
+   "parks": [
+    "Tadoba-Andhari Tiger Reserve",
+    "Sanjay Gandhi NP"
+   ]
+  },
+  "Manipur": {
+   "type": "State",
+   "gov": "Ajay Kumar Bhalla",
+   "govSince": "2025-01-03",
+   "govTitle": "Governor",
+   "cm": "Yumnam Khemchand Singh",
+   "cmSince": "2026-02-04",
+   "fest": [
+    "Lai Haraoba",
+    "Yaoshang",
+    "Sangai Festival"
+   ],
+   "dance": [
+    "Manipuri (Ras Lila)",
+    "Thang-Ta (martial art)"
+   ],
+   "parks": [
+    "Keibul Lamjao NP (floating, on Loktak Lake)"
+   ]
+  },
+  "Meghalaya": {
+   "type": "State",
+   "gov": "C. H. Vijayashankar",
+   "govSince": "2024-07-30",
+   "govTitle": "Governor",
+   "cm": "Conrad Sangma",
+   "cmSince": "2018-03-06",
+   "fest": [
+    "Wangala",
+    "Shad Suk Mynsiem",
+    "Nongkrem"
+   ],
+   "dance": [
+    "Nongkrem dance",
+    "Wangala dance"
+   ],
+   "parks": [
+    "Nokrek NP",
+    "Balphakram NP"
+   ]
+  },
+  "Mizoram": {
+   "type": "State",
+   "gov": "V. K. Singh",
+   "govSince": "2025-01-16",
+   "govTitle": "Governor",
+   "cm": "Lalduhoma",
+   "cmSince": "2023-12-08",
+   "fest": [
+    "Chapchar Kut",
+    "Mim Kut",
+    "Pawl Kut"
+   ],
+   "dance": [
+    "Cheraw (bamboo dance)"
+   ],
+   "parks": [
+    "Murlen NP",
+    "Phawngpui NP"
+   ]
+  },
+  "Nagaland": {
+   "type": "State",
+   "gov": "Nand Kishore Yadav",
+   "govSince": "2026-03-13",
+   "govTitle": "Governor",
+   "cm": "Neiphiu Rio",
+   "cmSince": "2018-03-08",
+   "fest": [
+    "Hornbill Festival",
+    "Moatsu",
+    "Sekrenyi"
+   ],
+   "dance": [
+    "Zeliang dance"
+   ],
+   "parks": [
+    "Ntangki NP"
+   ]
+  },
+  "Odisha": {
+   "type": "State",
+   "gov": "Braj Mohan Ram",
+   "govSince": "2026-10-18",
+   "govTitle": "Governor",
+   "cm": "Mohan Charan Majhi",
+   "cmSince": "2024-06-12",
+   "fest": [
+    "Rath Yatra (Puri)",
+    "Raja Parba",
+    "Konark Dance Festival"
+   ],
+   "dance": [
+    "Odissi",
+    "Gotipua"
+   ],
+   "parks": [
+    "Simlipal NP",
+    "Bhitarkanika NP"
+   ]
+  },
+  "Punjab": {
+   "type": "State",
+   "gov": "Gulab Chand Kataria",
+   "govSince": "2024-07-31",
+   "govTitle": "Governor",
+   "cm": "Bhagwant Mann",
+   "cmSince": "2022-03-16",
+   "fest": [
+    "Baisakhi",
+    "Lohri",
+    "Hola Mohalla"
+   ],
+   "dance": [
+    "Bhangra",
+    "Giddha"
+   ],
+   "parks": [
+    "Harike Wetland (bird sanctuary)"
+   ]
+  },
+  "Rajasthan": {
+   "type": "State",
+   "gov": "Haribhau Bagade",
+   "govSince": "2024-07-31",
+   "govTitle": "Governor",
+   "cm": "Bhajan Lal Sharma",
+   "cmSince": "2023-12-15",
+   "fest": [
+    "Pushkar Fair",
+    "Gangaur",
+    "Desert Festival (Jaisalmer)"
+   ],
+   "dance": [
+    "Ghoomar",
+    "Kalbelia"
+   ],
+   "parks": [
+    "Ranthambore NP",
+    "Keoladeo NP (Bharatpur)",
+    "Sariska Tiger Reserve"
+   ]
+  },
+  "Sikkim": {
+   "type": "State",
+   "gov": "Dushyant Kumar Gautam",
+   "govSince": "2026-10-19",
+   "govTitle": "Governor",
+   "cm": "Prem Singh Tamang",
+   "cmSince": "2019-05-27",
+   "fest": [
+    "Losoong",
+    "Saga Dawa",
+    "Pang Lhabsol"
+   ],
+   "dance": [
+    "Singhi Chham (snow lion dance)"
+   ],
+   "parks": [
+    "Khangchendzonga NP"
+   ]
+  },
+  "Tamil Nadu": {
+   "type": "State",
+   "gov": "Rajendra Arlekar",
+   "govSince": "2026-03-12",
+   "govTitle": "Governor",
+   "cm": "C. Joseph Vijay",
+   "cmSince": "2026-05-10",
+   "fest": [
+    "Pongal",
+    "Jallikattu",
+    "Karthigai Deepam"
+   ],
+   "dance": [
+    "Bharatanatyam",
+    "Karagattam"
+   ],
+   "parks": [
+    "Mudumalai NP",
+    "Gulf of Mannar Marine NP"
+   ]
+  },
+  "Telangana": {
+   "type": "State",
+   "gov": "Shiv Pratap Shukla",
+   "govSince": "2026-03-11",
+   "govTitle": "Governor",
+   "cm": "Revanth Reddy",
+   "cmSince": "2023-12-07",
+   "fest": [
+    "Bathukamma",
+    "Bonalu",
+    "Sammakka Saralamma Jatara (Medaram)"
+   ],
+   "dance": [
+    "Perini Shivatandavam"
+   ],
+   "parks": [
+    "Kasu Brahmananda Reddy NP"
+   ]
+  },
+  "Tripura": {
+   "type": "State",
+   "gov": "N. Indrasena Reddy",
+   "govSince": "2023-10-26",
+   "govTitle": "Governor",
+   "cm": "Manik Saha",
+   "cmSince": "2022-05-15",
+   "fest": [
+    "Kharchi Puja",
+    "Garia Puja"
+   ],
+   "dance": [
+    "Hojagiri"
+   ],
+   "parks": [
+    "Clouded Leopard NP"
+   ]
+  },
+  "Uttar Pradesh": {
+   "type": "State",
+   "gov": "Anandiben Patel",
+   "govSince": "2019-07-29",
+   "govTitle": "Governor",
+   "cm": "Yogi Adityanath",
+   "cmSince": "2017-03-19",
+   "fest": [
+    "Kumbh Mela (Prayagraj)",
+    "Ram Navami",
+    "Dev Deepawali (Varanasi)"
+   ],
+   "dance": [
+    "Kathak",
+    "Nautanki"
+   ],
+   "parks": [
+    "Dudhwa NP"
+   ]
+  },
+  "Uttarakhand": {
+   "type": "State",
+   "gov": "Dhal Singh Bisen",
+   "govSince": "2026-10-19",
+   "govTitle": "Governor",
+   "cm": "Pushkar Singh Dhami",
+   "cmSince": "2021-07-04",
+   "fest": [
+    "Kumbh Mela (Haridwar)",
+    "Nanda Devi Raj Jat",
+    "Harela"
+   ],
+   "dance": [
+    "Choliya",
+    "Langvir Nritya"
+   ],
+   "parks": [
+    "Jim Corbett NP (India's first NP, 1936)",
+    "Valley of Flowers NP"
+   ]
+  },
+  "West Bengal": {
+   "type": "State",
+   "gov": "R. N. Ravi",
+   "govSince": "2026-03-12",
+   "govTitle": "Governor",
+   "cm": "Suvendu Adhikari",
+   "cmSince": "2026-05-09",
+   "fest": [
+    "Durga Puja",
+    "Poila Boishakh",
+    "Gangasagar Mela"
+   ],
+   "dance": [
+    "Gambhira",
+    "Chhau (Purulia)"
+   ],
+   "parks": [
+    "Sundarbans NP",
+    "Jaldapara NP"
+   ]
+  },
+  "Delhi": {
+   "type": "UT",
+   "gov": "Taranjit Singh Sandhu",
+   "govSince": "2026-03-11",
+   "govTitle": "Lieutenant Governor",
+   "cm": "Rekha Gupta",
+   "cmSince": "2025-02-20",
+   "fest": [],
+   "dance": [],
+   "parks": []
+  },
+  "Jammu and Kashmir": {
+   "type": "UT",
+   "gov": "Manoj Sinha",
+   "govSince": "2020-08-07",
+   "govTitle": "Lieutenant Governor",
+   "cm": "Omar Abdullah",
+   "cmSince": "2024-10-16",
+   "fest": [
+    "Tulip Festival (Srinagar)",
+    "Kheer Bhawani Mela"
+   ],
+   "dance": [
+    "Rouf",
+    "Kud"
+   ],
+   "parks": [
+    "Dachigam NP"
+   ]
+  },
+  "Ladakh": {
+   "type": "UT",
+   "gov": "Vinai Kumar Saxena",
+   "govSince": "2026-03-13",
+   "govTitle": "Lieutenant Governor",
+   "cm": "",
+   "cmSince": "",
+   "fest": [
+    "Hemis Festival",
+    "Losar",
+    "Sindhu Darshan"
+   ],
+   "dance": [
+    "Cham (mask dance)"
+   ],
+   "parks": [
+    "Hemis NP (snow leopards)"
+   ]
+  },
+  "Puducherry": {
+   "type": "UT",
+   "gov": "K. Kailashnathan",
+   "govSince": "2024-08-07",
+   "govTitle": "Lieutenant Governor",
+   "cm": "N. Rangaswamy",
+   "cmSince": "2021-05-07",
+   "fest": [],
+   "dance": [],
+   "parks": []
+  },
+  "Andaman and Nicobar": {
+   "type": "UT",
+   "gov": "Dinesh Sharma",
+   "govSince": "2026-09-15",
+   "govTitle": "Lieutenant Governor",
+   "cm": "",
+   "cmSince": "",
+   "fest": [],
+   "dance": [],
+   "parks": []
+  }
+ },
+ "religion": [
+  {
+   "fest": "Christmas",
+   "rel": "Christianity"
+  },
+  {
+   "fest": "Easter",
+   "rel": "Christianity"
+  },
+  {
+   "fest": "Good Friday",
+   "rel": "Christianity"
+  },
+  {
+   "fest": "Eid-ul-Fitr",
+   "rel": "Islam"
+  },
+  {
+   "fest": "Eid-ul-Adha (Bakrid)",
+   "rel": "Islam"
+  },
+  {
+   "fest": "Muharram",
+   "rel": "Islam"
+  },
+  {
+   "fest": "Guru Nanak Jayanti (Gurpurab)",
+   "rel": "Sikhism"
+  },
+  {
+   "fest": "Hola Mohalla",
+   "rel": "Sikhism"
+  },
+  {
+   "fest": "Baisakhi",
+   "rel": "Sikhism (and harvest festival in Punjab)"
+  },
+  {
+   "fest": "Buddha Purnima",
+   "rel": "Buddhism"
+  },
+  {
+   "fest": "Losar",
+   "rel": "Buddhism (Tibetan New Year)"
+  },
+  {
+   "fest": "Mahavir Jayanti",
+   "rel": "Jainism"
+  },
+  {
+   "fest": "Paryushan",
+   "rel": "Jainism"
+  },
+  {
+   "fest": "Navroz",
+   "rel": "Zoroastrianism (Parsis)"
+  },
+  {
+   "fest": "Diwali",
+   "rel": "Hinduism (also Jains and Sikhs)"
+  },
+  {
+   "fest": "Holi",
+   "rel": "Hinduism"
+  },
+  {
+   "fest": "Onam",
+   "rel": "Hinduism; celebrated by all communities in Kerala"
+  },
+  {
+   "fest": "Hanukkah",
+   "rel": "Judaism"
+  }
+ ],
+ "people": [
+  {
+   "name": "Ajay Kumar Bhalla",
+   "now": "Governor of Manipur (since January 2025)",
+   "before": "Former Union Home Secretary (2019–2024)"
+  },
+  {
+   "name": "Syed Ata Hasnain",
+   "now": "Governor of Bihar (since March 2026)",
+   "before": "Retired Lieutenant General of the Indian Army"
+  },
+  {
+   "name": "V. K. Singh",
+   "now": "Governor of Mizoram (since January 2025)",
+   "before": "Former Chief of the Army Staff (General); former Union Minister"
+  },
+  {
+   "name": "K. T. Parnaik",
+   "now": "Governor of Arunachal Pradesh (since February 2023)",
+   "before": "Retired Lieutenant General of the Indian Army"
+  },
+  {
+   "name": "S. Abdul Nazeer",
+   "now": "Governor of Andhra Pradesh (since February 2023)",
+   "before": "Retired Judge of the Supreme Court of India"
+  },
+  {
+   "name": "Taranjit Singh Sandhu",
+   "now": "Lieutenant Governor of Delhi (since March 2026)",
+   "before": "Former Indian Ambassador to the United States"
+  },
+  {
+   "name": "R. N. Ravi",
+   "now": "Governor of West Bengal (since March 2026)",
+   "before": "Former IPS officer (Intelligence Bureau); earlier Governor of Nagaland and Tamil Nadu"
+  },
+  {
+   "name": "Vinai Kumar Saxena",
+   "now": "Lieutenant Governor of Ladakh (since March 2026)",
+   "before": "Former Chairman of KVIC; earlier Lieutenant Governor of Delhi"
+  },
+  {
+   "name": "Jishnu Dev Varma",
+   "now": "Governor of Maharashtra (since March 2026)",
+   "before": "Former Governor of Telangana (2024–2026); former Deputy CM of Tripura"
+  },
+  {
+   "name": "Manoj Sinha",
+   "now": "Lieutenant Governor of Jammu and Kashmir (since August 2020)",
+   "before": "Former Union Minister of State (Railways, Communications)"
+  },
+  {
+   "name": "K. Kailashnathan",
+   "now": "Lieutenant Governor of Puducherry (since August 2024)",
+   "before": "Former IAS officer; long-time Chief Principal Secretary to the Gujarat Chief Minister"
+  },
+  {
+   "name": "Rajendra Arlekar",
+   "now": "Governor of Tamil Nadu (since March 2026)",
+   "before": "Earlier Governor of Himachal Pradesh, Bihar and Kerala"
+  },
+  {
+   "name": "Anandiben Patel",
+   "now": "Governor of Uttar Pradesh (since July 2019)",
+   "before": "First woman Chief Minister of Gujarat"
+  },
+  {
+   "name": "Acharya Devvrat",
+   "now": "Governor of Gujarat (since July 2019)",
+   "before": "Earlier Governor of Himachal Pradesh; promoter of natural farming"
+  }
+ ],
+ "firsts": [
+  {
+   "f": "First woman President of India",
+   "who": "Pratibha Patil"
+  },
+  {
+   "f": "First woman Prime Minister of India",
+   "who": "Indira Gandhi"
+  },
+  {
+   "f": "First woman Governor of an Indian state",
+   "who": "Sarojini Naidu (Uttar Pradesh)"
+  },
+  {
+   "f": "First woman Chief Minister in India",
+   "who": "Sucheta Kriplani (Uttar Pradesh)"
+  },
+  {
+   "f": "First woman Chief Minister of Delhi",
+   "who": "Sushma Swaraj"
+  },
+  {
+   "f": "First woman Speaker of the Lok Sabha",
+   "who": "Meira Kumar"
+  },
+  {
+   "f": "First woman judge of the Supreme Court",
+   "who": "M. Fathima Beevi (from Kerala)"
+  },
+  {
+   "f": "First woman IPS officer",
+   "who": "Kiran Bedi"
+  },
+  {
+   "f": "First woman to climb Mount Everest (Indian)",
+   "who": "Bachendri Pal"
+  },
+  {
+   "f": "First Indian woman to win an Olympic medal",
+   "who": "Karnam Malleswari (weightlifting, 2000)"
+  },
+  {
+   "f": "First woman Finance Minister (full time)",
+   "who": "Nirmala Sitharaman"
+  },
+  {
+   "f": "First tribal woman President of India",
+   "who": "Droupadi Murmu"
+  },
+  {
+   "f": "First Indian woman in space",
+   "who": "Kalpana Chawla"
+  },
+  {
+   "f": "First woman Chief Election Commissioner",
+   "who": "V. S. Ramadevi"
+  },
+  {
+   "f": "First woman Governor of Kerala",
+   "who": "Jyoti Venkatachalam"
+  },
+  {
+   "f": "First woman Chief Secretary of Kerala",
+   "who": "Padma Ramachandran"
+  }
+ ],
+ "revolts": [
+  {
+   "name": "Revolt of 1857 (First War of Independence)",
+   "year": "1857",
+   "place": "Began at Meerut",
+   "who": "Mangal Pandey (Barrackpore), Rani Lakshmibai, Nana Sahib, Bahadur Shah Zafar"
+  },
+  {
+   "name": "Santhal Rebellion (Hul)",
+   "year": "1855–56",
+   "place": "Jharkhand (Rajmahal hills)",
+   "who": "Sidhu and Kanhu Murmu"
+  },
+  {
+   "name": "Paika Rebellion",
+   "year": "1817",
+   "place": "Odisha (Khurda)",
+   "who": "Bakshi Jagabandhu"
+  },
+  {
+   "name": "Malabar (Moplah) Rebellion",
+   "year": "1921",
+   "place": "Kerala (Malabar)",
+   "who": "Ali Musliyar, Variyamkunnath Kunjahammed Haji"
+  },
+  {
+   "name": "Punnapra-Vayalar uprising",
+   "year": "1946",
+   "place": "Kerala (Alappuzha)",
+   "who": "Communist workers against the Travancore Diwan"
+  },
+  {
+   "name": "Vaikom Satyagraha",
+   "year": "1924–25",
+   "place": "Kerala (Vaikom)",
+   "who": "T. K. Madhavan; supported by Gandhi and Periyar"
+  },
+  {
+   "name": "Kuka (Namdhari) Movement",
+   "year": "1871–72",
+   "place": "Punjab",
+   "who": "Ram Singh Kuka"
+  },
+  {
+   "name": "Munda Rebellion (Ulgulan)",
+   "year": "1899–1900",
+   "place": "Jharkhand (Ranchi area)",
+   "who": "Birsa Munda"
+  },
+  {
+   "name": "Indigo Revolt",
+   "year": "1859–60",
+   "place": "Bengal",
+   "who": "Digambar and Bishnucharan Biswas"
+  },
+  {
+   "name": "Champaran Satyagraha",
+   "year": "1917",
+   "place": "Bihar",
+   "who": "Mahatma Gandhi (first satyagraha in India)"
+  },
+  {
+   "name": "Kheda Satyagraha",
+   "year": "1918",
+   "place": "Gujarat",
+   "who": "Gandhi and Sardar Patel"
+  },
+  {
+   "name": "Bardoli Satyagraha",
+   "year": "1928",
+   "place": "Gujarat",
+   "who": "Sardar Vallabhbhai Patel"
+  },
+  {
+   "name": "Chauri Chaura incident",
+   "year": "1922",
+   "place": "Uttar Pradesh (Gorakhpur)",
+   "who": "Led Gandhi to stop the Non-Cooperation Movement"
+  },
+  {
+   "name": "Jallianwala Bagh massacre",
+   "year": "1919 (13 April)",
+   "place": "Punjab (Amritsar)",
+   "who": "Ordered by General Dyer"
+  },
+  {
+   "name": "Kittur rebellion",
+   "year": "1824",
+   "place": "Karnataka",
+   "who": "Rani Chennamma"
+  },
+  {
+   "name": "Pazhassi revolts",
+   "year": "1793–1805",
+   "place": "Kerala (Wayanad, Kannur)",
+   "who": "Pazhassi Raja (Kerala Varma)"
+  },
+  {
+   "name": "Kurichiya Revolt",
+   "year": "1812",
+   "place": "Kerala (Wayanad)",
+   "who": "Kurichiya tribe against the British"
+  },
+  {
+   "name": "Attingal Revolt",
+   "year": "1721",
+   "place": "Kerala (Attingal)",
+   "who": "First organised revolt against the British in Kerala"
+  }
+ ]
+}
