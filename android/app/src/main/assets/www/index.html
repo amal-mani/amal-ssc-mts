@@ -288,6 +288,15 @@ html.examlook #simBox .qimg,html.examlook #simBox .opt .pfig{color:#111}
 .hbBar{height:8px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}.hbBar i{display:block;height:100%;background:#8ab4ff}
 .s1Bars{display:flex;gap:6px;align-items:flex-end;height:84px;margin:8px 0}.s1b{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;width:30px}.s1b i{display:block;width:22px;border-radius:4px 4px 0 0}.s1b em{font-style:normal;font-size:12px}
 .trkList{padding-left:20px;line-height:1.6}.trkList li{margin:6px 0}.trkEg{background:rgba(89,212,153,.1);border-radius:10px;padding:10px 12px}
+.calmDot{width:90px;height:90px;border-radius:50%;margin:18px auto;background:radial-gradient(circle,#8ab4ff,#5a7fd6);transform:scale(.55);transition:transform 4s ease-in-out}
+.calmDot.calmIn{transform:scale(1.15);transition-duration:4s}.calmDot.calmOut{transform:scale(.55);transition-duration:6s}
+.ppLight{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-2px}
+.ppRoad{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.ppSt{display:flex;flex-direction:column;gap:3px;padding:10px;border-radius:10px;border:1px solid var(--line,#333);opacity:.75}
+.ppSt.now{opacity:1;border-color:#59d499;background:rgba(89,212,153,.08)}.ppSt.past{opacity:.5}
+.mcTip{display:flex;gap:10px;align-items:flex-start;margin:6px 0 10px;padding:8px;border-radius:10px;background:rgba(195,155,255,.1)}.mcPic{font-size:40px;line-height:1}
+html.rd-big body{font-size:112%}html.rd-big .qtext{font-size:1.28em;line-height:1.7}html.rd-big .opt{font-size:1.12em}
+html.rd-split .qtext .spl{display:block;margin-bottom:.4em}
+.ppG{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:10px 0;border-top:1px solid var(--line,rgba(255,255,255,.1))}
 </style>
 </head>
 <body>
@@ -2538,6 +2547,128 @@ function errToday(){const old=$('errBox');if(old)old.remove();const list=errGet(
 try{const _errTod=drawPlusToday;drawPlusToday=function(){_errTod();try{errToday()}catch(e){}}}catch(e){}
 setTimeout(()=>{try{errToday()}catch(e){}},2000);
 window.__err={get:errGet,rec:errRec,url:errReportUrl};
+
+/* ================= grow.js: learning-psychology tools for a PwD learner =================
+   1 My Pass Path · 2 memory tricks on GK cards · 3 write it once · 4 explain it · 5 calm start
+   6 weekly buddy message · 7 "I'm stuck" in mocks · 8 easy reading · 9 you vs last week · 10 exam-day rehearsal */
+st.wrote=st.wrote||{};st.explained=st.explained||{};st.rehearse=st.rehearse||[];
+const gAI=()=>{try{return !!(aiSample||(AI&&AI.key))}catch(e){return false}};
+const gTab=t=>{const b=document.querySelector(`nav button[data-tab=${t}]`);if(b)b.click();else location.hash='#'+t};
+
+/* ---------- 5. Calm start: 1 minute of slow breathing (in 4, out 6) ---------- */
+function calm(next,label,cycles){if(st.calmOff||navigator.webdriver){try{next&&next()}catch(e){}return}let n=0,stop=false;const C=cycles||6;const b=document.createElement('div');b.id='calmBox';b.className='mcOverlay';
+  b.innerHTML=`<div class="mcCard" style="text-align:center"><p class="small">${esc(label||'Before you start')}</p><div class="calmDot" id="calmDot"></div><p class="mcQ" id="calmTxt">Breathe in…</p><p class="small" id="calmN"></p><button class="btn ghost" type="button" id="calmSkip">Skip</button><label class="small" style="display:block;margin-top:10px"><input type="checkbox" id="calmOff"> Don't show calm start again</label></div>`;
+  document.body.appendChild(b);const dot=$('calmDot'),tx=$('calmTxt'),nn=$('calmN');
+  const done=()=>{if(stop)return;stop=true;b.remove();try{next&&next()}catch(e){}};
+  const step=()=>{if(stop)return;if(n>=C)return done();n++;nn.textContent=`Breath ${n} of ${C}`;tx.textContent='Breathe in… 2… 3… 4';dot.className='calmDot calmIn';
+    setTimeout(()=>{if(stop)return;tx.textContent='Breathe out… slowly… 6';dot.className='calmDot calmOut';setTimeout(step,6000)},4000)};
+  $('calmSkip').onclick=done;$('calmOff').onchange=e=>{st.calmOff=e.target.checked;save()};step()}
+try{const _gOF=openFocus;openFocus=function(){const a=arguments,self=this;calm(()=>_gOF.apply(self,a),'Calm start: your brain learns better when the body is calm')}}catch(e){}
+try{const _gFM=fmStart;fmStart=function(kind,subj){if(st.fmRun)return _gFM(kind,subj);calm(()=>_gFM(kind,subj),'Calm start before the test. Same breathing works in the exam hall.')}}catch(e){}
+try{const _gDM=dmGo;dmGo=function(){calm(_gDM,'Calm start before today\'s mock')};const db=$('dmBtn');if(db)db.onclick=dmGo}catch(e){}
+
+/* ---------- 7. "I'm stuck" button inside mocks ---------- */
+try{const _gFD=fmDraw;fmDraw=function(){_gFD.apply(this,arguments);try{const r=document.querySelector('#simBox .simQ .row');if(r&&!$('smStuck')){r.insertAdjacentHTML('beforeend','<button class="btn ghost" id="smStuck" type="button">😮‍💨 I\'m stuck</button>');
+  $('smStuck').onclick=()=>calm(()=>{const m=$('smMark');const lbl=m?m.textContent:'';if(m&&/^Mark/.test(lbl))m.click();else{const nx=$('smNext');if(nx)nx.click()}},'Stuck is normal. 3 breaths, then the next question. This one is marked: come back later.',3)}}catch(e){}}}catch(e){}
+
+/* ---------- 8. Easy reading: one tap + bigger text + one sentence per line ---------- */
+function rdExtra(){const h=document.documentElement,r=st.rd||{};h.classList.toggle('rd-big',!!r.big);h.classList.toggle('rd-split',!!r.split);if(r.split)splitAll()}
+function splitQ(el){if(!el||el.dataset.sp)return;const t=el.textContent||'';if(t.length<70||el.children.length)return;const parts=t.split(/(?<=[.?!])\s+(?=[A-Z0-9"'(])/).filter(Boolean);if(parts.length<2)return;el.dataset.sp='1';el.innerHTML=parts.map(p=>`<span class="spl">${esc(p)}</span>`).join('')}
+function splitAll(){document.querySelectorAll('.qtext').forEach(splitQ)}
+new MutationObserver(()=>{if(document.documentElement.classList.contains('rd-split'))splitAll()}).observe(document.body,{childList:true,subtree:true});
+function easyOn(on){st.rd=st.rd||{};if(on){Object.assign(st.rd,{font:'lexend',ls:'ls1',ruler:true,big:true,split:true})}else{Object.assign(st.rd,{font:'',ls:'',ruler:false,big:false,split:false})}save();try{rdApply()}catch(e){}rdExtra();refreshAll();try{drawMyDay()}catch(e){}}
+const easyIsOn=()=>!!(st.rd&&st.rd.big&&st.rd.split);
+function easyBox(){const r=st.rd||{};return `<div class="panel" id="easyBox" style="margin:12px 0;border-left:4px solid #c39bff"><b>👓 Easy reading</b>
+  <p class="small" style="margin:6px 0">Bigger letters, more space, a reading ruler, and long questions split into one sentence per line.</p>
+  <div class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap"><button class="btn${easyIsOn()?' ghost':''}" type="button" data-easy="${easyIsOn()?'off':'on'}">${easyIsOn()?'Turn off Easy reading':'Turn on Easy reading'}</button>
+  <label class="chip" style="cursor:pointer"><input type="checkbox" data-rdx="big" ${r.big?'checked':''}> Bigger text</label><label class="chip" style="cursor:pointer"><input type="checkbox" data-rdx="split" ${r.split?'checked':''}> One sentence per line</label></div></div>`}
+rdExtra();
+
+/* ---------- 1. My Pass Path ---------- */
+function ppStages(){const E=st.set.exam;return[{n:'Build',why:'Finish lessons, fix weak topics, learn shortcuts',to:addD(E,-120)},{n:'Speed',why:'Session 1 tests twice a week, answer faster',to:addD(E,-60)},{n:'Exam practice',why:'Full mocks, mistakes, revision',to:addD(E,-30)},{n:'Final 30 days',why:'Only mocks, mistake cards and current affairs',to:E}]}
+function ppExp(d){const H=s1Hist();const first=H.length?H[H.length-1]:null;const s0=first?first.score:60,d0=first?first.date:st.set.since,dT=addD(st.set.exam,-30);
+  if(d>=dT)return 100;const tot=Math.max(1,daysBetween(d0,dT)),k=Math.max(0,Math.min(1,daysBetween(d0,d)/tot));return Math.round(s0+(Math.max(100,s0)-s0)*k)}
+function ppState(){const H=s1Hist(),last=H[0];if(!last)return{c:'grey',t:'Take a Session 1 test to see if you are on track',exp:ppExp(dkey)};const exp=ppExp(dkey);
+  return last.score>=exp?{c:'green',t:'On track',exp,last}:last.score>=exp-10?{c:'yellow',t:'A little behind',exp,last}:{c:'red',t:'Behind: plan changed for this week',exp,last}}
+function ppGoals(S){const T=s1Topics(),w=T.weak[0],wk=d=>d>addD(dkey,-7);const n1=(st.fmHist||[]).filter(r=>r.kind==='s1'&&wk(r.date)).length,need1=S.c==='red'?3:2;
+  let nights=0;for(let i=0;i<7;i++){const d=addD(dkey,-i);if(totMin(d)>=60||(typeof habitDay==='function'&&habitDay(d)==='done'))nights++}
+  const g=[];if(w)g.push({t:`${w.t}: get to 80% right (now ${Math.round(w.acc*100)}%)`,ok:w.acc>=0.8,act:`data-s1d="${esc(w.s)}|${esc(w.t)}"`,btn:'Drill'});else g.push({t:'Practise every exam topic at least once',ok:false});
+  g.push({t:`${need1} Session 1 tests this week (${n1} done)`,ok:n1>=need1,act:'id="ppS1"',btn:'Start one'});g.push({t:`Study on 6 of 7 days (${nights} so far)`,ok:nights>=6});return g}
+function ppBox(full){const S=ppState(),G=ppGoals(S),stg=ppStages(),cur=stg.findIndex(x=>dkey<=x.to),left=examDays();const col={green:'#59d499',yellow:'#f0c674',red:'#ff6b6b',grey:'#8a8f98'}[S.c];
+  const light=`<span class="ppLight" style="background:${col}"></span>`;
+  if(!full)return `<div class="panel" id="ppMini" style="margin:12px 0;border-left:4px solid ${col};display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div>${light}<b>My Pass Path:</b> ${esc(S.t)}${S.last?` <span class="small">(Session 1: ${S.last.score}, aim now ${S.exp})</span>`:''}</div><button class="btn ghost" type="button" id="ppOpen">See my road</button></div>`;
+  return `<div class="panel" id="ppBox" style="margin-bottom:18px;border-top:4px solid ${col}"><h2>🛣️ My Pass Path</h2>
+   <p style="margin:4px 0">${light}<b>${esc(S.t)}</b>${S.last?` · last Session 1: <b>${S.last.score}/120</b> · where you should be now: <b>${S.exp}</b>`:''}</p>
+   <p class="small" style="margin:4px 0 10px">${left} days to the exam (${esc(fmtDate(st.set.exam))}${st.set.examSet?'':', estimate until SSC gives the date'}).</p>
+   <div class="ppRoad">${stg.map((x,i)=>`<div class="ppSt${i===cur?' now':i<cur?' past':''}"><b>${i+1}. ${esc(x.n)}</b><span class="small">until ${esc(fmtDate(x.to))}</span><span class="small">${esc(x.why)}</span><span class="small">Checkpoint: ${i<3?`Session 1 = ${ppExp(x.to)}/120`:'full mock above your target'}</span></div>`).join('')}</div>
+   <h3 style="margin:14px 0 6px">This week's 3 goals</h3>${G.map(g=>`<div class="ppG"><span>${g.ok?'✅':'⬜'}</span><div>${esc(g.t)}${g.act&&!g.ok?`<br><button class="btn ghost" type="button" style="margin-top:6px;padding:6px 12px" ${g.act}>${g.btn}</button>`:''}</div></div>`).join('')}
+   ${S.c==='red'?'<p class="small" style="margin-top:8px"><b>Plan changed:</b> 3 Session 1 tests this week instead of 2, and a 10-question drill on your weakest topic every night.</p>':''}
+   <div class="row" style="justify-content:flex-start;margin-top:12px"><button class="btn" type="button" id="rhOpen">🎓 Exam-day rehearsal</button></div></div>`}
+
+/* ---------- 10. Exam-day rehearsal ---------- */
+const RH=['Admit card printed. Compensatory (extra) time is written on it','ORIGINAL disability certificate (a photocopy is not accepted)','Original photo ID (Aadhaar or similar) + 2 passport photos','Reach the centre 60 minutes early. Know the route','Session 1: never leave a blank. Session 2: answer only if you can cut out 2 options','If panic comes: 3 slow breaths, then the next question'];
+function rhOpen(){const b=pxBox(`<h2>🎓 Exam-day rehearsal</h2><p class="small">Do this like the real day. Tick each one, then sit the full mock with your extra time.</p>${RH.map((t,i)=>`<label class="pwdCk"><input type="checkbox" data-rh="${i}"> ${esc(t)}</label>`).join('')}
+  <div class="row" style="justify-content:flex-start;gap:8px;margin-top:12px"><button class="btn" type="button" id="rhGo" disabled>Start the rehearsal mock</button><button class="btn ghost" type="button" id="rhX">Close</button></div>`);
+  const upd=()=>{$('rhGo').disabled=[...b.querySelectorAll('[data-rh]')].some(c=>!c.checked)};b.querySelectorAll('[data-rh]').forEach(c=>c.onchange=upd);
+  $('rhX').onclick=()=>{b.hidden=true};$('rhGo').onclick=()=>{b.hidden=true;st.rehearse.push(dkey);save();fmStart('full')}}
+
+/* ---------- 3 + 4. After a lesson: write it once, explain it ---------- */
+const STOP=new Set('these those their there which where while about after before every always first second third should would could number numbers equal means using answer question questions value values total from with that this then than they into your when what will have make made take just only same each other also'.split(' '));
+function keyWords(id){const L=(TOP.lessons||{})[id];const txt=L?[].concat(L.points||[],L.tricks||[]).join(' '):'';const f={};(txt.toLowerCase().match(/[a-z][a-z]{4,}/g)||[]).forEach(w=>{if(!STOP.has(w))f[w]=(f[w]||0)+1});return Object.entries(f).sort((a,b)=>b[1]-a[1]).slice(0,8).map(x=>x[0])}
+function recentLessons(){const D=st.doneOn||{};return Object.keys(D).filter(id=>D[id]>=addD(dkey,-3)&&findL(id)).filter(id=>!st.wrote[id]||st.explained[id]==null).slice(0,3)}
+function afterBox(){const L=recentLessons();if(!L.length)return'';return `<div class="panel" id="afterBox" style="margin:12px 0;border-left:4px solid #4cc3ff"><b>✍️ Make today's lesson stick</b>
+  <p class="small" style="margin:6px 0">Writing 3 facts by hand and explaining the lesson in your own words, in Malayalam or English, makes it stay in memory much longer.</p>
+  ${L.map(id=>{const l=findL(id);return `<div class="exRow"><span>${esc(l.title)}</span><div>${st.wrote[id]?'✅ Wrote 3 facts':`<button class="btn ghost" type="button" style="padding:6px 12px" data-wrote="${esc(id)}">I wrote 3 facts in my notebook</button>`}<br>${st.explained[id]!=null?'✅ Explained':`<button class="btn ghost" type="button" style="margin-top:6px;padding:6px 12px" data-explain="${esc(id)}">🗣️ Explain it</button>`}</div></div>`}).join('')}</div>`}
+function explainOpen(id){const l=findL(id),SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  const b=pxBox(`<h2>Explain: ${esc(l.title)}</h2><p class="small">Say or type what you learned, like you are teaching a friend. Malayalam or English is fine.</p>
+   ${SR?`<div class="row" style="justify-content:flex-start;gap:8px"><button class="btn ghost" type="button" id="exMic" data-lang="en-IN">🎤 Speak (English)</button><button class="btn ghost" type="button" id="exMicMl" data-lang="ml-IN">🎤 Speak (Malayalam)</button></div>`:'<p class="small">Speaking is not available here. Please type.</p>'}
+   <textarea id="exTxt" rows="5" style="width:100%;margin-top:8px;font:inherit;padding:10px;border-radius:10px" placeholder="In this lesson I learned…"></textarea>
+   <div id="exRes" class="small" style="margin-top:8px"></div>
+   <div class="row" style="justify-content:flex-start;gap:8px;margin-top:10px"><button class="btn" type="button" id="exCheck">Check</button><button class="btn ghost" type="button" id="exX">Close</button></div>`);
+  $('exX').onclick=()=>{b.hidden=true;try{drawPlusToday()}catch(e){}};
+  if(SR)b.querySelectorAll('#exMic,#exMicMl').forEach(m=>m.onclick=()=>{try{const r=new SR();r.lang=m.dataset.lang;r.interimResults=false;r.onresult=e=>{$('exTxt').value=($('exTxt').value+' '+e.results[0][0].transcript).trim()};r.onerror=()=>{$('exRes').textContent='The microphone did not work here. Please type instead.'};r.start();$('exRes').textContent='Listening… speak now.'}catch(e){$('exRes').textContent='The microphone did not work here. Please type instead.'}});
+  $('exCheck').onclick=async()=>{const t=$('exTxt').value.trim();if(t.length<15){$('exRes').textContent='Say a little more: at least 2 sentences.';return}
+    const ml=/[ഀ-ൿ]/.test(t),K=keyWords(id);
+    if(gAI()){$('exRes').textContent='Checking…';try{const ans=await aiAsk([{role:'user',content:`The student just studied the lesson "${l.title}". Key points: ${((TOP.lessons||{})[id]||{}).points?.join(' | ')||''}\nHere is the student's own explanation (may be Malayalam): """${t}"""\nIn simple English, in under 80 words: say what they got right, what important point is missing, and give a score out of 10 as "Score: N/10".`}]);
+      const m=String(ans).match(/Score:\s*(\d+)/);st.explained[id]=m?+m[1]:5;save();$('exRes').innerHTML=esc(ans).replace(/\n/g,'<br>');return}catch(e){}}
+    if(ml){st.explained[id]=0;save();$('exRes').textContent='Saved ✓. Saying it in your own words already helps memory. (To check Malayalam answers, turn on the AI mentor.)';return}
+    const low=t.toLowerCase(),hit=K.filter(w=>low.includes(w.slice(0,5))),miss=K.filter(w=>!hit.includes(w));st.explained[id]=K.length?Math.round(hit.length/K.length*10):5;save();
+    $('exRes').innerHTML=K.length?`You used <b>${hit.length} of ${K.length}</b> key words${hit.length?': '+esc(hit.join(', ')):''}.${miss.length?`<br>Also explain: <b>${esc(miss.slice(0,4).join(', '))}</b>.`:' Excellent!'}`:'Saved ✓. Well done.'}}
+
+/* ---------- 2. Memory tricks + picture hints on GK cards ---------- */
+const PIC=[[/rhino/i,'🦏'],[/lion/i,'🦁'],[/tiger/i,'🐅'],[/leopard/i,'🐆'],[/elephant/i,'🐘'],[/bird|wetland|crane|flamingo/i,'🐦'],[/flower|tulip/i,'🌸'],[/river|ganga|lake|dam/i,'🌊'],[/mountain|peak|himalaya|everest/i,'🏔️'],[/dance/i,'💃'],[/festival|mela|puja|pooram/i,'🎉'],[/temple/i,'🛕'],[/church|christmas|easter/i,'⛪'],[/mosque|eid/i,'🕌'],[/cricket/i,'🏏'],[/football/i,'⚽'],[/hockey/i,'🏑'],[/space|isro|satellite|rocket/i,'🚀'],[/army|navy|air force|defence/i,'🎖️'],[/governor|chief minister|minister|president/i,'🏛️'],[/bank|rbi|rupee/i,'🏦'],[/award|prize|ratna/i,'🏆'],[/woman|women/i,'👩'],[/revolt|rebellion|satyagraha|war/i,'⚔️'],[/tea/i,'🍵'],[/kerala/i,'🌴']];
+const picFor=t=>{for(const[r,e]of PIC)if(r.test(t))return e;return''};
+new MutationObserver(()=>{const box=$('mcRun');if(!box)return;const a=box.querySelector('#mcA');if(!a||a.hidden||box.querySelector('#mcTip'))return;
+  const q=(box.querySelector('.mcQ')||{}).textContent||'',ent=Object.entries(st.cards).find(([k,c])=>c.q===q);if(!ent)return;const[k,c]=ent,pic=picFor(q+' '+c.a+' '+(c.e||''));
+  a.insertAdjacentHTML('afterbegin',`<div id="mcTip" class="mcTip">${pic?`<span class="mcPic">${pic}</span>`:''}<div style="flex:1">${c.tip?`<b>My trick:</b> ${esc(c.tip)}`:'<span class="small">Make a memory trick: a picture, a silly sentence, or a link to Kerala.</span>'}
+   <div class="row" style="justify-content:flex-start;gap:6px;margin-top:6px"><input id="mcTipIn" placeholder="${c.tip?'Change my trick':'My trick (Malayalam or English)'}" style="flex:1;min-width:150px;min-height:40px;border-radius:8px;padding:0 8px;font:inherit"><button class="btn ghost" type="button" id="mcTipSave" style="padding:6px 12px">Save</button></div></div></div>`);
+  $('mcTipSave').onclick=()=>{const v=$('mcTipIn').value.trim();if(!v)return;st.cards[k].tip=v;save();$('mcTipIn').value='';$('mcTipIn').placeholder='Saved ✓';try{speak(v)}catch(e){}}}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
+
+/* ---------- 9. You vs last week (only compare with yourself) ---------- */
+function vsBox(){if(new Date(dkey+'T12:00:00').getDay()===0)return'';const W=weekSum(dkey),P=weekSum(addD(dkey,-7));if(!P.a&&!P.m)return'';
+  const acc=x=>x.a?Math.round(x.c/x.a*100):0,H=s1Hist(),wk=d=>d>addD(dkey,-7),pw=d=>d>addD(dkey,-14)&&d<=addD(dkey,-7),av=a=>a.length?Math.round(a.reduce((x,y)=>x+y.score,0)/a.length):null;
+  const row=(lbl,n,p,u)=>`<div><b>${n==null?'—':n}${u||''}</b><span class="small">${esc(lbl)}${n!=null&&p!=null?(n>p?' <span style="color:#59d499">▲</span>':n<p?' <span style="color:#ff6b6b">▼</span>':' ='):''}</span></div>`;
+  return `<div class="panel" id="vsBox" style="margin:12px 0;border-left:4px solid #5aa9ff"><b>📈 You vs last week</b> <span class="small">(only you, never others)</span>
+   <div class="wkGrid" style="margin-top:8px">${row('minutes',W.m,P.m)}${row('questions',W.a,P.a)}${row('right',acc(W),acc(P),'%')}${row('Session 1',av(H.filter(x=>wk(x.date))),av(H.filter(x=>pw(x.date))))}</div></div>`}
+
+/* ---------- 6. Weekly buddy message (Sunday review) ---------- */
+try{const _gWk=weekReview;weekReview=function(){let h=_gWk();try{const W=weekSum(dkey),H=s1Hist().filter(x=>x.date>addD(dkey,-7)),T=s1Topics().weak.slice(0,3).map(x=>x.t);let nights=0;for(let i=0;i<7;i++)if(totMin(addD(dkey,-i))>=60)nights++;
+  const msg=`My SSC MTS study week: studied ${nights} of 7 days, ${Math.round(W.m/60*10)/10} hours, ${W.a} questions (${W.a?Math.round(W.c/W.a*100):0}% right).${H.length?` Session 1 test: ${H[0].score}/120.`:''}${T.length?` Next week I fix: ${T.join(', ')}.`:''} Please ask me next Sunday if I did it!`;
+  const btn=st.set.buddyPh?`<a class="btn ghost" href="${waLink(msg)}" target="_blank" rel="noopener" style="margin-top:10px">📲 Send my week to ${esc(st.set.buddy||'my buddy')}</a>`:`<p class="small" style="margin-top:10px">📲 Add a study buddy (My day → Study buddy) and send this week's report to them every Sunday. One person checking on you makes a big difference.</p>`;
+  const i=h.lastIndexOf('</div>');h=h.slice(0,i)+btn+h.slice(i)}catch(e){}return h}}catch(e){}
+
+/* ---------- place everything ---------- */
+const _gTod=drawPlusToday;drawPlusToday=function(){_gTod();try{['ppMini','afterBox','vsBox'].forEach(i=>{const o=$(i);if(o)o.remove()});const a=document.querySelector('#today .hello');if(a)a.insertAdjacentHTML('afterend',ppBox(false));
+  const s2=$('s2Box')||$('s1Box');if(s2)s2.insertAdjacentHTML('afterend',afterBox()+vsBox())}catch(e){}};
+const _gMy=drawMyDay;drawMyDay=function(){_gMy.apply(this,arguments);try{const el=$('mydayBody');if(!el)return;['ppBox','easyBox'].forEach(i=>{const o=$(i);if(o)o.remove()});el.insertAdjacentHTML('afterbegin',ppBox(true)+easyBox())}catch(e){}};
+document.addEventListener('click',e=>{const t=e.target.closest('#ppOpen,#ppS1,#rhOpen,[data-wrote],[data-explain],[data-easy]');if(!t)return;
+  if(t.id==='ppOpen'){gTab('myday');setTimeout(()=>{const b=$('ppBox');if(b)b.scrollIntoView({behavior:'smooth'})},200);return}
+  if(t.id==='ppS1'){fmStart('s1');return}if(t.id==='rhOpen'){rhOpen();return}
+  if(t.dataset.wrote){st.wrote[t.dataset.wrote]=dkey;save();drawPlusToday();return}
+  if(t.dataset.explain){explainOpen(t.dataset.explain);return}
+  if(t.dataset.easy){easyOn(t.dataset.easy==='on');return}});
+document.addEventListener('change',e=>{const t=e.target;if(!t||!t.dataset||!t.dataset.rdx)return;st.rd=st.rd||{};st.rd[t.dataset.rdx]=t.checked;save();rdExtra();refreshAll();try{drawMyDay()}catch(e){}});
+try{window.__grow={calm,ppState,ppExp,keyWords,splitQ}}catch(e){}
 
 /* ---------- click actions ---------- */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-px]');if(!b)return;e.preventDefault();const k=b.dataset.px;
