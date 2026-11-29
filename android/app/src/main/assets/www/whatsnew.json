@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-11-29-split",
+   "date": "29 Nov 2026",
+   "title": "Mock scores: Session 2 /150 and Session 1 /120",
+   "text": "Full mock results no longer show /270. You now see Session 2 out of 150 (this decides your rank) and Session 1 out of 120 with ✓ passed or ✗ below the pass mark (24). Your old app mocks are converted too, and My mocks counts them out of 150."
+  },
+  {
    "id": "2026-11-29-s2rank",
    "date": "29 Nov 2026",
    "title": "Changed: Session 2 decides your rank",

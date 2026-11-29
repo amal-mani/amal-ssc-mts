@@ -297,6 +297,8 @@ html.examlook #simBox .qimg,html.examlook #simBox .opt .pfig{color:#111}
 html.rd-big body{font-size:112%}html.rd-big .qtext{font-size:1.28em;line-height:1.7}html.rd-big .opt{font-size:1.12em}
 html.rd-split .qtext .spl{display:block;margin-bottom:.4em}
 .ppG{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:10px 0;border-top:1px solid var(--line,rgba(255,255,255,.1))}
+.ssWrap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}.ssBig{display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:12px;border-left:5px solid var(--c);background:rgba(255,255,255,.04)}.ssBig .k{font-size:13px;opacity:.85}.ssBig b{font-size:34px;line-height:1.1}.ssBig b small{font-size:16px;font-weight:600;opacity:.8}
+@media(max-width:420px){.ssWrap{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1188,7 +1190,7 @@ function drawPlusToday(){const el=$('plusToday');if(!el)return;const sk=streak()
    <div class="pxc" style="--c:#ff7a59"><span class="k">Exam countdown</span><b>${dl>0?dl:0} days</b><span class="small">${st.set.examSet?'to '+esc(fmtDate(st.set.exam)):'estimated date, set it in My day'}</span></div>
    <div class="pxc" style="--c:#59d499"><span class="k">Today's study</span><b>${m} / ${tm} min</b><span class="bar"><i style="width:${Math.min(100,Math.round(m/tm*100))}%"></i></span>${classesOn(dkey)?`<span class="small" style="display:block;margin-top:4px">includes ${classesOn(dkey)} class${classesOn(dkey)>1?'es':''} (45 min each)</span>`:''}</div>
    <div class="pxc" style="--c:#f0c674"><span class="k">Streak</span><b>🔥 ${sk} day${sk===1?'':'s'}</b><span class="small">best ${st.bestStreak||sk}</span></div>
-   <div class="pxc" style="--c:#c39bff"><span class="k">Mock target</span><b>${Math.round(targetPct()*2.7)} / 270</b><span class="small">aim for ${targetPct()}% today</span></div></div>
+   <div class="pxc" style="--c:#c39bff"><span class="k">Session 2 target</span><b>${st.target2||Math.round(targetPct()*1.5)} / 150</b><span class="small">aim for ${targetPct()}% today</span></div></div>
    <p class="pxmsg">“${esc(todayMsg())}”</p>`;
   if(st.set.why)h+=`<div class="note" style="border-left:4px solid #ff7a59"><b>Why I'm doing this:</b> ${esc(st.set.why)}</div>`;
   if(ys==='miss'&&y>=st.set.since)h+=`<div class="note" style="border-left:4px solid #ff6b6b;color:var(--ink)"><b>Yesterday was missed.</b> Never miss twice: do at least the minimum today (15 minutes + 10 questions).${st.set.buddyPh?` <a href="${waLink('I missed my study yesterday. Check on me tonight!')}" target="_blank" rel="noopener">Tell my study buddy ↗</a>`:''}</div>`;
@@ -1223,7 +1225,7 @@ function drawMyDay(){const el=$('mydayBody');if(!el)return;const sk=streak(),r=r
      <div class="pxc" style="--c:#59d499"><span class="k">Classes passed</span><b>${lessonsDone}</b></div>
      <div class="pxc" style="--c:#4cc3ff"><span class="k">Questions practised</span><b>${qTot}</b></div>
      <div class="pxc" style="--c:#f0c674"><span class="k">Study days</span><b>${daysOn}</b></div>
-     <div class="pxc" style="--c:#c39bff"><span class="k">App full mocks</span><b>${fh.length?fh[0].score+' → '+Math.max(...fh.map(x=>x.score)):'0'}</b><span class="small">${fh.length?'first → best, out of 270':'take your first one'}</span></div></div></div>
+     <div class="pxc" style="--c:#c39bff"><span class="k">App full mocks · Session 2</span><b>${fh.length?ssSplit(fh[fh.length-1]).s2+' → '+Math.max(...fh.map(x=>ssSplit(x).s2)):'0'}</b><span class="small">${fh.length?'first → best, out of 150':'take your first one'}</span></div></div></div>
    <div class="panel" style="margin-top:18px"><h2>Study buddy</h2><p class="small">One friend who checks on you makes a big difference. Ask in your Falcon course Telegram/WhatsApp group: "Anyone want to be a daily study partner for MTS?"</p>
     <form id="buddyForm" class="form"><label>Name<input name="n" value="${esc(st.set.buddy)}"></label><label>WhatsApp number<input name="p" inputmode="tel" value="${esc(st.set.buddyPh)}" placeholder="91XXXXXXXXXX"></label><button class="btn" type="submit">Save</button></form>
     ${st.set.buddyPh?`<div class="row" style="justify-content:flex-start;margin-top:10px"><a class="btn ghost" href="${waLink(repText(r))}" target="_blank" rel="noopener">Send my week report ↗</a></div>`:''}</div>
@@ -1354,9 +1356,13 @@ function fmFinish(){const r={id:'fm'+Date.now(),date:dkey,kind:fm.kind,title:fm.
    r.parts.push(x);r.score+=x.score;r.max+=x.max});
   const L=lg();L.fmMin=(L.fmMin||0)+r.minutes;st.fmHist.unshift(r);st.fmHist=st.fmHist.slice(0,80);
   st.fmLast={r,parts:fm.parts,ans:fm.ans,guess:fm.guess};
-  st.myMocks.push({date:dkey,name:fm.title,type:fm.kind==='full'?'Full mock':fm.kind==='s1'?'Session 1 test':'Sectional',subject:fm.kind==='full'?undefined:fm.parts[0].s,score:r.score,max:r.max,attempt:'first',source:'App'});
+  {const S=ssSplit(r);st.myMocks.push(fm.kind==='full'?{date:dkey,name:fm.title,type:'Full mock',score:S.s2,max:150,s1:S.s1,detail:`Session 2 (rank): ${S.s2}/150 · Session 1: ${S.s1}/120 ${S.s1>=S1PASS?'✓ pass':'✗ below pass'}`,attempt:'first',source:'App',fid:r.id}:{date:dkey,name:fm.title,type:fm.kind==='s1'?'Session 1 test':'Sectional',subject:fm.parts[0].s,score:r.score,max:r.max,attempt:'first',source:'App'})}
   st.fmRun=null;fm=null;save();keepOn(false);const b=$('simBox');if(b)b.hidden=true;
   location.hash='exam';const nb=document.querySelector('nav button[data-tab=exam]');if(nb)nb.click();drawExam(true);try{drawMocks()}catch(e){}refreshAll()}
+function ssSplit(r){const P=r&&r.parts||[],a=P.filter(p=>p.sess===1),b=P.filter(p=>p.sess===2);return{s1:a.reduce((x,p)=>x+p.score,0),m1:a.reduce((x,p)=>x+p.max,0),s2:b.reduce((x,p)=>x+p.score,0),m2:b.reduce((x,p)=>x+p.max,0)}}
+const S1PASS=24;
+function ssHTML(r){const S=ssSplit(r);if(!S.m1||!S.m2)return `<p class="result">${r.score} / ${r.max}</p>`;const ok=S.s1>=S1PASS;
+  return `<div class="ssWrap"><div class="ssBig" style="--c:#f0c674"><span class="k">Session 2 · decides your rank</span><b>${S.s2} <small>/ 150</small></b><span class="small">GA + English</span></div><div class="ssBig" style="--c:${ok?'#59d499':'#ff6b6b'}"><span class="k">Session 1 · only has to pass</span><b>${S.s1} <small>/ 120</small></b><span class="small">${ok?'✓ Passed (need '+S1PASS+')':'✗ Below the pass mark ('+S1PASS+')'}</span></div></div>`}
 function guessAdvice(r){const g=r.guess,t=[];
   if(r.blank1)t.push(`You left <b>${r.blank1}</b> question${r.blank1===1?'':'s'} blank in Session 1. There is no negative marking there, so that is up to <b>${r.blank1*3} free marks</b> lost. Always answer every Session 1 question.`);
   if(r.neg)t.push(`Wrong answers in Session 2 cost you <b>−${r.neg}</b> marks.`);
@@ -1370,12 +1376,12 @@ function drawExam(showLast){const el=$('examBody');if(!el)return;const run=st.fm
    <div class="panel"><h2>Sectional mocks</h2><p class="small">After you learn and practise a weak topic, test the whole subject.</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${['Quant','Reasoning','GA','English'].map(s=>`<button class="btn ghost" data-px="sect" data-s="${s}">${esc(SL(s))}</button>`).join('')}<button class="btn ghost" data-px="sect" data-s="CA">Current affairs</button></div>
    <h3 style="margin:18px 0 6px">Testbook mocks</h3><p class="small">In the phone and PC app, Testbook opens inside the app. Log in once. After each Testbook mock, add your score in <a href="#mocks">My mocks</a>.</p><a class="btn ghost" href="${TB}" target="_blank" rel="noopener">Open Testbook MTS tests ↗</a></div></div>`;
   try{x+=bpHTML()}catch(e){}
-  if(last&&last.r){const r=last.r;x+=`<div class="panel" style="margin-top:18px;border-top:4px solid #59d499" id="fmRes"><p class="small">${esc(fmtDate(r.date))} · ${esc(r.title)} · ${r.minutes} min</p><p class="result">${r.score} / ${r.max}</p>
-   <div class="scroll"><table><thead><tr><th>Section</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Marks</th></tr></thead><tbody>${r.parts.map(p=>`<tr><td>${esc(PNAME[p.s])}</td><td>${p.c}</td><td>${p.w}</td><td>${p.sk}</td><td>${p.score} / ${p.max}</td></tr>`).join('')}</tbody></table></div>
+  if(last&&last.r){const r=last.r;x+=`<div class="panel" style="margin-top:18px;border-top:4px solid #59d499" id="fmRes"><p class="small">${esc(fmtDate(r.date))} · ${esc(r.title)} · ${r.minutes} min</p>${ssHTML(r)}
+   <div class="scroll"><table><thead><tr><th>Section</th><th>Right</th><th>Wrong</th><th>Skipped</th><th>Marks</th></tr></thead><tbody>${r.parts.map(p=>`<tr><td>${esc(PNAME[p.s])}${p.sess?` <span class="small">(S${p.sess})</span>`:''}</td><td>${p.c}</td><td>${p.w}</td><td>${p.sk}</td><td>${p.score} / ${p.max}</td></tr>`).join('')}</tbody></table></div>
    <h3 style="margin:16px 0 6px">No-guess trainer</h3><ul class="rep">${guessAdvice(r)}</ul>
    <h3 style="margin:16px 0 6px">What to fix</h3><p>${weakTopics().slice(0,4).map(w=>esc(w.t)+' ('+Math.round(w.acc*100)+'%)').join(', ')||'Keep practising.'}</p>
    <div class="row" style="justify-content:flex-start"><button class="btn" data-px="review">Review all answers</button><button class="btn ghost" data-px="smart">Practise weak topics</button></div><div id="fmRev"></div></div>`}
-  if(h.length)x+=`<h2 style="margin-top:26px">My app mocks</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Mock</th><th>Score</th><th>Session 2 negative</th></tr></thead><tbody>${h.slice(0,20).map(r=>`<tr><td>${esc(fmtDate(r.date))}</td><td>${esc(r.title)}</td><td><b>${r.score}</b> / ${r.max}</td><td>−${r.neg}</td></tr>`).join('')}</tbody></table></div>`;
+  if(h.length)x+=`<h2 style="margin-top:26px">My app mocks</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Mock</th><th>Session 2 (rank)</th><th>Session 1 (pass)</th><th>S2 minus</th></tr></thead><tbody>${h.slice(0,20).map(r=>{const S=ssSplit(r);return `<tr><td>${esc(fmtDate(r.date))}</td><td>${esc(r.title)}</td><td>${S.m2?`<b>${S.s2}</b> / 150`:'–'}</td><td>${S.m1?`${S.s1} / 120 ${S.s1>=S1PASS?'✓':'✗'}`:'–'}</td><td>−${r.neg}</td></tr>`}).join('')}</tbody></table></div>`;
   el.innerHTML=x;if(showLast&&$('fmRes'))setTimeout(()=>$('fmRes').scrollIntoView({block:'start'}),50)}
 function drawReview(){const L=st.fmLast;if(!L)return;let n=0;$('fmRev').innerHTML=L.parts.map((P,pi)=>`<h3 style="margin:18px 0 8px">${esc(PNAME[P.s])}</h3>`+P.qs.map((q,j)=>{const a=L.ans[qk(pi,j)],ok=a===q.a;n++;
   return `<div class="note" style="border-left:4px solid ${a==null?'#6f7787':ok?'#59d499':'#ff6b6b'}"><b>Q${j+1}.</b> ${esc(q.q)}${q.img?`<div class="qimg">${q.img}</div>`:''}<br>Your answer: ${a==null?'not answered':ot(q,a)}${ok?' ✓':''}${L.guess[qk(pi,j)]?' (guess)':''}<br>Correct: <span class="mark">${ot(q,q.a)}</span><br>${esc(q.e||'')}${q.ml?`<details><summary>മലയാളം</summary><p lang="ml">${esc(q.ml)}</p></details>`:''}</div>`}).join('')).join('')}
@@ -2750,6 +2756,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-rtuse],[da
   const v=t.dataset.rtuse;if(v==='no'){st.set.nightAsked=true;save();refreshAll();return}rtUse(v==='night')});
 
 try{(st.set.blocks||[]).forEach(b=>{if(b.label==='Night study 1: wake check + new topics')b.label='Night study 1: GA + English (Session 2 decides your rank)';if(b.label==='Night study 2: Mentor mistakes + revision + State GK quiz')b.label='Night study 2: Maths/Reasoning drill + mistakes + State GK quiz'})}catch(e){}
+
+try{let ch=0;(st.myMocks||[]).forEach(m=>{if(m.source==='App'&&m.type==='Full mock'&&m.max===270){const r=(st.fmHist||[]).find(x=>x.kind==='full'&&x.date===m.date&&x.title===m.name);if(r&&r.parts&&r.parts.some(p=>p.sess===2)){const S=ssSplit(r);m.score=S.s2;m.max=150;m.s1=S.s1;m.fid=r.id;m.detail=`Session 2 (rank): ${S.s2}/150 · Session 1: ${S.s1}/120 ${S.s1>=S1PASS?'✓ pass':'✗ below pass'}`;ch++}}});if(ch)save()}catch(e){}
 
 /* ================= SYNC between phone and PC (phone/PC app only) =================
    Progress is saved in a private GitHub gist ("MTS Study sync") using the person's own GitHub key (gist scope only). */
