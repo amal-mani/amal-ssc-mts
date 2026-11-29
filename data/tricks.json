@@ -1,0 +1,209 @@
+{
+ "updated": "2026-11-29",
+ "topics": {
+  "Quant": {
+   "Percentage": {
+    "tips": [
+     "Fraction table: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 33⅓% = 1/3, 16⅔% = 1/6, 10% = 1/10.",
+     "Find 10% first (move the decimal one place left), then build: 15% = 10% + 5%.",
+     "x% of y = y% of x. 8% of 50 = 50% of 8 = 4."
+    ],
+    "eg": "Example: 12.5% of 640 = 640 ÷ 8 = 80."
+   },
+   "Profit and loss": {
+    "tips": [
+     "Profit % is always on Cost Price: Profit% = Profit ÷ CP × 100.",
+     "SP = CP × (100 + P%) ÷ 100. Loss: SP = CP × (100 − L%) ÷ 100.",
+     "Two items sold at the same price, one at x% profit and one at x% loss: always a loss of x²/100 %."
+    ],
+    "eg": "Example: CP 400, profit 15% → SP = 400 × 115 ÷ 100 = 460."
+   },
+   "Discount": {
+    "tips": [
+     "Discount is always on Marked Price (MP), not on cost.",
+     "SP = MP × (100 − D%) ÷ 100.",
+     "Two discounts a% and b% = one discount of a + b − ab/100 %."
+    ],
+    "eg": "Example: 20% then 10% = 20 + 10 − 2 = 28% total."
+   },
+   "Simple interest": {
+    "tips": [
+     "SI = P × R × T ÷ 100.",
+     "Money doubles in T years → R = 100 ÷ T.",
+     "Amount = P + SI. SI is the same every year."
+    ],
+    "eg": "Example: 5000 at 8% for 3 years → SI = 5000 × 8 × 3 ÷ 100 = 1200."
+   },
+   "Compound interest": {
+    "tips": [
+     "2 years: CI − SI = P × (R/100)².",
+     "10% for 2 years = 21% total; 20% for 2 years = 44% total.",
+     "Amount = P × (1 + R/100)^T."
+    ],
+    "eg": "Example: 10000 at 10% for 2 years → CI = 21% = 2100."
+   },
+   "Ratio": {
+    "tips": [
+     "Make the ratio parts, add them, and find one part: total ÷ sum of parts.",
+     "a:b and b:c → make b equal by multiplying.",
+     "Mixing: if A:B = 2:3, A is 2/5 of the total."
+    ],
+    "eg": "Example: 450 shared 4:5 → one part = 450 ÷ 9 = 50 → 200 and 250."
+   },
+   "Average": {
+    "tips": [
+     "Average = Sum ÷ Count. Sum = Average × Count.",
+     "Consecutive numbers: average = middle number (or the mean of the first and last).",
+     "A new person changes the average by d → new value = old average + (new count × d)."
+    ],
+    "eg": "Example: average of 5 numbers is 20; one more makes it 22 → new number = 22 × 6 − 100 = 32."
+   },
+   "Time and work": {
+    "tips": [
+     "Take LCM of the days as total work (units).",
+     "A does 1/a per day; together A + B finish in ab ÷ (a + b) days.",
+     "Men × Days × Hours = Work (M1D1H1 = M2D2H2)."
+    ],
+    "eg": "Example: A 10 days, B 15 days → together 10 × 15 ÷ 25 = 6 days."
+   },
+   "Speed and trains": {
+    "tips": [
+     "km/h → m/s: × 5/18. m/s → km/h: × 18/5.",
+     "Train passing a pole: distance = train length. Passing a platform: train + platform.",
+     "Same direction: subtract speeds. Opposite direction: add speeds."
+    ],
+    "eg": "Example: 200 m train at 72 km/h (20 m/s) passes a pole in 200 ÷ 20 = 10 s."
+   },
+   "Mensuration": {
+    "tips": [
+     "Rectangle area l × b, perimeter 2(l + b). Square area a², diagonal a√2.",
+     "Circle area πr², circumference 2πr. Use π = 22/7 when r is a multiple of 7.",
+     "Cube volume a³, surface 6a². Cylinder volume πr²h."
+    ],
+    "eg": "Example: circle r = 7 → area = 22/7 × 49 = 154."
+   },
+   "Number system": {
+    "tips": [
+     "Divisible by 3: digit sum divisible by 3. By 9: digit sum divisible by 9.",
+     "Divisible by 11: (sum of odd-place digits) − (sum of even-place digits) is 0 or a multiple of 11.",
+     "Unit digit of a power: look only at the last digit; cycles repeat every 4."
+    ],
+    "eg": "Example: 2^23 → 23 ÷ 4 leaves 3 → like 2³ → unit digit 8."
+   },
+   "Simplification": {
+    "tips": [
+     "BODMAS: Brackets, Of, Division, Multiplication, Addition, Subtraction.",
+     "× 5 = × 10 ÷ 2. × 25 = × 100 ÷ 4.",
+     "Look at the options: often the unit digit alone picks the answer."
+    ],
+    "eg": "Example: 48 × 25 = 4800 ÷ 4 = 1200."
+   },
+   "Data interpretation": {
+    "tips": [
+     "Read the title and units first (thousands? lakhs? %?).",
+     "Average of a table = total ÷ number of rows; add in pairs to save time.",
+     "Percentage increase = (new − old) ÷ old × 100."
+    ],
+    "eg": "Example: sales 80 → 100 → increase 20 ÷ 80 = 25%."
+   },
+   "HCF and LCM": {
+    "tips": [
+     "HCF × LCM = product of the two numbers.",
+     "HCF of fractions = HCF of numerators ÷ LCM of denominators.",
+     "Bells ring together again after LCM of their times."
+    ],
+    "eg": "Example: 12 and 18 → HCF 6, LCM 36, and 6 × 36 = 216 = 12 × 18."
+   }
+  },
+  "Reasoning": {
+   "Analogy": {
+    "tips": [
+     "Say the link as a sentence: 'A pen is used to write' → apply it to the second pair.",
+     "Common links: worker–tool, animal–young one, country–capital, word–opposite.",
+     "For number pairs try: square, cube, × or + the same number."
+    ],
+    "eg": "Example: 4 : 16 :: 6 : ? → square → 36."
+   },
+   "Paper folding": {
+    "tips": [
+     "Unfold step by step, from the last fold to the first.",
+     "Each fold doubles the holes: 1 fold → 2, 2 folds → 4.",
+     "Holes come back as a mirror image across the fold line."
+    ],
+    "eg": "Example: folded twice and one hole punched → 4 holes when opened."
+   },
+   "Number series": {
+    "tips": [
+     "First find the differences between terms; if not clear, find differences of differences.",
+     "Check for squares (1, 4, 9, 16…), cubes (1, 8, 27…) and primes (2, 3, 5, 7, 11…).",
+     "Look for alternate series: 1st, 3rd, 5th terms follow one rule; 2nd, 4th another."
+    ],
+    "eg": "Example: 2, 6, 12, 20, 30, ? → differences 4, 6, 8, 10, 12 → 42."
+   },
+   "Letter series": {
+    "tips": [
+     "Write A–Z with numbers: A1 … M13 … Z26. Remember EJOTY = 5, 10, 15, 20, 25.",
+     "Opposite pairs: A–Z, B–Y, C–X (sum 27).",
+     "Split into groups of 3 or 4 letters to see the pattern."
+    ],
+    "eg": "Example: C, F, I, L, ? → +3 each → O."
+   },
+   "Coding-decoding": {
+    "tips": [
+     "Write the letter positions under the word and compare with the code.",
+     "Check reverse order and opposite letters (A↔Z) first.",
+     "For 'sky is blue = …' type, find the common word in two sentences to get its code."
+    ],
+    "eg": "Example: CAT = DBU (+1 each) → DOG = EPH."
+   },
+   "Mirror image": {
+    "tips": [
+     "Mirror on the right (vertical): left and right swap; top and bottom stay.",
+     "Water image: top and bottom swap; left and right stay.",
+     "Check one odd-shaped part (like a corner dot) instead of the whole figure."
+    ],
+    "eg": "Example: in a vertical mirror, 'b' looks like 'd'."
+   },
+   "Odd one out": {
+    "tips": [
+     "Find what 3 options share: type, size, prime/not, vowel position.",
+     "For numbers check: prime, even/odd, square, divisible by the same number.",
+     "For word groups think of category: fruits, tools, rivers, states."
+    ],
+    "eg": "Example: 3, 5, 7, 9 → 9 is not prime."
+   },
+   "Maths operations": {
+    "tips": [
+     "Replace the symbols first, write the new sum, then apply BODMAS.",
+     "Do one option at a time; the first one that makes the equation true is the answer.",
+     "Watch for = and > swaps in inequality questions."
+    ],
+    "eg": "Example: if + means ×, 4 + 3 = 12."
+   },
+   "Direction": {
+    "tips": [
+     "Draw it every time. North up, East right.",
+     "Right turn from North → East; left turn from North → West.",
+     "Shortest distance: Pythagoras: √(a² + b²). 3–4–5 and 6–8–10 are common."
+    ],
+    "eg": "Example: 3 km North, then 4 km East → 5 km from start."
+   },
+   "Blood relation": {
+    "tips": [
+     "Draw a family tree: + for male, − for female, = for married.",
+     "Start from 'my' or the last person in the sentence.",
+     "Father's/mother's only son/daughter = the speaker or their sibling."
+    ],
+    "eg": "Example: 'He is the son of my father's only son' → the speaker's son."
+   },
+   "Missing number": {
+    "tips": [
+     "Check rows and columns: sum, product, or row1 + row2 = row3.",
+     "Try squares/cubes of the middle number or sums of the outer numbers.",
+     "Check the same rule on a complete row before using it."
+    ],
+    "eg": "Example: rows 2 3 6 / 4 5 20 / 3 7 ? → a × b → 21."
+   }
+  }
+ }
+}

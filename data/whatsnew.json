@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-11-29-boost",
+   "date": "29 Nov 2026",
+   "title": "New: speed, shortcuts, Session 2 plan, score report",
+   "text": "The Score 100+ box now shows topics where you are too slow (exam speed is about 90 seconds a question with your extra time), and a 'Shortcuts' button with 3 tricks + an example for each topic. A new Session 2 box tells you when to answer and when to leave blank. On Sundays the weekly review shows your score going up or down and next week's 3 topics."
+  },
+  {
    "id": "2026-11-29-s1",
    "date": "29 Nov 2026",
    "title": "New: Score 100+ in Session 1",

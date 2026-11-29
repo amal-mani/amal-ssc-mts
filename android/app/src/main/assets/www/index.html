@@ -287,6 +287,7 @@ html.examlook #simBox .qimg,html.examlook #simBox .opt .pfig{color:#111}
 .hb-done{background:rgba(89,212,153,.25);color:#59d499}.hb-miss{background:rgba(255,107,107,.18);color:#ff8f8f}.hb-rest{background:rgba(138,180,255,.15)}
 .hbBar{height:8px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}.hbBar i{display:block;height:100%;background:#8ab4ff}
 .s1Bars{display:flex;gap:6px;align-items:flex-end;height:84px;margin:8px 0}.s1b{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px;width:30px}.s1b i{display:block;width:22px;border-radius:4px 4px 0 0}.s1b em{font-style:normal;font-size:12px}
+.trkList{padding-left:20px;line-height:1.6}.trkList li{margin:6px 0}.trkEg{background:rgba(89,212,153,.1);border-radius:10px;padding:10px 12px}
 </style>
 </head>
 <body>
@@ -2006,6 +2007,49 @@ document.addEventListener('click',e=>{const t=e.target.closest('#s1Go,[data-s1d]
   if(t.id==='s1Go'){fmStart('s1');return}
   const[s,tp]=t.dataset.s1d.split('|');const qs=fresh(s,10,tp);if(qs.length){goPractice();startQuiz(qs,true)}});
 try{window.__fm={get:()=>fm,sub:t=>fmSubmitSession(t),qk:(a,b)=>qk(a,b)}}catch(e){}
+
+/* ---------- Boost pack: 1 speed tracker · 2 topic shortcut cards · 3 Session 2 plan · 4 weekly score report ---------- */
+let TRK=null;getData('tricks.json').then(r=>r.json()).then(d=>{TRK=d;try{drawPlusToday()}catch(e){}}).catch(()=>{});
+st.spd=st.spd||{};let qT0=0;
+const _bpSQ=startQuiz;startQuiz=function(){qT0=Date.now();return _bpSQ.apply(this,arguments)};
+const _bpRec=rec;rec=function(q,ok,skip){_bpRec(q,ok,skip);try{const now=Date.now(),dt=(now-qT0)/1000;qT0=now;if(skip||!q||dt<2||dt>300)return;
+  const k=q.s+'|'+(q.s==='CA'?'Current affairs':topicOf(q)),x=st.spd[k]||(st.spd[k]={n:0,sum:0});x.n++;x.sum+=dt;if(x.n>40){x.n/=2;x.sum/=2}}catch(e){}};
+const S1_SEC=()=>st.set.extra?90:67; /* 45 min (60 with PwD extra time) for 40 questions */
+function slowTopics(){return Object.entries(st.spd).map(([k,x])=>{const[s,t]=k.split('|');return{s,t,n:x.n,avg:x.sum/x.n}}).filter(x=>(x.s==='Quant'||x.s==='Reasoning')&&x.n>=5&&x.avg>S1_SEC()).sort((a,b)=>b.avg-a.avg)}
+const hasTrk=(s,t)=>!!(TRK&&TRK.topics&&TRK.topics[s]&&TRK.topics[s][t]);
+function trkBtn(s,t){return hasTrk(s,t)?`<button class="btn ghost" type="button" style="margin-top:6px;padding:6px 12px" data-s1tr="${esc(s)}|${esc(t)}">Shortcuts</button>`:''}
+function trkOpen(s,t){const c=TRK.topics[s][t];const say=t+'. '+c.tips.join(' ')+' '+c.eg;
+  pxBox(`<h2>${esc(t)}: shortcuts</h2><ol class="trkList">${c.tips.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p class="trkEg">${esc(c.eg)}</p>
+   <div class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap"><button class="speak" type="button" id="trkSay">🔊 Read aloud</button><button class="btn" type="button" id="trkGo">Practise 3 questions</button><button class="btn ghost" type="button" id="trkX">Close</button></div>`);
+  $('trkSay').onclick=()=>speak(say);$('trkX').onclick=()=>{const b=$('pxBox');if(b)b.hidden=true};
+  $('trkGo').onclick=()=>{const qs=fresh(s,3,t);try{$('trkX').click()}catch(e){}if(qs.length){goPractice();startQuiz(qs,true)}}}
+/* add speed + shortcuts into the Score 100+ box */
+const _bpS1=s1Box;s1Box=function(){let h=_bpS1();const sl=slowTopics().slice(0,3);
+  h=h.replace(/(data-s1d="([^"]+)">Drill 10 questions<\/button>)/g,(m,a,k)=>{const[s,t]=k.split('|');return a+trkBtn(s,t.replace(/&amp;/g,'&'))});
+  const sp=sl.length?`<p class="small" style="margin:10px 0 4px"><b>Too slow</b> (exam speed is about ${S1_SEC()} seconds a question)</p>${sl.map(x=>`<div class="exRow"><span>${esc(x.t)}<br><span class="small">${x.s==='Quant'?'Maths':'Reasoning'}</span></span><div><b>${Math.round(x.avg)} s</b> a question · aim for ${S1_SEC()} s<br><button class="btn ghost" type="button" style="margin-top:6px;padding:6px 12px" data-s1d="${esc(x.s)}|${esc(x.t)}">Drill 10 questions</button>${trkBtn(x.s,x.t)}</div></div>`).join('')}`:'';
+  return h.replace('<p class="small" style="margin-top:8px">Plan:',sp+'<p class="small" style="margin-top:8px">Plan:')};
+/* 3. Session 2 plan (GA + English: −1 for a wrong answer) */
+function s2Stats(){const F=(st.fmHist||[]).filter(r=>r.kind==='full'&&(r.parts||[]).some(p=>p.sess===2)).slice(0,5);const S={};
+  F.forEach(r=>r.parts.filter(p=>p.sess===2).forEach(p=>{const x=S[p.s]||(S[p.s]={c:0,w:0,sk:0,n:0,score:0});x.c+=p.c;x.w+=p.w;x.sk+=p.sk;x.score+=p.score;x.n++}));
+  const g=F.reduce((a,r)=>{const x=r.guess||{};a.n+=x.n||0;a.net+=x.net||0;return a},{n:0,net:0}),neg=F.reduce((a,r)=>a+(r.neg||0),0);return{F,S,g,neg}}
+function s2Box(){const{F,S,g,neg}=s2Stats();const nm={GA:'General Awareness',English:'English'};
+  const rows=['GA','English'].filter(s=>S[s]).map(s=>{const x=S[s],att=x.c+x.w,p=att?x.c/att:0,avgS=Math.round(x.score/x.n);
+    const tip=p>=0.6?'Good accuracy. Answer every question where you can cut out 2 options.':p>=0.4?'Answer what you know. Guess only after cutting out 2 options.':'Too many wrong. Answer only what you are sure of. Revise this section.';
+    return `<div class="exRow"><span>${nm[s]}<br><span class="small">25 questions · 75 marks</span></span><div>Average <b>${avgS} / 75</b> · ${Math.round(p*100)}% of your answers right · ${Math.round(x.w/x.n)} wrong a paper (−${Math.round(x.w/x.n)} marks)<br><span class="small">${tip}</span></div></div>`}).join('');
+  return `<div class="panel" id="s2Box" style="margin:12px 0;border-left:4px solid #f0c674"><b>⚖️ Session 2 plan (GA + English)</b>
+   <p class="small" style="margin:6px 0">+3 for right, <b>−1 for wrong</b>, 0 for blank. If you can cut out 2 options, a guess is right half the time: on average you <b>gain 1 mark</b> per guess. A blind guess (1 in 4) gains nothing.</p>
+   ${F.length?rows+`<p class="small" style="margin:8px 0 0">Last ${F.length} full mock${F.length>1?'s':''}: lost <b>${neg} marks</b> to wrong answers.${g.n?` Your marked guesses: ${g.n}, net <b>${g.net>=0?'+':''}${g.net}</b> marks${g.net<0?' — guess less.':g.net>0?' — your guessing works.':'.'}`:''}</p>`:'<p class="small">Take a full mock (Saturday) to see your own Session 2 numbers.</p>'}</div>`}
+const _bpTod=drawPlusToday;drawPlusToday=function(){_bpTod();try{const o=$('s2Box');if(o)o.remove();const a=$('s1Box');if(a)a.insertAdjacentHTML('afterend',s2Box())}catch(e){}};
+/* 4. Weekly score report inside the Sunday review */
+const _bpWk=weekReview;weekReview=function(){let h=_bpWk();try{const H=s1Hist(),wk=d=>d>addD(dkey,-7),pw=d=>d>addD(dkey,-14)&&d<=addD(dkey,-7);
+  const av=a=>a.length?Math.round(a.reduce((x,y)=>x+y.score,0)/a.length):null,a1=av(H.filter(x=>wk(x.date))),a0=av(H.filter(x=>pw(x.date)));
+  const F=(st.fmHist||[]).filter(r=>r.kind==='full'),s2=r=>(r.parts||[]).filter(p=>p.sess===2).reduce((a,p)=>a+p.score,0);
+  const f1=F.filter(r=>wk(r.date)),f0=F.filter(r=>pw(r.date)),b1=f1.length?Math.round(f1.reduce((a,r)=>a+s2(r),0)/f1.length):null,b0=f0.length?Math.round(f0.reduce((a,r)=>a+s2(r),0)/f0.length):null;
+  const arr=(n,p)=>n==null?'—':p==null?`<b>${n}</b>`:`<b>${n}</b> ${n>p?'<span style="color:#59d499">▲ '+(n-p)+'</span>':n<p?'<span style="color:#ff6b6b">▼ '+(p-n)+'</span>':'(same)'}`;
+  const T=s1Topics(),sl=slowTopics(),f=[];T.weak.slice(0,2).forEach(x=>f.push(`${x.t} (${Math.round(x.acc*100)}% right)`));if(sl[0]&&!f.some(z=>z.startsWith(sl[0].t)))f.push(`${sl[0].t} (too slow: ${Math.round(sl[0].avg)} s)`);
+  const sec=`<div class="wkScore"><p style="margin:10px 0 4px"><b>Score report</b></p><p class="small" style="margin:0">Session 1 (out of 120): ${arr(a1,a0)} · Session 2 (out of 150): ${arr(b1,b0)}${a1==null?' · take a Session 1 test on Wednesday':''}</p>${f.length?`<p class="small" style="margin:6px 0 0"><b>Next week's 3 marks to win:</b> ${f.slice(0,3).map(esc).join(' · ')}</p>`:''}</div>`;
+  const i=h.lastIndexOf('</div>');h=h.slice(0,i)+sec+h.slice(i)}catch(e){}return h};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-s1tr]');if(!t||!TRK)return;const[s,tp]=t.dataset.s1tr.split('|');if(hasTrk(s,tp))trkOpen(s,tp)});
 
 /* ================= MONTHLY CURRENT AFFAIRS (last 6 months) + YouTube videos ================= */
 let MON={months:[]},monSel=0;
