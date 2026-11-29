@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "exam": "SSC MTS 2025, held 4–19 February 2026",
  "sources": [
   {
@@ -208,6 +208,11 @@
  ],
  "log": [
   {
+   "date": "2026-11-30",
+   "exam": "SSC MTS 2024 (30 Sep – 14 Nov 2024)",
+   "what": "Past-year pattern: Static GK, Polity, History and science were big; 15 questions added on these topics."
+  },
+  {
    "date": "2026-11-29",
    "exam": "SSC JE Paper 1 (2–6 Nov 2026)",
    "what": "Reasoning: series, analogy, coding-decoding, blood relations, puzzles (easy). GA: History most, then Geography, Polity, Static GK, Science. 15 questions added."
@@ -227,5 +232,410 @@
    "exam": "SSC MTS 2025 (Feb 2026)",
    "what": "pattern updated; 24 voice/narration, 3 reading passages, 14 culture and 12 sports questions added"
   }
- ]
+ ],
+ "years": {
+  "2025": {
+   "exam": "SSC MTS 2025, held 4–19 February 2026",
+   "Quant": [
+    [
+     "Percentage",
+     2
+    ],
+    [
+     "Profit and loss",
+     2
+    ],
+    [
+     "Discount",
+     1
+    ],
+    [
+     "Simple interest",
+     1
+    ],
+    [
+     "Compound interest",
+     1
+    ],
+    [
+     "Ratio",
+     1
+    ],
+    [
+     "Average",
+     1
+    ],
+    [
+     "Time and work",
+     2
+    ],
+    [
+     "Speed and trains",
+     2
+    ],
+    [
+     "Mensuration",
+     2
+    ],
+    [
+     "Number system",
+     1
+    ],
+    [
+     "Simplification",
+     2
+    ],
+    [
+     "Data interpretation",
+     1
+    ],
+    [
+     "HCF and LCM",
+     1
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Analogy",
+     3
+    ],
+    [
+     "Paper folding",
+     1
+    ],
+    [
+     "Number series",
+     2
+    ],
+    [
+     "Letter series",
+     1
+    ],
+    [
+     "Coding-decoding",
+     3
+    ],
+    [
+     "Mirror image",
+     2
+    ],
+    [
+     "Odd one out",
+     3
+    ],
+    [
+     "Maths operations",
+     2
+    ],
+    [
+     "Direction",
+     1
+    ],
+    [
+     "Blood relation",
+     1
+    ],
+    [
+     "Missing number",
+     1
+    ]
+   ],
+   "GA": [
+    [
+     "Current affairs",
+     9
+    ],
+    [
+     "Sports",
+     2
+    ],
+    [
+     "Culture",
+     2
+    ],
+    [
+     "Polity",
+     3
+    ],
+    [
+     "History",
+     2
+    ],
+    [
+     "Geography",
+     2
+    ],
+    [
+     "Economy",
+     1
+    ],
+    [
+     "Static GK",
+     1
+    ],
+    [
+     "Physics",
+     1
+    ],
+    [
+     "Chemistry",
+     1
+    ],
+    [
+     "Biology",
+     1
+    ]
+   ],
+   "English": [
+    [
+     "Voice and narration",
+     8
+    ],
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Reading comprehension",
+     4
+    ],
+    [
+     "Fill in the blanks",
+     3
+    ],
+    [
+     "Error spotting",
+     2
+    ],
+    [
+     "Synonyms",
+     1
+    ],
+    [
+     "Antonyms",
+     1
+    ],
+    [
+     "Idioms",
+     1
+    ]
+   ],
+   "gaKinds": [
+    "Current affairs was the biggest part (about 9 questions)",
+    "Polity 3, History 2, Geography 2, Sports 2, Culture 2",
+    "1 each from Physics, Chemistry, Biology, Economy, Static GK"
+   ],
+   "src": [
+    {
+     "name": "Adda247, SSC MTS exam analysis 2026",
+     "url": "https://www.adda247.com/exams/ssc/ssc-mts-exam-analysis-2026"
+    },
+    {
+     "name": "Aspirant Mitraa, SSC MTS exam analysis",
+     "url": "https://www.aspirantmitraa.com/exams/ssc-mts-exam-analysis"
+    },
+    {
+     "name": "CollegeDekho, SSC MTS question paper analysis 2026",
+     "url": "https://www.collegedekho.com/news/ssc-mts-question-paper-analysis-2026-live-updates-topics-asked-important-questions-77119/"
+    }
+   ]
+  },
+  "2024": {
+   "exam": "SSC MTS 2024, held 30 Sep – 14 Nov 2024",
+   "Quant": [
+    [
+     "Percentage",
+     2
+    ],
+    [
+     "Profit and loss",
+     2
+    ],
+    [
+     "Simple interest",
+     2
+    ],
+    [
+     "Ratio",
+     2
+    ],
+    [
+     "Average",
+     2
+    ],
+    [
+     "Time and work",
+     2
+    ],
+    [
+     "Speed and trains",
+     2
+    ],
+    [
+     "Mensuration",
+     1
+    ],
+    [
+     "Number system",
+     2
+    ],
+    [
+     "Simplification",
+     2
+    ],
+    [
+     "Data interpretation",
+     1
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Analogy",
+     3
+    ],
+    [
+     "Number series",
+     2
+    ],
+    [
+     "Coding-decoding",
+     2
+    ],
+    [
+     "Direction",
+     1
+    ],
+    [
+     "Odd one out",
+     3
+    ],
+    [
+     "Word formation",
+     1
+    ],
+    [
+     "Syllogism",
+     1
+    ],
+    [
+     "Figure series",
+     1
+    ],
+    [
+     "Blood relation",
+     1
+    ],
+    [
+     "Dice",
+     1
+    ],
+    [
+     "Maths operations",
+     2
+    ],
+    [
+     "Figure counting",
+     1
+    ],
+    [
+     "Mirror image",
+     1
+    ]
+   ],
+   "GA": [
+    [
+     "Static GK",
+     5
+    ],
+    [
+     "Polity",
+     4
+    ],
+    [
+     "History",
+     4
+    ],
+    [
+     "Current affairs",
+     3
+    ],
+    [
+     "Physics",
+     2
+    ],
+    [
+     "Chemistry",
+     2
+    ],
+    [
+     "Biology",
+     2
+    ],
+    [
+     "Geography",
+     2
+    ],
+    [
+     "Economy",
+     1
+    ]
+   ],
+   "English": [
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Voice and narration",
+     3
+    ],
+    [
+     "Fill in the blanks",
+     2
+    ],
+    [
+     "Sentence improvement",
+     2
+    ],
+    [
+     "Error spotting",
+     2
+    ],
+    [
+     "Para jumble",
+     2
+    ],
+    [
+     "Idioms",
+     2
+    ],
+    [
+     "Synonyms",
+     2
+    ],
+    [
+     "Antonyms",
+     2
+    ],
+    [
+     "One word substitution",
+     2
+    ],
+    [
+     "Spelling",
+     1
+    ]
+   ],
+   "gaKinds": [
+    "Static GK was the biggest part (about 5 questions)",
+    "Polity 4 and History 3–4",
+    "Science (Physics, Chemistry, Biology) about 6–9 questions together",
+    "Current affairs only 3–4 (much less than in 2025)"
+   ],
+   "src": [
+    "https://www.studyiq.com/articles/ssc-mts-analysis-2024-for-30th-september-all-sets-shift-difficulty-level",
+    "https://www.collegedekho.com/news/ssc-mts-exam-analysis-14-october-2024-shift-wise-difficulty-level-topics-with-high-weightage-58584"
+   ]
+  }
+ }
 }
