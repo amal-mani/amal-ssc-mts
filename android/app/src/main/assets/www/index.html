@@ -1926,16 +1926,16 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-mf]');if(b
 
 /* ---------- 2. Target score from the cut-off ---------- */
 function lastMock(){const L=st.fmLast;return L&&L.r&&L.r.kind!=='s1'?L.r:null}
-function targetBox(){const P=(typeof PWD!=='undefined'&&PWD)||{},co=P.cutoff;const T=st.target||(co&&co.marks?Math.ceil(co.marks):0),r=lastMock();
+function targetBox(){const P=(typeof PWD!=='undefined'&&PWD)||{},co=P.cutoff;const T=st.target2||(co&&co.marks?Math.ceil(co.marks):0),r0=lastMock(),r=r0&&r0.parts?(()=>{const ps=r0.parts.filter(p=>p.sess===2);return ps.length?{score:ps.reduce((a,p)=>a+p.score,0),max:150,parts:ps}:null})():null;
   let gap='';if(T&&r){const need=Math.max(0,Math.ceil(T-r.score));
-    if(!need)gap=`<p><b style="color:#59d499">Your last full mock (${r.score}) is above your target. Keep it there.</b></p>`;
+    if(!need)gap=`<p><b style="color:#59d499">Your last full mock Session 2 (${r.score}/150) is above your target. Keep it there.</b></p>`;
     else{const room=r.parts.map(p=>({s:p.s,room:Math.max(0,p.max-p.score)}));const tot=room.reduce((a,x)=>a+x.room,0)||1;
-      gap=`<p>Last full mock: <b>${r.score} / ${r.max}</b>. You need <b>${need} more marks</b>:</p><p class="small">${room.map(x=>`${esc(PNAME[x.s]||x.s)}: +${Math.round(need*x.room/tot)}`).join(' · ')}</p>`}}
+      gap=`<p>Last full mock Session 2: <b>${r.score} / 150</b>. You need <b>${need} more marks</b>:</p><p class="small">${room.map(x=>`${esc(PNAME[x.s]||x.s)}: +${Math.round(need*x.room/tot)}`).join(' · ')}</p>`}}
   else if(T)gap='<p class="small">Take a full mock to see how far you are.</p>';
-  return `<div class="panel" style="margin-top:18px" id="tgBox"><h2>My target score</h2>
-   <p class="small" style="margin-top:-6px">${co&&co.marks?`Last cut-off for ${esc(co.category||'PwD')}${co.region?' ('+esc(co.region)+')':''}: <b>${esc(String(co.marks))}</b>${co.year?' · '+esc(co.year):''}. Aim a little above it.`:'SSC MTS cut-offs are set state by state. The app adds the latest PwD cut-off here when SSC publishes it. Until then, set your own target.'}</p>
-   <div class="row" style="justify-content:flex-start;gap:8px;align-items:center;flex-wrap:wrap"><label>Target <input id="tgIn" type="number" min="30" max="270" step="1" value="${T||''}" placeholder="e.g. 120" style="width:100px;min-height:44px;font-size:16px;border-radius:10px;padding:0 10px"> / 270</label><button class="btn ghost" id="tgSave" type="button">Save</button></div>${gap}</div>`}
-function tgBind(){if(!$('tgBox'))return;$('tgSave').onclick=()=>{const v=Math.round(+$('tgIn').value);if(v>=30&&v<=270){st.target=v;save();try{drawExam()}catch(e){}}}}
+  return `<div class="panel" style="margin-top:18px" id="tgBox"><h2>My target score (Session 2)</h2>
+   <p class="small" style="margin-top:-6px">${co&&co.marks?`Last cut-off for ${esc(co.category||'PwD')}${co.region?' ('+esc(co.region)+')':''}: <b>${esc(String(co.marks))}</b>${co.year?' · '+esc(co.year):''}. Aim a little above it.`:'Only Session 2 (out of 150) decides the merit list. Cut-offs are set region by region; the app adds the latest PwD cut-off here when SSC publishes it. Until then, set your own target.'}</p>
+   <div class="row" style="justify-content:flex-start;gap:8px;align-items:center;flex-wrap:wrap"><label>Target <input id="tgIn" type="number" min="30" max="150" step="1" value="${T||''}" placeholder="e.g. 110" style="width:100px;min-height:44px;font-size:16px;border-radius:10px;padding:0 10px"> / 150</label><button class="btn ghost" id="tgSave" type="button">Save</button></div>${gap}</div>`}
+function tgBind(){if(!$('tgBox'))return;$('tgSave').onclick=()=>{const v=Math.round(+$('tgIn').value);if(v>=30&&v<=150){st.target2=v;save();try{drawExam()}catch(e){}}}}
 
 /* ---------- 4. Weekly (Sunday) review ---------- */
 const _psRec=rec;rec=function(q,ok,skip){_psRec(q,ok,skip);try{if(skip)return;const t=(q.s==='CA'?'Current affairs':topicOf(q)),k=q.s+'|'+t,D=st.tw[dkey]||(st.tw[dkey]={}),x=D[k]||(D[k]={a:0,c:0});x.a++;if(ok)x.c++;
@@ -1993,7 +1993,7 @@ window.addEventListener('hashchange',()=>{if(location.hash==='#progress')drawPro
 try{drawPlusToday()}catch(e){}if(location.hash==='#progress')drawProgPlus();
 
 /* ---------- Score 100+ in Session 1 (Maths + Reasoning: 40 questions × 3 = 120, no minus marks) ---------- */
-const S1_T=100;
+const S1_T=70,S1_MIN=24; /* Session 1 only has to be passed: PwBD minimum 20% = 24/120 (UR 30% = 36). 70 is a safe aim. */
 function s1Hist(){return(st.fmHist||[]).filter(r=>r.kind==='s1'||r.kind==='full').map(r=>{const p=(r.parts||[]).filter(x=>x.sess===1);return{date:r.date,kind:r.kind,score:p.reduce((a,x)=>a+x.score,0),max:p.reduce((a,x)=>a+x.max,0),c:p.reduce((a,x)=>a+x.c,0),sk:p.reduce((a,x)=>a+x.sk,0)}}).filter(x=>x.max===120)}
 function s1W(s,t){const b=(typeof BLUEPRINT!=='undefined'&&BLUEPRINT&&BLUEPRINT[s])||[];const f=b.find(x=>x[0]===t);return f?f[1]:0.5}
 function s1Topics(){const T={};for(const d in(st.tw||{}))for(const k in st.tw[d]){const[s,t]=k.split('|');if(s!=='Quant'&&s!=='Reasoning')continue;const x=T[k]||(T[k]={s,t,a:0,c:0});x.a+=st.tw[d][k].a;x.c+=st.tw[d][k].c}
@@ -2004,13 +2004,13 @@ function s1Box(){const H=s1Hist(),last=H[0],best=H.reduce((m,x)=>Math.max(m,x.sc
   const bars=H.slice(0,8).reverse().map(x=>`<span class="s1b" title="${esc(fmtDate(x.date))}: ${x.score}/120"><i style="height:${Math.max(4,Math.round(x.score/120*60))}px;background:${x.score>=S1_T?'#59d499':x.score>=80?'#f0c674':'#ff7a59'}"></i><em>${x.score}</em></span>`).join('');
   const need=last?Math.max(0,Math.ceil((S1_T-last.score)/3)):null;
   const row=x=>`<div class="exRow"><span>${esc(x.t)}<br><span class="small">${x.s==='Quant'?'Maths':'Reasoning'}</span></span><div>${x.acc!=null?`${Math.round(x.acc*100)}% correct · about <b>${Math.max(1,Math.round(x.lost))} marks</b> lost per paper`:`Comes ~${x.n}× per paper · not practised yet`}<br><button class="btn ghost" type="button" style="margin-top:6px;padding:6px 12px" data-s1d="${esc(x.s)}|${esc(x.t)}">Drill 10 questions</button></div></div>`;
-  return `<div class="panel" id="s1Box" style="margin:12px 0;border-left:4px solid #59d499"><b>🎯 Score 100+ in Session 1</b>
-   <p class="small" style="margin:6px 0">Maths 20 + Reasoning 20 = 40 questions × 3 marks = 120. <b>100+ means about 34 correct.</b> No minus marks in Session 1, so <b>never leave a question blank</b>.</p>
-   ${last?`<p style="margin:6px 0">Last Session 1: <b>${last.score} / 120</b> (${last.c} correct)${best>last.score?` · best ${best}`:''}. ${need?`You need <b>${need} more correct answers</b> to reach 100.`:'<b style="color:#59d499">Above 100. Keep it there.</b>'}${last.sk?` You left <b>${last.sk} blank</b>: a guess could give free marks.`:''}</p><div class="s1Bars">${bars}</div>`:'<p class="small">Take your first Session 1 test to see your score.</p>'}
+  return `<div class="panel" id="s1Box" style="margin:12px 0;border-left:4px solid #59d499"><b>✅ Session 1: pass it safely</b>
+   <p class="small" style="margin:6px 0">Maths 20 + Reasoning 20 = 120 marks. Session 1 only has to be <b>passed</b>: at least <b>24</b> (20% for PwBD; 36 for UR). It does not add to your rank, but it is the 2nd tie-breaker. <b>Aim for 70+</b> so it is never a risk. No minus marks, so <b>never leave a blank</b>.</p>
+   ${last?`<p style="margin:6px 0">Last Session 1: <b>${last.score} / 120</b> (${last.c} correct)${best>last.score?` · best ${best}`:''}. ${need?`${last.score<S1_MIN?'<b style="color:#ff6b6b">Below the pass mark!</b> ':''}You need <b>${need} more correct answers</b> to reach the safe 70.`:'<b style="color:#59d499">Safe. Now put most of your time into Session 2.</b>'}${last.sk?` You left <b>${last.sk} blank</b>: a guess could give free marks.`:''}</p><div class="s1Bars">${bars}</div>`:'<p class="small">Take your first Session 1 test to see your score.</p>'}
    <div class="row" style="justify-content:flex-start;margin:8px 0"><button class="btn" type="button" id="s1Go">Start Session 1 test (${mins} min)</button></div>
    ${T.weak.length?`<p class="small" style="margin:10px 0 4px"><b>Where you lose marks</b> (last 4 weeks)</p>${T.weak.slice(0,4).map(row).join('')}`:''}
    ${T.not.length?`<p class="small" style="margin:10px 0 4px"><b>Exam topics you have not practised yet</b></p>${T.not.slice(0,3).map(row).join('')}`:''}
-   <p class="small" style="margin-top:8px">Plan: one drill on the top topic every night · a Session 1 test every Wednesday and Saturday.</p></div>`}
+   <p class="small" style="margin-top:8px">Plan: one Session 1 test on Wednesday · one drill on the top topic on 3 nights a week. Spend the rest of your time on GA and English.</p></div>`}
 const _s1Tod=drawPlusToday;drawPlusToday=function(){_s1Tod();try{const o=$('s1Box');if(o)o.remove();const a=$('habitBox')||$('nightAsk')||document.querySelector('#today .hello');if(a)a.insertAdjacentHTML('afterend',s1Box())}catch(e){}};
 document.addEventListener('click',e=>{const t=e.target.closest('#s1Go,[data-s1d]');if(!t)return;
   if(t.id==='s1Go'){fmStart('s1');return}
@@ -2045,10 +2045,16 @@ function s2Box(){const{F,S,g,neg}=s2Stats();const nm={GA:'General Awareness',Eng
   const rows=['GA','English'].filter(s=>S[s]).map(s=>{const x=S[s],att=x.c+x.w,p=att?x.c/att:0,avgS=Math.round(x.score/x.n);
     const tip=p>=0.6?'Good accuracy. Answer every question where you can cut out 2 options.':p>=0.4?'Answer what you know. Guess only after cutting out 2 options.':'Too many wrong. Answer only what you are sure of. Revise this section.';
     return `<div class="exRow"><span>${nm[s]}<br><span class="small">25 questions · 75 marks</span></span><div>Average <b>${avgS} / 75</b> · ${Math.round(p*100)}% of your answers right · ${Math.round(x.w/x.n)} wrong a paper (−${Math.round(x.w/x.n)} marks)<br><span class="small">${tip}</span></div></div>`}).join('');
-  return `<div class="panel" id="s2Box" style="margin:12px 0;border-left:4px solid #f0c674"><b>⚖️ Session 2 plan (GA + English)</b>
-   <p class="small" style="margin:6px 0">+3 for right, <b>−1 for wrong</b>, 0 for blank. If you can cut out 2 options, a guess is right half the time: on average you <b>gain 1 mark</b> per guess. A blind guess (1 in 4) gains nothing.</p>
+  const last2=F[0]?F[0].parts.filter(p=>p.sess===2).reduce((a,p)=>a+p.score,0):null,T2=st.target2||0;
+  return `<div class="panel" id="s2Box" style="margin:12px 0;border-left:5px solid #f0c674"><b>🏆 Session 2 decides your rank (out of 150)</b>
+   <p class="small" style="margin:6px 0">Only Session 2 marks (GA 75 + English 75) make the merit list. If marks are equal, <b>GA marks decide first</b>. This is where most of your study time should go.</p>
+   <p style="margin:6px 0">${last2!=null?`Last full mock Session 2: <b>${last2} / 150</b>. `:''}${T2?`Your target: <b>${T2}</b>${last2!=null?(last2>=T2?' <b style="color:#59d499">✓ reached</b>':` · <b>${Math.ceil((T2-last2)/3)} more right answers</b> needed (fewer wrong ones help too)`):''}.`:'Set your Session 2 target below.'}</p>
+   <div class="row" style="justify-content:flex-start;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px"><label class="small">Target <input id="t2In" type="number" min="30" max="150" value="${T2||''}" placeholder="e.g. 110" style="width:90px;min-height:40px;font-size:16px;border-radius:10px;padding:0 8px"> / 150</label><button class="btn ghost" id="t2Save" type="button" style="padding:6px 12px">Save</button></div>
+   <p class="small" style="margin:6px 0 0"><b>⚖️ When to answer:</b></p>
+   <p class="small" style="margin:2px 0 6px">+3 for right, <b>−1 for wrong</b>, 0 for blank. If you can cut out 2 options, a guess is right half the time: on average you <b>gain 1 mark</b> per guess. A blind guess (1 in 4) gains nothing.</p>
    ${F.length?rows+`<p class="small" style="margin:8px 0 0">Last ${F.length} full mock${F.length>1?'s':''}: lost <b>${neg} marks</b> to wrong answers.${g.n?` Your marked guesses: ${g.n}, net <b>${g.net>=0?'+':''}${g.net}</b> marks${g.net<0?' — guess less.':g.net>0?' — your guessing works.':'.'}`:''}</p>`:'<p class="small">Take a full mock (Saturday) to see your own Session 2 numbers.</p>'}</div>`}
-const _bpTod=drawPlusToday;drawPlusToday=function(){_bpTod();try{const o=$('s2Box');if(o)o.remove();const a=$('s1Box');if(a)a.insertAdjacentHTML('afterend',s2Box())}catch(e){}};
+const _bpTod=drawPlusToday;drawPlusToday=function(){_bpTod();try{const o=$('s2Box');if(o)o.remove();const a=$('s1Box');if(a)a.insertAdjacentHTML('beforebegin',s2Box())}catch(e){}};
+document.addEventListener('click',e=>{if(e.target.id!=='t2Save')return;const v=Math.round(+$('t2In').value);if(v>=30&&v<=150){st.target2=v;save();drawPlusToday()}});
 /* 4. Weekly score report inside the Sunday review */
 const _bpWk=weekReview;weekReview=function(){let h=_bpWk();try{const H=s1Hist(),wk=d=>d>addD(dkey,-7),pw=d=>d>addD(dkey,-14)&&d<=addD(dkey,-7);
   const av=a=>a.length?Math.round(a.reduce((x,y)=>x+y.score,0)/a.length):null,a1=av(H.filter(x=>wk(x.date))),a0=av(H.filter(x=>pw(x.date)));
@@ -2585,28 +2591,35 @@ function easyBox(){const r=st.rd||{};return `<div class="panel" id="easyBox" sty
 rdExtra();
 
 /* ---------- 1. My Pass Path ---------- */
-function ppStages(){const E=st.set.exam;return[{n:'Build',why:'Finish lessons, fix weak topics, learn shortcuts',to:addD(E,-120)},{n:'Speed',why:'Session 1 tests twice a week, answer faster',to:addD(E,-60)},{n:'Exam practice',why:'Full mocks, mistakes, revision',to:addD(E,-30)},{n:'Final 30 days',why:'Only mocks, mistake cards and current affairs',to:E}]}
-function ppExp(d){const H=s1Hist();const first=H.length?H[H.length-1]:null;const s0=first?first.score:60,d0=first?first.date:st.set.since,dT=addD(st.set.exam,-30);
-  if(d>=dT)return 100;const tot=Math.max(1,daysBetween(d0,dT)),k=Math.max(0,Math.min(1,daysBetween(d0,d)/tot));return Math.round(s0+(Math.max(100,s0)-s0)*k)}
-function ppState(){const H=s1Hist(),last=H[0];if(!last)return{c:'grey',t:'Take a Session 1 test to see if you are on track',exp:ppExp(dkey)};const exp=ppExp(dkey);
+function ppStages(){const E=st.set.exam;return[{n:'Build',why:'Finish lessons, fix weak topics, learn shortcuts',to:addD(E,-120)},{n:'Speed',why:'Full mocks + GA/English daily, answer faster',to:addD(E,-60)},{n:'Exam practice',why:'Full mocks, mistakes, revision',to:addD(E,-30)},{n:'Final 30 days',why:'Only mocks, mistake cards and current affairs',to:E}]}
+function s2Hist(){return(st.fmHist||[]).filter(r=>r.kind==='full'&&(r.parts||[]).some(p=>p.sess===2)).map(r=>({date:r.date,score:r.parts.filter(p=>p.sess===2).reduce((a,p)=>a+p.score,0),s1:r.parts.filter(p=>p.sess===1).reduce((a,p)=>a+p.score,0)}))}
+const ppT=()=>st.target2||0;
+function ppExp(d){const H=s2Hist(),T=ppT();if(!T)return null;const first=H.length?H[H.length-1]:null;const s0=first?first.score:Math.round(T*0.6),d0=first?first.date:st.set.since,dT=addD(st.set.exam,-30);
+  if(d>=dT)return T;const tot=Math.max(1,daysBetween(d0,dT)),k=Math.max(0,Math.min(1,daysBetween(d0,d)/tot));return Math.round(s0+(Math.max(T,s0)-s0)*k)}
+function ppState(){const H=s2Hist(),last=H[0],S1=s1Hist()[0],exp=ppExp(dkey);
+  if(S1&&S1.score<(typeof S1_MIN!=='undefined'?S1_MIN:24))return{c:'red',t:'Session 1 below the pass mark: fix this first',exp,last};
+  if(!ppT())return{c:'grey',t:'Set your Session 2 target (Today → Session 2 box)',exp,last};
+  if(!last)return{c:'grey',t:'Take a full mock on Saturday to see if you are on track',exp,last};
   return last.score>=exp?{c:'green',t:'On track',exp,last}:last.score>=exp-10?{c:'yellow',t:'A little behind',exp,last}:{c:'red',t:'Behind: plan changed for this week',exp,last}}
-function ppGoals(S){const T=s1Topics(),w=T.weak[0],wk=d=>d>addD(dkey,-7);const n1=(st.fmHist||[]).filter(r=>r.kind==='s1'&&wk(r.date)).length,need1=S.c==='red'?3:2;
+function ppGoals(S){const M=(typeof marksFinder==='function'?marksFinder():[]).filter(m=>m.s==='GA'||m.s==='English'),w=M[0],wk=d=>d>addD(dkey,-7);
+  const nF=(st.fmHist||[]).filter(r=>r.kind==='full'&&wk(r.date)).length,needF=S.c==='red'?2:1;
   let nights=0;for(let i=0;i<7;i++){const d=addD(dkey,-i);if(totMin(d)>=60||(typeof habitDay==='function'&&habitDay(d)==='done'))nights++}
-  const g=[];if(w)g.push({t:`${w.t}: get to 80% right (now ${Math.round(w.acc*100)}%)`,ok:w.acc>=0.8,act:`data-s1d="${esc(w.s)}|${esc(w.t)}"`,btn:'Drill'});else g.push({t:'Practise every exam topic at least once',ok:false});
-  g.push({t:`${need1} Session 1 tests this week (${n1} done)`,ok:n1>=need1,act:'id="ppS1"',btn:'Start one'});g.push({t:`Study on 6 of 7 days (${nights} so far)`,ok:nights>=6});return g}
+  const g=[];if(w)g.push({t:`${SUBN[w.s]||w.s}: ${w.t} (${w.acc==null?'not practised yet':Math.round(w.acc*100)+'% right'}, about ${w.gain} marks to gain)`,ok:w.acc!=null&&w.acc>=0.8,act:`data-mf="${esc(w.s)}|${esc(w.t)}"`,btn:'Practise 10'});
+  else g.push({t:'Practise every GA and English topic at least once',ok:false});
+  g.push({t:`${needF} full mock${needF>1?'s':''} this week (${nF} done)`,ok:nF>=needF,act:'id="ppFM"',btn:'Start a full mock'});g.push({t:`Study on 6 of 7 days (${nights} so far)`,ok:nights>=6});return g}
 function ppBox(full){const S=ppState(),G=ppGoals(S),stg=ppStages(),cur=stg.findIndex(x=>dkey<=x.to),left=examDays();const col={green:'#59d499',yellow:'#f0c674',red:'#ff6b6b',grey:'#8a8f98'}[S.c];
   const light=`<span class="ppLight" style="background:${col}"></span>`;
-  if(!full)return `<div class="panel" id="ppMini" style="margin:12px 0;border-left:4px solid ${col};display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div>${light}<b>My Pass Path:</b> ${esc(S.t)}${S.last?` <span class="small">(Session 1: ${S.last.score}, aim now ${S.exp})</span>`:''}</div><button class="btn ghost" type="button" id="ppOpen">See my road</button></div>`;
+  if(!full)return `<div class="panel" id="ppMini" style="margin:12px 0;border-left:4px solid ${col};display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div>${light}<b>My Pass Path:</b> ${esc(S.t)}${S.last&&S.exp!=null?` <span class="small">(Session 2: ${S.last.score}/150, aim now ${S.exp})</span>`:''}</div><button class="btn ghost" type="button" id="ppOpen">See my road</button></div>`;
   return `<div class="panel" id="ppBox" style="margin-bottom:18px;border-top:4px solid ${col}"><h2>🛣️ My Pass Path</h2>
-   <p style="margin:4px 0">${light}<b>${esc(S.t)}</b>${S.last?` · last Session 1: <b>${S.last.score}/120</b> · where you should be now: <b>${S.exp}</b>`:''}</p>
+   <p style="margin:4px 0">${light}<b>${esc(S.t)}</b>${S.last?` · last Session 2: <b>${S.last.score}/150</b>`:''}${S.exp!=null&&S.last?` · where you should be now: <b>${S.exp}</b>`:''}</p>
    <p class="small" style="margin:4px 0 10px">${left} days to the exam (${esc(fmtDate(st.set.exam))}${st.set.examSet?'':', estimate until SSC gives the date'}).</p>
-   <div class="ppRoad">${stg.map((x,i)=>`<div class="ppSt${i===cur?' now':i<cur?' past':''}"><b>${i+1}. ${esc(x.n)}</b><span class="small">until ${esc(fmtDate(x.to))}</span><span class="small">${esc(x.why)}</span><span class="small">Checkpoint: ${i<3?`Session 1 = ${ppExp(x.to)}/120`:'full mock above your target'}</span></div>`).join('')}</div>
+   <div class="ppRoad">${stg.map((x,i)=>`<div class="ppSt${i===cur?' now':i<cur?' past':''}"><b>${i+1}. ${esc(x.n)}</b><span class="small">until ${esc(fmtDate(x.to))}</span><span class="small">${esc(x.why)}</span><span class="small">Checkpoint: ${ppT()?`Session 2 = ${ppExp(x.to)}/150`:'set your Session 2 target'}${i===0?' · Session 1 safely above 70':''}</span></div>`).join('')}</div>
    <h3 style="margin:14px 0 6px">This week's 3 goals</h3>${G.map(g=>`<div class="ppG"><span>${g.ok?'✅':'⬜'}</span><div>${esc(g.t)}${g.act&&!g.ok?`<br><button class="btn ghost" type="button" style="margin-top:6px;padding:6px 12px" ${g.act}>${g.btn}</button>`:''}</div></div>`).join('')}
-   ${S.c==='red'?'<p class="small" style="margin-top:8px"><b>Plan changed:</b> 3 Session 1 tests this week instead of 2, and a 10-question drill on your weakest topic every night.</p>':''}
+   ${S.c==='red'?'<p class="small" style="margin-top:8px"><b>Plan changed:</b> 2 full mocks this week, and 10 GA or English questions on your weakest topic every night.</p>':''}
    <div class="row" style="justify-content:flex-start;margin-top:12px"><button class="btn" type="button" id="rhOpen">🎓 Exam-day rehearsal</button></div></div>`}
 
 /* ---------- 10. Exam-day rehearsal ---------- */
-const RH=['Admit card printed. Compensatory (extra) time is written on it','ORIGINAL disability certificate (a photocopy is not accepted)','Original photo ID (Aadhaar or similar) + 2 passport photos','Reach the centre 60 minutes early. Know the route','Session 1: never leave a blank. Session 2: answer only if you can cut out 2 options','If panic comes: 3 slow breaths, then the next question'];
+const RH=['Admit card printed. Compensatory (extra) time is written on it','ORIGINAL disability certificate (a photocopy is not accepted)','Original photo ID (Aadhaar or similar) + 2 passport photos','Reach the centre 60 minutes early. Know the route','Session 1: never leave a blank. Session 2 (decides your rank): answer only if you can cut out 2 options','If panic comes: 3 slow breaths, then the next question'];
 function rhOpen(){const b=pxBox(`<h2>🎓 Exam-day rehearsal</h2><p class="small">Do this like the real day. Tick each one, then sit the full mock with your extra time.</p>${RH.map((t,i)=>`<label class="pwdCk"><input type="checkbox" data-rh="${i}"> ${esc(t)}</label>`).join('')}
   <div class="row" style="justify-content:flex-start;gap:8px;margin-top:12px"><button class="btn" type="button" id="rhGo" disabled>Start the rehearsal mock</button><button class="btn ghost" type="button" id="rhX">Close</button></div>`);
   const upd=()=>{$('rhGo').disabled=[...b.querySelectorAll('[data-rh]')].some(c=>!c.checked)};b.querySelectorAll('[data-rh]').forEach(c=>c.onchange=upd);
@@ -2661,9 +2674,9 @@ try{const _gWk=weekReview;weekReview=function(){let h=_gWk();try{const W=weekSum
 const _gTod=drawPlusToday;drawPlusToday=function(){_gTod();try{['ppMini','afterBox','vsBox'].forEach(i=>{const o=$(i);if(o)o.remove()});const a=document.querySelector('#today .hello');if(a)a.insertAdjacentHTML('afterend',ppBox(false));
   const s2=$('s2Box')||$('s1Box');if(s2)s2.insertAdjacentHTML('afterend',afterBox()+vsBox())}catch(e){}};
 const _gMy=drawMyDay;drawMyDay=function(){_gMy.apply(this,arguments);try{const el=$('mydayBody');if(!el)return;['ppBox','easyBox'].forEach(i=>{const o=$(i);if(o)o.remove()});el.insertAdjacentHTML('afterbegin',ppBox(true)+easyBox())}catch(e){}};
-document.addEventListener('click',e=>{const t=e.target.closest('#ppOpen,#ppS1,#rhOpen,[data-wrote],[data-explain],[data-easy]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('#ppOpen,#ppFM,#rhOpen,[data-wrote],[data-explain],[data-easy]');if(!t)return;
   if(t.id==='ppOpen'){gTab('myday');setTimeout(()=>{const b=$('ppBox');if(b)b.scrollIntoView({behavior:'smooth'})},200);return}
-  if(t.id==='ppS1'){fmStart('s1');return}if(t.id==='rhOpen'){rhOpen();return}
+  if(t.id==='ppFM'){fmStart('full');return}if(t.id==='rhOpen'){rhOpen();return}
   if(t.dataset.wrote){st.wrote[t.dataset.wrote]=dkey;save();drawPlusToday();return}
   if(t.dataset.explain){explainOpen(t.dataset.explain);return}
   if(t.dataset.easy){easyOn(t.dataset.easy==='on');return}});
@@ -2705,7 +2718,7 @@ window.__mts={any:(a)=>any(a),startQuiz:(a,b,c)=>startQuiz(a,b,c),score:()=>({..
 
 /* ---------- Night plan + habit builder (sleep 7 PM, study 1–6 AM; Saturday night = full sleep) ---------- */
 st.sleepOn=st.sleepOn||{};
-const RT_NIGHT=[{id:'sleep',label:'Go to sleep (wake at 1 AM)',from:'19:00',to:'01:00'},{id:'am',label:'Night study 1: wake check + new topics',from:'01:00',to:'03:15'},{id:'mock',label:'Daily mock test',from:'03:30',to:'04:00'},{id:'pm',label:'Night study 2: Mentor mistakes + revision + State GK quiz',from:'04:00',to:'06:00'}];
+const RT_NIGHT=[{id:'sleep',label:'Go to sleep (wake at 1 AM)',from:'19:00',to:'01:00'},{id:'am',label:'Night study 1: GA + English (Session 2 decides your rank)',from:'01:00',to:'03:15'},{id:'mock',label:'Daily mock test',from:'03:30',to:'04:00'},{id:'pm',label:'Night study 2: Maths/Reasoning drill + mistakes + State GK quiz',from:'04:00',to:'06:00'}];
 const RT_DAY=[{id:'am',label:'Morning study',from:'04:00',to:'07:00'},{id:'mock',label:'Daily mock test',from:'18:00',to:'18:30'},{id:'pm',label:'Evening study',from:'20:00',to:'23:00'}];
 const isNight=()=>!!(st.set.blocks||[]).find(b=>b.id==='sleep');
 const isRest=d=>isNight()&&new Date(d+'T12:00:00').getDay()===0;
@@ -2735,6 +2748,8 @@ const _clkTod=drawPlusToday;drawPlusToday=function(){_clkTod();try{const o=$('cl
 document.addEventListener('click',e=>{const t=e.target.closest('[data-rtuse],[data-rtsleep]');if(!t)return;
   if(t.dataset.rtsleep){st.sleepOn[dkey]=true;save();try{speak('Good night. See you at 1 AM.')}catch(e){}refreshAll();return}
   const v=t.dataset.rtuse;if(v==='no'){st.set.nightAsked=true;save();refreshAll();return}rtUse(v==='night')});
+
+try{(st.set.blocks||[]).forEach(b=>{if(b.label==='Night study 1: wake check + new topics')b.label='Night study 1: GA + English (Session 2 decides your rank)';if(b.label==='Night study 2: Mentor mistakes + revision + State GK quiz')b.label='Night study 2: Maths/Reasoning drill + mistakes + State GK quiz'})}catch(e){}
 
 /* ================= SYNC between phone and PC (phone/PC app only) =================
    Progress is saved in a private GitHub gist ("MTS Study sync") using the person's own GitHub key (gist scope only). */

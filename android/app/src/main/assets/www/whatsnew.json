@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-11-29-s2rank",
+   "date": "29 Nov 2026",
+   "title": "Changed: Session 2 decides your rank",
+   "text": "SSC rule: Session 1 (Maths + Reasoning) only has to be passed — at least 24/120 for PwBD. Your rank comes only from Session 2 (GA + English, out of 150), and GA marks break ties. So the app now puts Session 2 first: set your Session 2 target on Today, and the Pass Path tracks Session 2. Night study 1 is now GA + English."
+  },
+  {
    "id": "2026-11-29-grow",
    "date": "29 Nov 2026",
    "title": "New: My Pass Path + 9 study helpers",
