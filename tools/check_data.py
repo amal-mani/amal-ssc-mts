@@ -82,7 +82,20 @@ if ex:
         for k in ('apply', 'notice', 'src'):
             if x.get(k) and not re.match(r'https://', x[k]): E.append(f'{w}: {k} not https')
         for pp in x.get('posts', []):
-            if len(pp) not in (4, 5) or (len(pp) == 5 and pp[4] not in ('em', 'en', 'chk')): E.append(f'{w}: post needs [cat,name,dept,tag,lang em|en|chk]')
+            if len(pp) not in (4, 5, 6) or (len(pp) >= 5 and pp[4] not in ('em', 'en', 'chk')): E.append(f'{w}: post needs [cat,name,dept,tag,lang em|en|chk,need?]')
+            if len(pp) == 6:
+                nd = pp[5]
+                if not isinstance(nd, dict): E.append(f'{w} {pp[0]}: need must be an object'); continue
+                if nd.get('edu') not in ('10', '12', 'iti', 'dip', 'deg', 'pg'): E.append(f'{w} {pp[0]}: need.edu must be 10|12|iti|dip|deg|pg')
+                for a in nd.get('also', []):
+                    if not (isinstance(a, dict) and re.match(r'^[a-z0-9-]+$', a.get('k', '')) and a.get('t')): E.append(f'{w} {pp[0]}: need.also items need k (a-z0-9-) and t')
+                b = nd.get('born')
+                if b is not None:
+                    try: assert len(b) == 2 and datetime.date.fromisoformat(b[0]) < datetime.date.fromisoformat(b[1])
+                    except Exception: E.append(f'{w} {pp[0]}: need.born must be [from,to] dates')
+                for k in nd.get('pwd', []):
+                    if k not in ('b', 'd', 'l', 'm', 'a', 'sld', 'id', 'mi'): E.append(f'{w} {pp[0]}: bad need.pwd code {k}')
+                if not str(nd.get('src', '')).startswith('https://'): E.append(f'{w} {pp[0]}: need.src must be the https page it came from')
 
 if E:
     print('PROBLEMS:', len(E)); [print(' -', e) for e in E[:60]]; sys.exit(1)

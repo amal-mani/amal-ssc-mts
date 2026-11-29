@@ -276,6 +276,13 @@ html.examlook #simBox .qimg,html.examlook #simBox .opt .pfig{color:#111}
 .mtChg{padding-left:18px;line-height:1.6}.mtSw{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.mtSw input{width:24px;height:24px}
 .mtAuto{display:block}.mtPlan{list-style:none;padding:0;margin:8px 0}.mtPlan li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.mtPlan li>span{min-width:0}.mtPlan li.done{opacity:.6}
 .actCol{display:flex;flex-direction:column;align-items:flex-end;gap:4px}.otherDev{white-space:nowrap;text-decoration:underline;color:var(--soft)}
+.elBox{margin:10px 0 12px;border-left:4px solid #59d499}
+.elForm{display:grid;gap:8px;margin:10px 0 14px;padding:14px;border:1px solid var(--line,#333);border-radius:12px}
+.elForm label{display:grid;gap:4px;font-size:15px}.elForm .elChk{display:flex;gap:8px;align-items:flex-start}
+.elSel{font:inherit;padding:8px;border-radius:8px;max-width:100%}
+.elSum{margin:10px 0 2px;font-size:15px}.elWhy{color:var(--mute,#aaa);margin-top:4px}
+.exNo{background:rgba(255,107,107,.15);color:#ff8f8f}.exChk{background:rgba(240,198,116,.15);color:#f0c674}
+.el-no{opacity:.75}
 </style>
 </head>
 <body>
@@ -2072,6 +2079,68 @@ function exToday(){const old=$('exRemind');if(old)old.remove();const due=EX.item
   hello.insertAdjacentHTML('afterend',`<div id="exRemind" class="panel exRem"><b>⏰ Application closing soon</b>${due.map(x=>`<div class="exRemRow"><div style="min-width:0">${esc(x.name)}<div class="small">Last date ${esc(exNice(x.end))} · <b>${esc(exLeft(x))}</b></div></div><button class="btn ghost" type="button" data-exgo="${esc(x.id)}">See</button></div>`).join('')}</div>`)}
 const _exTod=drawPlusToday;drawPlusToday=function(){_exTod();try{exToday()}catch(e){}};
 getData('exams.json').then(r=>r.json()).then(d=>{if(d&&Array.isArray(d.items)){EX=d;exDraw();exToday()}}).catch(()=>{});
+
+/* ---------- Am I eligible? (details stay on this device only) ---------- */
+st.elig=st.elig||null;let exAllPosts=false;
+const EL_EDU=[['10','10th (SSLC)'],['12','12th (Plus Two)'],['iti','ITI'],['dip','Diploma'],['deg','Degree'],['pg','PG (Master\'s)']];
+const EL_RANK={'10':1,'12':2,'iti':2,'dip':3,'deg':4,'pg':5};
+const EL_COMM=[['gen','General (no reservation)'],['obc','OBC'],['sc','SC'],['st','ST']];
+const EL_PWD=[['','No disability'],['sld','Specific learning disability'],['b','Blind / low vision'],['d','Deaf / hard of hearing'],['l','Locomotor / cerebral palsy'],['m','Multiple disability'],['o','Other']];
+const EL_NCA=/ezhava|billava|thiyya|muslim|dheevara|lc[\/-]?ai|lc\/ai|sccc|viswakarma|nadar|hindu nadar|siuc|ews|kudumbi|dheevara/i;
+function elAge(dob,on){if(!dob)return null;const a=new Date(dob+'T12:00:00'),b=new Date(on+'T12:00:00');let y=b.getFullYear()-a.getFullYear();if(b.getMonth()<a.getMonth()||(b.getMonth()===a.getMonth()&&b.getDate()<a.getDate()))y--;return y}
+/* returns {ok:'yes'|'no'|'check', why:[...]} */
+function elCheck(p,x){const e=st.elig;if(!e)return{ok:'check',why:[]};const t=String(p[3]||''),why=[];let no=false;
+  if(/ex-?servicemen/i.test(t)&&!e.ex){no=true;why.push('Only for ex-servicemen')}
+  if(/staff|by transfer|society category/i.test(t)){no=true;why.push('Only for people already working there')}
+  if(/\bonly st\b|\bst only\b/i.test(t)&&e.comm!=='st'){no=true;why.push('Only for ST')}
+  if(/\bonly sc\b|\bsc only\b|, sc only/i.test(t)&&e.comm!=='sc'){no=true;why.push('Only for SC')}
+  if(/only/i.test(t)&&EL_NCA.test(t)&&!/\bsc\b|\bst\b/i.test(t)){if(e.comm!=='obc'){no=true;why.push('Only for one community: '+t.replace(/^only\s*/i,''))}else why.push('Only for: '+t.replace(/^only\s*/i,'')+'. Apply only if this is your community.')}
+  const n=p[5];if(no)return{ok:'no',why};
+  if(!n||typeof n!=='object'){why.unshift('Qualification not checked yet. Read the notice.');return{ok:'check',why}}
+  if(n.edu&&(EL_RANK[e.edu]||0)<(EL_RANK[n.edu]||0)){no=true;why.push('Needs '+(EL_EDU.find(z=>z[0]===n.edu)||['',n.edu])[1])}
+  if((n.edu==='iti'||n.edu==='dip')&&e.edu!==n.edu&&(EL_RANK[e.edu]||0)<4){no=true;if(!why.length)why.push('Needs '+(EL_EDU.find(z=>z[0]===n.edu)||['',n.edu])[1])}
+  (n.also||[]).forEach(a=>{if(!(e.has&&e.has[a.k])){no=true;why.push('Needs '+a.t)}});
+  if(n.born&&e.dob){const top=e.comm==='sc'||e.comm==='st'?5:e.comm==='obc'?3:0,pw=e.pwd&&e.pwd!==''?15:0;
+    const lo=n.born[0],hi=n.born[1];const upper=(+hi.slice(0,4))-(+lo.slice(0,4))+18,rel=Math.max(0,Math.min(top+pw,50-upper));const loR=String(+lo.slice(0,4)-rel)+lo.slice(4);
+    if(e.dob>hi){no=true;why.push('Too young: must be born on or before '+exNice(hi))}
+    else if(e.dob<loR){no=true;why.push('Age limit crossed: must be born on or after '+exNice(lo))}
+    else if(e.dob<lo)why.push('Over the normal age limit. You can apply only with your '+(pw?'PwD':'community')+' age relaxation. Check the notice.')}
+  else if(n.born&&!e.dob)why.push('Add your date of birth to check the age limit.');
+  if(e.pwd&&n.pwd&&!n.pwd.includes(e.pwd))why.push('PwD reservation here is only for some disabilities, not yours. You can still apply in the general list.');
+  return no?{ok:'no',why}:{ok:'yes',why}}
+function elForm(){const e=st.elig||{edu:'',comm:'',dob:'',pwd:'',ex:false,has:{}};const certs=[];const seen={};
+  EX.items.forEach(x=>(x.posts||[]).forEach(p=>{const n=p[5];if(n&&n.also)n.also.forEach(a=>{if(!seen[a.k]){seen[a.k]=1;certs.push(a)}})}));
+  const sel=(id,opts,v)=>`<select id="${id}" class="elSel">${opts.map(([k,t])=>`<option value="${k}"${k===v?' selected':''}>${esc(t)}</option>`).join('')}</select>`;
+  return `<div class="elForm" id="elForm"><h3>My details</h3><p class="small">Saved only on this device. Never sent anywhere. Use the same details as your Kerala PSC profile.</p>
+  <label>Highest education ${sel('elEdu',[['','Choose…'],...EL_EDU],e.edu)}</label>
+  <label>Community ${sel('elComm',[['','Choose…'],...EL_COMM],e.comm)}</label>
+  <label>Date of birth <input type="date" id="elDob" class="elSel" value="${esc(e.dob||'')}"></label>
+  <label>Disability ${sel('elPwd',EL_PWD,e.pwd||'')}</label>
+  <label class="elChk"><input type="checkbox" id="elEx"${e.ex?' checked':''}> I am an ex-serviceman</label>
+  ${certs.length?`<p class="small" style="margin:10px 0 4px"><b>Courses I have</b> (tick only if you have the certificate)</p>${certs.map(a=>`<label class="elChk"><input type="checkbox" data-elhas="${esc(a.k)}"${e.has&&e.has[a.k]?' checked':''}> ${esc(a.t)}</label>`).join('')}`:''}
+  <div class="row" style="justify-content:flex-start;margin-top:10px"><button class="btn" type="button" id="elSave">Save</button>${st.elig?'<button class="btn ghost" type="button" id="elClose">Close</button>':''}</div></div>`}
+function elPanel(){const e=st.elig;if(!e)return `<div class="panel elBox"><b>Show only posts I can apply for</b><p class="small">Many Kerala PSC posts are only for one community, only for staff, or need a special course. Tell the app your details once, and it hides the posts you cannot apply for.</p><button class="btn" type="button" id="elOpen">Set my details</button></div>`;
+  const ed=(EL_EDU.find(z=>z[0]===e.edu)||['','?'])[1],cm=(EL_COMM.find(z=>z[0]===e.comm)||['','?'])[1];
+  return `<div class="panel elBox"><b>✓ Showing posts for you</b><div class="small">${esc(ed)} · ${esc(cm)}${e.dob?' · Age '+elAge(e.dob,dkey):''}${e.pwd?' · PwD':''}</div>
+  <div class="row" style="justify-content:flex-start;margin-top:8px;gap:8px"><button class="btn ghost" type="button" id="elOpen">Change my details</button><button class="chip" type="button" id="elAll" aria-pressed="${exAllPosts}">Also show posts I can't apply for</button></div></div>`}
+function elPosts(x){const ps=x.posts||[];if(!st.elig||!ps.length)return null;const r=ps.map(p=>({p,c:elCheck(p,x)}));
+  const yes=r.filter(z=>z.c.ok==='yes'),chk=r.filter(z=>z.c.ok==='check'),no=r.filter(z=>z.c.ok==='no');
+  const row=z=>`<div class="exPost el-${z.c.ok}"><div><b>${esc(z.p[1])}</b><div class="small">Cat. ${esc(z.p[0])} · ${esc(z.p[2])}</div>${z.p[4]?`<div class="small exLang">🗣 ${esc(exLang[z.p[4]]||z.p[4])}</div>`:''}${z.c.why.length?`<div class="small elWhy">${z.c.why.map(esc).join('<br>')}</div>`:''}</div><span class="exTag ${z.c.ok==='yes'?'exAll':z.c.ok==='no'?'exNo':'exChk'}">${z.c.ok==='yes'?'✓ You can apply':z.c.ok==='no'?'✗ Not for you':'? Check notice'}</span></div>`;
+  const sum=`<div class="elSum"><b>${yes.length}</b> you can apply for · <b>${chk.length}</b> to check · <b>${no.length}</b> not for you</div>`;
+  const body=(yes.length||chk.length?yes.concat(chk).map(row).join(''):'<p class="small">No post in this list is open for you.</p>')+(no.length?(exAllPosts?`<h4 class="small" style="margin:12px 0 4px">Not for you</h4>${no.map(row).join('')}`:`<p class="small">${no.length} post${no.length>1?'s':''} hidden because you can't apply.</p>`):'');
+  return {sum,html:`<details class="exPosts" open><summary>Posts for you</summary>${body}</details>`,yes:yes.length+chk.length}}
+const _exCardEl=exCard;exCard=function(x){let h=_exCardEl(x);const r=elPosts(x);if(!r)return h;
+  h=h.replace(/<details class="exPosts">[\s\S]*?<\/details>/,r.sum+r.html);return h};
+const _exDrawEl=exDraw;exDraw=function(){_exDrawEl();const box=$('exBox');if(!box)return;const h=box.querySelector('h2');if(h&&!$('elWrap')){const w=document.createElement('div');w.id='elWrap';w.innerHTML=elPanel();const p=h.nextElementSibling;(p||h).insertAdjacentElement('afterend',w)}};
+document.addEventListener('click',e=>{const t=e.target;if(!t||!t.id)return;
+  if(t.id==='elOpen'){const w=$('elWrap');if(w)w.innerHTML=elForm();return}
+  if(t.id==='elClose'){exDraw();return}
+  if(t.id==='elAll'){exAllPosts=!exAllPosts;exDraw();return}
+  if(t.id==='elSave'){const edu=$('elEdu').value,comm=$('elComm').value;if(!edu||!comm){alert('Please choose your education and community.');return}
+    const has={};document.querySelectorAll('[data-elhas]').forEach(c=>{if(c.checked)has[c.dataset.elhas]=true});
+    st.elig={edu,comm,dob:$('elDob').value||'',pwd:$('elPwd').value,ex:$('elEx').checked,has};save();exDraw();try{drawPlusToday()}catch(e){}}});
+/* reminders on Today: skip Kerala PSC batches with no post for you */
+const _exTodEl=exToday;exToday=function(){_exTodEl();const box=$('exRemind');if(!box||!st.elig)return;box.querySelectorAll('[data-exgo]').forEach(b=>{const x=EX.items.find(i=>i.id===b.dataset.exgo);const r=x&&elPosts(x);if(r&&r.yes===0){const row=b.closest('.exRemRow');if(row)row.remove()}});if(!box.querySelector('.exRemRow'))box.remove()};
 
 /* ================= MENTOR: study monitor + mock analysis + auto coach (+ optional AI) ================= */
 st.coach=st.coach||{m:{},cur:null,hist:[]};st.act=st.act||[];
