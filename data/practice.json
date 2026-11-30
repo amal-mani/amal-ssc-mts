@@ -270,19 +270,19 @@
      "t": "Spelling",
      "q": "Choose the correct spelling.",
      "o": [
-      "Necessary",
-      "Neccessary",
-      "Necesary",
-      "Neccesary"
+      "Accommodate",
+      "Acommodate",
+      "Accomodate",
+      "Acomodate"
      ],
      "a": 0,
-     "e": "Necessary has one C and double S: ne-C-e-SS-ary.",
-     "ml": "ഒരു C, രണ്ട് S: Necessary.",
+     "e": "Accommodate has double C and double M: a-CC-o-MM-odate.",
+     "ml": "രണ്ട് C, രണ്ട് M: Accommodate.",
      "w": [
       "",
-      "Two Cs is wrong.",
-      "It needs double S.",
-      "Two Cs and one S is wrong."
+      "It needs double C.",
+      "It needs double M.",
+      "It needs double C and double M."
      ]
     },
     {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "exam": "SSC MTS 2025, held 4–19 February 2026",
  "sources": [
   {
@@ -231,6 +231,11 @@
    "date": "2026-11-26",
    "exam": "SSC MTS 2025 (Feb 2026)",
    "what": "pattern updated; 24 voice/narration, 3 reading passages, 14 culture and 12 sports questions added"
+  },
+  {
+   "date": "2026-12-01",
+   "exam": "SSC MTS 2023 (Sep 2023)",
+   "what": "past-year pattern for 2023 added (1 Sep and 6 Sep shift 1)"
   }
  ],
  "years": {
@@ -635,6 +640,208 @@
    "src": [
     "https://www.studyiq.com/articles/ssc-mts-analysis-2024-for-30th-september-all-sets-shift-difficulty-level",
     "https://www.collegedekho.com/news/ssc-mts-exam-analysis-14-october-2024-shift-wise-difficulty-level-topics-with-high-weightage-58584"
+   ]
+  },
+  "2023": {
+   "exam": "SSC MTS 2023, held 1–14 Sep 2023 (one shift each from 1 Sep and 6 Sep)",
+   "Quant": [
+    [
+     "Speed and trains",
+     2
+    ],
+    [
+     "Data interpretation",
+     2
+    ],
+    [
+     "Simple interest",
+     2
+    ],
+    [
+     "Profit and loss",
+     2
+    ],
+    [
+     "Number system",
+     2
+    ],
+    [
+     "Ratio",
+     2
+    ],
+    [
+     "Mixture",
+     2
+    ],
+    [
+     "Percentage",
+     1
+    ],
+    [
+     "Simplification",
+     1
+    ],
+    [
+     "Time and work",
+     1
+    ],
+    [
+     "Discount",
+     1
+    ],
+    [
+     "Mensuration",
+     1
+    ],
+    [
+     "Algebra",
+     1
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Coding-decoding",
+     4
+    ],
+    [
+     "Number series",
+     2
+    ],
+    [
+     "Syllogism",
+     2
+    ],
+    [
+     "Mirror image",
+     2
+    ],
+    [
+     "Figure series",
+     2
+    ],
+    [
+     "Analogy",
+     2
+    ],
+    [
+     "Paper cutting",
+     2
+    ],
+    [
+     "Dictionary order",
+     3
+    ],
+    [
+     "Direction",
+     2
+    ],
+    [
+     "Alphabet series",
+     1
+    ],
+    [
+     "Odd one out",
+     1
+    ],
+    [
+     "Classification",
+     1
+    ],
+    [
+     "Hidden figure",
+     1
+    ],
+    [
+     "Order and ranking",
+     1
+    ],
+    [
+     "Venn diagram",
+     1
+    ]
+   ],
+   "GA": [
+    [
+     "Static GK",
+     5
+    ],
+    [
+     "Current affairs",
+     4
+    ],
+    [
+     "Polity",
+     3
+    ],
+    [
+     "Geography",
+     2
+    ],
+    [
+     "Economy",
+     2
+    ],
+    [
+     "History",
+     2
+    ],
+    [
+     "Miscellaneous",
+     3
+    ]
+   ],
+   "English": [
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Error spotting",
+     5
+    ],
+    [
+     "Synonyms",
+     2
+    ],
+    [
+     "Antonyms",
+     2
+    ],
+    [
+     "Sentence improvement",
+     2
+    ],
+    [
+     "Fill in the blanks",
+     2
+    ],
+    [
+     "Idioms",
+     2
+    ],
+    [
+     "One word substitution",
+     2
+    ],
+    [
+     "Spelling",
+     2
+    ],
+    [
+     "Para jumble",
+     1
+    ]
+   ],
+   "gaKinds": [
+    "Static GK (books and authors, temples, dances, musicians) was the biggest part",
+    "Polity questions asked about Articles (for example Article 41, 44 and 149)",
+    "Current affairs about 3–4 questions",
+    "Books and authors came up many times"
+   ],
+   "note": "The two pages give ranges (like 1–2), and their totals do not match the full section. Use this as a guide to which topics come up, not exact counts.",
+   "src": [
+    "https://www.practicemock.com/blog/?p=58688",
+    "https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-mts/ssc-details/analysis-of-weightage-of-topics-based-on-previous-year-questions"
    ]
   }
  }
