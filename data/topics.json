@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "daily": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Square of a number ending in 5",
+     "text": "Take the first part, multiply by the next number, then write 25. 65² → 6 × 7 = 42 → 4225."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Find the missing number in a series",
+     "text": "First look at the gaps. If the gaps are not equal, look at the gaps of the gaps. Example: 2, 5, 10, 17 → gaps 3, 5, 7."
+    },
+    {
+     "s": "English",
+     "title": "Each / every = singular",
+     "text": "Each student has a book. Every boy is here. Use has / is, not have / are."
+    },
+    {
+     "s": "GA",
+     "title": "Four eras in one line",
+     "text": "Vikram Samvat 58 BCE, Saka 78 CE, Gupta 320 CE, Harsha 606 CE."
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "items": [
@@ -428,6 +453,22 @@
     "\"I\" before the verb, \"me\" after: I called him. He called me.",
     "Possessive pronouns stand alone: my book → the book is mine; your pen → the pen is yours.",
     "Each / every / either / neither → singular verb (has, is). Cattle, police, people → plural verb (are)."
+   ]
+  },
+  "GA5": {
+   "points": [
+    "After the Mauryas: Shunga dynasty (founder Pushyamitra Shunga), then Kanva dynasty (founder Vasudeva).",
+    "Satavahanas ruled the Deccan. Founder: Simuka. Greatest king: Gautamiputra Satakarni.",
+    "Kushanas: Kanishka started the Saka era (78 CE). The Fourth Buddhist Council was held in Kashmir in his time. Gandhara and Mathura art grew.",
+    "Gupta dynasty: founder Sri Gupta. Chandragupta I started the Gupta era (320 CE).",
+    "Samudragupta = \"Napoleon of India\". Harisena wrote his Prayag Prashasti (Allahabad Pillar).",
+    "Chandragupta II (Vikramaditya): Navaratnas incl. Kalidasa; Fa-Hien visited. Kumaragupta I founded Nalanda. Aryabhata wrote Aryabhatiya."
+   ],
+   "tricks": [
+    "Order after Mauryas: \"Shunga → Kanva\" — S comes before K, like in \"SK\".",
+    "Gupta kings in order: Sri → Chandra I → Samudra → Chandra II → Kumara → Skanda. Say \"Sri Chandra Samudra Chandra Kumara Skanda\".",
+    "Eras: Vikram 58 BCE, Saka 78 CE, Gupta 320 CE, Harsha 606 CE. Remember \"58-78-320-606\".",
+    "Chinese travellers: Fa-Hien → Chandragupta II; Hiuen Tsang → Harsha. \"F before H\" like the alphabet."
    ]
   }
  }

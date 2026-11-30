@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "passMark": 60,
  "quizzes": {
   "Quant0": [
@@ -2838,6 +2838,208 @@
      "\"Is\" is singular, but cattle is plural.",
      "\"Was\" is singular.",
      "\"Has\" is singular."
+    ]
+   }
+  ],
+  "GA5": [
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who founded the Shunga dynasty after the Mauryas?",
+    "o": [
+     "Pushyamitra Shunga",
+     "Vasudeva Kanva",
+     "Simuka",
+     "Kanishka"
+    ],
+    "a": 0,
+    "e": "Pushyamitra Shunga killed the last Maurya king Brihadratha and started the Shunga dynasty.",
+    "ml": "ശുംഗ വംശം സ്ഥാപിച്ചത് പുഷ്യമിത്ര ശുംഗൻ.",
+    "w": [
+     "",
+     "Vasudeva founded the Kanva dynasty.",
+     "Simuka founded the Satavahana dynasty.",
+     "Kanishka was a Kushana king."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who founded the Satavahana dynasty?",
+    "o": [
+     "Simuka",
+     "Gautamiputra Satakarni",
+     "Pushyamitra",
+     "Menander"
+    ],
+    "a": 0,
+    "e": "Simuka founded the Satavahana dynasty in the Deccan. Gautamiputra Satakarni was its greatest king.",
+    "ml": "ശാതവാഹന സ്ഥാപകൻ സിമുകൻ.",
+    "w": [
+     "",
+     "Gautamiputra Satakarni was the greatest king, not the founder.",
+     "Pushyamitra founded the Shungas.",
+     "Menander was an Indo-Greek king."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "The Saka era, used in the national calendar of India, started in:",
+    "o": [
+     "78 CE",
+     "58 BCE",
+     "320 CE",
+     "606 CE"
+    ],
+    "a": 0,
+    "e": "The Saka era started in 78 CE. It is linked to the Kushana king Kanishka.",
+    "ml": "ശക വർഷം തുടങ്ങിയത് 78 CE.",
+    "w": [
+     "",
+     "58 BCE is the Vikram Samvat.",
+     "320 CE is the Gupta era.",
+     "606 CE is the Harsha era."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "The Fourth Buddhist Council was held during the rule of:",
+    "o": [
+     "Kanishka",
+     "Ashoka",
+     "Ajatashatru",
+     "Harsha"
+    ],
+    "a": 0,
+    "e": "The Fourth Buddhist Council was held in Kashmir under Kanishka.",
+    "ml": "നാലാം ബുദ്ധമത സമ്മേളനം കനിഷ്കന്റെ കാലത്ത് കാശ്മീരിൽ.",
+    "w": [
+     "",
+     "The Third Council was under Ashoka.",
+     "The First Council was under Ajatashatru.",
+     "Harsha held an assembly at Kannauj, not this council."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who was the founder of the Gupta dynasty?",
+    "o": [
+     "Sri Gupta",
+     "Chandragupta I",
+     "Samudragupta",
+     "Skandagupta"
+    ],
+    "a": 0,
+    "e": "Sri Gupta founded the Gupta dynasty. Chandragupta I was its first great king.",
+    "ml": "ഗുപ്ത വംശ സ്ഥാപകൻ ശ്രീഗുപ്തൻ.",
+    "w": [
+     "",
+     "Chandragupta I started the Gupta era (320 CE).",
+     "Samudragupta was a great conqueror.",
+     "Skandagupta fought the Huns."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Which Gupta king is called the \"Napoleon of India\"?",
+    "o": [
+     "Samudragupta",
+     "Chandragupta II",
+     "Kumaragupta",
+     "Sri Gupta"
+    ],
+    "a": 0,
+    "e": "Historian V.A. Smith called Samudragupta the \"Napoleon of India\" because he won many wars.",
+    "ml": "സമുദ്രഗുപ്തൻ — ഇന്ത്യയുടെ നെപ്പോളിയൻ.",
+    "w": [
+     "",
+     "Chandragupta II had the title Vikramaditya.",
+     "Kumaragupta is linked to Nalanda.",
+     "Sri Gupta was the founder."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "The Prayag Prashasti (Allahabad Pillar inscription) of Samudragupta was written by:",
+    "o": [
+     "Harisena",
+     "Kalidasa",
+     "Banabhatta",
+     "Aryabhata"
+    ],
+    "a": 0,
+    "e": "Harisena, the court poet of Samudragupta, wrote the Prayag Prashasti.",
+    "ml": "പ്രയാഗ് പ്രശസ്തി എഴുതിയത് ഹരിസേനൻ.",
+    "w": [
+     "",
+     "Kalidasa was in the court of Chandragupta II.",
+     "Banabhatta was the court poet of Harsha.",
+     "Aryabhata was a mathematician."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "The Chinese traveller Fa-Hien (Faxian) came to India during the rule of:",
+    "o": [
+     "Chandragupta II",
+     "Harsha",
+     "Ashoka",
+     "Kanishka"
+    ],
+    "a": 0,
+    "e": "Fa-Hien visited India during the time of Chandragupta II (Vikramaditya).",
+    "ml": "ഫാഹിയാൻ വന്നത് ചന്ദ്രഗുപ്തൻ II-ന്റെ കാലത്ത്.",
+    "w": [
+     "",
+     "Hiuen Tsang came during Harsha's time.",
+     "No Chinese traveller is linked to Ashoka in exams.",
+     "Kanishka is not linked to Fa-Hien."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Nalanda University was founded by which Gupta king?",
+    "o": [
+     "Kumaragupta I",
+     "Samudragupta",
+     "Chandragupta I",
+     "Skandagupta"
+    ],
+    "a": 0,
+    "e": "Kumaragupta I founded Nalanda University in Bihar.",
+    "ml": "നളന്ദ സർവകലാശാല സ്ഥാപിച്ചത് കുമാരഗുപ്തൻ I.",
+    "w": [
+     "",
+     "Samudragupta is known for wars.",
+     "Chandragupta I started the Gupta era.",
+     "Skandagupta fought the Huns."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Kalidasa, the poet who wrote \"Abhijnanashakuntalam\", was in the court of:",
+    "o": [
+     "Chandragupta II",
+     "Samudragupta",
+     "Harsha",
+     "Kanishka"
+    ],
+    "a": 0,
+    "e": "Kalidasa was one of the Navaratnas (nine gems) in the court of Chandragupta II.",
+    "ml": "കാളിദാസൻ ചന്ദ്രഗുപ്തൻ II-ന്റെ നവരത്നങ്ങളിൽ ഒരാൾ.",
+    "w": [
+     "",
+     "Samudragupta had Harisena.",
+     "Harsha had Banabhatta.",
+     "Kanishka had Ashvaghosha."
     ]
    }
   ]
