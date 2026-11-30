@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -9186,6 +9186,72 @@
    ],
    "id": "bk-20261130-t7",
    "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Mizoram University, whose 21st convocation the President attended in November 2026, is in which city?",
+   "o": [
+    "Aizawl",
+    "Shillong",
+    "Imphal",
+    "Kohima"
+   ],
+   "a": 0,
+   "e": "Mizoram University is in Aizawl, the capital of Mizoram.",
+   "ml": "മിസോറം സർവകലാശാല ഐസോളിൽ.",
+   "w": [
+    "",
+    "Shillong is the capital of Meghalaya.",
+    "Imphal is the capital of Manipur.",
+    "Kohima is the capital of Nagaland."
+   ],
+   "id": "bk-st-20261201-1",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The new Kakdwip–Gangasagar rail line, with a bridge over the Hooghly, is in which state?",
+   "o": [
+    "West Bengal",
+    "Odisha",
+    "Bihar",
+    "Jharkhand"
+   ],
+   "a": 0,
+   "e": "Kakdwip and Gangasagar (Sagar Island) are in South 24 Parganas, West Bengal.",
+   "ml": "കാക്ദ്വീപ്–ഗംഗാസാഗർ പാത പശ്ചിമ ബംഗാളിൽ.",
+   "w": [
+    "",
+    "Odisha is south of West Bengal.",
+    "Bihar has no sea coast.",
+    "Jharkhand has no sea coast."
+   ],
+   "id": "bk-st-20261201-2",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Palmyra jaggery from which district of Tamil Nadu reached Europe for the first time?",
+   "o": [
+    "Erode",
+    "Madurai",
+    "Coimbatore",
+    "Tirunelveli"
+   ],
+   "a": 0,
+   "e": "PM Modi said in Mann Ki Baat that palmyra jaggery from Erode reached Europe.",
+   "ml": "ഈറോഡിലെ പനംചക്കര യൂറോപ്പിലെത്തി.",
+   "w": [
+    "",
+    "Madurai is not the one.",
+    "Coimbatore is not the one.",
+    "Tirunelveli is not the one."
+   ],
+   "id": "bk-st-20261201-3",
+   "added": "2026-12-01"
   }
  ],
  "vocab": [

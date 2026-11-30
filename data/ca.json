@@ -1,6 +1,346 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "days": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "cat": "Economy",
+     "title": "GDP grew 7.9% in July–September",
+     "text": "India's real GDP grew 7.9% in the second quarter (July–September) of 2026-27. Nominal GDP grew 12.5%. MoSPI released the data on 30 November.",
+     "gk": "MoSPI = Ministry of Statistics and Programme Implementation. Q2 = July to September."
+    },
+    {
+     "cat": "Banking",
+     "title": "Record FPI money in November",
+     "text": "Foreign portfolio investors (FPIs) put a record ₹1.54 lakh crore into Indian shares from 2 to 27 November 2026. The old monthly record was ₹60,358 crore in November 2020.",
+     "gk": "FPI = Foreign Portfolio Investor. They buy shares and bonds, not factories."
+    },
+    {
+     "cat": "Banking",
+     "title": "Public sector banks: CRAR 16.9%",
+     "text": "As of 30 September 2026, public sector banks had net NPA of about 0.3%, CRAR of 16.9% and Provision Coverage Ratio of 95%. They earned about ₹8 lakh crore profit in five and a half years.",
+     "gk": "NPA = Non-Performing Asset (bad loan). CRAR = Capital to Risk-weighted Assets Ratio."
+    },
+    {
+     "cat": "States",
+     "title": "Census 2027 starts in Goa on 1 December",
+     "text": "House-to-house population counting (Phase II) of Census 2027 runs in Goa from 1 December 2026 to 4 January 2027. About 40 questions will be asked for each person.",
+     "gk": "Census data is protected under the Census Act, 1948.",
+     "state": "Goa"
+    },
+    {
+     "cat": "States",
+     "title": "Kakdwip–Gangasagar rail line approved for survey",
+     "text": "A new rail line of about 34 km from Kakdwip to Gangasagar will have a 4.5 km bridge over the Hooghly river. The Final Location Survey is approved.",
+     "gk": "Gangasagar (Sagar Island) hosts the Gangasagar Mela, where the Ganga meets the Bay of Bengal.",
+     "state": "West Bengal"
+    },
+    {
+     "cat": "States",
+     "title": "President at Mizoram University convocation",
+     "text": "President Droupadi Murmu attended the 21st convocation of Mizoram University in Aizawl. It also closed the university's silver jubilee (25 years).",
+     "gk": "Aizawl is the capital of Mizoram.",
+     "state": "Mizoram"
+    },
+    {
+     "cat": "States",
+     "title": "Kokrajhar to become Assam's first horn-free city",
+     "text": "The Kokrajhar district administration will start a horn-free city drive in January 2027. Kokrajhar will be Assam's first horn-free city.",
+     "gk": "Kokrajhar is in the Bodoland Territorial Region of Assam.",
+     "state": "Assam"
+    },
+    {
+     "cat": "Awards",
+     "title": "First Bhupen Hazarika memorial award to Usha Mangeshkar",
+     "text": "Singer Usha Mangeshkar is the first person to get the Bhupen Hazarika memorial award, started by the Assam government.",
+     "gk": "Bhupen Hazarika got the Bharat Ratna in 2019 (after his death). He was called 'Sudhakantha'.",
+     "state": "Assam"
+    },
+    {
+     "cat": "States",
+     "title": "Vadnagar museum wins Red Dot 'Best of the Best'",
+     "text": "The Vadnagar Archaeological Experiential Museum won the Red Dot 'Best of the Best' design award in Berlin. It is the first Indian museum to win it. It has over 5,000 artefacts.",
+     "gk": "Vadnagar is in Mehsana district, Gujarat.",
+     "state": "Gujarat"
+    },
+    {
+     "cat": "Science",
+     "title": "Mission ANTARIKSH: ISRO's space training centre on Earth",
+     "text": "ISRO's Human Space Flight Centre (HSFC), Bengaluru, invited companies to run Mission ANTARIKSH. It will have Gaganyaan and Bharatiya Antariksh Station simulators and a Neutral Buoyancy Simulator.",
+     "gk": "Gaganyaan is India's first human spaceflight mission. HSFC is in Bengaluru.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "NIMHANS conference on suicide prevention",
+     "text": "NIMHANS, Bengaluru, holds the N-SPRITE international conference on suicide prevention from 30 November to 3 December 2026.",
+     "gk": "Tele-MANAS is the free 24x7 mental health helpline. Number: 14416.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "Palmyra jaggery from Erode reaches Europe",
+     "text": "Palmyra (panai) jaggery made in Erode reached Europe for the first time. PM Modi spoke about it in Mann Ki Baat (140th episode, 29 November).",
+     "gk": "The palmyra palm is the state tree of Tamil Nadu.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "Economy",
+     "title": "Power Ministers' Conference: target 1,297 GW",
+     "text": "At the Power Ministers' Conference in New Delhi, Minister Manohar Lal said India has 563 GW of power capacity, over 55% from non-fossil sources. The target is 1,297 GW by 2035-36.",
+     "gk": "Non-fossil sources = solar, wind, hydro and nuclear."
+    },
+    {
+     "cat": "Defence",
+     "title": "CyberEx-2026 cyber exercise",
+     "text": "HQ Integrated Defence Staff is running CyberEx-2026 from 30 November to 11 December 2026. Over 120 people from national agencies and the defence sector take part.",
+     "gk": "HQ IDS works under the Ministry of Defence."
+    },
+    {
+     "cat": "Defence",
+     "title": "42nd DRDO Directors' Conference",
+     "text": "Defence Minister Rajnath Singh spoke at the 42nd DRDO Directors' Conference in New Delhi on 30 November. He asked for faster work on AI, quantum and hypersonic technology.",
+     "gk": "DRDO = Defence Research and Development Organisation, set up in 1958."
+    },
+    {
+     "cat": "Important days",
+     "title": "World AIDS Day: 1 December",
+     "text": "World AIDS Day is on 1 December. The 2026 theme in India is \"Ending AIDS Starts with Access\". The national event is in New Delhi, run by NACO.",
+     "gk": "NACO = National AIDS Control Organisation. Global target: 95-95-95."
+    },
+    {
+     "cat": "Economy",
+     "title": "TRAI cuts long-distance call charge",
+     "text": "TRAI cut the highest domestic long-distance carriage charge from 35 paise to 6 paise per minute. The change starts on 1 January 2027.",
+     "gk": "TRAI = Telecom Regulatory Authority of India, set up in 1997."
+    },
+    {
+     "cat": "Sports",
+     "title": "Antonelli wins Qatar Grand Prix",
+     "text": "Kimi Antonelli (Mercedes, Italy) won the Qatar Grand Prix at Lusail. It was his 10th win of the season. He had already won the 2026 drivers' title.",
+     "gk": "Lusail is in Qatar."
+    },
+    {
+     "cat": "Sports",
+     "title": "Syed Modi badminton: Tanvi Sharma second",
+     "text": "At the Syed Modi International in Lucknow, Supanida Katethong (Thailand) beat India's Tanvi Sharma in the women's singles final.",
+     "gk": "Syed Modi International is a BWF Super 300 event held in Lucknow."
+    },
+    {
+     "cat": "History",
+     "title": "30 Nov: J.C. Bose born; B.N. Rau died",
+     "text": "Scientist Sir Jagadish Chandra Bose was born on 30 November 1858. Sir B.N. Rau, who made the first draft of the Constitution, died on 30 November 1953.",
+     "gk": "J.C. Bose invented the crescograph (measures plant growth). He founded Bose Institute, Kolkata, in 1917."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "India's real GDP growth in July–September 2026 (Q2 of 2026-27) was:",
+     "o": [
+      "7.9%",
+      "6.5%",
+      "8.4%",
+      "12.5%"
+     ],
+     "a": 0,
+     "e": "MoSPI said real GDP grew 7.9%. Nominal GDP grew 12.5%.",
+     "t": "Current affairs",
+     "ml": "2026-27 രണ്ടാം പാദത്തിൽ GDP വളർച്ച 7.9%.",
+     "w": [
+      "",
+      "6.5% is not right.",
+      "8.4% is not right.",
+      "12.5% is nominal GDP, not real GDP."
+     ]
+    },
+    {
+     "q": "Census 2027 house-to-house counting started on 1 December 2026 in which state?",
+     "o": [
+      "Goa",
+      "Kerala",
+      "Sikkim",
+      "Punjab"
+     ],
+     "a": 0,
+     "e": "Phase II counting in Goa runs from 1 December 2026 to 4 January 2027.",
+     "t": "Current affairs",
+     "ml": "Census 2027 ജനസംഖ്യാ കണക്കെടുപ്പ് ഗോവയിൽ ഡിസംബർ 1-ന് തുടങ്ങി.",
+     "w": [
+      "",
+      "Kerala was not named for this date.",
+      "Sikkim was not named for this date.",
+      "Punjab was not named for this date."
+     ]
+    },
+    {
+     "q": "Which city will be Assam's first horn-free city?",
+     "o": [
+      "Kokrajhar",
+      "Guwahati",
+      "Dibrugarh",
+      "Jorhat"
+     ],
+     "a": 0,
+     "e": "The Kokrajhar district administration will start the drive in January 2027.",
+     "t": "Current affairs",
+     "ml": "അസമിലെ ആദ്യ ഹോൺ-രഹിത നഗരം കൊക്രാജർ.",
+     "w": [
+      "",
+      "Guwahati is the biggest city, but not this one.",
+      "Dibrugarh is not this one.",
+      "Jorhat is not this one."
+     ]
+    },
+    {
+     "q": "Who got the first Bhupen Hazarika memorial award of the Assam government?",
+     "o": [
+      "Usha Mangeshkar",
+      "Asha Bhosle",
+      "Zubeen Garg",
+      "Anuradha Paudwal"
+     ],
+     "a": 0,
+     "e": "Singer Usha Mangeshkar is the first recipient.",
+     "t": "Current affairs",
+     "ml": "ആദ്യ ഭൂപൻ ഹസാരിക സ്മാരക പുരസ്കാരം ഉഷ മങ്കേഷ്കർക്ക്.",
+     "w": [
+      "",
+      "Asha Bhosle is her sister, but she did not get it.",
+      "Zubeen Garg did not get it.",
+      "Anuradha Paudwal did not get it."
+     ]
+    },
+    {
+     "q": "The Vadnagar Archaeological Museum, first Indian museum to win a Red Dot 'Best of the Best' award, is in which state?",
+     "o": [
+      "Gujarat",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Bihar"
+     ],
+     "a": 0,
+     "e": "Vadnagar is in Mehsana district, Gujarat.",
+     "t": "Current affairs",
+     "ml": "വഡ്‌നഗർ ഗുജറാത്തിലാണ്.",
+     "w": [
+      "",
+      "Rajasthan is wrong.",
+      "Madhya Pradesh is wrong.",
+      "Bihar has Nalanda, not Vadnagar."
+     ]
+    },
+    {
+     "q": "ISRO's Mission ANTARIKSH facility is linked to which ISRO centre?",
+     "o": [
+      "Human Space Flight Centre, Bengaluru",
+      "Satish Dhawan Space Centre, Sriharikota",
+      "Vikram Sarabhai Space Centre, Thiruvananthapuram",
+      "Space Applications Centre, Ahmedabad"
+     ],
+     "a": 0,
+     "e": "HSFC in Bengaluru invited companies to run this Earth-based training facility.",
+     "t": "Current affairs",
+     "ml": "മിഷൻ അന്തരിക്ഷ് — HSFC, ബെംഗളൂരു.",
+     "w": [
+      "",
+      "Sriharikota is the launch site.",
+      "VSSC makes rockets.",
+      "SAC Ahmedabad makes satellite payloads."
+     ]
+    },
+    {
+     "q": "What is the number of Tele-MANAS, the free mental health helpline?",
+     "o": [
+      "14416",
+      "1098",
+      "112",
+      "1930"
+     ],
+     "a": 0,
+     "e": "Tele-MANAS number is 14416. It works 24x7.",
+     "t": "Current affairs",
+     "ml": "ടെലി-മനസ് നമ്പർ 14416.",
+     "w": [
+      "",
+      "1098 is Childline.",
+      "112 is the emergency number.",
+      "1930 is the cyber crime helpline."
+     ]
+    },
+    {
+     "q": "India's installed power capacity target for 2035-36, given at the Power Ministers' Conference, is:",
+     "o": [
+      "1,297 GW",
+      "563 GW",
+      "500 GW",
+      "1,000 GW"
+     ],
+     "a": 0,
+     "e": "Installed capacity now is 563 GW. The target is 1,297 GW by 2035-36.",
+     "t": "Current affairs",
+     "ml": "2035-36 ലക്ഷ്യം 1,297 GW.",
+     "w": [
+      "",
+      "563 GW is today's capacity.",
+      "500 GW is the 2030 non-fossil target.",
+      "1,000 GW is not right."
+     ]
+    },
+    {
+     "q": "World AIDS Day is observed on:",
+     "o": [
+      "1 December",
+      "1 November",
+      "10 December",
+      "3 December"
+     ],
+     "a": 0,
+     "e": "World AIDS Day is on 1 December. 2026 theme: \"Ending AIDS Starts with Access\".",
+     "t": "Current affairs",
+     "ml": "ലോക എയ്ഡ്സ് ദിനം ഡിസംബർ 1.",
+     "w": [
+      "",
+      "1 November is Kerala Piravi.",
+      "10 December is Human Rights Day.",
+      "3 December is the International Day of Persons with Disabilities."
+     ]
+    },
+    {
+     "q": "Sir B.N. Rau, who died on 30 November 1953, is known for:",
+     "o": [
+      "Making the first draft of the Constitution",
+      "Inventing the crescograph",
+      "Founding the Bose Institute",
+      "Writing the national anthem"
+     ],
+     "a": 0,
+     "e": "B.N. Rau was the constitutional adviser and made the first draft in 1948.",
+     "t": "Current affairs",
+     "ml": "ബി.എൻ. റാവു ഭരണഘടനയുടെ ആദ്യ കരട് തയ്യാറാക്കി.",
+     "w": [
+      "",
+      "J.C. Bose invented the crescograph.",
+      "J.C. Bose founded the Bose Institute.",
+      "Tagore wrote the national anthem."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 30 November 2026",
+     "url": "https://cracktarget.com/current-affairs-30-november-2026/"
+    },
+    {
+     "name": "Topprs, Daily Current Affairs Notes 30 November 2026",
+     "url": "https://www.topprs.in/2026/11/daily-current-affairs-notes-30-november.html"
+    },
+    {
+     "name": "Ajmal IAS Academy, APSC Current Affairs 30 November",
+     "url": "https://ajmaliasacademy.in/30-november-apsc-current-affairs/"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "items": [

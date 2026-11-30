@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-11",
-   "name": "November 2026 (till 29 Nov)",
+   "name": "November 2026 (till 30 Nov)",
    "items": [
     {
      "cat": "States",
@@ -147,6 +147,46 @@
      "title": "India win Women's Asian Champions Trophy",
      "text": "India beat China 3–1 in the final at Bhopal on 28 November. It is India's fourth title, after 2016, 2023 and 2024. Deepika scored two goals.",
      "gk": "This is a women's hockey tournament. Bhopal is the capital of Madhya Pradesh."
+    },
+    {
+     "cat": "Economy",
+     "title": "GDP grew 7.9% in Q2 2026-27",
+     "text": "Real GDP, July–September. Nominal GDP grew 12.5%."
+    },
+    {
+     "cat": "Banking",
+     "title": "Record FPI inflow: ₹1.54 lakh crore",
+     "text": "Into Indian shares, 2–27 November. Old record: November 2020."
+    },
+    {
+     "cat": "States",
+     "title": "Census 2027 counting starts in Goa",
+     "text": "1 December 2026 to 4 January 2027."
+    },
+    {
+     "cat": "States",
+     "title": "Kokrajhar: Assam's first horn-free city",
+     "text": "Drive starts January 2027."
+    },
+    {
+     "cat": "States",
+     "title": "Vadnagar museum: first Indian museum with Red Dot 'Best of the Best'",
+     "text": "Vadnagar is in Mehsana, Gujarat."
+    },
+    {
+     "cat": "Science",
+     "title": "Mission ANTARIKSH",
+     "text": "ISRO HSFC Bengaluru: Earth-based human spaceflight training facility."
+    },
+    {
+     "cat": "Defence",
+     "title": "CyberEx-2026",
+     "text": "Cyber exercise by HQ Integrated Defence Staff, 30 Nov–11 Dec."
+    },
+    {
+     "cat": "Sports",
+     "title": "Antonelli wins Qatar GP",
+     "text": "His 10th win of 2026; already world champion."
     }
    ],
    "quiz": [
