@@ -18,7 +18,7 @@ import java.util.Calendar;
 
 /** Daily study reminders (routine blocks). They ring even when the app is closed, and come back after a restart. */
 public class Alarms extends BroadcastReceiver {
-    static final String PREFS = "mts", KEY = "alarms", CHANNEL = "study_alarm";
+    static final String PREFS = "mts", KEY = "alarms", CHANNEL = "study_alarm_ring2";
 
     static void save(Context c, String json) {
         c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putString(KEY, json).apply();
@@ -87,13 +87,8 @@ public class Alarms extends BroadcastReceiver {
         String from = intent.getStringExtra("from"), to = intent.getStringExtra("to");
         NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
         Uri sound = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM);
-        if (Build.VERSION.SDK_INT >= 26 && nm != null && nm.getNotificationChannel(CHANNEL) == null) {
-            NotificationChannel ch = new NotificationChannel(CHANNEL, "Study routine", NotificationManager.IMPORTANCE_HIGH);
-            ch.setDescription("Morning study, daily mock and evening study reminders");
-            ch.setSound(sound, new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_ALARM).build());
-            ch.enableVibration(true);
-            nm.createNotificationChannel(ch);
-        }
+        Sound.cleanOld(nm, "study_alarm");
+        Sound.channel(nm, CHANNEL, "Study routine", "Wake-up, daily mock and study reminders (the app plays the alarm sound itself)");
         // Night plan: Saturday night is a full-sleep rest night, so no 1 AM study reminder on Sunday
         boolean night = false; JSONArray all = saved(c);
         for (int k = 0; k < all.length(); k++) { JSONObject o = all.optJSONObject(k); if (o != null && "sleep".equals(o.optString("id"))) night = true; }
@@ -112,8 +107,10 @@ public class Alarms extends BroadcastReceiver {
         nb.setSmallIcon(android.R.drawable.ic_lock_idle_alarm).setContentTitle("MTS Study: " + (label == null ? "Study time" : label))
                 .setContentText(text).setStyle(new Notification.BigTextStyle().bigText(text))
                 .setContentIntent(tap).setAutoCancel(true).setCategory(Notification.CATEGORY_ALARM);
-        if (Build.VERSION.SDK_INT < 26) nb.setSound(sound).setPriority(Notification.PRIORITY_MAX).setDefaults(Notification.DEFAULT_VIBRATE);
+        if (Build.VERSION.SDK_INT < 26) nb.setPriority(Notification.PRIORITY_MAX);
         try { if (nm != null) nm.notify(500 + intent.getIntExtra("i", 0), nb.build()); } catch (SecurityException e) { }
         scheduleSaved(c);  // set tomorrow's reminders
+        // wake-up rings longer with the alarm tone; other reminders ring briefly
+        Sound.play(c, "am".equals(id), "am".equals(id) ? 9000 : 4000, goAsync());
     }
 }

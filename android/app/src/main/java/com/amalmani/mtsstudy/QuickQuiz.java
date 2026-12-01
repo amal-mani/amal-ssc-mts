@@ -19,7 +19,7 @@ import java.util.Locale;
 
 /** Pop-up quiz during work hours: one question as a notification; tapping it opens a small answer window. */
 public class QuickQuiz extends BroadcastReceiver {
-    static final String PREFS = "mtsqq", CHANNEL = "quick_quiz_sound", CHANNEL_QUIET = "quick_quiz_quiet", ACTION = "com.amalmani.mtsstudy.QUICK", DISMISS = "com.amalmani.mtsstudy.QUICK_LATER";
+    static final String PREFS = "mtsqq", CHANNEL = "quick_quiz_ring2", CHANNEL_QUIET = "quick_quiz_quiet", ACTION = "com.amalmani.mtsstudy.QUICK", DISMISS = "com.amalmani.mtsstudy.QUICK_LATER";
     static final int NOTE_ID = 700;
 
     static SharedPreferences p(Context c) { return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE); }
@@ -130,24 +130,17 @@ public class QuickQuiz extends BroadcastReceiver {
         }
     }
 
-    static void post(Context c, JSONObject q) {
-        if (q == null) return;
+    static void post(Context c, JSONObject q) { post(c, q, null); }
+
+    static void post(Context c, JSONObject q, BroadcastReceiver.PendingResult pr) {
+        if (q == null) { if (pr != null) pr.finish(); return; }
         NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
-        if (nm == null) return;
+        if (nm == null) { if (pr != null) pr.finish(); return; }
         boolean sound = cfg(c).optBoolean("sound", true);
         String chId = sound ? CHANNEL : CHANNEL_QUIET;
         if (Build.VERSION.SDK_INT >= 26) {
-            if (nm.getNotificationChannel("quick_quiz") != null) nm.deleteNotificationChannel("quick_quiz");
-            if (nm.getNotificationChannel(CHANNEL) == null) {
-                NotificationChannel ch = new NotificationChannel(CHANNEL, "Pop-up quiz (with sound)", NotificationManager.IMPORTANCE_HIGH);
-                ch.setDescription("One quick question during work hours, with a sound");
-                ch.enableVibration(true);
-                ch.setVibrationPattern(new long[]{0, 250, 150, 250});
-                ch.setSound(android.media.RingtoneManager.getDefaultUri(android.media.RingtoneManager.TYPE_NOTIFICATION),
-                        new android.media.AudioAttributes.Builder().setUsage(android.media.AudioAttributes.USAGE_NOTIFICATION)
-                                .setContentType(android.media.AudioAttributes.CONTENT_TYPE_SONIFICATION).build());
-                nm.createNotificationChannel(ch);
-            }
+            Sound.cleanOld(nm, "quick_quiz", "quick_quiz_sound");
+            Sound.channel(nm, CHANNEL, "Pop-up quiz", "One quick question during work hours (the app plays the sound itself)");
             if (nm.getNotificationChannel(CHANNEL_QUIET) == null) {
                 NotificationChannel quiet = new NotificationChannel(CHANNEL_QUIET, "Pop-up quiz (silent)", NotificationManager.IMPORTANCE_DEFAULT);
                 quiet.setSound(null, null);
@@ -172,8 +165,9 @@ public class QuickQuiz extends BroadcastReceiver {
                 .addAction(new Notification.Action.Builder(null, "Answer", tap).build())
                 .addAction(new Notification.Action.Builder(null, "Not now", later).build());
         if (Build.VERSION.SDK_INT >= 26) nb.setTimeoutAfter(Math.max(5, cfg(c).optInt("every", 60)) * 60000L);
-        else nb.setPriority(Notification.PRIORITY_HIGH).setDefaults(sound ? Notification.DEFAULT_SOUND | Notification.DEFAULT_VIBRATE : 0);
+        else nb.setPriority(Notification.PRIORITY_HIGH).setDefaults(0);
         try { nm.notify(NOTE_ID, nb.build()); } catch (SecurityException e) { }
+        if (sound) Sound.play(c, false, 3000, pr); else if (pr != null) pr.finish();
         // keep only the last 5 stored questions
         SharedPreferences.Editor ed = p(c).edit();
         java.util.List<String> ks = new java.util.ArrayList<>();
@@ -199,7 +193,11 @@ public class QuickQuiz extends BroadcastReceiver {
             int m = now.get(Calendar.HOUR_OF_DAY) * 60 + now.get(Calendar.MINUTE);
             if (cfg.optBoolean("on", false) && dayOn(cfg, now.get(Calendar.DAY_OF_WEEK) - 1)
                     && m >= mins(cfg.optString("from", "10:00"), 600) - 1 && m <= mins(cfg.optString("to", "17:00"), 1020))
-                post(c, next(c));
+            {
+                schedule(c);
+                post(c, next(c), goAsync());
+                return;
+            }
         }
         schedule(c);
     }

@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "2026-12-01-busy",
+   "date": "1 Dec 2026",
+   "title": "New: Busy day mode",
+   "text": "Travelling or working late? Tap 🚌 Busy day mode on Today. You get three 10-minute sessions for the phone (GK + English, Maths + Reasoning, Listen mode). 10 questions keeps your streak, 20 questions counts as a full day. You can also mark travel days in advance."
+  },
+  {
+   "id": "2026-12-01-target",
+   "date": "1 Dec 2026",
+   "title": "New: Syllabus target that adjusts itself",
+   "text": "Today shows how many classes are left, how many free study days you have until the target date, and how many classes you need per day. Busy days are skipped. If you fall behind, catch-up classes are added to your plan automatically."
+  },
+  {
+   "id": "2026-12-01-norepeat",
+   "date": "1 Dec 2026",
+   "title": "Fixed: same questions coming again and again",
+   "text": "Mocks, practice and the pop-up quiz now remember questions by their text, so a question you already answered is not picked again until the new ones run out. 93 new GK and English questions, 6 new cloze tests and 3 new reading passages were added."
+  },
+  {
+   "id": "2026-12-01-sound",
+   "date": "1 Dec 2026",
+   "title": "Fixed: no sound for notifications",
+   "text": "The pop-up quiz and study reminders now play the sound themselves at alarm volume, so they ring even if the phone had muted the app's notifications. The pop-up quiz now asks more GK and English (they decide your rank) and has enough questions for the whole day at 5-minute pop-ups."
+  },
+  {
    "id": "2026-11-29-split",
    "date": "29 Nov 2026",
    "title": "Mock scores: Session 2 /150 and Session 1 /120",

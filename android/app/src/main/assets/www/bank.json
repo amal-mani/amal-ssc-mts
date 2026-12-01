@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -7412,6 +7412,4673 @@
    "ml": "കൽപ്പറ്റ.",
    "id": "bk-st-20261129-11",
    "added": "2026-11-29"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The Indian Naval Academy is at Ezhimala, in which district of Kerala?",
+   "o": [
+    "Kannur",
+    "Kasaragod",
+    "Kozhikode",
+    "Malappuram"
+   ],
+   "a": 0,
+   "e": "Ezhimala is in Kannur district. The President reviewed the Academy's parade there in November 2026.",
+   "ml": "ഏഴിമല കണ്ണൂർ ജില്ലയിലാണ്.",
+   "w": [
+    "",
+    "Kasaragod is north of Kannur, but Ezhimala is in Kannur.",
+    "Kozhikode is south of Kannur.",
+    "Malappuram is further south."
+   ],
+   "id": "bk-st-20261130-0",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "\"Western Ghats on Wheels\", a mobile biodiversity museum for schools, was started in which state?",
+   "o": [
+    "Karnataka",
+    "Kerala",
+    "Goa",
+    "Maharashtra"
+   ],
+   "a": 0,
+   "e": "Karnataka started it. It will visit all 31 districts of the state.",
+   "ml": "\"വെസ്റ്റേൺ ഘാട്സ് ഓൺ വീൽസ്\" കർണാടകയിലാണ് തുടങ്ങിയത്.",
+   "w": [
+    "",
+    "Kerala has the Western Ghats too, but this was Karnataka.",
+    "Goa was not the state.",
+    "Maharashtra was not the state."
+   ],
+   "id": "bk-st-20261130-1",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Kamarajar Port, which is getting a second container terminal, is in which state?",
+   "o": [
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Odisha",
+    "Kerala"
+   ],
+   "a": 0,
+   "e": "Kamarajar Port (old name Ennore Port) is about 24 km north of Chennai, Tamil Nadu.",
+   "ml": "കാമരാജർ തുറമുഖം തമിഴ്നാട്ടിലാണ്.",
+   "w": [
+    "",
+    "Andhra Pradesh has Visakhapatnam port.",
+    "Odisha has Paradip port.",
+    "Kerala has Kochi port."
+   ],
+   "id": "bk-st-20261130-2",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Percentage",
+   "q": "What is 15% of 640?",
+   "o": [
+    "96",
+    "86",
+    "106",
+    "64"
+   ],
+   "a": 0,
+   "e": "10% of 640 = 64 and 5% = 32. So 15% = 64 + 32 = 96.",
+   "ml": "10% = 64, 5% = 32; ആകെ 96.",
+   "w": [
+    "",
+    "You missed 10 from the 5% part.",
+    "You added 10 extra.",
+    "That is only 10%."
+   ],
+   "id": "bk-20261130-l0",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Percentage",
+   "q": "A number increased by 25% becomes 600. What is the number?",
+   "o": [
+    "480",
+    "450",
+    "475",
+    "500"
+   ],
+   "a": 0,
+   "e": "Number × 125/100 = 600. So number = 600 × 100 ÷ 125 = 480.",
+   "ml": "x × 1.25 = 600; x = 480.",
+   "w": [
+    "",
+    "You took 25% of 600 away.",
+    "You took away 25 only.",
+    "You took away 100."
+   ],
+   "id": "bk-20261130-l1",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Simplification",
+   "q": "36 × 25 = ?",
+   "o": [
+    "900",
+    "800",
+    "950",
+    "720"
+   ],
+   "a": 0,
+   "e": "25 = 100 ÷ 4. So 36 × 25 = 3600 ÷ 4 = 900.",
+   "ml": "3600 ÷ 4 = 900.",
+   "w": [
+    "",
+    "That is 32 × 25.",
+    "You added 50 extra.",
+    "That is 36 × 20."
+   ],
+   "id": "bk-20261130-l2",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Simplification",
+   "q": "2.5 × 3.2 = ?",
+   "o": [
+    "8",
+    "7.5",
+    "8.5",
+    "80"
+   ],
+   "a": 0,
+   "e": "25 × 32 = 800. There are 2 decimal places, so the answer is 8.00 = 8.",
+   "ml": "25 × 32 = 800 → 8.00.",
+   "w": [
+    "",
+    "That is 2.5 × 3.",
+    "You added 0.5 extra.",
+    "You forgot one decimal place."
+   ],
+   "id": "bk-20261130-l3",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Compound interest",
+   "q": "Compound interest on ₹5000 at 10% a year for 2 years is:",
+   "o": [
+    "₹1050",
+    "₹1000",
+    "₹1100",
+    "₹1025"
+   ],
+   "a": 0,
+   "e": "10% for 2 years = 21%. 21% of 5000 = 1050.",
+   "ml": "2 വർഷം 10% = 21%; 5000 ൽ 21% = 1050.",
+   "w": [
+    "",
+    "₹1000 is simple interest, not compound.",
+    "You took 22%.",
+    "You took 20.5%."
+   ],
+   "id": "bk-20261130-l4",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Compound interest",
+   "q": "Compound interest on ₹8000 at 5% a year for 2 years is:",
+   "o": [
+    "₹820",
+    "₹800",
+    "₹840",
+    "₹810"
+   ],
+   "a": 0,
+   "e": "5% for 2 years = 5 + 5 + (5×5)/100 = 10.25%. 10.25% of 8000 = 820.",
+   "ml": "10.25% of 8000 = 820.",
+   "w": [
+    "",
+    "₹800 is simple interest.",
+    "You took 10.5%.",
+    "You took 10.125%."
+   ],
+   "id": "bk-20261130-l5",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Data interpretation",
+   "q": "A shop sold 40 TVs in 2021 and 50 in 2022. What is the percentage increase?",
+   "o": [
+    "25%",
+    "20%",
+    "10%",
+    "50%"
+   ],
+   "a": 0,
+   "e": "Increase = 50 − 40 = 10. Percentage = 10 ÷ 40 × 100 = 25%.",
+   "ml": "10 ÷ 40 × 100 = 25%.",
+   "w": [
+    "",
+    "You divided by 50, the new value.",
+    "You took the increase (10) as the percent.",
+    "You took 20 as the increase."
+   ],
+   "id": "bk-20261130-l6",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Discount",
+   "q": "Marked price ₹1200. Two discounts of 20% and 10%. What is the selling price?",
+   "o": [
+    "₹864",
+    "₹840",
+    "₹900",
+    "₹960"
+   ],
+   "a": 0,
+   "e": "After 20%: 1200 × 0.8 = 960. After 10%: 960 × 0.9 = 864.",
+   "ml": "1200 → 960 → 864.",
+   "w": [
+    "",
+    "You took one 30% discount.",
+    "You took 25% off.",
+    "You took only the first discount."
+   ],
+   "id": "bk-20261130-l7",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "Area of a circle of radius 7 cm (π = 22/7):",
+   "o": [
+    "154 cm²",
+    "44 cm²",
+    "144 cm²",
+    "49 cm²"
+   ],
+   "a": 0,
+   "e": "Area = πr² = 22/7 × 7 × 7 = 154 cm².",
+   "ml": "22/7 × 49 = 154.",
+   "w": [
+    "",
+    "44 is the circumference.",
+    "You missed 10.",
+    "That is r² only."
+   ],
+   "id": "bk-20261130-l8",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Ravi walks 6 km North, then 8 km East. How far is he from the start?",
+   "o": [
+    "10 km",
+    "14 km",
+    "2 km",
+    "12 km"
+   ],
+   "a": 0,
+   "e": "The path makes a right angle. Distance = √(6² + 8²) = √100 = 10 km.",
+   "ml": "√(36 + 64) = 10 km.",
+   "w": [
+    "",
+    "14 is the total walked, not the distance.",
+    "You subtracted 6 from 8.",
+    "You added 4 extra."
+   ],
+   "id": "bk-20261130-l9",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Facing North, Meena turns right, then right again. Which way is she facing now?",
+   "o": [
+    "South",
+    "East",
+    "West",
+    "North"
+   ],
+   "a": 0,
+   "e": "North → right → East → right → South.",
+   "ml": "North → East → South.",
+   "w": [
+    "",
+    "After one right turn she faces East.",
+    "West is after a left turn from North.",
+    "She turned twice, so not North."
+   ],
+   "id": "bk-20261130-l10",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If + means ×, and × means +, what is 3 + 5 × 2?",
+   "o": [
+    "17",
+    "16",
+    "30",
+    "13"
+   ],
+   "a": 0,
+   "e": "Change the signs: 3 × 5 + 2 = 15 + 2 = 17.",
+   "ml": "3 × 5 + 2 = 17.",
+   "w": [
+    "",
+    "You did (3 + 5) × 2.",
+    "You did 3 × 5 × 2.",
+    "You did 3 + 5 + 2 + 3."
+   ],
+   "id": "bk-20261130-l11",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Missing number",
+   "q": "Find the missing number: 1, 4, 9, 16, 25, ?",
+   "o": [
+    "36",
+    "30",
+    "35",
+    "49"
+   ],
+   "a": 0,
+   "e": "These are squares: 1², 2², 3², 4², 5². Next is 6² = 36.",
+   "ml": "വർഗ്ഗങ്ങൾ: 6² = 36.",
+   "w": [
+    "",
+    "You added 5 only.",
+    "You added 10.",
+    "That is 7², one step too far."
+   ],
+   "id": "bk-20261130-l12",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "5, 10, 20, 40, ?",
+   "o": [
+    "80",
+    "60",
+    "50",
+    "100"
+   ],
+   "a": 0,
+   "e": "Each number doubles (× 2). 40 × 2 = 80.",
+   "ml": "ഓരോന്നും × 2: 80.",
+   "w": [
+    "",
+    "You added 20.",
+    "You added 10.",
+    "You multiplied by 2.5."
+   ],
+   "id": "bk-20261130-l13",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "100, 90, 81, 73, 66, ?",
+   "o": [
+    "60",
+    "59",
+    "61",
+    "62"
+   ],
+   "a": 0,
+   "e": "Differences go down by 1: −10, −9, −8, −7, then −6. 66 − 6 = 60.",
+   "ml": "−10, −9, −8, −7, −6 → 60.",
+   "w": [
+    "",
+    "You took away 7 again.",
+    "You took away 5.",
+    "You took away 4."
+   ],
+   "id": "bk-20261130-l14",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Ustad Bismillah Khan was famous for playing the:",
+   "o": [
+    "Shehnai",
+    "Sitar",
+    "Tabla",
+    "Flute"
+   ],
+   "a": 0,
+   "e": "Bismillah Khan was a shehnai player. He got the Bharat Ratna in 2001.",
+   "ml": "ബിസ്മില്ലാ ഖാൻ – ഷെഹ്നായി.",
+   "w": [
+    "",
+    "Sitar: Ravi Shankar.",
+    "Tabla: Zakir Hussain.",
+    "Flute: Hariprasad Chaurasia."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-0",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The book \"Wings of Fire\" was written by:",
+   "o": [
+    "A.P.J. Abdul Kalam",
+    "Jawaharlal Nehru",
+    "R.K. Narayan",
+    "Kiran Bedi"
+   ],
+   "a": 0,
+   "e": "\"Wings of Fire\" is the autobiography of Dr A.P.J. Abdul Kalam.",
+   "ml": "\"വിങ്സ് ഓഫ് ഫയർ\" – എ.പി.ജെ. അബ്ദുൽ കലാം.",
+   "w": [
+    "",
+    "Nehru wrote \"The Discovery of India\".",
+    "R.K. Narayan wrote \"Malgudi Days\".",
+    "Kiran Bedi wrote \"It's Always Possible\"."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-1",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The national aquatic animal of India is the:",
+   "o": [
+    "Ganges river dolphin",
+    "Blue whale",
+    "Crocodile",
+    "Turtle"
+   ],
+   "a": 0,
+   "e": "The Ganges river dolphin was made the national aquatic animal in 2009.",
+   "ml": "ദേശീയ ജലജീവി: ഗംഗാ നദി ഡോൾഫിൻ.",
+   "w": [
+    "",
+    "Blue whale is the largest animal, not the national one.",
+    "Crocodile is not the national aquatic animal.",
+    "Turtle is not the national aquatic animal."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-2",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Who is the ex-officio Chairman of the Rajya Sabha?",
+   "o": [
+    "Vice-President",
+    "President",
+    "Prime Minister",
+    "Speaker"
+   ],
+   "a": 0,
+   "e": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha.",
+   "ml": "രാജ്യസഭാ ചെയർമാൻ: ഉപരാഷ്ട്രപതി.",
+   "w": [
+    "",
+    "The President is not the Chairman.",
+    "The Prime Minister leads the government.",
+    "The Speaker heads the Lok Sabha."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-3",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Right to Education (Article 21A) was added by which Amendment?",
+   "o": [
+    "86th",
+    "42nd",
+    "44th",
+    "73rd"
+   ],
+   "a": 0,
+   "e": "The 86th Amendment (2002) added Article 21A: free education for children of 6 to 14 years.",
+   "ml": "86-ാം ഭേദഗതി (2002): ആർട്ടിക്കിൾ 21A.",
+   "w": [
+    "",
+    "42nd (1976) added Fundamental Duties.",
+    "44th (1978) removed Right to Property as a Fundamental Right.",
+    "73rd (1992) is about Panchayati Raj."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-4",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Battle of Plassey was fought in:",
+   "o": [
+    "1757",
+    "1764",
+    "1857",
+    "1761"
+   ],
+   "a": 0,
+   "e": "The Battle of Plassey (1757): Robert Clive defeated Siraj-ud-Daulah of Bengal.",
+   "ml": "പ്ലാസി യുദ്ധം 1757.",
+   "w": [
+    "",
+    "1764 is the Battle of Buxar.",
+    "1857 is the Revolt of 1857.",
+    "1761 is the Third Battle of Panipat."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-5",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "The SI unit of force is:",
+   "o": [
+    "Newton",
+    "Joule",
+    "Watt",
+    "Pascal"
+   ],
+   "a": 0,
+   "e": "Force is measured in newton (N).",
+   "ml": "ബലത്തിന്റെ SI യൂണിറ്റ്: ന്യൂട്ടൺ.",
+   "w": [
+    "",
+    "Joule is the unit of work and energy.",
+    "Watt is the unit of power.",
+    "Pascal is the unit of pressure."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-6",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "Sound travels fastest through:",
+   "o": [
+    "Steel",
+    "Water",
+    "Air",
+    "Vacuum"
+   ],
+   "a": 0,
+   "e": "Sound travels fastest in solids like steel, slower in liquids and slowest in gases.",
+   "ml": "ശബ്ദം ഏറ്റവും വേഗം ഖരവസ്തുക്കളിൽ (സ്റ്റീൽ).",
+   "w": [
+    "",
+    "Water is slower than steel.",
+    "Air is the slowest of these three.",
+    "Sound cannot travel in a vacuum."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-7",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "The chemical formula of common salt is:",
+   "o": [
+    "NaCl",
+    "KCl",
+    "NaOH",
+    "CaCO₃"
+   ],
+   "a": 0,
+   "e": "Common salt is sodium chloride: NaCl.",
+   "ml": "കറിയുപ്പ്: NaCl (സോഡിയം ക്ലോറൈഡ്).",
+   "w": [
+    "",
+    "KCl is potassium chloride.",
+    "NaOH is caustic soda.",
+    "CaCO₃ is limestone (calcium carbonate)."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-8",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "The pH of pure water is:",
+   "o": [
+    "7",
+    "0",
+    "14",
+    "1"
+   ],
+   "a": 0,
+   "e": "Pure water is neutral. Its pH is 7.",
+   "ml": "ശുദ്ധജലത്തിന്റെ pH 7.",
+   "w": [
+    "",
+    "pH 0 is a very strong acid.",
+    "pH 14 is a very strong base.",
+    "pH 1 is a strong acid."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-9",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "The largest gland in the human body is the:",
+   "o": [
+    "Liver",
+    "Pancreas",
+    "Thyroid",
+    "Pituitary"
+   ],
+   "a": 0,
+   "e": "The liver is the largest gland. It makes bile.",
+   "ml": "ഏറ്റവും വലിയ ഗ്രന്ഥി: കരൾ.",
+   "w": [
+    "",
+    "Pancreas is smaller than the liver.",
+    "Thyroid is in the neck and is small.",
+    "Pituitary is called the master gland but is small."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-10",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "Lack of Vitamin C causes:",
+   "o": [
+    "Scurvy",
+    "Rickets",
+    "Night blindness",
+    "Beriberi"
+   ],
+   "a": 0,
+   "e": "Vitamin C deficiency causes scurvy (bleeding gums).",
+   "ml": "വിറ്റാമിൻ C കുറവ്: സ്കർവി.",
+   "w": [
+    "",
+    "Rickets: lack of Vitamin D.",
+    "Night blindness: lack of Vitamin A.",
+    "Beriberi: lack of Vitamin B1."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-11",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The largest state of India by area is:",
+   "o": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Uttar Pradesh"
+   ],
+   "a": 0,
+   "e": "Rajasthan is the largest state by area. Uttar Pradesh is the largest by population.",
+   "ml": "വിസ്തീർണ്ണത്തിൽ ഏറ്റവും വലിയ സംസ്ഥാനം: രാജസ്ഥാൻ.",
+   "w": [
+    "",
+    "Madhya Pradesh is second by area.",
+    "Maharashtra is third by area.",
+    "Uttar Pradesh is first by population, not area."
+   ],
+   "id": "bk-20261130-12",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The Tropic of Cancer does NOT pass through which of these states?",
+   "o": [
+    "Odisha",
+    "Gujarat",
+    "Rajasthan",
+    "Mizoram"
+   ],
+   "a": 0,
+   "e": "The Tropic of Cancer passes through 8 states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Not Odisha.",
+   "ml": "ഉത്തരായനരേഖ ഒഡീഷയിലൂടെ കടന്നുപോകുന്നില്ല.",
+   "w": [
+    "",
+    "It passes through Gujarat.",
+    "It passes through Rajasthan.",
+    "It passes through Mizoram."
+   ],
+   "id": "bk-20261130-13",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The highest peak in Kerala is:",
+   "o": [
+    "Anamudi",
+    "Agasthyakoodam",
+    "Chembra",
+    "Doddabetta"
+   ],
+   "a": 0,
+   "e": "Anamudi (2,695 m) in Idukki is the highest peak in Kerala and in South India.",
+   "ml": "കേരളത്തിലെ ഏറ്റവും ഉയർന്ന കൊടുമുടി: ആനമുടി.",
+   "w": [
+    "",
+    "Agasthyakoodam is in Thiruvananthapuram, lower than Anamudi.",
+    "Chembra is in Wayanad, lower than Anamudi.",
+    "Doddabetta is in Tamil Nadu (Nilgiris)."
+   ],
+   "id": "bk-20261130-14",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The longest river flowing only in India is:",
+   "o": [
+    "Ganga",
+    "Godavari",
+    "Brahmaputra",
+    "Indus"
+   ],
+   "a": 0,
+   "e": "The Ganga is the longest river of India. Godavari is the longest river of South India.",
+   "ml": "ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള നദി: ഗംഗ.",
+   "w": [
+    "",
+    "Godavari is the longest in South India.",
+    "Brahmaputra starts in Tibet.",
+    "Indus flows mostly in Pakistan."
+   ],
+   "id": "bk-20261130-15",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "GST was introduced in India on:",
+   "o": [
+    "1 July 2017",
+    "1 April 2017",
+    "1 January 2018",
+    "8 November 2016"
+   ],
+   "a": 0,
+   "e": "The Goods and Services Tax started on 1 July 2017 (101st Amendment).",
+   "ml": "GST നിലവിൽ വന്നത് 2017 ജൂലൈ 1.",
+   "w": [
+    "",
+    "1 April is the start of the financial year.",
+    "GST came before 2018.",
+    "8 November 2016 was demonetisation."
+   ],
+   "id": "bk-20261130-16",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "NITI Aayog replaced which body in 2015?",
+   "o": [
+    "Planning Commission",
+    "Finance Commission",
+    "RBI",
+    "Election Commission"
+   ],
+   "a": 0,
+   "e": "NITI Aayog replaced the Planning Commission on 1 January 2015. The PM is its Chairperson.",
+   "ml": "നീതി ആയോഗ് പ്ലാനിംഗ് കമ്മീഷനു പകരം വന്നു.",
+   "w": [
+    "",
+    "The Finance Commission still exists (Article 280).",
+    "RBI is the central bank and still exists.",
+    "The Election Commission still exists."
+   ],
+   "id": "bk-20261130-17",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Thrissur Pooram is held at which temple?",
+   "o": [
+    "Vadakkunnathan Temple",
+    "Guruvayur Temple",
+    "Sabarimala Temple",
+    "Padmanabhaswamy Temple"
+   ],
+   "a": 0,
+   "e": "Thrissur Pooram is held at the Vadakkunnathan Temple ground (Thekkinkadu Maidan) in Thrissur.",
+   "ml": "തൃശ്ശൂർ പൂരം – വടക്കുന്നാഥൻ ക്ഷേത്രം.",
+   "w": [
+    "",
+    "Guruvayur is in Thrissur district but is not the Pooram venue.",
+    "Sabarimala is in Pathanamthitta.",
+    "Padmanabhaswamy Temple is in Thiruvananthapuram."
+   ],
+   "id": "bk-20261130-18",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Onam falls in which Malayalam month?",
+   "o": [
+    "Chingam",
+    "Medam",
+    "Kanni",
+    "Makaram"
+   ],
+   "a": 0,
+   "e": "Onam is in the month of Chingam (August–September). Thiruvonam is the main day.",
+   "ml": "ഓണം ചിങ്ങമാസത്തിൽ.",
+   "w": [
+    "",
+    "Vishu is in Medam.",
+    "Kanni comes after Chingam.",
+    "Makaravilakku is in Makaram."
+   ],
+   "id": "bk-20261130-19",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Garba is a folk dance of:",
+   "o": [
+    "Gujarat",
+    "Rajasthan",
+    "Punjab",
+    "Assam"
+   ],
+   "a": 0,
+   "e": "Garba is danced in Gujarat, mainly during Navratri.",
+   "ml": "ഗർബ – ഗുജറാത്ത്.",
+   "w": [
+    "",
+    "Ghoomar is from Rajasthan.",
+    "Bhangra is from Punjab.",
+    "Bihu is from Assam."
+   ],
+   "id": "bk-20261130-20",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Bihu is the main festival of:",
+   "o": [
+    "Assam",
+    "West Bengal",
+    "Manipur",
+    "Odisha"
+   ],
+   "a": 0,
+   "e": "Bihu is the harvest festival of Assam. There are three Bihus in a year.",
+   "ml": "ബിഹു – അസം.",
+   "w": [
+    "",
+    "Durga Puja is the main festival of West Bengal.",
+    "Manipur's festivals include Yaoshang.",
+    "Rath Yatra is famous in Odisha."
+   ],
+   "id": "bk-20261130-21",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Theyyam, a ritual art form, is mainly performed in which part of Kerala?",
+   "o": [
+    "North Kerala (Malabar)",
+    "South Kerala",
+    "Central Kerala only",
+    "Lakshadweep"
+   ],
+   "a": 0,
+   "e": "Theyyam is mainly seen in Kannur and Kasaragod, in North Kerala.",
+   "ml": "തെയ്യം പ്രധാനമായും ഉത്തര കേരളത്തിൽ (കണ്ണൂർ, കാസർകോട്).",
+   "w": [
+    "",
+    "South Kerala is not its main area.",
+    "It is not mainly in central Kerala.",
+    "Lakshadweep is not part of Kerala."
+   ],
+   "id": "bk-20261130-22",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "The word \"checkmate\" is used in:",
+   "o": [
+    "Chess",
+    "Carrom",
+    "Tennis",
+    "Boxing"
+   ],
+   "a": 0,
+   "e": "Checkmate ends a chess game when the king cannot escape.",
+   "ml": "ചെക്ക്മേറ്റ് – ചെസ്.",
+   "w": [
+    "",
+    "Carrom uses words like \"queen\" and \"rebound\".",
+    "Tennis uses \"deuce\" and \"love\".",
+    "Boxing uses \"knockout\"."
+   ],
+   "id": "bk-20261130-23",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "\"Do or Die\" was the slogan of Gandhiji during the:",
+   "o": [
+    "Quit India Movement",
+    "Salt Satyagraha",
+    "Non-Cooperation Movement",
+    "Champaran Satyagraha"
+   ],
+   "a": 0,
+   "e": "Gandhiji gave \"Do or Die\" in August 1942 for the Quit India Movement.",
+   "ml": "\"ഡു ഓർ ഡൈ\" – ക്വിറ്റ് ഇന്ത്യ സമരം (1942).",
+   "w": [
+    "",
+    "Salt Satyagraha was in 1930 (Dandi March).",
+    "Non-Cooperation was in 1920–22.",
+    "Champaran was in 1917."
+   ],
+   "id": "bk-20261130-24",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Jallianwala Bagh massacre took place in:",
+   "o": [
+    "1919",
+    "1920",
+    "1905",
+    "1930"
+   ],
+   "a": 0,
+   "e": "It happened on 13 April 1919 in Amritsar, Punjab. General Dyer ordered firing.",
+   "ml": "ജാലിയൻവാലാബാഗ് കൂട്ടക്കൊല 1919.",
+   "w": [
+    "",
+    "1920 is when Non-Cooperation began.",
+    "1905 is the Partition of Bengal.",
+    "1930 is the Dandi March."
+   ],
+   "id": "bk-20261130-25",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The minimum age to become the President of India is:",
+   "o": [
+    "35 years",
+    "30 years",
+    "25 years",
+    "40 years"
+   ],
+   "a": 0,
+   "e": "A candidate for President must be at least 35 years old (Article 58).",
+   "ml": "രാഷ്ട്രപതി ആകാൻ കുറഞ്ഞ പ്രായം 35.",
+   "w": [
+    "",
+    "30 is for Rajya Sabha.",
+    "25 is for Lok Sabha.",
+    "There is no 40-year rule."
+   ],
+   "id": "bk-20261130-26",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Who appoints the Governor of a state?",
+   "o": [
+    "President",
+    "Prime Minister",
+    "Chief Minister",
+    "Chief Justice of India"
+   ],
+   "a": 0,
+   "e": "The President appoints the Governor (Article 155).",
+   "ml": "ഗവർണറെ നിയമിക്കുന്നത് രാഷ്ട്രപതി.",
+   "w": [
+    "",
+    "The PM advises, but the President appoints.",
+    "The CM is appointed by the Governor.",
+    "The CJI gives the oath to the President, not the Governor."
+   ],
+   "id": "bk-20261130-27",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "\"Laughing gas\" is:",
+   "o": [
+    "Nitrous oxide",
+    "Carbon monoxide",
+    "Nitrogen dioxide",
+    "Methane"
+   ],
+   "a": 0,
+   "e": "Nitrous oxide (N₂O) is called laughing gas.",
+   "ml": "ലാഫിങ് ഗ്യാസ്: നൈട്രസ് ഓക്സൈഡ്.",
+   "w": [
+    "",
+    "Carbon monoxide is a poisonous gas.",
+    "Nitrogen dioxide is a brown, harmful gas.",
+    "Methane is marsh gas."
+   ],
+   "id": "bk-20261130-28",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "World Environment Day is observed on:",
+   "o": [
+    "5 June",
+    "22 April",
+    "21 March",
+    "16 September"
+   ],
+   "a": 0,
+   "e": "World Environment Day is on 5 June every year.",
+   "ml": "ലോക പരിസ്ഥിതി ദിനം: ജൂൺ 5.",
+   "w": [
+    "",
+    "22 April is Earth Day.",
+    "21 March is World Forestry Day.",
+    "16 September is World Ozone Day."
+   ],
+   "id": "bk-20261130-29",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Who is known as the \"Missile Man of India\"?",
+   "o": [
+    "A.P.J. Abdul Kalam",
+    "Vikram Sarabhai",
+    "Homi Bhabha",
+    "C.V. Raman"
+   ],
+   "a": 0,
+   "e": "Dr A.P.J. Abdul Kalam is called the Missile Man of India. He was the 11th President.",
+   "ml": "\"മിസൈൽ മാൻ\": എ.പി.ജെ. അബ്ദുൽ കലാം.",
+   "w": [
+    "",
+    "Vikram Sarabhai is the father of the Indian space programme.",
+    "Homi Bhabha is the father of India's nuclear programme.",
+    "C.V. Raman won the Nobel Prize for Physics (1930)."
+   ],
+   "id": "bk-20261130-30",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to passive: \"She writes a letter.\"",
+   "o": [
+    "A letter is written by her.",
+    "A letter was written by her.",
+    "A letter is being written by her.",
+    "A letter has been written by her."
+   ],
+   "a": 0,
+   "e": "Simple present active → is/am/are + past participle. So: A letter is written by her.",
+   "ml": "Simple present passive: is written.",
+   "w": [
+    "",
+    "\"Was written\" is past tense.",
+    "\"Is being written\" is present continuous.",
+    "\"Has been written\" is present perfect."
+   ],
+   "id": "bk-20261130-31",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to passive: \"They are painting the house.\"",
+   "o": [
+    "The house is being painted by them.",
+    "The house is painted by them.",
+    "The house was being painted by them.",
+    "The house has been painted by them."
+   ],
+   "a": 0,
+   "e": "Present continuous → is/are being + past participle. So: is being painted.",
+   "ml": "Present continuous passive: is being painted.",
+   "w": [
+    "",
+    "\"Is painted\" is simple present.",
+    "\"Was being\" is past continuous.",
+    "\"Has been painted\" is present perfect."
+   ],
+   "id": "bk-20261130-32",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to passive: \"Ravi broke the window.\"",
+   "o": [
+    "The window was broken by Ravi.",
+    "The window is broken by Ravi.",
+    "The window has been broken by Ravi.",
+    "The window had broken by Ravi."
+   ],
+   "a": 0,
+   "e": "Simple past active → was/were + past participle. So: was broken.",
+   "ml": "Simple past passive: was broken.",
+   "w": [
+    "",
+    "\"Is broken\" is present.",
+    "\"Has been broken\" is present perfect.",
+    "\"Had broken\" is not passive."
+   ],
+   "id": "bk-20261130-33",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to passive: \"Who wrote this book?\"",
+   "o": [
+    "By whom was this book written?",
+    "Who was this book written?",
+    "By whom this book was written?",
+    "By whom is this book written?"
+   ],
+   "a": 0,
+   "e": "\"Who\" becomes \"By whom\" in passive. Past tense: was written. Keep the question order: By whom was this book written?",
+   "ml": "Who → By whom; was written.",
+   "w": [
+    "",
+    "\"Who\" must change to \"By whom\".",
+    "In a question, \"was\" comes before the subject.",
+    "\"Is\" is present; the verb \"wrote\" is past."
+   ],
+   "id": "bk-20261130-34",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to active: \"The cake was eaten by the children.\"",
+   "o": [
+    "The children ate the cake.",
+    "The children eat the cake.",
+    "The children have eaten the cake.",
+    "The children were eating the cake."
+   ],
+   "a": 0,
+   "e": "\"Was eaten\" is simple past passive. Active: The children ate the cake.",
+   "ml": "Active: The children ate the cake.",
+   "w": [
+    "",
+    "\"Eat\" is present.",
+    "\"Have eaten\" is present perfect.",
+    "\"Were eating\" is past continuous."
+   ],
+   "id": "bk-20261130-35",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to indirect speech: He said, \"I am tired.\"",
+   "o": [
+    "He said that he was tired.",
+    "He said that I am tired.",
+    "He said that he is tired.",
+    "He told that he was tired."
+   ],
+   "a": 0,
+   "e": "\"I\" becomes \"he\", and \"am\" becomes \"was\" (past). So: He said that he was tired.",
+   "ml": "I → he; am → was.",
+   "w": [
+    "",
+    "\"I\" must change to \"he\".",
+    "\"Is\" must change to \"was\" after \"said\".",
+    "\"Told\" needs an object (told me)."
+   ],
+   "id": "bk-20261130-36",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to indirect speech: She said to me, \"Close the door.\"",
+   "o": [
+    "She told me to close the door.",
+    "She said me to close the door.",
+    "She told me that close the door.",
+    "She asked that I closed the door."
+   ],
+   "a": 0,
+   "e": "For orders, use told + object + to + verb: She told me to close the door.",
+   "ml": "Order → told me to close.",
+   "w": [
+    "",
+    "\"Said me\" is wrong; use \"told me\".",
+    "Do not use \"that\" with orders.",
+    "This changes the meaning and tense."
+   ],
+   "id": "bk-20261130-37",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change to indirect speech: Ram said, \"I will come tomorrow.\"",
+   "o": [
+    "Ram said that he would come the next day.",
+    "Ram said that he will come tomorrow.",
+    "Ram said that I would come tomorrow.",
+    "Ram said that he would come tomorrow."
+   ],
+   "a": 0,
+   "e": "\"Will\" → \"would\", \"I\" → \"he\", \"tomorrow\" → \"the next day\".",
+   "ml": "will → would; tomorrow → the next day.",
+   "w": [
+    "",
+    "\"Will\" and \"tomorrow\" must change.",
+    "\"I\" must change to \"he\".",
+    "\"Tomorrow\" must change to \"the next day\"."
+   ],
+   "id": "bk-20261130-38",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "She is good ____ singing.",
+   "o": [
+    "at",
+    "in",
+    "on",
+    "for"
+   ],
+   "a": 0,
+   "e": "We say \"good at\" something: good at singing.",
+   "ml": "good at.",
+   "w": [
+    "",
+    "\"Good in\" is not used here.",
+    "\"Good on\" is wrong.",
+    "\"Good for\" means helpful for."
+   ],
+   "id": "bk-20261130-39",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "He has been living here ____ 2015.",
+   "o": [
+    "since",
+    "for",
+    "from",
+    "by"
+   ],
+   "a": 0,
+   "e": "Use \"since\" with a point of time (2015). Use \"for\" with a length of time (5 years).",
+   "ml": "ഒരു സമയബിന്ദു: since.",
+   "w": [
+    "",
+    "\"For\" is used with a period, like \"for 5 years\".",
+    "\"From\" needs \"to\" or \"till\".",
+    "\"By\" means not later than."
+   ],
+   "id": "bk-20261130-40",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "I prefer tea ____ coffee.",
+   "o": [
+    "to",
+    "than",
+    "over",
+    "from"
+   ],
+   "a": 0,
+   "e": "\"Prefer\" takes \"to\": I prefer tea to coffee.",
+   "ml": "prefer … to.",
+   "w": [
+    "",
+    "\"Than\" is not used with prefer.",
+    "\"Over\" is informal here; SSC wants \"to\".",
+    "\"From\" is wrong here."
+   ],
+   "id": "bk-20261130-41",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the part with an error: \"One of my friend / is a doctor / in Kochi. / No error\"",
+   "o": [
+    "One of my friend",
+    "is a doctor",
+    "in Kochi.",
+    "No error"
+   ],
+   "a": 0,
+   "e": "\"One of\" is followed by a plural noun: One of my friends.",
+   "ml": "One of + plural: friends.",
+   "w": [
+    "",
+    "\"is a doctor\" is correct.",
+    "\"in Kochi\" is correct.",
+    "There is an error in the first part."
+   ],
+   "id": "bk-20261130-42",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the part with an error: \"She did not / went to school / yesterday. / No error\"",
+   "o": [
+    "went to school",
+    "She did not",
+    "yesterday.",
+    "No error"
+   ],
+   "a": 0,
+   "e": "After \"did not\", use the base verb: did not go.",
+   "ml": "did not + base verb: go.",
+   "w": [
+    "",
+    "\"She did not\" is correct.",
+    "\"yesterday\" is correct.",
+    "There is an error in \"went\"."
+   ],
+   "id": "bk-20261130-43",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the part with an error: \"The news / are very / good today. / No error\"",
+   "o": [
+    "are very",
+    "The news",
+    "good today.",
+    "No error"
+   ],
+   "a": 0,
+   "e": "\"News\" is singular. So it should be \"is very good\".",
+   "ml": "News singular: is.",
+   "w": [
+    "",
+    "\"The news\" is correct.",
+    "\"good today\" is correct.",
+    "There is an error in \"are\"."
+   ],
+   "id": "bk-20261130-44",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve the underlined part: \"He is senior than me.\"",
+   "o": [
+    "senior to me",
+    "senior from me",
+    "more senior than me",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "Senior, junior, superior and inferior take \"to\", not \"than\".",
+   "ml": "senior to.",
+   "w": [
+    "",
+    "\"From\" is wrong with senior.",
+    "\"More senior than\" is wrong; senior already compares.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261130-45",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"I am knowing him for many years.\"",
+   "o": [
+    "I have known him",
+    "I knew him",
+    "I am known him",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Know\" is not used in -ing form. For an action from past till now, use present perfect: I have known him.",
+   "ml": "Know -ing ഇല്ല: have known.",
+   "w": [
+    "",
+    "\"Knew\" is only past, not till now.",
+    "\"Am known\" is wrong.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261130-46",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"If I was you, I would go.\"",
+   "o": [
+    "If I were you",
+    "If I am you",
+    "If I be you",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "For an imaginary situation, use \"were\" with all subjects: If I were you.",
+   "ml": "If I were you.",
+   "w": [
+    "",
+    "\"Am\" is wrong for an imaginary case.",
+    "\"Be\" is wrong here.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261130-47",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of COMMENCE.",
+   "o": [
+    "Begin",
+    "End",
+    "Delay",
+    "Stop"
+   ],
+   "a": 0,
+   "e": "Commence means to start. Begin means the same.",
+   "ml": "Commence = ആരംഭിക്കുക = begin.",
+   "w": [
+    "",
+    "End is the opposite.",
+    "Delay means to make late.",
+    "Stop is the opposite."
+   ],
+   "id": "bk-20261130-48",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of HUMBLE.",
+   "o": [
+    "Proud",
+    "Modest",
+    "Polite",
+    "Simple"
+   ],
+   "a": 0,
+   "e": "Humble means not proud. Its opposite is proud.",
+   "ml": "Humble (വിനയമുള്ള) x Proud (അഹങ്കാരമുള്ള).",
+   "w": [
+    "",
+    "Modest has a similar meaning.",
+    "Polite is similar.",
+    "Simple is similar."
+   ],
+   "id": "bk-20261130-49",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "\"A piece of cake\" means:",
+   "o": [
+    "Something very easy",
+    "A sweet dish",
+    "A small share",
+    "A birthday gift"
+   ],
+   "a": 0,
+   "e": "\"A piece of cake\" means something very easy to do.",
+   "ml": "വളരെ എളുപ്പമുള്ള കാര്യം.",
+   "w": [
+    "",
+    "It is not about real cake.",
+    "It is not about sharing.",
+    "It is not about a gift."
+   ],
+   "id": "bk-20261130-50",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "\"To break the ice\" means:",
+   "o": [
+    "To start a conversation in a quiet group",
+    "To break something cold",
+    "To end a friendship",
+    "To win a fight"
+   ],
+   "a": 0,
+   "e": "\"Break the ice\" means to make people comfortable and start talking.",
+   "ml": "സംഭാഷണം തുടങ്ങുക.",
+   "w": [
+    "",
+    "It is not about real ice.",
+    "It is not about ending a friendship.",
+    "It is not about fighting."
+   ],
+   "id": "bk-20261130-51",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who cannot read or write:",
+   "o": [
+    "Illiterate",
+    "Ignorant",
+    "Innocent",
+    "Infant"
+   ],
+   "a": 0,
+   "e": "A person who cannot read or write is illiterate.",
+   "ml": "എഴുത്തും വായനയും അറിയാത്തയാൾ: Illiterate.",
+   "w": [
+    "",
+    "Ignorant means without knowledge of something.",
+    "Innocent means not guilty.",
+    "Infant is a baby."
+   ],
+   "id": "bk-20261130-52",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who loves books:",
+   "o": [
+    "Bibliophile",
+    "Philanthropist",
+    "Botanist",
+    "Linguist"
+   ],
+   "a": 0,
+   "e": "A bibliophile is a person who loves books.",
+   "ml": "പുസ്തകപ്രേമി: Bibliophile.",
+   "w": [
+    "",
+    "A philanthropist helps others with money.",
+    "A botanist studies plants.",
+    "A linguist studies languages."
+   ],
+   "id": "bk-20261130-53",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "International Day of Yoga is observed on:",
+   "o": [
+    "21 June",
+    "5 June",
+    "7 April",
+    "1 May"
+   ],
+   "a": 0,
+   "e": "International Day of Yoga is on 21 June, the longest day in the northern half of the Earth.",
+   "ml": "അന്താരാഷ്ട്ര യോഗ ദിനം: ജൂൺ 21.",
+   "w": [
+    "",
+    "5 June is World Environment Day.",
+    "7 April is World Health Day.",
+    "1 May is Labour Day."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-t0",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Article 21 of the Constitution protects the right to:",
+   "o": [
+    "Life and personal liberty",
+    "Equality before law",
+    "Freedom of religion",
+    "Constitutional remedies"
+   ],
+   "a": 0,
+   "e": "Article 21: no person shall lose life or personal liberty except by procedure of law.",
+   "ml": "ആർട്ടിക്കിൾ 21: ജീവനും വ്യക്തിസ്വാതന്ത്ര്യവും.",
+   "w": [
+    "",
+    "Equality before law is Article 14.",
+    "Freedom of religion is Articles 25–28.",
+    "Constitutional remedies is Article 32."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261130-t1",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Who signs the Indian currency notes (except ₹1)?",
+   "o": [
+    "RBI Governor",
+    "Finance Minister",
+    "Finance Secretary",
+    "Prime Minister"
+   ],
+   "a": 0,
+   "e": "All notes except the ₹1 note are signed by the RBI Governor. The ₹1 note is signed by the Finance Secretary.",
+   "ml": "₹1 ഒഴികെയുള്ള നോട്ടുകളിൽ RBI ഗവർണറുടെ ഒപ്പ്.",
+   "w": [
+    "",
+    "The Finance Minister does not sign notes.",
+    "The Finance Secretary signs only the ₹1 note.",
+    "The PM does not sign notes."
+   ],
+   "id": "bk-20261130-t2",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "The term \"love\" is used in which sport?",
+   "o": [
+    "Tennis",
+    "Cricket",
+    "Football",
+    "Kabaddi"
+   ],
+   "a": 0,
+   "e": "In tennis, \"love\" means a score of zero.",
+   "ml": "ടെന്നീസിൽ \"love\" = പൂജ്യം.",
+   "w": [
+    "",
+    "Cricket uses \"duck\" for zero runs.",
+    "Football does not use \"love\".",
+    "Kabaddi does not use \"love\"."
+   ],
+   "id": "bk-20261130-t3",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The first session of the Indian National Congress (1885) was held in:",
+   "o": [
+    "Bombay",
+    "Calcutta",
+    "Madras",
+    "Delhi"
+   ],
+   "a": 0,
+   "e": "The first session was held in Bombay in 1885. W.C. Bonnerjee was its president.",
+   "ml": "ആദ്യ INC സമ്മേളനം: ബോംബെ (1885).",
+   "w": [
+    "",
+    "Calcutta hosted the second session (1886).",
+    "Madras hosted the third session (1887).",
+    "Delhi did not host the first session."
+   ],
+   "id": "bk-20261130-t4",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "Which mirror is used by dentists to see teeth?",
+   "o": [
+    "Concave mirror",
+    "Convex mirror",
+    "Plane mirror",
+    "Cylindrical mirror"
+   ],
+   "a": 0,
+   "e": "A concave mirror gives a bigger image of teeth when held close.",
+   "ml": "ദന്തഡോക്ടർ: കോൺകേവ് ദർപ്പണം.",
+   "w": [
+    "",
+    "Convex mirrors are used as rear-view mirrors.",
+    "A plane mirror does not make it bigger.",
+    "Cylindrical mirrors are not used for this."
+   ],
+   "id": "bk-20261130-t5",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "Which blood group is called the universal receiver?",
+   "o": [
+    "AB positive",
+    "O negative",
+    "A negative",
+    "B positive"
+   ],
+   "a": 0,
+   "e": "People with AB positive blood can receive blood from all groups.",
+   "ml": "സാർവത്രിക സ്വീകർത്താവ്: AB പോസിറ്റീവ്.",
+   "w": [
+    "",
+    "O negative is the universal donor.",
+    "A negative cannot receive from all.",
+    "B positive cannot receive from all."
+   ],
+   "id": "bk-20261130-t6",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of METICULOUS.",
+   "o": [
+    "Careful",
+    "Careless",
+    "Quick",
+    "Angry"
+   ],
+   "a": 0,
+   "e": "Meticulous means very careful about small details. Careful is the closest.",
+   "ml": "Meticulous = സൂക്ഷ്മതയുള്ള = careful.",
+   "w": [
+    "",
+    "Careless is the opposite.",
+    "Quick is about speed.",
+    "Angry is about feeling."
+   ],
+   "id": "bk-20261130-t7",
+   "added": "2026-11-30"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Mizoram University, whose 21st convocation the President attended in November 2026, is in which city?",
+   "o": [
+    "Aizawl",
+    "Shillong",
+    "Imphal",
+    "Kohima"
+   ],
+   "a": 0,
+   "e": "Mizoram University is in Aizawl, the capital of Mizoram.",
+   "ml": "മിസോറം സർവകലാശാല ഐസോളിൽ.",
+   "w": [
+    "",
+    "Shillong is the capital of Meghalaya.",
+    "Imphal is the capital of Manipur.",
+    "Kohima is the capital of Nagaland."
+   ],
+   "id": "bk-st-20261201-1",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The new Kakdwip–Gangasagar rail line, with a bridge over the Hooghly, is in which state?",
+   "o": [
+    "West Bengal",
+    "Odisha",
+    "Bihar",
+    "Jharkhand"
+   ],
+   "a": 0,
+   "e": "Kakdwip and Gangasagar (Sagar Island) are in South 24 Parganas, West Bengal.",
+   "ml": "കാക്ദ്വീപ്–ഗംഗാസാഗർ പാത പശ്ചിമ ബംഗാളിൽ.",
+   "w": [
+    "",
+    "Odisha is south of West Bengal.",
+    "Bihar has no sea coast.",
+    "Jharkhand has no sea coast."
+   ],
+   "id": "bk-st-20261201-2",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Palmyra jaggery from which district of Tamil Nadu reached Europe for the first time?",
+   "o": [
+    "Erode",
+    "Madurai",
+    "Coimbatore",
+    "Tirunelveli"
+   ],
+   "a": 0,
+   "e": "PM Modi said in Mann Ki Baat that palmyra jaggery from Erode reached Europe.",
+   "ml": "ഈറോഡിലെ പനംചക്കര യൂറോപ്പിലെത്തി.",
+   "w": [
+    "",
+    "Madurai is not the one.",
+    "Coimbatore is not the one.",
+    "Tirunelveli is not the one."
+   ],
+   "id": "bk-st-20261201-3",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Article 17 of the Indian Constitution deals with:",
+   "o": [
+    "Abolition of untouchability",
+    "Right to equality",
+    "Freedom of speech",
+    "Right to education"
+   ],
+   "a": 0,
+   "e": "Article 17 ends untouchability and makes its practice an offence.",
+   "ml": "ആർട്ടിക്കിൾ 17: തൊട്ടുകൂടായ്മ നിർത്തലാക്കൽ.",
+   "w": [
+    "",
+    "Equality before law is Article 14.",
+    "Freedom of speech is Article 19.",
+    "Right to education is Article 21A."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-1",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Article 44, a Directive Principle, talks about:",
+   "o": [
+    "Uniform Civil Code",
+    "Village panchayats",
+    "Free legal aid",
+    "Protection of monuments"
+   ],
+   "a": 0,
+   "e": "Article 44 asks the State to try to give a Uniform Civil Code to all citizens.",
+   "ml": "ആർട്ടിക്കിൾ 44: ഏകീകൃത സിവിൽ കോഡ്.",
+   "w": [
+    "",
+    "Village panchayats are Article 40.",
+    "Free legal aid is Article 39A.",
+    "Protection of monuments is Article 49."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-2",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Article 149 of the Constitution is about the duties and powers of the:",
+   "o": [
+    "Comptroller and Auditor General (CAG)",
+    "Attorney General",
+    "Election Commission",
+    "Finance Commission"
+   ],
+   "a": 0,
+   "e": "Articles 148–151 deal with the CAG. Article 149 gives the CAG's duties and powers.",
+   "ml": "ആർട്ടിക്കിൾ 149: CAG-യുടെ ചുമതലകൾ.",
+   "w": [
+    "",
+    "Attorney General is Article 76.",
+    "Election Commission is Article 324.",
+    "Finance Commission is Article 280."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-3",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Article 41 (Directive Principle) talks about the right to:",
+   "o": [
+    "Work, education and public help in some cases",
+    "Vote",
+    "Property",
+    "Form unions"
+   ],
+   "a": 0,
+   "e": "Article 41 asks the State to give the right to work, education and public help in old age, sickness and so on.",
+   "ml": "ആർട്ടിക്കിൾ 41: തൊഴിൽ, വിദ്യാഭ്യാസം, പൊതുസഹായം.",
+   "w": [
+    "",
+    "Voting is under Article 326.",
+    "Property is now Article 300A.",
+    "Forming unions is under Article 19."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-4",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Which Article did Dr B.R. Ambedkar call the \"heart and soul\" of the Constitution?",
+   "o": [
+    "Article 32",
+    "Article 21",
+    "Article 14",
+    "Article 368"
+   ],
+   "a": 0,
+   "e": "Article 32 (right to go to the Supreme Court for your rights) was called the heart and soul.",
+   "ml": "ആർട്ടിക്കിൾ 32: ഭരണഘടനയുടെ ഹൃദയവും ആത്മാവും.",
+   "w": [
+    "",
+    "Article 21 is right to life.",
+    "Article 14 is equality.",
+    "Article 368 is about amendments."
+   ],
+   "id": "bk-20261201-5",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Finance Commission is formed under which Article?",
+   "o": [
+    "Article 280",
+    "Article 324",
+    "Article 148",
+    "Article 315"
+   ],
+   "a": 0,
+   "e": "Article 280 provides for the Finance Commission, formed every five years.",
+   "ml": "ധനകാര്യ കമ്മീഷൻ: ആർട്ടിക്കിൾ 280.",
+   "w": [
+    "",
+    "Article 324 is the Election Commission.",
+    "Article 148 is the CAG.",
+    "Article 315 is the Public Service Commissions."
+   ],
+   "id": "bk-20261201-6",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Right to Information (RTI) Act was passed in:",
+   "o": [
+    "2005",
+    "2002",
+    "2009",
+    "1999"
+   ],
+   "a": 0,
+   "e": "The RTI Act came in 2005. A citizen gets a reply within 30 days.",
+   "ml": "RTI നിയമം 2005.",
+   "w": [
+    "",
+    "2002 is the 86th Amendment (education).",
+    "2009 is the Right to Education Act.",
+    "1999 is not right."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-7",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "\"Autobiography of a Yogi\" was written by:",
+   "o": [
+    "Paramahansa Yogananda",
+    "Swami Vivekananda",
+    "Sri Aurobindo",
+    "Ramana Maharshi"
+   ],
+   "a": 0,
+   "e": "Paramahansa Yogananda wrote \"Autobiography of a Yogi\" (1946).",
+   "ml": "\"ഓട്ടോബയോഗ്രഫി ഓഫ് എ യോഗി\" — പരമഹംസ യോഗാനന്ദ.",
+   "w": [
+    "",
+    "Vivekananda wrote \"Raja Yoga\".",
+    "Aurobindo wrote \"Savitri\".",
+    "Ramana Maharshi did not write this book."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-8",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "\"My Country My Life\" is the autobiography of:",
+   "o": [
+    "L.K. Advani",
+    "Atal Bihari Vajpayee",
+    "Manmohan Singh",
+    "Pranab Mukherjee"
+   ],
+   "a": 0,
+   "e": "L.K. Advani wrote \"My Country My Life\" (2008).",
+   "ml": "\"മൈ കൺട്രി മൈ ലൈഫ്\" — എൽ.കെ. അദ്വാനി.",
+   "w": [
+    "",
+    "Vajpayee is not the author.",
+    "Manmohan Singh is not the author.",
+    "Pranab Mukherjee wrote \"The Presidential Years\"."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-9",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who was the political guru of Subhas Chandra Bose?",
+   "o": [
+    "C.R. Das (Chittaranjan Das)",
+    "Mahatma Gandhi",
+    "Bal Gangadhar Tilak",
+    "Gopal Krishna Gokhale"
+   ],
+   "a": 0,
+   "e": "Chittaranjan Das was Bose's political guru.",
+   "ml": "സുഭാഷ് ചന്ദ്രബോസിന്റെ രാഷ്ട്രീയ ഗുരു: സി.ആർ. ദാസ്.",
+   "w": [
+    "",
+    "Bose worked with Gandhi but called C.R. Das his guru.",
+    "Tilak was not his guru.",
+    "Gokhale was Gandhi's guru, not Bose's."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-10",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Who wrote the lyrics of the Oscar-winning song \"Naatu Naatu\"?",
+   "o": [
+    "Chandrabose",
+    "M.M. Keeravani",
+    "A.R. Rahman",
+    "Gulzar"
+   ],
+   "a": 0,
+   "e": "Chandrabose wrote the lyrics. M.M. Keeravani composed the music.",
+   "ml": "\"നാട്ടു നാട്ടു\" വരികൾ — ചന്ദ്രബോസ്.",
+   "w": [
+    "",
+    "Keeravani composed the music.",
+    "A.R. Rahman did not make this song.",
+    "Gulzar wrote \"Jai Ho\", not this."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-11",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Bhitargaon temple, a brick temple of the Gupta period, is in which state?",
+   "o": [
+    "Uttar Pradesh",
+    "Madhya Pradesh",
+    "Bihar",
+    "Rajasthan"
+   ],
+   "a": 0,
+   "e": "Bhitargaon temple is in Kanpur district, Uttar Pradesh. It is one of the oldest brick temples.",
+   "ml": "ഭിതർഗാവ് ക്ഷേത്രം ഉത്തർപ്രദേശിൽ.",
+   "w": [
+    "",
+    "Madhya Pradesh has the Sanchi Stupa.",
+    "Bihar has Nalanda.",
+    "Rajasthan is wrong."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-12",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Yakshagana is a folk theatre of which state?",
+   "o": [
+    "Karnataka",
+    "Kerala",
+    "Tamil Nadu",
+    "Odisha"
+   ],
+   "a": 0,
+   "e": "Yakshagana comes from coastal Karnataka.",
+   "ml": "യക്ഷഗാനം കർണാടകയുടേത്.",
+   "w": [
+    "",
+    "Kerala has Kathakali.",
+    "Tamil Nadu has Bharatanatyam.",
+    "Odisha has Odissi."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-13",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Laterite soil is rich in:",
+   "o": [
+    "Iron and aluminium",
+    "Nitrogen",
+    "Calcium",
+    "Potash and lime"
+   ],
+   "a": 0,
+   "e": "Laterite soil is rich in iron and aluminium. It is poor in nitrogen.",
+   "ml": "ചെങ്കൽ മണ്ണിൽ ഇരുമ്പും അലുമിനിയവും കൂടുതൽ.",
+   "w": [
+    "",
+    "It is poor in nitrogen.",
+    "Calcium is not its main feature.",
+    "Black soil is rich in lime and potash."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-14",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which state is the largest producer of jute in India?",
+   "o": [
+    "West Bengal",
+    "Assam",
+    "Bihar",
+    "Odisha"
+   ],
+   "a": 0,
+   "e": "West Bengal grows the most jute.",
+   "ml": "ചണം കൂടുതൽ ഉത്പാദിപ്പിക്കുന്നത് പശ്ചിമ ബംഗാൾ.",
+   "w": [
+    "",
+    "Assam grows jute but less.",
+    "Bihar grows jute but less.",
+    "Odisha grows less jute."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-15",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who introduced the silver \"tanka\" coin?",
+   "o": [
+    "Iltutmish",
+    "Alauddin Khalji",
+    "Akbar",
+    "Sher Shah Suri"
+   ],
+   "a": 0,
+   "e": "Iltutmish of the Delhi Sultanate introduced the silver tanka and copper jital.",
+   "ml": "വെള്ളി ടങ്ക കൊണ്ടുവന്നത് ഇൽത്തുമിഷ്.",
+   "w": [
+    "",
+    "Alauddin Khalji is known for market rules.",
+    "Akbar issued other coins later.",
+    "Sher Shah introduced the silver rupiya."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-16",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Mahatma Gandhi was born on 2 October 1869 at:",
+   "o": [
+    "Porbandar",
+    "Rajkot",
+    "Ahmedabad",
+    "Sabarmati"
+   ],
+   "a": 0,
+   "e": "Gandhi was born at Porbandar in Gujarat.",
+   "ml": "ഗാന്ധിജി ജനിച്ചത് പോർബന്തറിൽ.",
+   "w": [
+    "",
+    "He studied at Rajkot.",
+    "He set up an ashram near Ahmedabad.",
+    "Sabarmati Ashram came later."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-17",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The first musician to get the Bharat Ratna was:",
+   "o": [
+    "M.S. Subbulakshmi",
+    "Lata Mangeshkar",
+    "Ravi Shankar",
+    "Bismillah Khan"
+   ],
+   "a": 0,
+   "e": "M.S. Subbulakshmi got the Bharat Ratna in 1998, the first musician to get it.",
+   "ml": "ഭാരതരത്നം നേടിയ ആദ്യ സംഗീതജ്ഞ: എം.എസ്. സുബ്ബുലക്ഷ്മി.",
+   "w": [
+    "",
+    "Lata Mangeshkar got it in 2001.",
+    "Ravi Shankar got it in 1999.",
+    "Bismillah Khan got it in 2001."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-18",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "The Golden Quadrilateral (Swarnim Chaturbhuj) road links:",
+   "o": [
+    "Delhi, Mumbai, Chennai and Kolkata",
+    "Delhi, Agra, Jaipur and Lucknow",
+    "Mumbai, Pune, Goa and Bengaluru",
+    "Kolkata, Patna, Ranchi and Guwahati"
+   ],
+   "a": 0,
+   "e": "The Golden Quadrilateral connects the four metro cities.",
+   "ml": "സ്വർണ്ണ ചതുർഭുജം: ഡൽഹി, മുംബൈ, ചെന്നൈ, കൊൽക്കത്ത.",
+   "w": [
+    "",
+    "These are not the four metros.",
+    "These are western cities only.",
+    "These are eastern cities only."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-19",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The Charminar is in which city?",
+   "o": [
+    "Hyderabad",
+    "Lucknow",
+    "Agra",
+    "Bhopal"
+   ],
+   "a": 0,
+   "e": "The Charminar was built in Hyderabad in 1591 by Muhammad Quli Qutb Shah.",
+   "ml": "ചാർമിനാർ ഹൈദരാബാദിൽ.",
+   "w": [
+    "",
+    "Lucknow has the Bara Imambara.",
+    "Agra has the Taj Mahal.",
+    "Bhopal has the Taj-ul-Masajid."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-20",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "What is the main difference between a debit card and a credit card?",
+   "o": [
+    "Debit card uses your own bank money; credit card uses borrowed money",
+    "Debit card is only for shops",
+    "Credit card has no limit",
+    "Both are the same"
+   ],
+   "a": 0,
+   "e": "A debit card takes money from your own account. A credit card lets you borrow up to a limit and pay later.",
+   "ml": "ഡെബിറ്റ് = സ്വന്തം പണം; ക്രെഡിറ്റ് = കടം.",
+   "w": [
+    "",
+    "A debit card also works at ATMs and online.",
+    "A credit card has a limit.",
+    "They are different."
+   ],
+   "src": "SSC MTS 2023 analysis",
+   "id": "bk-20261201-21",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Amjad Ali Khan is famous for playing the:",
+   "o": [
+    "Sarod",
+    "Sitar",
+    "Santoor",
+    "Veena"
+   ],
+   "a": 0,
+   "e": "Ustad Amjad Ali Khan is a sarod player.",
+   "ml": "അംജദ് അലി ഖാൻ — സരോദ്.",
+   "w": [
+    "",
+    "Sitar: Ravi Shankar.",
+    "Santoor: Shivkumar Sharma.",
+    "Veena: S. Balachander."
+   ],
+   "id": "bk-20261201-22",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Sattriya is a classical dance of which state?",
+   "o": [
+    "Assam",
+    "Manipur",
+    "Odisha",
+    "Andhra Pradesh"
+   ],
+   "a": 0,
+   "e": "Sattriya comes from Assam. It was started by Srimanta Sankardev.",
+   "ml": "സത്രിയ — അസം.",
+   "w": [
+    "",
+    "Manipur has Manipuri.",
+    "Odisha has Odissi.",
+    "Andhra Pradesh has Kuchipudi."
+   ],
+   "id": "bk-20261201-23",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Dholavira, a Harappan city, is in which state?",
+   "o": [
+    "Gujarat",
+    "Rajasthan",
+    "Haryana",
+    "Punjab"
+   ],
+   "a": 0,
+   "e": "Dholavira is in Kutch, Gujarat. It became a UNESCO World Heritage Site in 2021.",
+   "ml": "ധോളവീര ഗുജറാത്തിൽ.",
+   "w": [
+    "",
+    "Rajasthan has Kalibangan.",
+    "Haryana has Rakhigarhi.",
+    "Punjab has Ropar."
+   ],
+   "id": "bk-20261201-24",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Election Commission of India is set up under which Article?",
+   "o": [
+    "Article 324",
+    "Article 280",
+    "Article 312",
+    "Article 352"
+   ],
+   "a": 0,
+   "e": "Article 324 provides for the Election Commission.",
+   "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ: ആർട്ടിക്കിൾ 324.",
+   "w": [
+    "",
+    "Article 280 is the Finance Commission.",
+    "Article 312 is All India Services.",
+    "Article 352 is National Emergency."
+   ],
+   "id": "bk-20261201-25",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"She don't like coffee.\"",
+   "o": [
+    "don't",
+    "She",
+    "like",
+    "coffee"
+   ],
+   "a": 0,
+   "e": "With \"she\" we use \"doesn't\". Correct: She doesn't like coffee.",
+   "ml": "She → doesn't.",
+   "w": [
+    "",
+    "\"She\" is correct.",
+    "\"like\" is correct.",
+    "\"coffee\" is correct."
+   ],
+   "id": "bk-20261201-26",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"I have seen him yesterday.\"",
+   "o": [
+    "have seen",
+    "I",
+    "him",
+    "yesterday"
+   ],
+   "a": 0,
+   "e": "With \"yesterday\" (past time) use simple past: I saw him yesterday.",
+   "ml": "yesterday → saw.",
+   "w": [
+    "",
+    "\"I\" is correct.",
+    "\"him\" is correct.",
+    "\"yesterday\" is fine; the verb is wrong."
+   ],
+   "id": "bk-20261201-27",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He is senior than me.\"",
+   "o": [
+    "than",
+    "He",
+    "is",
+    "senior"
+   ],
+   "a": 0,
+   "e": "\"Senior\" takes \"to\", not \"than\". Correct: He is senior to me.",
+   "ml": "senior to, not than.",
+   "w": [
+    "",
+    "\"He\" is correct.",
+    "\"is\" is correct.",
+    "\"senior\" is fine; \"than\" is wrong."
+   ],
+   "id": "bk-20261201-28",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"The news are good.\"",
+   "o": [
+    "are",
+    "The",
+    "news",
+    "good"
+   ],
+   "a": 0,
+   "e": "\"News\" is singular. Correct: The news is good.",
+   "ml": "News singular: is.",
+   "w": [
+    "",
+    "\"The\" is correct.",
+    "\"news\" is correct.",
+    "\"good\" is correct."
+   ],
+   "id": "bk-20261201-29",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"One of my friend is a doctor.\"",
+   "o": [
+    "friend",
+    "One of",
+    "my",
+    "is a doctor"
+   ],
+   "a": 0,
+   "e": "After \"one of\", use a plural noun: one of my friends.",
+   "ml": "one of + plural: friends.",
+   "w": [
+    "",
+    "\"One of\" is correct.",
+    "\"my\" is correct.",
+    "\"is a doctor\" is correct."
+   ],
+   "id": "bk-20261201-30",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He returned back home late.\"",
+   "o": [
+    "back",
+    "He",
+    "returned",
+    "home late"
+   ],
+   "a": 0,
+   "e": "\"Returned\" already means came back. Remove \"back\".",
+   "ml": "returned back — back വേണ്ട.",
+   "w": [
+    "",
+    "\"He\" is correct.",
+    "\"returned\" is correct.",
+    "\"home late\" is correct."
+   ],
+   "id": "bk-20261201-31",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of COURTEOUS.",
+   "o": [
+    "Polite",
+    "Rude",
+    "Lazy",
+    "Angry"
+   ],
+   "a": 0,
+   "e": "Courteous means polite and kind in manners.",
+   "ml": "Courteous = മര്യാദയുള്ള = polite.",
+   "w": [
+    "",
+    "Rude is the opposite.",
+    "Lazy is different.",
+    "Angry is different."
+   ],
+   "id": "bk-20261201-32",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of AWKWARD.",
+   "o": [
+    "Clumsy",
+    "Graceful",
+    "Smart",
+    "Easy"
+   ],
+   "a": 0,
+   "e": "Awkward means not smooth or easy in movement. Clumsy is closest.",
+   "ml": "Awkward = clumsy.",
+   "w": [
+    "",
+    "Graceful is the opposite.",
+    "Smart is different.",
+    "Easy is different."
+   ],
+   "id": "bk-20261201-33",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of ALLURE.",
+   "o": [
+    "Attraction",
+    "Fear",
+    "Anger",
+    "Hate"
+   ],
+   "a": 0,
+   "e": "Allure means the power to attract.",
+   "ml": "Allure = ആകർഷണം.",
+   "w": [
+    "",
+    "Fear is different.",
+    "Anger is different.",
+    "Hate is close to the opposite."
+   ],
+   "id": "bk-20261201-34",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of ACCURATE.",
+   "o": [
+    "Correct",
+    "Wrong",
+    "Late",
+    "Rough"
+   ],
+   "a": 0,
+   "e": "Accurate means exactly right. Correct means the same.",
+   "ml": "Accurate = കൃത്യമായ.",
+   "w": [
+    "",
+    "Wrong is the opposite.",
+    "Late is different.",
+    "Rough means not exact."
+   ],
+   "id": "bk-20261201-35",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of HUMILITY.",
+   "o": [
+    "Pride",
+    "Modesty",
+    "Kindness",
+    "Respect"
+   ],
+   "a": 0,
+   "e": "Humility means not being proud. The opposite is pride.",
+   "ml": "Humility ↔ Pride.",
+   "w": [
+    "",
+    "Modesty is a synonym.",
+    "Kindness is different.",
+    "Respect is different."
+   ],
+   "id": "bk-20261201-36",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of ARRIVAL.",
+   "o": [
+    "Departure",
+    "Coming",
+    "Entry",
+    "Landing"
+   ],
+   "a": 0,
+   "e": "Arrival means coming to a place. The opposite is departure (leaving).",
+   "ml": "Arrival ↔ Departure.",
+   "w": [
+    "",
+    "Coming is a synonym.",
+    "Entry is close in meaning.",
+    "Landing is close in meaning."
+   ],
+   "id": "bk-20261201-37",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of TEMPORARY.",
+   "o": [
+    "Permanent",
+    "Short",
+    "Brief",
+    "Passing"
+   ],
+   "a": 0,
+   "e": "Temporary means for a short time. The opposite is permanent.",
+   "ml": "Temporary ↔ Permanent.",
+   "w": [
+    "",
+    "Short is close in meaning.",
+    "Brief is close in meaning.",
+    "Passing is close in meaning."
+   ],
+   "id": "bk-20261201-38",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of TRANSPARENT.",
+   "o": [
+    "Opaque",
+    "Clear",
+    "See-through",
+    "Bright"
+   ],
+   "a": 0,
+   "e": "Transparent means you can see through it. The opposite is opaque.",
+   "ml": "Transparent ↔ Opaque.",
+   "w": [
+    "",
+    "Clear is a synonym.",
+    "See-through is a synonym.",
+    "Bright is different."
+   ],
+   "id": "bk-20261201-39",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"a piece of cake\" means:",
+   "o": [
+    "Very easy",
+    "A sweet dish",
+    "A small part",
+    "A birthday"
+   ],
+   "a": 0,
+   "e": "\"A piece of cake\" means something very easy.",
+   "ml": "വളരെ എളുപ്പം.",
+   "w": [
+    "",
+    "It is not about food.",
+    "It is not about size.",
+    "It is not about birthdays."
+   ],
+   "id": "bk-20261201-40",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"break the ice\" means:",
+   "o": [
+    "Start a friendly talk",
+    "Break something cold",
+    "Stop a fight",
+    "Make a mistake"
+   ],
+   "a": 0,
+   "e": "\"Break the ice\" means to start talking and make people relaxed.",
+   "ml": "സംസാരം തുടങ്ങുക.",
+   "w": [
+    "",
+    "It is not about real ice.",
+    "It is not about fights.",
+    "It is not about mistakes."
+   ],
+   "id": "bk-20261201-41",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"once in a blue moon\" means:",
+   "o": [
+    "Very rarely",
+    "Every night",
+    "At full moon",
+    "Very fast"
+   ],
+   "a": 0,
+   "e": "\"Once in a blue moon\" means very rarely.",
+   "ml": "വളരെ അപൂർവ്വമായി.",
+   "w": [
+    "",
+    "It is the opposite.",
+    "It is not about the moon.",
+    "It is not about speed."
+   ],
+   "id": "bk-20261201-42",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who cannot read or write is:",
+   "o": [
+    "Illiterate",
+    "Ignorant",
+    "Innocent",
+    "Invisible"
+   ],
+   "a": 0,
+   "e": "Illiterate = cannot read or write.",
+   "ml": "വായിക്കാനും എഴുതാനും അറിയാത്തയാൾ = Illiterate.",
+   "w": [
+    "",
+    "Ignorant means not knowing something.",
+    "Innocent means not guilty.",
+    "Invisible means cannot be seen."
+   ],
+   "id": "bk-20261201-43",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A place where books are kept for reading is a:",
+   "o": [
+    "Library",
+    "Laboratory",
+    "Museum",
+    "Gallery"
+   ],
+   "a": 0,
+   "e": "A library keeps books for people to read or borrow.",
+   "ml": "പുസ്തകങ്ങൾ സൂക്ഷിക്കുന്ന സ്ഥലം = Library.",
+   "w": [
+    "",
+    "A laboratory is for experiments.",
+    "A museum keeps old objects.",
+    "A gallery shows art."
+   ],
+   "id": "bk-20261201-44",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who does not eat meat is a:",
+   "o": [
+    "Vegetarian",
+    "Cannibal",
+    "Carnivore",
+    "Herbivore"
+   ],
+   "a": 0,
+   "e": "A vegetarian does not eat meat. (Herbivore is used for animals.)",
+   "ml": "മാംസം കഴിക്കാത്തയാൾ = Vegetarian.",
+   "w": [
+    "",
+    "A cannibal eats human flesh.",
+    "A carnivore eats meat.",
+    "Herbivore is for animals that eat plants."
+   ],
+   "id": "bk-20261201-45",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: L…",
+   "o": [
+    "Legendary",
+    "Legendery",
+    "Legandary",
+    "Lejendary"
+   ],
+   "a": 0,
+   "e": "The correct spelling is L-E-G-E-N-D-A-R-Y.",
+   "ml": "Legendary.",
+   "w": [
+    "",
+    "-ery is wrong; it is -ary.",
+    "The second vowel is e, not a.",
+    "It is spelt with g, not j."
+   ],
+   "id": "bk-20261201-46",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: E…",
+   "o": [
+    "Environment",
+    "Enviroment",
+    "Environmant",
+    "Envirnment"
+   ],
+   "a": 0,
+   "e": "Environment has an \"n\" before \"ment\": environ-N-ment.",
+   "ml": "Environment — n മറക്കരുത്.",
+   "w": [
+    "",
+    "The n before -ment is missing.",
+    "It ends in -ment, not -mant.",
+    "The o after r is missing."
+   ],
+   "id": "bk-20261201-47",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He is working here since 2020.\"",
+   "o": [
+    "has been working",
+    "was working",
+    "is worked",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "With \"since\", use the present perfect continuous: He has been working here since 2020.",
+   "ml": "since → has been working.",
+   "w": [
+    "",
+    "\"Was working\" is past.",
+    "\"Is worked\" is wrong grammar.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261201-48",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"If I was rich, I would help the poor.\"",
+   "o": [
+    "were",
+    "am",
+    "had been",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "In an imaginary condition, use \"were\" for all persons: If I were rich…",
+   "ml": "If I were.",
+   "w": [
+    "",
+    "\"Am\" is wrong in an imaginary condition.",
+    "\"Had been\" changes the time to the past.",
+    "\"Was\" is not correct here in formal English."
+   ],
+   "id": "bk-20261201-49",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"She is more taller than her sister.\"",
+   "o": [
+    "taller",
+    "most taller",
+    "more tall",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Taller\" is already a comparative. Do not use \"more\" with it.",
+   "ml": "more taller തെറ്റ്; taller.",
+   "w": [
+    "",
+    "\"Most taller\" is wrong.",
+    "\"More tall\" is wrong for a short word.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261201-50",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If FISH is coded as HKUJ, how is BIRD coded?",
+   "o": [
+    "DKTF",
+    "CJSE",
+    "DKSF",
+    "EKTF"
+   ],
+   "a": 0,
+   "e": "Each letter moves 2 steps forward: F→H, I→K, S→U, H→J. So B→D, I→K, R→T, D→F.",
+   "ml": "ഓരോ അക്ഷരവും +2: BIRD → DKTF.",
+   "w": [
+    "",
+    "That is +1.",
+    "R + 2 is T, not S.",
+    "B + 2 is D, not E."
+   ],
+   "id": "bk-20261201-51",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If NOTE is written as ETON, how is LAMP written?",
+   "o": [
+    "PMAL",
+    "PLAM",
+    "MPAL",
+    "LAMP"
+   ],
+   "a": 0,
+   "e": "The word is written backwards. LAMP backwards is PMAL.",
+   "ml": "തിരിച്ച്: LAMP → PMAL.",
+   "w": [
+    "",
+    "The middle letters are in the wrong order.",
+    "The first two letters are in the wrong order.",
+    "That is the same word."
+   ],
+   "id": "bk-20261201-52",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If PLAY is coded as NJYW, how is WORK coded?",
+   "o": [
+    "UMPI",
+    "YQTM",
+    "VNQJ",
+    "UMQI"
+   ],
+   "a": 0,
+   "e": "Each letter moves 2 steps back: P→N, L→J, A→Y, Y→W. So W→U, O→M, R→P, K→I.",
+   "ml": "ഓരോ അക്ഷരവും −2: WORK → UMPI.",
+   "w": [
+    "",
+    "That is +2.",
+    "That is −1.",
+    "R − 2 is P, not Q."
+   ],
+   "id": "bk-20261201-53",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Doctor : Hospital :: Chef : ?",
+   "o": [
+    "Kitchen",
+    "Food",
+    "Knife",
+    "Hotel owner"
+   ],
+   "a": 0,
+   "e": "A doctor works in a hospital. A chef works in a kitchen.",
+   "ml": "ഷെഫ് ജോലി ചെയ്യുന്നത് അടുക്കളയിൽ.",
+   "w": [
+    "",
+    "Food is what a chef makes.",
+    "A knife is a tool.",
+    "A hotel owner is a person."
+   ],
+   "id": "bk-20261201-54",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Square : 4 :: Triangle : ?",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 0,
+   "e": "A square has 4 sides. A triangle has 3 sides.",
+   "ml": "ത്രികോണത്തിന് 3 വശം.",
+   "w": [
+    "",
+    "4 is for a square.",
+    "5 is for a pentagon.",
+    "6 is for a hexagon."
+   ],
+   "id": "bk-20261201-55",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Petrol : Car :: Electricity : ?",
+   "o": [
+    "Fan",
+    "Wire",
+    "Battery",
+    "Light bulb maker"
+   ],
+   "a": 0,
+   "e": "A car runs on petrol. A fan runs on electricity.",
+   "ml": "ഫാൻ വൈദ്യുതിയിൽ ഓടുന്നു.",
+   "w": [
+    "",
+    "A wire carries electricity.",
+    "A battery stores electricity.",
+    "A maker is a person."
+   ],
+   "id": "bk-20261201-56",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: Rose, Lotus, Lily, Mango",
+   "o": [
+    "Mango",
+    "Rose",
+    "Lotus",
+    "Lily"
+   ],
+   "a": 0,
+   "e": "Rose, lotus and lily are flowers. Mango is a fruit.",
+   "ml": "മാങ്ങ പഴമാണ്.",
+   "w": [
+    "",
+    "Rose is a flower.",
+    "Lotus is a flower.",
+    "Lily is a flower."
+   ],
+   "id": "bk-20261201-57",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 21, 35, 49, 54",
+   "o": [
+    "54",
+    "21",
+    "35",
+    "49"
+   ],
+   "a": 0,
+   "e": "21, 35 and 49 are multiples of 7. 54 is not.",
+   "ml": "54 ഏഴിന്റെ ഗുണിതമല്ല.",
+   "w": [
+    "",
+    "21 = 7 × 3.",
+    "35 = 7 × 5.",
+    "49 = 7 × 7."
+   ],
+   "id": "bk-20261201-58",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 3, 6, 12, 24, 48, ?",
+   "o": [
+    "96",
+    "72",
+    "60",
+    "84"
+   ],
+   "a": 0,
+   "e": "Each number is doubled: 48 × 2 = 96.",
+   "ml": "ഓരോന്നും ×2: 96.",
+   "w": [
+    "",
+    "72 is 48 + 24.",
+    "60 is 48 + 12.",
+    "84 is not in the pattern."
+   ],
+   "id": "bk-20261201-59",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 4, 12, 36, 108, ?",
+   "o": [
+    "324",
+    "216",
+    "144",
+    "300"
+   ],
+   "a": 0,
+   "e": "Each number is multiplied by 3: 108 × 3 = 324.",
+   "ml": "ഓരോന്നും ×3: 324.",
+   "w": [
+    "",
+    "216 is 108 × 2.",
+    "144 is 108 + 36.",
+    "300 is not in the pattern."
+   ],
+   "id": "bk-20261201-60",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "How many Fundamental Duties are listed in the Indian Constitution now?",
+   "o": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "a": 1,
+   "e": "Originally 10 duties were added by the 42nd Amendment (1976); the 86th Amendment (2002) added the 11th.",
+   "ml": "ഇപ്പോൾ 11 മൗലിക കടമകൾ ഉണ്ട്. 42-ാം ഭേദഗതി 10, 86-ാം ഭേദഗതി ഒന്ന് കൂടി.",
+   "id": "bk-20261201n-0",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Fundamental Duties were added on the recommendation of which committee?",
+   "o": [
+    "Swaran Singh Committee",
+    "Sarkaria Commission",
+    "Balwant Rai Mehta Committee",
+    "Ashok Mehta Committee"
+   ],
+   "a": 0,
+   "e": "The Swaran Singh Committee (1976) recommended adding Fundamental Duties (Article 51A).",
+   "ml": "സ്വരൺ സിംഗ് കമ്മിറ്റി ശുപാർശ പ്രകാരം മൗലിക കടമകൾ (Art 51A).",
+   "id": "bk-20261201n-1",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Right to Constitutional Remedies is given under which Article?",
+   "o": [
+    "Article 32",
+    "Article 21",
+    "Article 226",
+    "Article 352"
+   ],
+   "a": 0,
+   "e": "Article 32 lets a person go directly to the Supreme Court. Dr. B.R. Ambedkar called it the 'heart and soul' of the Constitution.",
+   "ml": "Article 32: ഭരണഘടനയുടെ 'ഹൃദയവും ആത്മാവും' (അംബേദ്കർ).",
+   "id": "bk-20261201n-2",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "What is the minimum age to become a member of the Lok Sabha?",
+   "o": [
+    "21 years",
+    "25 years",
+    "30 years",
+    "35 years"
+   ],
+   "a": 1,
+   "e": "Lok Sabha: 25 years. Rajya Sabha: 30 years. President: 35 years.",
+   "ml": "ലോക്സഭ 25, രാജ്യസഭ 30, രാഷ്ട്രപതി 35 വയസ്സ്.",
+   "id": "bk-20261201n-3",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "National Emergency is declared under which Article?",
+   "o": [
+    "Article 352",
+    "Article 356",
+    "Article 360",
+    "Article 370"
+   ],
+   "a": 0,
+   "e": "352 = National Emergency, 356 = President's Rule in a state, 360 = Financial Emergency.",
+   "ml": "352 ദേശീയ അടിയന്തരാവസ്ഥ, 356 രാഷ്ട്രപതി ഭരണം, 360 സാമ്പത്തിക അടിയന്തരാവസ്ഥ.",
+   "id": "bk-20261201n-4",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The idea of the Directive Principles of State Policy was taken from the Constitution of which country?",
+   "o": [
+    "USA",
+    "Ireland",
+    "UK",
+    "Canada"
+   ],
+   "a": 1,
+   "e": "Directive Principles were borrowed from the Irish Constitution.",
+   "ml": "നിർദ്ദേശക തത്വങ്ങൾ അയർലൻഡിൽ നിന്ന്.",
+   "id": "bk-20261201n-5",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The 73rd Constitutional Amendment is related to:",
+   "o": [
+    "Municipalities",
+    "Panchayati Raj",
+    "Anti-defection",
+    "GST"
+   ],
+   "a": 1,
+   "e": "73rd Amendment (1992) = Panchayati Raj; 74th = Municipalities.",
+   "ml": "73-ാം ഭേദഗതി പഞ്ചായത്ത് രാജ്, 74-ാം നഗരപാലിക.",
+   "id": "bk-20261201n-6",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "How many Schedules are there in the Indian Constitution?",
+   "o": [
+    "8",
+    "10",
+    "12",
+    "14"
+   ],
+   "a": 2,
+   "e": "The Constitution now has 12 Schedules (it had 8 at the start).",
+   "ml": "ഇപ്പോൾ 12 പട്ടികകൾ.",
+   "id": "bk-20261201n-7",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Right to Education (Article 21A) was added by which Amendment?",
+   "o": [
+    "86th",
+    "42nd",
+    "44th",
+    "61st"
+   ],
+   "a": 0,
+   "e": "The 86th Amendment (2002) added Article 21A: free and compulsory education for children aged 6 to 14.",
+   "ml": "86-ാം ഭേദഗതി: 6-14 വയസ്സ് സൗജന്യ വിദ്യാഭ്യാസം (21A).",
+   "id": "bk-20261201n-8",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The voting age was reduced from 21 to 18 by which Amendment?",
+   "o": [
+    "61st",
+    "42nd",
+    "52nd",
+    "73rd"
+   ],
+   "a": 0,
+   "e": "The 61st Amendment (1989) reduced the voting age to 18.",
+   "ml": "61-ാം ഭേദഗതി: വോട്ടിംഗ് പ്രായം 18.",
+   "id": "bk-20261201n-9",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Jallianwala Bagh massacre took place in which year?",
+   "o": [
+    "1919",
+    "1920",
+    "1915",
+    "1922"
+   ],
+   "a": 0,
+   "e": "It happened on 13 April 1919 in Amritsar, under General Dyer.",
+   "ml": "1919 ഏപ്രിൽ 13, അമൃത്സർ.",
+   "id": "bk-20261201n-10",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who founded the Indian National Congress in 1885?",
+   "o": [
+    "A.O. Hume",
+    "Dadabhai Naoroji",
+    "W.C. Bonnerjee",
+    "Bal Gangadhar Tilak"
+   ],
+   "a": 0,
+   "e": "A.O. Hume founded it; W.C. Bonnerjee presided over the first session in Bombay.",
+   "ml": "സ്ഥാപകൻ A.O. ഹ്യൂം; ആദ്യ പ്രസിഡന്റ് W.C. ബാനർജി.",
+   "id": "bk-20261201n-11",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Third Battle of Panipat (1761) was fought between the Marathas and:",
+   "o": [
+    "Ahmad Shah Abdali",
+    "Babur",
+    "Akbar",
+    "Nadir Shah"
+   ],
+   "a": 0,
+   "e": "In 1761 Ahmad Shah Abdali defeated the Marathas.",
+   "ml": "മൂന്നാം പാനിപ്പത്ത്: അബ്ദാലി vs മറാഠ.",
+   "id": "bk-20261201n-12",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who started the construction of the Qutub Minar?",
+   "o": [
+    "Qutb-ud-din Aibak",
+    "Iltutmish",
+    "Alauddin Khalji",
+    "Balban"
+   ],
+   "a": 0,
+   "e": "Qutb-ud-din Aibak began it; Iltutmish completed it.",
+   "ml": "കുത്തബ്ദീൻ ഐബക് തുടങ്ങി, ഇൽത്തുമിഷ് പൂർത്തിയാക്കി.",
+   "id": "bk-20261201n-13",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Quit India Movement was launched in:",
+   "o": [
+    "1942",
+    "1930",
+    "1920",
+    "1947"
+   ],
+   "a": 0,
+   "e": "8 August 1942, Bombay. Slogan: 'Do or Die'.",
+   "ml": "1942 ആഗസ്റ്റ് 8: 'പ്രവർത്തിക്കുക അല്ലെങ്കിൽ മരിക്കുക'.",
+   "id": "bk-20261201n-14",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Vaikom Satyagraha (1924-25) took place in which present-day state?",
+   "o": [
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "a": 1,
+   "e": "It was in Vaikom (Kerala) for the right of all castes to use roads near the temple.",
+   "ml": "വൈക്കം സത്യാഗ്രഹം കേരളത്തിൽ, 1924-25.",
+   "id": "bk-20261201n-15",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who founded the Sree Narayana Dharma Paripalana (SNDP) Yogam?",
+   "o": [
+    "Sree Narayana Guru",
+    "Ayyankali",
+    "Chattampi Swamikal",
+    "Mannathu Padmanabhan"
+   ],
+   "a": 0,
+   "e": "SNDP Yogam was founded in 1903 with Sree Narayana Guru as its first president.",
+   "ml": "SNDP യോഗം 1903, ശ്രീനാരായണ ഗുരു.",
+   "id": "bk-20261201n-16",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which is the longest river of India?",
+   "o": [
+    "Ganga",
+    "Godavari",
+    "Brahmaputra",
+    "Yamuna"
+   ],
+   "a": 0,
+   "e": "The Ganga is the longest river in India (about 2,525 km).",
+   "ml": "ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള നദി ഗംഗ.",
+   "id": "bk-20261201n-17",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which river is called the 'Dakshin Ganga'?",
+   "o": [
+    "Krishna",
+    "Godavari",
+    "Kaveri",
+    "Mahanadi"
+   ],
+   "a": 1,
+   "e": "The Godavari is the longest river of peninsular India, so it is called Dakshin Ganga.",
+   "ml": "ദക്ഷിണ ഗംഗ = ഗോദാവരി.",
+   "id": "bk-20261201n-18",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Kangchenjunga, the third highest peak in the world, is in which Indian state?",
+   "o": [
+    "Sikkim",
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Arunachal Pradesh"
+   ],
+   "a": 0,
+   "e": "Kangchenjunga (8,586 m) is on the Sikkim-Nepal border.",
+   "ml": "കാഞ്ചൻജംഗ സിക്കിം.",
+   "id": "bk-20261201n-19",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which is the largest desert in the world (hot desert)?",
+   "o": [
+    "Thar",
+    "Sahara",
+    "Gobi",
+    "Kalahari"
+   ],
+   "a": 1,
+   "e": "The Sahara is the largest hot desert. (Antarctica is the largest desert overall.)",
+   "ml": "ഏറ്റവും വലിയ ചൂട് മരുഭൂമി സഹാറ.",
+   "id": "bk-20261201n-20",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which planet is known as the 'Red Planet'?",
+   "o": [
+    "Venus",
+    "Mars",
+    "Jupiter",
+    "Mercury"
+   ],
+   "a": 1,
+   "e": "Mars looks red because of iron oxide on its surface.",
+   "ml": "ചുവന്ന ഗ്രഹം ചൊവ്വ.",
+   "id": "bk-20261201n-21",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which is the largest ocean?",
+   "o": [
+    "Atlantic",
+    "Indian",
+    "Pacific",
+    "Arctic"
+   ],
+   "a": 2,
+   "e": "The Pacific Ocean is the largest and deepest ocean.",
+   "ml": "ഏറ്റവും വലിയ സമുദ്രം പസഫിക്.",
+   "id": "bk-20261201n-22",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which strait separates India and Sri Lanka?",
+   "o": [
+    "Palk Strait",
+    "Strait of Malacca",
+    "Bering Strait",
+    "Strait of Hormuz"
+   ],
+   "a": 0,
+   "e": "The Palk Strait lies between Tamil Nadu and Sri Lanka.",
+   "ml": "ഇന്ത്യ-ശ്രീലങ്ക: പാക്ക് കടലിടുക്ക്.",
+   "id": "bk-20261201n-23",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Black soil is best suited for growing:",
+   "o": [
+    "Rice",
+    "Cotton",
+    "Tea",
+    "Wheat"
+   ],
+   "a": 1,
+   "e": "Black (regur) soil holds moisture and is ideal for cotton.",
+   "ml": "കറുത്ത മണ്ണ് പരുത്തിക്ക്.",
+   "id": "bk-20261201n-24",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Kathakali is the classical dance form of:",
+   "o": [
+    "Tamil Nadu",
+    "Kerala",
+    "Odisha",
+    "Manipur"
+   ],
+   "a": 1,
+   "e": "Kathakali is from Kerala. Bharatanatyam is from Tamil Nadu.",
+   "ml": "കഥകളി കേരളം.",
+   "id": "bk-20261201n-25",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Odissi dance belongs to which state?",
+   "o": [
+    "Odisha",
+    "Assam",
+    "Andhra Pradesh",
+    "West Bengal"
+   ],
+   "a": 0,
+   "e": "Odissi is from Odisha.",
+   "ml": "ഒഡീസി ഒഡീഷ.",
+   "id": "bk-20261201n-26",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Sattriya, a classical dance, is from:",
+   "o": [
+    "Assam",
+    "Manipur",
+    "Tripura",
+    "Nagaland"
+   ],
+   "a": 0,
+   "e": "Sattriya was introduced by Srimanta Sankardev in Assam.",
+   "ml": "സത്രിയ ആസാം.",
+   "id": "bk-20261201n-27",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Kuchipudi is the classical dance of:",
+   "o": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Kerala",
+    "Tamil Nadu"
+   ],
+   "a": 0,
+   "e": "Kuchipudi is named after a village in Andhra Pradesh.",
+   "ml": "കുച്ചിപ്പുടി ആന്ധ്രാപ്രദേശ്.",
+   "id": "bk-20261201n-28",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Pongal is mainly celebrated in:",
+   "o": [
+    "Kerala",
+    "Tamil Nadu",
+    "Gujarat",
+    "West Bengal"
+   ],
+   "a": 1,
+   "e": "Pongal is the harvest festival of Tamil Nadu.",
+   "ml": "പൊങ്കൽ തമിഴ്നാട്.",
+   "id": "bk-20261201n-29",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Pandit Ravi Shankar is associated with which instrument?",
+   "o": [
+    "Sitar",
+    "Santoor",
+    "Flute",
+    "Veena"
+   ],
+   "a": 0,
+   "e": "Pandit Ravi Shankar was a world-famous sitar player.",
+   "ml": "രവിശങ്കർ സിതാർ.",
+   "id": "bk-20261201n-30",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Hornbill Festival is celebrated in:",
+   "o": [
+    "Nagaland",
+    "Mizoram",
+    "Manipur",
+    "Sikkim"
+   ],
+   "a": 0,
+   "e": "Hornbill Festival is held every December in Nagaland.",
+   "ml": "ഹോൺബിൽ ഉത്സവം നാഗാലാൻഡ്.",
+   "id": "bk-20261201n-31",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Mohiniyattam is a classical dance from:",
+   "o": [
+    "Kerala",
+    "Tamil Nadu",
+    "Karnataka",
+    "Goa"
+   ],
+   "a": 0,
+   "e": "Mohiniyattam is a graceful solo dance of Kerala.",
+   "ml": "മോഹിനിയാട്ടം കേരളം.",
+   "id": "bk-20261201n-32",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "The Durand Cup is associated with:",
+   "o": [
+    "Cricket",
+    "Football",
+    "Hockey",
+    "Badminton"
+   ],
+   "a": 1,
+   "e": "The Durand Cup (started 1888) is India's oldest football tournament.",
+   "ml": "ഡ്യൂറണ്ട് കപ്പ് ഫുട്ബോൾ.",
+   "id": "bk-20261201n-33",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "The Ranji Trophy is associated with:",
+   "o": [
+    "Football",
+    "Cricket",
+    "Hockey",
+    "Tennis"
+   ],
+   "a": 1,
+   "e": "Ranji Trophy is India's domestic first-class cricket championship.",
+   "ml": "രഞ്ജി ട്രോഫി ക്രിക്കറ്റ്.",
+   "id": "bk-20261201n-34",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "The term 'Checkmate' is used in:",
+   "o": [
+    "Chess",
+    "Carrom",
+    "Golf",
+    "Polo"
+   ],
+   "a": 0,
+   "e": "Checkmate ends a game of chess.",
+   "ml": "ചെക്ക്മേറ്റ് ചെസ്സ്.",
+   "id": "bk-20261201n-35",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "'Bully' is a term used in:",
+   "o": [
+    "Hockey",
+    "Cricket",
+    "Football",
+    "Boxing"
+   ],
+   "a": 0,
+   "e": "A bully is used to start or restart play in hockey.",
+   "ml": "ബുള്ളി ഹോക്കി.",
+   "id": "bk-20261201n-36",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "Who was the first Indian to win an individual Olympic gold medal?",
+   "o": [
+    "Neeraj Chopra",
+    "Abhinav Bindra",
+    "Leander Paes",
+    "Milkha Singh"
+   ],
+   "a": 1,
+   "e": "Abhinav Bindra won gold in 10 m air rifle at Beijing 2008.",
+   "ml": "ആദ്യ വ്യക്തിഗത ഒളിമ്പിക് സ്വർണ്ണം അഭിനവ് ബിന്ദ്ര (2008).",
+   "id": "bk-20261201n-37",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "The Thomas Cup is related to which sport?",
+   "o": [
+    "Badminton",
+    "Tennis",
+    "Table tennis",
+    "Golf"
+   ],
+   "a": 0,
+   "e": "Thomas Cup is the men's world team badminton championship. India won it in 2022.",
+   "ml": "തോമസ് കപ്പ് ബാഡ്മിന്റൺ.",
+   "id": "bk-20261201n-38",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "National Sports Day in India is celebrated on 29 August, the birthday of:",
+   "o": [
+    "Dhyan Chand",
+    "Milkha Singh",
+    "Sachin Tendulkar",
+    "P.T. Usha"
+   ],
+   "a": 0,
+   "e": "29 August is Major Dhyan Chand's birthday.",
+   "ml": "ദേശീയ കായിക ദിനം: ധ്യാൻചന്ദ് ജന്മദിനം.",
+   "id": "bk-20261201n-39",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "The Reserve Bank of India was established in:",
+   "o": [
+    "1935",
+    "1947",
+    "1949",
+    "1950"
+   ],
+   "a": 0,
+   "e": "RBI was set up on 1 April 1935; it was nationalised in 1949.",
+   "ml": "RBI 1935-ൽ സ്ഥാപിച്ചു, 1949-ൽ ദേശസാൽക്കരിച്ചു.",
+   "id": "bk-20261201n-40",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "GST was introduced in India from:",
+   "o": [
+    "1 April 2017",
+    "1 July 2017",
+    "1 January 2018",
+    "1 July 2016"
+   ],
+   "a": 1,
+   "e": "GST came into force on 1 July 2017 (101st Amendment).",
+   "ml": "GST 2017 ജൂലൈ 1.",
+   "id": "bk-20261201n-41",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Who signs Indian currency notes (except the ₹1 note)?",
+   "o": [
+    "Finance Minister",
+    "RBI Governor",
+    "President",
+    "Finance Secretary"
+   ],
+   "a": 1,
+   "e": "The RBI Governor signs notes; the ₹1 note is signed by the Finance Secretary.",
+   "ml": "നോട്ടിൽ RBI ഗവർണർ ഒപ്പിടുന്നു; ₹1 ധനകാര്യ സെക്രട്ടറി.",
+   "id": "bk-20261201n-42",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "The headquarters of SEBI is in:",
+   "o": [
+    "New Delhi",
+    "Mumbai",
+    "Kolkata",
+    "Chennai"
+   ],
+   "a": 1,
+   "e": "SEBI, the stock market regulator, is headquartered in Mumbai.",
+   "ml": "SEBI ആസ്ഥാനം മുംബൈ.",
+   "id": "bk-20261201n-43",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "What is the SI unit of electric current?",
+   "o": [
+    "Volt",
+    "Ohm",
+    "Ampere",
+    "Coulomb"
+   ],
+   "a": 2,
+   "e": "Current is measured in ampere (A).",
+   "ml": "കറന്റ്: ആമ്പിയർ.",
+   "id": "bk-20261201n-44",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "Which gas is most abundant in Earth's atmosphere?",
+   "o": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Argon"
+   ],
+   "a": 2,
+   "e": "Nitrogen makes up about 78% of the air.",
+   "ml": "വായുവിൽ കൂടുതൽ നൈട്രജൻ (78%).",
+   "id": "bk-20261201n-45",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "Which organ produces insulin?",
+   "o": [
+    "Liver",
+    "Pancreas",
+    "Kidney",
+    "Stomach"
+   ],
+   "a": 1,
+   "e": "Insulin is made by the beta cells of the pancreas.",
+   "ml": "ഇൻസുലിൻ ഉണ്ടാക്കുന്നത് പാൻക്രിയാസ്.",
+   "id": "bk-20261201n-46",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "What is the normal body temperature of a human?",
+   "o": [
+    "35 °C",
+    "37 °C",
+    "39 °C",
+    "40 °C"
+   ],
+   "a": 1,
+   "e": "Normal body temperature is about 37 °C (98.6 °F).",
+   "ml": "സാധാരണ ശരീര താപനില 37 °C.",
+   "id": "bk-20261201n-47",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "What is the capital of Australia?",
+   "o": [
+    "Sydney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "a": 2,
+   "e": "Canberra is the capital; Sydney is the largest city.",
+   "ml": "ഓസ്ട്രേലിയ തലസ്ഥാനം കാൻബറ.",
+   "id": "bk-20261201n-48",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The currency of Japan is:",
+   "o": [
+    "Yuan",
+    "Won",
+    "Yen",
+    "Ringgit"
+   ],
+   "a": 2,
+   "e": "Japan uses the yen. China: yuan; South Korea: won.",
+   "ml": "ജപ്പാൻ: യെൻ.",
+   "id": "bk-20261201n-49",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Where is the headquarters of the United Nations?",
+   "o": [
+    "Geneva",
+    "New York",
+    "Paris",
+    "London"
+   ],
+   "a": 1,
+   "e": "The UN headquarters is in New York.",
+   "ml": "UN ആസ്ഥാനം ന്യൂയോർക്ക്.",
+   "id": "bk-20261201n-50",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The Nobel Prize is NOT given in which field?",
+   "o": [
+    "Physics",
+    "Mathematics",
+    "Literature",
+    "Peace"
+   ],
+   "a": 1,
+   "e": "There is no Nobel Prize for mathematics (the Fields Medal is the top maths award).",
+   "ml": "ഗണിതത്തിന് നോബൽ ഇല്ല.",
+   "id": "bk-20261201n-51",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into passive voice: \"The teacher praised the students.\"",
+   "o": [
+    "The students were praised by the teacher.",
+    "The students are praised by the teacher.",
+    "The students had been praised by the teacher.",
+    "The teacher was praised by the students."
+   ],
+   "a": 0,
+   "e": "Simple past active -> was/were + V3. Object 'the students' becomes the subject.",
+   "ml": "Simple past → was/were + V3.",
+   "id": "bk-20261201n-52",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into passive voice: \"She is writing a letter.\"",
+   "o": [
+    "A letter is written by her.",
+    "A letter is being written by her.",
+    "A letter was being written by her.",
+    "A letter has been written by her."
+   ],
+   "a": 1,
+   "e": "Present continuous -> is/am/are + being + V3.",
+   "ml": "Present continuous → is being + V3.",
+   "id": "bk-20261201n-53",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into passive voice: \"They have finished the work.\"",
+   "o": [
+    "The work was finished by them.",
+    "The work has been finished by them.",
+    "The work had been finished by them.",
+    "The work is finished by them."
+   ],
+   "a": 1,
+   "e": "Present perfect -> has/have + been + V3.",
+   "ml": "Present perfect → has been + V3.",
+   "id": "bk-20261201n-54",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into passive voice: \"Who wrote this book?\"",
+   "o": [
+    "By whom was this book written?",
+    "Who was written this book?",
+    "By whom this book was written?",
+    "Whom was this book written?"
+   ],
+   "a": 0,
+   "e": "'Who' becomes 'By whom' and the question form 'was ... written' stays.",
+   "ml": "Who → By whom + was + subject + V3?",
+   "id": "bk-20261201n-55",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into passive voice: \"Open the door.\"",
+   "o": [
+    "The door is opened.",
+    "Let the door be opened.",
+    "The door should open.",
+    "Let the door open."
+   ],
+   "a": 1,
+   "e": "Imperative sentence -> Let + object + be + V3.",
+   "ml": "Imperative → Let + object + be + V3.",
+   "id": "bk-20261201n-56",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into passive voice: \"Ravi will help you.\"",
+   "o": [
+    "You will be helped by Ravi.",
+    "You would be helped by Ravi.",
+    "You will help by Ravi.",
+    "You are helped by Ravi."
+   ],
+   "a": 0,
+   "e": "Simple future -> will be + V3.",
+   "ml": "Simple future → will be + V3.",
+   "id": "bk-20261201n-57",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into active voice: \"The match was won by India.\"",
+   "o": [
+    "India wins the match.",
+    "India won the match.",
+    "India has won the match.",
+    "India had won the match."
+   ],
+   "a": 1,
+   "e": "'was won' is simple past passive, so active is 'won'.",
+   "ml": "was won → won (simple past).",
+   "id": "bk-20261201n-58",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into passive voice: \"We must obey the rules.\"",
+   "o": [
+    "The rules must obey by us.",
+    "The rules must be obeyed by us.",
+    "The rules must have obeyed by us.",
+    "The rules are obeyed by us."
+   ],
+   "a": 1,
+   "e": "Modal -> modal + be + V3.",
+   "ml": "Modal + be + V3.",
+   "id": "bk-20261201n-59",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into indirect speech: The teacher said, \"The earth moves round the sun.\"",
+   "o": [
+    "The teacher said that the earth moved round the sun.",
+    "The teacher said that the earth moves round the sun.",
+    "The teacher said that the earth had moved round the sun.",
+    "The teacher told that the earth moves round the sun."
+   ],
+   "a": 1,
+   "e": "Universal truths do not change tense in indirect speech.",
+   "ml": "സാർവത്രിക സത്യം tense മാറില്ല.",
+   "id": "bk-20261201n-60",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into indirect speech: Ram said, \"I will go tomorrow.\"",
+   "o": [
+    "Ram said that he will go tomorrow.",
+    "Ram said that he would go the next day.",
+    "Ram said that he would go tomorrow.",
+    "Ram said that I would go the next day."
+   ],
+   "a": 1,
+   "e": "will -> would; tomorrow -> the next day.",
+   "ml": "will → would, tomorrow → the next day.",
+   "id": "bk-20261201n-61",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Voice and narration",
+   "q": "Change into indirect speech: She said, \"I have finished my work.\"",
+   "o": [
+    "She said that she has finished her work.",
+    "She said that she had finished her work.",
+    "She said that she finished my work.",
+    "She said that she had finished my work."
+   ],
+   "a": 1,
+   "e": "has/have -> had; my -> her.",
+   "ml": "have → had, my → her.",
+   "id": "bk-20261201n-62",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: He has been living here ___ 2015.",
+   "o": [
+    "for",
+    "since",
+    "from",
+    "by"
+   ],
+   "a": 1,
+   "e": "Use 'since' with a point of time (2015); 'for' with a length of time (5 years).",
+   "ml": "തുടങ്ങിയ സമയം → since; കാലയളവ് → for.",
+   "id": "bk-20261201n-63",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: She is good ___ mathematics.",
+   "o": [
+    "in",
+    "at",
+    "on",
+    "with"
+   ],
+   "a": 1,
+   "e": "'Good at' a subject or skill.",
+   "ml": "good at.",
+   "id": "bk-20261201n-64",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: He prefers tea ___ coffee.",
+   "o": [
+    "than",
+    "to",
+    "over",
+    "from"
+   ],
+   "a": 1,
+   "e": "'Prefer A to B' is the correct phrase.",
+   "ml": "prefer ... to ...",
+   "id": "bk-20261201n-65",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: Neither the teacher nor the students ___ present.",
+   "o": [
+    "was",
+    "were",
+    "is",
+    "has"
+   ],
+   "a": 1,
+   "e": "With neither...nor, the verb agrees with the nearer subject 'students' (plural).",
+   "ml": "അടുത്തുള്ള subject അനുസരിച്ച് verb.",
+   "id": "bk-20261201n-66",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: I am looking forward to ___ you.",
+   "o": [
+    "meet",
+    "meeting",
+    "met",
+    "be meeting"
+   ],
+   "a": 1,
+   "e": "'Looking forward to' is followed by the -ing form.",
+   "ml": "looking forward to + -ing.",
+   "id": "bk-20261201n-67",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: The train ___ before we reached the station.",
+   "o": [
+    "left",
+    "had left",
+    "has left",
+    "leaves"
+   ],
+   "a": 1,
+   "e": "The earlier of two past actions takes past perfect (had + V3).",
+   "ml": "ആദ്യം നടന്ന past → had + V3.",
+   "id": "bk-20261201n-68",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: If I ___ a bird, I would fly.",
+   "o": [
+    "am",
+    "was",
+    "were",
+    "be"
+   ],
+   "a": 2,
+   "e": "In imaginary conditions, use 'were' for all subjects.",
+   "ml": "If I were ... (സാങ്കൽപ്പികം).",
+   "id": "bk-20261201n-69",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: He is ___ honest man.",
+   "o": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "a": 1,
+   "e": "'Honest' begins with a vowel sound (silent h), so 'an'.",
+   "ml": "h നിശ്ശബ്ദം → an honest.",
+   "id": "bk-20261201n-70",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank: She divided the sweets ___ the two children.",
+   "o": [
+    "among",
+    "between",
+    "in",
+    "with"
+   ],
+   "a": 1,
+   "e": "'Between' for two; 'among' for more than two.",
+   "ml": "രണ്ട് പേർ → between.",
+   "id": "bk-20261201n-71",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"Each of the boys (A) / have done (B) / his homework. (C) / No error (D)\"",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "e": "'Each' is singular, so 'has done', not 'have done'.",
+   "ml": "Each → singular → has.",
+   "id": "bk-20261201n-72",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He did not (A) / went to (B) / the office yesterday. (C) / No error (D)\"",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "e": "After 'did not', use the base verb: 'go', not 'went'.",
+   "ml": "did not + base verb (go).",
+   "id": "bk-20261201n-73",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"The furnitures (A) / in this room (B) / are very old. (C) / No error (D)\"",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "e": "'Furniture' is uncountable; no plural 'furnitures'. Also the verb should be 'is'.",
+   "ml": "Furniture-ന് plural ഇല്ല.",
+   "id": "bk-20261201n-74",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"One of my friend (A) / is coming (B) / to see me today. (C) / No error (D)\"",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "e": "'One of' is followed by a plural noun: 'one of my friends'.",
+   "ml": "One of + plural noun.",
+   "id": "bk-20261201n-75",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"She is senior (A) / than me (B) / by two years. (C) / No error (D)\"",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "e": "Senior/junior/superior/inferior take 'to', not 'than': senior to me.",
+   "ml": "senior to, not than.",
+   "id": "bk-20261201n-76",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"I have seen him (A) / yesterday (B) / at the market. (C) / No error (D)\"",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "e": "With 'yesterday' (past time), use simple past: 'I saw him'.",
+   "ml": "yesterday → simple past (saw).",
+   "id": "bk-20261201n-77",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of BRAVE.",
+   "o": [
+    "Coward",
+    "Courageous",
+    "Weak",
+    "Timid"
+   ],
+   "a": 1,
+   "e": "Brave = courageous.",
+   "ml": "Brave = ധൈര്യമുള്ള.",
+   "id": "bk-20261201n-78",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of ARRIVE.",
+   "o": [
+    "Reach",
+    "Depart",
+    "Come",
+    "Enter"
+   ],
+   "a": 1,
+   "e": "Arrive (come) is opposite of depart (leave).",
+   "ml": "Arrive × Depart.",
+   "id": "bk-20261201n-79",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of VICTORY.",
+   "o": [
+    "Win",
+    "Success",
+    "Defeat",
+    "Triumph"
+   ],
+   "a": 2,
+   "e": "Victory is opposite of defeat.",
+   "ml": "Victory × Defeat.",
+   "id": "bk-20261201n-80",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "Meaning of the idiom: 'Once in a blue moon'",
+   "o": [
+    "Very often",
+    "Very rarely",
+    "At night",
+    "Every month"
+   ],
+   "a": 1,
+   "e": "Once in a blue moon = very rarely.",
+   "ml": "വളരെ അപൂർവ്വമായി.",
+   "id": "bk-20261201n-81",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "Meaning of the idiom: 'To break the ice'",
+   "o": [
+    "To start a conversation in a friendly way",
+    "To break something cold",
+    "To fight",
+    "To end a friendship"
+   ],
+   "a": 0,
+   "e": "Break the ice = make people comfortable and start talking.",
+   "ml": "സംഭാഷണം തുടങ്ങുക.",
+   "id": "bk-20261201n-82",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "Meaning of the idiom: 'A piece of cake'",
+   "o": [
+    "Something very easy",
+    "Something sweet",
+    "A small share",
+    "A difficult task"
+   ],
+   "a": 0,
+   "e": "A piece of cake = very easy.",
+   "ml": "വളരെ എളുപ്പം.",
+   "id": "bk-20261201n-83",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "Meaning of the idiom: 'To hit the nail on the head'",
+   "o": [
+    "To hurt oneself",
+    "To say exactly the right thing",
+    "To work hard",
+    "To make a mistake"
+   ],
+   "a": 1,
+   "e": "Hit the nail on the head = describe exactly what is causing a situation.",
+   "ml": "കൃത്യമായി പറയുക.",
+   "id": "bk-20261201n-84",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "One word for: 'A person who cannot read or write'",
+   "o": [
+    "Illiterate",
+    "Ignorant",
+    "Innocent",
+    "Illegal"
+   ],
+   "a": 0,
+   "e": "Illiterate = unable to read or write.",
+   "ml": "എഴുത്തും വായനയും അറിയാത്തയാൾ: Illiterate.",
+   "id": "bk-20261201n-85",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "One word for: 'A place where birds are kept'",
+   "o": [
+    "Aquarium",
+    "Aviary",
+    "Zoo",
+    "Apiary"
+   ],
+   "a": 1,
+   "e": "Aviary = birds; apiary = bees; aquarium = fish.",
+   "ml": "പക്ഷികൾ: Aviary; തേനീച്ച: Apiary.",
+   "id": "bk-20261201n-86",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "One word for: 'A person who does not eat meat'",
+   "o": [
+    "Vegetarian",
+    "Carnivore",
+    "Cannibal",
+    "Omnivore"
+   ],
+   "a": 0,
+   "e": "Vegetarian = one who does not eat meat.",
+   "ml": "മാംസം കഴിക്കാത്തയാൾ: Vegetarian.",
+   "id": "bk-20261201n-87",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "One word for: 'Life history of a person written by himself'",
+   "o": [
+    "Biography",
+    "Autobiography",
+    "Memoir",
+    "Diary"
+   ],
+   "a": 1,
+   "e": "Autobiography is written by the person himself; biography by someone else.",
+   "ml": "സ്വയം എഴുതിയത്: Autobiography.",
+   "id": "bk-20261201n-88",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (A...).",
+   "o": [
+    "Accomodation",
+    "Accommodation",
+    "Acommodation",
+    "Accommodasion"
+   ],
+   "a": 1,
+   "e": "Accommodation has double c and double m.",
+   "ml": "cc, mm: Accommodation.",
+   "id": "bk-20261201n-89",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (N...).",
+   "o": [
+    "Neccessary",
+    "Necessary",
+    "Necesary",
+    "Neccesary"
+   ],
+   "a": 1,
+   "e": "Necessary: one c, double s.",
+   "ml": "one c, two s: Necessary.",
+   "id": "bk-20261201n-90",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He is knowing the answer.\"",
+   "o": [
+    "He knows the answer.",
+    "He has knowing the answer.",
+    "He knew the answer is.",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "'Know' is a state verb and is not used in the continuous form.",
+   "ml": "know continuous ആയി ഉപയോഗിക്കില്ല.",
+   "id": "bk-20261201n-91",
+   "added": "2026-12-01"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"I am going to market.\"",
+   "o": [
+    "to the market",
+    "at market",
+    "for market",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "We say 'going to the market'.",
+   "ml": "to the market.",
+   "id": "bk-20261201n-92",
+   "added": "2026-12-01"
   }
  ],
  "vocab": [
@@ -8094,6 +12761,86 @@
    "syn": "Quick",
    "ant": "Slow",
    "ex": "The swift horse won the race."
+  },
+  {
+   "w": "Resilient",
+   "m": "able to recover quickly after difficulty",
+   "ml": "പ്രതിസന്ധിയിൽ നിന്ന് തിരിച്ചുവരുന്ന",
+   "syn": "tough",
+   "ant": "weak",
+   "ex": "He stayed resilient and kept studying after every failure."
+  },
+  {
+   "w": "Persevere",
+   "m": "to keep trying in spite of difficulty",
+   "ml": "തളരാതെ ശ്രമിക്കുക",
+   "syn": "persist",
+   "ant": "quit",
+   "ex": "If you persevere, you will reach your goal."
+  },
+  {
+   "w": "Hasty",
+   "m": "done too quickly, without enough thought",
+   "ml": "തിടുക്കത്തിലുള്ള",
+   "syn": "hurried",
+   "ant": "careful",
+   "ex": "Do not make a hasty choice in the exam."
+  },
+  {
+   "w": "Lucid",
+   "m": "clear and easy to understand",
+   "ml": "വ്യക്തമായ",
+   "syn": "clear",
+   "ant": "confusing",
+   "ex": "The teacher gave a lucid explanation of the rule."
+  },
+  {
+   "w": "Arrogant",
+   "m": "thinking you are better than others",
+   "ml": "അഹങ്കാരിയായ",
+   "syn": "proud",
+   "ant": "humble",
+   "ex": "The arrogant player refused to listen to his coach."
+  },
+  {
+   "w": "Vigilant",
+   "m": "watchful and careful about danger",
+   "ml": "ജാഗ്രതയുള്ള",
+   "syn": "alert",
+   "ant": "careless",
+   "ex": "The guard stayed vigilant all night."
+  },
+  {
+   "w": "Tedious",
+   "m": "long and boring",
+   "ml": "മടുപ്പിക്കുന്ന",
+   "syn": "dull",
+   "ant": "interesting",
+   "ex": "Copying the same notes again was tedious."
+  },
+  {
+   "w": "Affluent",
+   "m": "having a lot of money",
+   "ml": "സമ്പന്നമായ",
+   "syn": "rich",
+   "ant": "poor",
+   "ex": "He was born in an affluent family."
+  },
+  {
+   "w": "Ponder",
+   "m": "to think carefully about something",
+   "ml": "ആലോചിക്കുക",
+   "syn": "think",
+   "ant": "ignore",
+   "ex": "She pondered the question before answering."
+  },
+  {
+   "w": "Feasible",
+   "m": "possible and easy enough to do",
+   "ml": "സാധ്യമായ",
+   "syn": "possible",
+   "ant": "impossible",
+   "ex": "Studying one hour every night is a feasible plan."
   }
  ],
  "idioms": [
@@ -8256,6 +13003,26 @@
    "i": "To see eye to eye",
    "m": "to agree fully",
    "ml": "പൂർണമായി യോജിക്കുക"
+  },
+  {
+   "i": "Blow your own trumpet",
+   "m": "To praise yourself",
+   "ml": "സ്വയം പുകഴ്ത്തുക"
+  },
+  {
+   "i": "Make ends meet",
+   "m": "To manage with the little money you have",
+   "ml": "ഉള്ള വരുമാനം കൊണ്ട് കഴിഞ്ഞുകൂടുക"
+  },
+  {
+   "i": "Bury the hatchet",
+   "m": "To stop fighting and become friends again",
+   "ml": "വഴക്ക് അവസാനിപ്പിക്കുക"
+  },
+  {
+   "i": "Cut corners",
+   "m": "To do something badly to save time or money",
+   "ml": "എളുപ്പവഴി നോക്കി ജോലി മോശമാക്കുക"
   }
  ],
  "ows": [
@@ -8390,6 +13157,22 @@
   {
    "p": "A list of things to be discussed at a meeting",
    "w": "Agenda"
+  },
+  {
+   "p": "A person who walks in his sleep",
+   "w": "Somnambulist"
+  },
+  {
+   "p": "A substance that kills germs",
+   "w": "Antiseptic"
+  },
+  {
+   "p": "A person who can use both hands equally well",
+   "w": "Ambidextrous"
+  },
+  {
+   "p": "A person who can speak two languages",
+   "w": "Bilingual"
   }
  ],
  "spell": [
@@ -8904,6 +13687,494 @@
      "ml": "general truth + singular → gives."
     }
    ]
+  },
+  {
+   "id": "cz-20261130",
+   "p": "Anu wakes up at 1 AM to study. At first it was (1) for her to leave her warm bed. She keeps her books (2) the night before. She studies for 45 minutes and then (3) a short break. In two weeks, waking up early became a (4). Now she feels (5) about her exam.",
+   "b": [
+    {
+     "o": [
+      "hard",
+      "easy",
+      "soft",
+      "funny"
+     ],
+     "a": 0,
+     "e": "Leaving a warm bed at 1 AM is not easy. So \"hard\" fits.",
+     "ml": "ആദ്യം ബുദ്ധിമുട്ടായിരുന്നു: hard."
+    },
+    {
+     "o": [
+      "ready",
+      "lost",
+      "closed",
+      "wet"
+     ],
+     "a": 0,
+     "e": "She prepares her books the night before, so they are \"ready\".",
+     "ml": "പുസ്തകങ്ങൾ തയ്യാറാക്കി വെക്കും: ready."
+    },
+    {
+     "o": [
+      "takes",
+      "breaks",
+      "makes",
+      "gives"
+     ],
+     "a": 0,
+     "e": "We say \"take a break\".",
+     "ml": "take a break."
+    },
+    {
+     "o": [
+      "habit",
+      "problem",
+      "dream",
+      "fight"
+     ],
+     "a": 0,
+     "e": "Doing something every day for weeks makes it a \"habit\".",
+     "ml": "ശീലം: habit."
+    },
+    {
+     "o": [
+      "confident",
+      "afraid",
+      "angry",
+      "sleepy"
+     ],
+     "a": 0,
+     "e": "After steady study, she feels sure of herself: \"confident\".",
+     "ml": "ആത്മവിശ്വാസം: confident."
+    }
+   ]
+  },
+  {
+   "id": "cz-20261201",
+   "p": "Ravi works in an office from 9 to 5. He comes home (1) but he does not give up. He sleeps early so that he can (2) up at 1 AM. He reads his notes (3) and writes the main points in a small book. Every Sunday he (4) a full mock test. Slowly, his marks are (5).",
+   "b": [
+    {
+     "o": [
+      "tired",
+      "happy",
+      "late",
+      "hungry"
+     ],
+     "a": 0,
+     "e": "After a full work day, Ravi is \"tired\" — the word \"but he does not give up\" shows something hard.",
+     "ml": "ക്ഷീണിച്ച്: tired."
+    },
+    {
+     "o": [
+      "wake",
+      "get",
+      "stand",
+      "look"
+     ],
+     "a": 0,
+     "e": "We say \"wake up\" for getting up from sleep.",
+     "ml": "ഉണരാൻ: wake up."
+    },
+    {
+     "o": [
+      "carefully",
+      "angrily",
+      "rarely",
+      "loudly"
+     ],
+     "a": 0,
+     "e": "He reads notes and writes points, so \"carefully\" fits best.",
+     "ml": "ശ്രദ്ധയോടെ: carefully."
+    },
+    {
+     "o": [
+      "takes",
+      "makes",
+      "breaks",
+      "gives"
+     ],
+     "a": 0,
+     "e": "We say \"take a test\".",
+     "ml": "take a test."
+    },
+    {
+     "o": [
+      "improving",
+      "falling",
+      "stopping",
+      "hiding"
+     ],
+     "a": 0,
+     "e": "Steady study makes marks go up: \"improving\".",
+     "ml": "മെച്ചപ്പെടുന്നു: improving."
+    }
+   ]
+  },
+  {
+   "id": "cz-n1",
+   "p": "Anju works in a small shop in Thrissur. Every morning she (1) ___ the shop at nine. She likes her job, (2) ___ the hours are long. In the evening she studies (3) ___ an exam. She knows that hard work and (4) ___ will help her. Her dream is to get a government job and (5) ___ her parents.",
+   "b": [
+    {
+     "o": [
+      "open",
+      "opens",
+      "opened",
+      "opening"
+     ],
+     "a": 1,
+     "e": "She (singular) in simple present takes 'opens'.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "because",
+      "although",
+      "so",
+      "unless"
+     ],
+     "a": 1,
+     "e": "'Although' shows contrast: he likes it, but the hours are long.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "for",
+      "to",
+      "at",
+      "in"
+     ],
+     "a": 0,
+     "e": "'Study for an exam' is the correct phrase.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "patience",
+      "patient",
+      "patiently",
+      "patients"
+     ],
+     "a": 0,
+     "e": "A noun is needed after 'hard work and': patience.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "support",
+      "supports",
+      "supported",
+      "supporting"
+     ],
+     "a": 0,
+     "e": "After 'to get ... and', the base verb: support.",
+     "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "cz-n2",
+   "p": "Trees are very important (1) ___ our life. They give us oxygen and (2) ___ the air clean. Many birds and animals (3) ___ in forests. Sadly, people are cutting trees (4) ___ a very fast rate. We must plant more trees (5) ___ save our planet.",
+   "b": [
+    {
+     "o": [
+      "for",
+      "with",
+      "on",
+      "by"
+     ],
+     "a": 0,
+     "e": "'Important for' something.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "keep",
+      "keeps",
+      "kept",
+      "keeping"
+     ],
+     "a": 0,
+     "e": "'They give ... and keep': base verb with plural subject.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "live",
+      "lives",
+      "living",
+      "lived"
+     ],
+     "a": 0,
+     "e": "Plural subject 'many birds and animals' takes 'live'.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "in",
+      "at",
+      "on",
+      "by"
+     ],
+     "a": 1,
+     "e": "'At a fast rate' is the correct phrase.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "for",
+      "so",
+      "to",
+      "that"
+     ],
+     "a": 2,
+     "e": "'To' shows purpose: to save.",
+     "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "cz-n3",
+   "p": "Mobile phones have changed the way we (1) ___. Today we can talk to anyone in the world (2) ___ a few seconds. But using the phone (3) ___ much is harmful. It affects our sleep and (4) ___. We should use it (5) ___.",
+   "b": [
+    {
+     "o": [
+      "communicate",
+      "communicates",
+      "communication",
+      "communicating"
+     ],
+     "a": 0,
+     "e": "After 'the way we', a base verb: communicate.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "within",
+      "since",
+      "during",
+      "until"
+     ],
+     "a": 0,
+     "e": "'Within a few seconds' means in less than a few seconds.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "very",
+      "too",
+      "so",
+      "more"
+     ],
+     "a": 1,
+     "e": "'Too much' means more than is good.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "health",
+      "healthy",
+      "heal",
+      "healthily"
+     ],
+     "a": 0,
+     "e": "A noun is needed: sleep and health.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "wise",
+      "wisely",
+      "wisdom",
+      "wiser"
+     ],
+     "a": 1,
+     "e": "An adverb describes how we use it: wisely.",
+     "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "cz-n4",
+   "p": "Kerala is (1) ___ for its natural beauty. It has backwaters, beaches and green hills. Thousands of tourists (2) ___ the state every year. The people are friendly and the food is (3) ___. Kerala also has a high literacy rate, (4) ___ makes it one of the (5) ___ developed states in India.",
+   "b": [
+    {
+     "o": [
+      "famous",
+      "famously",
+      "fame",
+      "famed of"
+     ],
+     "a": 0,
+     "e": "'Famous for' something.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "visit",
+      "visits",
+      "visiting",
+      "visited to"
+     ],
+     "a": 0,
+     "e": "Plural subject, simple present: visit.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "delicious",
+      "deliciously",
+      "delight",
+      "delighted"
+     ],
+     "a": 0,
+     "e": "An adjective after 'is': delicious.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "which",
+      "who",
+      "what",
+      "whom"
+     ],
+     "a": 0,
+     "e": "'Which' refers to the whole idea (high literacy rate).",
+     "ml": ""
+    },
+    {
+     "o": [
+      "more",
+      "most",
+      "much",
+      "many"
+     ],
+     "a": 1,
+     "e": "'One of the most' + adjective (superlative).",
+     "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "cz-n5",
+   "p": "Sachin was a poor student, but he never (1) ___ hope. He studied (2) ___ the light of a street lamp. His teachers noticed his (3) ___ and helped him. After many years of struggle, he (4) ___ the exam. Today he is an officer and an (5) ___ to many young people.",
+   "b": [
+    {
+     "o": [
+      "lost",
+      "lose",
+      "loses",
+      "losing"
+     ],
+     "a": 0,
+     "e": "Past tense story: 'never lost hope'.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "under",
+      "over",
+      "on",
+      "with"
+     ],
+     "a": 0,
+     "e": "'Under the light' of a lamp.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "dedicate",
+      "dedication",
+      "dedicated",
+      "dedicating"
+     ],
+     "a": 1,
+     "e": "A noun is needed after 'his': dedication.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "cleared",
+      "clear",
+      "clears",
+      "clearing"
+     ],
+     "a": 0,
+     "e": "Past tense: he cleared the exam.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "inspire",
+      "inspiration",
+      "inspiring",
+      "inspired"
+     ],
+     "a": 1,
+     "e": "After 'an', a noun: inspiration.",
+     "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "cz-n6",
+   "p": "Exercise is good for both body and (1) ___. Even a short walk every day can (2) ___ our health. People who exercise regularly (3) ___ better and feel less stressed. Many people say they do not have time, (4) ___ just 20 minutes a day is enough. The important thing is to be (5) ___.",
+   "b": [
+    {
+     "o": [
+      "mind",
+      "mental",
+      "minded",
+      "mindful"
+     ],
+     "a": 0,
+     "e": "Body and mind (nouns).",
+     "ml": ""
+    },
+    {
+     "o": [
+      "improve",
+      "improves",
+      "improved",
+      "improving"
+     ],
+     "a": 0,
+     "e": "After 'can', the base verb: improve.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "sleep",
+      "sleeps",
+      "slept",
+      "sleeping"
+     ],
+     "a": 0,
+     "e": "Plural subject 'people', simple present: sleep.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "but",
+      "because",
+      "so",
+      "and"
+     ],
+     "a": 0,
+     "e": "Contrast: they say no time, but 20 minutes is enough.",
+     "ml": ""
+    },
+    {
+     "o": [
+      "regular",
+      "regularly",
+      "regularity",
+      "regulate"
+     ],
+     "a": 0,
+     "e": "After 'be', an adjective: regular.",
+     "ml": ""
+    }
+   ]
   }
  ],
  "rc": [
@@ -9174,6 +14445,288 @@
      "a": 0,
      "e": "The passage shows the library helps everyone learn, and it is free.",
      "ml": "ലൈബ്രറി പഠിക്കാൻ നല്ല സ്ഥലം."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261130",
+   "p": "The Indian Naval Academy is at Ezhimala in Kannur district of Kerala. It is the largest naval academy in Asia. Young officers from the Navy and the Coast Guard train here. Cadets from friendly foreign countries also come to learn. The training includes sailing, sports, science and leadership. At the end of each term, there is a passing out parade. In November 2026, the President of India reviewed this parade. Many trainees were women, which shows that more women are joining the armed forces.",
+   "qs": [
+    {
+     "q": "Where is the Indian Naval Academy?",
+     "o": [
+      "Ezhimala, Kannur",
+      "Kochi, Ernakulam",
+      "Mumbai",
+      "Visakhapatnam"
+     ],
+     "a": 0,
+     "e": "The first sentence says it is at Ezhimala in Kannur district.",
+     "ml": "ഏഴിമല, കണ്ണൂർ."
+    },
+    {
+     "q": "Who reviewed the parade in November 2026?",
+     "o": [
+      "The President of India",
+      "The Prime Minister",
+      "The Navy Chief",
+      "The Chief Minister"
+     ],
+     "a": 0,
+     "e": "The passage says the President of India reviewed the parade.",
+     "ml": "ഇന്ത്യൻ രാഷ്ട്രപതി."
+    },
+    {
+     "q": "In the passage, \"reviewed\" means:",
+     "o": [
+      "Inspected",
+      "Cancelled",
+      "Joined",
+      "Painted"
+     ],
+     "a": 0,
+     "e": "To review a parade means to watch and inspect it formally.",
+     "ml": "reviewed = പരിശോധിച്ചു."
+    },
+    {
+     "q": "What is the main idea of the passage?",
+     "o": [
+      "The Naval Academy at Ezhimala trains officers, and its parade shows more women joining",
+      "Kerala has many beaches",
+      "Sailing is a popular sport",
+      "The Coast Guard is bigger than the Navy"
+     ],
+     "a": 0,
+     "e": "The passage is about the academy, its training and its parade with many women trainees.",
+     "ml": "ഏഴിമല നാവിക അക്കാദമിയും പരിശീലനവും."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261201",
+   "p": "Every ten years, India counts its people. This is called the Census. The next one is Census 2027. In Goa, workers started going from house to house on 1 December 2026. They will ask about forty questions about each person, such as age, education and work. The answers are kept secret by law under the Census Act of 1948. The government uses this information to plan schools, hospitals, roads and jobs. So it is important for every family to give correct answers.",
+   "qs": [
+    {
+     "q": "When did house-to-house counting start in Goa?",
+     "o": [
+      "1 December 2026",
+      "1 January 2027",
+      "4 January 2027",
+      "1 December 2027"
+     ],
+     "a": 0,
+     "e": "The passage says workers started on 1 December 2026.",
+     "ml": "2026 ഡിസംബർ 1."
+    },
+    {
+     "q": "About how many questions are asked about each person?",
+     "o": [
+      "Forty",
+      "Ten",
+      "Four",
+      "Hundred"
+     ],
+     "a": 0,
+     "e": "The passage says \"about forty questions\".",
+     "ml": "ഏകദേശം നാൽപത്."
+    },
+    {
+     "q": "Which law keeps the answers secret?",
+     "o": [
+      "The Census Act of 1948",
+      "The RTI Act of 2005",
+      "The Constitution of 1950",
+      "The IT Act of 2000"
+     ],
+     "a": 0,
+     "e": "The passage names the Census Act of 1948.",
+     "ml": "സെൻസസ് നിയമം 1948."
+    },
+    {
+     "q": "In the passage, \"correct\" means:",
+     "o": [
+      "Right",
+      "Short",
+      "Secret",
+      "Quick"
+     ],
+     "a": 0,
+     "e": "Correct answers are right answers.",
+     "ml": "correct = ശരിയായ."
+    },
+    {
+     "q": "What is the main idea of the passage?",
+     "o": [
+      "The Census counts people and helps the government plan",
+      "Goa is a small state",
+      "Schools need more teachers",
+      "Families should hide their details"
+     ],
+     "a": 0,
+     "e": "The passage explains what the Census is and why it matters.",
+     "ml": "സെൻസസും അതിന്റെ പ്രാധാന്യവും."
+    }
+   ]
+  },
+  {
+   "id": "rc-n1",
+   "p": "Rani works as a nurse in a government hospital. Her shift often starts at night, so she sleeps during the day. Many people think night shifts are easy because patients are asleep, but Rani says it is the opposite. Emergencies come at any time, and there are fewer staff at night. Still, she loves her work because she can help people when they need it most. She tells young people that any job done with honesty is a great job.",
+   "qs": [
+    {
+     "q": "When does Rani usually sleep?",
+     "o": [
+      "At night",
+      "During the day",
+      "In the evening",
+      "She does not sleep"
+     ],
+     "a": 1,
+     "e": "The passage says her shift starts at night, so she sleeps during the day.",
+     "ml": ""
+    },
+    {
+     "q": "Why are night shifts NOT easy, according to Rani?",
+     "o": [
+      "Patients are asleep",
+      "There is no work",
+      "Emergencies come and there are fewer staff",
+      "The hospital is closed"
+     ],
+     "a": 2,
+     "e": "She says emergencies come at any time and fewer staff work at night.",
+     "ml": ""
+    },
+    {
+     "q": "What does Rani tell young people?",
+     "o": [
+      "Only government jobs are good",
+      "Any job done with honesty is a great job",
+      "Never work at night",
+      "Become a nurse"
+     ],
+     "a": 1,
+     "e": "Last line: any job done with honesty is a great job.",
+     "ml": ""
+    },
+    {
+     "q": "The word 'opposite' in the passage means:",
+     "o": [
+      "Same",
+      "Contrary",
+      "Easy",
+      "Near"
+     ],
+     "a": 1,
+     "e": "Opposite = contrary (completely different).",
+     "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "rc-n2",
+   "p": "Water covers about seventy percent of the earth, but only a small part of it is fresh water that we can drink. Most of the fresh water is frozen in ice and glaciers. As the population grows, the demand for clean water also grows. Many villages already face water shortage in summer. Simple steps like fixing leaking taps, collecting rainwater and not wasting water can make a big difference.",
+   "qs": [
+    {
+     "q": "How much of the earth is covered by water?",
+     "o": [
+      "About 30 percent",
+      "About 50 percent",
+      "About 70 percent",
+      "About 90 percent"
+     ],
+     "a": 2,
+     "e": "The first line says about seventy percent.",
+     "ml": ""
+    },
+    {
+     "q": "Where is most of the fresh water found?",
+     "o": [
+      "In rivers",
+      "In ice and glaciers",
+      "In the sea",
+      "Under villages"
+     ],
+     "a": 1,
+     "e": "Most fresh water is frozen in ice and glaciers.",
+     "ml": ""
+    },
+    {
+     "q": "Which is NOT given as a way to save water?",
+     "o": [
+      "Fixing leaking taps",
+      "Collecting rainwater",
+      "Building more factories",
+      "Not wasting water"
+     ],
+     "a": 2,
+     "e": "Factories are not mentioned as a way to save water.",
+     "ml": ""
+    },
+    {
+     "q": "The word 'shortage' means:",
+     "o": [
+      "Excess",
+      "Lack",
+      "Flood",
+      "Cleanliness"
+     ],
+     "a": 1,
+     "e": "Shortage = lack (not enough).",
+     "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "rc-n3",
+   "p": "Arun failed his exam twice. Each time he felt like giving up. His friend advised him to study a little every day instead of studying for long hours only before the exam. Arun made a timetable and practised mock tests regularly. He also wrote down his mistakes and revised them every week. In his third attempt, he passed with good marks.",
+   "qs": [
+    {
+     "q": "How many times did Arun fail before passing?",
+     "o": [
+      "Once",
+      "Twice",
+      "Three times",
+      "Never"
+     ],
+     "a": 1,
+     "e": "He failed twice and passed in the third attempt.",
+     "ml": ""
+    },
+    {
+     "q": "What advice did his friend give?",
+     "o": [
+      "Study only before the exam",
+      "Stop studying",
+      "Study a little every day",
+      "Change the exam"
+     ],
+     "a": 2,
+     "e": "The friend advised studying a little every day.",
+     "ml": ""
+    },
+    {
+     "q": "What did Arun do with his mistakes?",
+     "o": [
+      "Ignored them",
+      "Wrote them down and revised them every week",
+      "Showed them to his friend",
+      "Forgot them"
+     ],
+     "a": 1,
+     "e": "He wrote down his mistakes and revised them weekly.",
+     "ml": ""
+    },
+    {
+     "q": "The main idea of the passage is:",
+     "o": [
+      "Exams are unfair",
+      "Regular, steady practice brings success",
+      "Friends are not helpful",
+      "Mock tests are useless"
+     ],
+     "a": 1,
+     "e": "Daily study, mocks and revising mistakes led to success.",
+     "ml": ""
     }
    ]
   }

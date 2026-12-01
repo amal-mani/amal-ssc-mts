@@ -1082,7 +1082,7 @@ const topicOf=q=>q.t||(q.lesson?((findL(q.lesson)||{}).title||'Mixed'):q.s==='CA
 
 /* pool of written questions (bank + daily files), least-seen first */
 function poolFor(s,topic){const all=Q.filter(q=>(s==='GA'?(q.s==='GA'||q.s==='CA'):q.s===s)&&(!topic||topicOf(q)===topic));
-  st.seen=st.seen||{};return shuffle(all).sort((a,b)=>(st.seen[a.id]||0)-(st.seen[b.id]||0))}
+  st.seen=st.seen||{};return shuffle(all).sort((a,b)=>seenN(a)-seenN(b))}
 const shufO=q=>{if(q.o.join('')==='ABCD')return q;const ix=shuffle([0,1,2,3]);return Object.assign({},q,{o:ix.map(i=>q.o[i]),a:ix.indexOf(q.a)},Array.isArray(q.w)?{w:ix.map(i=>q.w[i]||null)}:{})};
 function fresh(s,n,topic){const out=[],txt=new Set(),add=q=>{if(q&&!txt.has(q.q)){txt.add(q.q);out.push(q)}};const G=GEN[s]||{};
   if(topic&&!G[topic])poolFor(s,topic).forEach(q=>{if(out.length<n)add(shufO(q))});
@@ -1515,13 +1515,13 @@ const GA_ALIAS={'Static GK':['Static GK','Computer','Awards']};
 function engSub(q){if(q.t&&q.t!=='Grammar')return q.t;const x=q.q;if(/^Find the error/i.test(x))return'Error spotting';if(/passive|active form|indirect speech|direct speech/i.test(x))return'Voice and narration';if(/^Improve/i.test(x))return'Sentence improvement';if(/___|Fill in the blank/i.test(x))return'Fill in the blanks';return'Grammar'}
 function topicMatch(q,s,t){if(s==='GA'){if(t==='Current affairs')return q.s==='CA';if(q.s!=='GA')return false;return(GA_ALIAS[t]||[t]).includes(topicOf(q))}
   if(q.s!==s)return false;return s==='English'?engSub(q)===t:topicOf(q)===t}
-function clozeQs(n){const out=[],P=shuffle(BANK.cloze||[]);for(const c of P){c.b.forEach((b,k)=>{if(out.length<n){const ix=shuffle([0,1,2,3]);out.push({id:c.id+'-'+k,s:'English',t:'Cloze test',q:`Read the passage and choose the word for blank (${k+1}).\n\n${c.p}`,o:ix.map(i=>b.o[i]),a:ix.indexOf(b.a),e:b.e,ml:b.ml})}});if(out.length>=n)break}return out}
-function rcQs(n){const out=[],P=shuffle(BANK.rc||[]);for(const c of P){if(out.length+c.qs.length>n&&out.length)break;c.qs.forEach((k,j)=>{if(out.length<n){const ix=shuffle([0,1,2,3]);out.push({id:c.id+'-'+j,s:'English',t:'Reading comprehension',q:`Read the passage and answer.\n\n${c.p}\n\nQ: ${k.q}`,o:ix.map(i=>k.o[i]),a:ix.indexOf(k.a),e:k.e,ml:k.ml})}})}return out}
+function clozeQs(n){const out=[],P=shuffle(BANK.cloze||[]).sort((a,b)=>((st.seen||{})[a.id+'-0']||0)-((st.seen||{})[b.id+'-0']||0));for(const c of P){c.b.forEach((b,k)=>{if(out.length<n){const ix=shuffle([0,1,2,3]);out.push({id:c.id+'-'+k,s:'English',t:'Cloze test',q:`Read the passage and choose the word for blank (${k+1}).\n\n${c.p}`,o:ix.map(i=>b.o[i]),a:ix.indexOf(b.a),e:b.e,ml:b.ml})}});if(out.length>=n)break}return out}
+function rcQs(n){const out=[],P=shuffle(BANK.rc||[]).sort((a,b)=>((st.seen||{})[a.id+'-0']||0)-((st.seen||{})[b.id+'-0']||0));for(const c of P){if(out.length+c.qs.length>n&&out.length)break;c.qs.forEach((k,j)=>{if(out.length<n){const ix=shuffle([0,1,2,3]);out.push({id:c.id+'-'+j,s:'English',t:'Reading comprehension',q:`Read the passage and answer.\n\n${c.p}\n\nQ: ${k.q}`,o:ix.map(i=>k.o[i]),a:ix.indexOf(k.a),e:k.e,ml:k.ml})}})}return out}
 function bpPick(s,t,n){let out=[];
   if(t==='Cloze test')out=clozeQs(n);
   else if(t==='Reading comprehension')out=rcQs(n);
-  else if(GEN[s]&&GEN[s][t]&&(s!=='English'||BANK.vocab.length)){const seen=new Set();for(let i=0;out.length<n&&i<n*20;i++){const q=any(GEN[s][t])();if(!seen.has(q.q)){seen.add(q.q);out.push(q)}}}
-  else{st.seen=st.seen||{};const dd=new Set();out=shuffle(Q.filter(q=>topicMatch(q,s,t)&&!dd.has(q.q)&&dd.add(q.q))).sort((a,b)=>(st.seen[a.id]||0)-(st.seen[b.id]||0)).slice(0,n).map(shufO)}
+  else if(GEN[s]&&GEN[s][t]&&(s!=='English'||BANK.vocab.length)){const seen=new Set();for(let i=0;out.length<n&&i<n*40;i++){const q=any(GEN[s][t])();if(!seen.has(q.q)&&(i>=n*25||!seenN(q))){seen.add(q.q);out.push(q)}}}
+  else{st.seen=st.seen||{};const dd=new Set();out=shuffle(Q.filter(q=>topicMatch(q,s,t)&&!dd.has(q.q)&&dd.add(q.q))).sort((a,b)=>seenN(a)-seenN(b)).slice(0,n).map(shufO)}
   if(s==='English')out=out.map(q=>({...q,t:engSub(q)}));
   return out}
 function bpSet(s){if(!BLUEPRINT[s])return null;const out=[],txt=new Set();BLUEPRINT[s].forEach(([t,n])=>{bpPick(s,t,n).forEach(q=>{if(!txt.has(q.q)){txt.add(q.q);out.push(q)}})});
@@ -1674,7 +1674,7 @@ const _lnRev=drawReview;drawReview=function(){_lnRev();try{const L=st.fmLast,not
 /* ================= POP-UP QUIZ: phone notification quiz + PC corner pop-up during work hours ================= */
 if(!st.qq||typeof st.qq!=='object')st.qq={on:true,from:'10:00',to:'17:00',every:60,days:[1,2,3,4,5,6]};
 if(!st.qqLog||typeof st.qqLog!=='object')st.qqLog={};
-const QQ_SUBJ=['Quant','Reasoning','English','GA','CA'];
+const QQ_SUBJ=['GA','English','Quant','GA','English','Reasoning','CA'];
 const qqNative=()=>!!((window.AndroidApp&&AndroidApp.quickSet)||(window.mtsDesktop&&mtsDesktop.quickSet));
 const qqShort=q=>q&&!q.oh&&!q.img&&Array.isArray(q.o)&&q.o.length===4&&String(q.q).length<=230&&q.o.every(o=>String(o).length<=70)&&!/^Read the passage/.test(q.q);
 function qqItem(q){q=shufO(q);const tp=(typeof lnTopic==='function'?lnTopic(q):q.t)||'';return{id:String(q.id),s:q.s,t:(typeof lnTopic==='function'?lnTopic(q):q.t)||'',q:String(q.q),o:q.o.map(String),a:q.a,e:String(q.e||''),ml:String(q.ml||''),w:Array.isArray(q.w)?q.w.map(x=>x||''):null,tr:(typeof TRICK!=='undefined'&&TRICK[tp])||''}}
@@ -1682,12 +1682,12 @@ function qqItem(q){q=shufO(q);const tp=(typeof lnTopic==='function'?lnTopic(q):q
 function qqPack(n){n=n||40;const by={},seen=new Set();
   const ca=Q.filter(q=>q.s==='CA'&&qqShort(q)).sort((a,b)=>String(b.day||b.id).localeCompare(String(a.day||a.id)));
   by.CA=ca.slice(0,30).concat(shuffle(ca.slice(30))).slice(0,n);
-  for(const s of ['Quant','Reasoning','English']){let L=[];try{L=fresh(s,n)}catch(e){}by[s]=shuffle(L.filter(qqShort))}
-  by.GA=shuffle(Q.filter(q=>q.s==='GA'&&qqShort(q))).sort((a,b)=>(st.seen[a.id]||0)-(st.seen[b.id]||0));
+  for(const s of ['Quant','Reasoning','English']){let L=[];try{L=fresh(s,n)}catch(e){}by[s]=shuffle(L.filter(qqShort)).sort((a,b)=>seenN(a)-seenN(b))}
+  by.GA=shuffle(Q.filter(q=>q.s==='GA'&&qqShort(q))).sort((a,b)=>seenN(a)-seenN(b));
   const out=[];for(let r=0;out.length<n&&r<n;r++)for(const s of QQ_SUBJ){const L=by[s]||[];while(L.length){const q=L.shift();if(!seen.has(q.q)){seen.add(q.q);out.push(qqItem(q));break}}if(out.length>=n)break}
   return out}
 function qqCfg(){const c=st.qq;return{on:!!c.on,from:c.from||'10:00',to:c.to||'17:00',every:+c.every||60,days:(c.days||[]).map(Number),sound:c.sound!==false}}
-function qqPush(){try{const cfg=JSON.stringify(qqCfg()),qs=JSON.stringify(qqPack(40));
+function qqPush(){try{const cfg=JSON.stringify(qqCfg()),qs=JSON.stringify(qqPack(qqN()));
   if(window.AndroidApp&&AndroidApp.quickSet)AndroidApp.quickSet(cfg,qs);
   else if(window.mtsDesktop&&mtsDesktop.quickSet)mtsDesktop.quickSet(cfg,qs)}catch(e){}}
 /* answers given in the pop-ups come back here and count like any practice answer */
@@ -2861,6 +2861,96 @@ drawVer=function(){const el=$('verBox');if(!el)return;const v=appVer();if(!v){el
   $('updChk').onclick=()=>{updMsg='Checking…';drawVer();checkUpd(true)};if($('updGo2'))$('updGo2').onclick=()=>{const t=document.querySelector('nav button[data-tab=today]');if(t)t.click();setTimeout(updNow,200)}};
 setTimeout(()=>checkUpd(false),3000);setInterval(()=>checkUpd(false),3*3600e3);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpd(false)});
+
+/* ================= NO REPEATS (added 1 Dec 2026) =================
+   A question counts as "seen" by its text too, not only by its id. The same question can come from the bank,
+   the daily mock file and the lesson tests with different ids, so it kept coming back. Mocks, smart practice
+   and the pop-up quiz now pick questions you have not answered before first. */
+function sKey(q){return 't:'+String((q&&q.q)||'').toLowerCase().replace(/\s+/g,' ').trim().slice(0,140)}
+function seenN(q){const S=st.seen||{};return Math.max(S[q.id]||0,S[sKey(q)]||0)}
+{const _recNR=rec;rec=function(q,ok,skip){_recNR(q,ok,skip);try{const k=sKey(q);st.seen[k]=(st.seen[k]||0)+1}catch(e){}}}
+/* pop-up quiz pack big enough for a whole work day, so it does not wrap around and repeat */
+function qqN(){const e=Math.max(5,+(st.qq&&st.qq.every)||60);let span=600;try{const c=qqCfg();span=Math.max(60,(+c.to.slice(0,2)*60+ +c.to.slice(3))-(+c.from.slice(0,2)*60+ +c.from.slice(3)))}catch(x){}return Math.max(40,Math.min(160,Math.ceil(span/e)+10))}
+
+/* ================= BUSY DAY MODE (added 1 Dec 2026) =================
+   For work days with travel or late nights: short 10-minute sessions on the phone.
+   A busy day with 10+ questions keeps the streak; 20+ questions (or a mock) counts as a full day.
+   Classes of a busy day are not lost: the syllabus target below spreads them over the free days. */
+if(!st.busy||typeof st.busy!=='object')st.busy={};
+const isBusy=d=>!!st.busy[d||dkey];
+function busyToggle(d,on){d=d||dkey;if(on)st.busy[d]=1;else delete st.busy[d];save();try{refreshAll()}catch(e){}try{drawPlusToday()}catch(e){}try{drawCurTab()}catch(e){}}
+{const _dsB=dayStatus;dayStatus=function(d){const r=_dsB(d);if(!isBusy(d)||d<st.set.since)return r;const L=st.log[d]||{};
+  if((L.q||0)>=20||mockOn(d))return'done';if((L.q||0)>=10||totMin(d)>=20)return r==='done'?'done':'min';return r}}
+{const _tmB=targetMin;targetMin=function(d){return isBusy(d)?20:_tmB(d)}}
+try{const _hdB=habitDay;habitDay=function(d){if(isBusy(d)&&d<=dkey){const L=st.log[d]||{};if((L.q||0)>=10||mockOn(d))return'done';return d===dkey?'open':'rest'}return _hdB(d)}}catch(e){}
+/* a busy day where you did your short sessions also counts for the "no mock for 2 days" lock */
+{dmBlock=function(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;
+  const did=d=>st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d)||(isBusy(d)&&((st.log[d]||{}).q||0)>=10);
+  return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}}
+function busyMix(a,na,b,nb){let L=[];try{L=fresh(a,na*2).sort((x,y)=>seenN(x)-seenN(y)).slice(0,na).concat(fresh(b,nb*2).sort((x,y)=>seenN(x)-seenN(y)).slice(0,nb))}catch(e){}return shuffle(L.filter(q=>!/^Read the passage/.test(q.q)))}
+function busyStart(kind){const L=kind==='mr'?busyMix('Quant',5,'Reasoning',5):busyMix('GA',6,'English',4);if(!L.length){alert('Questions are still loading. Try again in a moment.');return}
+  goPractice();setTimeout(()=>{startQuiz(L,true,{busy:kind});try{$('quiz').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}},60)}
+function busyBox(){const L=st.log[dkey]||{},q=L.q||0,nx=[...Array(7)].map((_,i)=>addD(dkey,i+1));
+  const chips=nx.map(d=>{const dt=new Date(d+'T12:00:00');return `<button class="chip" type="button" data-busyd="${d}" aria-pressed="${isBusy(d)}">${isBusy(d)?'🚌 ':''}${DAYMS[dt.getDay()]} ${dt.getDate()}</button>`}).join('');
+  if(!isBusy()){const up=nx.filter(isBusy);
+    return `<div class="panel" id="busyBox" style="margin:12px 0;border-left:4px solid #f0c674"><div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><span><b>Busy with work or travel today?</b><span class="small" style="display:block">Switch to 10-minute sessions on the phone. Your streak and target stay safe.</span></span><button class="btn" type="button" data-busy="on">🚌 Busy day mode</button></div>
+     <details style="margin-top:8px"><summary class="small">Plan busy days ahead${up.length?` (${up.length} marked)`:''}</summary><p class="small" style="margin:6px 0">Tap the days you will be travelling or working late. The target moves those days' classes to your free days.</p><div class="row" style="justify-content:flex-start;gap:6px;flex-wrap:wrap">${chips}</div></details></div>`}
+  const pct=Math.min(100,Math.round(q/20*100)),st1=q>=10,st2=q>=20;
+  return `<div class="panel" id="busyBox" style="margin:12px 0;border:2px solid #f0c674"><div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b>🚌 Busy day mode is ON</b><button class="btn ghost" type="button" data-busy="off" style="padding:6px 12px">Turn off</button></div>
+   <p class="small" style="margin:6px 0">Today you only need short sessions. Do them in the bus, in the train, or in a break. <b>10 questions</b> keeps your streak. <b>20 questions</b> = full day ✓. New classes are moved to your free days automatically.</p>
+   <div class="hbBar"><i style="width:${pct}%"></i></div><p class="small" style="margin:4px 0 10px">${q} of 20 questions today${st2?' · Full day done ✓':st1?' · Streak safe ✓':''}</p>
+   <ul class="plan">
+    <li style="--c:#59d499"><span class="t">10 min</span><span class="what">GK + English: 10 questions<span class="how">These carry the most marks in Session 2</span></span><button class="btn" style="padding:8px 14px" type="button" data-busyq="ge">Start</button></li>
+    <li style="--c:#4cc3ff"><span class="t">10 min</span><span class="what">Maths + Reasoning: 10 questions<span class="how">Quick calculations and series</span></span><button class="btn ghost" style="padding:8px 14px" type="button" data-busyq="mr">Start</button></li>
+    <li style="--c:#c39bff"><span class="t">10 min</span><span class="what">🎧 Listen mode (eyes free)<span class="how">Questions read aloud. Good while walking or standing in the bus</span></span><button class="btn ghost" style="padding:8px 14px" type="button" data-px="listen">Start</button></li></ul>
+   <details style="margin-top:8px"><summary class="small">Mark more busy days</summary><div class="row" style="justify-content:flex-start;gap:6px;flex-wrap:wrap;margin-top:6px">${chips}</div></details></div>`}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-busy],[data-busyd],[data-busyq]');if(!t)return;e.preventDefault();
+  if(t.dataset.busyq){busyStart(t.dataset.busyq);return}
+  if(t.dataset.busyd){const d=t.dataset.busyd;busyToggle(d,!isBusy(d));setTimeout(()=>{const b=$('busyBox');if(b){const det=b.querySelector('details');if(det)det.open=true}},50);return}
+  busyToggle(dkey,t.dataset.busy==='on');try{if(t.dataset.busy==='on')speak('Busy day mode is on. Do ten questions to keep your streak.')}catch(x){}});
+/* on a busy day the normal classes are shown as optional */
+{const _dpB=drawPlan;drawPlan=function(){_dpB();try{const pl=$('plan');if(!pl)return;
+  if(isBusy()){const li=document.createElement('li');li.style.setProperty('--c','#f0c674');li.innerHTML=`<span class="t">Busy day</span><span class="what">Classes are optional today<span class="how">Do your 10-minute sessions on Today. These classes move to your free days.</span></span><span></span>`;pl.prepend(li);return}
+  const T=tgtCalc();if(!T||T.extra<=0||blockWeek()||mockBlock()||dmBlock())return;
+  const shown=new Set([...pl.querySelectorAll('[data-id]')].map(x=>x.dataset.id));let added=0;
+  for(const t of FALLBACK){if(added>=T.extra)break;const l=TRACKS[t].find(x=>!st.course[x.id]);if(!l||shown.has(l.id)||!unlocked(l))continue;shown.add(l.id);added++;
+    const li=document.createElement('li');li.style.setProperty('--c',COL[l.t]);
+    li.innerHTML=`<span class="t">Catch-up</span><span class="what">${TNAME[l.t]}: ${esc(l.title)}<span class="how">Extra class to reach your target · <a href="${dayUrl(l.day)}" target="_blank" rel="noopener">open Day ${l.day} ↗</a>${noteLink(l)}</span></span>${act(l)}`;pl.appendChild(li)}}catch(e){}}}
+
+/* ================= SYLLABUS TARGET that adjusts itself (added 1 Dec 2026) =================
+   Finish all classes by the target date. Every day it recounts: classes left ÷ free study days left
+   (Sundays = weekly test, busy days skipped). If you fall behind, Today adds catch-up classes. */
+const SCHED_END=(()=>{try{return SCHED[SCHED.length-1].date}catch(e){return'2027-04-29'}})();
+const tgtEnd=()=>st.set.finish||SCHED_END;
+function classDays(from,to){let n=0,b=0,d=from;while(d<=to){const wd=new Date(d+'T12:00:00').getDay();if((SLOTS[wd]||[]).some(x=>x!=='Weekly'&&x!=='Review')){if(isBusy(d))b++;else n++}d=addD(d,1)}return{n,b}}
+function tgtCalc(){try{const all=[];Object.keys(TRACKS).forEach(t=>TRACKS[t].forEach(l=>all.push(l)));
+  const doneN=all.filter(l=>st.course[l.id]).length,left=all.length-doneN,end=tgtEnd();
+  const doneToday=classesOn(dkey);
+  const plannedLeft=SCHED.filter(x=>x.date>=dkey).reduce((a,x)=>a+x.items.filter(it=>it.l).length,0);
+  const behind=Math.max(0,left+doneToday-plannedLeft);
+  const cd=classDays(dkey,end),need=cd.n?(left+doneToday)/cd.n:left;
+  const PD=classDays(dkey,SCHED_END),planDays=PD.n+PD.b,normal=planDays?Math.round(plannedLeft/planDays*10)/10:2;
+  /* classes that do not fit at the normal pace: clear them over about 2 weeks with 1-2 extra classes a day */
+  const deficit=Math.max(0,Math.round(left+doneToday-normal*cd.n)),extra=isBusy()||!deficit?0:Math.min(2,Math.ceil(deficit/12));
+  /* speed in the last 14 days */
+  const D={...(st.passed||{}),...(st.doneOn||{})},from=addD(dkey,-13);let recent=0;Object.values(D).forEach(d=>{if(d>=from&&d<=dkey)recent++});
+  const past=classDays(from<st.set.since?st.set.since:from,dkey),pace=past.n>=3?recent/past.n:0;
+  let proj=null;if(pace>0&&left>0){let k=0,d=dkey,g=0;while(k<left&&g++<1500){d=addD(d,1);const wd=new Date(d+'T12:00:00').getDay();if((SLOTS[wd]||[]).some(x=>x!=='Weekly'&&x!=='Review')&&!isBusy(d))k+=pace}proj=d}
+  return{total:all.length,doneN,left,end,behind:Math.max(behind,deficit),deficit,days:cd.n,busy:cd.b,need,normal,extra,pace,proj,examGap:daysBetween(end,st.set.exam)}}catch(e){return null}}
+function tgtBox(){const T=tgtCalc();if(!T)return'';const pct=Math.round(T.doneN/T.total*100),late=T.proj&&T.proj>T.end;
+  const status=T.left===0?'<b style="color:#59d499">All classes done! Now full mocks every day.</b>':T.behind===0?'<b style="color:#59d499">On track ✓</b>':`<b style="color:${T.extra?'#ff6b6b':'#f0c674'}">${T.behind} class${T.behind>1?'es':''} behind</b>`;
+  return `<div class="panel" id="tgtBox" style="margin:12px 0;border-left:4px solid #c39bff"><div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b>🎯 Syllabus target: finish by ${esc(fmtDate(T.end))} ${T.end.slice(0,4)}</b>${status}</div>
+   <div class="hbBar" style="margin-top:8px"><i style="width:${pct}%"></i></div>
+   <p class="small" style="margin:6px 0">${T.doneN} of ${T.total} classes done · <b>${T.left} left</b> · ${T.days} free study days left${T.busy?` (${T.busy} busy day${T.busy>1?'s':''} skipped)`:''}.</p>
+   ${T.left?`<p style="margin:6px 0">You need <b>${(Math.round(T.need*10)/10)} classes per study day</b> (normal plan: about ${T.normal}).${isBusy()?' Today is a busy day, so no classes are needed today.':T.extra?` <b>Today</b>: ${T.extra} catch-up class${T.extra>1?'es are':' is'} added to your plan.`:''}</p>`:''}
+   ${T.proj&&T.left?`<p class="small" style="margin:4px 0;color:${late?'#ff6b6b':'var(--soft)'}">At your speed in the last 2 weeks you will finish on <b>${esc(fmtDate(T.proj))} ${T.proj.slice(0,4)}</b>${late?'. That is after the target, so do the catch-up classes on free days and Saturday evenings.':'.'}</p>`:''}
+   ${T.examGap<20?`<p class="small" style="margin:4px 0">Tip: finish at least 3 weeks before the exam (${esc(fmtDate(st.set.exam))}) so you have time for full mocks. You can move the target date below.</p>`:''}
+   <details style="margin-top:6px"><summary class="small">Change target date</summary><form id="tgtForm" class="form" style="margin-top:8px;grid-template-columns:1fr auto;align-items:end"><label>Finish all classes by<input type="date" name="d" value="${esc(T.end)}" min="${esc(dkey)}"></label><button class="btn" type="submit">Save</button></form>${st.set.finish?'<a href="#" class="small" id="tgtReset">Use the course plan date ('+esc(fmtDate(SCHED_END))+')</a>':''}</details></div>`}
+document.addEventListener('submit',e=>{if(e.target.id!=='tgtForm')return;e.preventDefault();const v=e.target.elements.d.value;if(v&&v>=dkey){st.set.finish=v;save();refreshAll();drawPlusToday()}});
+document.addEventListener('click',e=>{if(e.target.id!=='tgtReset')return;e.preventDefault();delete st.set.finish;save();refreshAll();drawPlusToday()});
+{const _tdB=drawPlusToday;drawPlusToday=function(){_tdB();try{['busyBox','tgtBox'].forEach(id=>{const o=$(id);if(o)o.remove()});const h=document.querySelector('#today .hello');if(h)h.insertAdjacentHTML('afterend',busyBox()+tgtBox())}catch(e){}}}
+try{drawPlusToday()}catch(e){}
+try{window.__mts.tgtCalc=tgtCalc;window.__mts.busyToggle=busyToggle;window.__mts.seenN=seenN}catch(e){}
 
 refreshAll();
 }
