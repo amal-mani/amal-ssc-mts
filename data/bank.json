@@ -9979,21 +9979,21 @@
   {
    "s": "English",
    "t": "Synonyms",
-   "q": "Choose the synonym of AWKWARD.",
+   "q": "Choose the synonym of CLUMSY.",
    "o": [
-    "Clumsy",
+    "Careless in movement",
     "Graceful",
-    "Smart",
-    "Easy"
+    "Clever",
+    "Quiet"
    ],
    "a": 0,
-   "e": "Awkward means not smooth or easy in movement. Clumsy is closest.",
-   "ml": "Awkward = clumsy.",
+   "e": "Clumsy means moving in a careless way and often dropping or hitting things.",
+   "ml": "Clumsy = ശ്രദ്ധയില്ലാതെ നീങ്ങുന്ന.",
    "w": [
     "",
     "Graceful is the opposite.",
-    "Smart is different.",
-    "Easy is different."
+    "Clever is different.",
+    "Quiet is different."
    ],
    "id": "bk-20261201-33",
    "added": "2026-12-01"
@@ -10001,21 +10001,21 @@
   {
    "s": "English",
    "t": "Synonyms",
-   "q": "Choose the synonym of ALLURE.",
+   "q": "Choose the synonym of CHARM.",
    "o": [
-    "Attraction",
-    "Fear",
+    "Appeal",
     "Anger",
-    "Hate"
+    "Fear",
+    "Noise"
    ],
    "a": 0,
-   "e": "Allure means the power to attract.",
-   "ml": "Allure = ആകർഷണം.",
+   "e": "Charm is the power to please or attract people. Appeal means the same.",
+   "ml": "Charm = ആകർഷണം.",
    "w": [
     "",
-    "Fear is different.",
     "Anger is different.",
-    "Hate is close to the opposite."
+    "Fear is different.",
+    "Noise is different."
    ],
    "id": "bk-20261201-34",
    "added": "2026-12-01"
@@ -10045,21 +10045,21 @@
   {
    "s": "English",
    "t": "Antonyms",
-   "q": "Choose the antonym of HUMILITY.",
+   "q": "Choose the antonym of MODESTY.",
    "o": [
-    "Pride",
-    "Modesty",
-    "Kindness",
-    "Respect"
+    "Arrogance",
+    "Simplicity",
+    "Shyness",
+    "Politeness"
    ],
    "a": 0,
-   "e": "Humility means not being proud. The opposite is pride.",
-   "ml": "Humility ↔ Pride.",
+   "e": "Modesty means not showing off. The opposite is arrogance.",
+   "ml": "Modesty ↔ Arrogance.",
    "w": [
     "",
-    "Modesty is a synonym.",
-    "Kindness is different.",
-    "Respect is different."
+    "Simplicity is close in meaning.",
+    "Shyness is close in meaning.",
+    "Politeness is close in meaning."
    ],
    "id": "bk-20261201-36",
    "added": "2026-12-01"
@@ -10265,21 +10265,21 @@
   {
    "s": "English",
    "t": "Spelling",
-   "q": "Choose the correctly spelt word: L…",
+   "q": "Choose the correctly spelt word: M…",
    "o": [
-    "Legendary",
-    "Legendery",
-    "Legandary",
-    "Lejendary"
+    "Magnificent",
+    "Magnificant",
+    "Magnifisent",
+    "Magnificient"
    ],
    "a": 0,
-   "e": "The correct spelling is L-E-G-E-N-D-A-R-Y.",
-   "ml": "Legendary.",
+   "e": "Magnificent ends in -cent: mag-ni-fi-CENT.",
+   "ml": "Magnificent — അവസാനം -cent.",
    "w": [
     "",
-    "-ery is wrong; it is -ary.",
-    "The second vowel is e, not a.",
-    "It is spelt with g, not j."
+    "It ends in -cent, not -cant.",
+    "The c is written as s.",
+    "There is no i before -ent."
    ],
    "id": "bk-20261201-46",
    "added": "2026-12-01"
@@ -12145,6 +12145,1461 @@
    ],
    "id": "bk-st-20261202-3",
    "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The First Battle of Panipat (1526) was fought between Babur and:",
+   "o": [
+    "Ibrahim Lodi",
+    "Hemu",
+    "Rana Sanga",
+    "Sher Shah Suri"
+   ],
+   "a": 0,
+   "e": "Babur defeated Ibrahim Lodi in 1526 and started the Mughal Empire.",
+   "ml": "ഒന്നാം പാനിപ്പത്ത് യുദ്ധം: ബാബർ × ഇബ്രാഹിം ലോദി.",
+   "w": [
+    "",
+    "Hemu fought in the Second Battle (1556).",
+    "Rana Sanga fought Babur at Khanwa (1527).",
+    "Sher Shah fought Humayun."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-1",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Second Battle of Panipat was fought in:",
+   "o": [
+    "1556",
+    "1526",
+    "1761",
+    "1757"
+   ],
+   "a": 0,
+   "e": "In 1556 Akbar's army defeated Hemu.",
+   "ml": "രണ്ടാം പാനിപ്പത്ത്: 1556.",
+   "w": [
+    "",
+    "1526 is the First Battle.",
+    "1761 is the Third Battle.",
+    "1757 is the Battle of Plassey."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-2",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Battle of Buxar was fought in:",
+   "o": [
+    "1764",
+    "1757",
+    "1857",
+    "1799"
+   ],
+   "a": 0,
+   "e": "The Battle of Buxar (1764): the British beat Mir Qasim, Shuja-ud-Daula and Shah Alam II.",
+   "ml": "ബക്സാർ യുദ്ധം 1764.",
+   "w": [
+    "",
+    "1757 is Plassey.",
+    "1857 is the Revolt.",
+    "1799 is the fall of Tipu Sultan."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-3",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who founded the Lodi dynasty?",
+   "o": [
+    "Bahlul Lodi",
+    "Sikandar Lodi",
+    "Ibrahim Lodi",
+    "Daulat Khan Lodi"
+   ],
+   "a": 0,
+   "e": "Bahlul Lodi founded the Lodi dynasty in 1451. It was the last Delhi Sultanate dynasty.",
+   "ml": "ലോദി വംശ സ്ഥാപകൻ ബഹ്‌ലുൽ ലോദി.",
+   "w": [
+    "",
+    "Sikandar Lodi was his son.",
+    "Ibrahim Lodi was the last ruler.",
+    "Daulat Khan was a governor."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-4",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The First Round Table Conference (1930) was held in:",
+   "o": [
+    "London",
+    "Delhi",
+    "Paris",
+    "Bombay"
+   ],
+   "a": 0,
+   "e": "All three Round Table Conferences (1930–32) were held in London.",
+   "ml": "വട്ടമേശ സമ്മേളനം ലണ്ടനിൽ.",
+   "w": [
+    "",
+    "Delhi is wrong.",
+    "Paris is wrong.",
+    "Bombay is wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-5",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Mahatma Gandhi attended which Round Table Conference?",
+   "o": [
+    "Second (1931)",
+    "First (1930)",
+    "Third (1932)",
+    "All three"
+   ],
+   "a": 0,
+   "e": "Gandhi went only to the Second Round Table Conference in 1931, after the Gandhi–Irwin Pact.",
+   "ml": "ഗാന്ധിജി രണ്ടാം വട്ടമേശ സമ്മേളനത്തിൽ (1931).",
+   "w": [
+    "",
+    "Congress did not attend the First.",
+    "Congress did not attend the Third.",
+    "He attended only one."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-6",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Under which Article can the President grant pardons?",
+   "o": [
+    "Article 72",
+    "Article 61",
+    "Article 123",
+    "Article 356"
+   ],
+   "a": 0,
+   "e": "Article 72 gives the President the power to pardon.",
+   "ml": "മാപ്പ് നൽകാനുള്ള അധികാരം: ആർട്ടിക്കിൾ 72.",
+   "w": [
+    "",
+    "Article 61 is impeachment of the President.",
+    "Article 123 is ordinances.",
+    "Article 356 is President's Rule."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-7",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Article 51A of the Constitution is about:",
+   "o": [
+    "Fundamental Duties",
+    "Fundamental Rights",
+    "Directive Principles",
+    "Citizenship"
+   ],
+   "a": 0,
+   "e": "Article 51A lists the Fundamental Duties. They were added by the 42nd Amendment (1976).",
+   "ml": "ആർട്ടിക്കിൾ 51A: മൗലിക കടമകൾ.",
+   "w": [
+    "",
+    "Fundamental Rights are Articles 12–35.",
+    "Directive Principles are Articles 36–51.",
+    "Citizenship is Articles 5–11."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-8",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Union Budget is called the \"Annual Financial Statement\" under which Article?",
+   "o": [
+    "Article 112",
+    "Article 110",
+    "Article 265",
+    "Article 280"
+   ],
+   "a": 0,
+   "e": "Article 112 calls the budget the Annual Financial Statement.",
+   "ml": "ബജറ്റ്: ആർട്ടിക്കിൾ 112.",
+   "w": [
+    "",
+    "Article 110 defines a Money Bill.",
+    "Article 265 says no tax without law.",
+    "Article 280 is the Finance Commission."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-9",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "The Hornbill Festival is celebrated in which state?",
+   "o": [
+    "Nagaland",
+    "Assam",
+    "Mizoram",
+    "Tripura"
+   ],
+   "a": 0,
+   "e": "The Hornbill Festival is held in Nagaland from 1 to 10 December.",
+   "ml": "ഹോൺബിൽ ഫെസ്റ്റിവൽ — നാഗാലാൻഡ്.",
+   "w": [
+    "",
+    "Assam has Bihu.",
+    "Mizoram has Chapchar Kut.",
+    "Tripura has Kharchi Puja."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-10",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Wangala, the \"100 drums festival\", belongs to which state?",
+   "o": [
+    "Meghalaya",
+    "Manipur",
+    "Sikkim",
+    "Arunachal Pradesh"
+   ],
+   "a": 0,
+   "e": "Wangala is the harvest festival of the Garo people of Meghalaya.",
+   "ml": "വാംഗല — മേഘാലയ.",
+   "w": [
+    "",
+    "Manipur has Yaoshang.",
+    "Sikkim has Losoong.",
+    "Arunachal has Mopin and Solung."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-11",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Chapchar Kut is a spring festival of which state?",
+   "o": [
+    "Mizoram",
+    "Nagaland",
+    "Meghalaya",
+    "Assam"
+   ],
+   "a": 0,
+   "e": "Chapchar Kut is celebrated in Mizoram in March.",
+   "ml": "ചാപ്ചാർ കുട്ട് — മിസോറം.",
+   "w": [
+    "",
+    "Nagaland has Hornbill.",
+    "Meghalaya has Wangala.",
+    "Assam has Bihu."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-12",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Ustad Bismillah Khan is famous for playing the:",
+   "o": [
+    "Shehnai",
+    "Tabla",
+    "Sitar",
+    "Flute"
+   ],
+   "a": 0,
+   "e": "Bismillah Khan was a shehnai player. He got the Bharat Ratna in 2001.",
+   "ml": "ബിസ്മില്ലാ ഖാൻ — ഷെഹ്‌നായ്.",
+   "w": [
+    "",
+    "Tabla: Zakir Hussain.",
+    "Sitar: Ravi Shankar.",
+    "Flute: Hariprasad Chaurasia."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-13",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Culture",
+   "q": "Hariprasad Chaurasia is famous for playing the:",
+   "o": [
+    "Flute",
+    "Santoor",
+    "Sarangi",
+    "Violin"
+   ],
+   "a": 0,
+   "e": "Pandit Hariprasad Chaurasia plays the bansuri (flute).",
+   "ml": "ഹരിപ്രസാദ് ചൗരസ്യ — ഓടക്കുഴൽ.",
+   "w": [
+    "",
+    "Santoor: Shivkumar Sharma.",
+    "Sarangi: Ram Narayan.",
+    "Violin: L. Subramaniam."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-14",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "\"Playing It My Way\" is the autobiography of:",
+   "o": [
+    "Sachin Tendulkar",
+    "Sourav Ganguly",
+    "Kapil Dev",
+    "M.S. Dhoni"
+   ],
+   "a": 0,
+   "e": "Sachin Tendulkar's autobiography came out in 2014.",
+   "ml": "\"പ്ലേയിംഗ് ഇറ്റ് മൈ വേ\" — സച്ചിൻ.",
+   "w": [
+    "",
+    "Ganguly wrote \"A Century Is Not Enough\".",
+    "Kapil Dev wrote \"Straight from the Heart\".",
+    "Dhoni has not written this."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-15",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "\"Unbreakable\" is the autobiography of which boxer?",
+   "o": [
+    "Mary Kom",
+    "Vijender Singh",
+    "Lovlina Borgohain",
+    "Nikhat Zareen"
+   ],
+   "a": 0,
+   "e": "Mary Kom wrote \"Unbreakable\" (2013).",
+   "ml": "\"അൺബ്രേക്കബിൾ\" — മേരി കോം.",
+   "w": [
+    "",
+    "Vijender did not write it.",
+    "Lovlina did not write it.",
+    "Nikhat did not write it."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-16",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "India's first biosphere reserve (1986) is:",
+   "o": [
+    "Nilgiri",
+    "Sundarbans",
+    "Gulf of Mannar",
+    "Nanda Devi"
+   ],
+   "a": 0,
+   "e": "Nilgiri Biosphere Reserve (Tamil Nadu, Kerala, Karnataka) was the first, in 1986.",
+   "ml": "ആദ്യ ബയോസ്ഫിയർ റിസർവ്: നീലഗിരി.",
+   "w": [
+    "",
+    "Sundarbans came later (1989).",
+    "Gulf of Mannar came in 1989.",
+    "Nanda Devi came in 1988."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-17",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The largest biosphere reserve in India is:",
+   "o": [
+    "Great Rann of Kutch",
+    "Nilgiri",
+    "Gulf of Mannar",
+    "Agasthyamala"
+   ],
+   "a": 0,
+   "e": "The Great Rann of Kutch in Gujarat is the largest.",
+   "ml": "ഏറ്റവും വലിയത്: ഗ്രേറ്റ് റാൻ ഓഫ് കച്ച്.",
+   "w": [
+    "",
+    "Nilgiri is the oldest, not the largest.",
+    "Gulf of Mannar is smaller.",
+    "Agasthyamala is smaller."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-18",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Agasthyamala Biosphere Reserve lies in Kerala and:",
+   "o": [
+    "Tamil Nadu",
+    "Karnataka",
+    "Goa",
+    "Andhra Pradesh"
+   ],
+   "a": 0,
+   "e": "Agasthyamala is on the Kerala–Tamil Nadu border.",
+   "ml": "അഗസ്ത്യമല: കേരളം + തമിഴ്നാട്.",
+   "w": [
+    "",
+    "Karnataka shares Nilgiri, not this.",
+    "Goa is wrong.",
+    "Andhra Pradesh is wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-19",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which part of the cell is called its \"powerhouse\"?",
+   "o": [
+    "Mitochondria",
+    "Nucleus",
+    "Ribosome",
+    "Cell wall"
+   ],
+   "a": 0,
+   "e": "Mitochondria make energy (ATP) for the cell.",
+   "ml": "കോശത്തിന്റെ പവർഹൗസ്: മൈറ്റോകോൺഡ്രിയ.",
+   "w": [
+    "",
+    "The nucleus controls the cell.",
+    "Ribosomes make proteins.",
+    "The cell wall gives shape in plants."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-20",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which part of the cell makes proteins?",
+   "o": [
+    "Ribosome",
+    "Mitochondria",
+    "Lysosome",
+    "Vacuole"
+   ],
+   "a": 0,
+   "e": "Ribosomes make proteins.",
+   "ml": "പ്രോട്ടീൻ നിർമ്മാണം: റൈബോസോം.",
+   "w": [
+    "",
+    "Mitochondria make energy.",
+    "Lysosomes break down waste (\"suicide bags\").",
+    "Vacuoles store water and food."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-21",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which part is called the \"suicide bag\" of the cell?",
+   "o": [
+    "Lysosome",
+    "Golgi body",
+    "Nucleus",
+    "Chloroplast"
+   ],
+   "a": 0,
+   "e": "Lysosomes have enzymes that can break down the cell itself.",
+   "ml": "സ്യൂയിസൈഡ് ബാഗ്: ലൈസോസോം.",
+   "w": [
+    "",
+    "The Golgi body packs materials.",
+    "The nucleus is the control centre.",
+    "Chloroplasts make food in plants."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-22",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Dispur is the capital of which state?",
+   "o": [
+    "Assam",
+    "Meghalaya",
+    "Tripura",
+    "Manipur"
+   ],
+   "a": 0,
+   "e": "Dispur (in Guwahati) is the capital of Assam.",
+   "ml": "ദിസ്പൂർ — അസമിന്റെ തലസ്ഥാനം.",
+   "w": [
+    "",
+    "Meghalaya: Shillong.",
+    "Tripura: Agartala.",
+    "Manipur: Imphal."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-23",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "The financial year in India runs from:",
+   "o": [
+    "1 April to 31 March",
+    "1 January to 31 December",
+    "1 July to 30 June",
+    "1 October to 30 September"
+   ],
+   "a": 0,
+   "e": "India's financial year is 1 April to 31 March.",
+   "ml": "സാമ്പത്തിക വർഷം: ഏപ്രിൽ 1 – മാർച്ച് 31.",
+   "w": [
+    "",
+    "That is the calendar year.",
+    "That is not India's financial year.",
+    "That is the US federal year."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-24",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "A National Emergency is declared under which Article?",
+   "o": [
+    "Article 352",
+    "Article 356",
+    "Article 360",
+    "Article 370"
+   ],
+   "a": 0,
+   "e": "Article 352 is National Emergency. Article 356 is President's Rule and 360 is Financial Emergency.",
+   "ml": "ദേശീയ അടിയന്തരാവസ്ഥ: ആർട്ടിക്കിൾ 352.",
+   "w": [
+    "",
+    "Article 356 is President's Rule in a state.",
+    "Article 360 is Financial Emergency.",
+    "Article 370 was about J&K."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261202-25",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of ENORMOUS.",
+   "o": [
+    "Huge",
+    "Tiny",
+    "Quiet",
+    "Weak"
+   ],
+   "a": 0,
+   "e": "Enormous means very big. Huge means the same.",
+   "ml": "Enormous = വളരെ വലിയ.",
+   "w": [
+    "",
+    "Tiny is the opposite.",
+    "Quiet is different.",
+    "Weak is different."
+   ],
+   "id": "bk-20261202-26",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of BRIEF.",
+   "o": [
+    "Short",
+    "Long",
+    "Slow",
+    "Loud"
+   ],
+   "a": 0,
+   "e": "Brief means short.",
+   "ml": "Brief = ചുരുക്കം.",
+   "w": [
+    "",
+    "Long is the opposite.",
+    "Slow is different.",
+    "Loud is different."
+   ],
+   "id": "bk-20261202-27",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of VANISH.",
+   "o": [
+    "Disappear",
+    "Appear",
+    "Shine",
+    "Grow"
+   ],
+   "a": 0,
+   "e": "Vanish means to go out of sight suddenly. Disappear means the same.",
+   "ml": "Vanish = അപ്രത്യക്ഷമാകുക.",
+   "w": [
+    "",
+    "Appear is the opposite.",
+    "Shine is different.",
+    "Grow is different."
+   ],
+   "id": "bk-20261202-28",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of EXPENSIVE.",
+   "o": [
+    "Cheap",
+    "Costly",
+    "Valuable",
+    "Rich"
+   ],
+   "a": 0,
+   "e": "Expensive means it costs a lot. The opposite is cheap.",
+   "ml": "Expensive ↔ Cheap.",
+   "w": [
+    "",
+    "Costly is a synonym.",
+    "Valuable is close in meaning.",
+    "Rich is different."
+   ],
+   "id": "bk-20261202-29",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of ARTIFICIAL.",
+   "o": [
+    "Natural",
+    "Fake",
+    "Man-made",
+    "Copied"
+   ],
+   "a": 0,
+   "e": "Artificial means made by people. The opposite is natural.",
+   "ml": "Artificial ↔ Natural.",
+   "w": [
+    "",
+    "Fake is close in meaning.",
+    "Man-made is a synonym.",
+    "Copied is close in meaning."
+   ],
+   "id": "bk-20261202-30",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of FOREIGN.",
+   "o": [
+    "Native",
+    "Strange",
+    "Outside",
+    "Distant"
+   ],
+   "a": 0,
+   "e": "Foreign means from another country. The opposite is native.",
+   "ml": "Foreign ↔ Native.",
+   "w": [
+    "",
+    "Strange is close in meaning.",
+    "Outside is close in meaning.",
+    "Distant is close in meaning."
+   ],
+   "id": "bk-20261202-31",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He did not came to school yesterday.\"",
+   "o": [
+    "come",
+    "comes",
+    "coming",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "After \"did not\", use the base verb: did not come.",
+   "ml": "did not + come.",
+   "w": [
+    "",
+    "\"Comes\" is wrong after did.",
+    "\"Coming\" is wrong after did.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261202-32",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"I am knowing the answer.\"",
+   "o": [
+    "know",
+    "knew",
+    "have knowing",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Know\" is not used in the -ing form. Say: I know the answer.",
+   "ml": "I know.",
+   "w": [
+    "",
+    "\"Knew\" changes the time.",
+    "\"Have knowing\" is wrong grammar.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261202-33",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"She has finished her work yesterday.\"",
+   "o": [
+    "finished",
+    "has finish",
+    "was finished",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "With \"yesterday\", use simple past: She finished her work yesterday.",
+   "ml": "yesterday → finished.",
+   "w": [
+    "",
+    "\"Has finish\" is wrong grammar.",
+    "\"Was finished\" is passive.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261202-34",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"Neither Ram nor his friends was there.\"",
+   "o": [
+    "were",
+    "is",
+    "has been",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "With \"neither…nor\", the verb agrees with the nearer subject. \"Friends\" is plural, so use \"were\".",
+   "ml": "അടുത്ത subject plural: were.",
+   "w": [
+    "",
+    "\"Is\" is singular and present.",
+    "\"Has been\" is singular.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261202-35",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (guarantee): G…",
+   "o": [
+    "Guarantee",
+    "Gaurantee",
+    "Guarentee",
+    "Garantee"
+   ],
+   "a": 0,
+   "e": "Guarantee: g-U-A-r-a-n-t-E-E.",
+   "ml": "Guarantee — gua, ഒടുവിൽ ee.",
+   "w": [
+    "",
+    "It starts gua-, not gau-.",
+    "The middle is -ran-, not -ren-.",
+    "The u is missing."
+   ],
+   "id": "bk-20261202-36",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: R…",
+   "o": [
+    "Receive",
+    "Recieve",
+    "Receeve",
+    "Resieve"
+   ],
+   "a": 0,
+   "e": "Remember: \"i before e, except after c\" → rec-EI-ve.",
+   "ml": "c-ക്ക് ശേഷം ei: Receive.",
+   "w": [
+    "",
+    "After c, it is ei, not ie.",
+    "There is no double e.",
+    "It is spelt with c, not s."
+   ],
+   "id": "bk-20261202-37",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: S…",
+   "o": [
+    "Separate",
+    "Seperate",
+    "Separete",
+    "Seprate"
+   ],
+   "a": 0,
+   "e": "Separate has \"par\" in the middle: se-PAR-ate.",
+   "ml": "Separate — നടുവിൽ \"par\".",
+   "w": [
+    "",
+    "The middle is \"par\", not \"per\".",
+    "The ending is -ate.",
+    "The a is missing."
+   ],
+   "id": "bk-20261202-38",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "One who lives in a country but is not a citizen of it is a/an:",
+   "o": [
+    "Alien",
+    "Native",
+    "Patriot",
+    "Tourist"
+   ],
+   "a": 0,
+   "e": "An alien is a person who is not a citizen of the country where they live.",
+   "ml": "പൗരനല്ലാത്ത താമസക്കാരൻ = Alien.",
+   "w": [
+    "",
+    "A native was born there.",
+    "A patriot loves their country.",
+    "A tourist visits for a short time."
+   ],
+   "id": "bk-20261202-39",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "The study of the stars and planets is called:",
+   "o": [
+    "Astronomy",
+    "Astrology",
+    "Geology",
+    "Biology"
+   ],
+   "a": 0,
+   "e": "Astronomy is the science of stars and planets.",
+   "ml": "നക്ഷത്രങ്ങളുടെ ശാസ്ത്രം = Astronomy.",
+   "w": [
+    "",
+    "Astrology is not a science.",
+    "Geology is about rocks.",
+    "Biology is about living things."
+   ],
+   "id": "bk-20261202-40",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A speech given without preparation is:",
+   "o": [
+    "Extempore",
+    "Lecture",
+    "Dialogue",
+    "Debate"
+   ],
+   "a": 0,
+   "e": "Extempore means spoken without preparation.",
+   "ml": "തയ്യാറെടുപ്പില്ലാത്ത പ്രസംഗം = Extempore.",
+   "w": [
+    "",
+    "A lecture is usually prepared.",
+    "A dialogue is a talk between two people.",
+    "A debate is an argument with sides."
+   ],
+   "id": "bk-20261202-41",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"hit the nail on the head\" means:",
+   "o": [
+    "To say exactly the right thing",
+    "To hurt someone",
+    "To build a house",
+    "To fail badly"
+   ],
+   "a": 0,
+   "e": "It means to describe the problem exactly right.",
+   "ml": "കൃത്യമായി പറയുക.",
+   "w": [
+    "",
+    "It is not about hurting.",
+    "It is not about building.",
+    "It means the opposite of failing."
+   ],
+   "id": "bk-20261202-42",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"under the weather\" means:",
+   "o": [
+    "Feeling a little sick",
+    "Out in the rain",
+    "Very happy",
+    "Very busy"
+   ],
+   "a": 0,
+   "e": "\"Under the weather\" means slightly ill.",
+   "ml": "ചെറിയ അസുഖം.",
+   "w": [
+    "",
+    "It is not about rain.",
+    "It is not about happiness.",
+    "It is not about being busy."
+   ],
+   "id": "bk-20261202-43",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"cry over spilt milk\" means:",
+   "o": [
+    "To be sad about something that cannot be changed",
+    "To waste milk",
+    "To cry loudly",
+    "To clean the kitchen"
+   ],
+   "a": 0,
+   "e": "It means worrying about a past mistake that cannot be fixed.",
+   "ml": "കഴിഞ്ഞതിനെക്കുറിച്ച് ദുഃഖിക്കുക.",
+   "w": [
+    "",
+    "It is not about milk.",
+    "It is not about loud crying.",
+    "It is not about cleaning."
+   ],
+   "id": "bk-20261202-44",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He go to the market every day.\"",
+   "o": [
+    "go",
+    "He",
+    "the market",
+    "every day"
+   ],
+   "a": 0,
+   "e": "With \"he\", use \"goes\": He goes to the market every day.",
+   "ml": "He → goes.",
+   "w": [
+    "",
+    "\"He\" is correct.",
+    "\"the market\" is correct.",
+    "\"every day\" is correct."
+   ],
+   "id": "bk-20261202-45",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"There is many books on the table.\"",
+   "o": [
+    "is",
+    "There",
+    "many books",
+    "on the table"
+   ],
+   "a": 0,
+   "e": "\"Books\" is plural, so use \"are\": There are many books.",
+   "ml": "books plural → are.",
+   "w": [
+    "",
+    "\"There\" is correct.",
+    "\"many books\" is correct.",
+    "\"on the table\" is correct."
+   ],
+   "id": "bk-20261202-46",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"She is good in English.\"",
+   "o": [
+    "in",
+    "She",
+    "is good",
+    "English"
+   ],
+   "a": 0,
+   "e": "We say \"good at\" a subject: She is good at English.",
+   "ml": "good at.",
+   "w": [
+    "",
+    "\"She\" is correct.",
+    "\"is good\" is correct.",
+    "\"English\" is correct."
+   ],
+   "id": "bk-20261202-47",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The train left ____ time.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "a": 0,
+   "e": "\"On time\" means at the planned time.",
+   "ml": "on time = കൃത്യസമയത്ത്.",
+   "w": [
+    "",
+    "\"In time\" means early enough, not this meaning here.",
+    "\"At time\" is wrong.",
+    "\"By time\" is wrong."
+   ],
+   "id": "bk-20261202-48",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "He has been ill ____ Monday.",
+   "o": [
+    "since",
+    "for",
+    "from",
+    "by"
+   ],
+   "a": 0,
+   "e": "Use \"since\" with a point of time (Monday).",
+   "ml": "since + point of time.",
+   "w": [
+    "",
+    "\"For\" is used with a period (for 3 days).",
+    "\"From\" needs \"to\" or a different verb.",
+    "\"By\" is wrong here."
+   ],
+   "id": "bk-20261202-49",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "She is fond ____ music.",
+   "o": [
+    "of",
+    "with",
+    "for",
+    "about"
+   ],
+   "a": 0,
+   "e": "We say \"fond of\" something.",
+   "ml": "fond of.",
+   "w": [
+    "",
+    "\"With\" is wrong after fond.",
+    "\"For\" is wrong after fond.",
+    "\"About\" is wrong after fond."
+   ],
+   "id": "bk-20261202-50",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Which word comes THIRD in dictionary order? Dog, Deer, Duck, Door",
+   "o": [
+    "Door",
+    "Dog",
+    "Deer",
+    "Duck"
+   ],
+   "a": 0,
+   "e": "Order: Deer, Dog, Door, Duck. The third is Door.",
+   "ml": "ക്രമം: Deer, Dog, Door, Duck.",
+   "w": [
+    "",
+    "Dog is second.",
+    "Deer is first.",
+    "Duck is last."
+   ],
+   "id": "bk-20261202-51",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Which word comes FIRST in dictionary order? Apple, Apply, Appeal, Appoint",
+   "o": [
+    "Appeal",
+    "Apple",
+    "Apply",
+    "Appoint"
+   ],
+   "a": 0,
+   "e": "Compare the 4th letter: Appe- comes before Appl- and Appo-. So Appeal is first.",
+   "ml": "നാലാം അക്ഷരം: e < l < o.",
+   "w": [
+    "",
+    "Apple is second.",
+    "Apply is third.",
+    "Appoint is last."
+   ],
+   "id": "bk-20261202-52",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Order and ranking",
+   "q": "In a row of 27 students, Ravi is 12th from the left. What is his place from the right?",
+   "o": [
+    "16th",
+    "15th",
+    "17th",
+    "14th"
+   ],
+   "a": 0,
+   "e": "From right = total − left + 1 = 27 − 12 + 1 = 16.",
+   "ml": "27 − 12 + 1 = 16.",
+   "w": [
+    "",
+    "You forgot the +1 only partly.",
+    "You added 2.",
+    "You subtracted 1 too many."
+   ],
+   "id": "bk-20261202-53",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Order and ranking",
+   "q": "Meena is 7th from the top and 14th from the bottom in a class. How many students are in the class?",
+   "o": [
+    "20",
+    "21",
+    "19",
+    "22"
+   ],
+   "a": 0,
+   "e": "Total = top + bottom − 1 = 7 + 14 − 1 = 20.",
+   "ml": "7 + 14 − 1 = 20.",
+   "w": [
+    "",
+    "You did not subtract 1.",
+    "You subtracted 2.",
+    "You added 1."
+   ],
+   "id": "bk-20261202-54",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Anu walks 3 km east, then 4 km north. How far is she from the start?",
+   "o": [
+    "5 km",
+    "7 km",
+    "1 km",
+    "6 km"
+   ],
+   "a": 0,
+   "e": "Use a right triangle: √(3² + 4²) = √25 = 5 km.",
+   "ml": "√(9+16) = 5.",
+   "w": [
+    "",
+    "7 km is the total walk, not the distance.",
+    "1 km is 4 − 3.",
+    "6 km is wrong."
+   ],
+   "id": "bk-20261202-55",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Facing south, Raju turns left. Which direction is he facing now?",
+   "o": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "a": 0,
+   "e": "Facing south, your left hand is towards the east.",
+   "ml": "തെക്കോട്ട് നോക്കി ഇടത്തോട്ട് = കിഴക്ക്.",
+   "w": [
+    "",
+    "Turning right from south gives west.",
+    "North is behind him.",
+    "He has turned, so not south."
+   ],
+   "id": "bk-20261202-56",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Book : Author :: Painting : ?",
+   "o": [
+    "Painter",
+    "Canvas",
+    "Colour",
+    "Museum"
+   ],
+   "a": 0,
+   "e": "An author makes a book. A painter makes a painting.",
+   "ml": "പെയിന്റിംഗ് ചെയ്യുന്നത് പെയിന്റർ.",
+   "w": [
+    "",
+    "A canvas is what it is painted on.",
+    "Colour is used to paint.",
+    "A museum shows paintings."
+   ],
+   "id": "bk-20261202-57",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Hand : Glove :: Foot : ?",
+   "o": [
+    "Sock",
+    "Leg",
+    "Toe",
+    "Walk"
+   ],
+   "a": 0,
+   "e": "A glove covers the hand. A sock covers the foot.",
+   "ml": "കാലിനെ മൂടുന്നത് സോക്സ്.",
+   "w": [
+    "",
+    "The leg is part of the body.",
+    "The toe is part of the foot.",
+    "Walk is an action."
+   ],
+   "id": "bk-20261202-58",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "India : Rupee :: Japan : ?",
+   "o": [
+    "Yen",
+    "Yuan",
+    "Won",
+    "Dollar"
+   ],
+   "a": 0,
+   "e": "The rupee is India's currency. The yen is Japan's currency.",
+   "ml": "ജപ്പാന്റെ നാണയം യെൻ.",
+   "w": [
+    "",
+    "Yuan is China's.",
+    "Won is Korea's.",
+    "Dollar is the USA's."
+   ],
+   "id": "bk-20261202-59",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The area of a circle with radius 7 cm is: (π = 22/7)",
+   "o": [
+    "154 cm²",
+    "44 cm²",
+    "144 cm²",
+    "49 cm²"
+   ],
+   "a": 0,
+   "e": "Area = πr² = 22/7 × 7 × 7 = 154 cm².",
+   "ml": "22/7 × 49 = 154.",
+   "w": [
+    "",
+    "44 is the circumference.",
+    "144 is 12².",
+    "49 is only r²."
+   ],
+   "id": "bk-20261202-60",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The perimeter of a rectangle 15 m long and 10 m wide is:",
+   "o": [
+    "50 m",
+    "150 m",
+    "25 m",
+    "40 m"
+   ],
+   "a": 0,
+   "e": "Perimeter = 2 × (15 + 10) = 50 m.",
+   "ml": "2 × (l + b) = 50.",
+   "w": [
+    "",
+    "150 is the area.",
+    "25 is only l + b.",
+    "40 is wrong."
+   ],
+   "id": "bk-20261202-61",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The volume of a cube with side 12 cm is:",
+   "o": [
+    "1728 cm³",
+    "144 cm³",
+    "864 cm³",
+    "1440 cm³"
+   ],
+   "a": 0,
+   "e": "Volume = a³ = 12 × 12 × 12 = 1728 cm³.",
+   "ml": "12³ = 1728.",
+   "w": [
+    "",
+    "144 is 12².",
+    "864 is the surface area (6 × 144).",
+    "1440 is wrong."
+   ],
+   "id": "bk-20261202-62",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The volume of a box 10 cm × 8 cm × 2 cm is:",
+   "o": [
+    "160 cm³",
+    "20 cm³",
+    "80 cm³",
+    "200 cm³"
+   ],
+   "a": 0,
+   "e": "Volume = l × b × h = 10 × 8 × 2 = 160 cm³.",
+   "ml": "10 × 8 × 2 = 160.",
+   "w": [
+    "",
+    "20 is the sum.",
+    "80 is only l × b.",
+    "200 is wrong."
+   ],
+   "id": "bk-20261202-63",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Quant",
+   "t": "Algebra",
+   "q": "If 2x + 3 = 13, then x = ?",
+   "o": [
+    "5",
+    "4",
+    "6",
+    "8"
+   ],
+   "a": 0,
+   "e": "2x = 13 − 3 = 10, so x = 5.",
+   "ml": "2x = 10 → x = 5.",
+   "w": [
+    "",
+    "4 gives 11.",
+    "6 gives 15.",
+    "8 gives 19."
+   ],
+   "id": "bk-20261202-64",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "Quant",
+   "t": "Algebra",
+   "q": "If x − 2 = 3, then x² = ?",
+   "o": [
+    "25",
+    "9",
+    "1",
+    "10"
+   ],
+   "a": 0,
+   "e": "x = 5, so x² = 25.",
+   "ml": "x = 5 → 25.",
+   "w": [
+    "",
+    "9 is 3².",
+    "1 is 1².",
+    "10 is 2x."
+   ],
+   "id": "bk-20261202-65",
+   "added": "2026-12-02"
   }
  ],
  "vocab": [
@@ -12907,6 +14362,46 @@
    "syn": "possible",
    "ant": "impossible",
    "ex": "Studying one hour every night is a feasible plan."
+  },
+  {
+   "w": "Ambiguous",
+   "m": "having more than one meaning; not clear",
+   "ml": "ഒന്നിലധികം അർത്ഥമുള്ള",
+   "syn": "unclear",
+   "ant": "clear",
+   "ex": "His answer was ambiguous, so the teacher asked again."
+  },
+  {
+   "w": "Compassion",
+   "m": "feeling for others who suffer and wanting to help",
+   "ml": "കരുണ",
+   "syn": "sympathy",
+   "ant": "cruelty",
+   "ex": "The nurse showed compassion to every patient."
+  },
+  {
+   "w": "Hesitate",
+   "m": "to stop for a moment before doing something",
+   "ml": "മടിക്കുക",
+   "syn": "pause",
+   "ant": "proceed",
+   "ex": "Do not hesitate to ask a question."
+  },
+  {
+   "w": "Inevitable",
+   "m": "sure to happen; cannot be stopped",
+   "ml": "ഒഴിവാക്കാനാവാത്ത",
+   "syn": "certain",
+   "ant": "avoidable",
+   "ex": "Change is inevitable."
+  },
+  {
+   "w": "Mediocre",
+   "m": "only ordinary; not very good",
+   "ml": "ശരാശരി",
+   "syn": "average",
+   "ant": "excellent",
+   "ex": "The film was mediocre."
   }
  ],
  "idioms": [
@@ -13089,6 +14584,11 @@
    "i": "Cut corners",
    "m": "To do something badly to save time or money",
    "ml": "എളുപ്പവഴി നോക്കി ജോലി മോശമാക്കുക"
+  },
+  {
+   "i": "Keep your fingers crossed",
+   "m": "To hope for good luck",
+   "ml": "ഭാഗ്യത്തിനായി പ്രതീക്ഷിക്കുക"
   }
  ],
  "ows": [
@@ -13239,6 +14739,10 @@
   {
    "p": "A person who can speak two languages",
    "w": "Bilingual"
+  },
+  {
+   "p": "A place where dead bodies are kept for a short time",
+   "w": "Mortuary"
   }
  ],
  "spell": [
@@ -14241,6 +15745,67 @@
      "ml": ""
     }
    ]
+  },
+  {
+   "id": "cz-20261202",
+   "p": "Nagaland is a small state in the (1) of India. Its capital is Kohima. Every year in December, people come from far away to (2) the Hornbill Festival. They watch old dances and (3) local food. The festival shows the (4) culture of the Naga tribes. It also helps local people (5) money from tourism.",
+   "b": [
+    {
+     "o": [
+      "northeast",
+      "south",
+      "west",
+      "centre"
+     ],
+     "a": 0,
+     "e": "Nagaland is in the northeast of India.",
+     "ml": "വടക്കുകിഴക്ക്: northeast."
+    },
+    {
+     "o": [
+      "see",
+      "sea",
+      "seen",
+      "saw"
+     ],
+     "a": 0,
+     "e": "\"Come to see\" uses the base verb \"see\".",
+     "ml": "come to + see."
+    },
+    {
+     "o": [
+      "taste",
+      "tasty",
+      "taste of",
+      "tasting of"
+     ],
+     "a": 0,
+     "e": "\"Watch ... and taste\" — two verbs in the same form.",
+     "ml": "taste."
+    },
+    {
+     "o": [
+      "rich",
+      "poor",
+      "empty",
+      "short"
+     ],
+     "a": 0,
+     "e": "A culture full of history is a \"rich\" culture.",
+     "ml": "rich culture."
+    },
+    {
+     "o": [
+      "earn",
+      "learn",
+      "burn",
+      "turn"
+     ],
+     "a": 0,
+     "e": "People \"earn\" money.",
+     "ml": "earn money."
+    }
+   ]
   }
  ],
  "rc": [
@@ -14793,6 +16358,72 @@
      "a": 1,
      "e": "Daily study, mocks and revising mistakes led to success.",
      "ml": ""
+    }
+   ]
+  },
+  {
+   "id": "rc-20261202",
+   "p": "The Border Security Force (BSF) was set up on 1 December 1965, after the war with Pakistan that year. Its first Director-General was K.F. Rustamji. Today the BSF guards India's borders with Pakistan and Bangladesh. Its soldiers work in deserts, rivers, marshes and snowy mountains. They stop smuggling and illegal crossing. They also help people during floods. Every year on 1 December, India remembers their hard work on BSF Raising Day.",
+   "qs": [
+    {
+     "q": "When was the BSF set up?",
+     "o": [
+      "1 December 1965",
+      "1 December 1963",
+      "15 August 1947",
+      "26 January 1950"
+     ],
+     "a": 0,
+     "e": "The first line says 1 December 1965.",
+     "ml": "1965 ഡിസംബർ 1."
+    },
+    {
+     "q": "Who was the first Director-General of the BSF?",
+     "o": [
+      "K.F. Rustamji",
+      "A war hero from 1965",
+      "The Prime Minister",
+      "Not given"
+     ],
+     "a": 0,
+     "e": "The passage names K.F. Rustamji.",
+     "ml": "കെ.എഫ്. റുസ്തംജി."
+    },
+    {
+     "q": "Which borders does the BSF guard, according to the passage?",
+     "o": [
+      "Pakistan and Bangladesh",
+      "China and Nepal",
+      "Sri Lanka and Maldives",
+      "Bhutan and Myanmar"
+     ],
+     "a": 0,
+     "e": "The passage says Pakistan and Bangladesh.",
+     "ml": "പാകിസ്താൻ, ബംഗ്ലാദേശ്."
+    },
+    {
+     "q": "In the passage, \"illegal\" means:",
+     "o": [
+      "Against the law",
+      "Very fast",
+      "Very old",
+      "Allowed"
+     ],
+     "a": 0,
+     "e": "Illegal means not allowed by law.",
+     "ml": "നിയമവിരുദ്ധം."
+    },
+    {
+     "q": "Which is the best title for the passage?",
+     "o": [
+      "The BSF: guards of our borders",
+      "Floods in India",
+      "The 1965 war",
+      "Deserts of India"
+     ],
+     "a": 0,
+     "e": "The whole passage is about the BSF and its work.",
+     "ml": "BSF-നെക്കുറിച്ച്."
     }
    ]
   }

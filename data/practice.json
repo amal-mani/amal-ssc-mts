@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "days": [
+  {
+   "date": "2026-12-02",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Simplification",
+     "q": "25² = ?",
+     "o": [
+      "625",
+      "525",
+      "650",
+      "600"
+     ],
+     "a": 0,
+     "e": "2 × 3 = 6, then write 25: 625.",
+     "ml": "2 × 3 = 6 → 625.",
+     "w": [
+      "",
+      "The hundreds digit is wrong.",
+      "650 is 25 × 26.",
+      "600 is 24 × 25."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "25% of 360 is:",
+     "o": [
+      "90",
+      "72",
+      "120",
+      "80"
+     ],
+     "a": 0,
+     "e": "25% = 1/4. 360 ÷ 4 = 90.",
+     "ml": "1/4 × 360 = 90.",
+     "w": [
+      "",
+      "72 is 20%.",
+      "120 is 1/3.",
+      "80 is wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Average",
+     "q": "The average of 45, 55 and 65 is:",
+     "o": [
+      "55",
+      "50",
+      "60",
+      "165"
+     ],
+     "a": 0,
+     "e": "(45 + 55 + 65) ÷ 3 = 165 ÷ 3 = 55. For equal gaps, the average is the middle number.",
+     "ml": "നടുവിലെ സംഖ്യ = 55.",
+     "w": [
+      "",
+      "50 is wrong.",
+      "60 is wrong.",
+      "165 is the sum."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "An item bought for ₹1000 is sold at 10% loss. The selling price is:",
+     "o": [
+      "₹900",
+      "₹990",
+      "₹1100",
+      "₹910"
+     ],
+     "a": 0,
+     "e": "10% of 1000 = 100. 1000 − 100 = 900.",
+     "ml": "1000 − 100 = 900.",
+     "w": [
+      "",
+      "You took off only 10 rupees.",
+      "1100 is a 10% profit.",
+      "910 is wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Mensuration",
+     "q": "The area of a square with side 8 cm is:",
+     "o": [
+      "64 cm²",
+      "32 cm²",
+      "16 cm²",
+      "56 cm²"
+     ],
+     "a": 0,
+     "e": "Area = side × side = 8 × 8 = 64.",
+     "ml": "8 × 8 = 64.",
+     "w": [
+      "",
+      "32 is the perimeter.",
+      "16 is 2 × 8.",
+      "56 is 7 × 8."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Order and ranking",
+     "q": "Raj is 5th from the left and 9th from the right in a row. How many people are in the row?",
+     "o": [
+      "13",
+      "14",
+      "12",
+      "15"
+     ],
+     "a": 0,
+     "e": "Total = 5 + 9 − 1 = 13.",
+     "ml": "5 + 9 − 1 = 13.",
+     "w": [
+      "",
+      "You did not subtract 1.",
+      "You subtracted 2.",
+      "You added 1."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Dictionary order",
+     "q": "Which word comes LAST in dictionary order? Pencil, Paper, Pen, Pin",
+     "o": [
+      "Pin",
+      "Pencil",
+      "Paper",
+      "Pen"
+     ],
+     "a": 0,
+     "e": "Order: Paper, Pen, Pencil, Pin. Pin is last.",
+     "ml": "Paper, Pen, Pencil, Pin.",
+     "w": [
+      "",
+      "Pencil is third.",
+      "Paper is first.",
+      "Pen is second."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Analogy",
+     "q": "Kangaroo : Jump :: Snake : ?",
+     "o": [
+      "Crawl",
+      "Bite",
+      "Skin",
+      "Hiss"
+     ],
+     "a": 0,
+     "e": "A kangaroo moves by jumping. A snake moves by crawling.",
+     "ml": "പാമ്പ് ഇഴയുന്നു.",
+     "w": [
+      "",
+      "Bite is not how it moves.",
+      "Skin is a body part.",
+      "Hiss is a sound, not movement."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If CAT = 24 (3 + 1 + 20), then DOG = ?",
+     "o": [
+      "26",
+      "25",
+      "24",
+      "27"
+     ],
+     "a": 0,
+     "e": "D = 4, O = 15, G = 7. 4 + 15 + 7 = 26.",
+     "ml": "4 + 15 + 7 = 26.",
+     "w": [
+      "",
+      "25 misses 1.",
+      "24 is CAT.",
+      "27 adds 1 extra."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Facing north, Sita turns right, then right again. Which way is she facing?",
+     "o": [
+      "South",
+      "East",
+      "West",
+      "North"
+     ],
+     "a": 0,
+     "e": "North → right → East → right → South.",
+     "ml": "വടക്ക് → കിഴക്ക് → തെക്ക്.",
+     "w": [
+      "",
+      "East is after one turn.",
+      "West is after a left turn.",
+      "She has turned twice."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the synonym of TINY.",
+     "o": [
+      "Very small",
+      "Very big",
+      "Very fast",
+      "Very old"
+     ],
+     "a": 0,
+     "e": "Tiny means very small.",
+     "ml": "Tiny = വളരെ ചെറിയ.",
+     "w": [
+      "",
+      "Very big is the opposite.",
+      "Speed is different.",
+      "Age is different."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Choose the antonym of BEGINNING.",
+     "o": [
+      "End",
+      "Start",
+      "Opening",
+      "Birth"
+     ],
+     "a": 0,
+     "e": "The opposite of beginning is end.",
+     "ml": "Beginning ↔ End.",
+     "w": [
+      "",
+      "Start is a synonym.",
+      "Opening is a synonym.",
+      "Birth is close in meaning."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "She has lived here ____ five years.",
+     "o": [
+      "for",
+      "since",
+      "from",
+      "at"
+     ],
+     "a": 0,
+     "e": "Use \"for\" with a length of time (five years).",
+     "ml": "for + period.",
+     "w": [
+      "",
+      "\"Since\" needs a point of time.",
+      "\"From\" is wrong here.",
+      "\"At\" is wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One word substitution",
+     "q": "A person who writes stories and novels is a/an:",
+     "o": [
+      "Author",
+      "Editor",
+      "Reader",
+      "Printer"
+     ],
+     "a": 0,
+     "e": "An author writes books.",
+     "ml": "പുസ്തകം എഴുതുന്നയാൾ = Author.",
+     "w": [
+      "",
+      "An editor corrects writing.",
+      "A reader reads.",
+      "A printer prints."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idioms",
+     "q": "The idiom \"a blessing in disguise\" means:",
+     "o": [
+      "Something that seems bad but turns out good",
+      "A secret gift",
+      "A holy person",
+      "A fancy dress"
+     ],
+     "a": 0,
+     "e": "It means a bad-looking event that later helps you.",
+     "ml": "മോശമായി തോന്നിയത് നല്ലതായി മാറുക.",
+     "w": [
+      "",
+      "It is not a gift.",
+      "It is not about a person.",
+      "It is not about clothes."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The Battle of Plassey (1757) was won by:",
+     "o": [
+      "Robert Clive",
+      "Warren Hastings",
+      "Lord Cornwallis",
+      "Lord Dalhousie"
+     ],
+     "a": 0,
+     "e": "Robert Clive defeated Siraj-ud-Daulah at Plassey.",
+     "ml": "പ്ലാസി: റോബർട്ട് ക്ലൈവ്.",
+     "w": [
+      "",
+      "Hastings came later as Governor-General.",
+      "Cornwallis came later.",
+      "Dalhousie came later."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Culture",
+     "q": "Losar, the Tibetan New Year, is celebrated mainly in:",
+     "o": [
+      "Sikkim and Arunachal Pradesh",
+      "Kerala and Goa",
+      "Punjab and Haryana",
+      "Gujarat and Rajasthan"
+     ],
+     "a": 0,
+     "e": "Losar is celebrated by Buddhist communities in Sikkim, Arunachal Pradesh and Ladakh.",
+     "ml": "ലോസാർ: സിക്കിം, അരുണാചൽ.",
+     "w": [
+      "",
+      "Kerala and Goa: no.",
+      "Punjab and Haryana: no.",
+      "Gujarat and Rajasthan: no."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Science",
+     "q": "The \"control centre\" of the cell is the:",
+     "o": [
+      "Nucleus",
+      "Ribosome",
+      "Cell membrane",
+      "Vacuole"
+     ],
+     "a": 0,
+     "e": "The nucleus controls the cell and holds DNA.",
+     "ml": "കോശത്തിന്റെ നിയന്ത്രണ കേന്ദ്രം: ന്യൂക്ലിയസ്.",
+     "w": [
+      "",
+      "Ribosomes make proteins.",
+      "The cell membrane is the outer cover.",
+      "Vacuoles store things."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "RAPP-8, which reached first criticality in November 2026, is at:",
+     "o": [
+      "Rawatbhata",
+      "Kalpakkam",
+      "Tarapur",
+      "Kaiga"
+     ],
+     "a": 0,
+     "e": "RAPP = Rajasthan Atomic Power Project at Rawatbhata.",
+     "ml": "RAPP-8 — റാവത്ഭട്ട, രാജസ്ഥാൻ.",
+     "w": [
+      "",
+      "Kalpakkam is in Tamil Nadu.",
+      "Tarapur is in Maharashtra.",
+      "Kaiga is in Karnataka."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "Nagaland Statehood Day is on:",
+     "o": [
+      "1 December",
+      "1 November",
+      "26 January",
+      "15 August"
+     ],
+     "a": 0,
+     "e": "Nagaland became a state on 1 December 1963.",
+     "ml": "ഡിസംബർ 1.",
+     "w": [
+      "",
+      "1 November is Kerala Piravi.",
+      "26 January is Republic Day.",
+      "15 August is Independence Day."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "title": "Daily mock",
@@ -1622,292 +2028,6 @@
       "Rupar is near the Sutlej.",
       "Kalibangan is near the Ghaggar."
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Daily mock",
-   "q": [
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "48 × 25 = ?",
-     "o": [
-      "1200",
-      "1100",
-      "1250",
-      "960"
-     ],
-     "a": 0,
-     "e": "×25 = ×100 ÷ 4. 48 × 100 = 4800, ÷ 4 = 1200.",
-     "ml": "25 കൊണ്ട് ഗുണിക്കാൻ: ×100 ÷ 4. 4800 ÷ 4 = 1200."
-    },
-    {
-     "s": "Quant",
-     "t": "Percentage",
-     "q": "What is 15% of 640?",
-     "o": [
-      "96",
-      "86",
-      "106",
-      "64"
-     ],
-     "a": 0,
-     "e": "10% = 64, 5% = 32. 15% = 64 + 32 = 96.",
-     "ml": "10% = 64, 5% = 32. ആകെ 96."
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "999 × 7 = ?",
-     "o": [
-      "6993",
-      "7007",
-      "6983",
-      "6999"
-     ],
-     "a": 0,
-     "e": "999 = 1000 − 1. So 7000 − 7 = 6993.",
-     "ml": "999 = 1000 − 1. 7000 − 7 = 6993."
-    },
-    {
-     "s": "Quant",
-     "t": "Fractions",
-     "q": "What is 3/5 of 450?",
-     "o": [
-      "270",
-      "250",
-      "300",
-      "180"
-     ],
-     "a": 0,
-     "e": "450 ÷ 5 = 90. 90 × 3 = 270.",
-     "ml": "450 ÷ 5 = 90, 90 × 3 = 270."
-    },
-    {
-     "s": "Quant",
-     "t": "Average",
-     "q": "Find the average of 12, 18, 24, 30, 36.",
-     "o": [
-      "24",
-      "22",
-      "26",
-      "30"
-     ],
-     "a": 0,
-     "e": "Numbers go up by 6, so the average is the middle number: 24.",
-     "ml": "ഒരേ വ്യത്യാസമുള്ള സംഖ്യകളുടെ ശരാശരി = നടുവിലെ സംഖ്യ = 24."
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "Doctor : Hospital :: Teacher : ?",
-     "o": [
-      "School",
-      "Chalk",
-      "Student",
-      "Market"
-     ],
-     "a": 0,
-     "e": "A doctor works in a hospital; a teacher works in a school.",
-     "ml": "ഡോക്ടർ ആശുപത്രിയിൽ, അധ്യാപകൻ സ്കൂളിൽ ജോലി ചെയ്യുന്നു."
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "4 : 16 :: 7 : ?",
-     "o": [
-      "49",
-      "28",
-      "14",
-      "56"
-     ],
-     "a": 0,
-     "e": "16 = 4². So 7² = 49.",
-     "ml": "16 = 4². അതുപോലെ 7² = 49."
-    },
-    {
-     "s": "Reasoning",
-     "t": "Number series",
-     "q": "Find the next number: 3, 7, 11, 15, ?",
-     "o": [
-      "19",
-      "18",
-      "21",
-      "17"
-     ],
-     "a": 0,
-     "e": "Add 4 each time: 15 + 4 = 19.",
-     "ml": "ഓരോ തവണയും 4 കൂട്ടുന്നു: 19."
-    },
-    {
-     "s": "Reasoning",
-     "t": "Odd one out",
-     "q": "Find the odd one out.",
-     "o": [
-      "Mango",
-      "Rose",
-      "Lotus",
-      "Jasmine"
-     ],
-     "a": 0,
-     "e": "Rose, Lotus and Jasmine are flowers; Mango is a fruit.",
-     "ml": "റോസ്, താമര, മുല്ല പൂക്കൾ; മാങ്ങ പഴം."
-    },
-    {
-     "s": "Reasoning",
-     "t": "Coding-decoding",
-     "q": "If PEN is coded as QFO, how is BOX coded?",
-     "o": [
-      "CPY",
-      "CPX",
-      "DPY",
-      "APW"
-     ],
-     "a": 0,
-     "e": "Each letter moves 1 forward: B→C, O→P, X→Y.",
-     "ml": "ഓരോ അക്ഷരവും ഒരു സ്ഥാനം മുന്നോട്ട്: CPY."
-    },
-    {
-     "s": "English",
-     "t": "Grammar",
-     "q": "Choose the correct option: She ___ tea every morning.",
-     "o": [
-      "drinks",
-      "drink",
-      "drank",
-      "drinking"
-     ],
-     "a": 0,
-     "e": "Habit + she → simple present with -s: drinks.",
-     "ml": "ശീലം + She → simple present, -s ചേർക്കുക: drinks."
-    },
-    {
-     "s": "English",
-     "t": "Synonyms",
-     "q": "Choose the word closest in meaning to: RAPID",
-     "o": [
-      "Quick",
-      "Slow",
-      "Heavy",
-      "Late"
-     ],
-     "a": 0,
-     "e": "Rapid means fast, so Quick.",
-     "ml": "Rapid = വേഗത്തിലുള്ള. സമാനാർത്ഥം Quick."
-    },
-    {
-     "s": "English",
-     "t": "Grammar",
-     "q": "Choose the correct option: He studies at ___ university near Kochi.",
-     "o": [
-      "a",
-      "an",
-      "the",
-      "no article"
-     ],
-     "a": 0,
-     "e": "'University' starts with a 'yoo' (consonant) sound, so use 'a'.",
-     "ml": "University-യുടെ ഉച്ചാരണം 'യൂ' (വ്യഞ്ജനശബ്ദം) ആയതിനാൽ 'a'."
-    },
-    {
-     "s": "English",
-     "t": "Grammar",
-     "q": "Find the error: 'They (A) / is playing (B) / in the ground (C) / No error (D)'",
-     "o": [
-      "A",
-      "B",
-      "C",
-      "D"
-     ],
-     "a": 1,
-     "e": "'They' is plural, so it needs 'are playing'.",
-     "ml": "They ബഹുവചനം; 'are playing' വേണം. തെറ്റ് B-യിൽ."
-    },
-    {
-     "s": "English",
-     "t": "Antonyms",
-     "q": "Choose the word opposite in meaning to: ANCIENT",
-     "o": [
-      "Modern",
-      "Old",
-      "Historic",
-      "Ruined"
-     ],
-     "a": 0,
-     "e": "Ancient means very old; the opposite is Modern.",
-     "ml": "Ancient = പുരാതനം. വിപരീതം Modern."
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "The dockyard of the Indus Valley Civilisation was found at:",
-     "o": [
-      "Lothal",
-      "Harappa",
-      "Mohenjo-daro",
-      "Kalibangan"
-     ],
-     "a": 0,
-     "e": "Lothal (Gujarat) had a dockyard for boats.",
-     "ml": "സിന്ധു നദീതട സംസ്കാരത്തിലെ കപ്പൽത്തുറ ലോഥലിൽ (ഗുജറാത്ത്)."
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "The Great Bath was found at:",
-     "o": [
-      "Mohenjo-daro",
-      "Lothal",
-      "Harappa",
-      "Dholavira"
-     ],
-     "a": 0,
-     "e": "The Great Bath is at Mohenjo-daro (now in Pakistan).",
-     "ml": "മഹാസ്നാനഘട്ടം മോഹൻജൊദാരോയിൽ."
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Fire was first used by humans in which age?",
-     "o": [
-      "Palaeolithic",
-      "Neolithic",
-      "Mesolithic",
-      "Chalcolithic"
-     ],
-     "a": 0,
-     "e": "Early humans of the Palaeolithic (Old Stone) Age discovered fire.",
-     "ml": "തീ കണ്ടെത്തിയത് പ്രാചീന ശിലായുഗത്തിൽ (Palaeolithic)."
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Farming (agriculture) began in which age?",
-     "o": [
-      "Neolithic",
-      "Palaeolithic",
-      "Mesolithic",
-      "Iron Age"
-     ],
-     "a": 0,
-     "e": "The Neolithic (New Stone) Age saw farming and settled villages.",
-     "ml": "കൃഷി തുടങ്ങിയത് നവീന ശിലായുഗത്തിൽ (Neolithic)."
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "The Indus script was:",
-     "o": [
-      "Pictographic",
-      "Brahmi",
-      "Kharosthi",
-      "Devanagari"
-     ],
-     "a": 0,
-     "e": "The Indus script used pictures and signs (pictographic) and is still not read.",
-     "ml": "സിന്ധു ലിപി ചിത്രലിപി (Pictographic) ആണ്; ഇതുവരെ വായിക്കാൻ കഴിഞ്ഞിട്ടില്ല."
     }
    ]
   }

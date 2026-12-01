@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "exam": "SSC MTS 2025, held 4–19 February 2026",
  "sources": [
   {
@@ -236,6 +236,11 @@
    "date": "2026-12-01",
    "exam": "SSC MTS 2023 (Sep 2023)",
    "what": "past-year pattern for 2023 added (1 Sep and 6 Sep shift 1)"
+  },
+  {
+   "date": "2026-12-02",
+   "exam": "SSC MTS 2022 (May 2023)",
+   "what": "past-year pattern for 2022 added (2 May 2023)"
   }
  ],
  "years": {
@@ -842,6 +847,160 @@
    "src": [
     "https://www.practicemock.com/blog/?p=58688",
     "https://satheessc.iitk.ac.in/sathee-ssc/ssc-exams/ssc-mts/ssc-details/analysis-of-weightage-of-topics-based-on-previous-year-questions"
+   ]
+  },
+  "2022": {
+   "exam": "SSC MTS 2022, held 2–19 May and 13–20 June 2023 (first exam with Session 1 and Session 2); data from 2 May 2023",
+   "Quant": [
+    [
+     "Data interpretation",
+     5
+    ],
+    [
+     "Mensuration",
+     3
+    ],
+    [
+     "Percentage",
+     2
+    ],
+    [
+     "Average",
+     2
+    ],
+    [
+     "Speed and distance",
+     3
+    ],
+    [
+     "Time and work",
+     2
+    ],
+    [
+     "Algebra",
+     3
+    ],
+    [
+     "Simplification",
+     2
+    ],
+    [
+     "Interest, profit and loss",
+     2
+    ],
+    [
+     "Miscellaneous",
+     4
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Analogy",
+     4
+    ],
+    [
+     "Coding-decoding",
+     2
+    ],
+    [
+     "Dictionary order",
+     2
+    ],
+    [
+     "Order and ranking",
+     2
+    ],
+    [
+     "Paper folding",
+     2
+    ],
+    [
+     "Number series",
+     2
+    ],
+    [
+     "Direction",
+     2
+    ],
+    [
+     "Figure series",
+     1
+    ],
+    [
+     "Hidden figure",
+     1
+    ],
+    [
+     "Mirror image",
+     1
+    ],
+    [
+     "Odd one out",
+     1
+    ],
+    [
+     "Miscellaneous",
+     4
+    ]
+   ],
+   "GA": [
+    [
+     "History",
+     6
+    ]
+   ],
+   "English": [
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Synonyms and antonyms",
+     4
+    ],
+    [
+     "Sentence improvement",
+     3
+    ],
+    [
+     "Spelling",
+     3
+    ],
+    [
+     "One word substitution",
+     2
+    ],
+    [
+     "Para jumble",
+     2
+    ],
+    [
+     "Idioms",
+     2
+    ],
+    [
+     "Error spotting",
+     2
+    ],
+    [
+     "Fill in the blanks",
+     2
+    ]
+   ],
+   "gaKinds": [
+    "History was big: 5–6 questions (medieval battles, Round Table Conference, Delhi Sultans)",
+    "Constitution Articles (impeachment, fundamental duties, emergencies)",
+    "Festivals and folk dances of states, especially the Northeast",
+    "Musicians and their instruments",
+    "Autobiographies of sportspersons",
+    "Budget and taxes",
+    "Biosphere reserves, state capitals",
+    "Basic biology (parts of the cell)",
+    "Sports events (IPL) and current affairs"
+   ],
+   "note": "The page gives Maths for shift 1 only; Reasoning and English have no shift label. GA has only the History count, so the rest is a topic list.",
+   "src": [
+    "https://mahabharti.in/exam/?p=7471"
    ]
   }
  }

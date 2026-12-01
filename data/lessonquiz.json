@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "passMark": 60,
  "quizzes": {
   "Quant0": [
@@ -3040,6 +3040,410 @@
      "Samudragupta had Harisena.",
      "Harsha had Banabhatta.",
      "Kanishka had Ashvaghosha."
+    ]
+   }
+  ],
+  "Quant7": [
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A shirt costs ₹400. Its price goes up by 15%. What is the new price?",
+    "o": [
+     "₹460",
+     "₹415",
+     "₹455",
+     "₹475"
+    ],
+    "a": 0,
+    "e": "15% of 400 = 60. New price = 400 + 60 = 460.",
+    "ml": "400 + 60 = 460.",
+    "w": [
+     "",
+     "You added 15 rupees, not 15%.",
+     "10% + 5% of 400 is 60, not 55.",
+     "That is 18.75%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A ₹500 bag is sold at 20% discount. What is the selling price?",
+    "o": [
+     "₹400",
+     "₹480",
+     "₹420",
+     "₹450"
+    ],
+    "a": 0,
+    "e": "20% of 500 = 100. 500 − 100 = 400.",
+    "ml": "500 − 100 = 400.",
+    "w": [
+     "",
+     "You took off only 20 rupees.",
+     "That is a 16% discount.",
+     "That is a 10% discount."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "Ravi scored 240 out of 600. What is his percentage?",
+    "o": [
+     "40%",
+     "24%",
+     "36%",
+     "45%"
+    ],
+    "a": 0,
+    "e": "240 ÷ 600 × 100 = 40%.",
+    "ml": "240/600 = 2/5 = 40%.",
+    "w": [
+     "",
+     "24 is just the first digits.",
+     "36% is 216 marks.",
+     "45% is 270 marks."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A price of ₹1200 falls by 10% and then by 10% again. What is the final price?",
+    "o": [
+     "₹972",
+     "₹960",
+     "₹980",
+     "₹1000"
+    ],
+    "a": 0,
+    "e": "1200 × 0.9 = 1080; 1080 × 0.9 = 972.",
+    "ml": "1200 → 1080 → 972.",
+    "w": [
+     "",
+     "960 is a single 20% cut. Two 10% cuts give 19% less.",
+     "980 is wrong.",
+     "1000 is wrong."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "36% of 50 is:",
+    "o": [
+     "18",
+     "16",
+     "20",
+     "14"
+    ],
+    "a": 0,
+    "e": "x% of y = y% of x. 36% of 50 = 50% of 36 = 18.",
+    "ml": "50% of 36 = 18.",
+    "w": [
+     "",
+     "16 is wrong.",
+     "20 is 40% of 50.",
+     "14 is wrong."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "12.5% of 800 is:",
+    "o": [
+     "100",
+     "125",
+     "80",
+     "96"
+    ],
+    "a": 0,
+    "e": "12.5% = 1/8. 800 ÷ 8 = 100.",
+    "ml": "1/8 × 800 = 100.",
+    "w": [
+     "",
+     "125 is wrong.",
+     "80 is 10%.",
+     "96 is 12%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "45 is what percent of 150?",
+    "o": [
+     "30%",
+     "45%",
+     "25%",
+     "35%"
+    ],
+    "a": 0,
+    "e": "45 ÷ 150 × 100 = 30%.",
+    "ml": "45/150 = 3/10 = 30%.",
+    "w": [
+     "",
+     "45% is just the number.",
+     "25% is 37.5.",
+     "35% is 52.5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A number 250 is increased by 20%. The new number is:",
+    "o": [
+     "300",
+     "270",
+     "320",
+     "280"
+    ],
+    "a": 0,
+    "e": "20% of 250 = 50. 250 + 50 = 300.",
+    "ml": "250 + 50 = 300.",
+    "w": [
+     "",
+     "You added 20, not 20%.",
+     "That is 28%.",
+     "That is 12%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A cost price is ₹120 and the profit is ₹20. What is the profit percent?",
+    "o": [
+     "16.67%",
+     "20%",
+     "14.29%",
+     "25%"
+    ],
+    "a": 0,
+    "e": "Profit % = 20 ÷ 120 × 100 = 16.67%. Always divide by the cost price.",
+    "ml": "20/120 = 1/6 = 16.67%.",
+    "w": [
+     "",
+     "20% is wrong: divide by 120, not 100.",
+     "14.29% divides by 140 (the selling price).",
+     "25% is wrong."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "In a class of 600, 75% passed. How many passed?",
+    "o": [
+     "450",
+     "400",
+     "475",
+     "150"
+    ],
+    "a": 0,
+    "e": "75% = 3/4. 600 × 3/4 = 450.",
+    "ml": "3/4 × 600 = 450.",
+    "w": [
+     "",
+     "400 is 66.7%.",
+     "475 is wrong.",
+     "150 is the number who failed."
+    ]
+   }
+  ],
+  "English5": [
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "Choose the correct pronoun: \"This book is ____.\"",
+    "o": [
+     "mine",
+     "my",
+     "me",
+     "I"
+    ],
+    "a": 0,
+    "e": "Use a possessive pronoun (mine) when no noun comes after it.",
+    "ml": "This book is mine.",
+    "w": [
+     "",
+     "\"My\" needs a noun after it (my book).",
+     "\"Me\" is an object pronoun.",
+     "\"I\" is a subject pronoun."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "Choose the correct pronoun: \"He hurt ____ while playing.\"",
+    "o": [
+     "himself",
+     "him",
+     "his",
+     "he"
+    ],
+    "a": 0,
+    "e": "When the doer and receiver are the same person, use a reflexive pronoun: himself.",
+    "ml": "Reflexive: himself.",
+    "w": [
+     "",
+     "\"Him\" would mean another person.",
+     "\"His\" needs a noun.",
+     "\"He\" is a subject pronoun."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "\"Who is at the door?\" — \"Who\" here is a/an:",
+    "o": [
+     "Interrogative pronoun",
+     "Personal pronoun",
+     "Reflexive pronoun",
+     "Possessive pronoun"
+    ],
+    "a": 0,
+    "e": "Pronouns used to ask questions (who, whom, which, what) are interrogative pronouns.",
+    "ml": "ചോദ്യം ചോദിക്കുന്ന pronoun = interrogative.",
+    "w": [
+     "",
+     "Personal pronouns are I, you, he, she.",
+     "Reflexive pronouns end in -self.",
+     "Possessive pronouns are mine, yours."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "\"The boy who won the prize is my brother.\" — \"who\" is a/an:",
+    "o": [
+     "Relative pronoun",
+     "Interrogative pronoun",
+     "Demonstrative pronoun",
+     "Indefinite pronoun"
+    ],
+    "a": 0,
+    "e": "\"Who\" joins two parts of the sentence and refers to \"the boy\". It is a relative pronoun.",
+    "ml": "രണ്ട് ഭാഗം ചേർക്കുന്ന who = relative.",
+    "w": [
+     "",
+     "It does not ask a question here.",
+     "Demonstrative pronouns are this, that.",
+     "Indefinite pronouns are someone, anybody."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "\"These are my shoes.\" — \"These\" is a:",
+    "o": [
+     "Demonstrative pronoun",
+     "Relative pronoun",
+     "Reflexive pronoun",
+     "Personal pronoun"
+    ],
+    "a": 0,
+    "e": "This, that, these, those point to things. They are demonstrative pronouns.",
+    "ml": "ചൂണ്ടിക്കാണിക്കുന്നത് = demonstrative.",
+    "w": [
+     "",
+     "Relative pronouns are who, which, that (joining).",
+     "Reflexive pronouns end in -self.",
+     "Personal pronouns are I, you, he."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "Choose the correct sentence (pronoun after \"between\").",
+    "o": [
+     "Between you and me, he is wrong.",
+     "Between you and I, he is wrong.",
+     "Between I and you, he is wrong.",
+     "Between yours and mine, he is wrong."
+    ],
+    "a": 0,
+    "e": "After a preposition (between), use the object form: me.",
+    "ml": "preposition-ന് ശേഷം me.",
+    "w": [
+     "",
+     "\"I\" is wrong after \"between\".",
+     "\"I\" is wrong after \"between\".",
+     "\"Yours and mine\" is wrong here."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "Choose the correct pronoun: \"Everyone must bring ____ own pen.\"",
+    "o": [
+     "his or her",
+     "their",
+     "our",
+     "your"
+    ],
+    "a": 0,
+    "e": "\"Everyone\" is singular. In exams, use \"his or her\" (or \"his\").",
+    "ml": "Everyone singular: his/her.",
+    "w": [
+     "",
+     "\"Their\" is common in speech but not the exam answer.",
+     "\"Our\" does not match.",
+     "\"Your\" does not match."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "\"Somebody has taken my bag.\" — \"Somebody\" is a/an:",
+    "o": [
+     "Indefinite pronoun",
+     "Personal pronoun",
+     "Relative pronoun",
+     "Reflexive pronoun"
+    ],
+    "a": 0,
+    "e": "Pronouns that do not name a fixed person (somebody, anyone, nobody) are indefinite.",
+    "ml": "വ്യക്തമല്ലാത്ത ആൾ = indefinite.",
+    "w": [
+     "",
+     "Personal pronouns are I, you, he.",
+     "Relative pronouns join clauses.",
+     "Reflexive pronouns end in -self."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "Choose the correct pronoun: \"She is taller than ____.\"",
+    "o": [
+     "I",
+     "me",
+     "mine",
+     "myself"
+    ],
+    "a": 0,
+    "e": "In formal English: \"taller than I (am)\".",
+    "ml": "than I (am).",
+    "w": [
+     "",
+     "\"Me\" is used in speech, but the exam answer is \"I\".",
+     "\"Mine\" is possessive.",
+     "\"Myself\" is reflexive."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Pronouns",
+    "q": "Choose the correct pronoun: \"Ravi and ____ went to the market.\"",
+    "o": [
+     "I",
+     "me",
+     "myself",
+     "mine"
+    ],
+    "a": 0,
+    "e": "\"Ravi and I\" are the subjects, so use the subject form: I.",
+    "ml": "Subject: Ravi and I.",
+    "w": [
+     "",
+     "\"Me\" is the object form.",
+     "\"Myself\" is reflexive.",
+     "\"Mine\" is possessive."
     ]
    }
   ]

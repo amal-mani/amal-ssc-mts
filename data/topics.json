@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "daily": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Profit % is on cost price",
+     "text": "Profit % = profit ÷ cost price × 100. CP 120, profit 20 → 20 ÷ 120 = 16.67%."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Place from the other end",
+     "text": "Place from right = total − place from left + 1. Total = left + right − 1."
+    },
+    {
+     "s": "English",
+     "title": "Between you and ME",
+     "text": "After a preposition (between, with, for, to), use me, him, her, us, them."
+    },
+    {
+     "s": "GA",
+     "title": "Three Panipat battles",
+     "text": "1526 Babur beat Ibrahim Lodi. 1556 Akbar beat Hemu. 1761 Abdali beat the Marathas."
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [
@@ -469,6 +494,34 @@
     "Gupta kings in order: Sri → Chandra I → Samudra → Chandra II → Kumara → Skanda. Say \"Sri Chandra Samudra Chandra Kumara Skanda\".",
     "Eras: Vikram 58 BCE, Saka 78 CE, Gupta 320 CE, Harsha 606 CE. Remember \"58-78-320-606\".",
     "Chinese travellers: Fa-Hien → Chandragupta II; Hiuen Tsang → Harsha. \"F before H\" like the alphabet."
+   ]
+  },
+  "Quant7": {
+   "points": [
+    "Profit % and loss % are always on the cost price (CP).",
+    "Discount is always on the marked price (MP).",
+    "Percentage of marks = marks got ÷ total marks × 100.",
+    "Two cuts of 10% = 19% less, not 20%.",
+    "x% of y = y% of x (36% of 50 = 50% of 36)."
+   ],
+   "tricks": [
+    "12.5% = 1/8, 37.5% = 3/8, 62.5% = 5/8, 87.5% = 7/8.",
+    "Find 10% first, then build: 15% = 10% + 5%.",
+    "\"What percent is A of B?\" → A ÷ B × 100."
+   ]
+  },
+  "English5": {
+   "points": [
+    "Personal: I, you, he, she, it, we, they (subject); me, him, her, us, them (object).",
+    "Possessive: mine, yours, his, hers, ours, theirs (no noun after them).",
+    "Reflexive: myself, himself, themselves (doer = receiver).",
+    "Demonstrative: this, that, these, those. Interrogative: who, whom, which, what (questions).",
+    "Relative: who, whom, which, that (join two parts). Indefinite: someone, anybody, nobody, everyone."
+   ],
+   "tricks": [
+    "After a preposition use the object form: between you and ME.",
+    "Everyone / each / somebody are singular: his or her, has, is.",
+    "To check \"I\" or \"me\", remove the other person: \"(Ravi and) I went\" → \"I went\"."
    ]
   }
  }
