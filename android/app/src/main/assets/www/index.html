@@ -2832,6 +2832,25 @@ const fsiNeed=()=>{try{return !!(window.AndroidApp&&AndroidApp.fsiOK&&!AndroidAp
 document.addEventListener('click',e=>{const t=e.target.closest('[data-fsi]');if(!t)return;e.preventDefault();try{AndroidApp.fsiAsk()}catch(x){}},true);
 function motivRoute(){if(location.hash==='#motiv'){setTimeout(()=>{try{openMotiv(false)}catch(e){}},400)}}
 window.addEventListener('hashchange',motivRoute);setTimeout(motivRoute,600);
+/* ---------- Exam readiness: one number per day (0–100%) and a 14-day chart. Not a promise of passing:
+   it shows how ready you are today. Parts: syllabus done (25), GA + English level (50), steady study (25). ---------- */
+st.ready=st.ready||{};
+function readyCalc(){let syl=0;try{const T=typeof tgtCalc==='function'?tgtCalc():null;if(T&&T.total)syl=T.doneN/T.total;else{const all=Object.keys(TRACKS).reduce((a,k)=>a+TRACKS[k].length,0);syl=all?Object.keys(st.course||{}).length/all:0}}catch(e){}
+  let lvl=0,how='';try{const H=s2Hist(),tg=(typeof ppT==='function'&&ppT())||110;
+    if(H.length){lvl=Math.min(1,H[0].score/tg);how=`last full mock Session 2: ${H[0].score}/150 (target ${tg})`}
+    else{let q=0,c=0;for(let i=0;i<14;i++){const L=st.log[addD(dkey,-i)]||{};q+=L.q||0;c+=L.c||0}lvl=q>=20?Math.min(1,(c/q)/0.85)*0.8:0;how=q?`practice: ${Math.round(c/q*100)}% right in 14 days (take a full mock for a better number)`:'no practice yet: take a full mock'}}catch(e){}
+  let days=0;for(let i=0;i<14;i++)if(totMin(addD(dkey,-i))>=30)days++;const hab=Math.min(1,days/12);
+  const v=Math.round(syl*25+lvl*50+hab*25);return{v,syl,lvl,hab,days,how}}
+function readyBox(){const R=readyCalc();st.ready[dkey]=R.v;const ks=Object.keys(st.ready).sort();if(ks.length>60)ks.slice(0,ks.length-60).forEach(k=>delete st.ready[k]);save();
+  const ds=[];for(let i=13;i>=0;i--)ds.push(addD(dkey,-i));const y=st.ready[addD(dkey,-1)],ch=y==null?'':(R.v-y>=0?' ▲ +'+(R.v-y):' ▼ '+(R.v-y))+' since yesterday';
+  const col=R.v>=80?'#59d499':R.v>=55?'#f0c674':'#ff7a59';
+  return `<div class="panel" id="readyBox" style="margin:12px 0;border-left:4px solid ${col}"><div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b>📈 Exam readiness today: <span style="color:${col}">${R.v}%</span></b><span class="small">${ch}</span></div>
+   <div style="display:flex;align-items:flex-end;gap:3px;height:60px;margin:10px 0 4px">${ds.map(d=>{const v=st.ready[d];return `<div title="${esc(fmtDate(d))}: ${v==null?'—':v+'%'}" style="flex:1;height:${v==null?2:Math.max(3,v*0.6)}px;background:${v==null?'#444':d===dkey?col:'#8ab4ff'};border-radius:3px 3px 0 0"></div>`}).join('')}</div>
+   <p class="small" style="margin:2px 0">Last 14 days. Each bar is one day.</p>
+   <p class="small" style="margin:6px 0">Syllabus done: <b>${Math.round(R.syl*100)}%</b> · GA + English level: <b>${Math.round(R.lvl*100)}%</b> (${esc(R.how)}) · Studied ${R.days} of 14 days</p>
+   <p class="small" style="margin:4px 0">Aim for <b>80% or more</b> before the exam. This is not a promise of passing; it shows how ready you are today and grows when you study.</p></div>`}
+{const _tdR=drawPlusToday;drawPlusToday=function(){_tdR();try{const o=$('readyBox');if(o)o.remove();const a=$('habitBox')||$('nightAsk')||document.querySelector('#today .hello');if(a)a.insertAdjacentHTML('afterend',readyBox())}catch(e){}}}
+try{drawPlusToday()}catch(e){}
 try{(st.set.blocks||[]).forEach(b=>{if(b.label==='Night study 1: wake check + new topics')b.label='Night study 1: GA + English (Session 2 decides your rank)';if(b.label==='Night study 2: Mentor mistakes + revision + State GK quiz')b.label='Night study 2: Maths/Reasoning drill + mistakes + State GK quiz'})}catch(e){}
 
 try{let ch=0;(st.myMocks||[]).forEach(m=>{if(m.source==='App'&&m.type==='Full mock'&&m.max===270){const r=(st.fmHist||[]).find(x=>x.kind==='full'&&x.date===m.date&&x.title===m.name);if(r&&r.parts&&r.parts.some(p=>p.sess===2)){const S=ssSplit(r);m.score=S.s2;m.max=150;m.s1=S.s1;m.fid=r.id;m.detail=`Session 2 (rank): ${S.s2}/150 · Session 1: ${S.s1}/120 ${S.s1>=S1PASS?'✓ pass':'✗ below pass'}`;ch++}}});if(ch)save()}catch(e){}
