@@ -1,6 +1,334 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "days": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "cat": "Science",
+     "title": "RAPP-8 nuclear reactor reaches first criticality",
+     "text": "Unit 8 of the Rajasthan Atomic Power Project (RAPP-8) at Rawatbhata reached first criticality. It is India's fourth home-made 700 MW reactor. PM Modi announced it.",
+     "gk": "PHWR = Pressurised Heavy Water Reactor. 'Criticality' means the chain reaction has started.",
+     "state": "Rajasthan"
+    },
+    {
+     "cat": "States",
+     "title": "BPCL refinery at Ramayapatnam",
+     "text": "BPCL is building a ₹1.27 lakh crore refinery and petrochemical complex at Ramayapatnam. 75% of the land is cleared.",
+     "gk": "BPCL = Bharat Petroleum Corporation Limited.",
+     "state": "Andhra Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "Northeast's first astro-tourism observatory",
+     "text": "The first astro-tourism observatory of the Northeast opened at Anini, Dibang Valley, on 29 November. It has a 235 mm telescope for star-gazing.",
+     "gk": "Itanagar is the capital of Arunachal Pradesh.",
+     "state": "Arunachal Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "India Internet Governance Forum 2026 at IIT Madras",
+     "text": "The sixth India Internet Governance Forum (IIGF) was held at IIT Madras, Chennai. India has over 111 crore internet subscriptions.",
+     "gk": "IIT Madras is in Chennai, the capital of Tamil Nadu.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "States",
+     "title": "Astrobase raises ₹700 crore for a rocket engine",
+     "text": "Bengaluru space start-up Astrobase Space Technologies raised ₹700 crore. It is building an 800 kN engine that burns liquid oxygen and methane. Its test site is in Andhra Pradesh.",
+     "gk": "kN = kilonewton, a unit of force (thrust).",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "India's first museum on Chief Justices",
+     "text": "India's first museum on Chief Justices of India, \"Guardians of the Republic\", opened at O.P. Jindal Global University in Sonipat. Ten former CJIs opened it.",
+     "gk": "CJI = Chief Justice of India. The Supreme Court was set up on 28 January 1950.",
+     "state": "Haryana"
+    },
+    {
+     "cat": "States",
+     "title": "Nagaland Statehood Day: 1 December",
+     "text": "Nagaland became the 16th state of India on 1 December 1963. Its capital is Kohima. Before 1957 it was the Naga Hills district of Assam.",
+     "gk": "Nagaland's Hornbill Festival is held every year from 1 to 10 December.",
+     "state": "Nagaland"
+    },
+    {
+     "cat": "Defence",
+     "title": "BSF Raising Day: 1 December",
+     "text": "The Border Security Force (BSF) was raised on 1 December 1965. Its first Director-General was K.F. Rustamji. BSF guards about 6,386 km of India's borders.",
+     "gk": "BSF is a Central Armed Police Force under the Ministry of Home Affairs."
+    },
+    {
+     "cat": "Economy",
+     "title": "Factory output (IIP) grew 13.2% in October",
+     "text": "The Index of Industrial Production (IIP) grew 13.2% in October 2026. Manufacturing grew 14.3% and electricity 21%.",
+     "gk": "IIP is released by MoSPI (National Statistics Office) every month."
+    },
+    {
+     "cat": "International",
+     "title": "India chairs the Kimberley Process 2026",
+     "text": "The Kimberley Process meeting was held at Bharat Mandapam, Delhi. India chairs it for the third time (2008, 2019, 2026). Theme: Confidence, Compliance and Credibility (3Cs).",
+     "gk": "The Kimberley Process stops 'conflict diamonds' from entering the diamond trade."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI: ATM charge capped at ₹23",
+     "text": "RBI capped the ATM charge at ₹23 per transaction after the free limit. Savings accounts get 5 free withdrawals a month at their own bank's ATMs. RBI also cut the daily minimum CRR from 99% to 90% from 1 December.",
+     "gk": "CRR = Cash Reserve Ratio: money banks must keep with RBI."
+    },
+    {
+     "cat": "Economy",
+     "title": "GST cancellation becomes automatic",
+     "text": "From 1 December 2026, a request to cancel GST registration is accepted automatically once all returns are filed and dues are paid.",
+     "gk": "GST started on 1 July 2017. It came through the 101st Constitutional Amendment."
+    },
+    {
+     "cat": "Economy",
+     "title": "Air India–KM Malta Airlines codeshare",
+     "text": "From 1 December 2026, Air India and KM Malta Airlines share flights. Passengers can fly to Malta on one ticket from six European cities.",
+     "gk": "Malta's capital is Valletta."
+    },
+    {
+     "cat": "Reports",
+     "title": "5G users in India to reach 1.2 billion by 2032",
+     "text": "The Ericsson Mobility Report (November 2026) says India will have 1.2 billion 5G users by 2032. That is 85% of all mobile subscriptions.",
+     "gk": "Ericsson is a Swedish telecom company."
+    },
+    {
+     "cat": "Science",
+     "title": "Youngest known planet found",
+     "text": "Scientists confirmed Elias 2-24 b as the youngest known exoplanet. It is less than one million years old and about 450 light-years away.",
+     "gk": "Exoplanet = a planet outside our solar system."
+    },
+    {
+     "cat": "Sports",
+     "title": "Italy win Davis Cup again",
+     "text": "Italy beat Spain in Bologna to win the Davis Cup for the fourth year in a row. No country had done this since the USA (1968–72).",
+     "gk": "The Davis Cup is the top men's team event in tennis."
+    },
+    {
+     "cat": "Sports",
+     "title": "Wrestling league: record ₹67 lakh for Sujeet Kalkal",
+     "text": "In the Pro Wrestling League Season 6 auction in Mumbai, Sujeet Kalkal was sold for a record ₹67 lakh. The season runs 3–19 January 2027.",
+     "gk": "PWL is a professional wrestling league in India."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Carol Furtado stays interim CEO of Ujjivan SFB",
+     "text": "RBI extended Carol Furtado's term as interim CEO of Ujjivan Small Finance Bank by three months from 1 December 2026. She was earlier the bank's Whole-Time Executive Director.",
+     "gk": "Ujjivan SFB is headquartered in Bengaluru."
+    },
+    {
+     "cat": "Important days",
+     "title": "30 Nov: Day for Victims of Chemical Warfare",
+     "text": "30 November is the Day of Remembrance for all Victims of Chemical Warfare. It has been on 30 November since 2016.",
+     "gk": "OPCW (Organisation for the Prohibition of Chemical Weapons) is in The Hague, Netherlands."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "RAPP-8, which reached first criticality, is in which state?",
+     "o": [
+      "Rajasthan",
+      "Gujarat",
+      "Tamil Nadu",
+      "Maharashtra"
+     ],
+     "a": 0,
+     "e": "RAPP-8 is at Rawatbhata, Rajasthan.",
+     "t": "Current affairs",
+     "ml": "RAPP-8 രാജസ്ഥാനിലെ റാവത്ഭട്ടയിൽ.",
+     "w": [
+      "",
+      "Gujarat has Kakrapar.",
+      "Tamil Nadu has Kudankulam.",
+      "Maharashtra has Tarapur."
+     ]
+    },
+    {
+     "q": "The Northeast's first astro-tourism observatory opened at Anini in which state?",
+     "o": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Sikkim",
+      "Meghalaya"
+     ],
+     "a": 0,
+     "e": "Anini is in Dibang Valley, Arunachal Pradesh.",
+     "t": "Current affairs",
+     "ml": "അനിനി അരുണാചൽ പ്രദേശിൽ.",
+     "w": [
+      "",
+      "Assam is wrong.",
+      "Sikkim is wrong.",
+      "Meghalaya is wrong."
+     ]
+    },
+    {
+     "q": "Nagaland became a state on 1 December 1963. Its capital is:",
+     "o": [
+      "Kohima",
+      "Dimapur",
+      "Imphal",
+      "Aizawl"
+     ],
+     "a": 0,
+     "e": "Kohima is the capital. Nagaland was the 16th state.",
+     "t": "Current affairs",
+     "ml": "നാഗാലാൻഡ് തലസ്ഥാനം കൊഹിമ.",
+     "w": [
+      "",
+      "Dimapur is the biggest city.",
+      "Imphal is the capital of Manipur.",
+      "Aizawl is the capital of Mizoram."
+     ]
+    },
+    {
+     "q": "Who was the first Director-General of the BSF?",
+     "o": [
+      "K.F. Rustamji",
+      "Sam Manekshaw",
+      "K.P.S. Gill",
+      "Kiran Bedi"
+     ],
+     "a": 0,
+     "e": "K.F. Rustamji was the first DG when BSF was raised on 1 December 1965.",
+     "t": "Current affairs",
+     "ml": "BSF-ന്റെ ആദ്യ DG: കെ.എഫ്. റുസ്തംജി.",
+     "w": [
+      "",
+      "Manekshaw was an Army chief.",
+      "K.P.S. Gill was Punjab DGP.",
+      "Kiran Bedi was the first woman IPS officer."
+     ]
+    },
+    {
+     "q": "India's first museum on Chief Justices of India opened in which city?",
+     "o": [
+      "Sonipat",
+      "New Delhi",
+      "Bengaluru",
+      "Hyderabad"
+     ],
+     "a": 0,
+     "e": "It opened at O.P. Jindal Global University, Sonipat, Haryana.",
+     "t": "Current affairs",
+     "ml": "CJI മ്യൂസിയം സോണിപത്തിൽ.",
+     "w": [
+      "",
+      "New Delhi has the Supreme Court, not this museum.",
+      "Bengaluru is wrong.",
+      "Hyderabad is wrong."
+     ]
+    },
+    {
+     "q": "How many times has India chaired the Kimberley Process, including 2026?",
+     "o": [
+      "Three",
+      "Once",
+      "Twice",
+      "Four"
+     ],
+     "a": 0,
+     "e": "India chaired it in 2008, 2019 and 2026.",
+     "t": "Current affairs",
+     "ml": "മൂന്നാം തവണ: 2008, 2019, 2026.",
+     "w": [
+      "",
+      "2026 is not the first time.",
+      "2026 makes it three.",
+      "Four is too many."
+     ]
+    },
+    {
+     "q": "RBI capped the ATM charge after free withdrawals at:",
+     "o": [
+      "₹23",
+      "₹21",
+      "₹25",
+      "₹20"
+     ],
+     "a": 0,
+     "e": "The new cap is ₹23 per transaction.",
+     "t": "Current affairs",
+     "ml": "ATM നിരക്ക് പരമാവധി ₹23.",
+     "w": [
+      "",
+      "₹21 is not right.",
+      "₹25 is not right.",
+      "₹20 is not right."
+     ]
+    },
+    {
+     "q": "India's IIP (factory output) growth in October 2026 was:",
+     "o": [
+      "13.2%",
+      "7.9%",
+      "6.7%",
+      "14.3%"
+     ],
+     "a": 0,
+     "e": "IIP grew 13.2%. Manufacturing grew 14.3%.",
+     "t": "Current affairs",
+     "ml": "ഒക്ടോബർ IIP 13.2%.",
+     "w": [
+      "",
+      "7.9% is Q2 GDP growth.",
+      "6.7% was September's IIP.",
+      "14.3% is manufacturing only."
+     ]
+    },
+    {
+     "q": "Which country won the Davis Cup 2026, its fourth title in a row?",
+     "o": [
+      "Italy",
+      "Spain",
+      "USA",
+      "Australia"
+     ],
+     "a": 0,
+     "e": "Italy beat Spain in Bologna.",
+     "t": "Current affairs",
+     "ml": "ഡേവിസ് കപ്പ് 2026: ഇറ്റലി.",
+     "w": [
+      "",
+      "Spain lost the final.",
+      "The USA last did this in 1968–72.",
+      "Australia is wrong."
+     ]
+    },
+    {
+     "q": "The India Internet Governance Forum 2026 was held at:",
+     "o": [
+      "IIT Madras",
+      "IIT Bombay",
+      "IISc Bengaluru",
+      "IIT Delhi"
+     ],
+     "a": 0,
+     "e": "The sixth IIGF was held at IIT Madras, Chennai.",
+     "t": "Current affairs",
+     "ml": "IIGF 2026: ഐഐടി മദ്രാസ്.",
+     "w": [
+      "",
+      "IIT Bombay is wrong.",
+      "IISc is wrong.",
+      "IIT Delhi is wrong."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 1 December 2026",
+     "url": "https://cracktarget.com/current-affairs-1-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 1 December 2026",
+     "url": "https://affairscloud.com/current-affairs-1-december-2026/"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "items": [

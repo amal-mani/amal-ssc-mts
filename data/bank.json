@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -12079,6 +12079,72 @@
    "ml": "to the market.",
    "id": "bk-20261201n-92",
    "added": "2026-12-01"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "BPCL is building a ₹1.27 lakh crore refinery complex at Ramayapatnam in which state?",
+   "o": [
+    "Andhra Pradesh",
+    "Odisha",
+    "Tamil Nadu",
+    "Gujarat"
+   ],
+   "a": 0,
+   "e": "Ramayapatnam is in Andhra Pradesh.",
+   "ml": "രാമായപട്ടണം ആന്ധ്രാപ്രദേശിൽ.",
+   "w": [
+    "",
+    "Odisha has Paradip refinery.",
+    "Tamil Nadu is wrong.",
+    "Gujarat has Jamnagar refinery."
+   ],
+   "id": "bk-st-20261202-1",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Bengaluru start-up Astrobase raised ₹700 crore to build what?",
+   "o": [
+    "A rocket engine using liquid oxygen and methane",
+    "An electric car",
+    "A new airport",
+    "A mobile phone"
+   ],
+   "a": 0,
+   "e": "It is building an 800 kN LOX-methane rocket engine.",
+   "ml": "റോക്കറ്റ് എഞ്ചിൻ.",
+   "w": [
+    "",
+    "It is a space company.",
+    "It is not about airports.",
+    "It is not about phones."
+   ],
+   "id": "bk-st-20261202-2",
+   "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Which state became the 16th state of India on 1 December 1963?",
+   "o": [
+    "Nagaland",
+    "Meghalaya",
+    "Haryana",
+    "Manipur"
+   ],
+   "a": 0,
+   "e": "Nagaland became a state on 1 December 1963.",
+   "ml": "നാഗാലാൻഡ് — 16-ാം സംസ്ഥാനം.",
+   "w": [
+    "",
+    "Meghalaya became a state in 1972.",
+    "Haryana was formed in 1966.",
+    "Manipur became a state in 1972."
+   ],
+   "id": "bk-st-20261202-3",
+   "added": "2026-12-02"
   }
  ],
  "vocab": [

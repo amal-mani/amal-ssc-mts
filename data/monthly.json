@@ -1,10 +1,170 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
+   "month": "2026-12",
+   "name": "December 2026 (till 1 Dec)",
+   "items": [
+    {
+     "cat": "Science",
+     "title": "RAPP-8 reaches first criticality",
+     "text": "Rawatbhata, Rajasthan. India's 4th home-made 700 MW reactor."
+    },
+    {
+     "cat": "States",
+     "title": "Northeast's first astro-tourism observatory",
+     "text": "Anini, Dibang Valley, Arunachal Pradesh."
+    },
+    {
+     "cat": "States",
+     "title": "India's first CJI museum",
+     "text": "O.P. Jindal Global University, Sonipat, Haryana."
+    },
+    {
+     "cat": "International",
+     "title": "India chairs Kimberley Process 2026",
+     "text": "Third time (2008, 2019, 2026). Theme: 3Cs."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI: ATM charge cap ₹23",
+     "text": "Daily minimum CRR cut from 99% to 90% from 1 December."
+    },
+    {
+     "cat": "Economy",
+     "title": "IIP grew 13.2% in October",
+     "text": "Manufacturing 14.3%."
+    },
+    {
+     "cat": "Sports",
+     "title": "Italy win 4th straight Davis Cup",
+     "text": "Beat Spain in Bologna."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "RAPP-8, which reached first criticality, is in which state?",
+     "o": [
+      "Rajasthan",
+      "Gujarat",
+      "Tamil Nadu",
+      "Maharashtra"
+     ],
+     "a": 0,
+     "e": "RAPP-8 is at Rawatbhata, Rajasthan.",
+     "t": "Current affairs",
+     "ml": "RAPP-8 രാജസ്ഥാനിലെ റാവത്ഭട്ടയിൽ.",
+     "w": [
+      "",
+      "Gujarat has Kakrapar.",
+      "Tamil Nadu has Kudankulam.",
+      "Maharashtra has Tarapur."
+     ]
+    },
+    {
+     "q": "The Northeast's first astro-tourism observatory opened at Anini in which state?",
+     "o": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Sikkim",
+      "Meghalaya"
+     ],
+     "a": 0,
+     "e": "Anini is in Dibang Valley, Arunachal Pradesh.",
+     "t": "Current affairs",
+     "ml": "അനിനി അരുണാചൽ പ്രദേശിൽ.",
+     "w": [
+      "",
+      "Assam is wrong.",
+      "Sikkim is wrong.",
+      "Meghalaya is wrong."
+     ]
+    },
+    {
+     "q": "Nagaland became a state on 1 December 1963. Its capital is:",
+     "o": [
+      "Kohima",
+      "Dimapur",
+      "Imphal",
+      "Aizawl"
+     ],
+     "a": 0,
+     "e": "Kohima is the capital. Nagaland was the 16th state.",
+     "t": "Current affairs",
+     "ml": "നാഗാലാൻഡ് തലസ്ഥാനം കൊഹിമ.",
+     "w": [
+      "",
+      "Dimapur is the biggest city.",
+      "Imphal is the capital of Manipur.",
+      "Aizawl is the capital of Mizoram."
+     ]
+    },
+    {
+     "q": "Who was the first Director-General of the BSF?",
+     "o": [
+      "K.F. Rustamji",
+      "Sam Manekshaw",
+      "K.P.S. Gill",
+      "Kiran Bedi"
+     ],
+     "a": 0,
+     "e": "K.F. Rustamji was the first DG when BSF was raised on 1 December 1965.",
+     "t": "Current affairs",
+     "ml": "BSF-ന്റെ ആദ്യ DG: കെ.എഫ്. റുസ്തംജി.",
+     "w": [
+      "",
+      "Manekshaw was an Army chief.",
+      "K.P.S. Gill was Punjab DGP.",
+      "Kiran Bedi was the first woman IPS officer."
+     ]
+    },
+    {
+     "q": "India's first museum on Chief Justices of India opened in which city?",
+     "o": [
+      "Sonipat",
+      "New Delhi",
+      "Bengaluru",
+      "Hyderabad"
+     ],
+     "a": 0,
+     "e": "It opened at O.P. Jindal Global University, Sonipat, Haryana.",
+     "t": "Current affairs",
+     "ml": "CJI മ്യൂസിയം സോണിപത്തിൽ.",
+     "w": [
+      "",
+      "New Delhi has the Supreme Court, not this museum.",
+      "Bengaluru is wrong.",
+      "Hyderabad is wrong."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 1 December 2026",
+     "url": "https://cracktarget.com/current-affairs-1-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 1 December 2026",
+     "url": "https://affairscloud.com/current-affairs-1-december-2026/"
+    }
+   ],
+   "videos": [
+    {
+     "lang": "Malayalam",
+     "title": "December 2026 current affairs in Malayalam",
+     "url": "https://www.youtube.com/results?search_query=December+2026+current+affairs+malayalam"
+    },
+    {
+     "lang": "English",
+     "title": "December 2026 current affairs for SSC",
+     "url": "https://www.youtube.com/results?search_query=December+2026+current+affairs+SSC+MTS"
+    }
+   ]
+  },
+  {
    "month": "2026-11",
-   "name": "November 2026 (till 30 Nov)",
+   "name": "November 2026",
    "items": [
     {
      "cat": "States",
