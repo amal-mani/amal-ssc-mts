@@ -2851,6 +2851,11 @@ function readyBox(){const R=readyCalc();st.ready[dkey]=R.v;const ks=Object.keys(
    <p class="small" style="margin:4px 0">Aim for <b>80% or more</b> before the exam. This is not a promise of passing; it shows how ready you are today and grows when you study.</p></div>`}
 {const _tdR=drawPlusToday;drawPlusToday=function(){_tdR();try{const o=$('readyBox');if(o)o.remove();const a=$('habitBox')||$('nightAsk')||document.querySelector('#today .hello');if(a)a.insertAdjacentHTML('afterend',readyBox())}catch(e){}}}
 try{drawPlusToday()}catch(e){}
+/* ---------- automatic app update (2 Dec 2026): when a new version is out, start it by itself.
+   PC: downloads, installs and reopens with no tap. Phone: downloads by itself; Android then shows its
+   own "Update" screen, which needs one tap (Android does not allow apps to install silently). ---------- */
+{const _duA=drawUpd;drawUpd=function(){_duA();try{const el=$('updBar');if(UPD&&el&&!el.dataset.busy&&st.updAuto!==UPD.n&&!(typeof mockOpen==='function'&&mockOpen())){st.updAuto=UPD.n;save();setTimeout(()=>{try{if(UPD&&!(typeof mockOpen==='function'&&mockOpen()))updNow()}catch(e){}},4000)}}catch(e){}}}
+setInterval(()=>{try{checkUpd(false)}catch(e){}},3*3600e3+60000);
 try{(st.set.blocks||[]).forEach(b=>{if(b.label==='Night study 1: wake check + new topics')b.label='Night study 1: GA + English (Session 2 decides your rank)';if(b.label==='Night study 2: Mentor mistakes + revision + State GK quiz')b.label='Night study 2: Maths/Reasoning drill + mistakes + State GK quiz'})}catch(e){}
 
 try{let ch=0;(st.myMocks||[]).forEach(m=>{if(m.source==='App'&&m.type==='Full mock'&&m.max===270){const r=(st.fmHist||[]).find(x=>x.kind==='full'&&x.date===m.date&&x.title===m.name);if(r&&r.parts&&r.parts.some(p=>p.sess===2)){const S=ssSplit(r);m.score=S.s2;m.max=150;m.s1=S.s1;m.fid=r.id;m.detail=`Session 2 (rank): ${S.s2}/150 · Session 1: ${S.s1}/120 ${S.s1>=S1PASS?'✓ pass':'✗ below pass'}`;ch++}}});if(ch)save()}catch(e){}
