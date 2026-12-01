@@ -28,6 +28,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle saved) {
         super.onCreate(saved);
+        wakeFor(getIntent());
         final WebViewAssetLoader loader = new WebViewAssetLoader.Builder()
                 .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this)).build();
         web = new WebView(this);
@@ -83,7 +84,26 @@ public class MainActivity extends Activity {
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         String h = hashFrom(intent);
-        if (!h.isEmpty() && web != null) web.evaluateJavascript("location.hash='" + h.substring(1) + "'", null);
+        wakeFor(intent);
+        if (!h.isEmpty() && web != null) web.evaluateJavascript("location.hash='" + h.substring(1) + "';if('" + h + "'==='#motiv'&&window.mtsMotivOpen)mtsMotivOpen()", null);
+    }
+
+    /** 7 PM motivation: switch the screen on and show the app over the lock screen. */
+    void wakeFor(Intent i) {
+        if (!"#motiv".equals(hashFrom(i))) return;
+        try {
+            if (Build.VERSION.SDK_INT >= 27) { setShowWhenLocked(true); setTurnScreenOn(true); }
+            else getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED | android.view.WindowManager.LayoutParams.FLAG_TURN_SCREEN_ON);
+        } catch (Exception e) { }
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        try {
+            if (Build.VERSION.SDK_INT >= 27) { setShowWhenLocked(false); setTurnScreenOn(false); }
+            else getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED | android.view.WindowManager.LayoutParams.FLAG_TURN_SCREEN_ON);
+        } catch (Exception e) { }
     }
 
     class Speaker {
@@ -114,6 +134,18 @@ public class MainActivity extends Activity {
             Updater.run(MainActivity.this, url, (pct, msg) -> runOnUiThread(() -> {
                 if (web != null) web.evaluateJavascript("window.mtsUpdProgress&&mtsUpdProgress(" + pct + "," + org.json.JSONObject.quote(msg) + ")", null);
             }));
+        }
+        /** Can the app open the 7 PM screen by itself? (Android 14+ asks the user once.) */
+        @JavascriptInterface
+        public boolean fsiOK() {
+            if (Build.VERSION.SDK_INT < 34) return true;
+            try { return ((android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE)).canUseFullScreenIntent(); } catch (Exception e) { return true; }
+        }
+        @JavascriptInterface
+        public void fsiAsk() {
+            if (Build.VERSION.SDK_INT < 34) return;
+            try { startActivity(new Intent(android.provider.Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT, android.net.Uri.parse("package:" + getPackageName()))); }
+            catch (Exception e) { try { startActivity(new Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, getPackageName())); } catch (Exception x) { } }
         }
         @JavascriptInterface
         public void setAlarms(String json) {

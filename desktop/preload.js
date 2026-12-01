@@ -6,5 +6,7 @@ contextBridge.exposeInMainWorld('mtsDesktop', {
   onProgress: fn => ipcRenderer.on('mts-update-progress', (_e, p) => fn(p)),
   quickSet: (cfg, qs) => ipcRenderer.send('mts-quick-set', String(cfg), String(qs)),
   quickTake: () => ipcRenderer.invoke('mts-quick-take'),
-  quickNow: () => ipcRenderer.send('mts-quick-now')
+  quickNow: () => ipcRenderer.send('mts-quick-now'),
+  motivSet: cfg => ipcRenderer.send('mts-motiv-set', String(cfg)),
+  onMotiv: fn => ipcRenderer.on('mts-motiv', () => fn())
 });

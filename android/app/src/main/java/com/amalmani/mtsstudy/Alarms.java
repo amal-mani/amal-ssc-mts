@@ -75,6 +75,35 @@ public class Alarms extends BroadcastReceiver {
         }
     }
 
+    /** 7 PM: show a notification and play today's motivation talk aloud, even when the app is closed. */
+    static void motivation(Context c, Intent intent) {
+        NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
+        Sound.channel(nm, CHANNEL, "Study routine", "Wake-up, daily mock and study reminders (the app plays the alarm sound itself)");
+        Intent open = new Intent(c, MainActivity.class).putExtra("hash", "motiv")
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        PendingIntent tap = PendingIntent.getActivity(c, 300 + intent.getIntExtra("i", 0), open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        String text = "Listen to today's talk, then press Start. Study 1: GA + English.";
+        Notification.Builder nb = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(c, CHANNEL) : new Notification.Builder(c);
+        nb.setSmallIcon(android.R.drawable.ic_lock_idle_alarm).setContentTitle("MTS Study: 7 PM motivation 🔥")
+                .setContentText(text).setContentIntent(tap).setAutoCancel(true).setCategory(Notification.CATEGORY_ALARM)
+                .setFullScreenIntent(tap, true);  // opens the motivation screen by itself, even on the lock screen
+        if (Build.VERSION.SDK_INT < 26) nb.setPriority(Notification.PRIORITY_MAX);
+        try { if (nm != null) nm.notify(500 + intent.getIntExtra("i", 0), nb.build()); } catch (SecurityException e) { }
+        try {
+            JSONArray all = saved(c); String say = null;
+            for (int k = 0; k < all.length(); k++) { JSONObject o = all.optJSONObject(k); if (o != null && "motiv".equals(o.optString("id"))) say = o.optString("say", null); }
+            if (say == null || say.isEmpty()) return;
+            JSONArray talks = new JSONArray(say);
+            if (talks.length() == 0) return;
+            int day = (int) ((System.currentTimeMillis() + 19800000L) / 86400000L);
+            JSONArray list = talks.optJSONArray(day % talks.length());
+            if (list == null) { list = new JSONArray(); list.put(talks.getJSONObject(day % talks.length())); }
+            Intent it = new Intent(c, ListenService.class).setAction(ListenService.A_PLAY)
+                    .putExtra("list", list.toString()).putExtra("name", "7 PM motivation").putExtra("start", 0).putExtra("rate", 0.9f);
+            if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(it); else c.startService(it);
+        } catch (Exception e) { }
+    }
+
     @Override
     public void onReceive(Context c, Intent intent) {
         String action = intent.getAction() == null ? "" : intent.getAction();
@@ -93,6 +122,7 @@ public class Alarms extends BroadcastReceiver {
         boolean night = false; JSONArray all = saved(c);
         for (int k = 0; k < all.length(); k++) { JSONObject o = all.optJSONObject(k); if (o != null && "sleep".equals(o.optString("id"))) night = true; }
         if (night && "am".equals(id) && Calendar.getInstance().get(Calendar.DAY_OF_WEEK) == Calendar.SUNDAY) { scheduleSaved(c); return; }
+        if ("motiv".equals(id)) { motivation(c, intent); scheduleSaved(c); return; }
         String hash = "am".equals(id) ? "wake" : "mock".equals(id) ? "practice" : "myday";
         Intent open = new Intent(c, MainActivity.class).putExtra("hash", hash)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);

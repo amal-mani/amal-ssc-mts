@@ -860,8 +860,8 @@ function drawCA(){
   $('caDays').innerHTML=CA.days.slice(0,14).map((d,i)=>`<button class="chip" data-i="${i}" aria-pressed="${i===caSel}">${esc(fmtDate(d.date))}</button>`).join('');
   $('caDays').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{caSel=+b.dataset.i;drawCA()});
   const day=CA.days[caSel];
-  $('caItems').innerHTML=day.items.map((it,i)=>`<div class="fc" style="--c:#ff8fbf" data-i="${i}"><span class="k">${esc(it.cat)}</span><span class="f">${esc(it.title)}</span><span class="ex">${esc(it.text)}</span>${it.gk?`<span class="ex"><span class="mark">GK</span> ${esc(it.gk)}</span>`:''}<span class="row" style="justify-content:flex-start;margin-top:auto"><button class="speak">🔊 Read</button></span></div>`).join('');
-  $('caItems').querySelectorAll('.fc').forEach(el=>{const it=day.items[+el.dataset.i];el.querySelector('.speak').onclick=()=>speak(it.title+'. '+it.text+(it.gk?'. '+it.gk:''))});
+  $('caItems').innerHTML=day.items.map((it,i)=>`<div class="fc" style="--c:#ff8fbf" data-i="${i}"><span class="k">${esc(it.cat)}</span><span class="f">${esc(it.title)}</span><span class="ex">${esc(it.text)}</span>${it.gk?`<span class="ex"><span class="mark">GK</span> ${esc(it.gk)}</span>`:''}<span class="row" style="justify-content:flex-start;margin-top:auto"><button class="speak">▶ Play from here</button></span></div>`).join('');
+  $('caItems').querySelectorAll('.fc').forEach(el=>{const it=day.items[+el.dataset.i];el.querySelector('.speak').onclick=()=>caPlayFrom(caSel,+el.dataset.i)});
   $('caQuiz').disabled=!(day.quiz&&day.quiz.length);
   $('caSrc').innerHTML=(day.sources||[]).length?'Sources: '+day.sources.map(x=>`<a href="${esc(su(x.url))}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', '):'';
 }
@@ -1207,7 +1207,7 @@ function drawMyDay(){const el=$('mydayBody');if(!el)return;const sk=streak(),r=r
   const lessonsDone=Object.keys(st.course).length,qTot=Object.values(st.log).reduce((a,L)=>a+(L.q||0),0),daysOn=Object.keys(st.log).filter(d=>['done','min'].includes(dayStatus(d))).length;
   el.innerHTML=`<div class="grid2"><div>
    <h2>Daily routine</h2><p class="small">Ticks come automatically when you really do the work. Today's target: <b>${tm} minutes</b> (it grows by 15 minutes every week, up to 3½ hours on weekdays).</p>
-   <ul class="plan">${st.set.blocks.map(b=>{if(b.id==='sleep')return rtSleepLi(b);const dn=blockDone(dkey,b.id),L=lg();const how=b.id==='am'?(st.rtWake[dkey]?`Woke on time ✓ · ${L.am} min studied (need 30)`:'Start with the 3-question wake check, then study.'):b.id==='pm'?`${L.pm} min studied (need 30)`:mockOn(dkey)?'Mock done ✓':'Take today\'s 20-question mock.';
+   <ul class="plan">${st.set.blocks.map(b=>{if(b.id==='sleep')return rtSleepLi(b);const dn=blockDone(dkey,b.id),L=lg();const how=b.id==='am'?(st.rtWake[dkey]?`Woke on time ✓ · ${L.am} min studied (need 30)`:'Start with the 3-question wake check, then study.'):b.id==='motiv'?(st.motivOn&&st.motivOn[dkey]?'Done ✓':'Listen to the 2-minute talk, then start Study 1.'):b.id==='pm2'?`${Math.max(0,L.pm-30)} min extra studied (need 40)`:b.id==='pm'?`${L.pm} min studied (need 30)`:mockOn(dkey)?'Mock done ✓':'Take today\'s 20-question mock.';
      return `<li style="--c:${dn?'#59d499':'#ff7a59'}"><span class="t">${esc(b.from)}–${esc(b.to)}</span><span class="what">${esc(b.label)}<span class="how">${how}</span></span>${dn?'<span class="tick" aria-pressed="true">✓</span>':`<button class="btn" style="padding:8px 14px" data-px="blk" data-b="${b.id}">Start</button>`}</li>`}).join('')}</ul>
    <div class="row" style="justify-content:flex-start;margin-top:12px"><button class="btn ghost" data-px="minday">Bad day? Do the minimum</button><button class="btn ghost" data-px="alarms">Set reminders</button></div>
    <p class="small" id="alarmMsg"></p>
@@ -1235,7 +1235,7 @@ function drawMyDay(){const el=$('mydayBody');if(!el)return;const sk=streak(),r=r
     <p class="small" style="margin-top:8px">SSC gives scribe-eligible PwD candidates 60 minutes per session. Check your own eligibility in the notification.</p></div>
    <div id="syncBox"></div><div id="verBox"></div>
   </div></div>`;
-  $('rtForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);st.set.blocks.forEach((b,i)=>{b.from=f.get('f'+i)||b.from;b.to=f.get('t'+i)||b.to});save();setAlarms(true);drawMyDay()};
+  $('rtForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);st.set.blocks.forEach((b,i)=>{b.from=f.get('f'+i)||b.from;b.to=f.get('t'+i)||b.to});save();setAlarms(true);try{motivDesk()}catch(e){}drawMyDay()};
   $('buddyForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);st.set.buddy=String(f.get('n')||'').slice(0,40);st.set.buddyPh=String(f.get('p')||'').replace(/[^\d+]/g,'').slice(0,15);save();drawMyDay()};
   drawSync();drawVer();
   $('exForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const d=String(f.get('d')||'');if(/^\d{4}-\d{2}-\d{2}$/.test(d)){if(d!==st.set.exam)st.set.examSet=true;st.set.exam=d}st.set.goal=Math.min(90,Math.max(30,+f.get('g')||55));st.set.extra=!!f.get('x');save();drawMyDay();drawPlusToday()};
@@ -1243,7 +1243,7 @@ function drawMyDay(){const el=$('mydayBody');if(!el)return;const sk=streak(),r=r
 
 /* ---------- reminders / alarms ---------- */
 let alarmT=[];
-function setAlarms(quiet){const B=st.set.blocks.map(b=>({id:b.id,label:b.label,from:b.from,to:b.to}));
+function setAlarms(quiet){const B=st.set.blocks.map(b=>{const o={id:b.id,label:b.label,from:b.from,to:b.to};if(b.id==='motiv'&&typeof motivSay==='function'){try{o.say=JSON.stringify(MOTIV_TALKS.map(t=>[{title:'',text:t.ml,en:t.en},{title:'',text:t.tip,en:t.tipEn}]))}catch(e){}}return o});
   if(window.AndroidApp&&AndroidApp.setAlarms){try{AndroidApp.setAlarms(JSON.stringify(B));st.alarmsOn=true;save();if(!quiet&&$('alarmMsg'))$('alarmMsg').textContent='Phone reminders are set for '+B.map(b=>b.from).join(', ')+' every day. The morning one opens the wake check.'}catch(e){}return}
   if(!('Notification' in window)){if(!quiet&&$('alarmMsg'))$('alarmMsg').textContent='This browser cannot show reminders. Use the phone app, or your phone\'s clock alarms.';return}
   const arm=()=>{alarmT.forEach(clearTimeout);alarmT=[];const now=new Date();B.forEach(b=>{const [h,mi]=b.from.split(':').map(Number),t=new Date();t.setHours(h,mi,0,0);if(t>now)alarmT.push(setTimeout(()=>{try{new Notification('MTS Study: '+b.label,{body:b.from+'–'+b.to+'. Open the app and press Start.'})}catch(e){}speak('Time for '+b.label)},t-now))});
@@ -2093,7 +2093,7 @@ function drawMonthly(){const el=$('monthBox');if(!el)return;const ms=MON.months|
    <div class="cards">${m.items.map((it,i)=>`<div class="fc" style="--c:${({States:'#59d499',National:'#4cc3ff',International:'#c39bff',Economy:'#f0c674',Sports:'#ff7a59',Awards:'#ff9fcf',Science:'#7ee0d1',Environment:'#9bd66b',Defence:'#a0a8b8',Schemes:'#f0c674'})[it.cat]||'#4cc3ff'}"><span class="k">${esc(it.cat)}</span><span class="f">${esc(it.title)}</span><span class="ex">${esc(it.text)}${it.gk?`<br><b>GK:</b> ${esc(it.gk)}`:''}</span><span class="row" style="justify-content:flex-start;margin-top:auto"><button class="speak" data-msay="${i}">🔊 Read</button></span></div>`).join('')}</div>
    ${m.sources&&m.sources.length?`<p class="small" style="margin-top:12px">Written from: ${m.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(' · ')}</p>`:''}</div>`;
   el.querySelectorAll('[data-mon]').forEach(b=>b.onclick=()=>{monSel=+b.dataset.mon;drawMonthly()});
-  el.querySelectorAll('[data-msay]').forEach(b=>b.onclick=()=>{const it=m.items[+b.dataset.msay];speak(it.title+'. '+it.text+(it.gk?' '+it.gk:''))});
+  el.querySelectorAll('[data-msay]').forEach(b=>b.onclick=()=>{const k=+b.dataset.msay;lsPlay({name:m.name.split(' (')[0]+' news',list:m.items.slice(k).map(x=>lsItem(x.title,x.text+(x.gk?' Remember: '+x.gk:'')))},0)});
   const mq=(mm,i)=>mm.quiz.map((q,j)=>({id:'mon-'+mm.month+'-'+j,s:'CA',t:'Current affairs',q:q.q,o:q.o.slice(),a:q.a,e:q.e,ml:q.ml,w:Array.isArray(q.w)&&q.w.length===4?q.w:undefined}));
   $('monQuiz').onclick=()=>{goPractice();startQuiz(shuffle(mq(m)),true)};
   $('monAll').onclick=()=>{goPractice();startQuiz(shuffle(ms.flatMap(x=>mq(x))).slice(0,15),true)}}
@@ -2196,6 +2196,8 @@ function lsBar(){let b=$('lsBar');if(!LS.list.length){if(b)b.hidden=true;return}
   b.querySelectorAll('[data-ls]').forEach(x=>x.onclick=()=>lsCmd(x.dataset.ls))}
 function lsWebSpeak(){try{speechSynthesis.cancel()}catch(e){}if(!LS.playing||!LS.list[LS.i])return;const it=LS.list[LS.i],u=new SpeechSynthesisUtterance(it.title+'. '+it.text);u.lang='en-IN';u.rate=LS.rate;
   const my=LS.i;u.onend=()=>{if(!LS.playing||LS.i!==my)return;if(LS.i+1<LS.list.length){LS.i++;lsWebSpeak()}else{LS.playing=false}lsBar()};try{speechSynthesis.speak(u)}catch(e){}lsBar()}
+/* current affairs: start at the tapped news and play on to the end of that day, then the older days (up to 7 days) */
+function caPlayFrom(di,i){try{const L=[];CA.days.slice(di,di+7).forEach((d,k)=>d.items.forEach((x,j)=>{if(k===0&&j<i)return;L.push(lsItem(fmtDate(d.date)+': '+x.title,x.text+(x.gk?' Remember: '+x.gk:'')))}));if(L.length)lsPlay({name:'Current affairs from '+fmtDate(CA.days[di].date),list:L},0)}catch(e){}}
 function lsPlay(p,start){LS={list:p.list,i:start||0,name:p.name,playing:true,rate:LS.rate};pxClose();
   if(nativeLS()){try{AndroidApp.listen(JSON.stringify(LS.list),LS.name,LS.i,LS.rate)}catch(e){}lsBar()}else lsWebSpeak()}
 function lsCmd(c){if(c==='speed'){const r=[0.8,0.9,1,1.2];LS.rate=r[(r.indexOf(LS.rate)+1)%r.length];st.lsRate=LS.rate;save()}
@@ -2703,7 +2705,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-px]');if(!
   else if(k==='fixstart'){fixStart(b.dataset.s,b.dataset.t);fixGo(fixKey(b.dataset.s,b.dataset.t))}
   else if(k==='focus')openFocus();else if(k==='low')feelingLow();else if(k==='minday')minDay();
   else if(k==='alarms')setAlarms(false);
-  else if(k==='blk'){const id=b.dataset.b;if(id==='am'){if(st.rtWake[dkey])openFocus('Morning study');else wakeCheck()}else if(id==='mock'){const d=$('dmBtn');if(d&&!d.disabled)d.click();else{goPractice();startQuiz(fresh('Quant',5).concat(fresh('Reasoning',5),fresh('English',5),fresh('GA',5)),true,{dm:1})}}else openFocus('Evening study')}
+  else if(k==='blk'){const id=b.dataset.b;if(id==='am'){if(st.rtWake[dkey])openFocus('Morning study');else wakeCheck()}else if(id==='mock'){const d=$('dmBtn');if(d&&!d.disabled)d.click();else{goPractice();startQuiz(fresh('Quant',5).concat(fresh('Reasoning',5),fresh('English',5),fresh('GA',5)),true,{dm:1})}}else if(id==='motiv')openMotiv(false);else if(id==='pm2')openFocus('Study 2: Maths/Reasoning');else openFocus(id==='pm'&&typeof isEve==='function'&&isEve()?'Study 1: GA + English':'Evening study')}
   else if(k==='saveWhy'){st.set.why=String($('whyIn').value||'').slice(0,400);save();drawMyDay();drawPlusToday()}
   else if(k==='tab'){const nb=document.querySelector(`nav button[data-tab=${b.dataset.t}]`);if(nb)nb.click()}});
 document.querySelectorAll('nav button[data-tab=exam],nav button[data-tab=myday]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.tab==='exam')drawExam();else drawMyDay()}));
@@ -2755,6 +2757,81 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-rtuse],[da
   if(t.dataset.rtsleep){st.sleepOn[dkey]=true;save();try{speak('Good night. See you at 1 AM.')}catch(e){}refreshAll();return}
   const v=t.dataset.rtuse;if(v==='no'){st.set.nightAsked=true;save();refreshAll();return}rtUse(v==='night')});
 
+/* ---------- Evening plan + 7 PM motivation (2 Dec 2026). The Night plan (study 1–6 AM) is removed:
+   medicine makes night study impossible. Study in the evening after work; at 7 PM the app plays a
+   short motivation talk (phone: by itself, even when the app is closed; PC: the app comes to the
+   front and plays the talk, then today's motivation video). ---------- */
+const RT_EVE=[{id:'motiv',label:'Motivation (5 min): listen or watch, then start',from:'19:00',to:'19:05'},{id:'pm',label:'Study 1: GA + English (Session 2 decides your rank)',from:'19:05',to:'20:05'},{id:'mock',label:'Daily mock test (20 questions)',from:'20:15',to:'20:35'},{id:'pm2',label:'Study 2: Maths/Reasoning + mistakes (if you have energy)',from:'20:40',to:'21:20'}];
+const isEve=()=>!!(st.set.blocks||[]).find(b=>b.id==='motiv');
+st.motivOn=st.motivOn||{};
+const MOTIV_VIDS=['P1PZzQrFl3A','v0YZXdl_1Pk','5fnEp2yfacA','A393E8aDeAI','rh_32v99j_0','zxKCeGDIPbw'];
+const MOTIV_TALKS=[
+ {ml:'ഏഴ് മണി ആയി. ജോലി കഴിഞ്ഞ് വന്നതല്ലേ, ക്ഷീണം കാണും. അത് സാരമില്ല. ഇപ്പൊ ഒരുപാട് പഠിക്കണ്ട. ഒരു പത്ത് മിനിറ്റ്, അത്ര മാത്രം. ഒന്ന് തുടങ്ങിയാൽ മതി, ബാക്കി താനേ വരും.',en:'It is 7 PM. You just came back from work, so you are tired. That is okay. You do not have to study a lot now. Just 10 minutes. Only start; the rest will come by itself.',
+  tip:'ഇന്നത്തെ ഓർമ്മ ടിപ്പ്. പഠിച്ചത് പുസ്തകം അടച്ചുവെച്ച് ഉറക്കെ ഒന്ന് പറഞ്ഞു നോക്ക്. പറയാൻ പറ്റുന്നത് മാത്രമേ ശരിക്കും ഓർമ്മയിൽ നിൽക്കൂ.',tipEn:'Memory tip: close the book and say what you studied out loud. Only what you can say stays in memory.'},
+ {ml:'മൂന്ന് കൊല്ലമായി ഈ സ്വപ്നത്തിന്റെ പിന്നാലെ ഓടുന്നു. അത് ചില്ലറ കാര്യമല്ല. എത്രയോ പേര് ഇടയ്ക്ക് വെച്ച് നിർത്തി. നിങ്ങൾ നിർത്തിയില്ല. ഇന്നും ഒരു മണിക്കൂർ കൊടുക്ക്. ഓരോ ദിവസവും ഓരോ ഇഷ്ടിക. ഈ വർഷം ആ വീടിന്റെ പണി തീരും.',en:'You have chased this dream for three years. That is not small. Many people stopped half way. You did not stop. Give one hour today too. Every day is one brick. This year the house will be finished.',
+  tip:'ഇന്നത്തെ ഓർമ്മ ടിപ്പ്. ഒന്ന്, മൂന്ന്, ഏഴ്. ഇന്ന് പഠിച്ചത് നാളെ ഒന്ന് നോക്കണം. മൂന്നാം ദിവസം ഒന്നുകൂടി. ഏഴാം ദിവസം ഒരിക്കൽ കൂടി. അപ്പൊ അത് മറക്കില്ല.',tipEn:'Memory tip: 1, 3, 7. Look at today\'s topic again tomorrow, on day 3, and on day 7. Then you will not forget it.'},
+ {ml:'റിസൾട്ട് ലിസ്റ്റിൽ സ്വന്തം പേര് കാണുന്ന ആ ദിവസം ഒന്ന് ആലോചിച്ചു നോക്ക്. സർക്കാർ ഓഫീസിലെ ആദ്യത്തെ ദിവസം. വീട്ടുകാരുടെ മുഖത്തെ ആ സന്തോഷം. ആ ദിവസത്തിന് വേണ്ടിയാണ് ഇന്നത്തെ ഈ ഒരു മണിക്കൂർ. ഫോണിലെ ബാക്കി ആപ്പുകൾ മാറ്റിവെച്ചിട്ട് Start അമർത്ത്.',en:'Think of the day you see your own name in the result list. Your first day in a government office. The happy faces at home. This one hour today is for that day. Put the other apps away and press Start.',
+  tip:'ഇന്നത്തെ ഓർമ്മ ടിപ്പ്. ഒരു കാര്യം ഓർക്കാൻ അതിനെ ഒരു ചിത്രമാക്കി മനസ്സിൽ കാണ്. ചിത്രം എത്ര വിചിത്രമാണോ, അത്രയും നന്നായി ഓർമ്മയിൽ നിൽക്കും.',tipEn:'Memory tip: turn a fact into a picture in your mind. The stranger the picture, the better you remember it.'},
+ {ml:'റാങ്ക് തീരുമാനിക്കുന്നത് ജി കെയും ഇംഗ്ലീഷുമാണ്. ഓരോ ശരിയുത്തരത്തിനും മൂന്ന് മാർക്ക്. ഇന്ന് പത്ത് ചോദ്യം കൂടി ശരിയാക്കാൻ പഠിച്ചാൽ, പരീക്ഷയിൽ മുപ്പത് മാർക്ക് കൂടുതൽ. ചെറിയ ചുവട്, വലിയ മാറ്റം.',en:'GA and English decide your rank. Each right answer is 3 marks. Learn to get 10 more questions right today, and that is 30 more marks in the exam. Small step, big change.',
+  tip:'ഇന്നത്തെ ഓർമ്മ ടിപ്പ്. തെറ്റിയ ചോദ്യങ്ങൾ ഒരു നോട്ടിൽ എഴുതി വെക്ക്. ഉറങ്ങുന്നതിന് മുമ്പ് അഞ്ച് മിനിറ്റ് അത് വായിക്ക്. ഉറങ്ങുമ്പോഴാണ് തലച്ചോറ് അത് സേവ് ചെയ്യുന്നത്.',tipEn:'Memory tip: write your wrong answers in a notebook and read them for 5 minutes before sleep. Sleep is when the brain saves them.'},
+ {ml:'ഇന്നലെ പഠിക്കാൻ പറ്റിയില്ലെങ്കിൽ സാരമില്ല. പക്ഷേ രണ്ട് ദിവസം അടുപ്പിച്ച് വിടരുത്. ഇന്ന് ഒരു അര മണിക്കൂറെങ്കിലും. അത് മതി. എല്ലാ ദിവസവും കുറച്ച് കുറച്ച്. അങ്ങനെയാണ് ആളുകൾ പാസാകുന്നത്.',en:'If you could not study yesterday, that is okay. But never miss two days in a row. Today, at least half an hour. That is enough. A little every day is how people pass.',
+  tip:'ഇന്നത്തെ ഓർമ്മ ടിപ്പ്. ഒരു ലിസ്റ്റ് ഓർക്കാൻ, ഓരോന്നിന്റെയും ആദ്യത്തെ അക്ഷരം എടുത്ത് ഒരു രസമുള്ള വാക്ക് ഉണ്ടാക്ക്. ആപ്പിലെ മെമ്മറി ട്രിക്കുകൾ അങ്ങനെയാണ് ഉണ്ടാക്കിയിരിക്കുന്നത്.',tipEn:'Memory tip: to remember a list, take the first letter of each item and make a funny word. The memory tricks in the app are made this way.'},
+ {ml:'ക്ഷീണം തോന്നുന്നുണ്ടെങ്കിൽ, ആദ്യം മുഖം ഒന്ന് കഴുക്. ഒരു ഗ്ലാസ് വെള്ളം കുടിക്ക്. എന്നിട്ട് ഇരുന്ന് തുടങ്ങ്. ഇരുപത്തഞ്ച് മിനിറ്റ് പഠിത്തം, അഞ്ച് മിനിറ്റ് വിശ്രമം. അങ്ങനെ ചെയ്താൽ തല അധികം ക്ഷീണിക്കില്ല.',en:'If you feel tired, first wash your face. Drink a glass of water. Then sit down and start. 25 minutes of study, 5 minutes of rest. This way your head does not get too tired.',
+  tip:'ഇന്നത്തെ ഓർമ്മ ടിപ്പ്. പഠിച്ച കാര്യം വേറൊരാളെ പഠിപ്പിക്കുന്ന പോലെ ഒന്ന് പറഞ്ഞു നോക്ക്. പഠിപ്പിക്കാൻ പറ്റിയാൽ, അത് ശരിക്കും അറിയാം എന്നർത്ഥം.',tipEn:'Memory tip: explain the topic as if you are teaching someone. If you can teach it, you really know it.'}];
+/* today's memory trick from the class notes / shortcuts (English) */
+function motivTrick(){try{const d=TOP&&TOP.daily&&TOP.daily[0];if(d&&d.items&&d.items.length){const x=d.items[evDayNo()%d.items.length];return{title:x.title,text:x.text}}}catch(e){}return null}
+const evDayNo=()=>Math.floor(new Date(dkey+'T12:00:00').getTime()/864e5);
+const motivTalk=()=>MOTIV_TALKS[evDayNo()%MOTIV_TALKS.length];
+const motivVid=()=>st.set.motivUrl||('https://www.youtube.com/watch?v='+MOTIV_VIDS[evDayNo()%MOTIV_VIDS.length]);
+const motivBlk=()=>(st.set.blocks||[]).find(b=>b.id==='motiv');
+function motivSay(){const T=motivTalk(),w=st.set.why?' '+st.set.why:'',k=motivTrick(),L=[{title:'',text:T.ml,en:T.en+w},{title:'',text:T.tip,en:T.tipEn}];if(k)L.push({title:"Today's memory trick: "+k.title,text:k.text});return L}
+function motivPlay(then){const T=motivTalk();
+  if(window.AndroidApp&&AndroidApp.listen){try{AndroidApp.listen(JSON.stringify(motivSay()),'7 PM motivation',0,0.9)}catch(e){}return}
+  try{speechSynthesis.cancel();const v=speechSynthesis.getVoices().find(x=>/^ml/i.test(x.lang));const k=motivTrick();const u=new SpeechSynthesisUtterance(v?T.ml+' '+T.tip:T.en+(st.set.why?' '+st.set.why:'')+' '+T.tipEn+(k?" Today's memory trick: "+k.title+'. '+k.text:''));u.lang=v?'ml-IN':'en-IN';if(v)u.voice=v;u.rate=.9;if(then){let done=false;const go=()=>{if(!done){done=true;then()}};u.onend=go;setTimeout(go,60000)}speechSynthesis.speak(u)}catch(e){if(then)then()}}
+function motivVideo(){try{window.open(motivVid(),'_blank')}catch(e){}}
+function openMotiv(auto){const T=motivTalk();
+  pxBox(`<h2>🔥 7 PM motivation</h2><p style="font-size:1.1em;line-height:1.6">${esc(T.ml)}</p><p class="small">${esc(T.en)}</p><div class="note" style="border-left:4px solid #59d499"><b>🧠 ${esc(T.tip)}</b><br><span class="small">${esc(T.tipEn)}</span></div>${(k=>k?`<div class="note"><b>Today's memory trick: ${esc(k.title)}</b><br>${esc(k.text)}</div>`:'')(motivTrick())}${st.set.why?`<div class="note"><b>Your why:</b> ${esc(st.set.why)}</div>`:''}
+   <div class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn ghost" id="mvPlay" type="button">🔊 Play the talk</button><button class="btn ghost" id="mvVid" type="button">📺 Watch today's video</button></div>
+   <details style="margin-top:8px"><summary class="small">Use my own favourite video</summary><p class="small" style="margin:6px 0">Open YouTube, choose a video you like, tap Share → Copy link, and paste it here.</p><input id="mvUrl" class="ta" style="width:100%" placeholder="https://youtu.be/..." value="${esc(st.set.motivUrl||'')}"><div class="row" style="justify-content:flex-start;gap:8px;margin-top:6px"><button class="btn ghost" id="mvSave" type="button">Save</button><button class="btn ghost" id="mvReset" type="button">Use the app's videos</button></div></details>
+   <div class="row" style="justify-content:flex-end;gap:8px;margin-top:12px"><button class="btn ghost" id="mvX" type="button">Close</button><button class="btn" id="mvGo" type="button">I'm ready: start Study 1</button></div>`);
+  $('mvPlay').onclick=()=>motivPlay();$('mvVid').onclick=motivVideo;$('mvX').onclick=()=>{st.motivOn[dkey]=1;save();pxClose();try{drawMyDay()}catch(e){}};
+  $('mvSave').onclick=()=>{const u=String($('mvUrl').value||'').trim();if(/^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//.test(u)){st.set.motivUrl=u;save();$('mvSave').textContent='Saved ✓'}else $('mvSave').textContent='Paste a YouTube link'};
+  $('mvReset').onclick=()=>{delete st.set.motivUrl;save();$('mvUrl').value='';$('mvReset').textContent='Done ✓'};
+  $('mvGo').onclick=()=>{st.motivOn[dkey]=1;save();try{speechSynthesis.cancel()}catch(e){}try{if(window.AndroidApp&&AndroidApp.listenCmd)AndroidApp.listenCmd('stop',0.9)}catch(e){}pxClose();openFocus('Study 1: GA + English')};
+  if(auto)motivPlay()}
+function evUse(){st.set.blocks=JSON.parse(JSON.stringify(RT_EVE));st.set.nightAsked=true;st.eveStart=st.eveStart||dkey;st.eveMoved=dkey;save();try{setAlarms(true)}catch(e){}try{motivDesk()}catch(e){}try{refreshAll();drawPlusToday();drawMyDay()}catch(e){}}
+/* move everyone off the Night plan once */
+try{if(isNight()){st.set.blocks=JSON.parse(JSON.stringify(RT_EVE));st.set.nightAsked=true;st.eveStart=dkey;st.eveMoved=dkey;st.eveNote=1;save();setTimeout(()=>{try{setAlarms(true)}catch(e){}},1500)}}catch(e){}
+rtUse=function(night){if(night)evUse();else{st.set.blocks=JSON.parse(JSON.stringify(RT_DAY));st.set.nightAsked=true;save();try{setAlarms(true)}catch(e){}try{motivDesk()}catch(e){}refreshAll()}};
+{const _bdE=blockDone;blockDone=function(d,id){const L=st.log[d]||{};if(id==='motiv')return!!st.motivOn[d]||(L.pm||0)>=30;if(id==='pm2')return(L.pm||0)>=70;return _bdE(d,id)}}
+{const _tmE=targetMin;targetMin=function(d){if(!isEve())return _tmE(d);return new Date(d+'T12:00:00').getDay()===0?120:90}}
+{const _hdE=habitDay;habitDay=function(d){if(!isEve())return _hdE(d);if(d>dkey)return'none';const L=st.log[d]||{};if(totMin(d)>=30||(L.q||0)>=20)return'done';return d===dkey?'open':'miss'}}
+habitBox=function(){if(!isEve())return'';const s0=st.eveStart||dkey;let n=0,d=s0;while(d<=dkey){if(habitDay(d)==='done')n++;d=addD(d,1)}
+  const days=[];for(let i=13;i>=0;i--){const x=addD(dkey,-i);if(x<s0)continue;days.push(x)}
+  const missY=habitDay(addD(dkey,-1))==='miss',missY2=habitDay(addD(dkey,-2))==='miss';
+  const msg=missY&&missY2?'You missed 2 evenings. That is OK. Start again today with just 30 minutes.':missY?'You missed yesterday. <b>Never miss twice</b>: today even 30 minutes keeps the habit alive.':habitDay(dkey)==='done'?'Today is done ✓. Same time tomorrow.':'Same time every evening makes it automatic. After about 2 months it feels normal.';
+  const fsi=fsiNeed()?`<p class="small" style="margin:6px 0;color:#ff9f43"><b>One step:</b> allow the app to open the 7 PM screen by itself. <button class="btn" type="button" data-fsi="1" style="padding:4px 10px">Allow</button></p>`:'';
+  const note=st.eveNote?`<p class="small" style="margin:6px 0;color:#f0c674"><b>Night plan is off.</b> Your new plan: motivation at 7 PM, study 7–9:20 PM, sleep well.${st.clockSet?' Please delete the old 1 AM alarm in your phone Clock app.':''} <a href="#" data-evnote="1">OK</a></p>`:'';
+  return `<div class="panel" id="habitBox" style="margin:12px 0;border-left:4px solid #ff9f43"><div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b>🔥 Evening study habit: ${n} of 66 days</b><button class="btn" type="button" data-motiv="1" style="padding:6px 12px">7 PM motivation ▶</button></div>${fsi}${note}
+   <div class="hbRow">${days.map(x=>{const s=habitDay(x);return `<span class="hb hb-${s}" title="${esc(fmtDate(x))}">${s==='done'?'✓':s==='rest'?'😴':s==='miss'?'✗':'·'}</span>`}).join('')}</div>
+   <div class="hbBar"><i style="width:${Math.min(100,Math.round(n/66*100))}%"></i></div><p class="small" style="margin:6px 0 0">${msg}</p></div>`};
+nightAsk=function(){if(isEve()||st.set.eveAsked)return'';return `<div class="panel" id="nightAsk" style="margin:12px 0;border-left:4px solid #ff9f43"><b>🔥 Use the Evening plan?</b><p class="small" style="margin:6px 0">7 PM motivation talk → study GA + English → mock at 8:15 → Maths/Reasoning if you have energy. Reminders change too.</p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" type="button" data-evuse="1">Use Evening plan</button><button class="btn ghost" type="button" data-evuse="0">Not now</button></div></div>`};
+{const _myE=drawMyDay;drawMyDay=function(){_myE.apply(this,arguments);try{const p=$('rtPreset');if(p)p.innerHTML=`<button class="btn ${isEve()?'':'ghost'}" type="button" data-evuse="1">🔥 Evening plan (7 PM motivation + study)</button><button class="btn ${isEve()?'ghost':''}" type="button" data-rtuse="day">☀️ Day plan (4–7 AM + evening)</button>`;if(isEve()){const c=$('clockRow');if(c)c.remove()}}catch(e){}}}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-evuse],[data-motiv],[data-evnote]');if(!t)return;e.preventDefault();e.stopImmediatePropagation();
+  if(t.dataset.motiv){openMotiv(false);return}if(t.dataset.evnote){delete st.eveNote;save();try{drawPlusToday()}catch(e){}return}
+  if(t.dataset.evuse==='1')evUse();else{st.set.eveAsked=true;save();try{drawPlusToday()}catch(e){}}},true);
+/* PC app: tell the program the time, so it can open the app and play at 7 PM even when the window is closed */
+function motivDesk(){try{if(window.mtsDesktop&&mtsDesktop.motivSet){const b=motivBlk();mtsDesktop.motivSet(JSON.stringify({on:!!b,time:b?b.from:'19:00'}))}}catch(e){}}
+try{if(window.mtsDesktop&&mtsDesktop.onMotiv)mtsDesktop.onMotiv(()=>{if(!mockOpen())openMotiv(true)})}catch(e){}
+motivDesk();
+/* browser (web page left open): play at the motivation time once a day. The phone does this by itself. */
+setInterval(()=>{try{if(window.AndroidApp||window.mtsDesktop)return;const b=motivBlk();if(!b)return;const n=new Date(),hm=String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0');
+  if(hm===b.from&&st.motivAuto!==dkey){st.motivAuto=dkey;save();if(!mockOpen())openMotiv(true)}}catch(e){}},20000);
+window.mtsMotivOpen=()=>{try{openMotiv(false)}catch(e){}};
+const fsiNeed=()=>{try{return !!(window.AndroidApp&&AndroidApp.fsiOK&&!AndroidApp.fsiOK())}catch(e){return false}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-fsi]');if(!t)return;e.preventDefault();try{AndroidApp.fsiAsk()}catch(x){}},true);
+function motivRoute(){if(location.hash==='#motiv'){setTimeout(()=>{try{openMotiv(false)}catch(e){}},400)}}
+window.addEventListener('hashchange',motivRoute);setTimeout(motivRoute,600);
 try{(st.set.blocks||[]).forEach(b=>{if(b.label==='Night study 1: wake check + new topics')b.label='Night study 1: GA + English (Session 2 decides your rank)';if(b.label==='Night study 2: Mentor mistakes + revision + State GK quiz')b.label='Night study 2: Maths/Reasoning drill + mistakes + State GK quiz'})}catch(e){}
 
 try{let ch=0;(st.myMocks||[]).forEach(m=>{if(m.source==='App'&&m.type==='Full mock'&&m.max===270){const r=(st.fmHist||[]).find(x=>x.kind==='full'&&x.date===m.date&&x.title===m.name);if(r&&r.parts&&r.parts.some(p=>p.sess===2)){const S=ssSplit(r);m.score=S.s2;m.max=150;m.s1=S.s1;m.fid=r.id;m.detail=`Session 2 (rank): ${S.s2}/150 · Session 1: ${S.s1}/120 ${S.s1>=S1PASS?'✓ pass':'✗ below pass'}`;ch++}}});if(ch)save()}catch(e){}

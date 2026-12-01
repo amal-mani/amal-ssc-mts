@@ -15,6 +15,7 @@ import android.os.IBinder;
 import android.os.PowerManager;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
+import android.speech.tts.Voice;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import java.util.ArrayList;
@@ -70,7 +71,7 @@ public class ListenService extends Service {
                 items.clear();
                 for (int i = 0; i < arr.length(); i++) {
                     JSONObject o = arr.getJSONObject(i);
-                    items.add(new String[]{o.optString("title"), o.optString("text")});
+                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en")});
                 }
                 title = in.getStringExtra("name") == null ? "MTS Study" : in.getStringExtra("name");
                 idx = Math.max(0, Math.min(in.getIntExtra("start", 0), Math.max(0, items.size() - 1)));
@@ -101,7 +102,38 @@ public class ListenService extends Service {
         String[] it = items.get(idx);
         tts.setSpeechRate(rate);
         Bundle b = new Bundle();
-        tts.speak(it[0] + ". " + it[1], TextToSpeech.QUEUE_FLUSH, b, "i" + idx);
+        String text = it[0].isEmpty() ? it[1] : it[0] + ". " + it[1];
+        boolean ml = it[1].matches("(?s).*[\u0D00-\u0D7F].*");
+        if (ml && !useMalayalam()) {
+            // no Malayalam voice on this phone: read the English version instead
+            tts.setLanguage(new Locale("en", "IN"));
+            text = it[2] == null || it[2].isEmpty() ? text : it[2];
+            ml = false;
+        } else if (!ml) tts.setLanguage(new Locale("en", "IN"));
+        if (!ml) { tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "i" + idx); return; }
+        // Malayalam: one sentence at a time with a short pause, so it sounds like a person talking
+        String[] parts = text.split("(?<=[.!?])\\s+");
+        tts.speak("", TextToSpeech.QUEUE_FLUSH, b, "s");
+        for (int k = 0; k < parts.length; k++) {
+            tts.speak(parts[k], TextToSpeech.QUEUE_ADD, b, k == parts.length - 1 ? "i" + idx : "s");
+            if (k < parts.length - 1) tts.playSilentUtterance(450, TextToSpeech.QUEUE_ADD, "s");
+        }
+    }
+
+    /** Pick the best Malayalam voice on the phone (the most natural one). False if the phone has none. */
+    private boolean useMalayalam() {
+        try {
+            Locale ml = new Locale("ml", "IN");
+            Voice best = null;
+            if (tts.getVoices() != null) for (Voice v : tts.getVoices()) {
+                if (v.getLocale() == null || !"ml".equals(v.getLocale().getLanguage())) continue;
+                if (v.getFeatures() != null && v.getFeatures().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)) continue;
+                if (best == null || v.getQuality() > best.getQuality()) best = v;
+            }
+            if (best != null && tts.setVoice(best) == TextToSpeech.SUCCESS) return true;
+            int r = tts.setLanguage(ml);
+            return r != TextToSpeech.LANG_MISSING_DATA && r != TextToSpeech.LANG_NOT_SUPPORTED;
+        } catch (Exception e) { return false; }
     }
 
     private PendingIntent act(String a, int rc) {

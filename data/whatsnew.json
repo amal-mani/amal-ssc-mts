@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-02-evening",
+   "date": "2 Dec 2026",
+   "title": "New: Evening plan + 7 PM motivation",
+   "text": "The Night plan is gone. Now: at 7 PM the app opens by itself and speaks a short Malayalam talk and a memory tip; then Study 1 (GA + English), mock at 8:15, Maths/Reasoning if you have energy. Current affairs: tap ▶ Play from here and it reads all the news one after another."
+  },
+  {
    "id": "2026-12-01-busy",
    "date": "1 Dec 2026",
    "title": "New: Busy day mode",

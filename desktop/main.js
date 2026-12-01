@@ -1,6 +1,6 @@
 // MTS Study for Windows. The whole study app is inside the program, so it works offline.
 // When online it downloads the daily updates from GitHub (data/ folder) and keeps them.
-const { app, BrowserWindow, shell, Menu, protocol, ipcMain, net, Tray, nativeImage } = require('electron');
+const { app, BrowserWindow, shell, Menu, protocol, ipcMain, net, Tray, nativeImage, powerMonitor } = require('electron');
 const quick = require('./quick');
 const { spawn } = require('child_process');
 const path = require('path');
@@ -10,6 +10,23 @@ protocol.registerSchemesAsPrivileged([{ scheme: 'mts', privileges: { standard: t
 if (!app.requestSingleInstanceLock()) app.quit();
 const TYPES = { '.html': 'text/html', '.json': 'application/json', '.png': 'image/png', '.js': 'text/javascript' };
 let win, tray, quitting = false;
+// 7 PM motivation: the app comes to the front and plays the talk, if you are using the PC at that time.
+let MV = { on: false, time: '19:00', last: '' };
+const MVF = () => path.join(app.getPath('userData'), 'motiv.json');
+function mvLoad() { try { MV = Object.assign(MV, JSON.parse(fs.readFileSync(MVF(), 'utf8'))); } catch (e) {} }
+function mvSave() { try { fs.writeFileSync(MVF(), JSON.stringify(MV)); } catch (e) {} }
+const keepRunning = () => quick.isOn() || MV.on;
+function mvTick() {
+  if (!MV.on) return;
+  const n = new Date(), hm = String(n.getHours()).padStart(2, '0') + ':' + String(n.getMinutes()).padStart(2, '0');
+  const day = n.getFullYear() + '-' + (n.getMonth() + 1) + '-' + n.getDate();
+  if (hm !== MV.time || MV.last === day) return;
+  let idle = 0; try { idle = powerMonitor.getSystemIdleTime(); } catch (e) {}
+  if (idle > 300) return;  // PC not in use right now: the phone plays it instead
+  MV.last = day; mvSave();
+  showMain();
+  setTimeout(() => { try { win.webContents.send('mts-motiv'); } catch (e) {} }, 1500);
+}
 const HIDDEN = process.argv.includes('--hidden');
 function create() {
   win = new BrowserWindow({ width: 1280, height: 860, minWidth: 380, backgroundColor: '#0e1014', title: 'MTS Study', show: !HIDDEN,
@@ -27,7 +44,7 @@ function create() {
   win.webContents.on('will-navigate', (e, url) => { if (!url.startsWith('mts://')) { e.preventDefault(); outside(url); } });
   win.on('page-title-updated', e => e.preventDefault());
   // With the pop-up quiz on, closing the window keeps the app running in the tray (bottom-right, near the clock).
-  win.on('close', e => { if (!quitting && quick.isOn()) { e.preventDefault(); win.hide(); trayTip(); } });
+  win.on('close', e => { if (!quitting && keepRunning()) { e.preventDefault(); win.hide(); trayTip(); } });
 }
 function showMain() { if (!win || win.isDestroyed()) create(); win.show(); if (win.isMinimized()) win.restore(); win.focus(); }
 let tipped = false;
@@ -83,9 +100,12 @@ app.whenReady().then(() => {
     if (!fs.existsSync(f)) return new Response('Not found', { status: 404 });
     return new Response(fs.readFileSync(f), { headers: { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' } });
   });
-  quick.setup(cfg => { loginItem(cfg.on); if (cfg.on) makeTray(); });
-  if (quick.isOn()) { makeTray(); loginItem(true); }
+  quick.setup(cfg => { loginItem(cfg.on || MV.on); if (cfg.on) makeTray(); });
+  mvLoad();
+  ipcMain.on('mts-motiv-set', (e, cfg) => { try { const c = JSON.parse(cfg); MV.on = !!c.on; if (/^\d\d:\d\d$/.test(c.time || '')) MV.time = c.time; mvSave(); loginItem(MV.on || quick.isOn()); if (MV.on) makeTray(); } catch (x) {} });
+  if (quick.isOn() || MV.on) { makeTray(); loginItem(true); }
+  setInterval(mvTick, 20000);
   create();
 });
 app.on('before-quit', () => { quitting = true; });
-app.on('window-all-closed', () => { if (!quick.isOn()) app.quit(); });
+app.on('window-all-closed', () => { if (!keepRunning()) app.quit(); });
