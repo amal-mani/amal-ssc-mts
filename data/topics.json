@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "daily": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Two people, one job",
+     "text": "Together = (A × B) ÷ (A + B). A 10 days, B 15 days → 150 ÷ 25 = 6 days."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Syllogism: draw circles",
+     "text": "\"All A are B\" = A circle inside B circle. \"Some\" = circles overlap. Only say \"follows\" if it is true in every drawing."
+    },
+    {
+     "s": "English",
+     "title": "Unless = if not",
+     "text": "Never write \"unless ... not\". Unless you work hard, you will fail."
+    },
+    {
+     "s": "GA",
+     "title": "Dance and state pairs",
+     "text": "Garba–Gujarat, Bhangra–Punjab, Lavani–Maharashtra, Ghoomar–Rajasthan, Bihu–Assam, Yakshagana–Karnataka."
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "items": [

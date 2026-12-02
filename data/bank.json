@@ -13666,6 +13666,1461 @@
    ],
    "id": "bk-st-20261203-3",
    "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Books and authors",
+   "q": "\"Wings of Fire\" is the autobiography of:",
+   "o": [
+    "A.P.J. Abdul Kalam",
+    "Vikram Sarabhai",
+    "Homi Bhabha",
+    "C.V. Raman"
+   ],
+   "a": 0,
+   "e": "\"Wings of Fire\" (1999) is Dr A.P.J. Abdul Kalam's autobiography.",
+   "ml": "\"വിംഗ്സ് ഓഫ് ഫയർ\" — അബ്ദുൽ കലാം.",
+   "w": [
+    "",
+    "Sarabhai did not write it.",
+    "Bhabha did not write it.",
+    "Raman did not write it."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-1",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Books and authors",
+   "q": "Who wrote \"Godan\"?",
+   "o": [
+    "Munshi Premchand",
+    "Rabindranath Tagore",
+    "Bankim Chandra Chatterjee",
+    "Sarojini Naidu"
+   ],
+   "a": 0,
+   "e": "\"Godan\" (1936) is a Hindi novel by Premchand.",
+   "ml": "ഗോദാൻ — പ്രേംചന്ദ്.",
+   "w": [
+    "",
+    "Tagore wrote \"Gitanjali\".",
+    "Bankim wrote \"Anandamath\".",
+    "Sarojini Naidu was a poet."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-2",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Books and authors",
+   "q": "\"Anandamath\", which has the song \"Vande Mataram\", was written by:",
+   "o": [
+    "Bankim Chandra Chatterjee",
+    "Rabindranath Tagore",
+    "Sri Aurobindo",
+    "Subramania Bharati"
+   ],
+   "a": 0,
+   "e": "Bankim Chandra Chatterjee wrote Anandamath (1882).",
+   "ml": "ആനന്ദമഠം — ബങ്കിം ചന്ദ്ര ചാറ്റർജി.",
+   "w": [
+    "",
+    "Tagore wrote \"Jana Gana Mana\".",
+    "Aurobindo translated Vande Mataram.",
+    "Bharati wrote in Tamil."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-3",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Books and authors",
+   "q": "\"The God of Small Things\", set in Kerala, was written by:",
+   "o": [
+    "Arundhati Roy",
+    "Kiran Desai",
+    "Anita Desai",
+    "Jhumpa Lahiri"
+   ],
+   "a": 0,
+   "e": "Arundhati Roy won the Booker Prize in 1997 for it.",
+   "ml": "\"ദ ഗോഡ് ഓഫ് സ്മോൾ തിംഗ്സ്\" — അരുന്ധതി റോയ്.",
+   "w": [
+    "",
+    "Kiran Desai wrote \"The Inheritance of Loss\".",
+    "Anita Desai is a different writer.",
+    "Jhumpa Lahiri wrote \"The Namesake\"."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-4",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Books and authors",
+   "q": "\"Malgudi Days\" was written by:",
+   "o": [
+    "R.K. Narayan",
+    "Mulk Raj Anand",
+    "Ruskin Bond",
+    "Vikram Seth"
+   ],
+   "a": 0,
+   "e": "R.K. Narayan created the town of Malgudi.",
+   "ml": "മാൽഗുഡി ഡെയ്സ് — ആർ.കെ. നാരായൺ.",
+   "w": [
+    "",
+    "Mulk Raj Anand wrote \"Untouchable\".",
+    "Ruskin Bond wrote \"The Blue Umbrella\".",
+    "Vikram Seth wrote \"A Suitable Boy\"."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-5",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Books and authors",
+   "q": "\"Arthashastra\" was written by:",
+   "o": [
+    "Kautilya (Chanakya)",
+    "Kalidasa",
+    "Banabhatta",
+    "Megasthenes"
+   ],
+   "a": 0,
+   "e": "Kautilya, adviser to Chandragupta Maurya, wrote the Arthashastra.",
+   "ml": "അർത്ഥശാസ്ത്രം — കൗടില്യൻ.",
+   "w": [
+    "",
+    "Kalidasa wrote plays and poems.",
+    "Banabhatta wrote \"Harshacharita\".",
+    "Megasthenes wrote \"Indica\"."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-6",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Medieval history",
+   "q": "Who built the Qutub Minar's first storey?",
+   "o": [
+    "Qutb-ud-din Aibak",
+    "Iltutmish",
+    "Alauddin Khalji",
+    "Firoz Shah Tughlaq"
+   ],
+   "a": 0,
+   "e": "Aibak started it; Iltutmish finished it.",
+   "ml": "ഖുതുബ് മിനാർ തുടങ്ങിയത് ഐബക്.",
+   "w": [
+    "",
+    "Iltutmish completed it.",
+    "Alauddin built Alai Darwaza.",
+    "Firoz Shah repaired it later."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-7",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Medieval history",
+   "q": "Who moved his capital from Delhi to Daulatabad?",
+   "o": [
+    "Muhammad bin Tughlaq",
+    "Alauddin Khalji",
+    "Balban",
+    "Sikandar Lodi"
+   ],
+   "a": 0,
+   "e": "Muhammad bin Tughlaq moved the capital to Daulatabad (Devagiri) in 1327.",
+   "ml": "തലസ്ഥാനം ദൗലത്താബാദിലേക്ക് — മുഹമ്മദ് ബിൻ തുഗ്ലക്.",
+   "w": [
+    "",
+    "Alauddin did not.",
+    "Balban did not.",
+    "Sikandar Lodi founded Agra."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-8",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Medieval history",
+   "q": "The city of Agra was founded by:",
+   "o": [
+    "Sikandar Lodi",
+    "Akbar",
+    "Babur",
+    "Shah Jahan"
+   ],
+   "a": 0,
+   "e": "Sikandar Lodi founded Agra in 1504.",
+   "ml": "ആഗ്ര സ്ഥാപിച്ചത് സിക്കന്ദർ ലോദി.",
+   "w": [
+    "",
+    "Akbar built Agra Fort later.",
+    "Babur came in 1526.",
+    "Shah Jahan built the Taj Mahal."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-9",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Medieval history",
+   "q": "The Battle of Haldighati (1576) was fought between Akbar's army and:",
+   "o": [
+    "Maharana Pratap",
+    "Rana Sanga",
+    "Shivaji",
+    "Hemu"
+   ],
+   "a": 0,
+   "e": "Maharana Pratap of Mewar fought Akbar's army, led by Man Singh.",
+   "ml": "ഹൽദിഘാട്ടി: മഹാറാണാ പ്രതാപ്.",
+   "w": [
+    "",
+    "Rana Sanga fought Babur.",
+    "Shivaji fought Aurangzeb.",
+    "Hemu fought at Panipat (1556)."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-10",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Medieval history",
+   "q": "Who founded the Vijayanagara Empire?",
+   "o": [
+    "Harihara and Bukka",
+    "Krishnadevaraya",
+    "Pulakeshin II",
+    "Rajendra Chola"
+   ],
+   "a": 0,
+   "e": "Harihara and Bukka founded it in 1336.",
+   "ml": "വിജയനഗരം: ഹരിഹരൻ, ബുക്കൻ.",
+   "w": [
+    "",
+    "Krishnadevaraya was its greatest king.",
+    "Pulakeshin II was a Chalukya king.",
+    "Rajendra Chola was a Chola king."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-11",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Medieval history",
+   "q": "The Mughal emperor who started \"Din-i-Ilahi\" was:",
+   "o": [
+    "Akbar",
+    "Jahangir",
+    "Aurangzeb",
+    "Humayun"
+   ],
+   "a": 0,
+   "e": "Akbar started Din-i-Ilahi in 1582.",
+   "ml": "ദീൻ-ഇ-ഇലാഹി — അക്ബർ.",
+   "w": [
+    "",
+    "Jahangir is known for his chain of justice.",
+    "Aurangzeb did not.",
+    "Humayun did not."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-12",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Art and dance",
+   "q": "Kathak is the classical dance of:",
+   "o": [
+    "Uttar Pradesh",
+    "Tamil Nadu",
+    "Kerala",
+    "Odisha"
+   ],
+   "a": 0,
+   "e": "Kathak is from north India, mainly Uttar Pradesh.",
+   "ml": "കഥക് — ഉത്തർപ്രദേശ്.",
+   "w": [
+    "",
+    "Tamil Nadu: Bharatanatyam.",
+    "Kerala: Kathakali, Mohiniyattam.",
+    "Odisha: Odissi."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-13",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Art and dance",
+   "q": "How many classical dances does the Sangeet Natak Akademi recognise?",
+   "o": [
+    "8",
+    "6",
+    "9",
+    "10"
+   ],
+   "a": 0,
+   "e": "There are 8: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi, Manipuri, Mohiniyattam, Sattriya.",
+   "ml": "8 ക്ലാസിക്കൽ നൃത്തങ്ങൾ.",
+   "w": [
+    "",
+    "6 is too few.",
+    "9 is too many.",
+    "10 is too many."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-14",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Art and dance",
+   "q": "Ghoomar is a folk dance of:",
+   "o": [
+    "Rajasthan",
+    "Gujarat",
+    "Punjab",
+    "Haryana"
+   ],
+   "a": 0,
+   "e": "Ghoomar is a folk dance of Rajasthan.",
+   "ml": "ഘൂമർ — രാജസ്ഥാൻ.",
+   "w": [
+    "",
+    "Gujarat: Garba.",
+    "Punjab: Bhangra.",
+    "Haryana: Phag."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-15",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Art and dance",
+   "q": "Lavani is a folk dance of:",
+   "o": [
+    "Maharashtra",
+    "Gujarat",
+    "Bihar",
+    "Assam"
+   ],
+   "a": 0,
+   "e": "Lavani comes from Maharashtra.",
+   "ml": "ലാവണി — മഹാരാഷ്ട്ര.",
+   "w": [
+    "",
+    "Gujarat: Garba.",
+    "Bihar: Jat-Jatin.",
+    "Assam: Bihu."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-16",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Art and dance",
+   "q": "Madhubani painting comes from which state?",
+   "o": [
+    "Bihar",
+    "Odisha",
+    "West Bengal",
+    "Rajasthan"
+   ],
+   "a": 0,
+   "e": "Madhubani (Mithila) painting is from Bihar.",
+   "ml": "മധുബനി — ബിഹാർ.",
+   "w": [
+    "",
+    "Odisha: Pattachitra.",
+    "West Bengal: Kalighat.",
+    "Rajasthan: Phad."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-17",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Art and dance",
+   "q": "Warli painting is mainly done by tribes of:",
+   "o": [
+    "Maharashtra",
+    "Kerala",
+    "Assam",
+    "Punjab"
+   ],
+   "a": 0,
+   "e": "Warli is a tribal art of Maharashtra.",
+   "ml": "വാർലി — മഹാരാഷ്ട്ര.",
+   "w": [
+    "",
+    "Kerala has mural art.",
+    "Assam is wrong.",
+    "Punjab is wrong."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-18",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The Gateway of India is in:",
+   "o": [
+    "Mumbai",
+    "New Delhi",
+    "Kolkata",
+    "Chennai"
+   ],
+   "a": 0,
+   "e": "The Gateway of India in Mumbai was built in 1924.",
+   "ml": "ഗേറ്റ്‌വേ ഓഫ് ഇന്ത്യ — മുംബൈ.",
+   "w": [
+    "",
+    "New Delhi has India Gate.",
+    "Kolkata has Victoria Memorial.",
+    "Chennai has Fort St. George."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-19",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Which river is called the \"Dakshin Ganga\" (Ganga of the south)?",
+   "o": [
+    "Godavari",
+    "Kaveri",
+    "Krishna",
+    "Periyar"
+   ],
+   "a": 0,
+   "e": "The Godavari, the longest river of south India, is called the Dakshin Ganga.",
+   "ml": "ദക്ഷിണ ഗംഗ: ഗോദാവരി.",
+   "w": [
+    "",
+    "Kaveri is a different river.",
+    "Krishna is a different river.",
+    "Periyar is Kerala's longest river."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-20",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The national heritage animal of India is the:",
+   "o": [
+    "Elephant",
+    "Tiger",
+    "Lion",
+    "Peacock"
+   ],
+   "a": 0,
+   "e": "The elephant was declared the national heritage animal in 2010.",
+   "ml": "ദേശീയ പൈതൃക മൃഗം: ആന.",
+   "w": [
+    "",
+    "The tiger is the national animal.",
+    "The lion is the state animal of Gujarat.",
+    "The peacock is the national bird."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-21",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The headquarters of ISRO is in:",
+   "o": [
+    "Bengaluru",
+    "Sriharikota",
+    "Thiruvananthapuram",
+    "Hyderabad"
+   ],
+   "a": 0,
+   "e": "ISRO's HQ is in Bengaluru.",
+   "ml": "ISRO ആസ്ഥാനം: ബെംഗളൂരു.",
+   "w": [
+    "",
+    "Sriharikota is the launch site.",
+    "Thiruvananthapuram has VSSC.",
+    "Hyderabad has NRSC."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-22",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Hockey player Dhyan Chand's birthday, 29 August, is observed as:",
+   "o": [
+    "National Sports Day",
+    "Teachers' Day",
+    "Youth Day",
+    "Children's Day"
+   ],
+   "a": 0,
+   "e": "29 August is National Sports Day.",
+   "ml": "ആഗസ്റ്റ് 29: ദേശീയ കായിക ദിനം.",
+   "w": [
+    "",
+    "Teachers' Day is 5 September.",
+    "Youth Day is 12 January.",
+    "Children's Day is 14 November."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-23",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The Duleep Trophy is linked to which sport?",
+   "o": [
+    "Cricket",
+    "Football",
+    "Hockey",
+    "Tennis"
+   ],
+   "a": 0,
+   "e": "The Duleep Trophy is a domestic cricket tournament in India.",
+   "ml": "ദുലീപ് ട്രോഫി — ക്രിക്കറ്റ്.",
+   "w": [
+    "",
+    "Football: Santosh Trophy.",
+    "Hockey: Beighton Cup.",
+    "Tennis is wrong."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-24",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The Santosh Trophy is linked to which sport?",
+   "o": [
+    "Football",
+    "Cricket",
+    "Volleyball",
+    "Kabaddi"
+   ],
+   "a": 0,
+   "e": "The Santosh Trophy is India's national football championship for states.",
+   "ml": "സന്തോഷ് ട്രോഫി — ഫുട്ബോൾ.",
+   "w": [
+    "",
+    "Cricket: Ranji Trophy.",
+    "Volleyball is wrong.",
+    "Kabaddi is wrong."
+   ],
+   "src": "SSC MTS 2021 analysis",
+   "id": "bk-20261203-25",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of CEASE.",
+   "o": [
+    "Stop",
+    "Start",
+    "Grow",
+    "Shout"
+   ],
+   "a": 0,
+   "e": "Cease means stop.",
+   "ml": "Cease = നിർത്തുക.",
+   "w": [
+    "",
+    "Start is the opposite.",
+    "Grow is different.",
+    "Shout is different."
+   ],
+   "id": "bk-20261203-26",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of WEARY.",
+   "o": [
+    "Tired",
+    "Fresh",
+    "Angry",
+    "Happy"
+   ],
+   "a": 0,
+   "e": "Weary means very tired.",
+   "ml": "Weary = ക്ഷീണിച്ച.",
+   "w": [
+    "",
+    "Fresh is the opposite.",
+    "Angry is different.",
+    "Happy is different."
+   ],
+   "id": "bk-20261203-27",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of CONQUER.",
+   "o": [
+    "Defeat",
+    "Lose",
+    "Escape",
+    "Help"
+   ],
+   "a": 0,
+   "e": "Conquer means defeat or take control.",
+   "ml": "Conquer = കീഴടക്കുക.",
+   "w": [
+    "",
+    "Lose is the opposite.",
+    "Escape is different.",
+    "Help is different."
+   ],
+   "id": "bk-20261203-28",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of ANCESTOR.",
+   "o": [
+    "Descendant",
+    "Forefather",
+    "Elder",
+    "Parent"
+   ],
+   "a": 0,
+   "e": "An ancestor came before you in the family. A descendant comes after.",
+   "ml": "Ancestor ↔ Descendant.",
+   "w": [
+    "",
+    "Forefather is a synonym.",
+    "Elder is close.",
+    "Parent is close."
+   ],
+   "id": "bk-20261203-29",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of MAXIMUM.",
+   "o": [
+    "Minimum",
+    "Most",
+    "Highest",
+    "Total"
+   ],
+   "a": 0,
+   "e": "The opposite of maximum is minimum.",
+   "ml": "Maximum ↔ Minimum.",
+   "w": [
+    "",
+    "Most is close in meaning.",
+    "Highest is close in meaning.",
+    "Total is different."
+   ],
+   "id": "bk-20261203-30",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of EXPORT.",
+   "o": [
+    "Import",
+    "Send",
+    "Trade",
+    "Sell"
+   ],
+   "a": 0,
+   "e": "Export = send goods out. Import = bring goods in.",
+   "ml": "Export ↔ Import.",
+   "w": [
+    "",
+    "Send is close.",
+    "Trade is general.",
+    "Sell is close."
+   ],
+   "id": "bk-20261203-31",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He is elder than me.\"",
+   "o": [
+    "older than",
+    "eldest than",
+    "more elder than",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "Use \"older than\" for comparison. \"Elder\" is used before a noun (my elder brother).",
+   "ml": "older than.",
+   "w": [
+    "",
+    "\"Eldest\" is superlative.",
+    "\"More elder\" is wrong.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261203-32",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"I have seen this film last week.\"",
+   "o": [
+    "saw",
+    "have saw",
+    "had see",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Last week\" is a finished past time, so use simple past: saw.",
+   "ml": "last week → saw.",
+   "w": [
+    "",
+    "\"Have saw\" is wrong grammar.",
+    "\"Had see\" is wrong grammar.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261203-33",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"Unless you do not work hard, you will fail.\"",
+   "o": [
+    "Unless you work hard",
+    "If you do not work hard not",
+    "Until you do not work",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Unless\" already means \"if not\". Do not add \"not\".",
+   "ml": "Unless + not ഒരുമിച്ച് വേണ്ട.",
+   "w": [
+    "",
+    "That is wrong.",
+    "\"Until\" changes the meaning.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261203-34",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: O…",
+   "o": [
+    "Occasion",
+    "Ocassion",
+    "Occassion",
+    "Ocasion"
+   ],
+   "a": 0,
+   "e": "Occasion: double c, single s.",
+   "ml": "Occasion — cc, s.",
+   "w": [
+    "",
+    "It needs double c.",
+    "It has single s.",
+    "It needs double c."
+   ],
+   "id": "bk-20261203-35",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (embarrass): E…",
+   "o": [
+    "Embarrass",
+    "Embarass",
+    "Embarras",
+    "Emberrass"
+   ],
+   "a": 0,
+   "e": "Embarrass: double r and double s.",
+   "ml": "Embarrass — rr, ss.",
+   "w": [
+    "",
+    "It needs double r.",
+    "It needs double r and double s.",
+    "It is \"bar\", not \"ber\"."
+   ],
+   "id": "bk-20261203-36",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: C…",
+   "o": [
+    "Committee",
+    "Commitee",
+    "Comittee",
+    "Commitie"
+   ],
+   "a": 0,
+   "e": "Committee: double m, double t, double e.",
+   "ml": "Committee — mm, tt, ee.",
+   "w": [
+    "",
+    "It needs double t.",
+    "It needs double m.",
+    "It ends in -ttee."
+   ],
+   "id": "bk-20261203-37",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"a white elephant\" means:",
+   "o": [
+    "Something costly but useless",
+    "A rare animal",
+    "A peaceful person",
+    "A big success"
+   ],
+   "a": 0,
+   "e": "A white elephant costs a lot to keep but gives little use.",
+   "ml": "ചെലവേറിയതും ഉപയോഗമില്ലാത്തതും.",
+   "w": [
+    "",
+    "It is not about animals.",
+    "It is not about people.",
+    "It is the opposite."
+   ],
+   "id": "bk-20261203-38",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"at the eleventh hour\" means:",
+   "o": [
+    "At the last moment",
+    "Very early",
+    "At night",
+    "On time"
+   ],
+   "a": 0,
+   "e": "\"At the eleventh hour\" means at the last possible moment.",
+   "ml": "അവസാന നിമിഷം.",
+   "w": [
+    "",
+    "It is the opposite.",
+    "It is not about night.",
+    "It means late, not on time."
+   ],
+   "id": "bk-20261203-39",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to turn over a new leaf\" means:",
+   "o": [
+    "To change and become better",
+    "To read a book",
+    "To plant a tree",
+    "To give up"
+   ],
+   "a": 0,
+   "e": "It means to start behaving in a better way.",
+   "ml": "പുതിയ നല്ല തുടക്കം.",
+   "w": [
+    "",
+    "It is not about books.",
+    "It is not about trees.",
+    "It is not about giving up."
+   ],
+   "id": "bk-20261203-40",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"Each of the players have a bat.\"",
+   "o": [
+    "have",
+    "Each of",
+    "the players",
+    "a bat"
+   ],
+   "a": 0,
+   "e": "\"Each of\" takes a singular verb: has.",
+   "ml": "Each → has.",
+   "w": [
+    "",
+    "\"Each of\" is correct.",
+    "\"the players\" is correct.",
+    "\"a bat\" is correct."
+   ],
+   "id": "bk-20261203-41",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"I am going to the school by foot.\"",
+   "o": [
+    "by foot",
+    "I am going",
+    "to the school",
+    "No error"
+   ],
+   "a": 0,
+   "e": "We say \"on foot\", not \"by foot\".",
+   "ml": "on foot.",
+   "w": [
+    "",
+    "\"I am going\" is correct.",
+    "\"to the school\" is fine.",
+    "There is an error."
+   ],
+   "id": "bk-20261203-42",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He discussed about the problem.\"",
+   "o": [
+    "about",
+    "He",
+    "discussed",
+    "the problem"
+   ],
+   "a": 0,
+   "e": "\"Discuss\" takes no \"about\": He discussed the problem.",
+   "ml": "discuss — about വേണ്ട.",
+   "w": [
+    "",
+    "\"He\" is correct.",
+    "\"discussed\" is correct.",
+    "\"the problem\" is correct."
+   ],
+   "id": "bk-20261203-43",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who loves books is a:",
+   "o": [
+    "Bibliophile",
+    "Philanthropist",
+    "Pessimist",
+    "Linguist"
+   ],
+   "a": 0,
+   "e": "A bibliophile loves books.",
+   "ml": "പുസ്തക പ്രേമി = Bibliophile.",
+   "w": [
+    "",
+    "A philanthropist helps others with money.",
+    "A pessimist expects the worst.",
+    "A linguist studies languages."
+   ],
+   "id": "bk-20261203-44",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A government by the people is a:",
+   "o": [
+    "Democracy",
+    "Monarchy",
+    "Dictatorship",
+    "Autocracy"
+   ],
+   "a": 0,
+   "e": "In a democracy, people choose their government.",
+   "ml": "ജനാധിപത്യം = Democracy.",
+   "w": [
+    "",
+    "A monarchy has a king or queen.",
+    "A dictatorship has one ruler with full power.",
+    "Autocracy is one-person rule."
+   ],
+   "id": "bk-20261203-45",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "Fear of heights is called:",
+   "o": [
+    "Acrophobia",
+    "Hydrophobia",
+    "Claustrophobia",
+    "Xenophobia"
+   ],
+   "a": 0,
+   "e": "Acrophobia = fear of heights.",
+   "ml": "ഉയരത്തോടുള്ള ഭയം = Acrophobia.",
+   "w": [
+    "",
+    "Hydrophobia is fear of water.",
+    "Claustrophobia is fear of closed spaces.",
+    "Xenophobia is fear of foreigners."
+   ],
+   "id": "bk-20261203-46",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The sun rises ____ the east.",
+   "o": [
+    "in",
+    "from",
+    "at",
+    "on"
+   ],
+   "a": 0,
+   "e": "We say \"rises in the east\".",
+   "ml": "in the east.",
+   "w": [
+    "",
+    "\"From\" is a common mistake.",
+    "\"At\" is wrong.",
+    "\"On\" is wrong."
+   ],
+   "id": "bk-20261203-47",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "She is senior ____ me by two years.",
+   "o": [
+    "to",
+    "than",
+    "from",
+    "over"
+   ],
+   "a": 0,
+   "e": "\"Senior\" and \"junior\" take \"to\".",
+   "ml": "senior to.",
+   "w": [
+    "",
+    "\"Than\" is wrong with senior.",
+    "\"From\" is wrong.",
+    "\"Over\" is wrong."
+   ],
+   "id": "bk-20261203-48",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "She is afraid ____ dogs.",
+   "o": [
+    "of",
+    "from",
+    "with",
+    "by"
+   ],
+   "a": 0,
+   "e": "We say \"afraid of\".",
+   "ml": "afraid of.",
+   "w": [
+    "",
+    "\"From\" is a common mistake.",
+    "\"With\" is wrong.",
+    "\"By\" is wrong."
+   ],
+   "id": "bk-20261203-49",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "English",
+   "t": "Para jumble",
+   "q": "Arrange: P = he went to the shop, Q = Ravi was hungry, R = and bought some bread, S = so",
+   "o": [
+    "QSPR",
+    "PQRS",
+    "SQPR",
+    "QPSR"
+   ],
+   "a": 0,
+   "e": "Ravi was hungry, so he went to the shop and bought some bread.",
+   "ml": "Q-S-P-R.",
+   "w": [
+    "",
+    "Starts in the wrong place.",
+    "\"So\" cannot come first.",
+    "\"So\" must come before the result."
+   ],
+   "id": "bk-20261203-50",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Syllogism",
+   "q": "Statements: All dogs are animals. All animals are living things. Conclusion: I. All dogs are living things. II. All living things are dogs.",
+   "o": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "a": 0,
+   "e": "Dogs → animals → living things, so I follows. II reverses it, so it does not follow.",
+   "ml": "I ശരി, II തെറ്റ്.",
+   "w": [
+    "",
+    "II reverses the statement.",
+    "II does not follow.",
+    "I does follow."
+   ],
+   "id": "bk-20261203-51",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Syllogism",
+   "q": "Statements: Some pens are blue. All blue things are bright. Conclusion: I. Some pens are bright. II. All pens are bright.",
+   "o": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "a": 0,
+   "e": "The blue pens are bright, so some pens are bright. We do not know about all pens.",
+   "ml": "ചില pens bright — I മാത്രം.",
+   "w": [
+    "",
+    "II is too big a claim.",
+    "II does not follow.",
+    "I does follow."
+   ],
+   "id": "bk-20261203-52",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Syllogism",
+   "q": "Statements: No cat is a dog. All dogs are pets. Conclusion: I. No cat is a pet. II. Some pets are dogs.",
+   "o": [
+    "Only II follows",
+    "Only I follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "a": 0,
+   "e": "All dogs are pets, so some pets are dogs (II). Cats could still be pets, so I does not follow.",
+   "ml": "II മാത്രം.",
+   "w": [
+    "",
+    "Cats may still be pets.",
+    "I does not follow.",
+    "II does follow."
+   ],
+   "id": "bk-20261203-53",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Syllogism",
+   "q": "Statements: All roses are flowers. Some flowers are red. Conclusion: I. Some roses are red. II. All flowers are roses.",
+   "o": [
+    "Neither follows",
+    "Only I follows",
+    "Only II follows",
+    "Both follow"
+   ],
+   "a": 0,
+   "e": "The red flowers may or may not be roses. II reverses the first statement.",
+   "ml": "രണ്ടും ശരിയല്ല.",
+   "w": [
+    "",
+    "The red flowers may not be roses.",
+    "II reverses the statement.",
+    "Neither is sure."
+   ],
+   "id": "bk-20261203-54",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Order and ranking",
+   "q": "In a class of 40, Anu is 15th from the top. What is her rank from the bottom?",
+   "o": [
+    "26th",
+    "25th",
+    "27th",
+    "24th"
+   ],
+   "a": 0,
+   "e": "From bottom = 40 − 15 + 1 = 26.",
+   "ml": "40 − 15 + 1 = 26.",
+   "w": [
+    "",
+    "You forgot +1.",
+    "You added 2.",
+    "You subtracted 1."
+   ],
+   "id": "bk-20261203-55",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Order and ranking",
+   "q": "A is taller than B. C is taller than A. D is shorter than B. Who is the tallest?",
+   "o": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "a": 0,
+   "e": "Order: C > A > B > D. C is the tallest.",
+   "ml": "C > A > B > D.",
+   "w": [
+    "",
+    "A is second.",
+    "B is third.",
+    "D is the shortest."
+   ],
+   "id": "bk-20261203-56",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Order and ranking",
+   "q": "In a row, Ram is 10th from the left and Shyam is 6th from the right. There are 3 people between them. How many people are in the row?",
+   "o": [
+    "19",
+    "18",
+    "20",
+    "16"
+   ],
+   "a": 0,
+   "e": "10 + 3 + 6 = 19.",
+   "ml": "10 + 3 + 6 = 19.",
+   "w": [
+    "",
+    "Check the 3 people in between.",
+    "You added 1 extra.",
+    "You missed the middle people."
+   ],
+   "id": "bk-20261203-57",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Time and work",
+   "q": "A can do a job in 10 days and B in 15 days. Together they finish it in:",
+   "o": [
+    "6 days",
+    "12.5 days",
+    "25 days",
+    "5 days"
+   ],
+   "a": 0,
+   "e": "Together = (10 × 15) ÷ (10 + 15) = 150 ÷ 25 = 6 days.",
+   "ml": "10×15 ÷ 25 = 6.",
+   "w": [
+    "",
+    "12.5 is the average.",
+    "25 is the sum.",
+    "5 is wrong."
+   ],
+   "id": "bk-20261203-58",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Time and work",
+   "q": "A can do a job in 12 days and B in 24 days. Together they take:",
+   "o": [
+    "8 days",
+    "18 days",
+    "6 days",
+    "36 days"
+   ],
+   "a": 0,
+   "e": "(12 × 24) ÷ 36 = 8 days.",
+   "ml": "12×24 ÷ 36 = 8.",
+   "w": [
+    "",
+    "18 is the average.",
+    "6 is wrong.",
+    "36 is the sum."
+   ],
+   "id": "bk-20261203-59",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Time and work",
+   "q": "A and B together finish a job in 20 days. A alone takes 30 days. B alone takes:",
+   "o": [
+    "60 days",
+    "50 days",
+    "10 days",
+    "40 days"
+   ],
+   "a": 0,
+   "e": "B = (20 × 30) ÷ (30 − 20) = 600 ÷ 10 = 60 days.",
+   "ml": "20×30 ÷ 10 = 60.",
+   "w": [
+    "",
+    "50 is the sum.",
+    "10 is the difference.",
+    "40 is wrong."
+   ],
+   "id": "bk-20261203-60",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Speed and distance",
+   "q": "54 km/h is how many metres per second?",
+   "o": [
+    "15 m/s",
+    "18 m/s",
+    "12 m/s",
+    "20 m/s"
+   ],
+   "a": 0,
+   "e": "km/h × 5/18 = m/s. 54 × 5 ÷ 18 = 15.",
+   "ml": "54 × 5/18 = 15.",
+   "w": [
+    "",
+    "18 is wrong.",
+    "12 is wrong.",
+    "20 is 72 km/h."
+   ],
+   "id": "bk-20261203-61",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Speed and distance",
+   "q": "A train 150 m long at 72 km/h crosses a 250 m platform in:",
+   "o": [
+    "20 seconds",
+    "10 seconds",
+    "25 seconds",
+    "15 seconds"
+   ],
+   "a": 0,
+   "e": "72 km/h = 20 m/s. Distance = 150 + 250 = 400 m. Time = 400 ÷ 20 = 20 s.",
+   "ml": "400 ÷ 20 = 20 s.",
+   "w": [
+    "",
+    "10 s uses only the train length (or only part of the distance).",
+    "25 s is wrong.",
+    "15 s is wrong."
+   ],
+   "id": "bk-20261203-62",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Speed and distance",
+   "q": "A car goes 240 km in 4 hours. Its speed is:",
+   "o": [
+    "60 km/h",
+    "40 km/h",
+    "80 km/h",
+    "960 km/h"
+   ],
+   "a": 0,
+   "e": "Speed = 240 ÷ 4 = 60 km/h.",
+   "ml": "240 ÷ 4 = 60.",
+   "w": [
+    "",
+    "40 is wrong.",
+    "80 is wrong.",
+    "960 is 240 × 4."
+   ],
+   "id": "bk-20261203-63",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Data interpretation",
+   "q": "Sales in 4 months: 40, 50, 60, 70 (in units). What is the average sale?",
+   "o": [
+    "55",
+    "50",
+    "60",
+    "220"
+   ],
+   "a": 0,
+   "e": "(40 + 50 + 60 + 70) ÷ 4 = 220 ÷ 4 = 55.",
+   "ml": "220 ÷ 4 = 55.",
+   "w": [
+    "",
+    "50 is wrong.",
+    "60 is wrong.",
+    "220 is the total."
+   ],
+   "id": "bk-20261203-64",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "Quant",
+   "t": "Data interpretation",
+   "q": "Sales were 40 units in January and 60 in March. What is the percentage increase?",
+   "o": [
+    "50%",
+    "20%",
+    "33.3%",
+    "150%"
+   ],
+   "a": 0,
+   "e": "Increase = 20. 20 ÷ 40 × 100 = 50%.",
+   "ml": "20/40 = 50%.",
+   "w": [
+    "",
+    "20 is the increase in units.",
+    "33.3% divides by 60.",
+    "150% is 60 as a % of 40."
+   ],
+   "id": "bk-20261203-65",
+   "added": "2026-12-03"
   }
  ],
  "vocab": [
@@ -14468,6 +15923,46 @@
    "syn": "average",
    "ant": "excellent",
    "ex": "The film was mediocre."
+  },
+  {
+   "w": "Adamant",
+   "m": "refusing to change your mind",
+   "ml": "വാശിയുള്ള",
+   "syn": "firm",
+   "ant": "flexible",
+   "ex": "He was adamant that he was right."
+  },
+  {
+   "w": "Benign",
+   "m": "gentle and kind; not harmful",
+   "ml": "നിരുപദ്രവമായ",
+   "syn": "harmless",
+   "ant": "harmful",
+   "ex": "The doctor said the lump was benign."
+  },
+  {
+   "w": "Cordial",
+   "m": "warm and friendly",
+   "ml": "സൗഹാർദ്ദപരമായ",
+   "syn": "friendly",
+   "ant": "hostile",
+   "ex": "They had a cordial meeting."
+  },
+  {
+   "w": "Elated",
+   "m": "very happy and excited",
+   "ml": "അതിയായി സന്തോഷിച്ച",
+   "syn": "thrilled",
+   "ant": "sad",
+   "ex": "She was elated with her result."
+  },
+  {
+   "w": "Futile",
+   "m": "having no result; useless",
+   "ml": "വ്യർത്ഥമായ",
+   "syn": "useless",
+   "ant": "useful",
+   "ex": "It is futile to worry about the past."
   }
  ],
  "idioms": [
@@ -14655,6 +16150,16 @@
    "i": "Keep your fingers crossed",
    "m": "To hope for good luck",
    "ml": "ഭാഗ്യത്തിനായി പ്രതീക്ഷിക്കുക"
+  },
+  {
+   "i": "Hit the sack",
+   "m": "To go to bed",
+   "ml": "ഉറങ്ങാൻ പോകുക"
+  },
+  {
+   "i": "Call it a day",
+   "m": "To stop working for the day",
+   "ml": "ഇന്നത്തെ ജോലി നിർത്തുക"
   }
  ],
  "ows": [
@@ -14809,6 +16314,14 @@
   {
    "p": "A place where dead bodies are kept for a short time",
    "w": "Mortuary"
+  },
+  {
+   "p": "A list of books used in writing",
+   "w": "Bibliography"
+  },
+  {
+   "p": "A person who eats too much",
+   "w": "Glutton"
   }
  ],
  "spell": [
@@ -15872,6 +17385,67 @@
      "ml": "earn money."
     }
    ]
+  },
+  {
+   "id": "cz-20261203",
+   "p": "3 December is the International Day of Persons with Disabilities. On this day people (1) how to make life easier for everyone. A ramp at a building helps a person who (2) a wheelchair. Extra time in an exam helps a student who reads (3). Simple words help many people (4) better. When we remove these barriers, everyone can (5) part fully.",
+   "b": [
+    {
+     "o": [
+      "think about",
+      "forget",
+      "hide",
+      "sell"
+     ],
+     "a": 0,
+     "e": "People \"think about\" how to make life easier.",
+     "ml": "think about."
+    },
+    {
+     "o": [
+      "uses",
+      "makes",
+      "sells",
+      "breaks"
+     ],
+     "a": 0,
+     "e": "A person \"uses\" a wheelchair.",
+     "ml": "uses a wheelchair."
+    },
+    {
+     "o": [
+      "slowly",
+      "fastly",
+      "slow",
+      "slowness"
+     ],
+     "a": 0,
+     "e": "An adverb describes \"reads\": slowly. \"Fastly\" is not a word.",
+     "ml": "reads slowly."
+    },
+    {
+     "o": [
+      "understand",
+      "understood",
+      "understanding",
+      "understands"
+     ],
+     "a": 0,
+     "e": "\"Help people understand\" uses the base verb.",
+     "ml": "help + understand."
+    },
+    {
+     "o": [
+      "take",
+      "took",
+      "taken",
+      "takes"
+     ],
+     "a": 0,
+     "e": "\"Can take part\" uses the base verb.",
+     "ml": "can take part."
+    }
+   ]
   }
  ],
  "rc": [
@@ -16490,6 +18064,72 @@
      "a": 0,
      "e": "The whole passage is about the BSF and its work.",
      "ml": "BSF-നെക്കുറിച്ച്."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261203",
+   "p": "Abdul Kalam was born in Rameswaram, Tamil Nadu, in 1931. His family was not rich, so as a boy he sold newspapers to help them. He studied hard and became a scientist. He worked on India's rockets and missiles, and people called him the \"Missile Man of India\". In 2002 he became the 11th President of India. He loved talking to students and asked them to dream big. His book \"Wings of Fire\" tells his life story.",
+   "qs": [
+    {
+     "q": "Where was Abdul Kalam born?",
+     "o": [
+      "Rameswaram",
+      "Chennai",
+      "Madurai",
+      "Delhi"
+     ],
+     "a": 0,
+     "e": "The first line says Rameswaram, Tamil Nadu.",
+     "ml": "രാമേശ്വരം."
+    },
+    {
+     "q": "Why did he sell newspapers as a boy?",
+     "o": [
+      "To help his family",
+      "To buy books",
+      "To become famous",
+      "For a school project"
+     ],
+     "a": 0,
+     "e": "His family was not rich, so he helped them.",
+     "ml": "കുടുംബത്തെ സഹായിക്കാൻ."
+    },
+    {
+     "q": "Kalam was called the:",
+     "o": [
+      "Missile Man of India",
+      "Iron Man of India",
+      "Father of the Nation",
+      "Nightingale of India"
+     ],
+     "a": 0,
+     "e": "The passage says \"Missile Man of India\".",
+     "ml": "മിസൈൽ മാൻ."
+    },
+    {
+     "q": "He became the ____ President of India.",
+     "o": [
+      "11th",
+      "10th",
+      "12th",
+      "1st"
+     ],
+     "a": 0,
+     "e": "The passage says 11th President in 2002.",
+     "ml": "11-ാം രാഷ്ട്രപതി."
+    },
+    {
+     "q": "What does \"dream big\" mean here?",
+     "o": [
+      "Have high goals",
+      "Sleep a lot",
+      "Have bad dreams",
+      "Forget your goals"
+     ],
+     "a": 0,
+     "e": "To dream big means to aim high.",
+     "ml": "വലിയ ലക്ഷ്യങ്ങൾ."
     }
    ]
   }

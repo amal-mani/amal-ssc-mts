@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "exam": "SSC MTS 2025, held 4–19 February 2026",
  "sources": [
   {
@@ -241,6 +241,11 @@
    "date": "2026-12-02",
    "exam": "SSC MTS 2022 (May 2023)",
    "what": "past-year pattern for 2022 added (2 May 2023)"
+  },
+  {
+   "date": "2026-12-03",
+   "exam": "SSC MTS 2021 (July 2022)",
+   "what": "past-year pattern for 2021 added (7 July 2022 shift 1)"
   }
  ],
  "years": {
@@ -1001,6 +1006,103 @@
    "note": "The page gives Maths for shift 1 only; Reasoning and English have no shift label. GA has only the History count, so the rest is a topic list.",
    "src": [
     "https://mahabharti.in/exam/?p=7471"
+   ]
+  },
+  "2021": {
+   "exam": "SSC MTS 2021, held in July 2022 (old one-paper pattern); data from 7 July 2022 shift 1",
+   "Quant": [
+    [
+     "Data interpretation",
+     5
+    ],
+    [
+     "Mensuration",
+     4
+    ],
+    [
+     "Time and work",
+     3
+    ],
+    [
+     "Speed and distance",
+     3
+    ],
+    [
+     "Profit and loss",
+     2
+    ],
+    [
+     "Simplification",
+     2
+    ],
+    [
+     "Algebra",
+     2
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Analogy",
+     4
+    ],
+    [
+     "Order and ranking",
+     3
+    ],
+    [
+     "Syllogism",
+     2
+    ],
+    [
+     "Number series",
+     2
+    ],
+    [
+     "Dictionary order",
+     2
+    ],
+    [
+     "Coding-decoding",
+     2
+    ]
+   ],
+   "GA": [],
+   "English": [
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Synonyms and antonyms",
+     4
+    ],
+    [
+     "Sentence improvement",
+     3
+    ],
+    [
+     "Spelling",
+     3
+    ],
+    [
+     "Error spotting",
+     2
+    ],
+    [
+     "Idioms",
+     2
+    ]
+   ],
+   "gaKinds": [
+    "Static GK",
+    "Current affairs from the past 6–8 months",
+    "Books and authors",
+    "Medieval history",
+    "Art and dance"
+   ],
+   "note": "These are the website's estimates for one shift; it gives no GA counts. The topic list matches 2022 and 2023 closely: Analogy, Order and ranking, Dictionary order, DI, Mensuration and Cloze come up every year.",
+   "src": [
+    "https://www.collegedekho.com/news/ssc-mts-7th-july-2022-question-paper-analysis-28143"
    ]
   }
  }
