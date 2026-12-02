@@ -1,6 +1,345 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "cat": "Polity",
+     "title": "Lok Sabha passes the 132nd Amendment Bill",
+     "text": "On 1 December the Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026, with the Delimitation (Second) Bill. The vote was 363 for and 166 against. The bills deal with redrawing seats and 33% reservation for women. The Rajya Sabha takes them up next.",
+     "gk": "A Constitution amendment needs a special majority in each House (Article 368)."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Jagannath Nayak is the new DRDO Chairperson",
+     "text": "Jagannath Nayak was appointed DRDO Chairperson on 1 December. He was earlier Director General (Missiles and Strategic Systems), Hyderabad. The post was empty after Dr Samir V. Kamat's term ended in May 2026.",
+     "gk": "DRDO = Defence Research and Development Organisation, set up in 1958. HQ: New Delhi."
+    },
+    {
+     "cat": "States",
+     "title": "Maharashtra's second woman Chief Secretary",
+     "text": "Manisha Patankar-Mhaiskar, a 1992-batch IAS officer, became Chief Secretary of Maharashtra. She was Additional Chief Secretary (Home). She is the state's second woman Chief Secretary, after Sujata Saunik. She took over from Rajesh Aggarwal.",
+     "gk": "The Chief Secretary is the top IAS officer of a state.",
+     "state": "Maharashtra"
+    },
+    {
+     "cat": "States",
+     "title": "27th Hornbill Festival opens at Kisama",
+     "text": "President Droupadi Murmu opened the 27th Hornbill Festival at Kisama Heritage Village on 1 December.",
+     "gk": "Hornbill Festival: Nagaland, 1–10 December every year.",
+     "state": "Nagaland"
+    },
+    {
+     "cat": "States",
+     "title": "B. Savitha Shri wins World Junior girls' chess title",
+     "text": "B. Savitha Shri from Chennai won the girls' title at the FIDE World Junior (Under-20) Championship in Caracas, Venezuela. She scored 9.5 out of 11 and did not lose a game.",
+     "gk": "FIDE = the world chess body. Its HQ is in Lausanne, Switzerland.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "States",
+     "title": "Oil India to look for critical minerals in Arunachal",
+     "text": "Oil India Limited signed an MoU with the Centre for Earth Sciences and Himalayan Studies to explore critical minerals such as graphite and vanadium in Arunachal Pradesh.",
+     "gk": "Oil India's HQ is at Duliajan, Assam. Graphite is used in batteries.",
+     "state": "Arunachal Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "MRSAM missile repair centre opens at Gurugram",
+     "text": "MoS Defence Sanjay Seth opened an MRSAM Resilience and Innovation Centre at Gurugram for repair and upkeep of the India–Israel MRSAM missile system.",
+     "gk": "MRSAM = Medium Range Surface to Air Missile.",
+     "state": "Haryana"
+    },
+    {
+     "cat": "States",
+     "title": "Stubble burning season ends: Punjab has most fires",
+     "text": "The 2026 paddy stubble burning season ended with 7,682 farm fires. Punjab had 7,206 of them. Fires were 90.2% fewer than in 2021, but 26.3% more than in 2025.",
+     "gk": "Stubble burning in Punjab and Haryana adds to Delhi's winter smog.",
+     "state": "Punjab"
+    },
+    {
+     "cat": "Economy",
+     "title": "GST collection in November: ₹2.16 lakh crore",
+     "text": "Gross GST collection in November 2026 was about ₹2.16 lakh crore, 27.2% more than a year ago. Net collection was about ₹1.78 lakh crore.",
+     "gk": "The GST Council is chaired by the Union Finance Minister."
+    },
+    {
+     "cat": "Banking",
+     "title": "UPI in November: ₹31.13 lakh crore",
+     "text": "UPI handled 24.72 billion transactions worth ₹31.13 lakh crore in November 2026. October was the record month (₹31.53 lakh crore).",
+     "gk": "UPI is run by NPCI (National Payments Corporation of India), set up in 2008."
+    },
+    {
+     "cat": "Economy",
+     "title": "Singapore Airlines to put ₹8,700 crore into Air India",
+     "text": "Singapore Airlines approved up to ₹8,700 crore for Air India to keep its 25.1% stake. Tata Sons will put in ₹23,000 crore.",
+     "gk": "Air India was taken over by the Tata group in January 2022."
+    },
+    {
+     "cat": "Reports",
+     "title": "World Bank: extreme poverty in India fell to 2.6%",
+     "text": "Using World Bank data, the government said extreme poverty ($3 a day) fell from 27.1% in 2011 to 2.6% in 2023. About 30.7 crore people came out of extreme poverty.",
+     "gk": "The World Bank's HQ is in Washington, D.C."
+    },
+    {
+     "cat": "Reports",
+     "title": "India has 113 crore internet users",
+     "text": "TRAI's report for July–September 2026 says India has 1,133.54 million internet subscribers. Broadband users: 1,107.68 million.",
+     "gk": "TRAI = Telecom Regulatory Authority of India (1997)."
+    },
+    {
+     "cat": "International",
+     "title": "India–Denmark Joint Action Plan 2027–2031",
+     "text": "India and Denmark adopted a Joint Action Plan for 2027–2031 at their 5th Joint Commission meeting in New Delhi. It builds on their Green Strategic Partnership of 2020.",
+     "gk": "Denmark's capital is Copenhagen. Currency: Danish krone."
+    },
+    {
+     "cat": "International",
+     "title": "Oxford Word of the Year 2026: 'Slopaganda'",
+     "text": "Oxford University Press named 'Slopaganda' its Word of the Year 2026. The 2025 word was 'Rage Bait'.",
+     "gk": "OUP is part of the University of Oxford, UK."
+    },
+    {
+     "cat": "Science",
+     "title": "Chandrayaan-5 rover model shown in Japan",
+     "text": "Japan's space agency JAXA showed a model of the Chandrayaan-5/LUPEX rover. The 420 kg rover will look for water-ice near the Moon's south pole. Launch is planned for 2028. It is a joint ISRO–JAXA mission.",
+     "gk": "Chandrayaan-3 landed near the Moon's south pole on 23 August 2023."
+    },
+    {
+     "cat": "Sports",
+     "title": "India draw second Test in New Zealand",
+     "text": "The second Test at Hagley Oval, Christchurch, was drawn because of rain. The series ended 0-0, so India did not lose a series in New Zealand for the first time since 2009.",
+     "gk": "Hagley Oval is in Christchurch, New Zealand."
+    },
+    {
+     "cat": "Sports",
+     "title": "Abhinav Bindra joins 'Athletes for Peace' council",
+     "text": "Olympic champion Abhinav Bindra joined the council of 'Athletes for Peace', started by Thomas Bach. Ban Ki-moon is the council chair.",
+     "gk": "Bindra won India's first individual Olympic gold (shooting, Beijing 2008)."
+    },
+    {
+     "cat": "Awards",
+     "title": "National Awards for Divyangjan on 3 December",
+     "text": "President Droupadi Murmu gives the National Awards for Empowerment of Persons with Disabilities on 3 December, the International Day of Persons with Disabilities.",
+     "gk": "The Rights of Persons with Disabilities Act, 2016 lists 21 types of disability, including specific learning disabilities."
+    },
+    {
+     "cat": "Important days",
+     "title": "2 December: National Pollution Control Day",
+     "text": "National Pollution Control Day is on 2 December. It remembers the Bhopal gas tragedy of 2–3 December 1984. 2 December is also World Computer Literacy Day.",
+     "gk": "The gas that leaked at Bhopal was methyl isocyanate (MIC)."
+    },
+    {
+     "cat": "History",
+     "title": "2 December 1971: UAE formed",
+     "text": "The United Arab Emirates was formed on 2 December 1971. Sheikh Zayed bin Sultan Al Nahyan was its first President.",
+     "gk": "UAE capital: Abu Dhabi. Currency: dirham."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who was appointed DRDO Chairperson on 1 December 2026?",
+     "o": [
+      "Jagannath Nayak",
+      "Samir V. Kamat",
+      "Rajesh Kumar Singh",
+      "G. Satheesh Reddy"
+     ],
+     "a": 0,
+     "e": "Jagannath Nayak, earlier DG (Missiles and Strategic Systems), is the new Chairperson.",
+     "t": "Current affairs",
+     "ml": "DRDO ചെയർപേഴ്സൺ: ജഗന്നാഥ് നായക്.",
+     "w": [
+      "",
+      "Kamat's term ended in May 2026.",
+      "Rajesh Kumar Singh is Defence Secretary.",
+      "Satheesh Reddy was an earlier chief."
+     ]
+    },
+    {
+     "q": "Manisha Patankar-Mhaiskar became the Chief Secretary of which state?",
+     "o": [
+      "Maharashtra",
+      "Karnataka",
+      "Gujarat",
+      "Goa"
+     ],
+     "a": 0,
+     "e": "She is Maharashtra's second woman Chief Secretary.",
+     "t": "Current affairs",
+     "ml": "മഹാരാഷ്ട്ര ചീഫ് സെക്രട്ടറി.",
+     "w": [
+      "",
+      "Karnataka is wrong.",
+      "Gujarat is wrong.",
+      "Goa is wrong."
+     ]
+    },
+    {
+     "q": "The 27th Hornbill Festival was opened at Kisama by:",
+     "o": [
+      "President Droupadi Murmu",
+      "PM Narendra Modi",
+      "Vice President C.P. Radhakrishnan",
+      "Home Minister Amit Shah"
+     ],
+     "a": 0,
+     "e": "President Murmu opened it on 1 December.",
+     "t": "Current affairs",
+     "ml": "രാഷ്ട്രപതി ദ്രൗപദി മുർമു.",
+     "w": [
+      "",
+      "The PM did not open it.",
+      "The Vice President did not open it.",
+      "The Home Minister did not open it."
+     ]
+    },
+    {
+     "q": "B. Savitha Shri won the World Junior girls' chess title in which city?",
+     "o": [
+      "Caracas",
+      "Chennai",
+      "Lausanne",
+      "Baku"
+     ],
+     "a": 0,
+     "e": "The FIDE World Junior Championship 2026 was in Caracas, Venezuela.",
+     "t": "Current affairs",
+     "ml": "കാരക്കാസ്, വെനസ്വേല.",
+     "w": [
+      "",
+      "Chennai is her home city.",
+      "Lausanne has FIDE's HQ.",
+      "Baku is wrong."
+     ]
+    },
+    {
+     "q": "Which state had the most farm (stubble) fires in the 2026 season?",
+     "o": [
+      "Punjab",
+      "Haryana",
+      "Uttar Pradesh",
+      "Rajasthan"
+     ],
+     "a": 0,
+     "e": "Punjab had 7,206 of the 7,682 fires.",
+     "t": "Current affairs",
+     "ml": "പഞ്ചാബ്: 7,206.",
+     "w": [
+      "",
+      "Haryana had far fewer.",
+      "UP had far fewer.",
+      "Rajasthan had far fewer."
+     ]
+    },
+    {
+     "q": "Gross GST collection in November 2026 was about:",
+     "o": [
+      "₹2.16 lakh crore",
+      "₹1.78 lakh crore",
+      "₹31.13 lakh crore",
+      "₹2.5 lakh crore"
+     ],
+     "a": 0,
+     "e": "Gross GST was about ₹2.16 lakh crore, up 27.2%.",
+     "t": "Current affairs",
+     "ml": "₹2.16 ലക്ഷം കോടി.",
+     "w": [
+      "",
+      "₹1.78 lakh crore is net GST.",
+      "₹31.13 lakh crore is UPI value.",
+      "₹2.5 lakh crore is wrong."
+     ]
+    },
+    {
+     "q": "Oxford Word of the Year 2026 is:",
+     "o": [
+      "Slopaganda",
+      "Rage Bait",
+      "Doomerism",
+      "Microdrama"
+     ],
+     "a": 0,
+     "e": "OUP named 'Slopaganda'.",
+     "t": "Current affairs",
+     "ml": "സ്ലോപഗാണ്ട.",
+     "w": [
+      "",
+      "Rage Bait was 2025's word.",
+      "Doomerism was on the shortlist.",
+      "Microdrama was on the shortlist."
+     ]
+    },
+    {
+     "q": "The Chandrayaan-5/LUPEX mission is a joint mission of ISRO and:",
+     "o": [
+      "JAXA (Japan)",
+      "NASA (USA)",
+      "ESA (Europe)",
+      "Roscosmos (Russia)"
+     ],
+     "a": 0,
+     "e": "LUPEX is an ISRO–JAXA mission planned for 2028.",
+     "t": "Current affairs",
+     "ml": "ISRO + JAXA.",
+     "w": [
+      "",
+      "NASA is not part of it.",
+      "ESA is not part of it.",
+      "Roscosmos is not part of it."
+     ]
+    },
+    {
+     "q": "National Pollution Control Day (2 December) remembers the:",
+     "o": [
+      "Bhopal gas tragedy",
+      "Chernobyl disaster",
+      "Delhi smog of 2017",
+      "Ganga cleaning start"
+     ],
+     "a": 0,
+     "e": "It marks the Bhopal gas leak of 2–3 December 1984.",
+     "t": "Current affairs",
+     "ml": "ഭോപ്പാൽ വാതക ദുരന്തം.",
+     "w": [
+      "",
+      "Chernobyl was in 1986, in the USSR.",
+      "Not this one.",
+      "Not this one."
+     ]
+    },
+    {
+     "q": "The International Day of Persons with Disabilities is on:",
+     "o": [
+      "3 December",
+      "2 December",
+      "10 December",
+      "1 December"
+     ],
+     "a": 0,
+     "e": "3 December. India gives its National Awards for Divyangjan on this day.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 3.",
+     "w": [
+      "",
+      "2 December is Pollution Control Day.",
+      "10 December is Human Rights Day.",
+      "1 December is World AIDS Day."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 2 December 2026",
+     "url": "https://cracktarget.com/current-affairs-2-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 2 December 2026",
+     "url": "https://affairscloud.com/current-affairs-2-december-2026/"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [

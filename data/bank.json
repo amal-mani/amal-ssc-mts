@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -13600,6 +13600,72 @@
    ],
    "id": "bk-20261202-65",
    "added": "2026-12-02"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Who was Maharashtra's first woman Chief Secretary, before Manisha Patankar-Mhaiskar became the second?",
+   "o": [
+    "Sujata Saunik",
+    "Kiran Bedi",
+    "Nirmala Sitharaman",
+    "Rajesh Aggarwal"
+   ],
+   "a": 0,
+   "e": "Sujata Saunik was the first (July 2024 to June 2025).",
+   "ml": "ആദ്യ വനിതാ CS: സുജാത സൗനിക്.",
+   "w": [
+    "",
+    "Kiran Bedi was an IPS officer.",
+    "Sitharaman is a Union Minister.",
+    "Rajesh Aggarwal is a man; he was the CS before her."
+   ],
+   "id": "bk-st-20261203-1",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Oil India signed an MoU to look for graphite and vanadium in which state?",
+   "o": [
+    "Arunachal Pradesh",
+    "Jharkhand",
+    "Odisha",
+    "Rajasthan"
+   ],
+   "a": 0,
+   "e": "The MoU is for critical minerals in Arunachal Pradesh.",
+   "ml": "അരുണാചൽ പ്രദേശ്.",
+   "w": [
+    "",
+    "Jharkhand is wrong.",
+    "Odisha is wrong.",
+    "Rajasthan is wrong."
+   ],
+   "id": "bk-st-20261203-2",
+   "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "A new MRSAM missile repair and innovation centre opened in which city?",
+   "o": [
+    "Gurugram",
+    "Hyderabad",
+    "Bengaluru",
+    "Pune"
+   ],
+   "a": 0,
+   "e": "It opened at Gurugram, Haryana.",
+   "ml": "ഗുരുഗ്രാം, ഹരിയാന.",
+   "w": [
+    "",
+    "Hyderabad is wrong.",
+    "Bengaluru is wrong.",
+    "Pune is wrong."
+   ],
+   "id": "bk-st-20261203-3",
+   "added": "2026-12-03"
   }
  ],
  "vocab": [

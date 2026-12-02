@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-03",
  "note": "Governors and Chief Ministers checked from the Wikipedia lists of current governors and chief ministers on 29 Nov 2026. Festivals, dances, parks, revolts and firsts are fixed GK.",
  "src": [
   "https://en.wikipedia.org/wiki/List_of_current_Indian_governors",
@@ -783,6 +783,16 @@
    "name": "Acharya Devvrat",
    "now": "Governor of Gujarat (since July 2019)",
    "before": "Earlier Governor of Himachal Pradesh; promoter of natural farming"
+  },
+  {
+   "name": "Jagannath Nayak",
+   "now": "Chairperson, DRDO (from 1 December 2026)",
+   "before": "Director General (Missiles and Strategic Systems), DRDO, Hyderabad"
+  },
+  {
+   "name": "Manisha Patankar-Mhaiskar",
+   "now": "Chief Secretary of Maharashtra (from December 2026); the state's second woman Chief Secretary",
+   "before": "Additional Chief Secretary (Home), Maharashtra; 1992-batch IAS"
   }
  ],
  "firsts": [

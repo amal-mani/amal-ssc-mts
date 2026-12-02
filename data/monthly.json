@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 1 Dec)",
+   "name": "December 2026 (till 2 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -40,6 +40,36 @@
      "cat": "Sports",
      "title": "Italy win 4th straight Davis Cup",
      "text": "Beat Spain in Bologna."
+    },
+    {
+     "cat": "Polity",
+     "title": "Lok Sabha passes 132nd Amendment Bill",
+     "text": "363 for, 166 against. Delimitation and 33% women's reservation."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Jagannath Nayak: DRDO Chairperson",
+     "text": "Earlier DG (Missiles and Strategic Systems)."
+    },
+    {
+     "cat": "States",
+     "title": "Manisha Patankar-Mhaiskar: Maharashtra Chief Secretary",
+     "text": "Second woman CS of Maharashtra."
+    },
+    {
+     "cat": "States",
+     "title": "27th Hornbill Festival",
+     "text": "Opened by President Murmu at Kisama, Nagaland."
+    },
+    {
+     "cat": "Economy",
+     "title": "GST Nov 2026: ₹2.16 lakh crore",
+     "text": "Up 27.2%."
+    },
+    {
+     "cat": "International",
+     "title": "Oxford Word of the Year: Slopaganda",
+     "text": "2025: Rage Bait."
     }
    ],
    "quiz": [
@@ -137,6 +167,63 @@
       "Bengaluru is wrong.",
       "Hyderabad is wrong."
      ]
+    },
+    {
+     "q": "Who was appointed DRDO Chairperson on 1 December 2026?",
+     "o": [
+      "Jagannath Nayak",
+      "Samir V. Kamat",
+      "Rajesh Kumar Singh",
+      "G. Satheesh Reddy"
+     ],
+     "a": 0,
+     "e": "Jagannath Nayak, earlier DG (Missiles and Strategic Systems), is the new Chairperson.",
+     "t": "Current affairs",
+     "ml": "DRDO ചെയർപേഴ്സൺ: ജഗന്നാഥ് നായക്.",
+     "w": [
+      "",
+      "Kamat's term ended in May 2026.",
+      "Rajesh Kumar Singh is Defence Secretary.",
+      "Satheesh Reddy was an earlier chief."
+     ]
+    },
+    {
+     "q": "Manisha Patankar-Mhaiskar became the Chief Secretary of which state?",
+     "o": [
+      "Maharashtra",
+      "Karnataka",
+      "Gujarat",
+      "Goa"
+     ],
+     "a": 0,
+     "e": "She is Maharashtra's second woman Chief Secretary.",
+     "t": "Current affairs",
+     "ml": "മഹാരാഷ്ട്ര ചീഫ് സെക്രട്ടറി.",
+     "w": [
+      "",
+      "Karnataka is wrong.",
+      "Gujarat is wrong.",
+      "Goa is wrong."
+     ]
+    },
+    {
+     "q": "The 27th Hornbill Festival was opened at Kisama by:",
+     "o": [
+      "President Droupadi Murmu",
+      "PM Narendra Modi",
+      "Vice President C.P. Radhakrishnan",
+      "Home Minister Amit Shah"
+     ],
+     "a": 0,
+     "e": "President Murmu opened it on 1 December.",
+     "t": "Current affairs",
+     "ml": "രാഷ്ട്രപതി ദ്രൗപദി മുർമു.",
+     "w": [
+      "",
+      "The PM did not open it.",
+      "The Vice President did not open it.",
+      "The Home Minister did not open it."
+     ]
     }
    ],
    "sources": [
@@ -147,6 +234,14 @@
     {
      "name": "AffairsCloud, Current Affairs 1 December 2026",
      "url": "https://affairscloud.com/current-affairs-1-december-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 2 December 2026",
+     "url": "https://cracktarget.com/current-affairs-2-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 2 December 2026",
+     "url": "https://affairscloud.com/current-affairs-2-december-2026/"
     }
    ],
    "videos": [
