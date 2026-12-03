@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -15121,6 +15121,72 @@
    ],
    "id": "bk-20261203-65",
    "added": "2026-12-03"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Asom Diwas is observed in Assam on:",
+   "o": [
+    "2 December",
+    "1 December",
+    "15 January",
+    "14 April"
+   ],
+   "a": 0,
+   "e": "Asom Diwas is on 2 December, remembering Sukapha.",
+   "ml": "ഡിസംബർ 2.",
+   "w": [
+    "",
+    "1 December is Nagaland Statehood Day.",
+    "15 January is wrong.",
+    "14 April is Bohag Bihu time."
+   ],
+   "id": "bk-st-20261204-1",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The Toda people are a Particularly Vulnerable Tribal Group of which hills?",
+   "o": [
+    "Nilgiri hills",
+    "Garo hills",
+    "Khasi hills",
+    "Aravalli hills"
+   ],
+   "a": 0,
+   "e": "The Toda live in the Nilgiri hills, Tamil Nadu.",
+   "ml": "നീലഗിരി കുന്നുകൾ.",
+   "w": [
+    "",
+    "Garo hills are in Meghalaya.",
+    "Khasi hills are in Meghalaya.",
+    "Aravalli is in Rajasthan."
+   ],
+   "id": "bk-st-20261204-2",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "In which state is Devanahalli, where the BRAINZ AI zone will be built?",
+   "o": [
+    "Karnataka",
+    "Andhra Pradesh",
+    "Kerala",
+    "Goa"
+   ],
+   "a": 0,
+   "e": "Devanahalli is near Bengaluru, Karnataka.",
+   "ml": "കർണാടക.",
+   "w": [
+    "",
+    "AP is wrong.",
+    "Kerala is wrong.",
+    "Goa is wrong."
+   ],
+   "id": "bk-st-20261204-3",
+   "added": "2026-12-04"
   }
  ],
  "vocab": [

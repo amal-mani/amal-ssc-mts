@@ -1,6 +1,333 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "cat": "Reports",
+     "title": "India enters 'high human development' for the first time",
+     "text": "UNDP's Human Development Report 2026 puts India in the 'high human development' group for the first time. India's HDI for 2025 is 0.700. Life expectancy rose from 69.3 to 72.5 years (2015–2025).",
+     "gk": "HDI = Human Development Index. It is made by UNDP (United Nations Development Programme)."
+    },
+    {
+     "cat": "Polity",
+     "title": "Rajya Sabha takes up the 132nd Amendment Bill",
+     "text": "After the Lok Sabha passed it on 1 December (363 for, 166 against), the Rajya Sabha took up the Constitution (132nd Amendment) Bill on 2 December. PM Modi spoke in the Rajya Sabha. The bills deal with delimitation and 33% reservation for women.",
+     "gk": "The Rajya Sabha Chairman is the Vice President of India."
+    },
+    {
+     "cat": "Awards",
+     "title": "K. VijayRaghavan: first Indian Foreign Secretary of the Royal Society",
+     "text": "Scientist K. VijayRaghavan was appointed Foreign Secretary and Vice-President of the UK's Royal Society. He is the first Indian in this post. He was India's Principal Scientific Adviser (2018–2022).",
+     "gk": "The Royal Society is the UK's national science academy, set up in 1660."
+    },
+    {
+     "cat": "Sports",
+     "title": "Gagan Narang set to be IOA President",
+     "text": "Shooter Gagan Narang is set to be elected President of the Indian Olympic Association unopposed. He will be the first Olympic medallist to head the IOA. Anju Bobby George is set to be a Vice-President.",
+     "gk": "Gagan Narang won bronze in shooting at the London Olympics 2012."
+    },
+    {
+     "cat": "States",
+     "title": "Karnataka approves BRAINZ robotics and AI zone",
+     "text": "The Karnataka Cabinet approved BRAINZ (Bengaluru Robotics and AI Innovation Zone) at ₹997.50 crore in Devanahalli. It also approved a Karnataka AI University Act.",
+     "gk": "Devanahalli is near Kempegowda International Airport, Bengaluru.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "First Toda embroidery cluster in the Nilgiris",
+     "text": "The first Toda Embroidery Cluster was opened in the Nilgiris on 2 December. The Toda are a Particularly Vulnerable Tribal Group (PVTG) with about 2,002 people (2011 Census).",
+     "gk": "Toda embroidery (pukhoor) has a GI tag.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "States",
+     "title": "Asom Diwas: 2 December",
+     "text": "Assam observes Asom Diwas on 2 December. It remembers Chaolung Sukapha, who founded the Ahom kingdom in the 13th century.",
+     "gk": "The Ahoms ruled Assam for about 600 years. Lachit Borphukan was an Ahom general.",
+     "state": "Assam"
+    },
+    {
+     "cat": "States",
+     "title": "Aravalli panel: use a landscape plan, not only a height rule",
+     "text": "A Supreme Court committee said the Aravalli hills should be protected as one landscape, not only by a 100-metre height rule. The Aravallis cross Rajasthan, Haryana, Delhi and Gujarat.",
+     "gk": "Guru Shikhar (Mount Abu, Sirohi) is the highest peak of the Aravallis.",
+     "state": "Rajasthan"
+    },
+    {
+     "cat": "States",
+     "title": "CATCH 2.0 cancer AI challenge at Tata Memorial",
+     "text": "The second Cancer AI and Technology Challenge (CATCH 2.0) was launched at Tata Memorial Hospital, Mumbai, under the IndiaAI Mission and National Cancer Grid.",
+     "gk": "Tata Memorial Hospital is in Parel, Mumbai.",
+     "state": "Maharashtra"
+    },
+    {
+     "cat": "States",
+     "title": "Fortified wheat flour in ration shops",
+     "text": "Tamil Nadu started a pilot to sell fortified wheat flour through ration shops in Chennai for about 6.88 lakh card holders.",
+     "gk": "'Fortified' means vitamins and minerals are added to food.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "Defence",
+     "title": "Navy Day: 4 December",
+     "text": "Navy Day is on 4 December. It marks Operation Trident in the 1971 war, when the Navy attacked Karachi harbour. The 2026 theme is 'Surakshit Sagar, Samriddh Bharat'. The Navy also runs Operation Urja Suraksha with 20 warships in the Arabian Sea to protect oil and gas ships.",
+     "gk": "Admiral Krishna Swaminathan is the Chief of the Naval Staff."
+    },
+    {
+     "cat": "Defence",
+     "title": "Vice Admiral D.K. Goswami takes charge of warship building",
+     "text": "Vice Admiral Deepak Kumar Goswami became Controller of Warship Production and Acquisition on 30 November. He was earlier DG Naval Projects, Mumbai.",
+     "gk": "The Indian Navy's HQ is in New Delhi."
+    },
+    {
+     "cat": "Economy",
+     "title": "Coal output up 4.2% in November",
+     "text": "India produced 96.59 million tonnes of coal in November 2026, 4.2% more than a year ago.",
+     "gk": "Coal India Limited (CIL) is the biggest coal producer. HQ: Kolkata."
+    },
+    {
+     "cat": "Economy",
+     "title": "Accenture and Jio form an AI company",
+     "text": "Accenture and Jio formed a 50:50 AI joint venture with $480 million to start. It will work for clients in the US and Europe.",
+     "gk": "Jio is part of Reliance Industries."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI MPC meeting begins",
+     "text": "The RBI Monetary Policy Committee began its three-day meeting in Mumbai.",
+     "gk": "The MPC has 6 members and is headed by the RBI Governor. It sets the repo rate."
+    },
+    {
+     "cat": "Reports",
+     "title": "NITI Aayog–WFP: 'Fighting Hunger and Malnutrition: The India Story'",
+     "text": "NITI Aayog and the UN World Food Programme released a report on 10 years of the National Food Security Act. About 81 crore people get food grains through the public distribution system.",
+     "gk": "National Food Security Act was passed in 2013."
+    },
+    {
+     "cat": "International",
+     "title": "Warren Buffett dies at 96",
+     "text": "US investor Warren Buffett died at 96. He built Berkshire Hathaway into a company worth over $1 trillion.",
+     "gk": "Buffett was called the 'Oracle of Omaha'."
+    },
+    {
+     "cat": "Sports",
+     "title": "India to host first Women's Champions Trophy",
+     "text": "India will host the first Women's Champions Trophy (cricket). The final is on 28 February. Most matches are at Brabourne Stadium, Mumbai.",
+     "gk": "Smriti Mandhana is India's captain in this event."
+    },
+    {
+     "cat": "History",
+     "title": "3 December: Rajendra Prasad born",
+     "text": "Dr Rajendra Prasad, India's first President (1950–1962), was born on 3 December 1884 at Ziradei, Bihar. He got the Bharat Ratna in 1962.",
+     "gk": "3 December is also the International Day of Persons with Disabilities."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "India's HDI value for 2025, which puts it in the 'high' group for the first time, is:",
+     "o": [
+      "0.700",
+      "0.644",
+      "0.800",
+      "0.550"
+     ],
+     "a": 0,
+     "e": "UNDP HDR 2026 gives India an HDI of 0.700.",
+     "t": "Current affairs",
+     "ml": "HDI 0.700.",
+     "w": [
+      "",
+      "0.644 is an older value.",
+      "0.800 is 'very high'.",
+      "0.550 is 'medium'."
+     ]
+    },
+    {
+     "q": "K. VijayRaghavan became the first Indian Foreign Secretary of:",
+     "o": [
+      "The Royal Society (UK)",
+      "The UN",
+      "NASA",
+      "WHO"
+     ],
+     "a": 0,
+     "e": "He is Foreign Secretary and Vice-President of the Royal Society.",
+     "t": "Current affairs",
+     "ml": "റോയൽ സൊസൈറ്റി.",
+     "w": [
+      "",
+      "Not the UN.",
+      "Not NASA.",
+      "Not WHO."
+     ]
+    },
+    {
+     "q": "Gagan Narang, set to head the IOA, is known for which sport?",
+     "o": [
+      "Shooting",
+      "Wrestling",
+      "Boxing",
+      "Badminton"
+     ],
+     "a": 0,
+     "e": "He won Olympic bronze in shooting in 2012.",
+     "t": "Current affairs",
+     "ml": "ഷൂട്ടിംഗ്.",
+     "w": [
+      "",
+      "Wrestling is wrong.",
+      "Boxing is wrong.",
+      "Badminton is wrong."
+     ]
+    },
+    {
+     "q": "Asom Diwas (2 December) remembers the founder of the Ahom kingdom:",
+     "o": [
+      "Sukapha",
+      "Lachit Borphukan",
+      "Srimanta Sankardev",
+      "Bhupen Hazarika"
+     ],
+     "a": 0,
+     "e": "Chaolung Sukapha founded the Ahom kingdom.",
+     "t": "Current affairs",
+     "ml": "സുകഫ.",
+     "w": [
+      "",
+      "Lachit was a general.",
+      "Sankardev was a saint.",
+      "Hazarika was a singer."
+     ]
+    },
+    {
+     "q": "The Toda tribe, who got the first Toda embroidery cluster, live in:",
+     "o": [
+      "Nilgiris, Tamil Nadu",
+      "Wayanad, Kerala",
+      "Bastar, Chhattisgarh",
+      "Andaman Islands"
+     ],
+     "a": 0,
+     "e": "The Toda live in the Nilgiri hills of Tamil Nadu.",
+     "t": "Current affairs",
+     "ml": "നീലഗിരി.",
+     "w": [
+      "",
+      "Wayanad is in Kerala.",
+      "Bastar has Gond tribes.",
+      "Andaman has the Jarawa and others."
+     ]
+    },
+    {
+     "q": "BRAINZ, a robotics and AI zone, will come up in which state?",
+     "o": [
+      "Karnataka",
+      "Telangana",
+      "Tamil Nadu",
+      "Maharashtra"
+     ],
+     "a": 0,
+     "e": "It is at Devanahalli, near Bengaluru.",
+     "t": "Current affairs",
+     "ml": "കർണാടക.",
+     "w": [
+      "",
+      "Telangana is wrong.",
+      "Tamil Nadu is wrong.",
+      "Maharashtra is wrong."
+     ]
+    },
+    {
+     "q": "Navy Day (4 December) marks which 1971 operation?",
+     "o": [
+      "Operation Trident",
+      "Operation Vijay",
+      "Operation Blue Star",
+      "Operation Meghdoot"
+     ],
+     "a": 0,
+     "e": "Operation Trident attacked Karachi harbour on 4 December 1971.",
+     "t": "Current affairs",
+     "ml": "ഓപ്പറേഷൻ ട്രൈഡന്റ്.",
+     "w": [
+      "",
+      "Vijay was Goa 1961 / Kargil 1999.",
+      "Blue Star was 1984.",
+      "Meghdoot was Siachen, 1984."
+     ]
+    },
+    {
+     "q": "India's first President, born on 3 December 1884, was:",
+     "o": [
+      "Rajendra Prasad",
+      "S. Radhakrishnan",
+      "Zakir Husain",
+      "V.V. Giri"
+     ],
+     "a": 0,
+     "e": "Dr Rajendra Prasad was President from 1950 to 1962.",
+     "t": "Current affairs",
+     "ml": "ഡോ. രാജേന്ദ്ര പ്രസാദ്.",
+     "w": [
+      "",
+      "Radhakrishnan was the second.",
+      "Zakir Husain was the third.",
+      "V.V. Giri was the fourth."
+     ]
+    },
+    {
+     "q": "The highest peak of the Aravalli range is:",
+     "o": [
+      "Guru Shikhar",
+      "Anamudi",
+      "Dodabetta",
+      "Kanchenjunga"
+     ],
+     "a": 0,
+     "e": "Guru Shikhar is at Mount Abu, Rajasthan.",
+     "t": "Current affairs",
+     "ml": "ഗുരു ശിഖർ.",
+     "w": [
+      "",
+      "Anamudi is in Kerala.",
+      "Dodabetta is in the Nilgiris.",
+      "Kanchenjunga is in Sikkim."
+     ]
+    },
+    {
+     "q": "How many members does the RBI Monetary Policy Committee have?",
+     "o": [
+      "6",
+      "5",
+      "7",
+      "4"
+     ],
+     "a": 0,
+     "e": "The MPC has 6 members, headed by the RBI Governor.",
+     "t": "Current affairs",
+     "ml": "6 അംഗങ്ങൾ.",
+     "w": [
+      "",
+      "5 is wrong.",
+      "7 is wrong.",
+      "4 is wrong."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 3 December 2026",
+     "url": "https://cracktarget.com/current-affairs-3-december-2026/"
+    },
+    {
+     "name": "DsGuruJi, Daily Current Affairs 3 December 2026",
+     "url": "https://www.dsguruji.com/2026/12/daily-current-affairs-3-december-2026.html"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "items": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Governors and Chief Ministers checked from the Wikipedia lists of current governors and chief ministers on 29 Nov 2026. Festivals, dances, parks, revolts and firsts are fixed GK.",
  "src": [
   "https://en.wikipedia.org/wiki/List_of_current_Indian_governors",
@@ -793,6 +793,11 @@
    "name": "Manisha Patankar-Mhaiskar",
    "now": "Chief Secretary of Maharashtra (from December 2026); the state's second woman Chief Secretary",
    "before": "Additional Chief Secretary (Home), Maharashtra; 1992-batch IAS"
+  },
+  {
+   "name": "Deepak Kumar Goswami",
+   "now": "Vice Admiral; Controller of Warship Production and Acquisition (from 30 November 2026)",
+   "before": "Director General Naval Projects, Mumbai"
   }
  ],
  "firsts": [
@@ -859,6 +864,10 @@
   {
    "f": "First woman Chief Secretary of Kerala",
    "who": "Padma Ramachandran"
+  },
+  {
+   "f": "First Indian Foreign Secretary (and Vice-President) of the Royal Society, UK (2026)",
+   "who": "K. VijayRaghavan"
   }
  ],
  "revolts": [
