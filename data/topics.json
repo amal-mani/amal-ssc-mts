@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "daily": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Boat and stream",
+     "text": "Downstream = boat + stream. Upstream = boat − stream. Boat speed = (down + up) ÷ 2."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Sign change questions",
+     "text": "First rewrite the sum with the new signs. Then do × and ÷ before + and − (BODMAS)."
+    },
+    {
+     "s": "English",
+     "title": "No plural for these",
+     "text": "furniture, advice, information, luggage, news, equipment. Say \"a piece of advice\", not \"advices\"."
+    },
+    {
+     "s": "GA",
+     "title": "Gallantry awards",
+     "text": "War: Param Vir Chakra > Maha Vir Chakra > Vir Chakra. Peace: Ashoka Chakra > Kirti Chakra > Shaurya Chakra."
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "items": [

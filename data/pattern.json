@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "exam": "SSC MTS 2025, held 4–19 February 2026",
  "sources": [
   {
@@ -246,6 +246,11 @@
    "date": "2026-12-03",
    "exam": "SSC MTS 2021 (July 2022)",
    "what": "past-year pattern for 2021 added (7 July 2022 shift 1)"
+  },
+  {
+   "date": "2026-12-04",
+   "exam": "SSC MTS 2020 (Oct 2021)",
+   "what": "past-year pattern for 2020 added (20 Oct 2021 shift 1)"
   }
  ],
  "years": {
@@ -1103,6 +1108,228 @@
    "note": "These are the website's estimates for one shift; it gives no GA counts. The topic list matches 2022 and 2023 closely: Analogy, Order and ranking, Dictionary order, DI, Mensuration and Cloze come up every year.",
    "src": [
     "https://www.collegedekho.com/news/ssc-mts-7th-july-2022-question-paper-analysis-28143"
+   ]
+  },
+  "2020": {
+   "exam": "SSC MTS 2020, held 5–20 October 2021 (old one-paper pattern, 25 questions per section); data from 20 Oct 2021 shift 1",
+   "Quant": [
+    [
+     "Average",
+     2
+    ],
+    [
+     "Data interpretation",
+     2
+    ],
+    [
+     "Interest",
+     2
+    ],
+    [
+     "HCF and LCM",
+     2
+    ],
+    [
+     "Percentage",
+     2
+    ],
+    [
+     "Profit, loss and discount",
+     2
+    ],
+    [
+     "Ratio and partnership",
+     2
+    ],
+    [
+     "Simplification",
+     2
+    ],
+    [
+     "Geometry",
+     1
+    ],
+    [
+     "Mensuration",
+     1
+    ],
+    [
+     "Trigonometry",
+     1
+    ],
+    [
+     "Heights and distances",
+     1
+    ],
+    [
+     "Mixture",
+     1
+    ],
+    [
+     "Speed and distance",
+     1
+    ],
+    [
+     "Pipes and cisterns",
+     1
+    ],
+    [
+     "Algebra",
+     1
+    ],
+    [
+     "Boat and stream",
+     1
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Mathematical operations",
+     3
+    ],
+    [
+     "Statement and conclusion",
+     2
+    ],
+    [
+     "Odd one out",
+     2
+    ],
+    [
+     "Classification",
+     2
+    ],
+    [
+     "Coding-decoding",
+     2
+    ],
+    [
+     "Venn diagram",
+     2
+    ],
+    [
+     "Ranking",
+     2
+    ],
+    [
+     "Direction",
+     2
+    ],
+    [
+     "Paper folding",
+     1
+    ],
+    [
+     "Analogy",
+     1
+    ],
+    [
+     "Arithmetic reasoning",
+     1
+    ],
+    [
+     "Letter-number series",
+     1
+    ],
+    [
+     "Seating arrangement",
+     1
+    ],
+    [
+     "Mirror image",
+     1
+    ],
+    [
+     "Syllogism",
+     1
+    ],
+    [
+     "Miscellaneous",
+     1
+    ]
+   ],
+   "GA": [
+    [
+     "Current affairs",
+     7
+    ],
+    [
+     "Geography",
+     3
+    ],
+    [
+     "Awards and honours",
+     3
+    ],
+    [
+     "Static GK",
+     3
+    ],
+    [
+     "Polity",
+     2
+    ],
+    [
+     "Economy",
+     2
+    ],
+    [
+     "Science",
+     2
+    ],
+    [
+     "Art and culture",
+     2
+    ],
+    [
+     "History",
+     1
+    ]
+   ],
+   "English": [
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Synonyms and antonyms",
+     4
+    ],
+    [
+     "Vocabulary",
+     3
+    ],
+    [
+     "Spelling",
+     3
+    ],
+    [
+     "Error spotting",
+     3
+    ],
+    [
+     "One word substitution",
+     2
+    ],
+    [
+     "Idioms",
+     2
+    ],
+    [
+     "Miscellaneous",
+     3
+    ]
+   ],
+   "gaKinds": [
+    "Current affairs was the biggest part (7 of 25)",
+    "Awards and honours (3)",
+    "Geography and static GK",
+    "Polity, economy, science (2 each)",
+    "Art and culture"
+   ],
+   "note": "Old pattern (2020 exam): 100 questions, 25 per section, 90 minutes (120 with a scribe). Topic counts are from one shift.",
+   "src": [
+    "https://testbook.com/blog/ssc-mts-exam-analysis-20-oct-2021/"
    ]
   }
  }

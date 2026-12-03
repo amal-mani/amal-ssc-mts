@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "days": [
+  {
+   "date": "2026-12-04",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "HCF and LCM",
+     "q": "The HCF of 24 and 36 is:",
+     "o": [
+      "12",
+      "6",
+      "72",
+      "4"
+     ],
+     "a": 0,
+     "e": "24 = 12 × 2, 36 = 12 × 3. HCF = 12.",
+     "ml": "HCF = 12.",
+     "w": [
+      "",
+      "6 is not the highest.",
+      "72 is the LCM.",
+      "4 is not the highest."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Boat and stream",
+     "q": "Boat 15 km/h in still water, stream 3 km/h. Downstream speed?",
+     "o": [
+      "18 km/h",
+      "12 km/h",
+      "45 km/h",
+      "5 km/h"
+     ],
+     "a": 0,
+     "e": "Downstream = 15 + 3 = 18.",
+     "ml": "15 + 3 = 18.",
+     "w": [
+      "",
+      "12 is upstream.",
+      "45 is 15 × 3.",
+      "5 is 15 ÷ 3."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Interest",
+     "q": "SI on ₹4000 at 10% for 2 years is:",
+     "o": [
+      "₹800",
+      "₹400",
+      "₹840",
+      "₹80"
+     ],
+     "a": 0,
+     "e": "4000 × 10 × 2 ÷ 100 = 800.",
+     "ml": "= 800.",
+     "w": [
+      "",
+      "400 is one year.",
+      "840 is compound interest.",
+      "80 is wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Simplification",
+     "q": "55² = ?",
+     "o": [
+      "3025",
+      "2525",
+      "3125",
+      "3005"
+     ],
+     "a": 0,
+     "e": "5 × 6 = 30, then 25: 3025.",
+     "ml": "5 × 6 = 30 → 3025.",
+     "w": [
+      "",
+      "Front part wrong.",
+      "100 too high.",
+      "Last two digits are 25."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio and partnership",
+     "q": "₹1200 is shared between A and B in the ratio 1 : 3. B gets:",
+     "o": [
+      "₹900",
+      "₹300",
+      "₹400",
+      "₹800"
+     ],
+     "a": 0,
+     "e": "B = 3/4 × 1200 = 900.",
+     "ml": "3/4 × 1200 = 900.",
+     "w": [
+      "",
+      "300 is A's share.",
+      "400 is 1/3.",
+      "800 is 2/3."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Mathematical operations",
+     "q": "If + means × and × means +, then 6 + 3 × 2 = ?",
+     "o": [
+      "20",
+      "24",
+      "11",
+      "36"
+     ],
+     "a": 0,
+     "e": "Change: 6 × 3 + 2 = 18 + 2 = 20.",
+     "ml": "6×3 + 2 = 20.",
+     "w": [
+      "",
+      "24 is 6 × (3 + 1).",
+      "11 is 6 + 3 + 2.",
+      "36 is 6 × 3 × 2."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Venn diagram",
+     "q": "Which diagram fits: Fruits, Mangoes, Vegetables?",
+     "o": [
+      "Mangoes inside Fruits; Vegetables separate",
+      "All three separate",
+      "Fruits inside Mangoes",
+      "All overlap"
+     ],
+     "a": 0,
+     "e": "All mangoes are fruits. Fruits and vegetables are separate groups.",
+     "ml": "Fruits-നുള്ളിൽ Mangoes.",
+     "w": [
+      "",
+      "Mangoes are fruits.",
+      "Wrong way round.",
+      "Vegetables are not fruits."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Ravi walks 10 m north, turns right and walks 10 m, then turns right again and walks 10 m. Which way is he facing?",
+     "o": [
+      "South",
+      "North",
+      "East",
+      "West"
+     ],
+     "a": 0,
+     "e": "North → right → East → right → South.",
+     "ml": "തെക്ക്.",
+     "w": [
+      "",
+      "He turned twice.",
+      "East was after one turn.",
+      "West is a left turn."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one: Tiger, Lion, Cow, Leopard",
+     "o": [
+      "Cow",
+      "Tiger",
+      "Lion",
+      "Leopard"
+     ],
+     "a": 0,
+     "e": "Tiger, lion and leopard are wild cats. A cow is a domestic animal.",
+     "ml": "പശു വളർത്തുമൃഗം.",
+     "w": [
+      "",
+      "Tiger is a wild cat.",
+      "Lion is a wild cat.",
+      "Leopard is a wild cat."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Ranking",
+     "q": "In a class of 35, Mini is 10th from the top. Her rank from the bottom is:",
+     "o": [
+      "26th",
+      "25th",
+      "24th",
+      "27th"
+     ],
+     "a": 0,
+     "e": "35 − 10 + 1 = 26.",
+     "ml": "35 − 10 + 1 = 26.",
+     "w": [
+      "",
+      "You forgot +1.",
+      "You subtracted 1.",
+      "You added 2."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Vocabulary",
+     "q": "A place where horses are kept is a:",
+     "o": [
+      "Stable",
+      "Kennel",
+      "Aviary",
+      "Den"
+     ],
+     "a": 0,
+     "e": "Horses are kept in a stable.",
+     "ml": "കുതിരാലയം = Stable.",
+     "w": [
+      "",
+      "Kennel is for dogs.",
+      "Aviary is for birds.",
+      "Den is for wild animals."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the synonym of FAMOUS.",
+     "o": [
+      "Well-known",
+      "Unknown",
+      "Poor",
+      "Shy"
+     ],
+     "a": 0,
+     "e": "Famous means known by many people.",
+     "ml": "Famous = പ്രശസ്തൻ.",
+     "w": [
+      "",
+      "Unknown is the opposite.",
+      "Poor is different.",
+      "Shy is different."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Choose the antonym of ASCEND.",
+     "o": [
+      "Descend",
+      "Climb",
+      "Rise",
+      "Lift"
+     ],
+     "a": 0,
+     "e": "Ascend = go up. Descend = go down.",
+     "ml": "Ascend ↔ Descend.",
+     "w": [
+      "",
+      "Climb is close.",
+      "Rise is close.",
+      "Lift is close."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "She is married ____ a doctor.",
+     "o": [
+      "to",
+      "with",
+      "by",
+      "for"
+     ],
+     "a": 0,
+     "e": "We say \"married to\".",
+     "ml": "married to.",
+     "w": [
+      "",
+      "\"With\" is a common mistake.",
+      "\"By\" is wrong.",
+      "\"For\" is wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Spelling",
+     "q": "Choose the correctly spelt word (calendar): C…",
+     "o": [
+      "Calendar",
+      "Calender",
+      "Calandar",
+      "Callendar"
+     ],
+     "a": 0,
+     "e": "Calendar ends in -dar.",
+     "ml": "Calendar — -dar.",
+     "w": [
+      "",
+      "It ends in -dar, not -der.",
+      "The middle is -len-.",
+      "One l only."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Awards and honours",
+     "q": "The highest award for sports persons in India is the:",
+     "o": [
+      "Major Dhyan Chand Khel Ratna",
+      "Arjuna Award",
+      "Dronacharya Award",
+      "Padma Shri"
+     ],
+     "a": 0,
+     "e": "Khel Ratna is the highest sports honour.",
+     "ml": "ഖേൽ രത്ന.",
+     "w": [
+      "",
+      "Arjuna is the second level.",
+      "Dronacharya is for coaches.",
+      "Padma Shri is a civilian award."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "The Eight Degree Channel separates:",
+     "o": [
+      "Minicoy and Maldives",
+      "India and Sri Lanka",
+      "Andaman and Nicobar",
+      "Lakshadweep and Kerala"
+     ],
+     "a": 0,
+     "e": "The Eight Degree Channel lies between Minicoy (Lakshadweep) and the Maldives.",
+     "ml": "മിനിക്കോയ്–മാലിദ്വീപ്.",
+     "w": [
+      "",
+      "Palk Strait separates India and Sri Lanka.",
+      "The Ten Degree Channel separates Andaman and Nicobar.",
+      "Not this one."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Science",
+     "q": "Which gas do plants take in to make food?",
+     "o": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "a": 0,
+     "e": "Plants use carbon dioxide, water and sunlight to make food (photosynthesis).",
+     "ml": "കാർബൺ ഡൈ ഓക്സൈഡ്.",
+     "w": [
+      "",
+      "Plants give out oxygen.",
+      "Nitrogen is taken from soil, not for food-making.",
+      "Hydrogen is wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "UNDP's HDR 2026 puts India in which human development group for the first time?",
+     "o": [
+      "High",
+      "Very high",
+      "Medium",
+      "Low"
+     ],
+     "a": 0,
+     "e": "India's HDI is 0.700, which is in the \"high\" group.",
+     "ml": "High.",
+     "w": [
+      "",
+      "Very high starts at 0.800.",
+      "India was earlier in Medium.",
+      "Low is wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "Navy Day in India is on:",
+     "o": [
+      "4 December",
+      "15 January",
+      "8 October",
+      "1 December"
+     ],
+     "a": 0,
+     "e": "Navy Day marks Operation Trident (4 December 1971).",
+     "ml": "ഡിസംബർ 4.",
+     "w": [
+      "",
+      "15 January is Army Day.",
+      "8 October is Air Force Day.",
+      "1 December is BSF Raising Day."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "title": "Daily mock",
@@ -1621,412 +2027,6 @@
       "Harappa is known for granaries.",
       "Lothal is known for its dockyard.",
       "Mohenjo-daro is known for the Great Bath."
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Daily mock",
-   "q": [
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "64 × 25 = ?",
-     "o": [
-      "1600",
-      "1500",
-      "1650",
-      "1280"
-     ],
-     "a": 0,
-     "e": "25 = 100 ÷ 4. So 64 × 25 = 6400 ÷ 4 = 1600.",
-     "ml": "64 × 100 ÷ 4 = 1600.",
-     "w": [
-      "",
-      "You may have divided 6400 by 4 wrongly.",
-      "You added 50 extra.",
-      "That is 64 × 20."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "875 − 389 = ?",
-     "o": [
-      "486",
-      "496",
-      "476",
-      "586"
-     ],
-     "a": 0,
-     "e": "875 − 400 = 475. You took away 11 too many, so add 11: 475 + 11 = 486.",
-     "ml": "875 − 400 + 11 = 486.",
-     "w": [
-      "",
-      "You added 21 instead of 11.",
-      "You added only 1 back.",
-      "You took away 289, not 389."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "144 ÷ 12 + 7 × 3 = ?",
-     "o": [
-      "33",
-      "57",
-      "36",
-      "63"
-     ],
-     "a": 0,
-     "e": "BODMAS: 144 ÷ 12 = 12 and 7 × 3 = 21. Then 12 + 21 = 33.",
-     "ml": "12 + 21 = 33.",
-     "w": [
-      "",
-      "You did (12 + 7) × 3.",
-      "You may have taken 144 ÷ 12 as 15.",
-      "You added before multiplying."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Percentage",
-     "q": "30% of 260 = ?",
-     "o": [
-      "78",
-      "88",
-      "68",
-      "26"
-     ],
-     "a": 0,
-     "e": "10% of 260 = 26. 30% = 3 × 26 = 78.",
-     "ml": "10% = 26, 30% = 78.",
-     "w": [
-      "",
-      "You added 10 extra.",
-      "You took away 10.",
-      "26 is only 10%."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "45 × 11 = ?",
-     "o": [
-      "495",
-      "455",
-      "445",
-      "505"
-     ],
-     "a": 0,
-     "e": "For × 11, put the sum of the digits in the middle: 4 _(4+5)_ 5 = 495.",
-     "ml": "45 × 11 = 4 (9) 5 = 495.",
-     "w": [
-      "",
-      "You did 45 × 10 + 5.",
-      "You did 45 × 10 − 5.",
-      "You added 10 extra."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "Pen : Write :: Knife : ?",
-     "o": [
-      "Cut",
-      "Sharp",
-      "Kitchen",
-      "Steel"
-     ],
-     "a": 0,
-     "e": "A pen is used to write. A knife is used to cut. The pair is tool : use.",
-     "ml": "പേന എഴുതാൻ, കത്തി മുറിക്കാൻ.",
-     "w": [
-      "",
-      "Sharp is a quality, not the use.",
-      "Kitchen is a place.",
-      "Steel is what it is made of."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "Cow : Calf :: Dog : ?",
-     "o": [
-      "Puppy",
-      "Kitten",
-      "Cub",
-      "Foal"
-     ],
-     "a": 0,
-     "e": "The young one of a cow is a calf. The young one of a dog is a puppy.",
-     "ml": "നായയുടെ കുഞ്ഞ് puppy.",
-     "w": [
-      "",
-      "A kitten is a young cat.",
-      "A cub is a young lion or bear.",
-      "A foal is a young horse."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "8 : 64 :: 9 : ?",
-     "o": [
-      "81",
-      "72",
-      "99",
-      "18"
-     ],
-     "a": 0,
-     "e": "8 × 8 = 64, so the rule is square. 9 × 9 = 81.",
-     "ml": "8² = 64, 9² = 81.",
-     "w": [
-      "",
-      "You did 9 × 8.",
-      "You did 9 × 11.",
-      "You did 9 × 2."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Number series",
-     "q": "1, 3, 9, 27, ?",
-     "o": [
-      "81",
-      "54",
-      "36",
-      "45"
-     ],
-     "a": 0,
-     "e": "Each number is × 3. 27 × 3 = 81.",
-     "ml": "×3 വീതം. 27 × 3 = 81.",
-     "w": [
-      "",
-      "You did × 2.",
-      "You added 9.",
-      "You added 18."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Coding-decoding",
-     "q": "If SUN is coded as TVO, how is MAP coded?",
-     "o": [
-      "NBQ",
-      "NBP",
-      "LZO",
-      "NCQ"
-     ],
-     "a": 0,
-     "e": "Each letter moves one step forward: S→T, U→V, N→O. So M→N, A→B, P→Q: NBQ.",
-     "ml": "ഓരോ അക്ഷരവും ഒന്ന് മുന്നോട്ട്: NBQ.",
-     "w": [
-      "",
-      "P must also move to Q.",
-      "You moved backward.",
-      "A moves to B, not C."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Fill in the blanks",
-     "q": "Rahul ____ his homework every evening.",
-     "o": [
-      "does",
-      "do",
-      "doing",
-      "done"
-     ],
-     "a": 0,
-     "e": "'Every evening' is a habit. 'Rahul' is singular, so simple present: does.",
-     "ml": "Rahul + habit → does.",
-     "w": [
-      "",
-      "'do' is for I, you, we, they.",
-      "'doing' needs 'is'.",
-      "'done' needs 'has'."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Fill in the blanks",
-     "q": "We ____ to Munnar last year.",
-     "o": [
-      "went",
-      "go",
-      "goes",
-      "have gone"
-     ],
-     "a": 0,
-     "e": "'Last year' shows the past, so use simple past: went.",
-     "ml": "Last year → went.",
-     "w": [
-      "",
-      "'go' is present.",
-      "'goes' is present for he/she.",
-      "Present perfect is not used with 'last year'."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Fill in the blanks",
-     "q": "Look! The baby ____.",
-     "o": [
-      "is sleeping",
-      "sleeps",
-      "slept",
-      "sleep"
-     ],
-     "a": 0,
-     "e": "'Look!' shows the action is happening now. Use present continuous: is sleeping.",
-     "ml": "ഇപ്പോൾ നടക്കുന്നത്: is sleeping.",
-     "w": [
-      "",
-      "'sleeps' is for a habit, not now.",
-      "'slept' is past.",
-      "'sleep' does not match 'the baby'."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Synonyms",
-     "q": "Choose the synonym of RAPID.",
-     "o": [
-      "Fast",
-      "Slow",
-      "Late",
-      "Weak"
-     ],
-     "a": 0,
-     "e": "Rapid means very quick. Fast has the same meaning.",
-     "ml": "Rapid = വേഗം.",
-     "w": [
-      "",
-      "Slow is the opposite.",
-      "Late is about time, not speed.",
-      "Weak is about strength."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Antonyms",
-     "q": "Choose the antonym of VICTORY.",
-     "o": [
-      "Defeat",
-      "Win",
-      "Success",
-      "Triumph"
-     ],
-     "a": 0,
-     "e": "Victory means winning. The opposite is defeat.",
-     "ml": "Victory-യുടെ വിപരീതം Defeat.",
-     "w": [
-      "",
-      "Win is a synonym.",
-      "Success is close in meaning.",
-      "Triumph is a synonym."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "The Indus Valley people mainly used which metal?",
-     "o": [
-      "Bronze",
-      "Iron",
-      "Gold only",
-      "Aluminium"
-     ],
-     "a": 0,
-     "e": "The Indus Valley Civilisation was a Bronze Age culture. Iron came later.",
-     "ml": "സിന്ധു നദീതട സംസ്കാരം വെങ്കലയുഗം.",
-     "w": [
-      "",
-      "Iron was not used by Indus people.",
-      "Gold was used, but bronze was the main metal.",
-      "Aluminium was not known then."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Who first discovered Harappa in 1921?",
-     "o": [
-      "Daya Ram Sahni",
-      "R.D. Banerji",
-      "John Marshall",
-      "Mortimer Wheeler"
-     ],
-     "a": 0,
-     "e": "Daya Ram Sahni excavated Harappa in 1921. R.D. Banerji found Mohenjo-daro in 1922.",
-     "ml": "ഹരപ്പ 1921-ൽ ദയാറാം സാഹ്നി കണ്ടെത്തി.",
-     "w": [
-      "",
-      "R.D. Banerji found Mohenjo-daro.",
-      "John Marshall led the survey, but did not dig Harappa first.",
-      "Wheeler came later."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Kalibangan, an Indus site, is in which state?",
-     "o": [
-      "Rajasthan",
-      "Gujarat",
-      "Punjab",
-      "Haryana"
-     ],
-     "a": 0,
-     "e": "Kalibangan is in Rajasthan, on the Ghaggar river. Ploughed fields were found there.",
-     "ml": "കാളിബംഗൻ രാജസ്ഥാനിൽ.",
-     "w": [
-      "",
-      "Lothal and Dholavira are in Gujarat.",
-      "Ropar is in Punjab.",
-      "Rakhigarhi is in Haryana."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "The Old Stone Age is also called the ____ Age.",
-     "o": [
-      "Palaeolithic",
-      "Neolithic",
-      "Mesolithic",
-      "Chalcolithic"
-     ],
-     "a": 0,
-     "e": "Old Stone Age = Palaeolithic. Middle = Mesolithic. New = Neolithic.",
-     "ml": "പഴയ ശിലായുഗം = Palaeolithic.",
-     "w": [
-      "",
-      "Neolithic is the New Stone Age.",
-      "Mesolithic is the Middle Stone Age.",
-      "Chalcolithic is the copper-stone age."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Fire was first used by people in which age?",
-     "o": [
-      "Palaeolithic",
-      "Neolithic",
-      "Iron Age",
-      "Vedic Age"
-     ],
-     "a": 0,
-     "e": "People learnt to use fire in the Palaeolithic (Old Stone) Age.",
-     "ml": "തീ ആദ്യം ഉപയോഗിച്ചത് പഴയ ശിലായുഗത്തിൽ.",
-     "w": [
-      "",
-      "Farming started in the Neolithic, but fire was older.",
-      "Fire was known long before iron.",
-      "The Vedic Age came much later."
      ]
     }
    ]

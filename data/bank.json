@@ -15187,6 +15187,1461 @@
    ],
    "id": "bk-st-20261204-3",
    "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Awards and honours",
+   "q": "The Bharat Ratna is India's:",
+   "o": [
+    "Highest civilian award",
+    "Highest gallantry award",
+    "Highest sports award",
+    "Highest film award"
+   ],
+   "a": 0,
+   "e": "The Bharat Ratna is the highest civilian award, started in 1954.",
+   "ml": "ഭാരതരത്നം — ഏറ്റവും ഉയർന്ന സിവിലിയൻ ബഹുമതി.",
+   "w": [
+    "",
+    "Param Vir Chakra is the highest gallantry award.",
+    "Khel Ratna is the top sports award.",
+    "Dadasaheb Phalke is the top film award."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-1",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Awards and honours",
+   "q": "The highest gallantry award in wartime is:",
+   "o": [
+    "Param Vir Chakra",
+    "Ashoka Chakra",
+    "Kirti Chakra",
+    "Vir Chakra"
+   ],
+   "a": 0,
+   "e": "Param Vir Chakra is the top wartime gallantry award.",
+   "ml": "യുദ്ധകാല ഏറ്റവും ഉയർന്നത്: പരം വീർ ചക്ര.",
+   "w": [
+    "",
+    "Ashoka Chakra is the top peacetime award.",
+    "Kirti Chakra is second in peacetime.",
+    "Vir Chakra is third in wartime."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-2",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Awards and honours",
+   "q": "The highest peacetime gallantry award is:",
+   "o": [
+    "Ashoka Chakra",
+    "Param Vir Chakra",
+    "Shaurya Chakra",
+    "Maha Vir Chakra"
+   ],
+   "a": 0,
+   "e": "Ashoka Chakra is the highest peacetime gallantry award.",
+   "ml": "സമാധാനകാല ഏറ്റവും ഉയർന്നത്: അശോക ചക്ര.",
+   "w": [
+    "",
+    "Param Vir Chakra is for wartime.",
+    "Shaurya Chakra is third in peacetime.",
+    "Maha Vir Chakra is for wartime."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-3",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Awards and honours",
+   "q": "The Dadasaheb Phalke Award is given for:",
+   "o": [
+    "Cinema",
+    "Literature",
+    "Sports",
+    "Music only"
+   ],
+   "a": 0,
+   "e": "It is India's highest award in cinema.",
+   "ml": "ദാദാസാഹേബ് ഫാൽക്കെ — സിനിമ.",
+   "w": [
+    "",
+    "Literature: Jnanpith.",
+    "Sports: Khel Ratna.",
+    "Not music only."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-4",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Awards and honours",
+   "q": "The Jnanpith Award is given for:",
+   "o": [
+    "Literature",
+    "Science",
+    "Cinema",
+    "Social work"
+   ],
+   "a": 0,
+   "e": "Jnanpith is India's highest literary award.",
+   "ml": "ജ്ഞാനപീഠം — സാഹിത്യം.",
+   "w": [
+    "",
+    "Science has the Bhatnagar Prize.",
+    "Cinema has Dadasaheb Phalke.",
+    "Social work is wrong."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-5",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Awards and honours",
+   "q": "The Dronacharya Award is given to:",
+   "o": [
+    "Sports coaches",
+    "Players",
+    "Teachers in schools",
+    "Scientists"
+   ],
+   "a": 0,
+   "e": "Dronacharya Award honours sports coaches.",
+   "ml": "ദ്രോണാചാര്യ — കായിക പരിശീലകർ.",
+   "w": [
+    "",
+    "Players get the Arjuna Award.",
+    "School teachers get National Teachers' Award.",
+    "Scientists get other awards."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-6",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Awards and honours",
+   "q": "Who was among the first Bharat Ratna awardees (1954)?",
+   "o": [
+    "C. Rajagopalachari",
+    "Mahatma Gandhi",
+    "Indira Gandhi",
+    "Mother Teresa"
+   ],
+   "a": 0,
+   "e": "In 1954 it went to C. Rajagopalachari, S. Radhakrishnan and C.V. Raman.",
+   "ml": "1954: രാജഗോപാലാചാരി, രാധാകൃഷ്ണൻ, സി.വി. രാമൻ.",
+   "w": [
+    "",
+    "Gandhi never got it.",
+    "Indira Gandhi got it in 1971.",
+    "Mother Teresa got it in 1980."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-7",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which line separates India and Pakistan?",
+   "o": [
+    "Radcliffe Line",
+    "McMahon Line",
+    "Durand Line",
+    "Line of Actual Control"
+   ],
+   "a": 0,
+   "e": "The Radcliffe Line (1947) is the India–Pakistan border.",
+   "ml": "ഇന്ത്യ–പാകിസ്താൻ: റാഡ്ക്ലിഫ് രേഖ.",
+   "w": [
+    "",
+    "McMahon Line is India–China (east).",
+    "Durand Line is Pakistan–Afghanistan.",
+    "LAC is India–China."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-8",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The Tropic of Cancer passes through how many Indian states?",
+   "o": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 0,
+   "e": "It passes through 8 states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram.",
+   "ml": "കർക്കടക രേഖ: 8 സംസ്ഥാനങ്ങൾ.",
+   "w": [
+    "",
+    "6 is too few.",
+    "7 is too few.",
+    "9 is too many."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-9",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Palk Strait separates India from:",
+   "o": [
+    "Sri Lanka",
+    "Maldives",
+    "Myanmar",
+    "Bangladesh"
+   ],
+   "a": 0,
+   "e": "The Palk Strait lies between Tamil Nadu and Sri Lanka.",
+   "ml": "പാക് കടലിടുക്ക്: ഇന്ത്യ–ശ്രീലങ്ക.",
+   "w": [
+    "",
+    "Maldives is separated by the Eight Degree Channel.",
+    "Myanmar is on land.",
+    "Bangladesh is on land."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-10",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which is the highest peak in South India?",
+   "o": [
+    "Anamudi",
+    "Dodabetta",
+    "Mahendragiri",
+    "Guru Shikhar"
+   ],
+   "a": 0,
+   "e": "Anamudi (2,695 m) in Kerala is the highest peak in South India.",
+   "ml": "ദക്ഷിണേന്ത്യയിലെ ഏറ്റവും ഉയർന്നത്: ആനമുടി.",
+   "w": [
+    "",
+    "Dodabetta is in the Nilgiris, lower.",
+    "Mahendragiri is lower.",
+    "Guru Shikhar is in Rajasthan."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-11",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Black soil is best for growing:",
+   "o": [
+    "Cotton",
+    "Rice",
+    "Tea",
+    "Wheat"
+   ],
+   "a": 0,
+   "e": "Black (regur) soil holds water and suits cotton.",
+   "ml": "കറുത്ത മണ്ണ് — പരുത്തി.",
+   "w": [
+    "",
+    "Rice grows best in alluvial soil.",
+    "Tea needs hill slopes and acidic soil.",
+    "Wheat grows in alluvial soil."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-12",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The Indian national flag was adopted on:",
+   "o": [
+    "22 July 1947",
+    "15 August 1947",
+    "26 January 1950",
+    "26 November 1949"
+   ],
+   "a": 0,
+   "e": "The Constituent Assembly adopted the flag on 22 July 1947.",
+   "ml": "ദേശീയ പതാക സ്വീകരിച്ചത്: 1947 ജൂലൈ 22.",
+   "w": [
+    "",
+    "15 August 1947 is Independence Day.",
+    "26 January 1950 is Republic Day.",
+    "26 November 1949 is Constitution Day."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-13",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The ratio of length to width of the Indian flag is:",
+   "o": [
+    "3:2",
+    "2:1",
+    "4:3",
+    "1:1"
+   ],
+   "a": 0,
+   "e": "The flag is 3 units long and 2 units wide.",
+   "ml": "3:2.",
+   "w": [
+    "",
+    "2:1 is wrong.",
+    "4:3 is wrong.",
+    "1:1 is square."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-14",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "How many spokes does the Ashoka Chakra on the flag have?",
+   "o": [
+    "24",
+    "12",
+    "36",
+    "32"
+   ],
+   "a": 0,
+   "e": "The Ashoka Chakra has 24 spokes.",
+   "ml": "24 ആരക്കാലുകൾ.",
+   "w": [
+    "",
+    "12 is wrong.",
+    "36 is wrong.",
+    "32 is wrong."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-15",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "The smallest bone in the human body is in the:",
+   "o": [
+    "Ear",
+    "Finger",
+    "Nose",
+    "Toe"
+   ],
+   "a": 0,
+   "e": "The stapes, in the middle ear, is the smallest bone.",
+   "ml": "ചെവിയിലെ സ്റ്റേപ്പിസ്.",
+   "w": [
+    "",
+    "Finger bones are bigger.",
+    "The nose has cartilage.",
+    "Toe bones are bigger."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-16",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which vitamin is made in our skin by sunlight?",
+   "o": [
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin A",
+    "Vitamin K"
+   ],
+   "a": 0,
+   "e": "Sunlight helps the skin make vitamin D.",
+   "ml": "വിറ്റാമിൻ D.",
+   "w": [
+    "",
+    "Vitamin C comes from fruits.",
+    "Vitamin A comes from carrots and greens.",
+    "Vitamin K comes from green leaves."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-17",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "The chemical name of baking soda is:",
+   "o": [
+    "Sodium bicarbonate",
+    "Sodium chloride",
+    "Calcium carbonate",
+    "Sodium hydroxide"
+   ],
+   "a": 0,
+   "e": "Baking soda is sodium bicarbonate (NaHCO₃).",
+   "ml": "ബേക്കിംഗ് സോഡ = സോഡിയം ബൈകാർബണേറ്റ്.",
+   "w": [
+    "",
+    "Sodium chloride is salt.",
+    "Calcium carbonate is limestone.",
+    "Sodium hydroxide is caustic soda."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-18",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Full form of \"CPU\" is:",
+   "o": [
+    "Central Processing Unit",
+    "Computer Personal Unit",
+    "Central Program Utility",
+    "Control Power Unit"
+   ],
+   "a": 0,
+   "e": "CPU = Central Processing Unit, the \"brain\" of the computer.",
+   "ml": "CPU = Central Processing Unit.",
+   "w": [
+    "",
+    "Wrong expansion.",
+    "Wrong expansion.",
+    "Wrong expansion."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-19",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Who is the chairperson of NITI Aayog?",
+   "o": [
+    "Prime Minister",
+    "Finance Minister",
+    "President",
+    "RBI Governor"
+   ],
+   "a": 0,
+   "e": "The Prime Minister is the ex-officio chairperson of NITI Aayog.",
+   "ml": "NITI ആയോഗ് ചെയർപേഴ്സൺ: പ്രധാനമന്ത്രി.",
+   "w": [
+    "",
+    "The Finance Minister is not the chair.",
+    "The President is not part of it.",
+    "The RBI Governor is not part of it."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-20",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Which bank is called the \"banker's bank\" in India?",
+   "o": [
+    "Reserve Bank of India",
+    "State Bank of India",
+    "NABARD",
+    "Punjab National Bank"
+   ],
+   "a": 0,
+   "e": "RBI is the banker to banks and to the government.",
+   "ml": "ബാങ്കുകളുടെ ബാങ്ക്: RBI.",
+   "w": [
+    "",
+    "SBI is the largest commercial bank.",
+    "NABARD is for rural credit.",
+    "PNB is a commercial bank."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-21",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Constitution Day (Samvidhan Divas) is observed on:",
+   "o": [
+    "26 November",
+    "26 January",
+    "15 August",
+    "2 October"
+   ],
+   "a": 0,
+   "e": "The Constitution was adopted on 26 November 1949, so 26 November is Constitution Day.",
+   "ml": "നവംബർ 26.",
+   "w": [
+    "",
+    "26 January is Republic Day.",
+    "15 August is Independence Day.",
+    "2 October is Gandhi Jayanti."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-22",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The minimum age to become President of India is:",
+   "o": [
+    "35 years",
+    "25 years",
+    "30 years",
+    "40 years"
+   ],
+   "a": 0,
+   "e": "A President must be at least 35 years old.",
+   "ml": "35 വയസ്സ്.",
+   "w": [
+    "",
+    "25 is for Lok Sabha members.",
+    "30 is for Rajya Sabha members.",
+    "40 is wrong."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-23",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Art and culture",
+   "q": "Kuchipudi is a classical dance of:",
+   "o": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Tamil Nadu",
+    "Kerala"
+   ],
+   "a": 0,
+   "e": "Kuchipudi is named after a village in Andhra Pradesh.",
+   "ml": "കുച്ചിപ്പുടി — ആന്ധ്രാപ്രദേശ്.",
+   "w": [
+    "",
+    "Karnataka has Yakshagana.",
+    "Tamil Nadu has Bharatanatyam.",
+    "Kerala has Kathakali."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-24",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "Art and culture",
+   "q": "Pongal is a harvest festival of:",
+   "o": [
+    "Tamil Nadu",
+    "Punjab",
+    "Assam",
+    "Gujarat"
+   ],
+   "a": 0,
+   "e": "Pongal is celebrated in Tamil Nadu in January.",
+   "ml": "പൊങ്കൽ — തമിഴ്നാട്.",
+   "w": [
+    "",
+    "Punjab: Lohri, Baisakhi.",
+    "Assam: Bihu.",
+    "Gujarat: Uttarayan."
+   ],
+   "src": "SSC MTS 2020 analysis",
+   "id": "bk-20261204-25",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the word that means \"a place where bees are kept\":",
+   "o": [
+    "Apiary",
+    "Aviary",
+    "Aquarium",
+    "Nursery"
+   ],
+   "a": 0,
+   "e": "An apiary is a place where bees are kept.",
+   "ml": "തേനീച്ച വളർത്തൽ = Apiary.",
+   "w": [
+    "",
+    "An aviary keeps birds.",
+    "An aquarium keeps fish.",
+    "A nursery is for plants or children."
+   ],
+   "id": "bk-20261204-26",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the word that means \"a place where birds are kept\":",
+   "o": [
+    "Aviary",
+    "Apiary",
+    "Kennel",
+    "Stable"
+   ],
+   "a": 0,
+   "e": "An aviary is a large cage for birds.",
+   "ml": "പക്ഷിക്കൂട് = Aviary.",
+   "w": [
+    "",
+    "An apiary is for bees.",
+    "A kennel is for dogs.",
+    "A stable is for horses."
+   ],
+   "id": "bk-20261204-27",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the correct meaning of \"punctual\":",
+   "o": [
+    "Always on time",
+    "Always late",
+    "Very angry",
+    "Very quiet"
+   ],
+   "a": 0,
+   "e": "Punctual means arriving on time.",
+   "ml": "Punctual = കൃത്യനിഷ്ഠയുള്ള.",
+   "w": [
+    "",
+    "That is the opposite.",
+    "Different meaning.",
+    "Different meaning."
+   ],
+   "id": "bk-20261204-28",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of HAZARD.",
+   "o": [
+    "Danger",
+    "Safety",
+    "Help",
+    "Luck"
+   ],
+   "a": 0,
+   "e": "Hazard means danger.",
+   "ml": "Hazard = അപകടം.",
+   "w": [
+    "",
+    "Safety is the opposite.",
+    "Help is different.",
+    "Luck is different."
+   ],
+   "id": "bk-20261204-29",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of VALIANT.",
+   "o": [
+    "Brave",
+    "Cowardly",
+    "Weak",
+    "Lazy"
+   ],
+   "a": 0,
+   "e": "Valiant means brave.",
+   "ml": "Valiant = ധീരൻ.",
+   "w": [
+    "",
+    "Cowardly is the opposite.",
+    "Weak is different.",
+    "Lazy is different."
+   ],
+   "id": "bk-20261204-30",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of GENUINE.",
+   "o": [
+    "Fake",
+    "Real",
+    "True",
+    "Pure"
+   ],
+   "a": 0,
+   "e": "Genuine means real. The opposite is fake.",
+   "ml": "Genuine ↔ Fake.",
+   "w": [
+    "",
+    "Real is a synonym.",
+    "True is close.",
+    "Pure is close."
+   ],
+   "id": "bk-20261204-31",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of OPAQUE.",
+   "o": [
+    "Transparent",
+    "Dark",
+    "Solid",
+    "Thick"
+   ],
+   "a": 0,
+   "e": "Opaque means light cannot pass. The opposite is transparent.",
+   "ml": "Opaque ↔ Transparent.",
+   "w": [
+    "",
+    "Dark is close.",
+    "Solid is different.",
+    "Thick is different."
+   ],
+   "id": "bk-20261204-32",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (accommodation): A…",
+   "o": [
+    "Accommodation",
+    "Acommodation",
+    "Accomodation",
+    "Acomodation"
+   ],
+   "a": 0,
+   "e": "Accommodation: double c and double m.",
+   "ml": "cc, mm.",
+   "w": [
+    "",
+    "It needs double c.",
+    "It needs double m.",
+    "It needs double c and m."
+   ],
+   "id": "bk-20261204-33",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: N…",
+   "o": [
+    "Neighbour",
+    "Nieghbour",
+    "Neighbor",
+    "Naighbour"
+   ],
+   "a": 0,
+   "e": "British spelling used in Indian exams: Neighbour.",
+   "ml": "Neighbour.",
+   "w": [
+    "",
+    "\"ie\" is wrong here; it is \"ei\".",
+    "This is the American spelling; exams use Neighbour.",
+    "It starts \"Nei\", not \"Nai\"."
+   ],
+   "id": "bk-20261204-34",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word: T…",
+   "o": [
+    "Tomorrow",
+    "Tommorow",
+    "Tommorrow",
+    "Tomorow"
+   ],
+   "a": 0,
+   "e": "Tomorrow: one m, double r.",
+   "ml": "Tomorrow — m ഒന്ന്, rr.",
+   "w": [
+    "",
+    "One m only.",
+    "One m only.",
+    "It needs double r."
+   ],
+   "id": "bk-20261204-35",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"The furnitures in this room are new.\"",
+   "o": [
+    "furnitures",
+    "The",
+    "in this room",
+    "are new"
+   ],
+   "a": 0,
+   "e": "\"Furniture\" has no plural. Say: The furniture in this room is new.",
+   "ml": "furniture — s ഇല്ല.",
+   "w": [
+    "",
+    "\"The\" is correct.",
+    "\"in this room\" is correct.",
+    "\"are\" should change to \"is\" too, but the main error is \"furnitures\"."
+   ],
+   "id": "bk-20261204-36",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He gave me an useful advice.\"",
+   "o": [
+    "an useful",
+    "He gave",
+    "me",
+    "advice"
+   ],
+   "a": 0,
+   "e": "\"Useful\" starts with a \"you\" sound, so use \"a\": a useful piece of advice.",
+   "ml": "a useful.",
+   "w": [
+    "",
+    "\"He gave\" is correct.",
+    "\"me\" is correct.",
+    "\"advice\" is fine (but no \"an\" before it)."
+   ],
+   "id": "bk-20261204-37",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"Ten kilometres are a long distance.\"",
+   "o": [
+    "are",
+    "Ten kilometres",
+    "a long",
+    "distance"
+   ],
+   "a": 0,
+   "e": "An amount as one unit takes a singular verb: Ten kilometres is a long distance.",
+   "ml": "is.",
+   "w": [
+    "",
+    "\"Ten kilometres\" is correct.",
+    "\"a long\" is correct.",
+    "\"distance\" is correct."
+   ],
+   "id": "bk-20261204-38",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who does not believe in God is a/an:",
+   "o": [
+    "Atheist",
+    "Theist",
+    "Pilgrim",
+    "Priest"
+   ],
+   "a": 0,
+   "e": "An atheist does not believe in God.",
+   "ml": "ദൈവവിശ്വാസമില്ലാത്തയാൾ = Atheist.",
+   "w": [
+    "",
+    "A theist believes in God.",
+    "A pilgrim travels to holy places.",
+    "A priest leads worship."
+   ],
+   "id": "bk-20261204-39",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A sound that cannot be heard is:",
+   "o": [
+    "Inaudible",
+    "Invisible",
+    "Illegible",
+    "Incurable"
+   ],
+   "a": 0,
+   "e": "Inaudible means cannot be heard.",
+   "ml": "കേൾക്കാൻ കഴിയാത്ത = Inaudible.",
+   "w": [
+    "",
+    "Invisible = cannot be seen.",
+    "Illegible = cannot be read.",
+    "Incurable = cannot be cured."
+   ],
+   "id": "bk-20261204-40",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to bell the cat\" means:",
+   "o": [
+    "To do a dangerous task",
+    "To buy a pet",
+    "To ring a bell",
+    "To make noise"
+   ],
+   "a": 0,
+   "e": "It means to take on a risky job for others.",
+   "ml": "അപകടകരമായ ജോലി ഏറ്റെടുക്കുക.",
+   "w": [
+    "",
+    "Not about pets.",
+    "Not about real bells.",
+    "Not about noise."
+   ],
+   "id": "bk-20261204-41",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to see eye to eye\" means:",
+   "o": [
+    "To agree fully",
+    "To look closely",
+    "To fight",
+    "To meet often"
+   ],
+   "a": 0,
+   "e": "It means to agree with someone.",
+   "ml": "യോജിക്കുക.",
+   "w": [
+    "",
+    "Not about looking.",
+    "It is the opposite.",
+    "Not about meeting."
+   ],
+   "id": "bk-20261204-42",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He is one of the best player in the team.\"",
+   "o": [
+    "best players",
+    "better player",
+    "good player",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "After \"one of the\", use a plural noun: one of the best players.",
+   "ml": "one of + plural.",
+   "w": [
+    "",
+    "\"Better\" is wrong here.",
+    "\"Good\" changes the meaning.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261204-43",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"I will call you when I will reach home.\"",
+   "o": [
+    "when I reach",
+    "when I reached",
+    "when I am reach",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "In a \"when\" clause about the future, use the present tense: when I reach.",
+   "ml": "when I reach.",
+   "w": [
+    "",
+    "That is past tense.",
+    "Wrong grammar.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261204-44",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The patient died ____ cholera.",
+   "o": [
+    "of",
+    "from",
+    "with",
+    "by"
+   ],
+   "a": 0,
+   "e": "We say \"died of\" a disease.",
+   "ml": "died of.",
+   "w": [
+    "",
+    "\"From\" is used for wounds/injuries.",
+    "\"With\" is wrong.",
+    "\"By\" is wrong."
+   ],
+   "id": "bk-20261204-45",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "I congratulate you ____ your success.",
+   "o": [
+    "on",
+    "for",
+    "at",
+    "with"
+   ],
+   "a": 0,
+   "e": "We say \"congratulate someone on\" something.",
+   "ml": "congratulate on.",
+   "w": [
+    "",
+    "\"For\" is a common mistake.",
+    "\"At\" is wrong.",
+    "\"With\" is wrong."
+   ],
+   "id": "bk-20261204-46",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "He insisted ____ paying the bill.",
+   "o": [
+    "on",
+    "for",
+    "to",
+    "at"
+   ],
+   "a": 0,
+   "e": "We say \"insist on\" doing something.",
+   "ml": "insist on.",
+   "w": [
+    "",
+    "\"For\" is wrong.",
+    "\"To\" is wrong.",
+    "\"At\" is wrong."
+   ],
+   "id": "bk-20261204-47",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of IMMENSE.",
+   "o": [
+    "Huge",
+    "Tiny",
+    "Weak",
+    "Slow"
+   ],
+   "a": 0,
+   "e": "Immense means very big.",
+   "ml": "Immense = വളരെ വലിയ.",
+   "w": [
+    "",
+    "Tiny is the opposite.",
+    "Weak is different.",
+    "Slow is different."
+   ],
+   "id": "bk-20261204-48",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of INTERIOR.",
+   "o": [
+    "Exterior",
+    "Inside",
+    "Inner",
+    "Middle"
+   ],
+   "a": 0,
+   "e": "Interior means inside. The opposite is exterior.",
+   "ml": "Interior ↔ Exterior.",
+   "w": [
+    "",
+    "Inside is a synonym.",
+    "Inner is a synonym.",
+    "Middle is different."
+   ],
+   "id": "bk-20261204-49",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "Handwriting that cannot be read is:",
+   "o": [
+    "Illegible",
+    "Inaudible",
+    "Invisible",
+    "Eligible"
+   ],
+   "a": 0,
+   "e": "Illegible = cannot be read.",
+   "ml": "വായിക്കാൻ കഴിയാത്ത = Illegible.",
+   "w": [
+    "",
+    "Inaudible = cannot be heard.",
+    "Invisible = cannot be seen.",
+    "Eligible = qualified."
+   ],
+   "id": "bk-20261204-50",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "HCF and LCM",
+   "q": "The HCF of 36 and 48 is:",
+   "o": [
+    "12",
+    "6",
+    "24",
+    "144"
+   ],
+   "a": 0,
+   "e": "36 = 12 × 3, 48 = 12 × 4. HCF = 12.",
+   "ml": "HCF 12.",
+   "w": [
+    "",
+    "6 is a common factor, but not the highest.",
+    "24 does not divide 36.",
+    "144 is the LCM."
+   ],
+   "id": "bk-20261204-51",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "HCF and LCM",
+   "q": "The LCM of 18 and 24 is:",
+   "o": [
+    "72",
+    "6",
+    "144",
+    "36"
+   ],
+   "a": 0,
+   "e": "HCF = 6, so LCM = 18 × 24 ÷ 6 = 72.",
+   "ml": "18 × 24 ÷ 6 = 72.",
+   "w": [
+    "",
+    "6 is the HCF.",
+    "144 is a common multiple, not the lowest.",
+    "36 is not a multiple of 24."
+   ],
+   "id": "bk-20261204-52",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "HCF and LCM",
+   "q": "Two numbers have HCF 6 and LCM 72. One number is 18. The other is:",
+   "o": [
+    "24",
+    "12",
+    "36",
+    "48"
+   ],
+   "a": 0,
+   "e": "Product = HCF × LCM = 432. 432 ÷ 18 = 24.",
+   "ml": "432 ÷ 18 = 24.",
+   "w": [
+    "",
+    "12 gives 216.",
+    "36 gives 648.",
+    "48 gives 864."
+   ],
+   "id": "bk-20261204-53",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "Pipes and cisterns",
+   "q": "Pipe A fills a tank in 12 hours, pipe B empties it in 15 hours. Both open: the tank fills in:",
+   "o": [
+    "60 hours",
+    "27 hours",
+    "3 hours",
+    "6.67 hours"
+   ],
+   "a": 0,
+   "e": "Net = 1/12 − 1/15 = 1/60. So 60 hours.",
+   "ml": "12×15 ÷ (15−12) = 60.",
+   "w": [
+    "",
+    "27 is the sum.",
+    "3 is the difference.",
+    "6.67 hours is if both filled."
+   ],
+   "id": "bk-20261204-54",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "Pipes and cisterns",
+   "q": "Pipe A fills a tank in 10 hours and pipe B in 15 hours. Together they fill it in:",
+   "o": [
+    "6 hours",
+    "12.5 hours",
+    "25 hours",
+    "5 hours"
+   ],
+   "a": 0,
+   "e": "(10 × 15) ÷ (10 + 15) = 6 hours.",
+   "ml": "150 ÷ 25 = 6.",
+   "w": [
+    "",
+    "12.5 is the average.",
+    "25 is the sum.",
+    "5 is wrong."
+   ],
+   "id": "bk-20261204-55",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "Boat and stream",
+   "q": "Boat speed in still water is 12 km/h, stream speed is 4 km/h. Downstream speed is:",
+   "o": [
+    "16 km/h",
+    "8 km/h",
+    "12 km/h",
+    "48 km/h"
+   ],
+   "a": 0,
+   "e": "Downstream = boat + stream = 12 + 4 = 16.",
+   "ml": "12 + 4 = 16.",
+   "w": [
+    "",
+    "8 is upstream.",
+    "12 is still water.",
+    "48 is 12 × 4."
+   ],
+   "id": "bk-20261204-56",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "Boat and stream",
+   "q": "Boat speed 12 km/h, stream 4 km/h. Upstream speed is:",
+   "o": [
+    "8 km/h",
+    "16 km/h",
+    "3 km/h",
+    "4 km/h"
+   ],
+   "a": 0,
+   "e": "Upstream = boat − stream = 12 − 4 = 8.",
+   "ml": "12 − 4 = 8.",
+   "w": [
+    "",
+    "16 is downstream.",
+    "3 is 12 ÷ 4.",
+    "4 is the stream."
+   ],
+   "id": "bk-20261204-57",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "Interest",
+   "q": "Simple interest on ₹2000 at 5% a year for 3 years is:",
+   "o": [
+    "₹300",
+    "₹100",
+    "₹600",
+    "₹330"
+   ],
+   "a": 0,
+   "e": "SI = 2000 × 5 × 3 ÷ 100 = 300.",
+   "ml": "2000×5×3 ÷ 100 = 300.",
+   "w": [
+    "",
+    "100 is one year.",
+    "600 is 10% for 3 years.",
+    "330 is wrong (that looks like compound)."
+   ],
+   "id": "bk-20261204-58",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Quant",
+   "t": "Ratio and partnership",
+   "q": "A and B invest in the ratio 3 : 2. The profit is ₹5000. A's share is:",
+   "o": [
+    "₹3000",
+    "₹2000",
+    "₹2500",
+    "₹3500"
+   ],
+   "a": 0,
+   "e": "A = 3/5 × 5000 = 3000.",
+   "ml": "3/5 × 5000 = 3000.",
+   "w": [
+    "",
+    "2000 is B's share.",
+    "2500 is half.",
+    "3500 is wrong."
+   ],
+   "id": "bk-20261204-59",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Mathematical operations",
+   "q": "If × means + and + means ×, then 2 + 3 × 4 + 5 = ?",
+   "o": [
+    "26",
+    "29",
+    "45",
+    "25"
+   ],
+   "a": 0,
+   "e": "Change signs: 2 × 3 + 4 × 5 = 6 + 20 = 26.",
+   "ml": "2×3 + 4×5 = 26.",
+   "w": [
+    "",
+    "29 forgets BODMAS.",
+    "45 is wrong.",
+    "25 is wrong."
+   ],
+   "id": "bk-20261204-60",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Mathematical operations",
+   "q": "If − means ÷ and ÷ means −, then 10 ÷ 12 − 4 = ?",
+   "o": [
+    "7",
+    "−2",
+    "0.5",
+    "1"
+   ],
+   "a": 0,
+   "e": "Change signs: 10 − 12 ÷ 4 = 10 − 3 = 7.",
+   "ml": "10 − 3 = 7.",
+   "w": [
+    "",
+    "−2 works left to right without BODMAS.",
+    "0.5 is wrong.",
+    "1 is wrong."
+   ],
+   "id": "bk-20261204-61",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Venn diagram",
+   "q": "Which Venn diagram best shows: Doctors, Men, Women?",
+   "o": [
+    "Doctors overlap both Men and Women; Men and Women do not overlap",
+    "All three separate",
+    "Doctors inside Men",
+    "All three overlap in one place"
+   ],
+   "a": 0,
+   "e": "Some doctors are men, some are women, but no one is both a man and a woman.",
+   "ml": "ഡോക്ടർമാർ രണ്ടിലും; പുരുഷൻ-സ്ത്രീ വേർതിരിഞ്ഞ്.",
+   "w": [
+    "",
+    "Some doctors are men or women.",
+    "Doctors are not only men.",
+    "Men and women do not overlap."
+   ],
+   "id": "bk-20261204-62",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Venn diagram",
+   "q": "Which Venn diagram best shows: Animals, Dogs, Cats?",
+   "o": [
+    "Dogs and Cats as two separate circles inside Animals",
+    "All three separate",
+    "Dogs inside Cats",
+    "Animals inside Dogs"
+   ],
+   "a": 0,
+   "e": "Dogs and cats are both animals, but no dog is a cat.",
+   "ml": "Animals-നുള്ളിൽ Dogs, Cats വേറെ.",
+   "w": [
+    "",
+    "Dogs are animals.",
+    "A dog is not a cat.",
+    "Wrong way round."
+   ],
+   "id": "bk-20261204-63",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Statement and conclusion",
+   "q": "Statement: \"Drink clean water to stay healthy.\" Conclusion: I. Clean water helps health. II. Dirty water can harm health.",
+   "o": [
+    "Both follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither follows"
+   ],
+   "a": 0,
+   "e": "The statement says clean water keeps you healthy (I). This implies dirty water can be harmful (II).",
+   "ml": "രണ്ടും ശരി.",
+   "w": [
+    "",
+    "II also follows.",
+    "I also follows.",
+    "Both follow."
+   ],
+   "id": "bk-20261204-64",
+   "added": "2026-12-04"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Statement and conclusion",
+   "q": "Statement: \"Some students in the class wear glasses.\" Conclusion: I. All students wear glasses. II. No student wears glasses.",
+   "o": [
+    "Neither follows",
+    "Only I follows",
+    "Only II follows",
+    "Both follow"
+   ],
+   "a": 0,
+   "e": "\"Some\" means at least one, not all. So I is wrong and II is also wrong.",
+   "ml": "ഒന്നും ഉറപ്പില്ല.",
+   "w": [
+    "",
+    "I says \"all\"; that is not given.",
+    "II says \"no student\"; that is false.",
+    "Neither follows."
+   ],
+   "id": "bk-20261204-65",
+   "added": "2026-12-04"
   }
  ],
  "vocab": [
@@ -16029,6 +17484,38 @@
    "syn": "useless",
    "ant": "useful",
    "ex": "It is futile to worry about the past."
+  },
+  {
+   "w": "Gratitude",
+   "m": "the feeling of being thankful",
+   "ml": "നന്ദി",
+   "syn": "thankfulness",
+   "ant": "ingratitude",
+   "ex": "She showed gratitude to her teacher."
+  },
+  {
+   "w": "Humane",
+   "m": "kind and caring towards people and animals",
+   "ml": "മനുഷ്യത്വമുള്ള",
+   "syn": "kind",
+   "ant": "cruel",
+   "ex": "We must be humane to stray animals."
+  },
+  {
+   "w": "Robust",
+   "m": "strong and healthy",
+   "ml": "ദൃഢമായ",
+   "syn": "sturdy",
+   "ant": "weak",
+   "ex": "He has a robust body."
+  },
+  {
+   "w": "Serene",
+   "m": "calm and peaceful",
+   "ml": "ശാന്തമായ",
+   "syn": "calm",
+   "ant": "disturbed",
+   "ex": "The lake looked serene."
   }
  ],
  "idioms": [
@@ -16226,6 +17713,16 @@
    "i": "Call it a day",
    "m": "To stop working for the day",
    "ml": "ഇന്നത്തെ ജോലി നിർത്തുക"
+  },
+  {
+   "i": "Once in a while",
+   "m": "Sometimes, not often",
+   "ml": "ഇടയ്ക്കിടെ"
+  },
+  {
+   "i": "On cloud nine",
+   "m": "Very happy",
+   "ml": "അതിയായ സന്തോഷം"
   }
  ],
  "ows": [
@@ -16388,6 +17885,10 @@
   {
    "p": "A person who eats too much",
    "w": "Glutton"
+  },
+  {
+   "p": "Killing of a king",
+   "w": "Regicide"
   }
  ],
  "spell": [
@@ -17512,6 +19013,67 @@
      "ml": "can take part."
     }
    ]
+  },
+  {
+   "id": "cz-20261204",
+   "p": "On 4 December every year, India (1) Navy Day. In 1971, Indian Navy ships (2) Karachi harbour in Operation Trident. The attack was a big (3) for India. Today the Navy (4) our seas and helps ships that carry oil and gas. Many young people dream of (5) the Navy.",
+   "b": [
+    {
+     "o": [
+      "celebrates",
+      "celebrate",
+      "celebrating",
+      "celebration"
+     ],
+     "a": 0,
+     "e": "\"India\" is singular, so use \"celebrates\".",
+     "ml": "India celebrates."
+    },
+    {
+     "o": [
+      "attacked",
+      "attack",
+      "attacking",
+      "attacks"
+     ],
+     "a": 0,
+     "e": "It happened in 1971, so use past tense: attacked.",
+     "ml": "past tense: attacked."
+    },
+    {
+     "o": [
+      "success",
+      "failure",
+      "loss",
+      "mistake"
+     ],
+     "a": 0,
+     "e": "The attack helped India win: a big success.",
+     "ml": "വിജയം."
+    },
+    {
+     "o": [
+      "guards",
+      "guard",
+      "guarded",
+      "guarding"
+     ],
+     "a": 0,
+     "e": "\"The Navy\" today: present simple, singular: guards.",
+     "ml": "The Navy guards."
+    },
+    {
+     "o": [
+      "joining",
+      "join",
+      "joined",
+      "joins"
+     ],
+     "a": 0,
+     "e": "After \"dream of\", use the -ing form: joining.",
+     "ml": "dream of + joining."
+    }
+   ]
   }
  ],
  "rc": [
@@ -18196,6 +19758,72 @@
      "a": 0,
      "e": "To dream big means to aim high.",
      "ml": "വലിയ ലക്ഷ്യങ്ങൾ."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261204",
+   "p": "India has moved into the \"high human development\" group for the first time. The United Nations Development Programme (UNDP) measures human development with three things: how long people live, how much they learn, and how much they earn. India's score for 2025 is 0.700. People now live longer on average: about 72.5 years, up from 69.3 years in 2015. More children go to school too. But experts say India still needs better health care and jobs for all.",
+   "qs": [
+    {
+     "q": "Which group has India moved into?",
+     "o": [
+      "High human development",
+      "Very high human development",
+      "Low human development",
+      "Medium human development"
+     ],
+     "a": 0,
+     "e": "The first line says \"high human development\".",
+     "ml": "ഹൈ."
+    },
+    {
+     "q": "Which organisation measures human development?",
+     "o": [
+      "UNDP",
+      "WHO",
+      "RBI",
+      "NITI Aayog"
+     ],
+     "a": 0,
+     "e": "The passage names the United Nations Development Programme (UNDP).",
+     "ml": "UNDP."
+    },
+    {
+     "q": "Which is NOT one of the three things measured?",
+     "o": [
+      "How many cars people own",
+      "How long people live",
+      "How much they learn",
+      "How much they earn"
+     ],
+     "a": 0,
+     "e": "The three things are life, learning and income.",
+     "ml": "കാറുകൾ അല്ല."
+    },
+    {
+     "q": "Average life expectancy in India is now about:",
+     "o": [
+      "72.5 years",
+      "69.3 years",
+      "70 years",
+      "80 years"
+     ],
+     "a": 0,
+     "e": "The passage says about 72.5 years.",
+     "ml": "72.5 വർഷം."
+    },
+    {
+     "q": "What do experts say India still needs?",
+     "o": [
+      "Better health care and jobs",
+      "More cars",
+      "More festivals",
+      "Fewer schools"
+     ],
+     "a": 0,
+     "e": "The last line says better health care and jobs.",
+     "ml": "ആരോഗ്യവും ജോലിയും."
     }
    ]
   }
