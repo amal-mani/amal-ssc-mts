@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -16642,6 +16642,72 @@
    ],
    "id": "bk-20261204-65",
    "added": "2026-12-04"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Vizhinjam International Seaport is in which district of Kerala?",
+   "o": [
+    "Thiruvananthapuram",
+    "Ernakulam",
+    "Kozhikode",
+    "Kollam"
+   ],
+   "a": 0,
+   "e": "Vizhinjam is in Thiruvananthapuram district.",
+   "ml": "തിരുവനന്തപുരം.",
+   "w": [
+    "",
+    "Ernakulam has Kochi port.",
+    "Kozhikode is wrong.",
+    "Kollam is wrong."
+   ],
+   "id": "bk-st-20261205-1",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Which state won the Silver award among states at IITF 2026?",
+   "o": [
+    "Kerala",
+    "Tamil Nadu",
+    "Madhya Pradesh",
+    "Gujarat"
+   ],
+   "a": 0,
+   "e": "Kerala won Silver.",
+   "ml": "കേരളം — വെള്ളി.",
+   "w": [
+    "",
+    "Tamil Nadu won Gold.",
+    "MP won Bronze.",
+    "Gujarat is wrong."
+   ],
+   "id": "bk-st-20261205-2",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Kohima and Dimapur, which will get ADB-funded urban works, are in:",
+   "o": [
+    "Nagaland",
+    "Mizoram",
+    "Manipur",
+    "Sikkim"
+   ],
+   "a": 0,
+   "e": "Both are in Nagaland.",
+   "ml": "നാഗാലാൻഡ്.",
+   "w": [
+    "",
+    "Mizoram's capital is Aizawl.",
+    "Manipur's capital is Imphal.",
+    "Sikkim's capital is Gangtok."
+   ],
+   "id": "bk-st-20261205-3",
+   "added": "2026-12-05"
   }
  ],
  "vocab": [

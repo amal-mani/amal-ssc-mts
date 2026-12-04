@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Governors and Chief Ministers checked from the Wikipedia lists of current governors and chief ministers on 29 Nov 2026. Festivals, dances, parks, revolts and firsts are fixed GK.",
  "src": [
   "https://en.wikipedia.org/wiki/List_of_current_Indian_governors",
@@ -798,6 +798,16 @@
    "name": "Deepak Kumar Goswami",
    "now": "Vice Admiral; Controller of Warship Production and Acquisition (from 30 November 2026)",
    "before": "Director General Naval Projects, Mumbai"
+  },
+  {
+   "name": "Gagan Narang",
+   "now": "President, Indian Olympic Association (elected unopposed, December 2026, 4-year term)",
+   "before": "Olympic shooter; bronze medal, London 2012"
+  },
+  {
+   "name": "Rohit Bhagat",
+   "now": "Executive Chair and CEO, Flipkart Group (from late February 2027)",
+   "before": "Non-executive chairman, PhonePe"
   }
  ],
  "firsts": [
@@ -868,6 +878,10 @@
   {
    "f": "First Indian Foreign Secretary (and Vice-President) of the Royal Society, UK (2026)",
    "who": "K. VijayRaghavan"
+  },
+  {
+   "f": "First Olympic medallist to become President of the Indian Olympic Association (2026)",
+   "who": "Gagan Narang"
   }
  ],
  "revolts": [

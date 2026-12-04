@@ -1,6 +1,333 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "days": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "cat": "Polity",
+     "title": "Parliament passes the 132nd Amendment and delimitation Bills",
+     "text": "Parliament finished passing the Constitution (132nd Amendment) Bill and two delimitation Bills on 3 December 2026. The Rajya Sabha passed them a day after the Lok Sabha. They open the way for delimitation and women's reservation.",
+     "gk": "Article 368 deals with amending the Constitution."
+    },
+    {
+     "cat": "Polity",
+     "title": "Winter session of the 18th Lok Sabha ends",
+     "text": "The Eighth Session of the 18th Lok Sabha ran from 20 July to 3 December 2026, with 22 sittings. 15 Bills were passed, including the Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026.",
+     "gk": "The Lok Sabha Speaker is Om Birla."
+    },
+    {
+     "cat": "States",
+     "title": "Vizhinjam port: India's fastest to 1 million TEUs",
+     "text": "Vizhinjam International Seaport completed two years of commercial work. It became India's fastest port to handle one million TEUs (containers) in a year, in just ten months. It handles nearly 30% of India's transshipment.",
+     "gk": "Vizhinjam is in Thiruvananthapuram. It is India's first deep-water transshipment port.",
+     "state": "Kerala"
+    },
+    {
+     "cat": "States",
+     "title": "Tamil Nadu wins Gold at IITF 2026",
+     "text": "At the 45th India International Trade Fair (14–27 November, Bharat Mandapam), Tamil Nadu won Gold among states. Kerala won Silver and Madhya Pradesh Bronze. The theme was 'Vikas aur Virasat'.",
+     "gk": "IITF is run by ITPO (India Trade Promotion Organisation).",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "States",
+     "title": "ADB loan of $92.1 million for Nagaland towns",
+     "text": "The Asian Development Bank approved a $92.1 million loan for urban infrastructure in eight district headquarters of Nagaland, including Kohima and Dimapur. Over 4.5 lakh people will benefit.",
+     "gk": "ADB's HQ is in Manila, Philippines.",
+     "state": "Nagaland"
+    },
+    {
+     "cat": "States",
+     "title": "Gujarat signs 10-year LNG deal with Qatar",
+     "text": "Gujarat Energy Limited signed a 10-year deal with QatarEnergy Trading for 0.4 million tonnes of LNG a year from 2028.",
+     "gk": "LNG = Liquefied Natural Gas. Gujarat's capital is Gandhinagar.",
+     "state": "Gujarat"
+    },
+    {
+     "cat": "States",
+     "title": "INS Dega to be home of Rafale Marine jets",
+     "text": "INS Dega in Visakhapatnam will be the home base for the Navy's Rafale Marine fighter jets, which fly from INS Vikrant.",
+     "gk": "INS Vikrant is India's first home-built aircraft carrier. Eastern Naval Command HQ: Visakhapatnam.",
+     "state": "Andhra Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "India–Tanzania defence meeting in Jaipur",
+     "text": "The 5th India–Tanzania Joint Defence Cooperation Committee met in Jaipur from 1 to 3 December 2026.",
+     "gk": "Tanzania's capital is Dodoma.",
+     "state": "Rajasthan"
+    },
+    {
+     "cat": "Sports",
+     "title": "Gagan Narang elected IOA President",
+     "text": "Shooter Gagan Narang was elected President of the Indian Olympic Association unopposed for four years. He is the first Olympic medallist to head the IOA. Anju Bobby George is the woman Vice-President.",
+     "gk": "IOA is the national Olympic body of India. Narang won bronze at London 2012."
+    },
+    {
+     "cat": "Sports",
+     "title": "IPL 2027 auction in Goa",
+     "text": "The IPL 2027 auction will be held in Goa on 16 December 2026. 282 players are in the auction for 66 places.",
+     "gk": "IPL is run by the BCCI."
+    },
+    {
+     "cat": "Awards",
+     "title": "National Awards for Divyangjan 2026",
+     "text": "President Droupadi Murmu gave 32 National Awards for Empowerment of Persons with Disabilities (24 to people, 8 to institutions) at Vigyan Bhawan on 3 December.",
+     "gk": "The UN declared 3 December the International Day of Persons with Disabilities in 1992."
+    },
+    {
+     "cat": "Culture",
+     "title": "Henna added to UNESCO list",
+     "text": "Henna (mehendi) was added to UNESCO's Intangible Cultural Heritage list through a joint nomination of 17 countries. India now has 17 items on the list.",
+     "gk": "Garba (Gujarat) was added in 2023. Durga Puja (Kolkata) in 2021."
+    },
+    {
+     "cat": "Economy",
+     "title": "Target: $1 trillion exports this year",
+     "text": "Commerce Minister Piyush Goyal set a target of $1 trillion exports for this year. India's exports were a record $863 billion in 2025-26.",
+     "gk": "Exports and imports are tracked by the Ministry of Commerce and Industry."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI rules for small finance banks to become universal banks",
+     "text": "An SFB needs a net worth of at least ₹1,000 crore and average assets of ₹50,000 crore to become a universal bank.",
+     "gk": "SFB = Small Finance Bank. AU Small Finance Bank was among the first."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Rohit Bhagat to lead Flipkart",
+     "text": "Rohit Bhagat will become Executive Chair and CEO of Flipkart Group from late February 2027. He was earlier non-executive chairman of PhonePe.",
+     "gk": "Flipkart is owned mostly by Walmart (USA)."
+    },
+    {
+     "cat": "Defence",
+     "title": "₹767 crore deal for mine-laying vehicles",
+     "text": "The Defence Ministry signed a deal of about ₹767 crore with BEML for Self-Propelled Mine Buriers for the Army.",
+     "gk": "BEML = Bharat Earth Movers Limited, HQ Bengaluru."
+    },
+    {
+     "cat": "International",
+     "title": "El Niño strongest since 1950",
+     "text": "The WMO says the current El Niño is the strongest since records began in 1950. It is likely to last until March 2027.",
+     "gk": "WMO = World Meteorological Organization, HQ Geneva."
+    },
+    {
+     "cat": "Important days",
+     "title": "4 December: Navy Day and International Day of Banks",
+     "text": "4 December is Navy Day (Operation Trident, 1971). It is also the UN's International Day of Banks and International Cheetah Day.",
+     "gk": "Cheetahs were brought back to India at Kuno National Park, Madhya Pradesh, in 2022."
+    },
+    {
+     "cat": "History",
+     "title": "4 December: Sati banned (1829); R. Venkataraman born",
+     "text": "Lord William Bentinck banned sati in Bengal on 4 December 1829. R. Venkataraman, India's 8th President (1987–1992), was born on 4 December 1910.",
+     "gk": "Raja Ram Mohan Roy campaigned against sati."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which port became India's fastest to handle 1 million TEUs in a year?",
+     "o": [
+      "Vizhinjam",
+      "Kochi",
+      "Mundra",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "Vizhinjam (Kerala) did it in ten months.",
+     "t": "Current affairs",
+     "ml": "വിഴിഞ്ഞം.",
+     "w": [
+      "",
+      "Kochi is a different port.",
+      "Mundra is in Gujarat.",
+      "Chennai is in Tamil Nadu."
+     ]
+    },
+    {
+     "q": "Who was elected President of the Indian Olympic Association in December 2026?",
+     "o": [
+      "Gagan Narang",
+      "P.T. Usha",
+      "Abhinav Bindra",
+      "Anju Bobby George"
+     ],
+     "a": 0,
+     "e": "Gagan Narang was elected unopposed.",
+     "t": "Current affairs",
+     "ml": "ഗഗൻ നാരംഗ്.",
+     "w": [
+      "",
+      "P.T. Usha was the earlier President.",
+      "Bindra is not IOA President.",
+      "Anju Bobby George is Vice-President."
+     ]
+    },
+    {
+     "q": "Which state won Gold among states at IITF 2026?",
+     "o": [
+      "Tamil Nadu",
+      "Kerala",
+      "Madhya Pradesh",
+      "Tripura"
+     ],
+     "a": 0,
+     "e": "Tamil Nadu won Gold, Kerala Silver, MP Bronze.",
+     "t": "Current affairs",
+     "ml": "തമിഴ്നാട്.",
+     "w": [
+      "",
+      "Kerala won Silver.",
+      "MP won Bronze.",
+      "Tripura got a Commendation."
+     ]
+    },
+    {
+     "q": "After Henna was added, how many items does India have on UNESCO's Intangible Cultural Heritage list?",
+     "o": [
+      "17",
+      "15",
+      "16",
+      "20"
+     ],
+     "a": 0,
+     "e": "India's total is now 17.",
+     "t": "Current affairs",
+     "ml": "17.",
+     "w": [
+      "",
+      "15 is old.",
+      "16 is old.",
+      "20 is wrong."
+     ]
+    },
+    {
+     "q": "Where will the IPL 2027 auction be held?",
+     "o": [
+      "Goa",
+      "Mumbai",
+      "Bengaluru",
+      "Dubai"
+     ],
+     "a": 0,
+     "e": "It will be in Goa on 16 December 2026.",
+     "t": "Current affairs",
+     "ml": "ഗോവ.",
+     "w": [
+      "",
+      "Mumbai is wrong.",
+      "Bengaluru is wrong.",
+      "Dubai is wrong."
+     ]
+    },
+    {
+     "q": "INS Dega, the base for Rafale Marine jets, is in:",
+     "o": [
+      "Visakhapatnam",
+      "Kochi",
+      "Mumbai",
+      "Karwar"
+     ],
+     "a": 0,
+     "e": "INS Dega is in Visakhapatnam, Andhra Pradesh.",
+     "t": "Current affairs",
+     "ml": "വിശാഖപട്ടണം.",
+     "w": [
+      "",
+      "Kochi has Southern Naval Command.",
+      "Mumbai has Western Naval Command.",
+      "Karwar has INS Kadamba."
+     ]
+    },
+    {
+     "q": "Who banned sati in Bengal in 1829?",
+     "o": [
+      "Lord William Bentinck",
+      "Lord Dalhousie",
+      "Lord Curzon",
+      "Lord Ripon"
+     ],
+     "a": 0,
+     "e": "Bentinck banned sati on 4 December 1829.",
+     "t": "Current affairs",
+     "ml": "വില്യം ബെന്റിങ്ക്.",
+     "w": [
+      "",
+      "Dalhousie brought the Doctrine of Lapse.",
+      "Curzon divided Bengal in 1905.",
+      "Ripon is known for local self-government."
+     ]
+    },
+    {
+     "q": "R. Venkataraman was India's ____ President.",
+     "o": [
+      "8th",
+      "7th",
+      "9th",
+      "6th"
+     ],
+     "a": 0,
+     "e": "He was the 8th President (1987–1992).",
+     "t": "Current affairs",
+     "ml": "8-ാം രാഷ്ട്രപതി.",
+     "w": [
+      "",
+      "Zail Singh was 7th.",
+      "S.D. Sharma was 9th.",
+      "N. Sanjiva Reddy was 6th."
+     ]
+    },
+    {
+     "q": "The ADB approved $92.1 million for urban projects in which state?",
+     "o": [
+      "Nagaland",
+      "Manipur",
+      "Assam",
+      "Meghalaya"
+     ],
+     "a": 0,
+     "e": "The loan is for eight towns in Nagaland.",
+     "t": "Current affairs",
+     "ml": "നാഗാലാൻഡ്.",
+     "w": [
+      "",
+      "Manipur is wrong.",
+      "Assam is wrong.",
+      "Meghalaya is wrong."
+     ]
+    },
+    {
+     "q": "India's export target for this year, set by Piyush Goyal, is:",
+     "o": [
+      "$1 trillion",
+      "$863 billion",
+      "$500 billion",
+      "$2 trillion"
+     ],
+     "a": 0,
+     "e": "The target is $1 trillion. Last year's record was $863 billion.",
+     "t": "Current affairs",
+     "ml": "$1 ട്രില്യൺ.",
+     "w": [
+      "",
+      "$863 billion was last year.",
+      "$500 billion is too low.",
+      "$2 trillion is too high."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 4 December 2026",
+     "url": "https://cracktarget.com/current-affairs-4-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 4 December 2026",
+     "url": "https://affairscloud.com/current-affairs-4-december-2026/"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "items": [

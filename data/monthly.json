@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 3 Dec)",
+   "name": "December 2026 (till 4 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -95,47 +95,34 @@
      "cat": "Defence",
      "title": "Navy Day, 4 December",
      "text": "Operation Trident (1971). Theme: Surakshit Sagar, Samriddh Bharat."
+    },
+    {
+     "cat": "Polity",
+     "title": "Parliament passes 132nd Amendment",
+     "text": "Delimitation and women's reservation; passed 3 December."
+    },
+    {
+     "cat": "States",
+     "title": "Vizhinjam: fastest port to 1 million TEUs",
+     "text": "Kerala; in ten months."
+    },
+    {
+     "cat": "Sports",
+     "title": "Gagan Narang: IOA President",
+     "text": "First Olympic medallist to head the IOA."
+    },
+    {
+     "cat": "Culture",
+     "title": "Henna on UNESCO list",
+     "text": "India's total is now 17."
+    },
+    {
+     "cat": "States",
+     "title": "Tamil Nadu: Gold at IITF 2026",
+     "text": "Kerala Silver, MP Bronze."
     }
    ],
    "quiz": [
-    {
-     "q": "RAPP-8, which reached first criticality, is in which state?",
-     "o": [
-      "Rajasthan",
-      "Gujarat",
-      "Tamil Nadu",
-      "Maharashtra"
-     ],
-     "a": 0,
-     "e": "RAPP-8 is at Rawatbhata, Rajasthan.",
-     "t": "Current affairs",
-     "ml": "RAPP-8 രാജസ്ഥാനിലെ റാവത്ഭട്ടയിൽ.",
-     "w": [
-      "",
-      "Gujarat has Kakrapar.",
-      "Tamil Nadu has Kudankulam.",
-      "Maharashtra has Tarapur."
-     ]
-    },
-    {
-     "q": "The Northeast's first astro-tourism observatory opened at Anini in which state?",
-     "o": [
-      "Arunachal Pradesh",
-      "Assam",
-      "Sikkim",
-      "Meghalaya"
-     ],
-     "a": 0,
-     "e": "Anini is in Dibang Valley, Arunachal Pradesh.",
-     "t": "Current affairs",
-     "ml": "അനിനി അരുണാചൽ പ്രദേശിൽ.",
-     "w": [
-      "",
-      "Assam is wrong.",
-      "Sikkim is wrong.",
-      "Meghalaya is wrong."
-     ]
-    },
     {
      "q": "Nagaland became a state on 1 December 1963. Its capital is:",
      "o": [
@@ -306,6 +293,63 @@
       "Boxing is wrong.",
       "Badminton is wrong."
      ]
+    },
+    {
+     "q": "Which port became India's fastest to handle 1 million TEUs in a year?",
+     "o": [
+      "Vizhinjam",
+      "Kochi",
+      "Mundra",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "Vizhinjam (Kerala) did it in ten months.",
+     "t": "Current affairs",
+     "ml": "വിഴിഞ്ഞം.",
+     "w": [
+      "",
+      "Kochi is a different port.",
+      "Mundra is in Gujarat.",
+      "Chennai is in Tamil Nadu."
+     ]
+    },
+    {
+     "q": "Who was elected President of the Indian Olympic Association in December 2026?",
+     "o": [
+      "Gagan Narang",
+      "P.T. Usha",
+      "Abhinav Bindra",
+      "Anju Bobby George"
+     ],
+     "a": 0,
+     "e": "Gagan Narang was elected unopposed.",
+     "t": "Current affairs",
+     "ml": "ഗഗൻ നാരംഗ്.",
+     "w": [
+      "",
+      "P.T. Usha was the earlier President.",
+      "Bindra is not IOA President.",
+      "Anju Bobby George is Vice-President."
+     ]
+    },
+    {
+     "q": "Which state won Gold among states at IITF 2026?",
+     "o": [
+      "Tamil Nadu",
+      "Kerala",
+      "Madhya Pradesh",
+      "Tripura"
+     ],
+     "a": 0,
+     "e": "Tamil Nadu won Gold, Kerala Silver, MP Bronze.",
+     "t": "Current affairs",
+     "ml": "തമിഴ്നാട്.",
+     "w": [
+      "",
+      "Kerala won Silver.",
+      "MP won Bronze.",
+      "Tripura got a Commendation."
+     ]
     }
    ],
    "sources": [
@@ -332,6 +376,14 @@
     {
      "name": "DsGuruJi, Daily Current Affairs 3 December 2026",
      "url": "https://www.dsguruji.com/2026/12/daily-current-affairs-3-december-2026.html"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 4 December 2026",
+     "url": "https://cracktarget.com/current-affairs-4-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 4 December 2026",
+     "url": "https://affairscloud.com/current-affairs-4-december-2026/"
     }
    ],
    "videos": [
