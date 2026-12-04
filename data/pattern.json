@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "exam": "SSC MTS 2025, held 4–19 February 2026",
  "sources": [
   {
@@ -251,6 +251,11 @@
    "date": "2026-12-04",
    "exam": "SSC MTS 2020 (Oct 2021)",
    "what": "past-year pattern for 2020 added (20 Oct 2021 shift 1)"
+  },
+  {
+   "date": "2026-12-05",
+   "exam": "SSC MTS 2019 (Aug 2019)",
+   "what": "past-year pattern for 2019 added (8 Aug 2019 shift 1)"
   }
  ],
  "years": {
@@ -1330,6 +1335,220 @@
    "note": "Old pattern (2020 exam): 100 questions, 25 per section, 90 minutes (120 with a scribe). Topic counts are from one shift.",
    "src": [
     "https://testbook.com/blog/ssc-mts-exam-analysis-20-oct-2021/"
+   ]
+  },
+  "2019": {
+   "exam": "SSC MTS 2019, held 2 Aug – 6 Sep 2019 (one paper, 25 questions per section); data from 8 Aug 2019 shift 1",
+   "Quant": [
+    [
+     "Data interpretation",
+     4
+    ],
+    [
+     "Average",
+     2
+    ],
+    [
+     "Geometry",
+     2
+    ],
+    [
+     "Mensuration",
+     2
+    ],
+    [
+     "Interest",
+     2
+    ],
+    [
+     "Mixture",
+     2
+    ],
+    [
+     "Speed and distance",
+     2
+    ],
+    [
+     "Pipes and cisterns",
+     2
+    ],
+    [
+     "Profit, loss and discount",
+     2
+    ],
+    [
+     "Trigonometry",
+     2
+    ],
+    [
+     "HCF and LCM",
+     1
+    ],
+    [
+     "Percentage",
+     1
+    ],
+    [
+     "Ratio and partnership",
+     1
+    ],
+    [
+     "Algebra",
+     1
+    ],
+    [
+     "Simplification",
+     1
+    ],
+    [
+     "Boat and stream",
+     1
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Coding-decoding",
+     4
+    ],
+    [
+     "Analogy",
+     3
+    ],
+    [
+     "Odd one out",
+     3
+    ],
+    [
+     "Statement and conclusion",
+     2
+    ],
+    [
+     "Letter-number series",
+     2
+    ],
+    [
+     "Classification",
+     2
+    ],
+    [
+     "Ranking",
+     2
+    ],
+    [
+     "Direction",
+     2
+    ],
+    [
+     "Arithmetic reasoning",
+     2
+    ],
+    [
+     "Paper folding",
+     1
+    ],
+    [
+     "Seating arrangement",
+     1
+    ],
+    [
+     "Mirror image",
+     1
+    ],
+    [
+     "Venn diagram",
+     1
+    ],
+    [
+     "Syllogism",
+     1
+    ],
+    [
+     "Mathematical operations",
+     1
+    ],
+    [
+     "Miscellaneous",
+     2
+    ]
+   ],
+   "GA": [
+    [
+     "Science",
+     8
+    ],
+    [
+     "Current affairs",
+     6
+    ],
+    [
+     "History",
+     5
+    ],
+    [
+     "Polity",
+     3
+    ],
+    [
+     "Static GK",
+     3
+    ],
+    [
+     "Geography",
+     2
+    ],
+    [
+     "Economy",
+     1
+    ],
+    [
+     "Art and culture",
+     1
+    ]
+   ],
+   "English": [
+    [
+     "Synonyms and antonyms",
+     4
+    ],
+    [
+     "Vocabulary",
+     4
+    ],
+    [
+     "Error spotting",
+     3
+    ],
+    [
+     "One word substitution",
+     2
+    ],
+    [
+     "Idioms",
+     2
+    ],
+    [
+     "Cloze test",
+     2
+    ],
+    [
+     "Spelling",
+     2
+    ],
+    [
+     "Miscellaneous",
+     6
+    ]
+   ],
+   "gaKinds": [
+    "Science was the biggest part (8 of 25): body, plants, simple physics and chemistry",
+    "Current affairs 5–6",
+    "History 4–5",
+    "Polity 3",
+    "Static GK, geography, art and culture"
+   ],
+   "note": "One shift only; the website gives some ranges (like 2–3), so counts are approximate. Science was much bigger in 2019 than in later years.",
+   "src": [
+    "https://testbook.com/blog/ssc-mts-exam-analysis-8th-august-2019"
    ]
   }
  }

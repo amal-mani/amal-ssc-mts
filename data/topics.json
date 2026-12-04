@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "daily": [
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Two pipes together",
+     "text": "Time together = (A × B) ÷ (A + B). Example: 6 and 12 hours → 72 ÷ 18 = 4 hours."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Rank from the other end",
+     "text": "Rank from bottom = Total − Rank from top + 1."
+    },
+    {
+     "s": "English",
+     "title": "prefer ... to",
+     "text": "Say \"I prefer tea to coffee\", not \"than coffee\"."
+    },
+    {
+     "s": "GA",
+     "title": "Vitamin and disease",
+     "text": "A: night blindness. B1: beriberi. C: scurvy. D: rickets. K: bleeding (blood does not clot)."
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "items": [

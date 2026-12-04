@@ -16708,6 +16708,1461 @@
    ],
    "id": "bk-st-20261205-3",
    "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which organ makes insulin in the human body?",
+   "o": [
+    "Pancreas",
+    "Liver",
+    "Kidney",
+    "Heart"
+   ],
+   "a": 0,
+   "e": "The pancreas makes insulin, which controls blood sugar.",
+   "ml": "ഇൻസുലിൻ: പാൻക്രിയാസ്.",
+   "w": [
+    "",
+    "The liver makes bile.",
+    "Kidneys clean the blood.",
+    "The heart pumps blood."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-1",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "The largest organ of the human body is the:",
+   "o": [
+    "Skin",
+    "Liver",
+    "Brain",
+    "Lungs"
+   ],
+   "a": 0,
+   "e": "The skin is the largest organ.",
+   "ml": "ഏറ്റവും വലിയ അവയവം: ത്വക്ക്.",
+   "w": [
+    "",
+    "The liver is the largest internal organ.",
+    "The brain is smaller.",
+    "The lungs are smaller."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-2",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which disease is caused by lack of vitamin B1 (thiamine)?",
+   "o": [
+    "Beriberi",
+    "Scurvy",
+    "Rickets",
+    "Goitre"
+   ],
+   "a": 0,
+   "e": "Too little vitamin B1 causes beriberi.",
+   "ml": "B1 കുറവ്: ബെറിബെറി.",
+   "w": [
+    "",
+    "Scurvy: vitamin C.",
+    "Rickets: vitamin D.",
+    "Goitre: iodine."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-3",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Lack of iodine in food can cause:",
+   "o": [
+    "Goitre",
+    "Anaemia",
+    "Scurvy",
+    "Diabetes"
+   ],
+   "a": 0,
+   "e": "Too little iodine causes goitre (swelling of the thyroid).",
+   "ml": "അയഡിൻ കുറവ്: ഗോയിറ്റർ.",
+   "w": [
+    "",
+    "Anaemia: lack of iron.",
+    "Scurvy: lack of vitamin C.",
+    "Diabetes: insulin problem."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-4",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "A device that changes the direction of current again and again in a generator is linked to which kind of current?",
+   "o": [
+    "Alternating current (AC)",
+    "Direct current (DC)",
+    "Static charge",
+    "No current"
+   ],
+   "a": 0,
+   "e": "AC keeps changing direction. Our home supply is AC.",
+   "ml": "AC — ദിശ മാറുന്ന കറന്റ്.",
+   "w": [
+    "",
+    "DC flows one way (battery).",
+    "Static charge does not flow.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-5",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Bats find their way in the dark using:",
+   "o": [
+    "Ultrasound (echoes)",
+    "Light",
+    "Smell only",
+    "Magnetism"
+   ],
+   "a": 0,
+   "e": "Bats send out very high sounds and listen to the echoes.",
+   "ml": "വവ്വാൽ: അൾട്രാസൗണ്ട്.",
+   "w": [
+    "",
+    "They do not need light.",
+    "Smell is not how they fly.",
+    "Not magnetism."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-6",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which acid is found in lemons?",
+   "o": [
+    "Citric acid",
+    "Lactic acid",
+    "Acetic acid",
+    "Formic acid"
+   ],
+   "a": 0,
+   "e": "Lemons and oranges have citric acid.",
+   "ml": "നാരങ്ങ: സിട്രിക് ആസിഡ്.",
+   "w": [
+    "",
+    "Lactic acid: curd.",
+    "Acetic acid: vinegar.",
+    "Formic acid: ant sting."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-7",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which gas is used in fizzy (soda) drinks?",
+   "o": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Helium"
+   ],
+   "a": 0,
+   "e": "Carbon dioxide is added to make drinks fizzy.",
+   "ml": "കാർബൺ ഡൈ ഓക്സൈഡ്.",
+   "w": [
+    "",
+    "Oxygen is not used.",
+    "Nitrogen is used in some packs, not soda.",
+    "Helium is used in balloons."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-8",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Who invented the telephone?",
+   "o": [
+    "Alexander Graham Bell",
+    "Thomas Edison",
+    "Marconi",
+    "James Watt"
+   ],
+   "a": 0,
+   "e": "Alexander Graham Bell invented the telephone in 1876.",
+   "ml": "ടെലിഫോൺ: ഗ്രഹാം ബെൽ.",
+   "w": [
+    "",
+    "Edison invented the electric bulb (practical).",
+    "Marconi worked on radio.",
+    "James Watt improved the steam engine."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-9",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Photosynthesis takes place in which part of the plant cell?",
+   "o": [
+    "Chloroplast",
+    "Mitochondria",
+    "Nucleus",
+    "Vacuole"
+   ],
+   "a": 0,
+   "e": "Chloroplasts have chlorophyll, which uses sunlight to make food.",
+   "ml": "ക്ലോറോപ്ലാസ്റ്റ്.",
+   "w": [
+    "",
+    "Mitochondria make energy from food.",
+    "The nucleus controls the cell.",
+    "Vacuoles store water."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-10",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Quit India Movement started in:",
+   "o": [
+    "1942",
+    "1930",
+    "1920",
+    "1947"
+   ],
+   "a": 0,
+   "e": "Gandhi started the Quit India Movement on 8 August 1942 (\"Do or Die\").",
+   "ml": "ക്വിറ്റ് ഇന്ത്യ: 1942.",
+   "w": [
+    "",
+    "1930 is the Salt March.",
+    "1920 is Non-Cooperation.",
+    "1947 is Independence."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-11",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Dandi March (Salt Satyagraha) was in:",
+   "o": [
+    "1930",
+    "1942",
+    "1919",
+    "1922"
+   ],
+   "a": 0,
+   "e": "Gandhi walked from Sabarmati to Dandi in March–April 1930.",
+   "ml": "ദണ്ഡി യാത്ര: 1930.",
+   "w": [
+    "",
+    "1942 is Quit India.",
+    "1919 is Jallianwala Bagh.",
+    "1922 is Chauri Chaura."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-12",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who gave the slogan \"Do or Die\"?",
+   "o": [
+    "Mahatma Gandhi",
+    "Subhas Chandra Bose",
+    "Bhagat Singh",
+    "Jawaharlal Nehru"
+   ],
+   "a": 0,
+   "e": "Gandhi gave it in 1942 during Quit India.",
+   "ml": "ഗാന്ധിജി — Do or Die.",
+   "w": [
+    "",
+    "Bose: Give me blood...",
+    "Bhagat Singh: Inquilab Zindabad (popularised).",
+    "Nehru: Tryst with Destiny speech."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-13",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who started the newspaper \"Kesari\"?",
+   "o": [
+    "Bal Gangadhar Tilak",
+    "Gopal Krishna Gokhale",
+    "Lala Lajpat Rai",
+    "Annie Besant"
+   ],
+   "a": 0,
+   "e": "Tilak started Kesari (Marathi) in 1881.",
+   "ml": "കേസരി: തിലക്.",
+   "w": [
+    "",
+    "Gokhale was a moderate leader.",
+    "Lajpat Rai: Punjab leader.",
+    "Annie Besant: Home Rule League."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-14",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Revolt of 1857 began at:",
+   "o": [
+    "Meerut",
+    "Delhi",
+    "Kanpur",
+    "Jhansi"
+   ],
+   "a": 0,
+   "e": "It began at Meerut on 10 May 1857.",
+   "ml": "1857 കലാപം: മീററ്റ്.",
+   "w": [
+    "",
+    "Delhi was taken next.",
+    "Kanpur was a later centre.",
+    "Jhansi was led by Rani Lakshmibai."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-15",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "How many Fundamental Duties are there now?",
+   "o": [
+    "11",
+    "10",
+    "12",
+    "6"
+   ],
+   "a": 0,
+   "e": "There are 11 Fundamental Duties (Article 51A). The 11th was added in 2002.",
+   "ml": "11 മൗലിക കടമകൾ.",
+   "w": [
+    "",
+    "10 were added in 1976.",
+    "12 is wrong.",
+    "6 is the number of Fundamental Rights."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-16",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Rajya Sabha is a permanent House. Its members serve for:",
+   "o": [
+    "6 years",
+    "5 years",
+    "4 years",
+    "2 years"
+   ],
+   "a": 0,
+   "e": "Rajya Sabha members serve 6 years; one-third retire every 2 years.",
+   "ml": "6 വർഷം.",
+   "w": [
+    "",
+    "5 years is Lok Sabha.",
+    "4 years is wrong.",
+    "2 years is the retirement cycle."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-17",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Lok Sabha Speaker is elected by:",
+   "o": [
+    "Members of the Lok Sabha",
+    "The President",
+    "The Prime Minister",
+    "The Rajya Sabha"
+   ],
+   "a": 0,
+   "e": "Lok Sabha members elect the Speaker from among themselves.",
+   "ml": "ലോക്സഭാംഗങ്ങൾ.",
+   "w": [
+    "",
+    "The President does not elect the Speaker.",
+    "The PM does not elect the Speaker.",
+    "The Rajya Sabha has a Chairman."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-18",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "UNESCO has its headquarters in:",
+   "o": [
+    "Paris",
+    "New York",
+    "Geneva",
+    "Rome"
+   ],
+   "a": 0,
+   "e": "UNESCO is based in Paris, France.",
+   "ml": "UNESCO: പാരീസ്.",
+   "w": [
+    "",
+    "New York: UN HQ.",
+    "Geneva: WHO.",
+    "Rome: FAO."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-19",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The currency of Bangladesh is:",
+   "o": [
+    "Taka",
+    "Rupee",
+    "Ringgit",
+    "Baht"
+   ],
+   "a": 0,
+   "e": "Bangladesh uses the taka.",
+   "ml": "ടാക്ക.",
+   "w": [
+    "",
+    "Rupee: India, Nepal, Pakistan, Sri Lanka.",
+    "Ringgit: Malaysia.",
+    "Baht: Thailand."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-20",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which river is called the \"Sorrow of Bihar\"?",
+   "o": [
+    "Kosi",
+    "Ganga",
+    "Son",
+    "Gandak"
+   ],
+   "a": 0,
+   "e": "The Kosi floods often, so it is called the Sorrow of Bihar.",
+   "ml": "കോസി — ബിഹാറിന്റെ ദുഃഖം.",
+   "w": [
+    "",
+    "Ganga is not called that.",
+    "Son is not called that.",
+    "Gandak is not called that."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-21",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The Thar Desert is mostly in:",
+   "o": [
+    "Rajasthan",
+    "Gujarat",
+    "Punjab",
+    "Haryana"
+   ],
+   "a": 0,
+   "e": "Most of the Thar Desert is in Rajasthan.",
+   "ml": "താർ മരുഭൂമി: രാജസ്ഥാൻ.",
+   "w": [
+    "",
+    "Only a small part is in Gujarat.",
+    "Punjab is wrong.",
+    "Haryana is wrong."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-22",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Which bank is India's largest public sector bank?",
+   "o": [
+    "State Bank of India",
+    "Punjab National Bank",
+    "Bank of Baroda",
+    "Canara Bank"
+   ],
+   "a": 0,
+   "e": "SBI is the largest public sector bank.",
+   "ml": "SBI.",
+   "w": [
+    "",
+    "PNB is smaller.",
+    "Bank of Baroda is smaller.",
+    "Canara Bank is smaller."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-23",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Art and culture",
+   "q": "Which instrument did Ustad Zakir Hussain play?",
+   "o": [
+    "Tabla",
+    "Sitar",
+    "Sarod",
+    "Flute"
+   ],
+   "a": 0,
+   "e": "Zakir Hussain was a world-famous tabla player.",
+   "ml": "സാക്കിർ ഹുസൈൻ — തബല.",
+   "w": [
+    "",
+    "Sitar: Ravi Shankar.",
+    "Sarod: Amjad Ali Khan.",
+    "Flute: Hariprasad Chaurasia."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-24",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "In December 2026, which port in Kerala became India's fastest to handle 1 million TEUs in a year?",
+   "o": [
+    "Vizhinjam",
+    "Kochi",
+    "Beypore",
+    "Azhikkal"
+   ],
+   "a": 0,
+   "e": "Vizhinjam did it in ten months.",
+   "ml": "വിഴിഞ്ഞം.",
+   "w": [
+    "",
+    "Kochi is older and different.",
+    "Beypore is a small port.",
+    "Azhikkal is a small port."
+   ],
+   "src": "SSC MTS 2019 analysis",
+   "id": "bk-20261205-25",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the word that means \"a person who gives money to help others\":",
+   "o": [
+    "Philanthropist",
+    "Miser",
+    "Thief",
+    "Borrower"
+   ],
+   "a": 0,
+   "e": "A philanthropist gives money to help people.",
+   "ml": "ദാനശീലൻ = Philanthropist.",
+   "w": [
+    "",
+    "A miser hates to spend money.",
+    "A thief steals.",
+    "A borrower takes money."
+   ],
+   "id": "bk-20261205-26",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the meaning of \"fragrant\":",
+   "o": [
+    "Sweet-smelling",
+    "Bad-smelling",
+    "Very loud",
+    "Very bright"
+   ],
+   "a": 0,
+   "e": "Fragrant means having a nice smell.",
+   "ml": "Fragrant = സുഗന്ധമുള്ള.",
+   "w": [
+    "",
+    "That is the opposite.",
+    "Different meaning.",
+    "Different meaning."
+   ],
+   "id": "bk-20261205-27",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the meaning of \"obedient\":",
+   "o": [
+    "Doing what you are told",
+    "Very lazy",
+    "Very angry",
+    "Very rich"
+   ],
+   "a": 0,
+   "e": "Obedient means following orders or rules.",
+   "ml": "Obedient = അനുസരണയുള്ള.",
+   "w": [
+    "",
+    "Different meaning.",
+    "Different meaning.",
+    "Different meaning."
+   ],
+   "id": "bk-20261205-28",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the meaning of \"ancient\":",
+   "o": [
+    "Very old",
+    "Very new",
+    "Very fast",
+    "Very small"
+   ],
+   "a": 0,
+   "e": "Ancient means from long ago.",
+   "ml": "Ancient = പുരാതനമായ.",
+   "w": [
+    "",
+    "That is the opposite.",
+    "Different meaning.",
+    "Different meaning."
+   ],
+   "id": "bk-20261205-29",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of DIFFICULT.",
+   "o": [
+    "Hard",
+    "Easy",
+    "Soft",
+    "Simple"
+   ],
+   "a": 0,
+   "e": "Difficult means hard.",
+   "ml": "Difficult = പ്രയാസമുള്ള.",
+   "w": [
+    "",
+    "Easy is the opposite.",
+    "Soft is different.",
+    "Simple is the opposite."
+   ],
+   "id": "bk-20261205-30",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of WEALTHY.",
+   "o": [
+    "Rich",
+    "Poor",
+    "Weak",
+    "Kind"
+   ],
+   "a": 0,
+   "e": "Wealthy means rich.",
+   "ml": "Wealthy = സമ്പന്നൻ.",
+   "w": [
+    "",
+    "Poor is the opposite.",
+    "Weak is different.",
+    "Kind is different."
+   ],
+   "id": "bk-20261205-31",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of COURAGE.",
+   "o": [
+    "Cowardice",
+    "Bravery",
+    "Strength",
+    "Boldness"
+   ],
+   "a": 0,
+   "e": "Courage means bravery. The opposite is cowardice.",
+   "ml": "Courage ↔ Cowardice.",
+   "w": [
+    "",
+    "Bravery is a synonym.",
+    "Strength is close.",
+    "Boldness is a synonym."
+   ],
+   "id": "bk-20261205-32",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of FERTILE (land).",
+   "o": [
+    "Barren",
+    "Rich",
+    "Green",
+    "Fruitful"
+   ],
+   "a": 0,
+   "e": "Fertile land grows crops well. Barren land grows nothing.",
+   "ml": "Fertile ↔ Barren.",
+   "w": [
+    "",
+    "Rich is close.",
+    "Green is close.",
+    "Fruitful is a synonym."
+   ],
+   "id": "bk-20261205-33",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"She is more cleverer than her brother.\"",
+   "o": [
+    "more cleverer",
+    "She is",
+    "than",
+    "her brother"
+   ],
+   "a": 0,
+   "e": "\"Cleverer\" already means more clever. Say: cleverer than, or more clever than.",
+   "ml": "more cleverer തെറ്റ്.",
+   "w": [
+    "",
+    "\"She is\" is correct.",
+    "\"than\" is correct.",
+    "\"her brother\" is correct."
+   ],
+   "id": "bk-20261205-34",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"I have been living here since five years.\"",
+   "o": [
+    "since five years",
+    "I have",
+    "been living",
+    "here"
+   ],
+   "a": 0,
+   "e": "For a period of time use \"for\": for five years.",
+   "ml": "for five years.",
+   "w": [
+    "",
+    "\"I have\" is correct.",
+    "\"been living\" is correct.",
+    "\"here\" is correct."
+   ],
+   "id": "bk-20261205-35",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"The police has arrested the thief.\"",
+   "o": [
+    "has",
+    "The police",
+    "arrested",
+    "the thief"
+   ],
+   "a": 0,
+   "e": "\"Police\" is always plural: The police have arrested the thief.",
+   "ml": "police → have.",
+   "w": [
+    "",
+    "\"The police\" is correct.",
+    "\"arrested\" is correct.",
+    "\"the thief\" is correct."
+   ],
+   "id": "bk-20261205-36",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who does not eat any animal products, including milk:",
+   "o": [
+    "Vegan",
+    "Vegetarian",
+    "Carnivore",
+    "Omnivore"
+   ],
+   "a": 0,
+   "e": "A vegan eats no animal products at all.",
+   "ml": "Vegan.",
+   "w": [
+    "",
+    "A vegetarian may eat milk.",
+    "A carnivore eats meat.",
+    "An omnivore eats everything."
+   ],
+   "id": "bk-20261205-37",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A place where coins are made:",
+   "o": [
+    "Mint",
+    "Bank",
+    "Mine",
+    "Market"
+   ],
+   "a": 0,
+   "e": "Coins are made in a mint.",
+   "ml": "നാണയം നിർമ്മിക്കുന്നിടം = Mint.",
+   "w": [
+    "",
+    "A bank keeps money.",
+    "A mine is where minerals are dug.",
+    "A market is for buying and selling."
+   ],
+   "id": "bk-20261205-38",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to burn one's boats\" means:",
+   "o": [
+    "To make going back impossible",
+    "To have a fire",
+    "To travel by sea",
+    "To lose money"
+   ],
+   "a": 0,
+   "e": "It means to take a step that cannot be undone.",
+   "ml": "തിരിച്ചുപോകാൻ വഴിയില്ലാതാക്കുക.",
+   "w": [
+    "",
+    "Not about fire.",
+    "Not about travel.",
+    "Not about money."
+   ],
+   "id": "bk-20261205-39",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"a red-letter day\" means:",
+   "o": [
+    "A very important, happy day",
+    "A day of danger",
+    "A holiday for letters",
+    "A sad day"
+   ],
+   "a": 0,
+   "e": "It is a day to remember, often happy.",
+   "ml": "സന്തോഷകരമായ പ്രധാന ദിവസം.",
+   "w": [
+    "",
+    "Not about danger.",
+    "Not about letters.",
+    "It is the opposite."
+   ],
+   "id": "bk-20261205-40",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (definitely): D…",
+   "o": [
+    "Definitely",
+    "Definately",
+    "Definitly",
+    "Defenitely"
+   ],
+   "a": 0,
+   "e": "Definitely: defin-I-tely.",
+   "ml": "Definitely.",
+   "w": [
+    "",
+    "It is \"-itely\", not \"-ately\".",
+    "The e before -ly is missing.",
+    "It is \"defi\", not \"defe\"."
+   ],
+   "id": "bk-20261205-41",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (achieve): A…",
+   "o": [
+    "Achieve",
+    "Acheive",
+    "Achive",
+    "Acheeve"
+   ],
+   "a": 0,
+   "e": "\"i before e\" except after c: ach-IE-ve.",
+   "ml": "Achieve.",
+   "w": [
+    "",
+    "ie, not ei.",
+    "The e is missing.",
+    "It is ie, not ee."
+   ],
+   "id": "bk-20261205-42",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "He is fond ____ reading books.",
+   "o": [
+    "of",
+    "in",
+    "with",
+    "for"
+   ],
+   "a": 0,
+   "e": "\"Fond of\" is the correct phrase.",
+   "ml": "fond of.",
+   "w": [
+    "",
+    "\"In\" is wrong.",
+    "\"With\" is wrong.",
+    "\"For\" is wrong."
+   ],
+   "id": "bk-20261205-43",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The book is ____ the table.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "a": 0,
+   "e": "Something lying on top of a surface is \"on\" it.",
+   "ml": "on the table.",
+   "w": [
+    "",
+    "\"In\" means inside.",
+    "\"At\" is wrong here.",
+    "\"By\" means near."
+   ],
+   "id": "bk-20261205-44",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "She has been waiting ____ two hours.",
+   "o": [
+    "for",
+    "since",
+    "from",
+    "by"
+   ],
+   "a": 0,
+   "e": "Use \"for\" with a period of time.",
+   "ml": "for two hours.",
+   "w": [
+    "",
+    "\"Since\" needs a point of time.",
+    "\"From\" is wrong.",
+    "\"By\" is wrong."
+   ],
+   "id": "bk-20261205-45",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"Let us discuss about the plan.\"",
+   "o": [
+    "discuss the plan",
+    "discuss on the plan",
+    "discussing about the plan",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Discuss\" never takes \"about\".",
+   "ml": "discuss the plan.",
+   "w": [
+    "",
+    "\"On\" is also wrong.",
+    "Still has \"about\".",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261205-46",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He did not knew the answer.\"",
+   "o": [
+    "did not know",
+    "does not knew",
+    "did not knows",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "After \"did not\", use the base verb: know.",
+   "ml": "did not know.",
+   "w": [
+    "",
+    "Mixed tenses.",
+    "Wrong form.",
+    "The sentence needs a change."
+   ],
+   "id": "bk-20261205-47",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of ANGRY.",
+   "o": [
+    "Furious",
+    "Calm",
+    "Happy",
+    "Polite"
+   ],
+   "a": 0,
+   "e": "Furious means very angry.",
+   "ml": "Angry = കോപിച്ച.",
+   "w": [
+    "",
+    "Calm is the opposite.",
+    "Happy is different.",
+    "Polite is different."
+   ],
+   "id": "bk-20261205-48",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of VICTORY in this context: \"The team celebrated its victory.\"",
+   "o": [
+    "Defeat",
+    "Win",
+    "Success",
+    "Triumph"
+   ],
+   "a": 0,
+   "e": "Victory means winning. The opposite is defeat.",
+   "ml": "Victory ↔ Defeat.",
+   "w": [
+    "",
+    "Win is a synonym.",
+    "Success is close.",
+    "Triumph is a synonym."
+   ],
+   "id": "bk-20261205-49",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who looks after a building is a:",
+   "o": [
+    "Caretaker",
+    "Tenant",
+    "Owner",
+    "Visitor"
+   ],
+   "a": 0,
+   "e": "A caretaker looks after a building.",
+   "ml": "കെട്ടിടം നോക്കുന്നയാൾ = Caretaker.",
+   "w": [
+    "",
+    "A tenant rents it.",
+    "The owner owns it.",
+    "A visitor comes for a short time."
+   ],
+   "id": "bk-20261205-50",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Trigonometry",
+   "q": "The value of sin 30° is:",
+   "o": [
+    "1/2",
+    "1",
+    "√3/2",
+    "0"
+   ],
+   "a": 0,
+   "e": "sin 30° = 1/2.",
+   "ml": "sin 30° = 1/2.",
+   "w": [
+    "",
+    "1 is sin 90°.",
+    "√3/2 is sin 60°.",
+    "0 is sin 0°."
+   ],
+   "id": "bk-20261205-51",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Trigonometry",
+   "q": "The value of tan 45° is:",
+   "o": [
+    "1",
+    "0",
+    "√3",
+    "1/√3"
+   ],
+   "a": 0,
+   "e": "tan 45° = 1.",
+   "ml": "tan 45° = 1.",
+   "w": [
+    "",
+    "0 is tan 0°.",
+    "√3 is tan 60°.",
+    "1/√3 is tan 30°."
+   ],
+   "id": "bk-20261205-52",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Trigonometry",
+   "q": "sin²θ + cos²θ = ?",
+   "o": [
+    "1",
+    "0",
+    "2",
+    "sinθ"
+   ],
+   "a": 0,
+   "e": "This is the basic identity: sin²θ + cos²θ = 1.",
+   "ml": "= 1.",
+   "w": [
+    "",
+    "Not 0.",
+    "Not 2.",
+    "Not sinθ."
+   ],
+   "id": "bk-20261205-53",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Geometry",
+   "q": "Two angles of a triangle are 60° and 70°. The third angle is:",
+   "o": [
+    "50°",
+    "40°",
+    "60°",
+    "70°"
+   ],
+   "a": 0,
+   "e": "Angles of a triangle add to 180°. 180 − 60 − 70 = 50°.",
+   "ml": "180 − 130 = 50.",
+   "w": [
+    "",
+    "Check the sum again.",
+    "60° is given.",
+    "70° is given."
+   ],
+   "id": "bk-20261205-54",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Geometry",
+   "q": "In a right-angled triangle, one angle is 40°. The other small angle is:",
+   "o": [
+    "50°",
+    "60°",
+    "40°",
+    "90°"
+   ],
+   "a": 0,
+   "e": "180 − 90 − 40 = 50°.",
+   "ml": "180 − 90 − 40 = 50.",
+   "w": [
+    "",
+    "60° is wrong.",
+    "40° is given.",
+    "90° is the right angle."
+   ],
+   "id": "bk-20261205-55",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Geometry",
+   "q": "A square has how many lines of symmetry?",
+   "o": [
+    "4",
+    "2",
+    "1",
+    "8"
+   ],
+   "a": 0,
+   "e": "A square has 4 lines of symmetry.",
+   "ml": "4.",
+   "w": [
+    "",
+    "A rectangle has 2.",
+    "1 is too few.",
+    "8 is too many."
+   ],
+   "id": "bk-20261205-56",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Mixture",
+   "q": "20 kg of rice at ₹30/kg is mixed with 30 kg at ₹40/kg. The price of the mixture per kg is:",
+   "o": [
+    "₹36",
+    "₹35",
+    "₹34",
+    "₹38"
+   ],
+   "a": 0,
+   "e": "Total cost = 600 + 1200 = 1800. 1800 ÷ 50 = ₹36.",
+   "ml": "1800 ÷ 50 = 36.",
+   "w": [
+    "",
+    "35 is the simple average.",
+    "34 is wrong.",
+    "38 is wrong."
+   ],
+   "id": "bk-20261205-57",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Quant",
+   "t": "Mixture",
+   "q": "In 40 litres of milk and water, the ratio is 3 : 1. How much water is there?",
+   "o": [
+    "10 litres",
+    "30 litres",
+    "13 litres",
+    "4 litres"
+   ],
+   "a": 0,
+   "e": "Water = 1/4 × 40 = 10 litres.",
+   "ml": "1/4 × 40 = 10.",
+   "w": [
+    "",
+    "30 is milk.",
+    "13 is wrong.",
+    "4 is wrong."
+   ],
+   "id": "bk-20261205-58",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If APPLE is coded as BQQMF, how is MANGO coded?",
+   "o": [
+    "NBOHP",
+    "NBOGP",
+    "LZMFN",
+    "MBOHP"
+   ],
+   "a": 0,
+   "e": "Each letter moves 1 step forward: M→N, A→B, N→O, G→H, O→P.",
+   "ml": "+1: NBOHP.",
+   "w": [
+    "",
+    "G+1 is H, not G.",
+    "That is −1.",
+    "M was not changed."
+   ],
+   "id": "bk-20261205-59",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If CAT = 3120 (C=3, A=1, T=20), then DOG = ?",
+   "o": [
+    "4157",
+    "4147",
+    "3157",
+    "4156"
+   ],
+   "a": 0,
+   "e": "D=4, O=15, G=7 → 4157.",
+   "ml": "4-15-7.",
+   "w": [
+    "",
+    "O is 15, not 14.",
+    "D is 4.",
+    "G is 7."
+   ],
+   "id": "bk-20261205-60",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter-number series",
+   "q": "Find the next: A, C, E, G, ?",
+   "o": [
+    "I",
+    "H",
+    "J",
+    "K"
+   ],
+   "a": 0,
+   "e": "Skip one letter each time: A (b) C (d) E (f) G (h) I.",
+   "ml": "+2: I.",
+   "w": [
+    "",
+    "H is +1.",
+    "J is +3.",
+    "K is +4."
+   ],
+   "id": "bk-20261205-61",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter-number series",
+   "q": "Find the next: Z, X, V, T, ?",
+   "o": [
+    "R",
+    "S",
+    "Q",
+    "U"
+   ],
+   "a": 0,
+   "e": "Go back 2 letters each time: T − 2 = R.",
+   "ml": "−2: R.",
+   "w": [
+    "",
+    "S is −1.",
+    "Q is −3.",
+    "U goes forward."
+   ],
+   "id": "bk-20261205-62",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Arithmetic reasoning",
+   "q": "A father is 30 years older than his son. In 5 years, the father will be twice the son's age. How old is the son now?",
+   "o": [
+    "25",
+    "20",
+    "30",
+    "35"
+   ],
+   "a": 0,
+   "e": "Son = x. (x + 30 + 5) = 2(x + 5) → x + 35 = 2x + 10 → x = 25.",
+   "ml": "x = 25.",
+   "w": [
+    "",
+    "20 gives 55 = 50 (no).",
+    "30 gives 65 = 70 (no).",
+    "35 gives 75 = 80 (no)."
+   ],
+   "id": "bk-20261205-63",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Arithmetic reasoning",
+   "q": "There are 20 heads and 56 legs of hens and goats. How many goats are there?",
+   "o": [
+    "8",
+    "12",
+    "10",
+    "6"
+   ],
+   "a": 0,
+   "e": "If all were hens: 40 legs. Extra 16 legs ÷ 2 = 8 goats.",
+   "ml": "16 ÷ 2 = 8.",
+   "w": [
+    "",
+    "12 is the number of hens.",
+    "10 gives 60 legs.",
+    "6 gives 52 legs."
+   ],
+   "id": "bk-20261205-64",
+   "added": "2026-12-05"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Classification",
+   "q": "Find the odd one: Mercury, Venus, Moon, Mars",
+   "o": [
+    "Moon",
+    "Mercury",
+    "Venus",
+    "Mars"
+   ],
+   "a": 0,
+   "e": "Mercury, Venus and Mars are planets. The Moon is a satellite.",
+   "ml": "ചന്ദ്രൻ ഉപഗ്രഹം.",
+   "w": [
+    "",
+    "Mercury is a planet.",
+    "Venus is a planet.",
+    "Mars is a planet."
+   ],
+   "id": "bk-20261205-65",
+   "added": "2026-12-05"
   }
  ],
  "vocab": [
@@ -17582,6 +19037,46 @@
    "syn": "calm",
    "ant": "disturbed",
    "ex": "The lake looked serene."
+  },
+  {
+   "w": "Adept",
+   "m": "very skilled",
+   "ml": "നിപുണൻ",
+   "syn": "skilled",
+   "ant": "clumsy",
+   "ex": "She is adept at maths."
+  },
+  {
+   "w": "Gullible",
+   "m": "easily tricked into believing things",
+   "ml": "എളുപ്പം വഞ്ചിക്കപ്പെടുന്ന",
+   "syn": "naive",
+   "ant": "sceptical",
+   "ex": "The gullible man believed the fake call."
+  },
+  {
+   "w": "Placid",
+   "m": "calm, not easily upset",
+   "ml": "ശാന്തസ്വഭാവമുള്ള",
+   "syn": "calm",
+   "ant": "excitable",
+   "ex": "The placid cow stood in the field."
+  },
+  {
+   "w": "Haughty",
+   "m": "proud and looking down on others",
+   "ml": "അഹങ്കാരിയായ",
+   "syn": "arrogant",
+   "ant": "humble",
+   "ex": "The haughty officer did not greet anyone."
+  },
+  {
+   "w": "Nimble",
+   "m": "quick and light in movement",
+   "ml": "ചുറുചുറുക്കുള്ള",
+   "syn": "agile",
+   "ant": "clumsy",
+   "ex": "The nimble cat jumped onto the wall."
   }
  ],
  "idioms": [
@@ -17789,6 +19284,16 @@
    "i": "On cloud nine",
    "m": "Very happy",
    "ml": "അതിയായ സന്തോഷം"
+  },
+  {
+   "i": "Let the cat out of the bag",
+   "m": "To reveal a secret by mistake",
+   "ml": "രഹസ്യം അബദ്ധത്തിൽ പറയുക"
+  },
+  {
+   "i": "Leave no stone unturned",
+   "m": "To try every possible way",
+   "ml": "എല്ലാ വഴിയും ശ്രമിക്കുക"
   }
  ],
  "ows": [
@@ -17955,6 +19460,14 @@
   {
    "p": "Killing of a king",
    "w": "Regicide"
+  },
+  {
+   "p": "Study of birds",
+   "w": "Ornithology"
+  },
+  {
+   "p": "One who collects stamps",
+   "w": "Philatelist"
   }
  ],
  "spell": [
@@ -19140,6 +20653,67 @@
      "ml": "dream of + joining."
     }
    ]
+  },
+  {
+   "id": "cz-20261205",
+   "p": "Henna, also called mehendi, (1) now on UNESCO's list of cultural heritage. Seventeen countries (2) the nomination together. In India, women (3) henna on their hands for weddings and festivals. The paste is made (4) dried leaves. It leaves a red-brown colour that (5) for one or two weeks.",
+   "b": [
+    {
+     "o": [
+      "is",
+      "are",
+      "was",
+      "be"
+     ],
+     "a": 0,
+     "e": "\"Henna\" is singular and the sentence is about now: is.",
+     "ml": "Henna is."
+    },
+    {
+     "o": [
+      "sent",
+      "send",
+      "sending",
+      "sends"
+     ],
+     "a": 0,
+     "e": "This already happened, so use past tense: sent.",
+     "ml": "past: sent."
+    },
+    {
+     "o": [
+      "apply",
+      "applies",
+      "applying",
+      "applied"
+     ],
+     "a": 0,
+     "e": "\"Women\" is plural and it is a habit: apply.",
+     "ml": "women apply."
+    },
+    {
+     "o": [
+      "from",
+      "by",
+      "of",
+      "with"
+     ],
+     "a": 0,
+     "e": "\"Made from\" is used when the material changes form.",
+     "ml": "made from."
+    },
+    {
+     "o": [
+      "lasts",
+      "last",
+      "lasting",
+      "lasted"
+     ],
+     "a": 0,
+     "e": "\"It\" (the colour) is singular, present habit: lasts.",
+     "ml": "It lasts."
+    }
+   ]
   }
  ],
  "rc": [
@@ -19890,6 +21464,72 @@
      "a": 0,
      "e": "The last line says better health care and jobs.",
      "ml": "ആരോഗ്യവും ജോലിയും."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261205",
+   "p": "Vizhinjam International Seaport in Kerala has finished two years of commercial work. It has become India's fastest port to handle one million TEUs (containers) in a year. Vizhinjam is a deep-water port. Very large ships can come close to the shore here without much digging of the sea bed. The port is also close to a major international shipping route. Because of this, cargo that once went to ports in other countries can now come to India directly.",
+   "qs": [
+    {
+     "q": "In which state is Vizhinjam port?",
+     "o": [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka",
+      "Goa"
+     ],
+     "a": 0,
+     "e": "The first line says Kerala.",
+     "ml": "കേരളം."
+    },
+    {
+     "q": "What record did the port set?",
+     "o": [
+      "Fastest Indian port to handle one million TEUs in a year",
+      "Largest port in the world",
+      "Oldest port in India",
+      "First port in Kerala"
+     ],
+     "a": 0,
+     "e": "The passage says it became the fastest port in India to handle one million TEUs.",
+     "ml": "ഏറ്റവും വേഗം 10 ലക്ഷം TEU."
+    },
+    {
+     "q": "Why can very large ships come close to the shore?",
+     "o": [
+      "It is a deep-water port",
+      "It has many cranes",
+      "It is near a river",
+      "The sea is calm"
+     ],
+     "a": 0,
+     "e": "It is a deep-water port, so there is little need to dig the sea bed.",
+     "ml": "ആഴമുള്ള തുറമുഖം."
+    },
+    {
+     "q": "What does \"TEU\" refer to in the passage?",
+     "o": [
+      "Containers",
+      "Ships",
+      "Workers",
+      "Trains"
+     ],
+     "a": 0,
+     "e": "The passage writes TEUs (containers).",
+     "ml": "കണ്ടെയ്നറുകൾ."
+    },
+    {
+     "q": "What is one benefit mentioned?",
+     "o": [
+      "Cargo can now come to India directly",
+      "Fish prices fall",
+      "More tourists come",
+      "Trains run faster"
+     ],
+     "a": 0,
+     "e": "The last line says cargo can come to India directly.",
+     "ml": "ചരക്ക് നേരിട്ട് ഇന്ത്യയിലേക്ക്."
     }
    ]
   }
