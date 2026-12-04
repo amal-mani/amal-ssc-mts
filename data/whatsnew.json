@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-04-pro",
+   "date": "4 Dec 2026",
+   "title": "New look: Exam Pro design",
+   "text": "The app has a new, brighter design that is easier to read. Today opens with a blue header, your 4 numbers in one card, and Quick start tiles for Practice, Current affairs, Full mock and Exam alerts. The bottom bar now has Today, Current affairs, Practice, Full mock and More (Schedule is inside More). All your features and saved progress are the same."
+  },
+  {
    "id": "2026-12-02-evening",
    "date": "2 Dec 2026",
    "title": "New: Evening plan + 7 PM motivation",
