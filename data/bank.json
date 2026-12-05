@@ -18229,6 +18229,1461 @@
    ],
    "id": "bk-st-20261206-3",
    "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which blood cells help the body fight germs?",
+   "o": [
+    "White blood cells",
+    "Red blood cells",
+    "Platelets",
+    "Plasma"
+   ],
+   "a": 0,
+   "e": "White blood cells (WBC) protect the body from infection.",
+   "ml": "WBC — രോഗപ്രതിരോധം.",
+   "w": [
+    "",
+    "RBCs carry oxygen.",
+    "Platelets help blood clot.",
+    "Plasma is the liquid part."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-1",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "The normal body temperature of a healthy human is about:",
+   "o": [
+    "37 °C",
+    "40 °C",
+    "30 °C",
+    "98 °C"
+   ],
+   "a": 0,
+   "e": "Normal body temperature is about 37 °C (98.6 °F).",
+   "ml": "37 °C.",
+   "w": [
+    "",
+    "40 °C is high fever.",
+    "30 °C is too low.",
+    "98 is in °F, not °C."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-2",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which gas is called \"laughing gas\"?",
+   "o": [
+    "Nitrous oxide",
+    "Carbon monoxide",
+    "Methane",
+    "Ozone"
+   ],
+   "a": 0,
+   "e": "Nitrous oxide (N₂O) is called laughing gas.",
+   "ml": "N₂O.",
+   "w": [
+    "",
+    "CO is poisonous.",
+    "Methane is marsh gas.",
+    "Ozone protects from UV rays."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-3",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which part of the eye controls how much light enters?",
+   "o": [
+    "Iris (pupil size)",
+    "Retina",
+    "Lens",
+    "Cornea"
+   ],
+   "a": 0,
+   "e": "The iris changes the size of the pupil to control light.",
+   "ml": "ഐറിസ്.",
+   "w": [
+    "",
+    "The retina forms the image.",
+    "The lens focuses light.",
+    "The cornea is the clear front cover."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-4",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Baking soda is the common name of:",
+   "o": [
+    "Sodium bicarbonate",
+    "Sodium chloride",
+    "Calcium carbonate",
+    "Sodium hydroxide"
+   ],
+   "a": 0,
+   "e": "Baking soda is sodium bicarbonate (NaHCO₃).",
+   "ml": "സോഡിയം ബൈകാർബണേറ്റ്.",
+   "w": [
+    "",
+    "That is common salt.",
+    "That is limestone.",
+    "That is caustic soda."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-5",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "A seismograph is used to record:",
+   "o": [
+    "Earthquakes",
+    "Rainfall",
+    "Wind speed",
+    "Blood pressure"
+   ],
+   "a": 0,
+   "e": "A seismograph records earthquake waves.",
+   "ml": "ഭൂകമ്പം.",
+   "w": [
+    "",
+    "Rain gauge: rainfall.",
+    "Anemometer: wind speed.",
+    "Sphygmomanometer: blood pressure."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-6",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Which planet is known as the \"Red Planet\"?",
+   "o": [
+    "Mars",
+    "Jupiter",
+    "Venus",
+    "Saturn"
+   ],
+   "a": 0,
+   "e": "Mars looks red because of iron oxide on its surface.",
+   "ml": "ചൊവ്വ.",
+   "w": [
+    "",
+    "Jupiter is the largest.",
+    "Venus is the hottest.",
+    "Saturn has big rings."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-7",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Science",
+   "q": "Animals that eat only plants are called:",
+   "o": [
+    "Herbivores",
+    "Carnivores",
+    "Omnivores",
+    "Decomposers"
+   ],
+   "a": 0,
+   "e": "Herbivores eat plants, like cows and deer.",
+   "ml": "സസ്യഭുക്കുകൾ.",
+   "w": [
+    "",
+    "Carnivores eat meat.",
+    "Omnivores eat both.",
+    "Decomposers break down dead things."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-8",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Chanakya was the adviser of which king?",
+   "o": [
+    "Chandragupta Maurya",
+    "Harsha",
+    "Samudragupta",
+    "Kanishka"
+   ],
+   "a": 0,
+   "e": "Chanakya (Kautilya) helped Chandragupta Maurya build his empire.",
+   "ml": "ചന്ദ്രഗുപ്ത മൗര്യൻ.",
+   "w": [
+    "",
+    "Harsha was much later.",
+    "Samudragupta was a Gupta king.",
+    "Kanishka was a Kushan king."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-9",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Siraj-ud-Daulah was the Nawab of:",
+   "o": [
+    "Bengal",
+    "Awadh",
+    "Mysore",
+    "Hyderabad"
+   ],
+   "a": 0,
+   "e": "He was the Nawab of Bengal and lost at Plassey in 1757.",
+   "ml": "ബംഗാൾ.",
+   "w": [
+    "",
+    "Awadh had other Nawabs.",
+    "Mysore had Hyder Ali and Tipu.",
+    "Hyderabad had the Nizam."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-10",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who wrote \"Gitanjali\"?",
+   "o": [
+    "Rabindranath Tagore",
+    "Bankim Chandra Chatterjee",
+    "Premchand",
+    "Sarojini Naidu"
+   ],
+   "a": 0,
+   "e": "Tagore wrote Gitanjali and won the Nobel Prize in 1913.",
+   "ml": "ടാഗോർ.",
+   "w": [
+    "",
+    "Bankim wrote Anandamath.",
+    "Premchand wrote Godaan.",
+    "Sarojini Naidu was a poet too, but not this book."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-11",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Mughal emperor who built the Taj Mahal was:",
+   "o": [
+    "Shah Jahan",
+    "Akbar",
+    "Jahangir",
+    "Aurangzeb"
+   ],
+   "a": 0,
+   "e": "Shah Jahan built it in memory of Mumtaz Mahal.",
+   "ml": "ഷാജഹാൻ.",
+   "w": [
+    "",
+    "Akbar built Fatehpur Sikri.",
+    "Jahangir was his father.",
+    "Aurangzeb was his son."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-12",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who was the only Indian Governor-General of India?",
+   "o": [
+    "C. Rajagopalachari",
+    "Lord Mountbatten",
+    "Rajendra Prasad",
+    "Sardar Patel"
+   ],
+   "a": 0,
+   "e": "C. Rajagopalachari was the last and only Indian Governor-General (1948–1950).",
+   "ml": "രാജഗോപാലാചാരി.",
+   "w": [
+    "",
+    "Mountbatten was British.",
+    "Prasad was the first President.",
+    "Patel was Deputy PM."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-13",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Which article gives the Right to Constitutional Remedies?",
+   "o": [
+    "Article 32",
+    "Article 17",
+    "Article 19",
+    "Article 44"
+   ],
+   "a": 0,
+   "e": "Article 32 lets people go to the Supreme Court for their rights. Ambedkar called it the heart and soul of the Constitution.",
+   "ml": "ആർട്ടിക്കിൾ 32.",
+   "w": [
+    "",
+    "17: untouchability.",
+    "19: freedoms like speech.",
+    "44: Uniform Civil Code."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-14",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Comptroller and Auditor General (CAG) of India is appointed under which article?",
+   "o": [
+    "Article 148",
+    "Article 76",
+    "Article 324",
+    "Article 280"
+   ],
+   "a": 0,
+   "e": "Article 148 provides for the CAG.",
+   "ml": "ആർട്ടിക്കിൾ 148.",
+   "w": [
+    "",
+    "76: Attorney General.",
+    "324: Election Commission.",
+    "280: Finance Commission."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-15",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The minimum age to become a member of the Lok Sabha is:",
+   "o": [
+    "25 years",
+    "30 years",
+    "21 years",
+    "35 years"
+   ],
+   "a": 0,
+   "e": "A Lok Sabha member must be at least 25.",
+   "ml": "25 വയസ്സ്.",
+   "w": [
+    "",
+    "30 is for the Rajya Sabha.",
+    "21 is wrong.",
+    "35 is for the President."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-16",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "GST in India is a:",
+   "o": [
+    "Single indirect tax on goods and services",
+    "Tax on income",
+    "Tax on land",
+    "Tax on property"
+   ],
+   "a": 0,
+   "e": "GST replaced many indirect taxes with one tax.",
+   "ml": "പരോക്ഷ നികുതി.",
+   "w": [
+    "",
+    "Income tax is direct.",
+    "Land tax is different.",
+    "Property tax is local."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-17",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Who prints currency notes in India (except ₹1)?",
+   "o": [
+    "The RBI",
+    "The Finance Ministry",
+    "SBI",
+    "NITI Aayog"
+   ],
+   "a": 0,
+   "e": "The RBI issues notes; the ₹1 note is issued by the Finance Ministry.",
+   "ml": "RBI.",
+   "w": [
+    "",
+    "The Finance Ministry issues ₹1 notes and coins.",
+    "SBI is a bank.",
+    "NITI Aayog is a think tank."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-18",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Which tax is a direct tax?",
+   "o": [
+    "Income tax",
+    "GST",
+    "Customs duty",
+    "Excise duty"
+   ],
+   "a": 0,
+   "e": "Income tax is paid directly by the person who earns.",
+   "ml": "ആദായ നികുതി.",
+   "w": [
+    "",
+    "GST is indirect.",
+    "Customs duty is indirect.",
+    "Excise duty is indirect."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-19",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Which river is called the \"Dakshin Ganga\"?",
+   "o": [
+    "Godavari",
+    "Krishna",
+    "Kaveri",
+    "Mahanadi"
+   ],
+   "a": 0,
+   "e": "The Godavari is the longest river of South India, called Dakshin Ganga.",
+   "ml": "ഗോദാവരി.",
+   "w": [
+    "",
+    "Krishna is second longest in the south.",
+    "Exams expect Godavari for this name.",
+    "Mahanadi flows in Odisha."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-20",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The Tropic of Cancer does NOT pass through:",
+   "o": [
+    "Kerala",
+    "Gujarat",
+    "West Bengal",
+    "Madhya Pradesh"
+   ],
+   "a": 0,
+   "e": "It passes through 8 states, including Gujarat, MP and West Bengal, but not Kerala.",
+   "ml": "കേരളം ഇല്ല.",
+   "w": [
+    "",
+    "It passes through Gujarat.",
+    "It passes through West Bengal.",
+    "It passes through MP."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-21",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Anamudi, the highest peak in South India, is in:",
+   "o": [
+    "Kerala",
+    "Tamil Nadu",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "a": 0,
+   "e": "Anamudi (2,695 m) is in Idukki, Kerala.",
+   "ml": "കേരളം (ഇടുക്കി).",
+   "w": [
+    "",
+    "Wrong state.",
+    "Wrong state.",
+    "Wrong state."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-22",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "In December 2026, India's cheetah count under Project Cheetah reached:",
+   "o": [
+    "66",
+    "47",
+    "20",
+    "100"
+   ],
+   "a": 0,
+   "e": "India has 66 cheetahs; 47 cubs were born in India.",
+   "ml": "66.",
+   "w": [
+    "",
+    "47 is the number of cubs.",
+    "Too low.",
+    "Too high."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-23",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "The RBI Governor who announced the December 2026 repo rate hike is:",
+   "o": [
+    "Sanjay Malhotra",
+    "Shaktikanta Das",
+    "Urjit Patel",
+    "Raghuram Rajan"
+   ],
+   "a": 0,
+   "e": "Sanjay Malhotra chaired the 64th MPC meeting.",
+   "ml": "സഞ്ജയ് മൽഹോത്ര.",
+   "w": [
+    "",
+    "Das was the previous Governor.",
+    "Patel was earlier.",
+    "Rajan was earlier."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-24",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "Aero India 2027 will be which edition of the air show?",
+   "o": [
+    "16th",
+    "10th",
+    "12th",
+    "20th"
+   ],
+   "a": 0,
+   "e": "Aero India 2027 is the 16th edition.",
+   "ml": "16-ാമത്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2017 analysis",
+   "id": "bk-20261206-25",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of DWELL.",
+   "o": [
+    "Live",
+    "Leave",
+    "Run",
+    "Shout"
+   ],
+   "a": 0,
+   "e": "To dwell means to live in a place.",
+   "ml": "Dwell = താമസിക്കുക.",
+   "w": [
+    "",
+    "Leave is the opposite.",
+    "Run is different.",
+    "Shout is different."
+   ],
+   "id": "bk-20261206-26",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of FATIGUE.",
+   "o": [
+    "Tiredness",
+    "Energy",
+    "Hunger",
+    "Joy"
+   ],
+   "a": 0,
+   "e": "Fatigue means great tiredness.",
+   "ml": "Fatigue = ക്ഷീണം.",
+   "w": [
+    "",
+    "Energy is the opposite.",
+    "Hunger is different.",
+    "Joy is different."
+   ],
+   "id": "bk-20261206-27",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of FEEBLE (in \"a feeble voice\").",
+   "o": [
+    "Weak",
+    "Loud",
+    "Sharp",
+    "Rich"
+   ],
+   "a": 0,
+   "e": "A feeble voice is a weak voice.",
+   "ml": "Feeble = ദുർബലമായ.",
+   "w": [
+    "",
+    "Loud is the opposite.",
+    "Sharp is different.",
+    "Rich is different."
+   ],
+   "id": "bk-20261206-28",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of ANCIENT.",
+   "o": [
+    "Modern",
+    "Old",
+    "Historic",
+    "Aged"
+   ],
+   "a": 0,
+   "e": "Ancient means very old. The opposite is modern.",
+   "ml": "Ancient ↔ Modern.",
+   "w": [
+    "",
+    "Old is a synonym.",
+    "Historic is close.",
+    "Aged is a synonym."
+   ],
+   "id": "bk-20261206-29",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of PROFIT.",
+   "o": [
+    "Loss",
+    "Gain",
+    "Income",
+    "Benefit"
+   ],
+   "a": 0,
+   "e": "The opposite of profit is loss.",
+   "ml": "Profit ↔ Loss.",
+   "w": [
+    "",
+    "Gain is a synonym.",
+    "Income is close.",
+    "Benefit is close."
+   ],
+   "id": "bk-20261206-30",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of HONEST.",
+   "o": [
+    "Dishonest",
+    "Truthful",
+    "Sincere",
+    "Fair"
+   ],
+   "a": 0,
+   "e": "The opposite of honest is dishonest.",
+   "ml": "Honest ↔ Dishonest.",
+   "w": [
+    "",
+    "Truthful is a synonym.",
+    "Sincere is close.",
+    "Fair is close."
+   ],
+   "id": "bk-20261206-31",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"Each of the boys have a pen.\"",
+   "o": [
+    "have",
+    "Each of",
+    "the boys",
+    "a pen"
+   ],
+   "a": 0,
+   "e": "\"Each\" is singular, so use \"has\": Each of the boys has a pen.",
+   "ml": "Each … has.",
+   "w": [
+    "",
+    "\"Each of\" is correct.",
+    "\"the boys\" is correct.",
+    "\"a pen\" is correct."
+   ],
+   "id": "bk-20261206-32",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He is senior than me in the office.\"",
+   "o": [
+    "senior than",
+    "He is",
+    "me",
+    "in the office"
+   ],
+   "a": 0,
+   "e": "Use \"senior to\", not \"senior than\".",
+   "ml": "senior to.",
+   "w": [
+    "",
+    "\"He is\" is correct.",
+    "\"me\" is fine here.",
+    "\"in the office\" is correct."
+   ],
+   "id": "bk-20261206-33",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"I am knowing the answer.\"",
+   "o": [
+    "am knowing",
+    "I",
+    "the answer",
+    "No error"
+   ],
+   "a": 0,
+   "e": "\"Know\" is not used in the -ing form here. Say: I know the answer.",
+   "ml": "I know.",
+   "w": [
+    "",
+    "\"I\" is correct.",
+    "\"the answer\" is correct.",
+    "There is an error."
+   ],
+   "id": "bk-20261206-34",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Para jumbles",
+   "q": "Arrange: (P) she went to the market (Q) and bought some vegetables (R) in the morning (S) then she cooked lunch",
+   "o": [
+    "RPQS",
+    "PRQS",
+    "RQPS",
+    "SPQR"
+   ],
+   "a": 0,
+   "e": "In the morning (R), she went to the market (P) and bought vegetables (Q), then cooked lunch (S).",
+   "ml": "R-P-Q-S.",
+   "w": [
+    "",
+    "The time phrase usually starts the sentence here.",
+    "Buying comes after going.",
+    "Cooking comes last."
+   ],
+   "id": "bk-20261206-35",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Para jumbles",
+   "q": "Arrange: (P) the bus was late (Q) so we took an auto (R) we waited for an hour (S) and reached the office on time",
+   "o": [
+    "PRQS",
+    "RPQS",
+    "PQRS",
+    "QPRS"
+   ],
+   "a": 0,
+   "e": "The bus was late (P), we waited an hour (R), so we took an auto (Q) and reached on time (S).",
+   "ml": "P-R-Q-S.",
+   "w": [
+    "",
+    "Waiting comes after the bus is late.",
+    "The auto comes after waiting.",
+    "\"So\" needs a reason before it."
+   ],
+   "id": "bk-20261206-36",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Para jumbles",
+   "q": "Arrange: (P) to save water (Q) we should (R) turn off the tap (S) while brushing our teeth",
+   "o": [
+    "QRSP",
+    "QPRS",
+    "RSQP",
+    "PSQR"
+   ],
+   "a": 0,
+   "e": "We should (Q) turn off the tap (R) while brushing our teeth (S) to save water (P).",
+   "ml": "Q-R-S-P.",
+   "w": [
+    "",
+    "\"To save water\" fits at the end.",
+    "The verb must follow \"we should\".",
+    "The subject comes first."
+   ],
+   "id": "bk-20261206-37",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to keep one's word\" means:",
+   "o": [
+    "To do what you promised",
+    "To stay silent",
+    "To write a letter",
+    "To repeat a word"
+   ],
+   "a": 0,
+   "e": "It means to keep a promise.",
+   "ml": "വാക്ക് പാലിക്കുക.",
+   "w": [
+    "",
+    "Not about silence.",
+    "Not about letters.",
+    "Not about repeating."
+   ],
+   "id": "bk-20261206-38",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to be in the same boat\" means:",
+   "o": [
+    "To be in the same difficult situation",
+    "To travel together",
+    "To own a boat",
+    "To go fishing"
+   ],
+   "a": 0,
+   "e": "It means to face the same problem as others.",
+   "ml": "ഒരേ അവസ്ഥയിൽ.",
+   "w": [
+    "",
+    "Not about travel.",
+    "Not about owning.",
+    "Not about fishing."
+   ],
+   "id": "bk-20261206-39",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (rhythm): R…",
+   "o": [
+    "Rhythm",
+    "Rythm",
+    "Rhythem",
+    "Rhytm"
+   ],
+   "a": 0,
+   "e": "Rhythm: r-h-y-t-h-m, no vowel after th.",
+   "ml": "Rhythm.",
+   "w": [
+    "",
+    "The h after R is missing.",
+    "There is no e.",
+    "The second h is missing."
+   ],
+   "id": "bk-20261206-40",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (February): F…",
+   "o": [
+    "February",
+    "Febuary",
+    "Februery",
+    "Febrary"
+   ],
+   "a": 0,
+   "e": "February has an r after b: Feb-R-uary.",
+   "ml": "February.",
+   "w": [
+    "",
+    "The first r is missing.",
+    "It ends in -uary.",
+    "The u is missing."
+   ],
+   "id": "bk-20261206-41",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"If I was you, I would study daily.\"",
+   "o": [
+    "If I were you",
+    "If I am you",
+    "If I be you",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "For imaginary situations use \"were\": If I were you.",
+   "ml": "If I were you.",
+   "w": [
+    "",
+    "Wrong tense.",
+    "Wrong form.",
+    "It needs a change."
+   ],
+   "id": "bk-20261206-42",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He returned back home late.\"",
+   "o": [
+    "returned home",
+    "returned back to home",
+    "return back home",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Return\" already means come back, so drop \"back\".",
+   "ml": "returned home.",
+   "w": [
+    "",
+    "Still has \"back\".",
+    "Wrong tense and \"back\".",
+    "It needs a change."
+   ],
+   "id": "bk-20261206-43",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"Regular exercise keeps the body ____.\"",
+   "o": [
+    "healthy",
+    "health",
+    "healthily",
+    "healthier than"
+   ],
+   "a": 0,
+   "e": "After \"keeps the body\" we need an adjective: healthy.",
+   "ml": "healthy.",
+   "w": [
+    "",
+    "Health is a noun.",
+    "Healthily is an adverb.",
+    "Needs something to compare."
+   ],
+   "id": "bk-20261206-44",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"She was tired, ____ she kept working.\"",
+   "o": [
+    "but",
+    "because",
+    "so",
+    "and so"
+   ],
+   "a": 0,
+   "e": "\"But\" shows contrast: tired, but kept working.",
+   "ml": "but.",
+   "w": [
+    "",
+    "Because gives a reason.",
+    "So gives a result.",
+    "Wrong."
+   ],
+   "id": "bk-20261206-45",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The train arrived ____ time.",
+   "o": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "a": 0,
+   "e": "\"On time\" means at the planned time.",
+   "ml": "on time.",
+   "w": [
+    "",
+    "\"In time\" means early enough; here \"on time\" fits best.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261206-46",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The thief was caught ____ the police.",
+   "o": [
+    "by",
+    "from",
+    "with",
+    "of"
+   ],
+   "a": 0,
+   "e": "In the passive voice, use \"by\" for the doer.",
+   "ml": "caught by.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261206-47",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A person who writes poems:",
+   "o": [
+    "Poet",
+    "Author",
+    "Editor",
+    "Singer"
+   ],
+   "a": 0,
+   "e": "A poet writes poems.",
+   "ml": "കവി = Poet.",
+   "w": [
+    "",
+    "An author writes books.",
+    "An editor corrects writing.",
+    "A singer sings."
+   ],
+   "id": "bk-20261206-48",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A place where dead bodies are kept for identification:",
+   "o": [
+    "Mortuary",
+    "Museum",
+    "Cemetery",
+    "Dispensary"
+   ],
+   "a": 0,
+   "e": "A mortuary keeps bodies before burial or identification.",
+   "ml": "Mortuary.",
+   "w": [
+    "",
+    "A museum keeps old things.",
+    "A cemetery is for burial.",
+    "A dispensary gives medicine."
+   ],
+   "id": "bk-20261206-49",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "English",
+   "t": "Vocabulary",
+   "q": "Choose the meaning of \"punctual\":",
+   "o": [
+    "Always on time",
+    "Always late",
+    "Very lazy",
+    "Very angry"
+   ],
+   "a": 0,
+   "e": "A punctual person is always on time.",
+   "ml": "Punctual = കൃത്യസമയം പാലിക്കുന്ന.",
+   "w": [
+    "",
+    "That is the opposite.",
+    "Different meaning.",
+    "Different meaning."
+   ],
+   "id": "bk-20261206-50",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The area of a circle with radius 7 cm is (π = 22/7):",
+   "o": [
+    "154 cm²",
+    "44 cm²",
+    "49 cm²",
+    "308 cm²"
+   ],
+   "a": 0,
+   "e": "Area = πr² = 22/7 × 7 × 7 = 154.",
+   "ml": "22/7 × 49 = 154.",
+   "w": [
+    "",
+    "44 is the circumference.",
+    "49 is r² only.",
+    "308 is double."
+   ],
+   "id": "bk-20261206-51",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The perimeter of a rectangle 8 m long and 6 m wide is:",
+   "o": [
+    "28 m",
+    "48 m",
+    "14 m",
+    "24 m"
+   ],
+   "a": 0,
+   "e": "Perimeter = 2(l + b) = 2(8 + 6) = 28.",
+   "ml": "2 × 14 = 28.",
+   "w": [
+    "",
+    "48 is the area.",
+    "14 is l + b.",
+    "24 is wrong."
+   ],
+   "id": "bk-20261206-52",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The volume of a cube with side 5 cm is:",
+   "o": [
+    "125 cm³",
+    "25 cm³",
+    "150 cm³",
+    "15 cm³"
+   ],
+   "a": 0,
+   "e": "Volume = side³ = 5 × 5 × 5 = 125.",
+   "ml": "5³ = 125.",
+   "w": [
+    "",
+    "25 is one face.",
+    "150 is the surface area.",
+    "15 is 3 × 5."
+   ],
+   "id": "bk-20261206-53",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Time and work",
+   "q": "A can paint a wall in 20 days and B in 30 days. Together they take:",
+   "o": [
+    "12 days",
+    "25 days",
+    "50 days",
+    "10 days"
+   ],
+   "a": 0,
+   "e": "Together = (20 × 30) ÷ (20 + 30) = 600 ÷ 50 = 12.",
+   "ml": "600 ÷ 50 = 12.",
+   "w": [
+    "",
+    "25 is the average.",
+    "50 is the sum.",
+    "Too fast."
+   ],
+   "id": "bk-20261206-54",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Time and work",
+   "q": "12 men finish a work in 10 days. How many days will 20 men take?",
+   "o": [
+    "6 days",
+    "8 days",
+    "5 days",
+    "16 days"
+   ],
+   "a": 0,
+   "e": "Total = 12 × 10 = 120 man-days. 120 ÷ 20 = 6.",
+   "ml": "120 ÷ 20 = 6.",
+   "w": [
+    "",
+    "8 is wrong.",
+    "5 is wrong.",
+    "More men take fewer days."
+   ],
+   "id": "bk-20261206-55",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Speed and distance",
+   "q": "A bus travels at 45 km/h for 4 hours. Distance covered:",
+   "o": [
+    "180 km",
+    "49 km",
+    "90 km",
+    "160 km"
+   ],
+   "a": 0,
+   "e": "Distance = 45 × 4 = 180 km.",
+   "ml": "45 × 4 = 180.",
+   "w": [
+    "",
+    "That adds.",
+    "Half time.",
+    "Wrong."
+   ],
+   "id": "bk-20261206-56",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Speed and distance",
+   "q": "36 km/h is equal to how many metres per second?",
+   "o": [
+    "10 m/s",
+    "36 m/s",
+    "6 m/s",
+    "20 m/s"
+   ],
+   "a": 0,
+   "e": "Multiply by 5/18: 36 × 5 ÷ 18 = 10.",
+   "ml": "36 × 5/18 = 10.",
+   "w": [
+    "",
+    "Not converted.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261206-57",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Profit and loss",
+   "q": "An article bought for ₹400 is sold for ₹500. The profit percent is:",
+   "o": [
+    "25%",
+    "20%",
+    "100%",
+    "10%"
+   ],
+   "a": 0,
+   "e": "Profit = 100. 100 ÷ 400 × 100 = 25%.",
+   "ml": "100/400 = 25%.",
+   "w": [
+    "",
+    "20% uses the selling price.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261206-58",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Quant",
+   "t": "Interest",
+   "q": "Simple interest on ₹2,000 at 5% a year for 3 years is:",
+   "o": [
+    "₹300",
+    "₹100",
+    "₹600",
+    "₹150"
+   ],
+   "a": 0,
+   "e": "2000 × 5 × 3 ÷ 100 = 300.",
+   "ml": "= 300.",
+   "w": [
+    "",
+    "100 is one year.",
+    "600 is double.",
+    "150 is wrong."
+   ],
+   "id": "bk-20261206-59",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Doctor : Hospital :: Teacher : ?",
+   "o": [
+    "School",
+    "Court",
+    "Farm",
+    "Shop"
+   ],
+   "a": 0,
+   "e": "A doctor works in a hospital; a teacher works in a school.",
+   "ml": "സ്കൂൾ.",
+   "w": [
+    "",
+    "Court is for a judge.",
+    "Farm is for a farmer.",
+    "Shop is for a shopkeeper."
+   ],
+   "id": "bk-20261206-60",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Bird : Nest :: Bee : ?",
+   "o": [
+    "Hive",
+    "Den",
+    "Stable",
+    "Burrow"
+   ],
+   "a": 0,
+   "e": "A bird lives in a nest; a bee lives in a hive.",
+   "ml": "കൂട് (hive).",
+   "w": [
+    "",
+    "A den is for a lion.",
+    "A stable is for horses.",
+    "A burrow is for a rabbit."
+   ],
+   "id": "bk-20261206-61",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Series",
+   "q": "Find the next: 2, 5, 10, 17, 26, ?",
+   "o": [
+    "37",
+    "35",
+    "36",
+    "38"
+   ],
+   "a": 0,
+   "e": "Add 3, 5, 7, 9, then 11: 26 + 11 = 37.",
+   "ml": "+11 = 37.",
+   "w": [
+    "",
+    "Check the pattern of odd numbers.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261206-62",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Series",
+   "q": "Find the next: 1, 4, 9, 16, 25, ?",
+   "o": [
+    "36",
+    "30",
+    "35",
+    "49"
+   ],
+   "a": 0,
+   "e": "These are squares: 1², 2², 3², 4², 5², 6² = 36.",
+   "ml": "6² = 36.",
+   "w": [
+    "",
+    "Not a square.",
+    "Not a square.",
+    "49 is 7²."
+   ],
+   "id": "bk-20261206-63",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Syllogism",
+   "q": "Statements: All pens are blue. All blue things are bags. Conclusion: All pens are bags.",
+   "o": [
+    "Follows",
+    "Does not follow",
+    "Only some pens are bags",
+    "Cannot say"
+   ],
+   "a": 0,
+   "e": "All pens are blue, and all blue things are bags, so all pens are bags.",
+   "ml": "ശരി.",
+   "w": [
+    "",
+    "It does follow.",
+    "All, not only some.",
+    "We can say."
+   ],
+   "id": "bk-20261206-64",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Matrix",
+   "q": "In a 3×3 grid, each row adds to 15. Row 1: 2, 7, 6. Row 2: 9, 5, ?. Find ?",
+   "o": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "a": 0,
+   "e": "9 + 5 + ? = 15, so ? = 1.",
+   "ml": "15 − 14 = 1.",
+   "w": [
+    "",
+    "Sum would be 17.",
+    "Sum would be 18.",
+    "Sum would be 20."
+   ],
+   "id": "bk-20261206-65",
+   "added": "2026-12-06"
   }
  ],
  "vocab": [
@@ -19143,6 +20598,38 @@
    "syn": "agile",
    "ant": "clumsy",
    "ex": "The nimble cat jumped onto the wall."
+  },
+  {
+   "w": "Eloquent",
+   "m": "able to speak well and clearly",
+   "ml": "വാഗ്മിയായ",
+   "syn": "fluent",
+   "ant": "inarticulate",
+   "ex": "She gave an eloquent speech."
+  },
+  {
+   "w": "Apathy",
+   "m": "lack of interest or care",
+   "ml": "ഉദാസീനത",
+   "syn": "indifference",
+   "ant": "enthusiasm",
+   "ex": "Voter apathy is a problem."
+  },
+  {
+   "w": "Dormant",
+   "m": "sleeping or not active for now",
+   "ml": "നിഷ്ക്രിയമായ",
+   "syn": "inactive",
+   "ant": "active",
+   "ex": "The volcano is dormant."
+  },
+  {
+   "w": "Obsolete",
+   "m": "no longer used",
+   "ml": "കാലഹരണപ്പെട്ട",
+   "syn": "outdated",
+   "ant": "modern",
+   "ex": "Typewriters are obsolete."
   }
  ],
  "idioms": [
@@ -19360,6 +20847,16 @@
    "i": "Leave no stone unturned",
    "m": "To try every possible way",
    "ml": "എല്ലാ വഴിയും ശ്രമിക്കുക"
+  },
+  {
+   "i": "A storm in a teacup",
+   "m": "A big fuss about a small thing",
+   "ml": "നിസ്സാര കാര്യത്തിൽ വലിയ ബഹളം"
+  },
+  {
+   "i": "Blow one's own trumpet",
+   "m": "To praise oneself",
+   "ml": "സ്വയം പുകഴ്ത്തുക"
   }
  ],
  "ows": [
@@ -19534,6 +21031,14 @@
   {
    "p": "One who collects stamps",
    "w": "Philatelist"
+  },
+  {
+   "p": "Study of earthquakes",
+   "w": "Seismology"
+  },
+  {
+   "p": "A word that means the opposite",
+   "w": "Antonym"
   }
  ],
  "spell": [
@@ -20780,6 +22285,67 @@
      "ml": "It lasts."
     }
    ]
+  },
+  {
+   "id": "cz-20261206",
+   "p": "India brought cheetahs back from Africa in 2022. The first cheetahs (1) to Kuno National Park in Madhya Pradesh. Since then, many cubs (2) born in India. Today there (3) 66 cheetahs in the country. Forest officers watch them (4) to keep them safe. The project shows that a lost animal can come back (5) people work together.",
+   "b": [
+    {
+     "o": [
+      "were brought",
+      "was brought",
+      "bring",
+      "brings"
+     ],
+     "a": 0,
+     "e": "\"Cheetahs\" is plural and it happened in 2022: were brought.",
+     "ml": "were brought."
+    },
+    {
+     "o": [
+      "have been",
+      "has been",
+      "is",
+      "was"
+     ],
+     "a": 0,
+     "e": "\"Cubs\" is plural, from then till now: have been.",
+     "ml": "have been."
+    },
+    {
+     "o": [
+      "are",
+      "is",
+      "was",
+      "be"
+     ],
+     "a": 0,
+     "e": "\"66 cheetahs\" is plural and it is now: are.",
+     "ml": "there are."
+    },
+    {
+     "o": [
+      "closely",
+      "close",
+      "closer",
+      "closing"
+     ],
+     "a": 0,
+     "e": "We need an adverb to describe \"watch\": closely.",
+     "ml": "closely."
+    },
+    {
+     "o": [
+      "if",
+      "unless",
+      "although",
+      "but"
+     ],
+     "a": 0,
+     "e": "\"If\" shows a condition: if people work together.",
+     "ml": "if."
+    }
+   ]
   }
  ],
  "rc": [
@@ -21596,6 +23162,72 @@
      "a": 0,
      "e": "The last line says cargo can come to India directly.",
      "ml": "ചരക്ക് നേരിട്ട് ഇന്ത്യയിലേക്ക്."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261206",
+   "p": "On 4 December 2026, the Reserve Bank of India raised the repo rate by 50 basis points to 6%. The repo rate is the rate at which the RBI lends money to banks for a short time. When this rate goes up, banks pay more to borrow, so they also charge more for home and car loans. The RBI does this to slow down rising prices (inflation). Retail inflation in October was 6.1%, above the RBI's upper limit of 6%. The RBI also said the economy could grow by 7.5% this year.",
+   "qs": [
+    {
+     "q": "What is the new repo rate?",
+     "o": [
+      "6%",
+      "5.5%",
+      "6.5%",
+      "7.5%"
+     ],
+     "a": 0,
+     "e": "The first line says 6%.",
+     "ml": "6%."
+    },
+    {
+     "q": "What is the repo rate?",
+     "o": [
+      "The rate at which the RBI lends to banks",
+      "The rate banks pay on savings",
+      "The tax on loans",
+      "The rate of growth"
+     ],
+     "a": 0,
+     "e": "The passage explains it in the second line.",
+     "ml": "RBI ബാങ്കുകൾക്ക് നൽകുന്ന പലിശ."
+    },
+    {
+     "q": "Why did the RBI raise the rate?",
+     "o": [
+      "To slow down rising prices",
+      "To make loans cheaper",
+      "To print more money",
+      "To help exports"
+     ],
+     "a": 0,
+     "e": "The RBI does this to slow down inflation.",
+     "ml": "വിലക്കയറ്റം കുറയ്ക്കാൻ."
+    },
+    {
+     "q": "What was retail inflation in October?",
+     "o": [
+      "6.1%",
+      "6%",
+      "7.5%",
+      "5.3%"
+     ],
+     "a": 0,
+     "e": "The passage says 6.1%.",
+     "ml": "6.1%."
+    },
+    {
+     "q": "What will happen to home loans when the repo rate goes up?",
+     "o": [
+      "They may cost more",
+      "They will be free",
+      "They will cost less",
+      "Nothing"
+     ],
+     "a": 0,
+     "e": "Banks charge more for loans.",
+     "ml": "കൂടുതൽ ചെലവ്."
     }
    ]
   }

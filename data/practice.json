@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-06",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Mensuration",
+     "q": "A rectangular field is 14 m long and 9 m wide. Its area is:",
+     "o": [
+      "126 m²",
+      "46 m²",
+      "23 m²",
+      "136 m²"
+     ],
+     "a": 0,
+     "e": "Area = 14 × 9 = 126 m².",
+     "ml": "14 × 9 = 126.",
+     "w": [
+      "",
+      "46 is the perimeter.",
+      "23 is l + b.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Mensuration",
+     "q": "The area of a square with side 12 cm is:",
+     "o": [
+      "144 cm²",
+      "48 cm²",
+      "24 cm²",
+      "120 cm²"
+     ],
+     "a": 0,
+     "e": "Area = 12 × 12 = 144.",
+     "ml": "12² = 144.",
+     "w": [
+      "",
+      "48 is the perimeter.",
+      "24 is 2 sides.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "15% of 600 is:",
+     "o": [
+      "90",
+      "60",
+      "150",
+      "75"
+     ],
+     "a": 0,
+     "e": "600 × 15 ÷ 100 = 90.",
+     "ml": "6 × 15 = 90.",
+     "w": [
+      "",
+      "60 is 10%.",
+      "150 is 25%.",
+      "75 is 12.5%."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and distance",
+     "q": "18 km/h is equal to:",
+     "o": [
+      "5 m/s",
+      "18 m/s",
+      "10 m/s",
+      "3 m/s"
+     ],
+     "a": 0,
+     "e": "18 × 5/18 = 5 m/s.",
+     "ml": "18 × 5/18 = 5.",
+     "w": [
+      "",
+      "Not converted.",
+      "That is 36 km/h.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "A shopkeeper buys a fan for ₹1,000 and sells it for ₹1,250. Profit percent:",
+     "o": [
+      "25%",
+      "20%",
+      "250%",
+      "12.5%"
+     ],
+     "a": 0,
+     "e": "Profit 250. 250 ÷ 1000 × 100 = 25%.",
+     "ml": "250/1000 = 25%.",
+     "w": [
+      "",
+      "20% uses the selling price.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Analogy",
+     "q": "Carpenter : Wood :: Tailor : ?",
+     "o": [
+      "Cloth",
+      "Needle",
+      "Shop",
+      "Shirt"
+     ],
+     "a": 0,
+     "e": "A carpenter works with wood; a tailor works with cloth.",
+     "ml": "തുണി.",
+     "w": [
+      "",
+      "Needle is a tool.",
+      "Shop is a place.",
+      "Shirt is a product."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Series",
+     "q": "Find the next: 7, 14, 28, 56, ?",
+     "o": [
+      "112",
+      "84",
+      "70",
+      "98"
+     ],
+     "a": 0,
+     "e": "Each number is doubled: 56 × 2 = 112.",
+     "ml": "× 2 = 112.",
+     "w": [
+      "",
+      "84 adds 28.",
+      "70 adds 14.",
+      "98 adds 42."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Series",
+     "q": "Find the missing letter: B, E, H, K, ?",
+     "o": [
+      "N",
+      "M",
+      "O",
+      "L"
+     ],
+     "a": 0,
+     "e": "Skip two letters each time: +3. K + 3 = N.",
+     "ml": "+3: N.",
+     "w": [
+      "",
+      "M is +2.",
+      "O is +4.",
+      "L is +1."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Syllogism",
+     "q": "Statements: Some apples are red. All red things are bright. Conclusion: Some apples are bright.",
+     "o": [
+      "Follows",
+      "Does not follow",
+      "All apples are bright",
+      "Cannot say"
+     ],
+     "a": 0,
+     "e": "The red apples are bright, so some apples are bright.",
+     "ml": "ശരി.",
+     "w": [
+      "",
+      "It follows.",
+      "Not all apples are red.",
+      "We can say."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one: 9, 25, 49, 50",
+     "o": [
+      "50",
+      "9",
+      "25",
+      "49"
+     ],
+     "a": 0,
+     "e": "9, 25 and 49 are squares of odd numbers. 50 is not a square.",
+     "ml": "50 വർഗ്ഗമല്ല.",
+     "w": [
+      "",
+      "9 = 3².",
+      "25 = 5².",
+      "49 = 7²."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Cloze test",
+     "q": "Fill in: \"He ran fast ____ he could catch the bus.\"",
+     "o": [
+      "so that",
+      "because",
+      "although",
+      "unless"
+     ],
+     "a": 0,
+     "e": "\"So that\" shows purpose.",
+     "ml": "so that.",
+     "w": [
+      "",
+      "Because gives a reason.",
+      "Although shows contrast.",
+      "Unless means if not."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Para jumbles",
+     "q": "Arrange: (P) he opened the door (Q) when the bell rang (R) and saw his friend (S) smiling at him",
+     "o": [
+      "QPRS",
+      "PQRS",
+      "RSPQ",
+      "QRPS"
+     ],
+     "a": 0,
+     "e": "When the bell rang (Q), he opened the door (P) and saw his friend (R) smiling at him (S).",
+     "ml": "Q-P-R-S.",
+     "w": [
+      "",
+      "The bell rings first.",
+      "Wrong order.",
+      "He must open the door before seeing."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the error: \"Neither he nor I are going.\"",
+     "o": [
+      "are going",
+      "Neither he",
+      "nor I",
+      "No error"
+     ],
+     "a": 0,
+     "e": "With neither…nor, the verb agrees with the nearer subject: \"I am going\".",
+     "ml": "nor I am.",
+     "w": [
+      "",
+      "Correct.",
+      "Correct.",
+      "There is an error."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Choose the antonym of SCARCE.",
+     "o": [
+      "Plentiful",
+      "Rare",
+      "Few",
+      "Little"
+     ],
+     "a": 0,
+     "e": "Scarce means not enough. The opposite is plentiful.",
+     "ml": "Scarce ↔ Plentiful.",
+     "w": [
+      "",
+      "Rare is a synonym.",
+      "Few is close.",
+      "Little is close."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Sentence improvement",
+     "q": "Improve: \"He has gone to Delhi yesterday.\"",
+     "o": [
+      "went to Delhi yesterday",
+      "has went to Delhi",
+      "had go to Delhi",
+      "No improvement"
+     ],
+     "a": 0,
+     "e": "With a past time like \"yesterday\", use the simple past: went.",
+     "ml": "went … yesterday.",
+     "w": [
+      "",
+      "Wrong form.",
+      "Wrong form.",
+      "It needs a change."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Science",
+     "q": "Which organ cleans the blood and makes urine?",
+     "o": [
+      "Kidney",
+      "Liver",
+      "Lungs",
+      "Stomach"
+     ],
+     "a": 0,
+     "e": "The kidneys filter blood and make urine.",
+     "ml": "വൃക്ക.",
+     "w": [
+      "",
+      "The liver makes bile.",
+      "The lungs take in oxygen.",
+      "The stomach digests food."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Science",
+     "q": "Which non-metal is liquid at room temperature?",
+     "o": [
+      "Bromine",
+      "Mercury",
+      "Iodine",
+      "Sulphur"
+     ],
+     "a": 0,
+     "e": "Bromine is the only non-metal that is liquid at room temperature.",
+     "ml": "ബ്രോമിൻ.",
+     "w": [
+      "",
+      "Mercury is a metal.",
+      "Iodine is a solid.",
+      "Sulphur is a solid."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Hemu was defeated in the Second Battle of Panipat (1556) by the army of:",
+     "o": [
+      "Akbar",
+      "Babur",
+      "Humayun",
+      "Shah Jahan"
+     ],
+     "a": 0,
+     "e": "Akbar's army, led by Bairam Khan, defeated Hemu.",
+     "ml": "അക്ബർ.",
+     "w": [
+      "",
+      "Babur fought in 1526.",
+      "Humayun died in early 1556.",
+      "Shah Jahan was much later."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "NVS-03, which became operational in December 2026, was launched by:",
+     "o": [
+      "GSLV-F18",
+      "PSLV-C60",
+      "LVM3-M5",
+      "SSLV-D3"
+     ],
+     "a": 0,
+     "e": "GSLV-F18 launched it on 30 October 2026.",
+     "ml": "GSLV-F18.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "The Lok Sabha Speaker sends his resignation to:",
+     "o": [
+      "The Deputy Speaker",
+      "The President",
+      "The Prime Minister",
+      "The Vice-President"
+     ],
+     "a": 0,
+     "e": "The Speaker resigns by writing to the Deputy Speaker.",
+     "ml": "ഡെപ്യൂട്ടി സ്പീക്കർ.",
+     "w": [
+      "",
+      "Not the President.",
+      "Not the PM.",
+      "Not the Vice-President."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "title": "Daily mock",
@@ -1621,412 +2027,6 @@
       "1 November is Kerala Piravi.",
       "26 January is Republic Day.",
       "15 August is Independence Day."
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Daily mock",
-   "q": [
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "85² = ?",
-     "o": [
-      "7225",
-      "7025",
-      "6425",
-      "7325"
-     ],
-     "a": 0,
-     "e": "8 × 9 = 72, then write 25. So 85² = 7225.",
-     "ml": "8 × 9 = 72 → 7225.",
-     "w": [
-      "",
-      "7025 has a wrong middle part.",
-      "6425 is 80 × 80 + 25.",
-      "7325 is 100 too high."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Percentage",
-     "q": "What is 15% of 480?",
-     "o": [
-      "72",
-      "48",
-      "62",
-      "84"
-     ],
-     "a": 0,
-     "e": "10% of 480 = 48. 5% = 24. 48 + 24 = 72.",
-     "ml": "10% + 5% = 48 + 24 = 72.",
-     "w": [
-      "",
-      "48 is only 10%.",
-      "62 is a calculation mistake.",
-      "84 is about 17.5%."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "998 × 6 = ?",
-     "o": [
-      "5988",
-      "5998",
-      "6012",
-      "5888"
-     ],
-     "a": 0,
-     "e": "998 = 1000 − 2. So 6000 − 12 = 5988.",
-     "ml": "1000 × 6 − 12 = 5988.",
-     "w": [
-      "",
-      "You subtracted only 2.",
-      "You added 12 instead of subtracting.",
-      "The hundreds digit is wrong."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Average",
-     "q": "The average of 12, 15, 18 and 23 is:",
-     "o": [
-      "17",
-      "16",
-      "18",
-      "15"
-     ],
-     "a": 0,
-     "e": "12 + 15 + 18 + 23 = 68. 68 ÷ 4 = 17.",
-     "ml": "ആകെ 68 ÷ 4 = 17.",
-     "w": [
-      "",
-      "16 is 64 ÷ 4.",
-      "18 is 72 ÷ 4.",
-      "15 is 60 ÷ 4."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "17² = ?",
-     "o": [
-      "289",
-      "279",
-      "299",
-      "269"
-     ],
-     "a": 0,
-     "e": "17 × 17 = 289. Learn squares up to 30.",
-     "ml": "17² = 289.",
-     "w": [
-      "",
-      "Check the tens digit.",
-      "That is 10 too high.",
-      "That is 20 too low."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Number series",
-     "q": "Find the next number: 2, 5, 10, 17, 26, ?",
-     "o": [
-      "37",
-      "35",
-      "36",
-      "39"
-     ],
-     "a": 0,
-     "e": "The gaps are 3, 5, 7, 9, so the next gap is 11. 26 + 11 = 37.",
-     "ml": "വ്യത്യാസം 3, 5, 7, 9, 11 → 37.",
-     "w": [
-      "",
-      "That uses a gap of 9 again.",
-      "36 is 6², but the pattern is n² + 1.",
-      "That uses a gap of 13."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "Thermometer : Temperature :: Barometer : ?",
-     "o": [
-      "Air pressure",
-      "Rain",
-      "Speed",
-      "Height"
-     ],
-     "a": 0,
-     "e": "A thermometer measures temperature. A barometer measures air (atmospheric) pressure.",
-     "ml": "ബാരോമീറ്റർ വായു മർദ്ദം അളക്കുന്നു.",
-     "w": [
-      "",
-      "A rain gauge measures rain.",
-      "A speedometer measures speed.",
-      "An altimeter measures height."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Coding-decoding",
-     "q": "If PEN is coded as QFO, how is INK coded?",
-     "o": [
-      "JOL",
-      "HMJ",
-      "JOK",
-      "KPM"
-     ],
-     "a": 0,
-     "e": "Each letter moves 1 step forward: I→J, N→O, K→L.",
-     "ml": "ഓരോ അക്ഷരവും +1: INK → JOL.",
-     "w": [
-      "",
-      "That is −1.",
-      "The last letter was not changed.",
-      "That is +2."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Odd one out",
-     "q": "Find the odd one out: 25, 36, 48, 64",
-     "o": [
-      "48",
-      "25",
-      "36",
-      "64"
-     ],
-     "a": 0,
-     "e": "25, 36 and 64 are perfect squares. 48 is not.",
-     "ml": "48 വർഗ്ഗസംഖ്യ അല്ല.",
-     "w": [
-      "",
-      "25 = 5².",
-      "36 = 6².",
-      "64 = 8²."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Direction",
-     "q": "Ravi walks 5 km north, then turns right and walks 3 km. Which direction is he facing now?",
-     "o": [
-      "East",
-      "West",
-      "South",
-      "North"
-     ],
-     "a": 0,
-     "e": "Facing north, a right turn makes you face east.",
-     "ml": "വടക്ക് നിന്ന് വലത്തേക്ക് = കിഴക്ക്.",
-     "w": [
-      "",
-      "Left from north is west.",
-      "South is behind him.",
-      "He turned, so he is not facing north."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Fill in the blanks",
-     "q": "Each of the girls ____ a prize.",
-     "o": [
-      "got",
-      "have got",
-      "were getting",
-      "are getting"
-     ],
-     "a": 0,
-     "e": "\"Each\" is singular, so the verb must also be singular: got (or has got). Plural verbs like have, were and are are wrong.",
-     "ml": "Each singular: got.",
-     "w": [
-      "",
-      "\"Have\" is plural.",
-      "\"Were\" is plural.",
-      "\"Are\" is plural."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Synonyms",
-     "q": "Choose the synonym of FRAGILE.",
-     "o": [
-      "Easily broken",
-      "Very strong",
-      "Very heavy",
-      "Brightly coloured"
-     ],
-     "a": 0,
-     "e": "Fragile means easy to break, like glass.",
-     "ml": "Fragile = പെട്ടെന്ന് പൊട്ടുന്ന.",
-     "w": [
-      "",
-      "Very strong is the opposite.",
-      "Heavy has a different meaning.",
-      "Colour has nothing to do with it."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Antonyms",
-     "q": "Choose the antonym of SHALLOW.",
-     "o": [
-      "Deep",
-      "Low",
-      "Narrow",
-      "Thin"
-     ],
-     "a": 0,
-     "e": "Shallow means not deep (shallow water). The opposite is deep.",
-     "ml": "Shallow ↔ Deep.",
-     "w": [
-      "",
-      "Low is not the opposite.",
-      "Narrow is about width.",
-      "Thin is about thickness."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Spelling",
-     "q": "Choose the correctly spelt word: A…",
-     "o": [
-      "Accommodate",
-      "Acommodate",
-      "Accomodate",
-      "Acomodate"
-     ],
-     "a": 0,
-     "e": "Accommodate has double C and double M: a-CC-o-MM-odate.",
-     "ml": "രണ്ട് C, രണ്ട് M: Accommodate.",
-     "w": [
-      "",
-      "It needs double C.",
-      "It needs double M.",
-      "It needs double C and double M."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "One word substitution",
-     "q": "A person who writes poems is called a:",
-     "o": [
-      "Poet",
-      "Painter",
-      "Sculptor",
-      "Novelist"
-     ],
-     "a": 0,
-     "e": "A poet writes poems.",
-     "ml": "കവിത എഴുതുന്നയാൾ = Poet.",
-     "w": [
-      "",
-      "A painter makes pictures.",
-      "A sculptor makes statues.",
-      "A novelist writes novels."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Who started the Gupta era in 320 CE?",
-     "o": [
-      "Chandragupta I",
-      "Sri Gupta",
-      "Samudragupta",
-      "Kumaragupta I"
-     ],
-     "a": 0,
-     "e": "Chandragupta I started the Gupta era in 320 CE and took the title Maharajadhiraja.",
-     "ml": "ഗുപ്ത വർഷം തുടങ്ങിയത് ചന്ദ്രഗുപ്തൻ I.",
-     "w": [
-      "",
-      "Sri Gupta was the founder.",
-      "Samudragupta came after him.",
-      "Kumaragupta founded Nalanda."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Hiuen Tsang visited India during the rule of:",
-     "o": [
-      "Harsha",
-      "Chandragupta II",
-      "Ashoka",
-      "Samudragupta"
-     ],
-     "a": 0,
-     "e": "Hiuen Tsang (Xuanzang) came during Harsha's rule and studied at Nalanda.",
-     "ml": "ഹ്യുയാൻ സാങ് — ഹർഷന്റെ കാലം.",
-     "w": [
-      "",
-      "Fa-Hien came in Chandragupta II's time.",
-      "Ashoka is not linked to him.",
-      "Samudragupta is not linked to him."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Science",
-     "q": "Who wrote \"Aryabhatiya\"?",
-     "o": [
-      "Aryabhata",
-      "Varahamihira",
-      "Brahmagupta",
-      "Charaka"
-     ],
-     "a": 0,
-     "e": "Aryabhata wrote Aryabhatiya in the Gupta period. India's first satellite was named after him.",
-     "ml": "ആര്യഭടീയം — ആര്യഭടൻ.",
-     "w": [
-      "",
-      "Varahamihira wrote Brihat Samhita.",
-      "Brahmagupta wrote Brahmasphutasiddhanta.",
-      "Charaka wrote on medicine."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Polity",
-     "q": "Who made the first draft of the Indian Constitution as constitutional adviser?",
-     "o": [
-      "B.N. Rau",
-      "B.R. Ambedkar",
-      "Rajendra Prasad",
-      "K.M. Munshi"
-     ],
-     "a": 0,
-     "e": "Sir B.N. Rau prepared the first draft in 1948. Ambedkar's Drafting Committee then worked on it.",
-     "ml": "ആദ്യ കരട് — ബി.എൻ. റാവു.",
-     "w": [
-      "",
-      "Ambedkar chaired the Drafting Committee.",
-      "Rajendra Prasad was President of the Constituent Assembly.",
-      "K.M. Munshi was a member of the Drafting Committee."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Current affairs",
-     "q": "Census 2027 house-to-house population counting in Goa began on:",
-     "o": [
-      "1 December 2026",
-      "1 January 2027",
-      "15 August 2026",
-      "26 January 2027"
-     ],
-     "a": 0,
-     "e": "Phase II counting in Goa runs from 1 December 2026 to 4 January 2027.",
-     "ml": "ഗോവയിൽ ഡിസംബർ 1, 2026.",
-     "w": [
-      "",
-      "That is not the start date.",
-      "That is Independence Day.",
-      "That is Republic Day."
      ]
     }
    ]

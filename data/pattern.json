@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "exam": "SSC MTS 2025, held 4–19 February 2026",
  "sources": [
   {
@@ -256,6 +256,11 @@
    "date": "2026-12-05",
    "exam": "SSC MTS 2019 (Aug 2019)",
    "what": "past-year pattern for 2019 added (8 Aug 2019 shift 1)"
+  },
+  {
+   "date": "2026-12-06",
+   "exam": "SSC MTS 2017 (Sep 2017)",
+   "what": "past-year pattern for 2017 added (17 Sep 2017 shift 1); no exam was held in 2018"
   }
  ],
  "years": {
@@ -1549,6 +1554,152 @@
    "note": "One shift only; the website gives some ranges (like 2–3), so counts are approximate. Science was much bigger in 2019 than in later years.",
    "src": [
     "https://testbook.com/blog/ssc-mts-exam-analysis-8th-august-2019"
+   ]
+  },
+  "2017": {
+   "exam": "SSC MTS (Non-Technical) exam held 16 Sep – Oct 2017, the first online MTS exam (one paper, 25 questions per section); data from 17 Sep 2017 shift 1",
+   "Quant": [
+    [
+     "Data interpretation",
+     5
+    ],
+    [
+     "Interest, profit and loss",
+     5
+    ],
+    [
+     "Mensuration",
+     4
+    ],
+    [
+     "Time and work",
+     4
+    ],
+    [
+     "Speed and distance",
+     4
+    ],
+    [
+     "Average and percentage",
+     2
+    ],
+    [
+     "Geometry",
+     1
+    ]
+   ],
+   "Reasoning": [
+    [
+     "Analogy",
+     5
+    ],
+    [
+     "Coding-decoding",
+     4
+    ],
+    [
+     "Series",
+     3
+    ],
+    [
+     "Non-verbal (figures)",
+     3
+    ],
+    [
+     "Syllogism",
+     2
+    ],
+    [
+     "Odd one out",
+     2
+    ],
+    [
+     "Matrix",
+     1
+    ],
+    [
+     "Mathematical operations",
+     1
+    ],
+    [
+     "Miscellaneous",
+     4
+    ]
+   ],
+   "GA": [
+    [
+     "Science",
+     8
+    ],
+    [
+     "History",
+     5
+    ],
+    [
+     "Polity",
+     3
+    ],
+    [
+     "Current affairs",
+     3
+    ],
+    [
+     "Economy",
+     2
+    ],
+    [
+     "Geography",
+     2
+    ],
+    [
+     "Other (not stated)",
+     2
+    ]
+   ],
+   "English": [
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Synonyms and antonyms",
+     6
+    ],
+    [
+     "Error spotting",
+     3
+    ],
+    [
+     "Para jumbles",
+     3
+    ],
+    [
+     "Idioms",
+     2
+    ],
+    [
+     "Spelling",
+     2
+    ],
+    [
+     "Sentence improvement",
+     2
+    ],
+    [
+     "Miscellaneous",
+     2
+    ]
+   ],
+   "gaKinds": [
+    "Science was the biggest part again (8 of 25)",
+    "History 5",
+    "Polity 3, Economy 2–3, Geography 2",
+    "Current affairs only 2–4"
+   ],
+   "note": "One shift; the page gives ranges (like 5–6, 8–9) and its counts add up to less than 25 in some sections, so I rounded down and put the rest under Miscellaneous or \"Other (not stated)\". No MTS exam was held in 2018: the 2018 notice was delayed and the next exam was in August 2019. Same as 2019: Science-heavy GA, 5-question bar-graph DI, 5-question cloze, mensuration and time-and-work.",
+   "src": [
+    "https://testbook.com/blog/ssc-mts-analysis-17th-september-2017/",
+    "https://testbook.com/blog/ssc-mts-analysis-19th-september-2017"
    ]
   }
  }

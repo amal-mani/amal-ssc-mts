@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "daily": [
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "km/h to m/s",
+     "text": "Multiply by 5/18. Quick ones: 18 km/h = 5 m/s, 36 = 10, 54 = 15, 72 = 20."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Letter numbers",
+     "text": "Learn EJOTY: E=5, J=10, O=15, T=20, Y=25. It makes letter series fast."
+    },
+    {
+     "s": "English",
+     "title": "Neither…nor",
+     "text": "The verb agrees with the nearer subject: \"Neither he nor I am\", \"Neither I nor he is\"."
+    },
+    {
+     "s": "GA",
+     "title": "Battles of Panipat",
+     "text": "1st 1526: Babur beat Ibrahim Lodi. 2nd 1556: Akbar beat Hemu. 3rd 1761: Ahmad Shah Abdali beat the Marathas."
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "items": [
