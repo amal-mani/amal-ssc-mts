@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 4 Dec)",
+   "name": "December 2026 (till 5 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -120,66 +120,34 @@
      "cat": "States",
      "title": "Tamil Nadu: Gold at IITF 2026",
      "text": "Kerala Silver, MP Bronze."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI repo rate 6.00%",
+     "text": "Raised by 50 bps on 4 Dec; GDP forecast 7.5%."
+    },
+    {
+     "cat": "Science",
+     "title": "NVS-03 operational",
+     "text": "Restores NavIC (3 Dec)."
+    },
+    {
+     "cat": "Environment",
+     "title": "Project Cheetah: 4 years",
+     "text": "66 cheetahs, 47 cubs born in India (Kuno, MP)."
+    },
+    {
+     "cat": "States",
+     "title": "Ladakh hill council polls",
+     "text": "71.85% turnout on 4 Dec."
+    },
+    {
+     "cat": "States",
+     "title": "First female RPF commando team",
+     "text": "Trained at NSG Academy, Manesar."
     }
    ],
    "quiz": [
-    {
-     "q": "Nagaland became a state on 1 December 1963. Its capital is:",
-     "o": [
-      "Kohima",
-      "Dimapur",
-      "Imphal",
-      "Aizawl"
-     ],
-     "a": 0,
-     "e": "Kohima is the capital. Nagaland was the 16th state.",
-     "t": "Current affairs",
-     "ml": "നാഗാലാൻഡ് തലസ്ഥാനം കൊഹിമ.",
-     "w": [
-      "",
-      "Dimapur is the biggest city.",
-      "Imphal is the capital of Manipur.",
-      "Aizawl is the capital of Mizoram."
-     ]
-    },
-    {
-     "q": "Who was the first Director-General of the BSF?",
-     "o": [
-      "K.F. Rustamji",
-      "Sam Manekshaw",
-      "K.P.S. Gill",
-      "Kiran Bedi"
-     ],
-     "a": 0,
-     "e": "K.F. Rustamji was the first DG when BSF was raised on 1 December 1965.",
-     "t": "Current affairs",
-     "ml": "BSF-ന്റെ ആദ്യ DG: കെ.എഫ്. റുസ്തംജി.",
-     "w": [
-      "",
-      "Manekshaw was an Army chief.",
-      "K.P.S. Gill was Punjab DGP.",
-      "Kiran Bedi was the first woman IPS officer."
-     ]
-    },
-    {
-     "q": "India's first museum on Chief Justices of India opened in which city?",
-     "o": [
-      "Sonipat",
-      "New Delhi",
-      "Bengaluru",
-      "Hyderabad"
-     ],
-     "a": 0,
-     "e": "It opened at O.P. Jindal Global University, Sonipat, Haryana.",
-     "t": "Current affairs",
-     "ml": "CJI മ്യൂസിയം സോണിപത്തിൽ.",
-     "w": [
-      "",
-      "New Delhi has the Supreme Court, not this museum.",
-      "Bengaluru is wrong.",
-      "Hyderabad is wrong."
-     ]
-    },
     {
      "q": "Who was appointed DRDO Chairperson on 1 December 2026?",
      "o": [
@@ -350,6 +318,63 @@
       "MP won Bronze.",
       "Tripura got a Commendation."
      ]
+    },
+    {
+     "q": "In December 2026, the RBI raised the repo rate to:",
+     "o": [
+      "6.00%",
+      "5.50%",
+      "6.50%",
+      "5.75%"
+     ],
+     "a": 0,
+     "e": "The MPC raised it by 50 basis points to 6.00%.",
+     "t": "Current affairs",
+     "ml": "6%.",
+     "w": [
+      "",
+      "5.5% was after October.",
+      "Too high.",
+      "5.75% is the SDF rate."
+     ]
+    },
+    {
+     "q": "NVS-03, which became operational in December 2026, is part of:",
+     "o": [
+      "NavIC",
+      "GSAT",
+      "Chandrayaan",
+      "Aditya-L1"
+     ],
+     "a": 0,
+     "e": "NVS-03 restores NavIC navigation services.",
+     "t": "Current affairs",
+     "ml": "NavIC.",
+     "w": [
+      "",
+      "GSAT is for communication.",
+      "Chandrayaan is a Moon mission.",
+      "Aditya-L1 studies the Sun."
+     ]
+    },
+    {
+     "q": "Project Cheetah is run mainly at which national park?",
+     "o": [
+      "Kuno",
+      "Kanha",
+      "Bandhavgarh",
+      "Jim Corbett"
+     ],
+     "a": 0,
+     "e": "Cheetahs were brought to Kuno National Park, Madhya Pradesh.",
+     "t": "Current affairs",
+     "ml": "കുനോ.",
+     "w": [
+      "",
+      "Kanha is a tiger reserve.",
+      "Bandhavgarh is a tiger reserve.",
+      "Corbett is in Uttarakhand."
+     ]
     }
    ],
    "sources": [
@@ -384,6 +409,18 @@
     {
      "name": "AffairsCloud, Current Affairs 4 December 2026",
      "url": "https://affairscloud.com/current-affairs-4-december-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 5 December 2026",
+     "url": "https://cracktarget.com/current-affairs-5-december-2026/"
+    },
+    {
+     "name": "KPIAS, UPSC Current Affairs 5 December 2026",
+     "url": "https://kpiasacademy.com/upsc-current-affairs-december-5th-2026/"
+    },
+    {
+     "name": "GKToday, Current Affairs",
+     "url": "https://www.gktoday.in/current-affairs/"
     }
    ],
    "videos": [

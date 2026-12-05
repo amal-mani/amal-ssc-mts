@@ -1,6 +1,358 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "cat": "Banking",
+     "title": "RBI raises repo rate to 6%",
+     "text": "The RBI's Monetary Policy Committee (64th meeting, 2–4 December 2026) raised the repo rate by 50 basis points to 6.00%. Five members voted for 50 bps and one for 25 bps. It is the second rise in three months (25 bps to 5.5% in October). SDF is 5.75%; MSF and Bank Rate are 6.25%.",
+     "gk": "The RBI Governor is Sanjay Malhotra. The MPC has 6 members; it was set up in 2016."
+    },
+    {
+     "cat": "Economy",
+     "title": "RBI raises GDP forecast to 7.5%",
+     "text": "The RBI raised its FY27 GDP growth forecast to 7.5% (from 7.1%). It expects CPI inflation of 5.3%. October CPI inflation was 6.1%.",
+     "gk": "CPI = Consumer Price Index. RBI's inflation target is 4% (range 2–6%)."
+    },
+    {
+     "cat": "Banking",
+     "title": "Single Access Route for FPI in corporate debt",
+     "text": "The RBI created a Single Access Route for foreign portfolio investors (FPI) in corporate debt. It replaces the General Route and the Voluntary Retention Route (VRR).",
+     "gk": "FPI = Foreign Portfolio Investment."
+    },
+    {
+     "cat": "Science",
+     "title": "NVS-03 makes NavIC work again",
+     "text": "ISRO said the NVS-03 navigation satellite became operational on 3 December 2026. It restores NavIC services. It was launched by GSLV-F18 from Sriharikota on 30 October 2026.",
+     "gk": "NavIC is India's own satellite navigation system (like GPS)."
+    },
+    {
+     "cat": "Environment",
+     "title": "Project Cheetah completes four years",
+     "text": "Project Cheetah has completed four years. India now has 66 cheetahs, and 47 cubs have been born in India.",
+     "gk": "Cheetahs were first brought from Namibia to Kuno National Park in September 2022.",
+     "state": "Madhya Pradesh"
+    },
+    {
+     "cat": "International",
+     "title": "PM Modi to visit Canada on 11–12 December",
+     "text": "PM Modi will visit Canada on 11–12 December, starting in Toronto. It is his first bilateral visit to Canada since 2015. The India–Canada CEPA trade deal may be signed.",
+     "gk": "Canada's capital is Ottawa. Its Prime Minister is Mark Carney."
+    },
+    {
+     "cat": "Polity",
+     "title": "Monsoon Session prorogued",
+     "text": "The President prorogued the Monsoon Session on 4 December. Both Houses were suspended for over 100 days, beating the 2008 record of 87 days. The Winter Session is likely from 21 to 30 December.",
+     "gk": "Prorogue = formally end a session of Parliament. The President does it on the advice of the government."
+    },
+    {
+     "cat": "States",
+     "title": "61st DGsP/IGsP conference in Tirupati",
+     "text": "Home Minister Amit Shah opened the 61st conference of DGsP and IGsP (top police officers) in Tirupati on 4 December.",
+     "gk": "DGP = Director General of Police.",
+     "state": "Andhra Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "Assam Assembly session moved to 7 December",
+     "text": "Assam's Assembly winter session was brought forward by a week to 7 December, to ratify the delimitation and women's reservation amendments.",
+     "gk": "A constitutional amendment on some subjects needs ratification by half of the state legislatures (Article 368).",
+     "state": "Assam"
+    },
+    {
+     "cat": "States",
+     "title": "Ladakh hill council polls: 71.85% turnout",
+     "text": "Polling for eight hill councils in Ladakh was held on 4 December with a turnout of 71.85%, despite freezing weather. 33% of the 100 seats are reserved for women. Counting is on 6 December.",
+     "gk": "Ladakh is a Union Territory without a legislature. Its Lieutenant Governor is V.K. Saxena.",
+     "state": "Ladakh"
+    },
+    {
+     "cat": "States",
+     "title": "Aero India 2027 at Yelahanka",
+     "text": "Defence Minister Rajnath Singh invited countries to Aero India 2027, the 16th edition, from 8 to 12 February 2027 at Air Force Station Yelahanka, Bengaluru.",
+     "gk": "Aero India is Asia's largest air show. It is held every two years.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "First female commando team of RPF",
+     "text": "The first all-women commando team of the RPF/RPSF completed its training at the NSG Academy in Manesar.",
+     "gk": "RPF = Railway Protection Force. NSG = National Security Guard (the 'Black Cats').",
+     "state": "Haryana"
+    },
+    {
+     "cat": "States",
+     "title": "Bhashadaan for Garhwali and Kumaoni",
+     "text": "BHASHINI launched 'Bhashadaan' for the Garhwali and Kumaoni languages, so people can give voice and text data for these languages.",
+     "gk": "BHASHINI is India's AI language translation mission.",
+     "state": "Uttarakhand"
+    },
+    {
+     "cat": "States",
+     "title": "HIV-2 test kit made in Pune",
+     "text": "ICMR's Pune institute (NITVAR) developed a test kit that detects HIV-2.",
+     "gk": "ICMR = Indian Council of Medical Research.",
+     "state": "Maharashtra"
+    },
+    {
+     "cat": "States",
+     "title": "Digdol–Panthiyal twin tunnels to open",
+     "text": "The Digdol–Panthiyal twin tunnels on NH-44 (Ramban–Banihal section) are set to open in the third week of December.",
+     "gk": "NH-44 is India's longest national highway (Srinagar to Kanyakumari).",
+     "state": "Jammu and Kashmir"
+    },
+    {
+     "cat": "Science",
+     "title": "Seven new BARC crop varieties",
+     "text": "Seven new crop varieties from BARC were notified, bringing BARC's total to 79.",
+     "gk": "BARC = Bhabha Atomic Research Centre, Mumbai."
+    },
+    {
+     "cat": "Defence",
+     "title": "HAL helicopter for the Navy flies",
+     "text": "HAL's Utility Helicopter-Maritime made its first (maiden) flight in Bengaluru.",
+     "gk": "HAL = Hindustan Aeronautics Limited, Bengaluru."
+    },
+    {
+     "cat": "Business",
+     "title": "Jio and Accenture: $480 million AI joint venture",
+     "text": "Jio Platforms and Accenture announced a $480 million joint venture to build AI-based products for global companies.",
+     "gk": "JV = joint venture."
+    },
+    {
+     "cat": "Sports",
+     "title": "Andhra in first Syed Mushtaq Ali final",
+     "text": "Andhra reached its first Syed Mushtaq Ali Trophy final. It will play Baroda.",
+     "gk": "The Syed Mushtaq Ali Trophy is India's domestic T20 cricket tournament."
+    },
+    {
+     "cat": "Schemes",
+     "title": "Exam Prep Karo portal",
+     "text": "The Education Ministry launched the 'Exam Prep Karo' portal with free help for entrance exams, including a JEE (Main) crash course made with IIT Kanpur.",
+     "gk": "IIT Kanpur is in Uttar Pradesh."
+    },
+    {
+     "cat": "Important days",
+     "title": "6 December: Mahaparinirvan Diwas",
+     "text": "6 December is Mahaparinirvan Diwas, the death anniversary of Dr B.R. Ambedkar (1956). 2026 is the 71st.",
+     "gk": "Ambedkar was chairman of the Drafting Committee of the Constitution."
+    },
+    {
+     "cat": "History",
+     "title": "5 December: Sri Aurobindo died",
+     "text": "Sri Aurobindo died in Pondicherry on 5 December 1950. Nelson Mandela died on 5 December 2013.",
+     "gk": "Mandela got the Bharat Ratna in 1990."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In December 2026, the RBI raised the repo rate to:",
+     "o": [
+      "6.00%",
+      "5.50%",
+      "6.50%",
+      "5.75%"
+     ],
+     "a": 0,
+     "e": "The MPC raised it by 50 basis points to 6.00%.",
+     "t": "Current affairs",
+     "ml": "6%.",
+     "w": [
+      "",
+      "5.5% was after October.",
+      "Too high.",
+      "5.75% is the SDF rate."
+     ]
+    },
+    {
+     "q": "NVS-03, which became operational in December 2026, is part of:",
+     "o": [
+      "NavIC",
+      "GSAT",
+      "Chandrayaan",
+      "Aditya-L1"
+     ],
+     "a": 0,
+     "e": "NVS-03 restores NavIC navigation services.",
+     "t": "Current affairs",
+     "ml": "NavIC.",
+     "w": [
+      "",
+      "GSAT is for communication.",
+      "Chandrayaan is a Moon mission.",
+      "Aditya-L1 studies the Sun."
+     ]
+    },
+    {
+     "q": "Project Cheetah is run mainly at which national park?",
+     "o": [
+      "Kuno",
+      "Kanha",
+      "Bandhavgarh",
+      "Jim Corbett"
+     ],
+     "a": 0,
+     "e": "Cheetahs were brought to Kuno National Park, Madhya Pradesh.",
+     "t": "Current affairs",
+     "ml": "കുനോ.",
+     "w": [
+      "",
+      "Kanha is a tiger reserve.",
+      "Bandhavgarh is a tiger reserve.",
+      "Corbett is in Uttarakhand."
+     ]
+    },
+    {
+     "q": "The 61st DGsP/IGsP conference (Dec 2026) was held in:",
+     "o": [
+      "Tirupati",
+      "Bhubaneswar",
+      "Jaipur",
+      "Pune"
+     ],
+     "a": 0,
+     "e": "Amit Shah opened it in Tirupati, Andhra Pradesh.",
+     "t": "Current affairs",
+     "ml": "തിരുപ്പതി.",
+     "w": [
+      "",
+      "Wrong city.",
+      "Wrong city.",
+      "Wrong city."
+     ]
+    },
+    {
+     "q": "Aero India 2027 will be held at:",
+     "o": [
+      "Yelahanka, Bengaluru",
+      "Hindon, Ghaziabad",
+      "Pune",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "It is at Air Force Station Yelahanka, 8–12 February 2027.",
+     "t": "Current affairs",
+     "ml": "യെലഹങ്ക.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "The first female commando team of the RPF trained at the NSG Academy in:",
+     "o": [
+      "Manesar",
+      "Dehradun",
+      "Hyderabad",
+      "Mount Abu"
+     ],
+     "a": 0,
+     "e": "The NSG Academy is at Manesar, Haryana.",
+     "t": "Current affairs",
+     "ml": "മനേസർ.",
+     "w": [
+      "",
+      "Dehradun has the IMA.",
+      "Hyderabad has the Police Academy.",
+      "Mount Abu has the IB academy."
+     ]
+    },
+    {
+     "q": "Ladakh's hill council polls on 4 December 2026 had a turnout of:",
+     "o": [
+      "71.85%",
+      "61.85%",
+      "81.85%",
+      "51.85%"
+     ],
+     "a": 0,
+     "e": "Turnout was 71.85% despite the cold.",
+     "t": "Current affairs",
+     "ml": "71.85%.",
+     "w": [
+      "",
+      "Too low.",
+      "Too high.",
+      "Too low."
+     ]
+    },
+    {
+     "q": "BHASHINI's 'Bhashadaan' was launched for which two languages?",
+     "o": [
+      "Garhwali and Kumaoni",
+      "Tulu and Konkani",
+      "Bodo and Dogri",
+      "Santali and Ho"
+     ],
+     "a": 0,
+     "e": "Both are languages of Uttarakhand.",
+     "t": "Current affairs",
+     "ml": "ഗഢ്വാളി, കുമാവോണി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Mahaparinirvan Diwas (6 December) remembers:",
+     "o": [
+      "Dr B.R. Ambedkar",
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Sardar Patel"
+     ],
+     "a": 0,
+     "e": "Ambedkar died on 6 December 1956.",
+     "t": "Current affairs",
+     "ml": "അംബേദ്കർ.",
+     "w": [
+      "",
+      "Gandhi: 30 January.",
+      "Nehru: 27 May.",
+      "Patel: 15 December."
+     ]
+    },
+    {
+     "q": "Sri Aurobindo died on 5 December 1950 in:",
+     "o": [
+      "Pondicherry",
+      "Kolkata",
+      "Varanasi",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "He lived and died in Pondicherry (Puducherry).",
+     "t": "Current affairs",
+     "ml": "പോണ്ടിച്ചേരി.",
+     "w": [
+      "",
+      "He was born in Kolkata.",
+      "Wrong.",
+      "Wrong."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 5 December 2026",
+     "url": "https://cracktarget.com/current-affairs-5-december-2026/"
+    },
+    {
+     "name": "KPIAS, UPSC Current Affairs 5 December 2026",
+     "url": "https://kpiasacademy.com/upsc-current-affairs-december-5th-2026/"
+    },
+    {
+     "name": "GKToday, Current Affairs",
+     "url": "https://www.gktoday.in/current-affairs/"
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "items": [

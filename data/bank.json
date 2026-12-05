@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -18163,6 +18163,72 @@
    ],
    "id": "bk-20261205-65",
    "added": "2026-12-05"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Tirupati, where the 61st DGsP/IGsP conference was held, is in which state?",
+   "o": [
+    "Andhra Pradesh",
+    "Tamil Nadu",
+    "Karnataka",
+    "Telangana"
+   ],
+   "a": 0,
+   "e": "Tirupati is in Andhra Pradesh.",
+   "ml": "ആന്ധ്രാപ്രദേശ്.",
+   "w": [
+    "",
+    "Close to TN, but in AP.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261206-1",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Garhwali and Kumaoni are languages mainly spoken in:",
+   "o": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Sikkim",
+    "Punjab"
+   ],
+   "a": 0,
+   "e": "Garhwal and Kumaon are the two regions of Uttarakhand.",
+   "ml": "ഉത്തരാഖണ്ഡ്.",
+   "w": [
+    "",
+    "HP has Pahari languages.",
+    "Sikkim has Nepali, Bhutia, Lepcha.",
+    "Punjab has Punjabi."
+   ],
+   "id": "bk-st-20261206-2",
+   "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The Ramban–Banihal section of NH-44, where new twin tunnels are opening, is in:",
+   "o": [
+    "Jammu and Kashmir",
+    "Himachal Pradesh",
+    "Ladakh",
+    "Uttarakhand"
+   ],
+   "a": 0,
+   "e": "Ramban and Banihal are in Jammu and Kashmir.",
+   "ml": "ജമ്മു കശ്മീർ.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261206-3",
+   "added": "2026-12-06"
   }
  ],
  "vocab": [

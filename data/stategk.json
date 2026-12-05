@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Governors and Chief Ministers checked from the Wikipedia lists of current governors and chief ministers on 29 Nov 2026. Festivals, dances, parks, revolts and firsts are fixed GK.",
  "src": [
   "https://en.wikipedia.org/wiki/List_of_current_Indian_governors",
@@ -882,6 +882,10 @@
   {
    "f": "First Olympic medallist to become President of the Indian Olympic Association (2026)",
    "who": "Gagan Narang"
+  },
+  {
+   "f": "First all-women commando team of the RPF/RPSF (trained at NSG Academy, Manesar, 2026)",
+   "who": "RPF/RPSF women commandos"
   }
  ],
  "revolts": [
