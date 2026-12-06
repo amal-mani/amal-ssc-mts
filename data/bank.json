@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -19684,6 +19684,72 @@
    ],
    "id": "bk-20261206-65",
    "added": "2026-12-06"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Anjar, where PM Modi opened a Welspun home textile unit, is in which district?",
+   "o": [
+    "Kutch, Gujarat",
+    "Surat, Gujarat",
+    "Jaipur, Rajasthan",
+    "Thane, Maharashtra"
+   ],
+   "a": 0,
+   "e": "Anjar is in Kutch district, Gujarat.",
+   "ml": "കച്ച്, ഗുജറാത്ത്.",
+   "w": [
+    "",
+    "Wrong district.",
+    "Wrong state.",
+    "Wrong state."
+   ],
+   "id": "bk-st-20261207-1",
+   "added": "2026-12-07"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Dimapur, where a new SAI Training Centre opened, is in:",
+   "o": [
+    "Nagaland",
+    "Manipur",
+    "Mizoram",
+    "Assam"
+   ],
+   "a": 0,
+   "e": "Dimapur is the largest city of Nagaland.",
+   "ml": "നാഗാലാൻഡ്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261207-2",
+   "added": "2026-12-07"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Alappuzha district, in the news for a rare amoebic brain infection, is in:",
+   "o": [
+    "Kerala",
+    "Tamil Nadu",
+    "Karnataka",
+    "Goa"
+   ],
+   "a": 0,
+   "e": "Alappuzha is in Kerala.",
+   "ml": "കേരളം.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261207-3",
+   "added": "2026-12-07"
   }
  ],
  "vocab": [

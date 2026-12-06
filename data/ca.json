@@ -1,6 +1,343 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "cat": "Polity",
+     "title": "States start ratifying the 132nd Amendment",
+     "text": "Manipur (7 December), Goa and Sikkim are holding special Assembly sessions to ratify the 132nd Amendment Bill on women's reservation. At least 14 of the 28 States must ratify it.",
+     "gk": "Some constitutional amendments need ratification by half of the States (Article 368)."
+    },
+    {
+     "cat": "Polity",
+     "title": "Constitution Bench on Election Commissioners Act",
+     "text": "A five-judge Supreme Court Constitution Bench headed by Justice M.M. Sundresh will hear the case on the 2023 Election Commissioners Act from 8 December.",
+     "gk": "A Constitution Bench has at least 5 judges (Article 145(3))."
+    },
+    {
+     "cat": "Schemes",
+     "title": "AgriStack: 11.64 crore Farmer IDs",
+     "text": "AgriStack reached 11.64 crore Farmer IDs by 30 November 2026, five months ahead of target. The Digital Agriculture Mission was approved on 2 September 2024.",
+     "gk": "AgriStack is a digital database of farmers and their land."
+    },
+    {
+     "cat": "International",
+     "title": "India chairs the Kimberley Process",
+     "text": "The Kimberley Process plenary at Bharat Mandapam, New Delhi (30 Nov–4 Dec) adopted four decisions under India's 2026 chairship. Theme: Confidence, Compliance and Credibility. KP has 60 participants representing 86 countries.",
+     "gk": "The Kimberley Process stops 'conflict diamonds' (diamonds used to fund wars)."
+    },
+    {
+     "cat": "Economy",
+     "title": "Poverty fell to 16.1%",
+     "text": "A World Bank brief (October 2026) says India's poverty share fell from 57.7% in 2011 to 16.1% in 2023.",
+     "gk": "The World Bank's headquarters is in Washington, D.C."
+    },
+    {
+     "cat": "Economy",
+     "title": "Rail freight up 3.63%",
+     "text": "Indian Railways carried 140.63 million tonnes of freight in November 2026, up 3.63%.",
+     "gk": "Indian Railways is the 4th largest railway network in the world."
+    },
+    {
+     "cat": "Science",
+     "title": "46 quantum teaching labs",
+     "text": "23 more undergraduate quantum teaching labs were launched under the National Quantum Mission, taking the total to 46 in 17 States and 2 UTs.",
+     "gk": "The National Quantum Mission was approved in 2023."
+    },
+    {
+     "cat": "Sports",
+     "title": "Ram Prakash Singh is Hockey India President",
+     "text": "Ram Prakash Singh was elected President of Hockey India (48–2), succeeding Dilip Tirkey.",
+     "gk": "Dilip Tirkey is a former India hockey captain from Odisha."
+    },
+    {
+     "cat": "Sports",
+     "title": "Gagan Narang formally declared IOA President",
+     "text": "Gagan Narang was formally declared President of the Indian Olympic Association (unopposed, four-year term). Virender Sachdeva became Vice-President.",
+     "gk": "IOA was founded in 1927."
+    },
+    {
+     "cat": "Banking",
+     "title": "IRDAI fines Cholamandalam MS ₹3 crore",
+     "text": "IRDAI fined Cholamandalam MS General Insurance ₹3 crore over agent commissions, outsourcing and governance rules.",
+     "gk": "IRDAI = Insurance Regulatory and Development Authority of India (HQ: Hyderabad)."
+    },
+    {
+     "cat": "Business",
+     "title": "BIS bans rhenium and tungsten in gold jewellery",
+     "text": "BIS added rhenium and tungsten to the list of elements not allowed in gold jewellery.",
+     "gk": "BIS = Bureau of Indian Standards. It gives the hallmark on gold."
+    },
+    {
+     "cat": "States",
+     "title": "Soil Health Entrepreneurs launched at Vidisha",
+     "text": "Shivraj Singh Chouhan launched a plan to train one lakh 'Soil Health Entrepreneurs' at Vidisha on World Soil Day (5 December).",
+     "gk": "World Soil Day is on 5 December.",
+     "state": "Madhya Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "Welspun home textile unit at Anjar",
+     "text": "PM Modi inaugurated Welspun's home textile unit at Anjar in Kutch.",
+     "gk": "Kutch is India's largest district by area.",
+     "state": "Gujarat"
+    },
+    {
+     "cat": "States",
+     "title": "Bengaluru Metro Pink Line trial runs",
+     "text": "Underground trial runs began on Bengaluru Metro's Pink Line (S.G. Palya–Shivajinagar, about 6 km, five stations).",
+     "gk": "Bengaluru's metro is called Namma Metro.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "Amoebic brain infection death in Alappuzha",
+     "text": "An 11-year-old died in Alappuzha of suspected amoebic meningoencephalitis, a rare brain infection. It is the fifth such death in the district this year.",
+     "gk": "This infection comes from an amoeba in warm fresh water. Avoid swimming in still, dirty ponds.",
+     "state": "Kerala"
+    },
+    {
+     "cat": "States",
+     "title": "SAI Training Centre at Dimapur",
+     "text": "A Sports Authority of India (SAI) Training Centre was opened at Dimapur. A pickleball championship opened at Kohima during the Hornbill Festival.",
+     "gk": "Kohima is the capital of Nagaland. The Hornbill Festival is held in December.",
+     "state": "Nagaland"
+    },
+    {
+     "cat": "States",
+     "title": "Project Himank: 42nd Raising Day",
+     "text": "BRO's Project Himank ('Mountain Tamers') marked its 42nd Raising Day at Leh. It was raised on 4 December 1985.",
+     "gk": "BRO = Border Roads Organisation.",
+     "state": "Ladakh"
+    },
+    {
+     "cat": "States",
+     "title": "Samarasyam 2026 at IIT Ropar",
+     "text": "IIT Ropar hosted Samarasyam 2026, the third National Wellbeing Conclave, on 6–7 December.",
+     "gk": "IIT Ropar is in Rupnagar district.",
+     "state": "Punjab"
+    },
+    {
+     "cat": "States",
+     "title": "Kerala Ayurveda manuscripts go digital to NIA Jaipur",
+     "text": "The National Institute of Ayurveda, Jaipur received digital copies of 79 Ayurveda manuscripts from a Kerala Ashtavaidya family.",
+     "gk": "Ashtavaidyas are traditional Ayurveda physician families of Kerala.",
+     "state": "Rajasthan"
+    },
+    {
+     "cat": "International",
+     "title": "Indian tanker hit near Fujairah",
+     "text": "The tanker MT Desh Viraat was hit by a projectile off Fujairah (UAE) on 5 December. All 33 Indian crew are safe.",
+     "gk": "Fujairah is one of the seven emirates of the UAE."
+    },
+    {
+     "cat": "Important days",
+     "title": "6 December: Ambedkar's death anniversary",
+     "text": "Dr B.R. Ambedkar died on 6 December 1956 in Delhi. He was born on 14 April 1891 at Mhow (Madhya Pradesh) and got the Bharat Ratna in 1990.",
+     "gk": "14 April is Ambedkar Jayanti."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many States must ratify the 132nd Amendment Bill?",
+     "o": [
+      "At least 14 of 28",
+      "All 28",
+      "At least 10",
+      "At least 20"
+     ],
+     "a": 0,
+     "e": "Half the States (14 of 28) must ratify it.",
+     "t": "Current affairs",
+     "ml": "14.",
+     "w": [
+      "",
+      "Not all are needed.",
+      "Too few.",
+      "Too many."
+     ]
+    },
+    {
+     "q": "The Supreme Court Constitution Bench on the Election Commissioners Act is headed by:",
+     "o": [
+      "Justice M.M. Sundresh",
+      "Justice B.V. Nagarathna",
+      "Justice Surya Kant",
+      "Justice B.R. Gavai"
+     ],
+     "a": 0,
+     "e": "Justice M.M. Sundresh heads the five-judge Bench.",
+     "t": "Current affairs",
+     "ml": "എം.എം. സുന്ദരേഷ്.",
+     "w": [
+      "",
+      "She heard the school safety case.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "By 30 November 2026, how many Farmer IDs were made under AgriStack?",
+     "o": [
+      "11.64 crore",
+      "6.4 crore",
+      "16.4 crore",
+      "1.16 crore"
+     ],
+     "a": 0,
+     "e": "11.64 crore, five months ahead of target.",
+     "t": "Current affairs",
+     "ml": "11.64 കോടി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "India chairs the Kimberley Process in 2026. The Kimberley Process deals with:",
+     "o": [
+      "Conflict diamonds",
+      "Climate change",
+      "Nuclear weapons",
+      "Ocean plastic"
+     ],
+     "a": 0,
+     "e": "It stops diamonds that fund wars.",
+     "t": "Current affairs",
+     "ml": "വജ്രം.",
+     "w": [
+      "",
+      "Not climate.",
+      "Not nuclear.",
+      "Not plastic."
+     ]
+    },
+    {
+     "q": "Who was elected President of Hockey India in December 2026?",
+     "o": [
+      "Ram Prakash Singh",
+      "Dilip Tirkey",
+      "Gagan Narang",
+      "Virender Sachdeva"
+     ],
+     "a": 0,
+     "e": "Ram Prakash Singh won 48–2.",
+     "t": "Current affairs",
+     "ml": "രാം പ്രകാശ് സിംഗ്.",
+     "w": [
+      "",
+      "He was the previous President.",
+      "He is IOA President.",
+      "He is IOA Vice-President."
+     ]
+    },
+    {
+     "q": "The one lakh 'Soil Health Entrepreneurs' plan was launched at:",
+     "o": [
+      "Vidisha",
+      "Bhopal",
+      "Indore",
+      "Jabalpur"
+     ],
+     "a": 0,
+     "e": "Shivraj Singh Chouhan launched it at Vidisha, Madhya Pradesh.",
+     "t": "Current affairs",
+     "ml": "വിദിശ.",
+     "w": [
+      "",
+      "Wrong city.",
+      "Wrong city.",
+      "Wrong city."
+     ]
+    },
+    {
+     "q": "World Soil Day is observed on:",
+     "o": [
+      "5 December",
+      "6 December",
+      "22 April",
+      "5 June"
+     ],
+     "a": 0,
+     "e": "5 December is World Soil Day.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 5.",
+     "w": [
+      "",
+      "6 Dec is Ambedkar's death anniversary.",
+      "22 April is Earth Day.",
+      "5 June is Environment Day."
+     ]
+    },
+    {
+     "q": "Project Himank of the BRO is based in:",
+     "o": [
+      "Leh, Ladakh",
+      "Itanagar",
+      "Gangtok",
+      "Shimla"
+     ],
+     "a": 0,
+     "e": "It marked its 42nd Raising Day at Leh.",
+     "t": "Current affairs",
+     "ml": "ലേ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "BIS has banned which two metals in gold jewellery?",
+     "o": [
+      "Rhenium and tungsten",
+      "Silver and copper",
+      "Zinc and nickel",
+      "Platinum and palladium"
+     ],
+     "a": 0,
+     "e": "Rhenium and tungsten were added to the prohibited list.",
+     "t": "Current affairs",
+     "ml": "റീനിയം, ടങ്സ്റ്റൺ.",
+     "w": [
+      "",
+      "They are used in alloys.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Dr B.R. Ambedkar was born at:",
+     "o": [
+      "Mhow, Madhya Pradesh",
+      "Nagpur",
+      "Pune",
+      "Mumbai"
+     ],
+     "a": 0,
+     "e": "He was born at Mhow on 14 April 1891.",
+     "t": "Current affairs",
+     "ml": "മൗ (മധ്യപ്രദേശ്).",
+     "w": [
+      "",
+      "Nagpur is where he took Buddhism.",
+      "Wrong.",
+      "Wrong."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 6 December 2026",
+     "url": "https://cracktarget.com/current-affairs-6-december-2026/"
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "items": [

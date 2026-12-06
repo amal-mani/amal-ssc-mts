@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 5 Dec)",
+   "name": "December 2026 (till 6 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -145,66 +145,29 @@
      "cat": "States",
      "title": "First female RPF commando team",
      "text": "Trained at NSG Academy, Manesar."
+    },
+    {
+     "cat": "Polity",
+     "title": "132nd Amendment ratification",
+     "text": "Manipur, Goa, Sikkim hold sessions; 14 of 28 States needed."
+    },
+    {
+     "cat": "Schemes",
+     "title": "AgriStack",
+     "text": "11.64 crore Farmer IDs by 30 Nov."
+    },
+    {
+     "cat": "International",
+     "title": "Kimberley Process",
+     "text": "India chairs in 2026; 60 participants, 86 countries."
+    },
+    {
+     "cat": "Sports",
+     "title": "Hockey India President",
+     "text": "Ram Prakash Singh, succeeding Dilip Tirkey."
     }
    ],
    "quiz": [
-    {
-     "q": "Who was appointed DRDO Chairperson on 1 December 2026?",
-     "o": [
-      "Jagannath Nayak",
-      "Samir V. Kamat",
-      "Rajesh Kumar Singh",
-      "G. Satheesh Reddy"
-     ],
-     "a": 0,
-     "e": "Jagannath Nayak, earlier DG (Missiles and Strategic Systems), is the new Chairperson.",
-     "t": "Current affairs",
-     "ml": "DRDO ചെയർപേഴ്സൺ: ജഗന്നാഥ് നായക്.",
-     "w": [
-      "",
-      "Kamat's term ended in May 2026.",
-      "Rajesh Kumar Singh is Defence Secretary.",
-      "Satheesh Reddy was an earlier chief."
-     ]
-    },
-    {
-     "q": "Manisha Patankar-Mhaiskar became the Chief Secretary of which state?",
-     "o": [
-      "Maharashtra",
-      "Karnataka",
-      "Gujarat",
-      "Goa"
-     ],
-     "a": 0,
-     "e": "She is Maharashtra's second woman Chief Secretary.",
-     "t": "Current affairs",
-     "ml": "മഹാരാഷ്ട്ര ചീഫ് സെക്രട്ടറി.",
-     "w": [
-      "",
-      "Karnataka is wrong.",
-      "Gujarat is wrong.",
-      "Goa is wrong."
-     ]
-    },
-    {
-     "q": "The 27th Hornbill Festival was opened at Kisama by:",
-     "o": [
-      "President Droupadi Murmu",
-      "PM Narendra Modi",
-      "Vice President C.P. Radhakrishnan",
-      "Home Minister Amit Shah"
-     ],
-     "a": 0,
-     "e": "President Murmu opened it on 1 December.",
-     "t": "Current affairs",
-     "ml": "രാഷ്ട്രപതി ദ്രൗപദി മുർമു.",
-     "w": [
-      "",
-      "The PM did not open it.",
-      "The Vice President did not open it.",
-      "The Home Minister did not open it."
-     ]
-    },
     {
      "q": "India's HDI value for 2025, which puts it in the 'high' group for the first time, is:",
      "o": [
@@ -375,6 +338,63 @@
       "Bandhavgarh is a tiger reserve.",
       "Corbett is in Uttarakhand."
      ]
+    },
+    {
+     "q": "How many States must ratify the 132nd Amendment Bill?",
+     "o": [
+      "At least 14 of 28",
+      "All 28",
+      "At least 10",
+      "At least 20"
+     ],
+     "a": 0,
+     "e": "Half the States (14 of 28) must ratify it.",
+     "t": "Current affairs",
+     "ml": "14.",
+     "w": [
+      "",
+      "Not all are needed.",
+      "Too few.",
+      "Too many."
+     ]
+    },
+    {
+     "q": "The Supreme Court Constitution Bench on the Election Commissioners Act is headed by:",
+     "o": [
+      "Justice M.M. Sundresh",
+      "Justice B.V. Nagarathna",
+      "Justice Surya Kant",
+      "Justice B.R. Gavai"
+     ],
+     "a": 0,
+     "e": "Justice M.M. Sundresh heads the five-judge Bench.",
+     "t": "Current affairs",
+     "ml": "എം.എം. സുന്ദരേഷ്.",
+     "w": [
+      "",
+      "She heard the school safety case.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "By 30 November 2026, how many Farmer IDs were made under AgriStack?",
+     "o": [
+      "11.64 crore",
+      "6.4 crore",
+      "16.4 crore",
+      "1.16 crore"
+     ],
+     "a": 0,
+     "e": "11.64 crore, five months ahead of target.",
+     "t": "Current affairs",
+     "ml": "11.64 കോടി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
     }
    ],
    "sources": [
@@ -421,6 +441,10 @@
     {
      "name": "GKToday, Current Affairs",
      "url": "https://www.gktoday.in/current-affairs/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 6 December 2026",
+     "url": "https://cracktarget.com/current-affairs-6-december-2026/"
     }
    ],
    "videos": [
