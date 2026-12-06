@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "A bag marked ₹800 is sold at 15% discount. The selling price is:",
+     "o": [
+      "₹680",
+      "₹785",
+      "₹120",
+      "₹920"
+     ],
+     "a": 0,
+     "e": "15% of 800 = 120. 800 − 120 = 680.",
+     "ml": "800 − 120 = 680.",
+     "w": [
+      "",
+      "Wrong.",
+      "That is the discount.",
+      "That is a 15% rise."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Compound interest",
+     "q": "₹5,000 at 10% compound interest for 2 years amounts to:",
+     "o": [
+      "₹6,050",
+      "₹6,000",
+      "₹5,500",
+      "₹6,100"
+     ],
+     "a": 0,
+     "e": "5000 × 1.1 × 1.1 = 6050.",
+     "ml": "5000 × 1.21 = 6050.",
+     "w": [
+      "",
+      "That is simple interest.",
+      "One year only.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and trains",
+     "q": "A train 300 m long passes a pole in 20 seconds. Its speed in km/h is:",
+     "o": [
+      "54",
+      "15",
+      "60",
+      "45"
+     ],
+     "a": 0,
+     "e": "300 ÷ 20 = 15 m/s. 15 × 18/5 = 54 km/h.",
+     "ml": "15 m/s = 54 km/h.",
+     "w": [
+      "",
+      "That is m/s.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "The ratio of boys to girls is 3 : 2. There are 40 students. How many girls?",
+     "o": [
+      "16",
+      "24",
+      "20",
+      "8"
+     ],
+     "a": 0,
+     "e": "Girls = 2/5 × 40 = 16.",
+     "ml": "2/5 × 40 = 16.",
+     "w": [
+      "",
+      "That is boys.",
+      "That is half.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "HCF and LCM",
+     "q": "The HCF of 45 and 75 is:",
+     "o": [
+      "15",
+      "5",
+      "225",
+      "25"
+     ],
+     "a": 0,
+     "e": "45 = 3 × 15 and 75 = 5 × 15. The highest common factor is 15.",
+     "ml": "15.",
+     "w": [
+      "",
+      "A factor, but not the highest.",
+      "That is the LCM.",
+      "25 does not divide 45."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If SUN is written as TVO, how is MOON written?",
+     "o": [
+      "NPPO",
+      "LNNM",
+      "NOPO",
+      "NPPN"
+     ],
+     "a": 0,
+     "e": "Each letter moves 1 forward: M→N, O→P, O→P, N→O.",
+     "ml": "+1: NPPO.",
+     "w": [
+      "",
+      "That is −1.",
+      "One O not changed.",
+      "Last letter wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Mirror image",
+     "q": "A clock in a mirror shows 4:30. The real time is:",
+     "o": [
+      "7:30",
+      "4:30",
+      "8:30",
+      "6:30"
+     ],
+     "a": 0,
+     "e": "Real time = 11:60 − 4:30 = 7:30.",
+     "ml": "11:60 − 4:30 = 7:30.",
+     "w": [
+      "",
+      "That is the mirror.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one: Delhi, Mumbai, Chennai, Kerala",
+     "o": [
+      "Kerala",
+      "Delhi",
+      "Mumbai",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "Kerala is a state. The others are cities.",
+     "ml": "കേരളം — സംസ്ഥാനം.",
+     "w": [
+      "",
+      "City.",
+      "City.",
+      "City."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Anu faces east and turns right. Which direction does she face now?",
+     "o": [
+      "South",
+      "North",
+      "West",
+      "East"
+     ],
+     "a": 0,
+     "e": "Right of east is south.",
+     "ml": "തെക്ക്.",
+     "w": [
+      "",
+      "Left of east.",
+      "Behind her.",
+      "She turned."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Blood relation",
+     "q": "Pointing to a man, Ria says, \"He is my mother's only son.\" How is the man related to Ria?",
+     "o": [
+      "Brother",
+      "Father",
+      "Uncle",
+      "Cousin"
+     ],
+     "a": 0,
+     "e": "Her mother's only son is her brother.",
+     "ml": "സഹോദരൻ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Voice",
+     "q": "Change to passive: \"The cat drank the milk.\"",
+     "o": [
+      "The milk was drunk by the cat.",
+      "The milk is drunk by the cat.",
+      "The milk was drank by the cat.",
+      "The milk has been drunk by the cat."
+     ],
+     "a": 0,
+     "e": "Past simple → was + past participle (drunk).",
+     "ml": "was drunk.",
+     "w": [
+      "",
+      "Wrong tense.",
+      "\"drank\" is not the past participle.",
+      "Wrong tense."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Voice",
+     "q": "Change to passive: \"Who wrote this letter?\"",
+     "o": [
+      "By whom was this letter written?",
+      "Who was written this letter?",
+      "By whom this letter was written?",
+      "Who has written this letter?"
+     ],
+     "a": 0,
+     "e": "Questions with \"who\" become \"By whom … ?\"",
+     "ml": "By whom was … written?",
+     "w": [
+      "",
+      "Wrong.",
+      "Word order wrong.",
+      "Still active."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Narration",
+     "q": "Change to indirect: Ram said, \"I will help you.\"",
+     "o": [
+      "Ram said that he would help me.",
+      "Ram said that I will help you.",
+      "Ram said that he will help me.",
+      "Ram told that he would help you."
+     ],
+     "a": 0,
+     "e": "will → would; I → he; you → me.",
+     "ml": "he would help me.",
+     "w": [
+      "",
+      "No change.",
+      "\"will\" must change.",
+      "Wrong verb and pronoun."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Narration",
+     "q": "Change to indirect: Mother said, \"Don't play in the sun.\"",
+     "o": [
+      "Mother told me not to play in the sun.",
+      "Mother said don't play in the sun.",
+      "Mother told me to not played in the sun.",
+      "Mother asked me why I played."
+     ],
+     "a": 0,
+     "e": "Negative command → told + not to + verb.",
+     "ml": "told me not to play.",
+     "w": [
+      "",
+      "Not indirect.",
+      "Wrong form.",
+      "Changes the meaning."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "The sun ____ in the east.",
+     "o": [
+      "rises",
+      "rose",
+      "rising",
+      "is rise"
+     ],
+     "a": 0,
+     "e": "Universal truths use the simple present: rises.",
+     "ml": "rises.",
+     "w": [
+      "",
+      "Wrong tense.",
+      "Not a full verb.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "The Supreme Court Constitution Bench hearing the Election Commissioners Act case (Dec 2026) has how many judges?",
+     "o": [
+      "5",
+      "3",
+      "7",
+      "9"
+     ],
+     "a": 0,
+     "e": "It is a five-judge Bench.",
+     "ml": "5.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "How many countries are represented in the Kimberley Process?",
+     "o": [
+      "86",
+      "60",
+      "28",
+      "54"
+     ],
+     "a": 0,
+     "e": "It has 60 participants representing 86 countries.",
+     "ml": "86.",
+     "w": [
+      "",
+      "That is the number of participants.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "The Rajya Sabha is chaired by:",
+     "o": [
+      "The Vice-President",
+      "The President",
+      "The Speaker",
+      "The Prime Minister"
+     ],
+     "a": 0,
+     "e": "The Vice-President is the ex-officio Chairman of the Rajya Sabha.",
+     "ml": "ഉപരാഷ്ട്രപതി.",
+     "w": [
+      "",
+      "Not the President.",
+      "The Speaker chairs the Lok Sabha.",
+      "Not the PM."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Culture",
+     "q": "Chapchar Kut is a spring festival of:",
+     "o": [
+      "Mizoram",
+      "Nagaland",
+      "Assam",
+      "Sikkim"
+     ],
+     "a": 0,
+     "e": "Chapchar Kut is celebrated in Mizoram.",
+     "ml": "മിസോറം.",
+     "w": [
+      "",
+      "Nagaland: Hornbill.",
+      "Assam: Bihu.",
+      "Sikkim: Losar."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Biology",
+     "q": "Which vitamin helps blood to clot?",
+     "o": [
+      "Vitamin K",
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D"
+     ],
+     "a": 0,
+     "e": "Vitamin K helps blood clot.",
+     "ml": "വിറ്റാമിൻ K.",
+     "w": [
+      "",
+      "A: eyes.",
+      "C: gums and skin.",
+      "D: bones."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "title": "Daily mock",
@@ -1621,412 +2027,6 @@
       "Gujarat is wrong.",
       "MP is wrong.",
       "Karnataka is wrong."
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Daily mock",
-   "q": [
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "25² = ?",
-     "o": [
-      "625",
-      "525",
-      "650",
-      "600"
-     ],
-     "a": 0,
-     "e": "2 × 3 = 6, then write 25: 625.",
-     "ml": "2 × 3 = 6 → 625.",
-     "w": [
-      "",
-      "The hundreds digit is wrong.",
-      "650 is 25 × 26.",
-      "600 is 24 × 25."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Percentage",
-     "q": "25% of 360 is:",
-     "o": [
-      "90",
-      "72",
-      "120",
-      "80"
-     ],
-     "a": 0,
-     "e": "25% = 1/4. 360 ÷ 4 = 90.",
-     "ml": "1/4 × 360 = 90.",
-     "w": [
-      "",
-      "72 is 20%.",
-      "120 is 1/3.",
-      "80 is wrong."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Average",
-     "q": "The average of 45, 55 and 65 is:",
-     "o": [
-      "55",
-      "50",
-      "60",
-      "165"
-     ],
-     "a": 0,
-     "e": "(45 + 55 + 65) ÷ 3 = 165 ÷ 3 = 55. For equal gaps, the average is the middle number.",
-     "ml": "നടുവിലെ സംഖ്യ = 55.",
-     "w": [
-      "",
-      "50 is wrong.",
-      "60 is wrong.",
-      "165 is the sum."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Profit and loss",
-     "q": "An item bought for ₹1000 is sold at 10% loss. The selling price is:",
-     "o": [
-      "₹900",
-      "₹990",
-      "₹1100",
-      "₹910"
-     ],
-     "a": 0,
-     "e": "10% of 1000 = 100. 1000 − 100 = 900.",
-     "ml": "1000 − 100 = 900.",
-     "w": [
-      "",
-      "You took off only 10 rupees.",
-      "1100 is a 10% profit.",
-      "910 is wrong."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Mensuration",
-     "q": "The area of a square with side 8 cm is:",
-     "o": [
-      "64 cm²",
-      "32 cm²",
-      "16 cm²",
-      "56 cm²"
-     ],
-     "a": 0,
-     "e": "Area = side × side = 8 × 8 = 64.",
-     "ml": "8 × 8 = 64.",
-     "w": [
-      "",
-      "32 is the perimeter.",
-      "16 is 2 × 8.",
-      "56 is 7 × 8."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Order and ranking",
-     "q": "Raj is 5th from the left and 9th from the right in a row. How many people are in the row?",
-     "o": [
-      "13",
-      "14",
-      "12",
-      "15"
-     ],
-     "a": 0,
-     "e": "Total = 5 + 9 − 1 = 13.",
-     "ml": "5 + 9 − 1 = 13.",
-     "w": [
-      "",
-      "You did not subtract 1.",
-      "You subtracted 2.",
-      "You added 1."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Dictionary order",
-     "q": "Which word comes LAST in dictionary order? Pencil, Paper, Pen, Pin",
-     "o": [
-      "Pin",
-      "Pencil",
-      "Paper",
-      "Pen"
-     ],
-     "a": 0,
-     "e": "Order: Paper, Pen, Pencil, Pin. Pin is last.",
-     "ml": "Paper, Pen, Pencil, Pin.",
-     "w": [
-      "",
-      "Pencil is third.",
-      "Paper is first.",
-      "Pen is second."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "Kangaroo : Jump :: Snake : ?",
-     "o": [
-      "Crawl",
-      "Bite",
-      "Skin",
-      "Hiss"
-     ],
-     "a": 0,
-     "e": "A kangaroo moves by jumping. A snake moves by crawling.",
-     "ml": "പാമ്പ് ഇഴയുന്നു.",
-     "w": [
-      "",
-      "Bite is not how it moves.",
-      "Skin is a body part.",
-      "Hiss is a sound, not movement."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Coding-decoding",
-     "q": "If CAT = 24 (3 + 1 + 20), then DOG = ?",
-     "o": [
-      "26",
-      "25",
-      "24",
-      "27"
-     ],
-     "a": 0,
-     "e": "D = 4, O = 15, G = 7. 4 + 15 + 7 = 26.",
-     "ml": "4 + 15 + 7 = 26.",
-     "w": [
-      "",
-      "25 misses 1.",
-      "24 is CAT.",
-      "27 adds 1 extra."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Direction",
-     "q": "Facing north, Sita turns right, then right again. Which way is she facing?",
-     "o": [
-      "South",
-      "East",
-      "West",
-      "North"
-     ],
-     "a": 0,
-     "e": "North → right → East → right → South.",
-     "ml": "വടക്ക് → കിഴക്ക് → തെക്ക്.",
-     "w": [
-      "",
-      "East is after one turn.",
-      "West is after a left turn.",
-      "She has turned twice."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Synonyms",
-     "q": "Choose the synonym of TINY.",
-     "o": [
-      "Very small",
-      "Very big",
-      "Very fast",
-      "Very old"
-     ],
-     "a": 0,
-     "e": "Tiny means very small.",
-     "ml": "Tiny = വളരെ ചെറിയ.",
-     "w": [
-      "",
-      "Very big is the opposite.",
-      "Speed is different.",
-      "Age is different."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Antonyms",
-     "q": "Choose the antonym of BEGINNING.",
-     "o": [
-      "End",
-      "Start",
-      "Opening",
-      "Birth"
-     ],
-     "a": 0,
-     "e": "The opposite of beginning is end.",
-     "ml": "Beginning ↔ End.",
-     "w": [
-      "",
-      "Start is a synonym.",
-      "Opening is a synonym.",
-      "Birth is close in meaning."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Fill in the blanks",
-     "q": "She has lived here ____ five years.",
-     "o": [
-      "for",
-      "since",
-      "from",
-      "at"
-     ],
-     "a": 0,
-     "e": "Use \"for\" with a length of time (five years).",
-     "ml": "for + period.",
-     "w": [
-      "",
-      "\"Since\" needs a point of time.",
-      "\"From\" is wrong here.",
-      "\"At\" is wrong."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "One word substitution",
-     "q": "A person who writes stories and novels is a/an:",
-     "o": [
-      "Author",
-      "Editor",
-      "Reader",
-      "Printer"
-     ],
-     "a": 0,
-     "e": "An author writes books.",
-     "ml": "പുസ്തകം എഴുതുന്നയാൾ = Author.",
-     "w": [
-      "",
-      "An editor corrects writing.",
-      "A reader reads.",
-      "A printer prints."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Idioms",
-     "q": "The idiom \"a blessing in disguise\" means:",
-     "o": [
-      "Something that seems bad but turns out good",
-      "A secret gift",
-      "A holy person",
-      "A fancy dress"
-     ],
-     "a": 0,
-     "e": "It means a bad-looking event that later helps you.",
-     "ml": "മോശമായി തോന്നിയത് നല്ലതായി മാറുക.",
-     "w": [
-      "",
-      "It is not a gift.",
-      "It is not about a person.",
-      "It is not about clothes."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "The Battle of Plassey (1757) was won by:",
-     "o": [
-      "Robert Clive",
-      "Warren Hastings",
-      "Lord Cornwallis",
-      "Lord Dalhousie"
-     ],
-     "a": 0,
-     "e": "Robert Clive defeated Siraj-ud-Daulah at Plassey.",
-     "ml": "പ്ലാസി: റോബർട്ട് ക്ലൈവ്.",
-     "w": [
-      "",
-      "Hastings came later as Governor-General.",
-      "Cornwallis came later.",
-      "Dalhousie came later."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Culture",
-     "q": "Losar, the Tibetan New Year, is celebrated mainly in:",
-     "o": [
-      "Sikkim and Arunachal Pradesh",
-      "Kerala and Goa",
-      "Punjab and Haryana",
-      "Gujarat and Rajasthan"
-     ],
-     "a": 0,
-     "e": "Losar is celebrated by Buddhist communities in Sikkim, Arunachal Pradesh and Ladakh.",
-     "ml": "ലോസാർ: സിക്കിം, അരുണാചൽ.",
-     "w": [
-      "",
-      "Kerala and Goa: no.",
-      "Punjab and Haryana: no.",
-      "Gujarat and Rajasthan: no."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Science",
-     "q": "The \"control centre\" of the cell is the:",
-     "o": [
-      "Nucleus",
-      "Ribosome",
-      "Cell membrane",
-      "Vacuole"
-     ],
-     "a": 0,
-     "e": "The nucleus controls the cell and holds DNA.",
-     "ml": "കോശത്തിന്റെ നിയന്ത്രണ കേന്ദ്രം: ന്യൂക്ലിയസ്.",
-     "w": [
-      "",
-      "Ribosomes make proteins.",
-      "The cell membrane is the outer cover.",
-      "Vacuoles store things."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Current affairs",
-     "q": "RAPP-8, which reached first criticality in November 2026, is at:",
-     "o": [
-      "Rawatbhata",
-      "Kalpakkam",
-      "Tarapur",
-      "Kaiga"
-     ],
-     "a": 0,
-     "e": "RAPP = Rajasthan Atomic Power Project at Rawatbhata.",
-     "ml": "RAPP-8 — റാവത്ഭട്ട, രാജസ്ഥാൻ.",
-     "w": [
-      "",
-      "Kalpakkam is in Tamil Nadu.",
-      "Tarapur is in Maharashtra.",
-      "Kaiga is in Karnataka."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Current affairs",
-     "q": "Nagaland Statehood Day is on:",
-     "o": [
-      "1 December",
-      "1 November",
-      "26 January",
-      "15 August"
-     ],
-     "a": 0,
-     "e": "Nagaland became a state on 1 December 1963.",
-     "ml": "ഡിസംബർ 1.",
-     "w": [
-      "",
-      "1 November is Kerala Piravi.",
-      "26 January is Republic Day.",
-      "15 August is Independence Day."
      ]
     }
    ]

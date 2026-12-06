@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "daily": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Two-year compound interest",
+     "text": "At 10% for 2 years, multiply by 1.21. At 20% for 2 years, multiply by 1.44."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Mirror clock",
+     "text": "Real time = 11:60 minus the mirror time. Mirror 4:30 → 7:30."
+    },
+    {
+     "s": "English",
+     "title": "Passive voice in one line",
+     "text": "is/are/was/were + V3 (past participle). Continuous: is being + V3. Perfect: has been + V3. Future: will be + V3."
+    },
+    {
+     "s": "GA",
+     "title": "State festivals",
+     "text": "Bihu: Assam. Onam: Kerala. Pongal: Tamil Nadu. Baisakhi: Punjab. Hornbill: Nagaland. Losar: Ladakh/Sikkim."
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "items": [
