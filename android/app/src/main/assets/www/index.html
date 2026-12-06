@@ -355,6 +355,18 @@ nav button[aria-selected=true] svg{stroke:var(--acc)}
 #fbPop textarea{width:100%;min-height:110px;font:inherit;border:1px solid #cbd5e1;border-radius:10px;padding:10px;box-sizing:border-box}
 #fbPop ol{padding-left:22px}#fbPop li{margin:6px 0}
 @media(min-width:901px){#feelBox .fbOpts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* plus3 (6 Dec 2026): if-then plan, night recap, extra spacing */
+#today>#ifPlan,#today>#nightRecap{order:1}
+#ifPlan,#nightRecap{margin:0 0 18px}
+#ifPlan{border-left:4px solid #15803d}
+#nightRecap{border-left:4px solid #6d28d9}
+#ifPlan select{font:inherit;width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:var(--ink);margin:4px 0 10px}
+html.easyRead body,html.easyRead button,html.easyRead input,html.easyRead select,html.easyRead textarea{letter-spacing:.06em;word-spacing:.2em}
+html.easyRead p,html.easyRead li,html.easyRead .q,html.easyRead .opt{line-height:1.8}
+html.easyRead main p,html.easyRead main li{max-width:68ch}
+.easyBtn{white-space:nowrap}
+.easyBtn[aria-pressed=true]{background:#fff!important;color:var(--acc)!important;outline:2px solid var(--acc);outline-offset:-2px}
 </style>
 </head>
 <body>
@@ -3179,6 +3191,47 @@ refreshAll();
  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#feelBox [data-fb]');if(!b)return;var f=b.dataset.fb;if(!q('fbChange'))set(f);draw();ACT[f]()});
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(draw,50)});else setTimeout(draw,50);
  window.__feel={draw:draw,get:get};
+})();
+</script>
+
+<script>
+/* plus3 (6 Dec 2026). Stored only on this device. */
+(function(){
+ function q(id){return document.getElementById(id)}
+ function lg(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+ function ls(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+ /* 1. Extra spacing (research: more letter and word spacing helps many readers with dyslexia) */
+ function easyApply(){var on=!!lg('amalEasy',false);document.documentElement.classList.toggle('easyRead',on);document.querySelectorAll('.easyBtn').forEach(function(b){b.setAttribute('aria-pressed',on)})}
+ function easyBtns(){['bigger','bigger2'].forEach(function(id){var b=q(id);if(!b||b.nextElementSibling&&b.nextElementSibling.classList.contains('easyBtn'))return;var e=b.cloneNode(false);e.removeAttribute('id');e.type='button';e.className=(b.className+' easyBtn').trim();e.textContent='Aa';e.title='Extra spacing between letters and words';e.setAttribute('aria-label','Extra spacing');e.onclick=function(){ls('amalEasy',!lg('amalEasy',false));easyApply()};b.insertAdjacentElement('afterend',e)});easyApply()}
+ /* 2. If-then plan (research: "If X, then I will Y" plans help people act on goals) */
+ var WHEN=['I reach home and drink tea','I finish dinner','I sit in the bus going home','it is 8 PM','I wake up in the morning'];
+ var DO=['open the app and do 10 questions','do today\'s mock','do one 10-minute focus'];
+ var URGE=['stand up and wash my face with cold water','put the phone in another room','do 20 squats, then come back'];
+ function opts(a,v){return a.map(function(x){return '<option'+(x===v?' selected':'')+'>'+x+'</option>'}).join('')}
+ function drawPlan(edit){var t=q('today');if(!t)return;var box=q('ifPlan');
+  if(!box){box=document.createElement('div');box.id='ifPlan';box.className='panel';var a=q('feelBox')||t.querySelector('.stats');if(a)a.insertAdjacentElement('afterend',box);else t.prepend(box)}
+  var p=lg('amalPlan',null);
+  if(p&&!edit){box.innerHTML='<b>🎯 My plan</b><p style="margin:6px 0">If <b>'+p.w+'</b>, then I will <b>'+p.d+'</b>.</p><p class="small" style="margin:0 0 8px">If I want the phone or get an urge, then I will <b>'+p.u+'</b>.</p><div class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="ipGo">Do it now</button><button class="btn ghost" type="button" id="ipEd">Change plan</button></div>';
+   q('ipEd').onclick=function(){drawPlan(true)};
+   q('ipGo').onclick=function(){if(/mock/.test(p.d)){setTimeout(function(){try{dmGo()}catch(e){var m=document.getElementById('dmBtn');if(m)m.click()}},300)}else if(/focus/.test(p.d)){try{feelingLow();q('lwF').click()}catch(e){}}else{try{busyStart('ga')}catch(e){}}};
+   return}
+  var c=p||{w:WHEN[1],d:DO[0],u:URGE[0]};
+  box.innerHTML='<b>🎯 Make your plan (30 seconds)</b><p class="small" style="margin:4px 0 8px">Research shows a simple "If… then I will…" plan makes it much easier to start studying. Pick one.</p><label class="small">If…</label><select id="ipW">'+opts(WHEN,c.w)+'</select><label class="small">…then I will</label><select id="ipD">'+opts(DO,c.d)+'</select><label class="small">If I want the phone or get an urge, then I will</label><select id="ipU">'+opts(URGE,c.u)+'</select><div class="row" style="justify-content:flex-start"><button class="btn" type="button" id="ipSave">Save my plan</button></div>';
+  q('ipSave').onclick=function(){ls('amalPlan',{w:q('ipW').value,d:q('ipD').value,u:q('ipU').value});drawPlan(false)};
+ }
+ /* 3. Night recap (research: studying in the evening and then sleeping helps memory) */
+ function recapList(){var M=window.__mts||{},out=[];try{var st=lg('amalMts',{}),ids=(st.mistakes||[]).slice(-12),bank=M.bank?M.bank():[];ids.reverse().forEach(function(id){var x=bank.find&&bank.find(function(b){return b.id===id});if(x&&out.length<3)out.push(x)})}catch(e){}
+  try{if(M.smartSet){var more=M.smartSet(5);for(var i=0;i<more.length&&out.length<5;i++)if(out.indexOf(more[i])<0)out.push(more[i])}}catch(e){}
+  try{if(out.length<5&&M.fresh)out=out.concat(M.fresh('GA',5-out.length))}catch(e){}return out.slice(0,5)}
+ function drawRecap(){var t=q('today');if(!t)return;var h=new Date().getHours()+new Date().getMinutes()/60,box=q('nightRecap');
+  if(h<20.5&&!/recap=1/.test(location.search)){if(box)box.remove();return}
+  if(!box){box=document.createElement('div');box.id='nightRecap';box.className='panel';var a=q('ifPlan')||q('feelBox')||t.querySelector('.stats');if(a)a.insertAdjacentElement('afterend',box);else t.prepend(box)}
+  box.innerHTML='<b>🌙 Before sleep: 5-question recap</b><p class="small" style="margin:4px 0 8px">Answer 5 questions (some are your old mistakes), then sleep. While you sleep, your brain stores what you practised.</p><button class="btn" type="button" id="nrGo">Start 5 questions</button>';
+  q('nrGo').onclick=function(){var L=recapList();if(!L.length){alert('Questions are still loading. Try again in a moment.');return}try{goPractice()}catch(e){}setTimeout(function(){try{window.__mts.startQuiz(L,true,{small:1})}catch(e){}},300)};
+ }
+ function all(){easyBtns();drawPlan(false);drawRecap()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(all,80)});else setTimeout(all,80);
+ setInterval(drawRecap,10*60*1000);
 })();
 </script>
 </body>
