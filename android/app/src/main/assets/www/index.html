@@ -341,6 +341,20 @@ nav button[aria-selected=true] svg{stroke:var(--acc)}
  nav button[data-tab=exam]{display:flex}
  .rail{background:#ffffff;box-shadow:0 -2px 12px rgba(15,23,42,.06)}
 }
+
+/* feel check-in (6 Dec 2026) */
+#today>#feelBox{order:1}
+#feelBox{margin:0 0 18px;border-left:4px solid var(--acc)}
+#feelBox .fbOpts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+#feelBox .fbOpts button{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:left;color:var(--ink);display:flex;flex-direction:column;gap:4px;min-height:74px}
+#feelBox .fbOpts button b{font-size:1rem}
+#feelBox .fbOpts button span{font-size:.82rem;color:var(--soft)}
+#feelBox.done{padding:10px 14px}
+#fbPop{position:fixed;inset:0;background:rgba(15,23,42,.45);display:flex;align-items:center;justify-content:center;z-index:9999;padding:14px}
+#fbPop .panel{max-width:540px;width:100%;max-height:88vh;overflow:auto;background:#fff}
+#fbPop textarea{width:100%;min-height:110px;font:inherit;border:1px solid #cbd5e1;border-radius:10px;padding:10px;box-sizing:border-box}
+#fbPop ol{padding-left:22px}#fbPop li{margin:6px 0}
+@media(min-width:901px){#feelBox .fbOpts{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -3118,6 +3132,53 @@ refreshAll();
   var st=t.querySelector('.stats');if(st)st.insertAdjacentElement('afterend',d);else t.prepend(d);
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tiles);else tiles();
+})();
+</script>
+
+<script>
+/* feel check-in (6 Dec 2026): one tap each day. Stored only on this device (amalFeel), never synced. */
+(function(){
+ var K='amalFeel';
+ function today(){var d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+ function get(){try{var o=JSON.parse(localStorage.getItem(K)||'{}');return o.d===today()?o.f:''}catch(e){return ''}}
+ function set(f){try{localStorage.setItem(K,JSON.stringify({d:today(),f:f}))}catch(e){}}
+ var L={ok:['💪','I feel okay'],tired:['😴','Tired mode'],low:['💛','Low or worried'],focus:['🌀','Can\'t focus']};
+ function pop(html){close();var b=document.createElement('div');b.id='fbPop';b.innerHTML='<div class="panel">'+html+'</div>';b.addEventListener('click',function(e){if(e.target===b)close()});document.body.appendChild(b);return b}
+ function close(){var b=document.getElementById('fbPop');if(b)b.remove()}
+ function q(id){return document.getElementById(id)}
+ function focus10(){try{feelingLow();var f=q('lwF');if(f){f.click();return}}catch(e){}try{openFocus('Small win')}catch(e){}}
+ function easy5(){try{feelingLow();var f=q('lwQ');if(f)f.click()}catch(e){}}
+ var help='<p class="small" style="margin-top:14px">If you feel low for many days, please talk to someone you trust, or call <b>Tele-MANAS 14416</b> (free, 24 hours, Malayalam available).</p>';
+ function tired(){
+  try{if(typeof busyToggle==='function'&&!document.querySelector('[data-busy=off]'))busyToggle(null,true)}catch(e){}
+  var b=pop('<h2>😴 Tired mode is on</h2><p>You worked all day. Your brain is tired, and that is normal. Today you only need a <b>small</b> study:</p><ul><li><b>10 questions</b> keeps your streak.</li><li><b>20 questions</b> = full day ✓</li></ul><p class="small">ക്ഷീണമുണ്ടെങ്കിൽ കുറച്ച് മതി. 10 ചോദ്യം ചെയ്താൽ ഇന്നത്തെ ദിവസം കണക്കാകും.</p><p><b>Tip:</b> wash your face with cold water and drink a glass of water first. Sit at a table, not on the bed.</p><div class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap"><button class="btn" id="fbGa">Start 10 easy questions</button><button class="btn ghost" id="fbX">Later</button></div>');
+  q('fbX').onclick=close;q('fbGa').onclick=function(){close();try{busyStart('ga')}catch(e){easy5()}};
+ }
+ function low(){
+  var b=pop('<h2>💛 It is okay to feel low</h2><p>Family problems and work stress make study very hard. You are not lazy. Your mind is carrying a lot.</p><p><b>Step 1: Put the worry on paper (1 minute).</b> Write what is worrying you. Nobody sees it. It is <b>not saved</b> anywhere.</p><textarea id="fbTx" placeholder="Write here… (English or Malayalam)"></textarea><div class="row" style="justify-content:flex-start;margin-top:8px"><button class="btn ghost" id="fbAside">Done, put it aside</button></div><p id="fbAfter" class="small" hidden>✓ Put aside. It will still be there after study. For the next 10 minutes, only study.</p><p style="margin-top:12px"><b>Step 2: One small win.</b></p><div class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap"><button class="btn" id="fbE5">5 easy questions</button><button class="btn ghost" id="fbF10">10-minute focus</button></div>'+help+'<div class="row" style="justify-content:flex-end"><button class="btn ghost" id="fbX">Close</button></div>');
+  q('fbX').onclick=close;q('fbAside').onclick=function(){q('fbTx').value='';q('fbAfter').hidden=false};
+  q('fbE5').onclick=function(){close();easy5()};q('fbF10').onclick=function(){close();focus10()};
+ }
+ function nofocus(){
+  var b=pop('<h2>🌀 Can\'t focus?</h2><p>Strong thoughts, urges (including sexual thoughts), the phone and videos pull everyone, more when you are tired or stressed. It is normal. Don\'t fight it sitting still. Do this:</p><ol><li><b>Phone away:</b> put it in another room, or turn on Focus / Do Not Disturb.</li><li><b>Move your body:</b> stand up, wash your face with cold water, or do 20 squats.</li><li><b>Wait 10 minutes:</b> an urge goes down by itself if you don\'t feed it.</li><li><b>Come back</b> and do just 10 minutes of study.</li></ol><p class="small">If you slip, don\'t feel guilty. Guilt makes the next day worse. Just start again.</p><p class="small">ശ്രദ്ധ പോകുന്നത് സാധാരണമാണ്. ഫോൺ മാറ്റിവെക്കൂ, എഴുന്നേറ്റ് മുഖം കഴുകൂ, 10 മിനിറ്റ് കാത്തിരിക്കൂ, എന്നിട്ട് പഠിക്കൂ.</p><div class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap"><button class="btn" id="fbF10">Start 10-minute focus</button><button class="btn ghost" id="fbX">Close</button></div>');
+  q('fbX').onclick=close;q('fbF10').onclick=function(){close();focus10()};
+ }
+ var ACT={ok:function(){},tired:tired,low:low,focus:nofocus};
+ function draw(){
+  var t=q('today');if(!t)return;var box=q('feelBox');
+  if(!box){box=document.createElement('div');box.id='feelBox';box.className='panel';var st=t.querySelector('.stats');if(st)st.insertAdjacentElement('afterend',box);else t.prepend(box)}
+  var f=get();
+  if(f&&L[f]){box.className='panel done';box.innerHTML='<div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><span><b>Today:</b> '+L[f][0]+' '+L[f][1]+'</span><span><button class="btn ghost" type="button" data-fb="'+f+'" style="padding:6px 12px">Help</button> <button class="btn ghost" type="button" id="fbChange" style="padding:6px 12px">Change</button></span></div>';
+   q('fbChange').onclick=function(){try{localStorage.removeItem(K)}catch(e){}draw()};
+  }else{box.className='panel';box.innerHTML='<b>How are you today?</b><p class="small" style="margin:4px 0 0">One tap. The app will change today\'s plan for you.</p><div class="fbOpts">'+
+   '<button type="button" data-fb="ok"><b>💪 I feel okay</b><span>Normal plan</span></button>'+
+   '<button type="button" data-fb="tired"><b>😴 Tired after work</b><span>Short plan: 10 questions</span></button>'+
+   '<button type="button" data-fb="low"><b>💛 Low or worried</b><span>Family or personal worries</span></button>'+
+   '<button type="button" data-fb="focus"><b>🌀 Can\'t focus</b><span>Phone, urges, wandering mind</span></button></div>'}
+ }
+ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#feelBox [data-fb]');if(!b)return;var f=b.dataset.fb;if(!q('fbChange'))set(f);draw();ACT[f]()});
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(draw,50)});else setTimeout(draw,50);
+ window.__feel={draw:draw,get:get};
 })();
 </script>
 </body>
