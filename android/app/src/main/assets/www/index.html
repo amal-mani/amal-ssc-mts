@@ -1206,12 +1206,21 @@ try{const b=$('dmBtn');if(b)b.onclick=dmGo}catch(e){}
 setTimeout(()=>{try{const b=$('dmBtn');if(b&&b.disabled){b.disabled=false;$('dmInfo').textContent="Today's mock file did not load (check your internet). Tap Start for a 20-question mock from your question bank. It still counts as today's mock."}}catch(e){}},8000);
 const START_RULES='2026-11-28';
 function mockBlock(){try{const d=new Date(dkey+'T12:00:00');let back=(d.getDay()+1)%7;if(back===0)back=7;const lastSat=addD(dkey,-back);if(lastSat<START_RULES)return null;
-  const from=addD(lastSat,-6);return st.fmHist.some(r=>r.kind==='full'&&r.date>=from)?null:lastSat}catch(e){return null}}
-function dmBlock(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;const did=d=>st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d);return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}
+  const from=addD(lastSat,-6);if(wkBusyOn(lastSat)||wkBusyOn(dkey))return null;
+  if(st.fmHist.some(r=>r.kind==='full'&&r.date>=from))return null;
+  /* a busy week: 2 daily mocks (from that week or since) also count as the weekly mock */
+  const dm=new Set(Object.keys(st.dmDone||{}).filter(d=>d>=from&&st.dmDone[d]!=null).concat(Object.keys(st.dmOther||{}).filter(d=>d>=from)));
+  return dm.size>=2?null:lastSat}catch(e){return null}}
+/* busy with work: pause the compulsory mock rules for 7 days (at most 2 times in 30 days) */
+function wkBusyOn(d){return (st.busy||[]).some(b=>d>=addD(b,-7)&&d<=addD(b,6))}
+function wkBusyLeft(){return 2-(st.busy||[]).filter(b=>b>addD(dkey,-30)).length}
+function wkBusyStart(){if(wkBusyLeft()<=0)return;st.busy=(st.busy||[]).filter(b=>b>addD(dkey,-60)&&b!==dkey);st.busy.push(dkey);save();refreshAll()}
+function dmBlock(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;if(wkBusyOn(dkey))return null;const did=d=>wkBusyOn(d)||st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d);return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}
 const _drawPlan=drawPlan;drawPlan=function(){_drawPlan();const mb=mockBlock(),db=dmBlock();if(!mb&&!db)return;
   const li=document.createElement('li');li.style.setProperty('--c','#b91c1c');
-  li.innerHTML=mb?`<span class="t">Compulsory</span><span class="what">Weekly full mock not taken (week ending ${esc(fmtDate(mb))})<span class="how">New classes are locked until you take one 90-question full mock.</span></span><button class="btn" style="padding:8px 14px" data-px="fm">Start</button>`
-   :`<span class="t">Compulsory</span><span class="what">No mock for 2 days<span class="how">Never miss twice. Take today's mock to unlock new classes.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="dm">Start</button><a href="#" class="small otherDev" id="dmOther">Did a mock on your other device?</a></span>`;$('plan').prepend(li);
+  li.innerHTML=mb?`<span class="t">Compulsory</span><span class="what">Weekly full mock not taken (week ending ${esc(fmtDate(mb))})<span class="how">New classes are locked until you take one 90-question full mock, or 2 daily mocks (20 questions each).</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="fm">Full mock</button><button class="btn ghost" style="padding:8px 14px" data-px="dm">Daily mock</button>${wkBusyLeft()>0?'<a href="#" class="small otherDev" id="busyWk">Busy with work?</a>':''}</span>`
+   :`<span class="t">Compulsory</span><span class="what">No mock for 2 days<span class="how">Never miss twice. Take today's mock to unlock new classes.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="dm">Start</button><a href="#" class="small otherDev" id="dmOther">Did a mock on your other device?</a>${wkBusyLeft()>0?'<a href="#" class="small otherDev" id="busyWk">Busy with work?</a>':''}</span>`;$('plan').prepend(li);
+  const bw=$('busyWk');if(bw)bw.onclick=e=>{e.preventDefault();pxBox(`<h2>Busy with work?</h2><p>This pauses the compulsory mock rules for <b>7 days</b> (the last week too), so your classes open again.</p><p>You can use it <b>${wkBusyLeft()} more time${wkBusyLeft()===1?'':'s'}</b> in 30 days. Even on busy days, try 🚌 Bus mode while you travel.</p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" id="bwY">Yes, pause for 7 days</button><button class="btn ghost" id="bwN">No</button></div>`);$('bwY').onclick=()=>{$('pxBox').hidden=true;wkBusyStart()};$('bwN').onclick=()=>{$('pxBox').hidden=true}};
   const o=$('dmOther');if(o)o.onclick=e=>{e.preventDefault();pxBox(`<h2>Mock on your other device?</h2><p>Did you take a daily mock or full mock on your PC or phone in the last 2 days? Tap yes, and your classes here unlock.</p><p class="small">Tip: turn on Sync on both devices (My day → Sync phone + PC), so this happens by itself.</p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" id="dmoY">Yes, I did</button><button class="btn ghost" id="dmoN">No</button></div>`);
     $('dmoY').onclick=()=>{st.dmOther=st.dmOther||{};st.dmOther[addD(dkey,-1)]=true;st.dmOther[dkey]=true;save();$('pxBox').hidden=true;refreshAll()};$('dmoN').onclick=()=>{$('pxBox').hidden=true}}};
 
@@ -3082,8 +3091,8 @@ function busyToggle(d,on){d=d||dkey;if(on)st.busy[d]=1;else delete st.busy[d];sa
 {const _tmB=targetMin;targetMin=function(d){return isBusy(d)?20:_tmB(d)}}
 try{const _hdB=habitDay;habitDay=function(d){if(isBusy(d)&&d<=dkey){const L=st.log[d]||{};if((L.q||0)>=10||mockOn(d))return'done';return d===dkey?'open':'rest'}return _hdB(d)}}catch(e){}
 /* a busy day where you did your short sessions also counts for the "no mock for 2 days" lock */
-{dmBlock=function(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;
-  const did=d=>st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d)||(isBusy(d)&&((st.log[d]||{}).q||0)>=10);
+{dmBlock=function(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;if(wkBusyOn(dkey))return null;
+  const did=d=>wkBusyOn(d)||st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d)||(isBusy(d)&&((st.log[d]||{}).q||0)>=10);
   return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}}
 function busyMix(a,na,b,nb){let L=[];try{L=fresh(a,na*2).sort((x,y)=>seenN(x)-seenN(y)).slice(0,na).concat(fresh(b,nb*2).sort((x,y)=>seenN(x)-seenN(y)).slice(0,nb))}catch(e){}return shuffle(L.filter(q=>!/^Read the passage/.test(q.q)))}
 function busyStart(kind){const L=kind==='mr'?busyMix('Quant',5,'Reasoning',5):busyMix('GA',6,'English',4);if(!L.length){alert('Questions are still loading. Try again in a moment.');return}

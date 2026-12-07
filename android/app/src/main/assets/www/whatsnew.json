@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-07-busy-week",
+   "date": "7 Dec 2026",
+   "title": "💼 Busy with work? Your classes will not stay locked",
+   "text": "Two daily mocks (20 questions each) now count as the weekly full mock. And if work keeps you busy, tap \"Busy with work?\" on the red Compulsory line: it pauses the mock rules for 7 days (up to 2 times in 30 days) and your classes open again."
+  },
+  {
    "id": "2026-12-07-mistakes-137",
    "date": "7 Dec 2026",
    "title": "🔁 Old mistakes come back after 1, 3, 7 and 21 days",
