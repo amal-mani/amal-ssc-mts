@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -21205,6 +21205,72 @@
    ],
    "id": "bk-20261207-65",
    "added": "2026-12-07"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Nagapattinam, where a green ammonia plant is planned, is in:",
+   "o": [
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Odisha",
+    "Kerala"
+   ],
+   "a": 0,
+   "e": "Nagapattinam is a coastal district of Tamil Nadu.",
+   "ml": "തമിഴ്നാട്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261208-1",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "The Chief Minister who chaired the Telangana Cabinet's approval of 13 sector policies (Dec 2026) is:",
+   "o": [
+    "A. Revanth Reddy",
+    "K. Chandrashekar Rao",
+    "N. Chandrababu Naidu",
+    "Siddaramaiah"
+   ],
+   "a": 0,
+   "e": "A. Revanth Reddy is the Chief Minister of Telangana.",
+   "ml": "രേവന്ത് റെഡ്ഡി.",
+   "w": [
+    "",
+    "Former Telangana CM.",
+    "Andhra Pradesh CM.",
+    "Karnataka CM."
+   ],
+   "id": "bk-st-20261208-2",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Thirupparankundram, where PM Modi prayed in December 2026, is near which city?",
+   "o": [
+    "Madurai",
+    "Chennai",
+    "Coimbatore",
+    "Tiruchirappalli"
+   ],
+   "a": 0,
+   "e": "It is in Madurai, Tamil Nadu.",
+   "ml": "മധുര.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261208-3",
+   "added": "2026-12-08"
   }
  ],
  "vocab": [

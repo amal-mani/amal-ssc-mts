@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 6 Dec)",
+   "name": "December 2026 (till 7 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -165,66 +165,29 @@
      "cat": "Sports",
      "title": "Hockey India President",
      "text": "Ram Prakash Singh, succeeding Dilip Tirkey."
+    },
+    {
+     "cat": "Schemes",
+     "title": "50 crore Ayushman Cards",
+     "text": "AB PM-JAY; ₹5 lakh per family per year."
+    },
+    {
+     "cat": "Science",
+     "title": "First advanced Microwave Radiometer",
+     "text": "IMD Bantalab, Jammu; Mission Mausam."
+    },
+    {
+     "cat": "Sports",
+     "title": "Syed Mushtaq Ali Trophy",
+     "text": "Baroda beat Andhra; 3rd title."
+    },
+    {
+     "cat": "States",
+     "title": "Ladakh hill council polls",
+     "text": "Congress 50 of 100 seats."
     }
    ],
    "quiz": [
-    {
-     "q": "India's HDI value for 2025, which puts it in the 'high' group for the first time, is:",
-     "o": [
-      "0.700",
-      "0.644",
-      "0.800",
-      "0.550"
-     ],
-     "a": 0,
-     "e": "UNDP HDR 2026 gives India an HDI of 0.700.",
-     "t": "Current affairs",
-     "ml": "HDI 0.700.",
-     "w": [
-      "",
-      "0.644 is an older value.",
-      "0.800 is 'very high'.",
-      "0.550 is 'medium'."
-     ]
-    },
-    {
-     "q": "K. VijayRaghavan became the first Indian Foreign Secretary of:",
-     "o": [
-      "The Royal Society (UK)",
-      "The UN",
-      "NASA",
-      "WHO"
-     ],
-     "a": 0,
-     "e": "He is Foreign Secretary and Vice-President of the Royal Society.",
-     "t": "Current affairs",
-     "ml": "റോയൽ സൊസൈറ്റി.",
-     "w": [
-      "",
-      "Not the UN.",
-      "Not NASA.",
-      "Not WHO."
-     ]
-    },
-    {
-     "q": "Gagan Narang, set to head the IOA, is known for which sport?",
-     "o": [
-      "Shooting",
-      "Wrestling",
-      "Boxing",
-      "Badminton"
-     ],
-     "a": 0,
-     "e": "He won Olympic bronze in shooting in 2012.",
-     "t": "Current affairs",
-     "ml": "ഷൂട്ടിംഗ്.",
-     "w": [
-      "",
-      "Wrestling is wrong.",
-      "Boxing is wrong.",
-      "Badminton is wrong."
-     ]
-    },
     {
      "q": "Which port became India's fastest to handle 1 million TEUs in a year?",
      "o": [
@@ -395,6 +358,63 @@
       "Wrong.",
       "Wrong."
      ]
+    },
+    {
+     "q": "How many Ayushman Cards have been made under AB PM-JAY (Dec 2026)?",
+     "o": [
+      "50 crore",
+      "5 crore",
+      "12 crore",
+      "100 crore"
+     ],
+     "a": 0,
+     "e": "It crossed 50 crore cards.",
+     "t": "Current affairs",
+     "ml": "50 കോടി.",
+     "w": [
+      "",
+      "Too low.",
+      "12 crore was the first family target.",
+      "Too high."
+     ]
+    },
+    {
+     "q": "AB PM-JAY gives health cover of how much per family per year?",
+     "o": [
+      "₹5 lakh",
+      "₹1 lakh",
+      "₹10 lakh",
+      "₹2 lakh"
+     ],
+     "a": 0,
+     "e": "₹5 lakh per family per year.",
+     "t": "Current affairs",
+     "ml": "₹5 ലക്ഷം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "India's first advanced Microwave Radiometer was set up at:",
+     "o": [
+      "Jammu",
+      "Pune",
+      "Chennai",
+      "Shimla"
+     ],
+     "a": 0,
+     "e": "It is at IMD Bantalab, Jammu.",
+     "t": "Current affairs",
+     "ml": "ജമ്മു.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
     }
    ],
    "sources": [
@@ -445,6 +465,14 @@
     {
      "name": "CrackTarget, Current Affairs 6 December 2026",
      "url": "https://cracktarget.com/current-affairs-6-december-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 7 December 2026",
+     "url": "https://cracktarget.com/current-affairs-7-december-2026/"
+    },
+    {
+     "name": "QuestionPaper4Exam, Daily Current Affairs 7 December 2026",
+     "url": "https://questionpaper4exam.com/daily-current-affairs-7-december-2026/"
     }
    ],
    "videos": [

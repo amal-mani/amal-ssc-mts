@@ -1,6 +1,334 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "cat": "Polity",
+     "title": "PM asks States for a 10-year policing roadmap",
+     "text": "At the 61st DGsP/IGsP Conference in Tirupati (4–6 December), PM Modi asked every State to make a ten-year roadmap for modern policing. He named the fight against drugs as a major national priority.",
+     "gk": "Police is a State subject (State List, Seventh Schedule)."
+    },
+    {
+     "cat": "Schemes",
+     "title": "50 crore Ayushman Cards",
+     "text": "Ayushman Bharat PM-JAY crossed 50 crore Ayushman Cards. It gives health cover of ₹5 lakh per family per year. Uttar Pradesh has the most cards (6.15 crore).",
+     "gk": "PM-JAY was launched in 2018. It is run by the National Health Authority (NHA)."
+    },
+    {
+     "cat": "Schemes",
+     "title": "Jan Shikshan Sansthan: 39 lakh trained",
+     "text": "294 Jan Shikshan Sansthans in 26 States and 7 UTs have trained over 39 lakh people since 2018.",
+     "gk": "JSS is run by the Ministry of Skill Development and Entrepreneurship."
+    },
+    {
+     "cat": "Science",
+     "title": "India's first advanced Microwave Radiometer",
+     "text": "Dr Jitendra Singh opened India's first advanced Microwave Radiometer at IMD Bantalab, Jammu. It is the first of 25 planned under Mission Mausam.",
+     "gk": "IMD = India Meteorological Department."
+    },
+    {
+     "cat": "Economy",
+     "title": "Chhattisgarh's first organic chamomile export",
+     "text": "APEDA helped send the first organic chamomile shipment (about 910 kg) from Raipur to Hamburg, Germany.",
+     "gk": "APEDA promotes farm product exports. Chamomile is used to make herbal tea."
+    },
+    {
+     "cat": "Economy",
+     "title": "Indian Oil green ammonia plant at Nagapattinam",
+     "text": "Indian Oil approved projects worth ₹16,649 crore, including a 500 KTPA green ammonia plant at Nagapattinam, Tamil Nadu (₹10,071 crore).",
+     "gk": "Green ammonia is made using renewable energy."
+    },
+    {
+     "cat": "Banking",
+     "title": "FPIs bring in ₹12,733 crore",
+     "text": "Foreign portfolio investors put a net ₹12,733 crore into Indian markets in 1–4 December 2026.",
+     "gk": "FPI = Foreign Portfolio Investment."
+    },
+    {
+     "cat": "Sports",
+     "title": "Baroda wins Syed Mushtaq Ali Trophy",
+     "text": "Baroda won its third Syed Mushtaq Ali Trophy, beating Andhra by seven wickets in the final at Nagpur. Captain: Krunal Pandya.",
+     "gk": "The SMAT is India's domestic T20 cricket tournament."
+    },
+    {
+     "cat": "Sports",
+     "title": "World Chess Championship: Gukesh trails 4–6",
+     "text": "After Game 10 in Geneva, Sindarov (Uzbekistan) leads India's D. Gukesh 6–4, with four games left in the 14-game match.",
+     "gk": "Gukesh became the youngest world champion in 2024."
+    },
+    {
+     "cat": "Culture",
+     "title": "The India Biennale'26",
+     "text": "The India Biennale'26 runs from 4 December 2026 to 21 March 2027 at 22 venues in Delhi, with Purana Qila as the main venue. Theme: 'Tat Tvam Asi' (You Are That).",
+     "gk": "Purana Qila is in New Delhi."
+    },
+    {
+     "cat": "States",
+     "title": "Congress wins 50 of 100 seats in Ladakh hill councils",
+     "text": "Ladakh held its first polls for hill councils in all eight districts. Congress won 50 of 100 seats; BJP won 20.",
+     "gk": "LAHDC = Ladakh Autonomous Hill Development Council.",
+     "state": "Ladakh"
+    },
+    {
+     "cat": "States",
+     "title": "Guwahati joins Hub & Spoke flights",
+     "text": "Guwahati became the fourth airport in the Hub & Spoke international flight model, after Varanasi, Amritsar and Ahmedabad. Passengers can finish immigration and customs at Guwahati.",
+     "gk": "Guwahati's airport is named after Lokpriya Gopinath Bordoloi.",
+     "state": "Assam"
+    },
+    {
+     "cat": "States",
+     "title": "Vidya Vahini digital learning platform",
+     "text": "The Andhra Pradesh State Council of Higher Education opened registrations for Vidya Vahini, a digital learning platform for AI and new technologies.",
+     "gk": "APSCHE = Andhra Pradesh State Council of Higher Education.",
+     "state": "Andhra Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "Telangana approves 13 sector policies",
+     "text": "The Telangana Cabinet, chaired by CM A. Revanth Reddy, approved 13 sector policies aiming at about 11 lakh jobs.",
+     "gk": "Telangana was formed on 2 June 2014.",
+     "state": "Telangana"
+    },
+    {
+     "cat": "States",
+     "title": "Karnataka's north-east monsoon deficit",
+     "text": "Karnataka got 94 mm of rain against a normal of 174 mm (1 October–4 December), about 46% short.",
+     "gk": "The north-east monsoon brings rain to Tamil Nadu and south Karnataka in October–December.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "Cochin Shipyard invests in three deep-tech startups",
+     "text": "Cochin Shipyard signed about ₹14.47 crore of equity investments in three Kerala deep-tech startups under its USHUS programme.",
+     "gk": "Cochin Shipyard built INS Vikrant, India's first home-made aircraft carrier.",
+     "state": "Kerala"
+    },
+    {
+     "cat": "States",
+     "title": "PM at Thirupparankundram temple",
+     "text": "PM Modi prayed at the Subramaniyaswamy Temple, Thirupparankundram, Madurai, and received a GI-tagged Madurai Sungudi turban.",
+     "gk": "Madurai Sungudi is a GI-tagged cotton fabric.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "International",
+     "title": "Zaporizhzhia nuclear plant gets power back",
+     "text": "Outside power returned to the Zaporizhzhia nuclear plant in Ukraine after an IAEA-brokered local truce.",
+     "gk": "IAEA = International Atomic Energy Agency (HQ: Vienna)."
+    },
+    {
+     "cat": "Important days",
+     "title": "7 December: Armed Forces Flag Day and Civil Aviation Day",
+     "text": "7 December is Armed Forces Flag Day in India and International Civil Aviation Day. The 1944 Chicago Convention led to ICAO (HQ: Montreal).",
+     "gk": "Pearl Harbor was attacked on 7 December 1941."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many Ayushman Cards have been made under AB PM-JAY (Dec 2026)?",
+     "o": [
+      "50 crore",
+      "5 crore",
+      "12 crore",
+      "100 crore"
+     ],
+     "a": 0,
+     "e": "It crossed 50 crore cards.",
+     "t": "Current affairs",
+     "ml": "50 കോടി.",
+     "w": [
+      "",
+      "Too low.",
+      "12 crore was the first family target.",
+      "Too high."
+     ]
+    },
+    {
+     "q": "AB PM-JAY gives health cover of how much per family per year?",
+     "o": [
+      "₹5 lakh",
+      "₹1 lakh",
+      "₹10 lakh",
+      "₹2 lakh"
+     ],
+     "a": 0,
+     "e": "₹5 lakh per family per year.",
+     "t": "Current affairs",
+     "ml": "₹5 ലക്ഷം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "India's first advanced Microwave Radiometer was set up at:",
+     "o": [
+      "Jammu",
+      "Pune",
+      "Chennai",
+      "Shimla"
+     ],
+     "a": 0,
+     "e": "It is at IMD Bantalab, Jammu.",
+     "t": "Current affairs",
+     "ml": "ജമ്മു.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Which airport became the 4th in the Hub & Spoke international flight model?",
+     "o": [
+      "Guwahati",
+      "Kochi",
+      "Lucknow",
+      "Jaipur"
+     ],
+     "a": 0,
+     "e": "Guwahati, after Varanasi, Amritsar and Ahmedabad.",
+     "t": "Current affairs",
+     "ml": "ഗുവാഹത്തി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Who won the Syed Mushtaq Ali Trophy 2026?",
+     "o": [
+      "Baroda",
+      "Andhra",
+      "Mumbai",
+      "Kerala"
+     ],
+     "a": 0,
+     "e": "Baroda beat Andhra by seven wickets.",
+     "t": "Current affairs",
+     "ml": "ബറോഡ.",
+     "w": [
+      "",
+      "Andhra lost the final.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Chhattisgarh's first organic chamomile shipment went to:",
+     "o": [
+      "Hamburg, Germany",
+      "London, UK",
+      "Dubai, UAE",
+      "Tokyo, Japan"
+     ],
+     "a": 0,
+     "e": "It went from Raipur to Hamburg.",
+     "t": "Current affairs",
+     "ml": "ഹാംബർഗ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "In the Ladakh hill council polls (Dec 2026), Congress won how many of 100 seats?",
+     "o": [
+      "50",
+      "20",
+      "23",
+      "70"
+     ],
+     "a": 0,
+     "e": "Congress won 50; BJP won 20.",
+     "t": "Current affairs",
+     "ml": "50.",
+     "w": [
+      "",
+      "That is BJP.",
+      "That is Independents.",
+      "Too high."
+     ]
+    },
+    {
+     "q": "The theme of The India Biennale'26 is:",
+     "o": [
+      "Tat Tvam Asi",
+      "Vasudhaiva Kutumbakam",
+      "Satyameva Jayate",
+      "Atmanirbhar Bharat"
+     ],
+     "a": 0,
+     "e": "Tat Tvam Asi means 'You Are That'.",
+     "t": "Current affairs",
+     "ml": "തത് ത്വം അസി.",
+     "w": [
+      "",
+      "G20 theme.",
+      "National motto.",
+      "A mission name."
+     ]
+    },
+    {
+     "q": "ICAO, created after the 1944 Chicago Convention, has its headquarters in:",
+     "o": [
+      "Montreal",
+      "Geneva",
+      "Chicago",
+      "Paris"
+     ],
+     "a": 0,
+     "e": "ICAO is headquartered in Montreal, Canada.",
+     "t": "Current affairs",
+     "ml": "മോൺട്രിയൽ.",
+     "w": [
+      "",
+      "Geneva has WHO.",
+      "Chicago is where it was signed.",
+      "Paris has UNESCO."
+     ]
+    },
+    {
+     "q": "Indian Oil's 500 KTPA green ammonia plant will be at:",
+     "o": [
+      "Nagapattinam",
+      "Paradip",
+      "Panipat",
+      "Haldia"
+     ],
+     "a": 0,
+     "e": "It will be at Nagapattinam, Tamil Nadu.",
+     "t": "Current affairs",
+     "ml": "നാഗപട്ടണം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 7 December 2026",
+     "url": "https://cracktarget.com/current-affairs-7-december-2026/"
+    },
+    {
+     "name": "QuestionPaper4Exam, Daily Current Affairs 7 December 2026",
+     "url": "https://questionpaper4exam.com/daily-current-affairs-7-december-2026/"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "items": [
