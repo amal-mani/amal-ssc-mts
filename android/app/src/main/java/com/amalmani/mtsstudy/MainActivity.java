@@ -60,6 +60,7 @@ public class MainActivity extends Activity {
         setContentView(web);
         if (saved != null) web.restoreState(saved); else web.loadUrl(HOME + hashFrom(getIntent()));
         Alarms.scheduleSaved(this);
+        AudioPack.sync(this);
         ListenService.listener = json -> { if (web != null) web.post(() -> web.evaluateJavascript("window.mtsListenStatus&&mtsListenStatus(" + json + ")", null)); };
         if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
             requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 8);
@@ -125,6 +126,10 @@ public class MainActivity extends Activity {
             if (ListenService.self == null && !ListenService.A_STOP.equals(cmd)) return;
             try { startService(new Intent(MainActivity.this, ListenService.class).setAction(cmd).putExtra("rate", rate)); } catch (Exception e) { }
         }
+        @JavascriptInterface
+        public String audioPack() { return AudioPack.ready(MainActivity.this); }
+        @JavascriptInterface
+        public void audioSync() { AudioPack.sync(MainActivity.this); }
         @JavascriptInterface
         public int version() {
             try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return 0; }

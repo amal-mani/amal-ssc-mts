@@ -2270,6 +2270,11 @@ function lsLists(){const out=[];
     const L=[lsItem('Bus mode','Bus mode started. First, the latest news. Then a quiz. Then today\'s words. Keep your phone in your pocket. Use the headset button to pause.')]
       .concat(g('today').slice(0,10),g('caquiz').slice(0,5),lsAudioQs(Q,8).map((q,i)=>lsQuizQ(q,i+1)),v.map(x=>lsItem('Word: '+x.w,`${x.w} means ${x.m}. Same as ${x.syn}. Opposite of ${x.ant}. Example: ${x.ex}`)),g('mistakes').slice(0,5));
     if(L.length>1)out.unshift({k:'bus',name:'🚌 Bus mode: news + quiz + words (one tap)',list:L})}catch(e){}
+  try{/* natural voice pack (Microsoft Midhun + Prabhat), downloaded to the phone every morning */
+    const raw=window.AndroidApp&&AndroidApp.audioPack?AndroidApp.audioPack():'';const P=raw?JSON.parse(raw):null;
+    if(P&&P.items&&P.items.length){const b=out.findIndex(x=>x.k==='bus');if(b>=0){out[b].k='busm';out[b].name='🚌 Bus mode (phone voice)'}
+      out.unshift({k:'bus',name:'🚌 Bus mode: natural voice ('+fmtDate(P.date)+')',list:P.items.map(it=>Object.assign(lsItem(it.title,it.parts.map(p=>p.text).join(' ')),{files:JSON.stringify(it.parts.map(p=>({path:p.path,pause:p.pause})))}))})}
+    else if(window.AndroidApp&&AndroidApp.audioSync)AndroidApp.audioSync()}catch(e){}
   return out}
 function lsBar(){let b=$('lsBar');if(!LS.list.length){if(b)b.hidden=true;return}
   if(!b){b=document.createElement('div');b.id='lsBar';document.body.appendChild(b)}b.hidden=false;

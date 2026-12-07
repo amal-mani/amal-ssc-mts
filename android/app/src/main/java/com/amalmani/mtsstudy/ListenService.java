@@ -9,6 +9,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ServiceInfo;
 import android.media.AudioAttributes;
+import android.media.MediaPlayer;
+import android.media.PlaybackParams;
 import android.media.session.MediaSession;
 import android.media.session.PlaybackState;
 import android.view.KeyEvent;
@@ -40,6 +42,9 @@ public class ListenService extends Service {
     private PowerManager.WakeLock wl;
     private MediaSession ms;
     private int clicks = 0;
+    private MediaPlayer mp;
+    private final android.os.Handler hp = new android.os.Handler(android.os.Looper.getMainLooper());
+    private int gen = 0;
     private final android.os.Handler h = new android.os.Handler(android.os.Looper.getMainLooper());
     private final Runnable clickRun = () -> { int c = clicks; clicks = 0; if (c >= 3) cmd(A_PREV); else if (c == 2) cmd(A_NEXT); else cmd(A_TOGGLE); };
 
@@ -87,7 +92,7 @@ public class ListenService extends Service {
             @Override public void onStart(String id) { }
             @Override public void onDone(String id) {
                 if (!playing || !("i" + idx).equals(id)) return;
-                if (idx + 1 < items.size()) { idx++; speakCurrent(); } else { playing = false; update(); stopForegroundCompat(); }
+                nextItem();
             }
             @Override public void onError(String id) { onDone(id); }
         });
@@ -102,7 +107,7 @@ public class ListenService extends Service {
                 items.clear();
                 for (int i = 0; i < arr.length(); i++) {
                     JSONObject o = arr.getJSONObject(i);
-                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000))});
+                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000)), o.optString("files")});
                 }
                 title = in.getStringExtra("name") == null ? "MTS Study" : in.getStringExtra("name");
                 idx = Math.max(0, Math.min(in.getIntExtra("start", 0), Math.max(0, items.size() - 1)));
@@ -110,7 +115,7 @@ public class ListenService extends Service {
                 playing = !items.isEmpty();
                 if (playing) speakCurrent();
             } else if (A_TOGGLE.equals(a)) {
-                if (playing) { playing = false; tts.stop(); } else if (!items.isEmpty()) { playing = true; speakCurrent(); }
+                if (playing) { playing = false; tts.stop(); stopMp(); } else if (!items.isEmpty()) { playing = true; speakCurrent(); }
             } else if (A_NEXT.equals(a)) {
                 if (idx + 1 < items.size()) { idx++; playing = true; speakCurrent(); }
             } else if (A_PREV.equals(a)) {
@@ -118,17 +123,52 @@ public class ListenService extends Service {
             } else if (A_SPEED.equals(a)) {
                 rate = in.getFloatExtra("rate", rate); if (playing) speakCurrent();
             } else if (A_STOP.equals(a)) {
-                playing = false; tts.stop(); items.clear(); update(); stopForegroundCompat(); stopSelf(); return START_NOT_STICKY;
+                playing = false; tts.stop(); stopMp(); items.clear(); update(); stopForegroundCompat(); stopSelf(); return START_NOT_STICKY;
             }
         } catch (Exception e) { }
         update();
         return START_NOT_STICKY;
     }
 
+    private void nextItem() {
+        if (idx + 1 < items.size()) { idx++; speakCurrent(); } else { playing = false; update(); stopForegroundCompat(); }
+    }
+
+    private void stopMp() {
+        gen++;
+        hp.removeCallbacksAndMessages(null);
+        if (mp != null) { try { mp.release(); } catch (Exception e) { } mp = null; }
+    }
+
+    /** Natural-voice mp3 parts (Bus mode pack): play one after another, with the pause written in the pack. */
+    private void playParts(final JSONArray parts, final int k, final int my) {
+        if (my != gen || !playing) return;
+        if (k >= parts.length()) { hp.post(() -> { if (my == gen && playing) nextItem(); }); return; }
+        try {
+            JSONObject x = parts.getJSONObject(k);
+            final int pause = Math.max(0, Math.min(x.optInt("pause", 500), 20000));
+            if (mp != null) { try { mp.release(); } catch (Exception e) { } }
+            mp = new MediaPlayer();
+            mp.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build());
+            mp.setDataSource(x.getString("path"));
+            mp.prepare();
+            if (Build.VERSION.SDK_INT >= 23) try { mp.setPlaybackParams(new PlaybackParams().setSpeed(Math.max(0.7f, Math.min(rate / 0.9f, 1.5f)))); } catch (Exception e) { }
+            mp.setOnCompletionListener(m -> hp.postDelayed(() -> playParts(parts, k + 1, my), pause));
+            mp.setOnErrorListener((m, a, b) -> { hp.postDelayed(() -> playParts(parts, k + 1, my), 200); return true; });
+            mp.start();
+        } catch (Exception e) { hp.postDelayed(() -> playParts(parts, k + 1, my), 200); }
+    }
+
     private void speakCurrent() {
         if (items.isEmpty()) return;
         if (wl != null && !wl.isHeld()) wl.acquire(3 * 60 * 60 * 1000L);
+        stopMp();
         update();
+        String[] cur = items.get(idx);
+        if (cur.length > 5 && cur[5] != null && cur[5].startsWith("[")) {
+            try { tts.stop(); } catch (Exception e) { }
+            try { playParts(new JSONArray(cur[5]), 0, gen); return; } catch (Exception e) { }
+        }
         if (!ready) return;
         String[] it = items.get(idx);
         tts.setSpeechRate(rate);
@@ -230,6 +270,7 @@ public class ListenService extends Service {
     public void onDestroy() {
         playing = false;
         h.removeCallbacks(clickRun);
+        stopMp();
         if (ms != null) try { ms.setActive(false); ms.release(); } catch (Exception e) { }
         if (tts != null) tts.shutdown();
         if (wl != null && wl.isHeld()) wl.release();

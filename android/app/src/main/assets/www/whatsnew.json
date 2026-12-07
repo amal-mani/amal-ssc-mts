@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-07-natural-voice",
+   "date": "7 Dec 2026",
+   "title": "🎙️ Bus mode now has a natural voice",
+   "text": "Every morning the app downloads today's Bus mode audio in natural Microsoft voices: Midhun for Malayalam and Prabhat for English. It is saved on your phone, so it plays in the bus with no internet. Open the app once on Wi-Fi or data, then tap 🎧 Listen mode → 🚌 Bus mode: natural voice. From tomorrow the news is also told in Malayalam."
+  },
+  {
    "id": "2026-12-07-bus",
    "date": "7 Dec 2026",
    "title": "🚌 Bus mode: study with only your earphones",
