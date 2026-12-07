@@ -21,6 +21,11 @@ class StudyBreak {
 
     static SharedPreferences p(Context c) { return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE); }
 
+    /** "Busy with work until ...": no study breaks, pop-up quiz or check-ins until then. */
+    static long quietUntil(Context c) { return p(c).getLong("quiet_until", 0); }
+    static boolean quiet(Context c) { return quietUntil(c) > System.currentTimeMillis(); }
+    static void setQuiet(Context c, long until) { p(c).edit().putLong("quiet_until", until).apply(); }
+
     static int minutes(Context c) { return p(c).getInt("brk_min", 0); }
 
     static void set(Context c, int min) { p(c).edit().putInt("brk_min", min).apply(); schedule(c); }
@@ -51,7 +56,7 @@ class StudyBreak {
             int h = Calendar.getInstance().get(Calendar.HOUR_OF_DAY), mi = Calendar.getInstance().get(Calendar.MINUTE);
             boolean day = h >= 6 && (h < 22 || (h == 22 && mi <= 30));
             AudioManager am = (AudioManager) c.getSystemService(Context.AUDIO_SERVICE);
-            if (day && am != null && am.isMusicActive() && !ListenService.isPlaying()) play(c);
+            if (day && !quiet(c) && am != null && am.isMusicActive() && !ListenService.isPlaying()) play(c);
         } catch (Exception e) { }
         schedule(c);
     }

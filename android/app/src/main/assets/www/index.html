@@ -3301,6 +3301,12 @@ refreshAll();
   if(/free|leave|holiday|\boff\b|day off|sunday|\brest\b|home|ലീവ്|അവധി|ഫ്രീ|വീട്ടിൽ|ഒഴിവ്/.test(t))return'free';
   if(/office|work|duty|ഓഫീസ്|ജോലി|പണി/.test(t))return'office';
   return null}
+ /* quiet time: "busy with work for N hours" = no pop-up quiz, no study breaks, no check-in until then */
+ function qUntil(){var a=0;try{a=+localStorage.getItem('amalQuiet')||0}catch(e){}try{if(window.AndroidApp&&AndroidApp.quietUntil)a=Math.max(a,+AndroidApp.quietUntil()||0)}catch(e){}return a}
+ function setQuiet(ms){try{localStorage.setItem('amalQuiet',String(ms))}catch(e){}try{if(window.AndroidApp&&AndroidApp.setQuiet)AndroidApp.setQuiet(ms)}catch(e){}}
+ function quietFor(h){var u=h==='eve'?(function(){var d=new Date();d.setHours(18,0,0,0);return d.getTime()})():Date.now()+h*3600000;setQuiet(u);draw()}
+ function hm(ms){var d=new Date(ms);var h=d.getHours(),m=d.getMinutes();return (h%12||12)+':'+(m<10?'0':'')+m+(h<12?' AM':' PM')}
+ function hoursIn(t){var m=String(t||'').match(/(\d+(?:\.\d+)?)\s*(h|hr|hrs|hour|hours|മണിക്കൂ)/i);return m?Math.min(12,+m[1]):null}
  function apply(k){var p=P[k];if(!p)return;set(k);
   try{if(typeof busyToggle==='function')busyToggle(null,p.busy)}catch(e){}
   draw();try{var b=q('dayBox');if(b)b.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}}
@@ -3317,14 +3323,18 @@ refreshAll();
   if(p){box.innerHTML='<div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b>'+p.i+' Today: '+p.n+'</b><button class="btn ghost" type="button" id="dayChange" style="padding:6px 12px">Change</button></div>'+
     '<p class="small" style="margin:6px 0 4px">Your plan for today:</p><ol style="margin:0 0 8px 1.2em">'+p.plan.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol>'+
     (p.bus?'<button class="btn" type="button" data-px="listen">🚌 Open Bus mode</button>':'')+brkRow();
-   q('dayChange').onclick=function(){try{localStorage.removeItem(K+today())}catch(e){}draw()};return}
-  box.innerHTML='<b>☀️ What is your day today?</b><p class="small" style="margin:4px 0 8px">Tap one, or tell the app in your own words. The study plan changes to fit your day.</p><div class="fbOpts">'+
+   var qu=qUntil();
+   if(qu>Date.now())box.innerHTML+='<div class="panel" style="margin-top:10px;background:#f1f5f9"><b>🔕 Quiet until '+hm(qu)+'</b><p class="small" style="margin:4px 0 8px">No pop-up quiz, no study breaks and no check-in until then. Do your work in peace.</p><button class="btn ghost" type="button" id="qOff" style="padding:6px 12px">I am free now</button></div>';
+   else if(k!=='free')box.innerHTML+='<div style="margin-top:10px"><b class="small">⏱️ How many hours will your work take?</b><p class="small" style="margin:2px 0 6px">The app will not disturb you until then.</p><div class="row" style="justify-content:flex-start;gap:6px;flex-wrap:wrap">'+[1,2,3,4,6].map(function(h){return '<button type="button" class="chip" data-qh="'+h+'">'+h+' hour'+(h>1?'s':'')+'</button>'}).join('')+'<button type="button" class="chip" data-qh="eve">Till 6 PM</button></div></div>';
+   q('dayChange').onclick=function(){try{localStorage.removeItem(K+today())}catch(e){}draw()};
+   var qo=q('qOff');if(qo)qo.onclick=function(){setQuiet(0);draw()};return}
+  box.innerHTML='<b>💼 What is your work today?</b><p class="small" style="margin:4px 0 8px">Tap one, or tell the app in your own words (for example: "Ernakulam, 4 hours"). The study plan changes to fit your day, and the app keeps quiet while you work. It asks again at 10 AM and 12 noon.</p><div class="fbOpts">'+
    Object.keys(P).map(function(x){return '<button type="button" data-day="'+x+'"><b>'+P[x].i+' '+P[x].n+'</b></button>'}).join('')+'</div>'+
-   '<div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap"><input id="dayTx" placeholder="e.g. Ernakulam today, back at 8 PM  🎤 use the keyboard mic to speak" style="flex:1;min-width:200px;padding:10px;border-radius:10px;border:1px solid #cbd5e1"><button class="btn ghost" type="button" id="dayGo">OK</button></div><p class="small" id="dayMsg" hidden></p>'+brkRow();
-  q('dayGo').onclick=function(){var k=guess(q('dayTx').value);if(k)apply(k);else{var m=q('dayMsg');m.hidden=false;m.textContent='I did not understand. Please tap one of the four buttons.'}};
+   '<div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap"><input id="dayTx" placeholder="e.g. Ernakulam, 4 hours  🎤 use the keyboard mic" style="flex:1;min-width:200px;padding:10px;border-radius:10px;border:1px solid #cbd5e1"><button class="btn ghost" type="button" id="dayGo">OK</button></div><p class="small" id="dayMsg" hidden></p>'+brkRow();
+  q('dayGo').onclick=function(){var tx=q('dayTx').value,k=guess(tx),h=hoursIn(tx);if(k){apply(k);if(h&&k!=='free')quietFor(h)}else{var m=q('dayMsg');m.hidden=false;m.textContent='I did not understand. Please tap one of the four buttons.'}};
   q('dayTx').onkeydown=function(e){if(e.key==='Enter')q('dayGo').onclick()};
  }
- document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#dayBox [data-day]');if(!b)return;apply(b.dataset.day)});
+ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#dayBox [data-day]');if(b){apply(b.dataset.day);return}var h=e.target.closest&&e.target.closest('#dayBox [data-qh]');if(h){quietFor(h.dataset.qh==='eve'?'eve':+h.dataset.qh)}});
  function boot(){draw();if(location.hash==='#dayq')setTimeout(function(){var b=q('dayBox');if(b)b.scrollIntoView({block:'start'})},300)}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(boot,80)});else setTimeout(boot,80);
  window.addEventListener('hashchange',function(){if(location.hash==='#dayq'){draw();var b=q('dayBox');if(b)b.scrollIntoView({block:'start'})}});

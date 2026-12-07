@@ -49,20 +49,24 @@ public class Alarms extends BroadcastReceiver {
         StudyBreak.schedule(c);
     }
 
-    /** 7:30 AM every day: "What is your day today?" so the app can plan around office, Ernakulam travel or a free day. */
-    static PendingIntent dayQPi(Context c) {
-        return PendingIntent.getBroadcast(c, 150, new Intent(c, Alarms.class).setAction("com.amalmani.mtsstudy.DAYQ"),
+    /** 10 AM and 12 noon: "What work do you have today, and how long will it take?" (he knows his day only after 9:30). */
+    static final int[] DAYQ_AT = {10 * 60, 12 * 60};
+
+    static PendingIntent dayQPi(Context c, int k) {
+        return PendingIntent.getBroadcast(c, 150 + k, new Intent(c, Alarms.class).setAction("com.amalmani.mtsstudy.DAYQ").putExtra("k", k),
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
     static void scheduleDayQ(Context c, AlarmManager am) {
-        Calendar t = Calendar.getInstance();
-        t.set(Calendar.HOUR_OF_DAY, 7); t.set(Calendar.MINUTE, 30); t.set(Calendar.SECOND, 0); t.set(Calendar.MILLISECOND, 0);
-        if (t.getTimeInMillis() <= System.currentTimeMillis() + 1000) t.add(Calendar.DAY_OF_MONTH, 1);
-        try {
-            if (Build.VERSION.SDK_INT >= 23) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), dayQPi(c));
-            else am.set(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), dayQPi(c));
-        } catch (Exception e) { }
+        for (int k = 0; k < DAYQ_AT.length; k++) {
+            Calendar t = Calendar.getInstance();
+            t.set(Calendar.HOUR_OF_DAY, DAYQ_AT[k] / 60); t.set(Calendar.MINUTE, DAYQ_AT[k] % 60); t.set(Calendar.SECOND, 0); t.set(Calendar.MILLISECOND, 0);
+            if (t.getTimeInMillis() <= System.currentTimeMillis() + 1000) t.add(Calendar.DAY_OF_MONTH, 1);
+            try {
+                if (Build.VERSION.SDK_INT >= 23) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), dayQPi(c, k));
+                else am.set(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), dayQPi(c, k));
+            } catch (Exception e) { }
+        }
     }
 
     static void dayQ(Context c) {
@@ -73,9 +77,10 @@ public class Alarms extends BroadcastReceiver {
         Intent open = new Intent(c, MainActivity.class).putExtra("hash", "dayq")
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
         PendingIntent tap = PendingIntent.getActivity(c, 151, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-        String text = "Office, Ernakulam travel, working late, or a free day? One tap and the app plans your study for today.";
+        if (StudyBreak.quiet(c)) return;  // he already said he is busy until later
+        String text = "What work do you have today, and how many hours will it take? Tell the app, and it will keep quiet till then and plan your study.";
         Notification.Builder nb = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(c, ch) : new Notification.Builder(c);
-        nb.setSmallIcon(android.R.drawable.ic_menu_my_calendar).setContentTitle("Good morning, what is your day today? ☀️")
+        nb.setSmallIcon(android.R.drawable.ic_menu_my_calendar).setContentTitle("How is your work today? 💼")
                 .setContentText(text).setStyle(new Notification.BigTextStyle().bigText(text)).setContentIntent(tap).setAutoCancel(true);
         try { if (nm != null) nm.notify(150, nb.build()); } catch (SecurityException e) { }
     }

@@ -131,6 +131,10 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public int studyBreak() { return StudyBreak.minutes(MainActivity.this); }
         @JavascriptInterface
+        public double quietUntil() { return (double) StudyBreak.quietUntil(MainActivity.this); }
+        @JavascriptInterface
+        public void setQuiet(double untilMs) { StudyBreak.setQuiet(MainActivity.this, (long) untilMs); }
+        @JavascriptInterface
         public void setStudyBreak(int min) { StudyBreak.set(MainActivity.this, Math.max(0, Math.min(min, 180))); }
         @JavascriptInterface
         public void audioSync() { AudioPack.sync(MainActivity.this); }

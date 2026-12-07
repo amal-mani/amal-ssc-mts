@@ -191,6 +191,7 @@ public class QuickQuiz extends BroadcastReceiver {
             JSONObject cfg = cfg(c);
             Calendar now = Calendar.getInstance();
             int m = now.get(Calendar.HOUR_OF_DAY) * 60 + now.get(Calendar.MINUTE);
+            if (StudyBreak.quiet(c)) { schedule(c); return; }  // busy with work: no pop-up quiz until the time he gave
             if (cfg.optBoolean("on", false) && dayOn(cfg, now.get(Calendar.DAY_OF_WEEK) - 1)
                     && m >= mins(cfg.optString("from", "10:00"), 600) - 1 && m <= mins(cfg.optString("to", "17:00"), 1020))
             {
