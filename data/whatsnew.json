@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-07-busy-fix",
+   "date": "7 Dec 2026",
+   "title": "💼 \"Busy with work?\" now also plans your week",
+   "text": "When you tap \"Busy with work?\", the next 7 days become busy days: 20 minutes is enough, your streak stays safe, and the classes move to your free days. A small mistake in this morning's version was also fixed."
+  },
+  {
    "id": "2026-12-07-busy-week",
    "date": "7 Dec 2026",
    "title": "💼 Busy with work? Your classes will not stay locked",

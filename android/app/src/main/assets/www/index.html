@@ -1212,15 +1212,17 @@ function mockBlock(){try{const d=new Date(dkey+'T12:00:00');let back=(d.getDay()
   const dm=new Set(Object.keys(st.dmDone||{}).filter(d=>d>=from&&st.dmDone[d]!=null).concat(Object.keys(st.dmOther||{}).filter(d=>d>=from)));
   return dm.size>=2?null:lastSat}catch(e){return null}}
 /* busy with work: pause the compulsory mock rules for 7 days (at most 2 times in 30 days) */
-function wkBusyOn(d){return (st.busy||[]).some(b=>d>=addD(b,-7)&&d<=addD(b,6))}
-function wkBusyLeft(){return 2-(st.busy||[]).filter(b=>b>addD(dkey,-30)).length}
-function wkBusyStart(){if(wkBusyLeft()<=0)return;st.busy=(st.busy||[]).filter(b=>b>addD(dkey,-60)&&b!==dkey);st.busy.push(dkey);save();refreshAll()}
+function wkBusyOn(d){return (st.wkBusy||[]).some(b=>d>=addD(b,-7)&&d<=addD(b,6))}
+function wkBusyLeft(){return 2-(st.wkBusy||[]).filter(b=>b>addD(dkey,-30)).length}
+function wkBusyStart(){if(wkBusyLeft()<=0)return;st.wkBusy=(st.wkBusy||[]).filter(b=>b>addD(dkey,-60)&&b!==dkey);st.wkBusy.push(dkey);
+  /* the next 7 days also become busy days: 20-minute target, classes move to free days */
+  try{if(!st.busy||typeof st.busy!=='object'||Array.isArray(st.busy))st.busy={};for(let i=0;i<7;i++)st.busy[addD(dkey,i)]=1}catch(e){}save();refreshAll()}
 function dmBlock(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;if(wkBusyOn(dkey))return null;const did=d=>wkBusyOn(d)||st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d);return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}
 const _drawPlan=drawPlan;drawPlan=function(){_drawPlan();const mb=mockBlock(),db=dmBlock();if(!mb&&!db)return;
   const li=document.createElement('li');li.style.setProperty('--c','#b91c1c');
   li.innerHTML=mb?`<span class="t">Compulsory</span><span class="what">Weekly full mock not taken (week ending ${esc(fmtDate(mb))})<span class="how">New classes are locked until you take one 90-question full mock, or 2 daily mocks (20 questions each).</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="fm">Full mock</button><button class="btn ghost" style="padding:8px 14px" data-px="dm">Daily mock</button>${wkBusyLeft()>0?'<a href="#" class="small otherDev" id="busyWk">Busy with work?</a>':''}</span>`
    :`<span class="t">Compulsory</span><span class="what">No mock for 2 days<span class="how">Never miss twice. Take today's mock to unlock new classes.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="dm">Start</button><a href="#" class="small otherDev" id="dmOther">Did a mock on your other device?</a>${wkBusyLeft()>0?'<a href="#" class="small otherDev" id="busyWk">Busy with work?</a>':''}</span>`;$('plan').prepend(li);
-  const bw=$('busyWk');if(bw)bw.onclick=e=>{e.preventDefault();pxBox(`<h2>Busy with work?</h2><p>This pauses the compulsory mock rules for <b>7 days</b> (the last week too), so your classes open again.</p><p>You can use it <b>${wkBusyLeft()} more time${wkBusyLeft()===1?'':'s'}</b> in 30 days. Even on busy days, try 🚌 Bus mode while you travel.</p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" id="bwY">Yes, pause for 7 days</button><button class="btn ghost" id="bwN">No</button></div>`);$('bwY').onclick=()=>{$('pxBox').hidden=true;wkBusyStart()};$('bwN').onclick=()=>{$('pxBox').hidden=true}};
+  const bw=$('busyWk');if(bw)bw.onclick=e=>{e.preventDefault();pxBox(`<h2>Busy with work?</h2><p>This pauses the compulsory mock rules for <b>7 days</b> (the last week too), so your classes open again. The next 7 days also become <b>busy days</b>: 20 minutes is enough, and classes move to your free days.</p><p>You can use it <b>${wkBusyLeft()} more time${wkBusyLeft()===1?'':'s'}</b> in 30 days. Even on busy days, try 🚌 Bus mode while you travel.</p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" id="bwY">Yes, pause for 7 days</button><button class="btn ghost" id="bwN">No</button></div>`);$('bwY').onclick=()=>{$('pxBox').hidden=true;wkBusyStart()};$('bwN').onclick=()=>{$('pxBox').hidden=true}};
   const o=$('dmOther');if(o)o.onclick=e=>{e.preventDefault();pxBox(`<h2>Mock on your other device?</h2><p>Did you take a daily mock or full mock on your PC or phone in the last 2 days? Tap yes, and your classes here unlock.</p><p class="small">Tip: turn on Sync on both devices (My day → Sync phone + PC), so this happens by itself.</p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" id="dmoY">Yes, I did</button><button class="btn ghost" id="dmoN">No</button></div>`);
     $('dmoY').onclick=()=>{st.dmOther=st.dmOther||{};st.dmOther[addD(dkey,-1)]=true;st.dmOther[dkey]=true;save();$('pxBox').hidden=true;refreshAll()};$('dmoN').onclick=()=>{$('pxBox').hidden=true}}};
 
@@ -3083,6 +3085,7 @@ function qqN(){const e=Math.max(5,+(st.qq&&st.qq.every)||60);let span=600;try{co
    For work days with travel or late nights: short 10-minute sessions on the phone.
    A busy day with 10+ questions keeps the streak; 20+ questions (or a mock) counts as a full day.
    Classes of a busy day are not lost: the syllabus target below spreads them over the free days. */
+if(Array.isArray(st.busy)){st.wkBusy=(st.wkBusy||[]).concat(st.busy.filter(x=>typeof x==='string'));st.busy={}}
 if(!st.busy||typeof st.busy!=='object')st.busy={};
 const isBusy=d=>!!st.busy[d||dkey];
 function busyToggle(d,on){d=d||dkey;if(on)st.busy[d]=1;else delete st.busy[d];save();try{refreshAll()}catch(e){}try{drawPlusToday()}catch(e){}try{drawCurTab()}catch(e){}}
