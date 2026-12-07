@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-07-mistakes-137",
+   "date": "7 Dec 2026",
+   "title": "🔁 Old mistakes come back after 1, 3, 7 and 21 days",
+   "text": "Before, one right answer removed a mistake from your list. Now each mistake comes back after 1, 3, 7 and 21 days, and leaves only after you get it right 4 times. Today shows \"Old mistakes due today\" with a Start button."
+  },
+  {
    "id": "2026-12-07-natural-voice",
    "date": "7 Dec 2026",
    "title": "🎙️ Bus mode now has a natural voice",

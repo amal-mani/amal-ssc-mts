@@ -862,8 +862,8 @@ function answer(i){
   if(answered)return;answered=true;const q=set[qi];const ok=i===q.a;
   const btns=$('quiz').querySelectorAll('.opt');
   btns.forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('right');else if(k===i)b.classList.add('wrong')});
-  if(i===-1){score.sk++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id)}
-  else{st.stats[q.s].a++;if(ok){score.c++;st.stats[q.s].c++;st.mistakes=st.mistakes.filter(x=>x!==q.id)}else{score.w++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id)}}
+  if(i===-1){score.sk++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);mkWrong(q.id)}
+  else{st.stats[q.s].a++;if(ok){score.c++;st.stats[q.s].c++;mkRight(q.id)}else{score.w++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);mkWrong(q.id)}}
   save();
   const head=i===-1?'Skipped. Here is how to solve it:':ok?'Correct! Well done.':'Not this time. Here is how to solve it:';
   $('after').innerHTML=`<div class="note explain"><b>${head}</b>Answer: <span class="mark">${'ABCD'[q.a]}. ${ot(q,q.a)}</span><br>${esc(q.e)}</div>`;
@@ -1237,6 +1237,15 @@ const BREAKS=["Stand up and walk around for 2 minutes.","Drink a full glass of w
 const dayNo=()=>Math.floor(new Date(dkey+'T12:00:00')/864e5);
 const todayMsg=()=>MSG[dayNo()%MSG.length];
 
+/* ---------- mistakes come back after 1, 3, 7 and 21 days; a mistake leaves the list only after 4 right answers on its due days ---------- */
+const MK_GAP=[1,3,7,21];
+function mkWrong(id){st.mkS=st.mkS||{};st.mkS[id]={n:0,due:addD(dkey,1)}}
+function mkRight(id){st.mkS=st.mkS||{};const m=st.mkS[id];
+  if(!m){if(st.mistakes.includes(id))st.mkS[id]={n:1,due:addD(dkey,3)};return}
+  if(m.due>dkey)return;m.n++;
+  if(m.n>=MK_GAP.length){delete st.mkS[id];st.mistakes=st.mistakes.filter(x=>x!==id)}else m.due=addD(dkey,MK_GAP[m.n])}
+function mkDue(){st.mkS=st.mkS||{};return st.mistakes.filter(id=>{const m=st.mkS[id];return !m||m.due<=dkey}).map(id=>Q.find(q=>q.id===id)).filter(Boolean)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-px=mkdue]');if(!b)return;e.preventDefault();e.stopPropagation();const m=shuffle(mkDue()).slice(0,15);if(!m.length)return;goPractice();startQuiz(m)},true);
 /* ---------- spaced revision (day 1, 7, 30) ---------- */
 function revDue(){const out=[];Object.entries(st.passed).forEach(([id,d])=>{const l=findL(id);if(!l)return;for(const n of [1,7,30]){const due=addD(d,n);if(due<=dkey&&!st.revDone[id+'|'+n]){out.push({l,n,due,key:id+'|'+n});break}}});return out.sort((a,b)=>a.due<b.due?-1:1)}
 function startRev(key){const id=key.split('|')[0],qs=Q.filter(q=>q.lesson===id);if(qs.length){goPractice();startQuiz(shuffle(qs).slice(0,5),true,{rev:key})}else{st.revDone[key]=dkey;save();openNotes(id);drawPlusToday()}}
@@ -1263,6 +1272,7 @@ function drawPlusToday(){const el=$('plusToday');if(!el)return;const sk=streak()
   if(st.set.why)h+=`<div class="note" style="border-left:4px solid #c2410c"><b>Why I'm doing this:</b> ${esc(st.set.why)}</div>`;
   if(ys==='miss'&&y>=st.set.since)h+=`<div class="note" style="border-left:4px solid #b91c1c;color:var(--ink)"><b>Yesterday was missed.</b> Never miss twice: do at least the minimum today (15 minutes + 10 questions).${st.set.buddyPh?` <a href="${waLink('I missed my study yesterday. Check on me tonight!')}" target="_blank" rel="noopener">Tell my study buddy ↗</a>`:''}</div>`;
   if(dl<=30&&dl>=0)h+=`<div class="panel" style="margin-top:14px;border-top:4px solid #b91c1c"><h2>Crash plan: last ${dl} days</h2><ul class="rep"><li>One full mock every day (90 min) → <a href="#" data-px="fm">start</a></li><li>Review every wrong answer of that mock (30 min)</li><li>Smart practice on weak topics (30 min) → <a href="#" data-px="smart">start</a></li><li>Revise current affairs of the last 6 months and your formula cards (20 min)</li><li>No new chapters now. Revise, mock, repeat. Sleep 7 hours.</li></ul></div>`;
+  try{const md=mkDue();if(md.length)h+=`<h2 style="margin-top:22px">🔁 Old mistakes due today</h2><ul class="plan"><li style="--c:#b91c1c"><span class="t">${md.length} question${md.length===1?'':'s'}</span><span class="what">Your old mistakes come back after 1, 3, 7 and 21 days<span class="how">A mistake leaves the list only after you get it right 4 times on its day. This is how you stop making the same mistake in the exam.</span></span><button class="btn" style="padding:8px 14px" type="button" data-px="mkdue">Start (${Math.min(15,md.length)})</button></li></ul>`}catch(e){}
   if(rv.length)h+=`<h2 style="margin-top:22px">Revision due today</h2><ul class="plan">${rv.slice(0,4).map(x=>`<li style="--c:${COL[x.l.t]}"><span class="t">Day ${x.n} revision</span><span class="what">${esc(TNAME[x.l.t])}: ${esc(x.l.title)}<span class="how">Passed on ${esc(fmtDate(st.passed[x.l.id]))}${noteLink(x.l)}</span></span><button class="btn" style="padding:8px 14px" data-px="rev" data-k="${esc(x.key)}">Revise</button></li>`).join('')}</ul>${rv.length>4?`<p class="small">${rv.length-4} more after these.</p>`:''}`;
   try{fixAuto();const fx=fixShow();if(fx.length)h+=`<h2 style="margin-top:22px">Topic doctor: fixing weak topics</h2><ul class="plan">${fx.map(fixRow).join('')}</ul>`}catch(e){}
   if(dow2===0){const r=report();h+=`<div class="panel" style="margin-top:14px;border-top:4px solid #0369a1"><h2>Your weekly report</h2>${reportHTML(r)}${st.set.buddyPh?`<a class="btn ghost" href="${waLink(repText(r))}" target="_blank" rel="noopener">Send to my study buddy ↗</a>`:''}</div>`}
@@ -1420,7 +1430,7 @@ function fmFinish(){const r={id:'fm'+Date.now(),date:dkey,kind:fm.kind,title:fm.
   fm.parts.forEach((P,pi)=>{const x={s:P.s,sess:P.sess,c:0,w:0,sk:0,score:0,max:P.qs.length*3};P.qs.forEach((q,j)=>{const k=qk(pi,j),a=fm.ans[k];
     if(a==null){x.sk++;if(P.sess===1)r.blank1++;rec(q,false,true)}else{const ok=a===q.a;if(ok){x.c++;x.score+=3}else{x.w++;if(P.sess===2){x.score-=1;r.neg++}}rec(q,ok,false);
      if(fm.guess[k]){r.guess.n++;if(ok)r.guess.c++;else r.guess.w++;r.guess.net+=ok?3:(P.sess===2?-1:0)}}
-    st.stats[q.s]=st.stats[q.s]||{a:0,c:0};if(a!=null){st.stats[q.s].a++;if(a===q.a)st.stats[q.s].c++}if(a!==q.a&&!st.mistakes.includes(q.id)){st.mistakes.push(q.id);if(q.gen){st.genMist[q.id]=Object.assign({},q);if(!Q.some(z=>z.id===q.id))Q.push(st.genMist[q.id])}}});
+    st.stats[q.s]=st.stats[q.s]||{a:0,c:0};if(a!=null){st.stats[q.s].a++;if(a===q.a)st.stats[q.s].c++}if(a!==q.a)mkWrong(q.id);if(a!==q.a&&!st.mistakes.includes(q.id)){st.mistakes.push(q.id);if(q.gen){st.genMist[q.id]=Object.assign({},q);if(!Q.some(z=>z.id===q.id))Q.push(st.genMist[q.id])}}});
    r.parts.push(x);r.score+=x.score;r.max+=x.max});
   const L=lg();L.fmMin=(L.fmMin||0)+r.minutes;st.fmHist.unshift(r);st.fmHist=st.fmHist.slice(0,80);
   st.fmLast={r,parts:fm.parts,ans:fm.ans,guess:fm.guess};
@@ -1765,8 +1775,8 @@ function qqApply(list){if(!Array.isArray(list)||!list.length)return;let ch=0;
     if(!st.stats[r.s])st.stats[r.s]={a:0,c:0};if(!skip){st.stats[r.s].a++;if(ok)st.stats[r.s].c++}
     const q={id:r.id,s:r.s,t:r.t,q:r.q||'',o:r.o||[],a:r.a,e:r.e||'',ml:r.ml||'',gen:/^g/.test(r.id)?1:0};
     try{rec(q,ok,skip)}catch(e){}
-    if(!ok){if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);if(q.gen&&q.o.length===4){st.genMist[q.id]=q;if(!Q.some(x=>x.id===q.id))Q.push(q)}}
-    else st.mistakes=st.mistakes.filter(x=>x!==q.id);ch++}
+    if(!ok){if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);mkWrong(q.id);if(q.gen&&q.o.length===4){st.genMist[q.id]=q;if(!Q.some(x=>x.id===q.id))Q.push(q)}}
+    else mkRight(q.id);ch++}
   const ks=Object.keys(st.qqLog).sort();while(ks.length>60)delete st.qqLog[ks.shift()];
   if(ch){save();try{drawPlusToday()}catch(e){}}}
 function qqPull(){try{if(window.AndroidApp&&AndroidApp.quickTake){const t=AndroidApp.quickTake();qqApply(JSON.parse(t||'[]'))}
@@ -2264,7 +2274,7 @@ function lsLists(){const out=[];
   try{const ids=Object.keys(TOP.lessons||{}),done=ids.filter(id=>st.course[id]),use=(done.length?done:ids).slice(-12);const l=use.map(id=>{const L=findL(id),n=TOP.lessons[id];return lsItem((L?L.title:id)+' — class notes',n.points.join('. ')+'. Memory tricks: '+n.tricks.join('. '))});if(l.length)out.push({k:'notes',name:done.length?'Notes of classes I passed':'Class notes',list:l})}catch(e){}
   try{const d=CA&&CA.days&&CA.days[0];if(d){const l=d.items.map((x,i)=>lsQ('News quiz '+(i+1),(x.cat?x.cat+' news. ':'')+x.title+'. What do you remember about this? Say it in your mind.',x.text+(x.gk?' Remember: '+x.gk:''),6000));out.unshift({k:'caquiz',name:'🧠 Quiz on latest news ('+fmtDate(d.date)+')',list:l})}}catch(e){}
   try{const qs=lsAudioQs(Q,15);if(qs.length)out.unshift({k:'minimock',name:'📝 Audio mini mock: 15 GK + English questions',list:qs.map((q,i)=>lsQuizQ(q,i+1))})}catch(e){}
-  try{const m=lsAudioQs((st.mistakes||[]).map(id=>Q.find(q=>q.id===id)).filter(Boolean),20);if(m.length)out.push({k:'mistakes',name:'❌ My mistakes (GK + English), as a quiz',list:m.map((q,i)=>lsQuizQ(q,i+1))})}catch(e){}
+  try{const m=lsAudioQs(mkDue().concat((st.mistakes||[]).map(id=>Q.find(q=>q.id===id)).filter(Boolean)).filter((q,i,a)=>a.indexOf(q)===i),20);if(m.length)out.push({k:'mistakes',name:'❌ My mistakes (GK + English), as a quiz',list:m.map((q,i)=>lsQuizQ(q,i+1))})}catch(e){}
   try{/* bus mode: one tap, plays everything one after another */
     const g=k=>(out.find(x=>x.k===k)||{list:[]}).list,v=vocabToday();
     const L=[lsItem('Bus mode','Bus mode started. First, the latest news. Then a quiz. Then today\'s words. Keep your phone in your pocket. Use the headset button to pause.')]
