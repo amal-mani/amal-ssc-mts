@@ -1,0 +1,25 @@
+name: Make Bus mode audio (natural Malayalam + English voices)
+on:
+  push:
+    branches: [main]
+    paths: ['data/ca.json', 'data/bank.json', 'tools/make_audio.py', '.github/workflows/audio.yml']
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: audio, cancel-in-progress: true }
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install edge-tts==7.0.2
+      - run: python tools/make_audio.py
+      - name: Publish to the audio-latest release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete audio-latest --yes --cleanup-tag 2>/dev/null || true
+          gh release create audio-latest --title "Bus mode audio (updated daily)" --notes "Audio files the app downloads for Bus mode. Not an app version." --latest=false --prerelease audio/*
