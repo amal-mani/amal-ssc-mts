@@ -21271,6 +21271,1461 @@
    ],
    "id": "bk-st-20261208-3",
    "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "The headquarters of the International Atomic Energy Agency (IAEA) is in:",
+   "o": [
+    "Vienna",
+    "Geneva",
+    "New York",
+    "The Hague"
+   ],
+   "a": 0,
+   "e": "IAEA is based in Vienna, Austria.",
+   "ml": "വിയന്ന.",
+   "w": [
+    "",
+    "Geneva has WHO.",
+    "New York has the UN.",
+    "The Hague has the ICJ."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-1",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Armed Forces Flag Day is observed in India on:",
+   "o": [
+    "7 December",
+    "15 January",
+    "8 October",
+    "4 December"
+   ],
+   "a": 0,
+   "e": "7 December is Armed Forces Flag Day.",
+   "ml": "ഡിസംബർ 7.",
+   "w": [
+    "",
+    "15 Jan: Army Day.",
+    "8 Oct: Air Force Day.",
+    "4 Dec: Navy Day."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-2",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Purana Qila, the main venue of The India Biennale'26, is in:",
+   "o": [
+    "Delhi",
+    "Agra",
+    "Jaipur",
+    "Lucknow"
+   ],
+   "a": 0,
+   "e": "Purana Qila (Old Fort) is in New Delhi.",
+   "ml": "ഡൽഹി.",
+   "w": [
+    "",
+    "Agra has the Red Fort of Agra.",
+    "Jaipur has Amber Fort.",
+    "Lucknow has Bara Imambara."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-3",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Madurai Sungudi, a GI-tagged item, is a type of:",
+   "o": [
+    "Cotton fabric",
+    "Sweet",
+    "Painting",
+    "Metal lamp"
+   ],
+   "a": 0,
+   "e": "Sungudi is a tie-and-dye cotton fabric of Madurai.",
+   "ml": "തുണി.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-4",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "\"Tat Tvam Asi\" (\"You are that\") is a great saying from the:",
+   "o": [
+    "Chandogya Upanishad",
+    "Ramayana",
+    "Rigveda only",
+    "Bhagavata Purana"
+   ],
+   "a": 0,
+   "e": "It is one of the Mahavakyas, from the Chandogya Upanishad.",
+   "ml": "ഛാന്ദോഗ്യ ഉപനിഷത്ത്.",
+   "w": [
+    "",
+    "Not the Ramayana.",
+    "Not the Rigveda.",
+    "Not the Bhagavata."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-5",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Police and public order are in which list of the Seventh Schedule?",
+   "o": [
+    "State List",
+    "Union List",
+    "Concurrent List",
+    "Residuary"
+   ],
+   "a": 0,
+   "e": "Police and public order are State subjects.",
+   "ml": "സംസ്ഥാന ലിസ്റ്റ്.",
+   "w": [
+    "",
+    "Defence is in the Union List.",
+    "Education is in the Concurrent List.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-6",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Which article provides for reservation of seats for SCs and STs in the Lok Sabha?",
+   "o": [
+    "Article 330",
+    "Article 332",
+    "Article 340",
+    "Article 350"
+   ],
+   "a": 0,
+   "e": "Article 330: Lok Sabha. Article 332: State Assemblies.",
+   "ml": "ആർട്ടിക്കിൾ 330.",
+   "w": [
+    "",
+    "332 is for State Assemblies.",
+    "340 is about the OBC commission.",
+    "350 is about language complaints."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-7",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Article 324 of the Constitution is about:",
+   "o": [
+    "The Election Commission",
+    "The Finance Commission",
+    "The CAG",
+    "The Attorney General"
+   ],
+   "a": 0,
+   "e": "Article 324 gives the Election Commission power over elections.",
+   "ml": "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ.",
+   "w": [
+    "",
+    "Article 280.",
+    "Article 148.",
+    "Article 76."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-8",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The Seventh Schedule of the Constitution contains:",
+   "o": [
+    "The Union, State and Concurrent Lists",
+    "The list of languages",
+    "Oaths of office",
+    "The anti-defection law"
+   ],
+   "a": 0,
+   "e": "The Seventh Schedule divides subjects between the Centre and the States.",
+   "ml": "മൂന്ന് ലിസ്റ്റുകൾ.",
+   "w": [
+    "",
+    "Eighth Schedule.",
+    "Third Schedule.",
+    "Tenth Schedule."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-9",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Quit India Movement resolution was passed at:",
+   "o": [
+    "Bombay (Gowalia Tank)",
+    "Lahore",
+    "Calcutta",
+    "Lucknow"
+   ],
+   "a": 0,
+   "e": "It was passed in Bombay on 8 August 1942, at Gowalia Tank Maidan (now August Kranti Maidan).",
+   "ml": "ബോംബെ.",
+   "w": [
+    "",
+    "Lahore: Purna Swaraj 1929.",
+    "Wrong.",
+    "Lucknow Pact 1916."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-10",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Lucknow Pact of 1916 was between the Congress and:",
+   "o": [
+    "The Muslim League",
+    "The British",
+    "The Hindu Mahasabha",
+    "The Swaraj Party"
+   ],
+   "a": 0,
+   "e": "In 1916 the Congress and the Muslim League agreed to work together.",
+   "ml": "മുസ്ലിം ലീഗ്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "The Swaraj Party came in 1923."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-11",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The slogan \"Go back to the Vedas\" was given by:",
+   "o": [
+    "Swami Dayanand Saraswati",
+    "Swami Vivekananda",
+    "Raja Ram Mohan Roy",
+    "Sri Aurobindo"
+   ],
+   "a": 0,
+   "e": "Dayanand Saraswati, founder of the Arya Samaj, gave this call.",
+   "ml": "ദയാനന്ദ സരസ്വതി.",
+   "w": [
+    "",
+    "He spoke of Vedanta, not this slogan.",
+    "He founded the Brahmo Samaj.",
+    "He was a yogi and thinker."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-12",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The first Indian woman President of the Indian National Congress was:",
+   "o": [
+    "Sarojini Naidu",
+    "Annie Besant",
+    "Indira Gandhi",
+    "Vijaya Lakshmi Pandit"
+   ],
+   "a": 0,
+   "e": "Sarojini Naidu presided in 1925. Annie Besant (1917) was the first woman, but not Indian.",
+   "ml": "സരോജിനി നായിഡു.",
+   "w": [
+    "",
+    "First woman, but Irish.",
+    "Much later.",
+    "She was UN General Assembly President."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-13",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "Mission Mausam, under which a Microwave Radiometer was set up at Jammu, is about:",
+   "o": [
+    "Weather and climate",
+    "Space travel",
+    "Ocean mining",
+    "Railway safety"
+   ],
+   "a": 0,
+   "e": "Mission Mausam aims to improve weather forecasting.",
+   "ml": "കാലാവസ്ഥ.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-14",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "In December 2026, India's D. Gukesh was playing the World Chess Championship against a player from:",
+   "o": [
+    "Uzbekistan",
+    "Norway",
+    "China",
+    "USA"
+   ],
+   "a": 0,
+   "e": "Sindarov of Uzbekistan led 6–4 after Game 10.",
+   "ml": "ഉസ്ബെക്കിസ്ഥാൻ.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-15",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "Which ministry runs the Jan Shikshan Sansthan scheme?",
+   "o": [
+    "Skill Development and Entrepreneurship",
+    "Education",
+    "Rural Development",
+    "Labour and Employment"
+   ],
+   "a": 0,
+   "e": "JSS is under the Ministry of Skill Development and Entrepreneurship.",
+   "ml": "നൈപുണ്യ വികസന മന്ത്രാലയം.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-16",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "A radiometer measures:",
+   "o": [
+    "Radiation (like heat or microwave energy)",
+    "Rainfall",
+    "Wind direction",
+    "Earthquakes"
+   ],
+   "a": 0,
+   "e": "A radiometer measures radiant energy.",
+   "ml": "വികിരണം.",
+   "w": [
+    "",
+    "Rain gauge.",
+    "Wind vane.",
+    "Seismograph."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-17",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "The speed of light in a vacuum is about:",
+   "o": [
+    "3 × 10⁸ m/s",
+    "3 × 10⁵ m/s",
+    "340 m/s",
+    "3 × 10⁶ m/s"
+   ],
+   "a": 0,
+   "e": "Light travels about 3 lakh km per second, which is 3 × 10⁸ m/s.",
+   "ml": "3 × 10⁸ m/s.",
+   "w": [
+    "",
+    "Too slow by 1,000 times.",
+    "That is sound in air.",
+    "Too slow."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-18",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "The chemical formula of ammonia is:",
+   "o": [
+    "NH₃",
+    "NO₂",
+    "N₂O",
+    "HNO₃"
+   ],
+   "a": 0,
+   "e": "Ammonia = one nitrogen + three hydrogen: NH₃.",
+   "ml": "NH₃.",
+   "w": [
+    "",
+    "Nitrogen dioxide.",
+    "Nitrous oxide.",
+    "Nitric acid."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-19",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "Which gas is mainly used to make green ammonia along with nitrogen?",
+   "o": [
+    "Hydrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Helium"
+   ],
+   "a": 0,
+   "e": "Ammonia is made from nitrogen and hydrogen. \"Green\" means the hydrogen is made using renewable power.",
+   "ml": "ഹൈഡ്രജൻ.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-20",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "Chamomile, exported from Chhattisgarh, is mainly used to make:",
+   "o": [
+    "Herbal tea",
+    "Cooking oil",
+    "Cotton",
+    "Rubber"
+   ],
+   "a": 0,
+   "e": "Dried chamomile flowers are used for herbal tea.",
+   "ml": "ഹെർബൽ ചായ.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-21",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "Which part of the body is affected by a stroke?",
+   "o": [
+    "Brain",
+    "Heart muscle only",
+    "Lungs",
+    "Liver"
+   ],
+   "a": 0,
+   "e": "A stroke happens when blood supply to part of the brain is blocked or a vessel bursts.",
+   "ml": "തലച്ചോർ.",
+   "w": [
+    "",
+    "A heart attack affects the heart.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-22",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The north-east monsoon gives most rain to which state?",
+   "o": [
+    "Tamil Nadu",
+    "Punjab",
+    "Rajasthan",
+    "Gujarat"
+   ],
+   "a": 0,
+   "e": "Tamil Nadu gets most of its rain from the north-east monsoon (Oct–Dec).",
+   "ml": "തമിഴ്നാട്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-23",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Guwahati stands on the banks of the river:",
+   "o": [
+    "Brahmaputra",
+    "Ganga",
+    "Teesta",
+    "Barak"
+   ],
+   "a": 0,
+   "e": "Guwahati is on the Brahmaputra.",
+   "ml": "ബ്രഹ്മപുത്ര.",
+   "w": [
+    "",
+    "Wrong.",
+    "Teesta flows in Sikkim/West Bengal.",
+    "Barak flows in south Assam."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-24",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "APEDA promotes the export of:",
+   "o": [
+    "Agricultural and processed food products",
+    "Petroleum",
+    "Software",
+    "Textiles only"
+   ],
+   "a": 0,
+   "e": "APEDA = Agricultural and Processed Food Products Export Development Authority.",
+   "ml": "കാർഷിക ഉൽപന്നങ്ങൾ.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2024 analysis",
+   "id": "bk-20261208-25",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"He was so tired ____ he fell asleep at once.\"",
+   "o": [
+    "that",
+    "than",
+    "then",
+    "so"
+   ],
+   "a": 0,
+   "e": "\"So … that\" shows result.",
+   "ml": "so … that.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-26",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"She has been working here ____ five years.\"",
+   "o": [
+    "for",
+    "since",
+    "from",
+    "by"
+   ],
+   "a": 0,
+   "e": "Use \"for\" with a length of time.",
+   "ml": "for.",
+   "w": [
+    "",
+    "Since needs a point of time.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-27",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"Please switch ____ the lights when you leave.\"",
+   "o": [
+    "off",
+    "of",
+    "from",
+    "out"
+   ],
+   "a": 0,
+   "e": "\"Switch off\" means turn off.",
+   "ml": "switch off.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-28",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"The meeting was called ____ because of rain.\"",
+   "o": [
+    "off",
+    "up",
+    "in",
+    "on"
+   ],
+   "a": 0,
+   "e": "\"Call off\" means cancel.",
+   "ml": "call off.",
+   "w": [
+    "",
+    "Call up = phone.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-29",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"He is senior ____ me by two years.\"",
+   "o": [
+    "to",
+    "than",
+    "from",
+    "over"
+   ],
+   "a": 0,
+   "e": "\"Senior to\" is correct (not \"than\").",
+   "ml": "senior to.",
+   "w": [
+    "",
+    "Common mistake.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-30",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Voice",
+   "q": "Change to passive: \"The police caught the thief.\"",
+   "o": [
+    "The thief was caught by the police.",
+    "The thief is caught by the police.",
+    "The thief has been caught by the police.",
+    "The thief caught by the police."
+   ],
+   "a": 0,
+   "e": "Past simple → was + V3.",
+   "ml": "was caught.",
+   "w": [
+    "",
+    "Wrong tense.",
+    "Wrong tense.",
+    "\"was\" missing."
+   ],
+   "id": "bk-20261208-31",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Voice",
+   "q": "Change to passive: \"Someone has stolen my bicycle.\"",
+   "o": [
+    "My bicycle has been stolen.",
+    "My bicycle was stolen by someone.",
+    "My bicycle is stolen.",
+    "My bicycle had been stolen."
+   ],
+   "a": 0,
+   "e": "Present perfect → has been + V3; \"by someone\" is usually dropped.",
+   "ml": "has been stolen.",
+   "w": [
+    "",
+    "Wrong tense.",
+    "Wrong tense.",
+    "Wrong tense."
+   ],
+   "id": "bk-20261208-32",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Narration",
+   "q": "Change to indirect: He said, \"I have finished my work.\"",
+   "o": [
+    "He said that he had finished his work.",
+    "He said that he has finished his work.",
+    "He said that I had finished my work.",
+    "He told that he finished his work."
+   ],
+   "a": 0,
+   "e": "has/have finished → had finished; I → he; my → his.",
+   "ml": "had finished.",
+   "w": [
+    "",
+    "Tense not changed.",
+    "Pronouns not changed.",
+    "Wrong verb and tense."
+   ],
+   "id": "bk-20261208-33",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The boy ____ won the prize is my cousin.",
+   "o": [
+    "who",
+    "which",
+    "whom",
+    "whose"
+   ],
+   "a": 0,
+   "e": "\"Who\" is used for people as the subject.",
+   "ml": "who.",
+   "w": [
+    "",
+    "For things.",
+    "Object form.",
+    "For possession."
+   ],
+   "id": "bk-20261208-34",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "I prefer walking ____ driving.",
+   "o": [
+    "to",
+    "than",
+    "over",
+    "from"
+   ],
+   "a": 0,
+   "e": "\"Prefer … to\" is the rule.",
+   "ml": "prefer to.",
+   "w": [
+    "",
+    "Common mistake.",
+    "Informal.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-35",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"He is working in this office since 2020.\"",
+   "o": [
+    "has been working",
+    "was working",
+    "had worked",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "With \"since\", use present perfect continuous.",
+   "ml": "has been working.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "It needs a change."
+   ],
+   "id": "bk-20261208-36",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"Hardly had he reached the station than the train left.\"",
+   "o": [
+    "when the train left",
+    "then the train left",
+    "that the train left",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Hardly … when\" is the correct pair.",
+   "ml": "Hardly … when.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "It needs a change."
+   ],
+   "id": "bk-20261208-37",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"The news are very good today.\"",
+   "o": [
+    "are",
+    "The news",
+    "very good",
+    "today"
+   ],
+   "a": 0,
+   "e": "\"News\" is singular: The news is good.",
+   "ml": "is.",
+   "w": [
+    "",
+    "Correct.",
+    "Correct.",
+    "Correct."
+   ],
+   "id": "bk-20261208-38",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He has two brother-in-laws.\"",
+   "o": [
+    "brother-in-laws",
+    "He has",
+    "two",
+    "No error"
+   ],
+   "a": 0,
+   "e": "Plural is brothers-in-law.",
+   "ml": "brothers-in-law.",
+   "w": [
+    "",
+    "Correct.",
+    "Correct.",
+    "There is an error."
+   ],
+   "id": "bk-20261208-39",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Para jumble",
+   "q": "Arrange: (P) and switched on the fan (Q) he came home (R) feeling very hot (S) at noon",
+   "o": [
+    "QSRP",
+    "SQPR",
+    "QRSP",
+    "RQSP"
+   ],
+   "a": 0,
+   "e": "He came home (Q) at noon (S) feeling very hot (R) and switched on the fan (P).",
+   "ml": "Q-S-R-P.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-40",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Para jumble",
+   "q": "Arrange: (P) the exam starts (Q) reach the centre (R) at least 30 minutes (S) before",
+   "o": [
+    "QRSP",
+    "RSQP",
+    "PQRS",
+    "QPRS"
+   ],
+   "a": 0,
+   "e": "Reach the centre (Q) at least 30 minutes (R) before (S) the exam starts (P).",
+   "ml": "Q-R-S-P.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-41",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to burn the candle at both ends\" means:",
+   "o": [
+    "To work too hard and get tired",
+    "To waste light",
+    "To be very rich",
+    "To celebrate"
+   ],
+   "a": 0,
+   "e": "It means to overwork, often late at night and early morning.",
+   "ml": "അമിതമായി ജോലി ചെയ്യുക.",
+   "w": [
+    "",
+    "Not literal.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-42",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"a feather in one's cap\" means:",
+   "o": [
+    "An achievement to be proud of",
+    "A new hat",
+    "A small problem",
+    "A bird lover"
+   ],
+   "a": 0,
+   "e": "It means an achievement or honour.",
+   "ml": "അഭിമാനകരമായ നേട്ടം.",
+   "w": [
+    "",
+    "Not literal.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-43",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of MITIGATE.",
+   "o": [
+    "Reduce",
+    "Increase",
+    "Ignore",
+    "Explain"
+   ],
+   "a": 0,
+   "e": "Mitigate means make less serious.",
+   "ml": "Mitigate = ലഘൂകരിക്കുക.",
+   "w": [
+    "",
+    "Opposite.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-44",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of TENACIOUS.",
+   "o": [
+    "Determined",
+    "Weak",
+    "Lazy",
+    "Polite"
+   ],
+   "a": 0,
+   "e": "Tenacious means not giving up.",
+   "ml": "Tenacious = ഉറച്ച.",
+   "w": [
+    "",
+    "Opposite.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-45",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of CONSPICUOUS.",
+   "o": [
+    "Hidden",
+    "Visible",
+    "Clear",
+    "Obvious"
+   ],
+   "a": 0,
+   "e": "Conspicuous means easy to see. Opposite: hidden.",
+   "ml": "Conspicuous ↔ Hidden.",
+   "w": [
+    "",
+    "Synonym.",
+    "Close.",
+    "Synonym."
+   ],
+   "id": "bk-20261208-46",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of FUTILE.",
+   "o": [
+    "Useful",
+    "Useless",
+    "Empty",
+    "Vain"
+   ],
+   "a": 0,
+   "e": "Futile means useless. Opposite: useful.",
+   "ml": "Futile ↔ Useful.",
+   "w": [
+    "",
+    "Synonym.",
+    "Close.",
+    "Synonym."
+   ],
+   "id": "bk-20261208-47",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "Fear of heights:",
+   "o": [
+    "Acrophobia",
+    "Hydrophobia",
+    "Claustrophobia",
+    "Agoraphobia"
+   ],
+   "a": 0,
+   "e": "Acrophobia is the fear of heights.",
+   "ml": "Acrophobia.",
+   "w": [
+    "",
+    "Fear of water.",
+    "Fear of closed places.",
+    "Fear of open or crowded places."
+   ],
+   "id": "bk-20261208-48",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A place where aeroplanes are kept and repaired:",
+   "o": [
+    "Hangar",
+    "Hanger",
+    "Garage",
+    "Dock"
+   ],
+   "a": 0,
+   "e": "A hangar is a shed for aircraft. (A hanger is for clothes.)",
+   "ml": "Hangar.",
+   "w": [
+    "",
+    "That is for clothes.",
+    "For cars.",
+    "For ships."
+   ],
+   "id": "bk-20261208-49",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (millennium): M…",
+   "o": [
+    "Millennium",
+    "Millenium",
+    "Milennium",
+    "Millenniem"
+   ],
+   "a": 0,
+   "e": "Millennium has double l and double n.",
+   "ml": "Millennium.",
+   "w": [
+    "",
+    "Only one n.",
+    "Only one l.",
+    "It ends in -ium."
+   ],
+   "id": "bk-20261208-50",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Quant",
+   "t": "Simple interest",
+   "q": "Simple interest on ₹4,000 at 5% per year for 2 years is:",
+   "o": [
+    "₹400",
+    "₹200",
+    "₹4,400",
+    "₹410"
+   ],
+   "a": 0,
+   "e": "4000 × 5 × 2 ÷ 100 = 400.",
+   "ml": "= 400.",
+   "w": [
+    "",
+    "One year.",
+    "That is the amount.",
+    "That is compound interest."
+   ],
+   "id": "bk-20261208-51",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Quant",
+   "t": "Average",
+   "q": "The average of 35, 45 and 55 is:",
+   "o": [
+    "45",
+    "135",
+    "40",
+    "50"
+   ],
+   "a": 0,
+   "e": "Sum 135 ÷ 3 = 45.",
+   "ml": "135 ÷ 3 = 45.",
+   "w": [
+    "",
+    "That is the sum.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-52",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Quant",
+   "t": "Percentage",
+   "q": "25% of 360 is:",
+   "o": [
+    "90",
+    "72",
+    "36",
+    "100"
+   ],
+   "a": 0,
+   "e": "360 ÷ 4 = 90.",
+   "ml": "1/4 × 360 = 90.",
+   "w": [
+    "",
+    "20%.",
+    "10%.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-53",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Quant",
+   "t": "Number system",
+   "q": "Which of these is divisible by 11?",
+   "o": [
+    "1342",
+    "1343",
+    "1344",
+    "1345"
+   ],
+   "a": 0,
+   "e": "Rule of 11: (1+4) − (3+2) = 0, so 1342 is divisible by 11 (11 × 122).",
+   "ml": "(1+4) − (3+2) = 0.",
+   "w": [
+    "",
+    "Difference is 1.",
+    "Difference is 2.",
+    "Difference is 3."
+   ],
+   "id": "bk-20261208-54",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Quant",
+   "t": "Number system",
+   "q": "The smallest prime number is:",
+   "o": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "a": 0,
+   "e": "2 is the smallest (and only even) prime.",
+   "ml": "2.",
+   "w": [
+    "",
+    "1 is not prime.",
+    "3 is prime but larger.",
+    "0 is not prime."
+   ],
+   "id": "bk-20261208-55",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Quant",
+   "t": "Simplification",
+   "q": "Simplify: 15 + 5 × 4 − 10",
+   "o": [
+    "25",
+    "70",
+    "30",
+    "10"
+   ],
+   "a": 0,
+   "e": "Multiply first: 5 × 4 = 20. Then 15 + 20 − 10 = 25.",
+   "ml": "15 + 20 − 10 = 25.",
+   "w": [
+    "",
+    "Wrong order.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-56",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Quant",
+   "t": "Speed and trains",
+   "q": "A train covers 360 km in 4 hours. Its speed is:",
+   "o": [
+    "90 km/h",
+    "80 km/h",
+    "100 km/h",
+    "120 km/h"
+   ],
+   "a": 0,
+   "e": "360 ÷ 4 = 90 km/h.",
+   "ml": "360 ÷ 4 = 90.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-57",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Word formation",
+   "q": "Which word can be made from the letters of EXAMINATION?",
+   "o": [
+    "NATION",
+    "MOTHER",
+    "TRAIN",
+    "STATION"
+   ],
+   "a": 0,
+   "e": "NATION uses N, A, T, I, O, N, which are all in EXAMINATION.",
+   "ml": "NATION.",
+   "w": [
+    "",
+    "EXAMINATION has no H or R.",
+    "EXAMINATION has no R.",
+    "EXAMINATION has no S."
+   ],
+   "id": "bk-20261208-58",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dice",
+   "q": "Opposite faces of a normal dice add up to:",
+   "o": [
+    "7",
+    "6",
+    "12",
+    "9"
+   ],
+   "a": 0,
+   "e": "On a standard dice, 1–6, 2–5 and 3–4 are opposite, so each pair adds to 7.",
+   "ml": "7.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-59",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Syllogism",
+   "q": "Statements: All dogs are animals. Some animals are pets. Conclusion: All dogs are pets.",
+   "o": [
+    "Does not follow",
+    "Follows",
+    "Some dogs are not animals",
+    "Cannot say anything"
+   ],
+   "a": 0,
+   "e": "We only know some animals are pets. We cannot say all dogs are pets.",
+   "ml": "പറയാൻ കഴിയില്ല — follow ചെയ്യില്ല.",
+   "w": [
+    "",
+    "It does not follow.",
+    "Opposite of the statement.",
+    "We can say it does not follow."
+   ],
+   "id": "bk-20261208-60",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Frog : Tadpole :: Butterfly : ?",
+   "o": [
+    "Caterpillar",
+    "Larva of frog",
+    "Pupa of bee",
+    "Moth"
+   ],
+   "a": 0,
+   "e": "A young frog is a tadpole; a young butterfly is a caterpillar.",
+   "ml": "പുഴു (caterpillar).",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "A different insect."
+   ],
+   "id": "bk-20261208-61",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next: 5, 11, 23, 47, ?",
+   "o": [
+    "95",
+    "94",
+    "96",
+    "71"
+   ],
+   "a": 0,
+   "e": "Each number × 2 + 1: 47 × 2 + 1 = 95.",
+   "ml": "× 2 + 1 = 95.",
+   "w": [
+    "",
+    "Forgot +1.",
+    "+2.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-62",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one: Square, Rectangle, Triangle, Cube",
+   "o": [
+    "Cube",
+    "Square",
+    "Rectangle",
+    "Triangle"
+   ],
+   "a": 0,
+   "e": "Cube is a 3D shape; the others are flat (2D).",
+   "ml": "ക്യൂബ് — 3D.",
+   "w": [
+    "",
+    "2D.",
+    "2D.",
+    "2D."
+   ],
+   "id": "bk-20261208-63",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Figure counting",
+   "q": "How many triangles are in a square divided by both its diagonals?",
+   "o": [
+    "8",
+    "4",
+    "6",
+    "10"
+   ],
+   "a": 0,
+   "e": "4 small triangles + 4 bigger triangles made of two small ones = 8.",
+   "ml": "4 + 4 = 8.",
+   "w": [
+    "",
+    "Only the small ones.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-64",
+   "added": "2026-12-08"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Blood relation",
+   "q": "A's mother is B's sister. How is B related to A?",
+   "o": [
+    "Uncle or aunt (mother's sibling)",
+    "Father",
+    "Grandfather",
+    "Cousin"
+   ],
+   "a": 0,
+   "e": "B is the sibling of A's mother.",
+   "ml": "അമ്മയുടെ സഹോദരൻ/സഹോദരി.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261208-65",
+   "added": "2026-12-08"
   }
  ],
  "vocab": [
@@ -22249,6 +23704,30 @@
    "syn": "visible",
    "ant": "hidden",
    "ex": "He wore a conspicuous red cap."
+  },
+  {
+   "w": "Meticulous",
+   "m": "very careful about details",
+   "ml": "സൂക്ഷ്മതയുള്ള",
+   "syn": "careful",
+   "ant": "careless",
+   "ex": "She keeps meticulous notes."
+  },
+  {
+   "w": "Pragmatic",
+   "m": "practical and sensible",
+   "ml": "പ്രായോഗികമായ",
+   "syn": "practical",
+   "ant": "idealistic",
+   "ex": "Take a pragmatic approach."
+  },
+  {
+   "w": "Scarcity",
+   "m": "shortage",
+   "ml": "ദൗർലഭ്യം",
+   "syn": "shortage",
+   "ant": "plenty",
+   "ex": "There is a scarcity of water."
   }
  ],
  "idioms": [
@@ -22481,6 +23960,11 @@
    "i": "Back to square one",
    "m": "Back to the start",
    "ml": "വീണ്ടും തുടക്കത്തിലേക്ക്"
+  },
+  {
+   "i": "Pull someone's leg",
+   "m": "To joke with someone",
+   "ml": "കളിയാക്കുക"
   }
  ],
  "ows": [
@@ -22671,6 +24155,14 @@
   {
    "p": "A place where aeroplanes are kept",
    "w": "Hangar"
+  },
+  {
+   "p": "A doctor for skin problems",
+   "w": "Dermatologist"
+  },
+  {
+   "p": "A person who loves books",
+   "w": "Bibliophile"
   }
  ],
  "spell": [
@@ -24039,6 +25531,67 @@
      "ml": "will stay."
     }
    ]
+  },
+  {
+   "id": "cz-20261208",
+   "p": "Ayushman Bharat gives poor families free treatment (1) up to ₹5 lakh a year. More than 50 crore Ayushman Cards (2) been made so far. A person can use the card (3) any listed hospital, private or government. The scheme also covers all senior citizens aged 70 (4) above. Many families (5) once sold land for treatment now get it free.",
+   "b": [
+    {
+     "o": [
+      "worth",
+      "cost",
+      "value",
+      "price"
+     ],
+     "a": 0,
+     "e": "\"Treatment worth ₹5 lakh\" means of that value.",
+     "ml": "worth."
+    },
+    {
+     "o": [
+      "have",
+      "has",
+      "had",
+      "having"
+     ],
+     "a": 0,
+     "e": "\"Cards\" is plural, present perfect: have been made.",
+     "ml": "have been."
+    },
+    {
+     "o": [
+      "at",
+      "on",
+      "to",
+      "by"
+     ],
+     "a": 0,
+     "e": "We use \"at a hospital\".",
+     "ml": "at."
+    },
+    {
+     "o": [
+      "and",
+      "or",
+      "but",
+      "to"
+     ],
+     "a": 0,
+     "e": "\"70 and above\" is the fixed phrase.",
+     "ml": "and above."
+    },
+    {
+     "o": [
+      "that",
+      "whom",
+      "whose",
+      "which ones"
+     ],
+     "a": 0,
+     "e": "\"Families that once sold land\" (relative clause, subject).",
+     "ml": "that."
+    }
+   ]
   }
  ],
  "rc": [
@@ -24987,6 +26540,72 @@
      "a": 0,
      "e": "The last line says this.",
      "ml": "ഗ്രാമങ്ങളിലെ യുവതാരങ്ങൾക്ക് അവസരം."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261208",
+   "p": "Guwahati has become the fourth airport in India to join the \"Hub and Spoke\" model for international flights. Earlier, Varanasi, Amritsar and Ahmedabad joined. In this model, a passenger from Guwahati flying abroad through Delhi can finish immigration and customs checks at Guwahati itself. At Delhi, the passenger just changes planes. This saves time and makes travel easier for people from the North-East. Guwahati's airport is named after Lokpriya Gopinath Bordoloi, the first Chief Minister of Assam.",
+   "qs": [
+    {
+     "q": "Which number airport is Guwahati in this model?",
+     "o": [
+      "Fourth",
+      "First",
+      "Second",
+      "Third"
+     ],
+     "a": 0,
+     "e": "The first line says fourth.",
+     "ml": "നാലാമത്."
+    },
+    {
+     "q": "Which airport is NOT mentioned as joining before Guwahati?",
+     "o": [
+      "Kochi",
+      "Varanasi",
+      "Amritsar",
+      "Ahmedabad"
+     ],
+     "a": 0,
+     "e": "Kochi is not mentioned.",
+     "ml": "കൊച്ചി."
+    },
+    {
+     "q": "Where does the passenger finish immigration checks?",
+     "o": [
+      "At Guwahati",
+      "At Delhi",
+      "Abroad",
+      "On the plane"
+     ],
+     "a": 0,
+     "e": "Immigration is done at Guwahati itself.",
+     "ml": "ഗുവാഹത്തിയിൽ."
+    },
+    {
+     "q": "Who is Guwahati's airport named after?",
+     "o": [
+      "Gopinath Bordoloi",
+      "Bhupen Hazarika",
+      "Tarun Gogoi",
+      "Lachit Borphukan"
+     ],
+     "a": 0,
+     "e": "The last line says Lokpriya Gopinath Bordoloi.",
+     "ml": "ഗോപിനാഥ് ബൊർദോലോയ്."
+    },
+    {
+     "q": "Who benefits most from this, as per the passage?",
+     "o": [
+      "People from the North-East",
+      "People from Kerala",
+      "Only foreigners",
+      "Pilots"
+     ],
+     "a": 0,
+     "e": "It makes travel easier for people from the North-East.",
+     "ml": "വടക്കുകിഴക്കൻ ജനങ്ങൾ."
     }
    ]
   }

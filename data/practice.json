@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-08",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Simple interest",
+     "q": "Simple interest on ₹6,000 at 8% per year for 3 years is:",
+     "o": [
+      "₹1,440",
+      "₹480",
+      "₹1,500",
+      "₹7,440"
+     ],
+     "a": 0,
+     "e": "6000 × 8 × 3 ÷ 100 = 1440.",
+     "ml": "= 1440.",
+     "w": [
+      "",
+      "One year.",
+      "Wrong.",
+      "That is the amount."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Average",
+     "q": "Find the average of 12, 18, 24 and 30.",
+     "o": [
+      "21",
+      "84",
+      "20",
+      "24"
+     ],
+     "a": 0,
+     "e": "Sum 84 ÷ 4 = 21.",
+     "ml": "84 ÷ 4 = 21.",
+     "w": [
+      "",
+      "That is the sum.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "15% of 480 is:",
+     "o": [
+      "72",
+      "48",
+      "96",
+      "60"
+     ],
+     "a": 0,
+     "e": "480 × 15 ÷ 100 = 72.",
+     "ml": "48 + 24 = 72.",
+     "w": [
+      "",
+      "10%.",
+      "20%.",
+      "12.5%."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "A phone bought for ₹1,200 is sold at 20% profit. Selling price:",
+     "o": [
+      "₹1,440",
+      "₹1,220",
+      "₹1,400",
+      "₹960"
+     ],
+     "a": 0,
+     "e": "1200 × 1.2 = 1440.",
+     "ml": "1200 + 240 = 1440.",
+     "w": [
+      "",
+      "Added 20 rupees.",
+      "Wrong.",
+      "That is a 20% loss."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Time and work",
+     "q": "A does a job in 8 days, B in 12 days. Together they take:",
+     "o": [
+      "4.8 days",
+      "10 days",
+      "20 days",
+      "4 days"
+     ],
+     "a": 0,
+     "e": "(8 × 12) ÷ (8 + 12) = 96 ÷ 20 = 4.8 days.",
+     "ml": "96 ÷ 20 = 4.8.",
+     "w": [
+      "",
+      "Average.",
+      "Sum.",
+      "Too fast."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Analogy",
+     "q": "Painter : Brush :: Writer : ?",
+     "o": [
+      "Pen",
+      "Book",
+      "Paper",
+      "Story"
+     ],
+     "a": 0,
+     "e": "A painter uses a brush; a writer uses a pen.",
+     "ml": "പേന.",
+     "w": [
+      "",
+      "Product.",
+      "Material.",
+      "Product."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series",
+     "q": "Find the next: 2, 6, 12, 20, 30, ?",
+     "o": [
+      "42",
+      "40",
+      "36",
+      "44"
+     ],
+     "a": 0,
+     "e": "Differences: 4, 6, 8, 10, then 12. 30 + 12 = 42.",
+     "ml": "+12 = 42.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If PEN = 16-5-14, then INK = ?",
+     "o": [
+      "9-14-11",
+      "9-13-11",
+      "8-14-11",
+      "9-14-12"
+     ],
+     "a": 0,
+     "e": "Letter positions: I = 9, N = 14, K = 11.",
+     "ml": "9-14-11.",
+     "w": [
+      "",
+      "N is 14.",
+      "I is 9.",
+      "K is 11."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Ravi faces north and turns left twice. Which direction is he facing now?",
+     "o": [
+      "South",
+      "North",
+      "East",
+      "West"
+     ],
+     "a": 0,
+     "e": "North → left → west → left → south.",
+     "ml": "തെക്ക്.",
+     "w": [
+      "",
+      "That is a full turn.",
+      "Wrong.",
+      "One turn only."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Dice",
+     "q": "On a normal dice, which number is opposite 2?",
+     "o": [
+      "5",
+      "4",
+      "6",
+      "3"
+     ],
+     "a": 0,
+     "e": "Opposite faces add to 7, so 7 − 2 = 5.",
+     "ml": "7 − 2 = 5.",
+     "w": [
+      "",
+      "Opposite 3.",
+      "Opposite 1.",
+      "Opposite 4."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Cloze test",
+     "q": "Fill in: \"The train was delayed ____ the heavy fog.\"",
+     "o": [
+      "due to",
+      "because",
+      "since",
+      "so"
+     ],
+     "a": 0,
+     "e": "\"Due to\" is followed by a noun phrase.",
+     "ml": "due to.",
+     "w": [
+      "",
+      "Needs a clause.",
+      "Needs a clause.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Voice",
+     "q": "Change to passive: \"The manager will sign the letters.\"",
+     "o": [
+      "The letters will be signed by the manager.",
+      "The letters would be signed by the manager.",
+      "The letters are signed by the manager.",
+      "The letters will signed by the manager."
+     ],
+     "a": 0,
+     "e": "will + be + V3.",
+     "ml": "will be signed.",
+     "w": [
+      "",
+      "would is wrong.",
+      "Wrong tense.",
+      "\"be\" missing."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the synonym of CORDIAL.",
+     "o": [
+      "Friendly",
+      "Rude",
+      "Cold",
+      "Angry"
+     ],
+     "a": 0,
+     "e": "Cordial means warm and friendly.",
+     "ml": "Cordial = സൗഹൃദപരമായ.",
+     "w": [
+      "",
+      "Opposite.",
+      "Opposite.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Choose the antonym of DORMANT.",
+     "o": [
+      "Active",
+      "Sleeping",
+      "Quiet",
+      "Still"
+     ],
+     "a": 0,
+     "e": "Dormant means not active. Opposite: active.",
+     "ml": "Dormant ↔ Active.",
+     "w": [
+      "",
+      "Synonym.",
+      "Close.",
+      "Close."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One word substitution",
+     "q": "One who speaks two languages:",
+     "o": [
+      "Bilingual",
+      "Bipartisan",
+      "Biennial",
+      "Bilateral"
+     ],
+     "a": 0,
+     "e": "Bilingual = speaks two languages.",
+     "ml": "Bilingual.",
+     "w": [
+      "",
+      "Two parties.",
+      "Every two years.",
+      "Two sides."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "Article 332 provides reservation of seats for SCs and STs in:",
+     "o": [
+      "State Legislative Assemblies",
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Panchayats"
+     ],
+     "a": 0,
+     "e": "Article 332 is for State Assemblies; Article 330 is for the Lok Sabha.",
+     "ml": "സംസ്ഥാന നിയമസഭകൾ.",
+     "w": [
+      "",
+      "Article 330.",
+      "No reservation in Rajya Sabha.",
+      "Article 243D."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The Brahmo Samaj was founded by:",
+     "o": [
+      "Raja Ram Mohan Roy",
+      "Dayanand Saraswati",
+      "Jyotiba Phule",
+      "Narayana Guru"
+     ],
+     "a": 0,
+     "e": "Raja Ram Mohan Roy founded the Brahmo Samaj in 1828.",
+     "ml": "രാജാ റാം മോഹൻ റോയ്.",
+     "w": [
+      "",
+      "Arya Samaj.",
+      "Satyashodhak Samaj.",
+      "SNDP (Kerala)."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Static GK",
+     "q": "International Civil Aviation Day is observed on:",
+     "o": [
+      "7 December",
+      "10 December",
+      "1 December",
+      "5 June"
+     ],
+     "a": 0,
+     "e": "7 December is International Civil Aviation Day.",
+     "ml": "ഡിസംബർ 7.",
+     "w": [
+      "",
+      "Human Rights Day.",
+      "World AIDS Day.",
+      "Environment Day."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Chemistry",
+     "q": "The pH of a strong acid is:",
+     "o": [
+      "Less than 7",
+      "Exactly 7",
+      "More than 7",
+      "Always 14"
+     ],
+     "a": 0,
+     "e": "Acids have pH below 7.",
+     "ml": "7-ൽ താഴെ.",
+     "w": [
+      "",
+      "Neutral.",
+      "Bases.",
+      "Strong base."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "Kanchenjunga, India's highest peak, is in:",
+     "o": [
+      "Sikkim",
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Arunachal Pradesh"
+     ],
+     "a": 0,
+     "e": "Kanchenjunga is on the Sikkim–Nepal border.",
+     "ml": "സിക്കിം.",
+     "w": [
+      "",
+      "Nanda Devi is here.",
+      "Wrong.",
+      "Wrong."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "title": "Daily mock",
@@ -1621,412 +2027,6 @@
       "15 January is Army Day.",
       "8 October is Air Force Day.",
       "1 December is BSF Raising Day."
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Daily mock",
-   "q": [
-    {
-     "s": "Quant",
-     "t": "Time and work",
-     "q": "A does a job in 8 days, B in 12 days. Together?",
-     "o": [
-      "4.8 days",
-      "10 days",
-      "4 days",
-      "20 days"
-     ],
-     "a": 0,
-     "e": "(8 × 12) ÷ (8 + 12) = 96 ÷ 20 = 4.8 days.",
-     "ml": "96 ÷ 20 = 4.8.",
-     "w": [
-      "",
-      "10 is the average.",
-      "4 is wrong: check 96 ÷ 20.",
-      "20 is the sum."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Speed and distance",
-     "q": "90 km/h = ? m/s",
-     "o": [
-      "25",
-      "30",
-      "20",
-      "18"
-     ],
-     "a": 0,
-     "e": "90 × 5 ÷ 18 = 25.",
-     "ml": "90 × 5/18 = 25.",
-     "w": [
-      "",
-      "30 is wrong.",
-      "20 is 72 km/h.",
-      "18 is wrong."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "45² = ?",
-     "o": [
-      "2025",
-      "1625",
-      "2125",
-      "2015"
-     ],
-     "a": 0,
-     "e": "4 × 5 = 20, then 25: 2025.",
-     "ml": "4 × 5 = 20 → 2025.",
-     "w": [
-      "",
-      "The front part is wrong.",
-      "100 too high.",
-      "The last two digits are always 25."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Percentage",
-     "q": "15% of 480 = ?",
-     "o": [
-      "72",
-      "64",
-      "48",
-      "82"
-     ],
-     "a": 0,
-     "e": "10% = 48, 5% = 24, total 72.",
-     "ml": "48 + 24 = 72.",
-     "w": [
-      "",
-      "64 is wrong.",
-      "48 is only 10%.",
-      "82 is wrong."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Mensuration",
-     "q": "A cube has side 6 cm. Its volume is:",
-     "o": [
-      "216 cm³",
-      "36 cm³",
-      "72 cm³",
-      "144 cm³"
-     ],
-     "a": 0,
-     "e": "6 × 6 × 6 = 216.",
-     "ml": "6³ = 216.",
-     "w": [
-      "",
-      "36 is one face.",
-      "72 is 2 × 36.",
-      "144 is wrong."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Syllogism",
-     "q": "Statements: All books are papers. Some papers are white. Conclusion: I. Some books are white. II. Some papers are books.",
-     "o": [
-      "Only II follows",
-      "Only I follows",
-      "Both follow",
-      "Neither follows"
-     ],
-     "a": 0,
-     "e": "All books are papers, so some papers are books (II). The white papers may not be books (I not sure).",
-     "ml": "II മാത്രം.",
-     "w": [
-      "",
-      "I is not sure.",
-      "I is not sure.",
-      "II does follow."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Order and ranking",
-     "q": "In a row of 30, Hari is 18th from the right. His place from the left is:",
-     "o": [
-      "13th",
-      "12th",
-      "14th",
-      "11th"
-     ],
-     "a": 0,
-     "e": "30 − 18 + 1 = 13.",
-     "ml": "30 − 18 + 1 = 13.",
-     "w": [
-      "",
-      "You forgot +1.",
-      "You added 2.",
-      "You subtracted 1."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Dictionary order",
-     "q": "Which word comes SECOND in dictionary order? Tree, Train, Trick, Trap",
-     "o": [
-      "Trap",
-      "Train",
-      "Tree",
-      "Trick"
-     ],
-     "a": 0,
-     "e": "Look at the 3rd letter: a (Train, Trap), e (Tree), i (Trick). Between Train and Trap, the 4th letter is i and p, so Train comes first. Order: Train, Trap, Tree, Trick. Second is Trap.",
-     "ml": "Train, Trap, Tree, Trick.",
-     "w": [
-      "",
-      "Train is first.",
-      "Tree is third.",
-      "Trick is last."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Analogy",
-     "q": "Teacher : School :: Doctor : ?",
-     "o": [
-      "Hospital",
-      "Medicine",
-      "Patient",
-      "Nurse"
-     ],
-     "a": 0,
-     "e": "A teacher works in a school. A doctor works in a hospital.",
-     "ml": "ഡോക്ടർ — ആശുപത്രി.",
-     "w": [
-      "",
-      "Medicine is what a doctor gives.",
-      "A patient is who a doctor treats.",
-      "A nurse is another worker."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Number series",
-     "q": "Find the next: 5, 10, 20, 40, ?",
-     "o": [
-      "80",
-      "60",
-      "50",
-      "100"
-     ],
-     "a": 0,
-     "e": "Each number doubles: 40 × 2 = 80.",
-     "ml": "×2 → 80.",
-     "w": [
-      "",
-      "60 adds 20.",
-      "50 adds 10.",
-      "100 is ×2.5."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Synonyms",
-     "q": "Choose the synonym of GLAD.",
-     "o": [
-      "Happy",
-      "Sad",
-      "Angry",
-      "Tired"
-     ],
-     "a": 0,
-     "e": "Glad means happy.",
-     "ml": "Glad = സന്തോഷം.",
-     "w": [
-      "",
-      "Sad is the opposite.",
-      "Angry is different.",
-      "Tired is different."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Antonyms",
-     "q": "Choose the antonym of SUCCESS.",
-     "o": [
-      "Failure",
-      "Victory",
-      "Win",
-      "Gain"
-     ],
-     "a": 0,
-     "e": "The opposite of success is failure.",
-     "ml": "Success ↔ Failure.",
-     "w": [
-      "",
-      "Victory is a synonym.",
-      "Win is a synonym.",
-      "Gain is close."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Error spotting",
-     "q": "Find the error: \"She don't know the answer.\"",
-     "o": [
-      "don't",
-      "She",
-      "know",
-      "the answer"
-     ],
-     "a": 0,
-     "e": "With \"she\", use \"doesn't\".",
-     "ml": "She → doesn't.",
-     "w": [
-      "",
-      "\"She\" is correct.",
-      "\"know\" is correct.",
-      "\"the answer\" is correct."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Idioms",
-     "q": "The idiom \"to let the cat out of the bag\" means:",
-     "o": [
-      "To tell a secret",
-      "To free an animal",
-      "To go shopping",
-      "To make a mistake"
-     ],
-     "a": 0,
-     "e": "It means to tell a secret by mistake.",
-     "ml": "രഹസ്യം പുറത്താക്കുക.",
-     "w": [
-      "",
-      "It is not about animals.",
-      "It is not about shopping.",
-      "It is close, but it means a secret."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "One word substitution",
-     "q": "A person who works without pay is a:",
-     "o": [
-      "Volunteer",
-      "Servant",
-      "Employee",
-      "Labourer"
-     ],
-     "a": 0,
-     "e": "A volunteer works for free, by choice.",
-     "ml": "കൂലിയില്ലാതെ ജോലി ചെയ്യുന്നയാൾ = Volunteer.",
-     "w": [
-      "",
-      "A servant is paid.",
-      "An employee is paid.",
-      "A labourer is paid."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Books and authors",
-     "q": "\"Gitanjali\" was written by:",
-     "o": [
-      "Rabindranath Tagore",
-      "Bankim Chandra Chatterjee",
-      "Premchand",
-      "Sarojini Naidu"
-     ],
-     "a": 0,
-     "e": "Tagore wrote Gitanjali and won the Nobel Prize in 1913.",
-     "ml": "ഗീതാഞ്ജലി — ടാഗോർ.",
-     "w": [
-      "",
-      "Bankim wrote Anandamath.",
-      "Premchand wrote Godan.",
-      "Sarojini Naidu wrote \"The Golden Threshold\"."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Art and dance",
-     "q": "Bhangra is a folk dance of:",
-     "o": [
-      "Punjab",
-      "Gujarat",
-      "Assam",
-      "Kerala"
-     ],
-     "a": 0,
-     "e": "Bhangra is from Punjab.",
-     "ml": "ഭാംഗ്ര — പഞ്ചാബ്.",
-     "w": [
-      "",
-      "Gujarat: Garba.",
-      "Assam: Bihu.",
-      "Kerala: Thiruvathira."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Medieval history",
-     "q": "Who founded the Slave (Mamluk) dynasty?",
-     "o": [
-      "Qutb-ud-din Aibak",
-      "Iltutmish",
-      "Balban",
-      "Razia Sultan"
-     ],
-     "a": 0,
-     "e": "Qutb-ud-din Aibak founded it in 1206.",
-     "ml": "അടിമ വംശം — ഐബക് (1206).",
-     "w": [
-      "",
-      "Iltutmish came after him.",
-      "Balban came later.",
-      "Razia was Iltutmish's daughter."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Current affairs",
-     "q": "Who became DRDO Chairperson on 1 December 2026?",
-     "o": [
-      "Jagannath Nayak",
-      "Samir V. Kamat",
-      "G. Satheesh Reddy",
-      "V.K. Saraswat"
-     ],
-     "a": 0,
-     "e": "Jagannath Nayak was earlier DG (Missiles and Strategic Systems).",
-     "ml": "ജഗന്നാഥ് നായക്.",
-     "w": [
-      "",
-      "Kamat's term ended in May 2026.",
-      "Satheesh Reddy was an earlier chief.",
-      "Saraswat was an earlier chief."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Current affairs",
-     "q": "Manisha Patankar-Mhaiskar became the Chief Secretary of:",
-     "o": [
-      "Maharashtra",
-      "Gujarat",
-      "Madhya Pradesh",
-      "Karnataka"
-     ],
-     "a": 0,
-     "e": "She is Maharashtra's second woman Chief Secretary.",
-     "ml": "മഹാരാഷ്ട്ര.",
-     "w": [
-      "",
-      "Gujarat is wrong.",
-      "MP is wrong.",
-      "Karnataka is wrong."
      ]
     }
    ]

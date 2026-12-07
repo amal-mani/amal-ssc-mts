@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "daily": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Divisible by 11",
+     "text": "Add digits in odd places, add digits in even places, subtract. If the answer is 0 or 11, the number divides by 11. 1342: (1+4) − (3+2) = 0 ✓"
+    },
+    {
+     "s": "Reasoning",
+     "title": "Dice opposite faces",
+     "text": "On a normal dice, opposite faces add to 7: 1–6, 2–5, 3–4."
+    },
+    {
+     "s": "English",
+     "title": "Hardly … when / No sooner … than",
+     "text": "Hardly had he come WHEN it rained. No sooner had he come THAN it rained. Do not mix them."
+    },
+    {
+     "s": "GA",
+     "title": "Reform movements",
+     "text": "Brahmo Samaj: Ram Mohan Roy (1828). Arya Samaj: Dayanand Saraswati (1875). Ramakrishna Mission: Vivekananda (1897). SNDP: Narayana Guru (1903)."
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "items": [
