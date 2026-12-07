@@ -323,6 +323,11 @@ nav button[aria-selected=true] svg{stroke:var(--acc)}
 #today>.hello{order:0}
 #today>.stats{order:1}
 #today>#proTiles{order:2}
+#today>#dayBox{order:1;margin:0 0 18px}
+#dayBox .fbOpts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+#dayBox .fbOpts button{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:left;color:var(--ink);display:flex;flex-direction:column;gap:4px;min-height:74px}
+#dayBox .fbOpts button b{font-size:1rem}
+#dayBox .fbOpts button span{font-size:.82rem;color:var(--soft)}
 #today .stats{position:relative;margin:-52px 12px 18px;background:#ffffff;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,.12);padding:14px;gap:10px;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr))}
 #today .stat{border:0;box-shadow:none;background:#f6f8fc;border-radius:12px;padding:12px}
 #today .stat b{color:var(--acc);font-size:1.6rem}
@@ -3273,6 +3278,57 @@ refreshAll();
  function all(){easyBtns();drawPlan(false);drawRecap()}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(all,80)});else setTimeout(all,80);
  setInterval(drawRecap,10*60*1000);
+})();
+</script>
+<script>
+/* "What is your day today?" (7 Dec 2026): Amal tells the app his work for the day (tap, type, or speak with the keyboard mic)
+   and today's study plan changes to fit. Stored only on this device. */
+(function(){
+ function q(id){return document.getElementById(id)}
+ function today(){var d=new Date(Date.now()+330*60000);return d.toISOString().slice(0,10)}
+ var K='amalDay_';
+ function get(){try{return localStorage.getItem(K+today())}catch(e){return null}}
+ function set(v){try{localStorage.setItem(K+today(),v)}catch(e){}}
+ var P={
+  office:{i:'🏢',n:'Office day',plan:['Evening: today\'s class + its test','Daily mock (20 questions)','Old mistakes due today'],busy:false},
+  travel:{i:'🚌',n:'Ernakulam / travelling',plan:['On the way there and back: 🚌 Bus mode in your earphones','At night: only 10 questions (GK + English)','Classes move to your free days by themselves'],busy:true,bus:true},
+  late:{i:'🌙',n:'Working late / on call',plan:['Before sleep: 10 questions (GK + English)','5 minutes of old mistakes if you can','Classes move to your free days by themselves'],busy:true},
+  free:{i:'🏠',n:'Free day / holiday',plan:['Catch up: 2 classes + their tests','Daily mock (20 questions)','Old mistakes + one Bus mode quiz'],busy:false}};
+ /* understand what he typed or said (English or Malayalam) */
+ function guess(t){t=(t||'').toLowerCase();
+  if(/ernakulam|kochi|travel|bus|train|trip|എറണാകുളം|യാത്ര|ബസ്|ട്രെയിൻ|കൊച്ചി|പോകണം|പോകുന്നു/.test(t))return'travel';
+  if(/late|night|on call|call|overtime|1 am|രാത്രി|വൈകി|ലേറ്റ്|കോൾ/.test(t))return'late';
+  if(/free|leave|holiday|\boff\b|day off|sunday|\brest\b|home|ലീവ്|അവധി|ഫ്രീ|വീട്ടിൽ|ഒഴിവ്/.test(t))return'free';
+  if(/office|work|duty|ഓഫീസ്|ജോലി|പണി/.test(t))return'office';
+  return null}
+ function apply(k){var p=P[k];if(!p)return;set(k);
+  try{if(typeof busyToggle==='function')busyToggle(null,p.busy)}catch(e){}
+  draw();try{var b=q('dayBox');if(b)b.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}}
+ /* study breaks inside music and stories (phone app only) */
+ function brkRow(){try{if(!(window.AndroidApp&&AndroidApp.setStudyBreak))return'';var m=AndroidApp.studyBreak();
+  var b=function(v,l){return '<button type="button" class="chip" data-brk="'+v+'" aria-pressed="'+(m===v)+'">'+l+'</button>'};
+  return '<details style="margin-top:10px"'+(m?' open':'')+'><summary class="small"><b>🎵 Study breaks in my songs and stories</b>'+(m?' (on: every '+m+' min)':'')+'</summary><p class="small" style="margin:6px 0">When you listen to songs or stories on any app, the app will pause them every '+(m||30)+' minutes, play 5 minutes of news and GK in your earphones, then your song or story comes back by itself. Only between 6 AM and 10:30 PM.</p><div class="row" style="justify-content:flex-start;gap:6px;flex-wrap:wrap">'+b(0,'Off')+b(20,'Every 20 min')+b(30,'Every 30 min')+b(60,'Every 1 hour')+'</div></details>'}catch(e){return''}}
+ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#dayBox [data-brk]');if(!b)return;e.preventDefault();try{AndroidApp.setStudyBreak(+b.dataset.brk);if(AndroidApp.audioSync)AndroidApp.audioSync()}catch(x){}draw()});
+ function draw(){
+  var t=q('today');if(!t)return;var box=q('dayBox');
+  if(!box){box=document.createElement('div');box.id='dayBox';box.className='panel';box.style.borderLeft='4px solid #1d4ed8';var st=t.querySelector('.stats');if(st)st.insertAdjacentElement('afterend',box);else t.prepend(box)}
+  var fb=q('feelBox');if(fb&&fb.parentNode===box.parentNode&&(fb.compareDocumentPosition(box)&Node.DOCUMENT_POSITION_FOLLOWING))fb.insertAdjacentElement('beforebegin',box);
+  var k=get(),p=P[k];
+  if(p){box.innerHTML='<div class="row" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><b>'+p.i+' Today: '+p.n+'</b><button class="btn ghost" type="button" id="dayChange" style="padding:6px 12px">Change</button></div>'+
+    '<p class="small" style="margin:6px 0 4px">Your plan for today:</p><ol style="margin:0 0 8px 1.2em">'+p.plan.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol>'+
+    (p.bus?'<button class="btn" type="button" data-px="listen">🚌 Open Bus mode</button>':'')+brkRow();
+   q('dayChange').onclick=function(){try{localStorage.removeItem(K+today())}catch(e){}draw()};return}
+  box.innerHTML='<b>☀️ What is your day today?</b><p class="small" style="margin:4px 0 8px">Tap one, or tell the app in your own words. The study plan changes to fit your day.</p><div class="fbOpts">'+
+   Object.keys(P).map(function(x){return '<button type="button" data-day="'+x+'"><b>'+P[x].i+' '+P[x].n+'</b></button>'}).join('')+'</div>'+
+   '<div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap"><input id="dayTx" placeholder="e.g. Ernakulam today, back at 8 PM  🎤 use the keyboard mic to speak" style="flex:1;min-width:200px;padding:10px;border-radius:10px;border:1px solid #cbd5e1"><button class="btn ghost" type="button" id="dayGo">OK</button></div><p class="small" id="dayMsg" hidden></p>'+brkRow();
+  q('dayGo').onclick=function(){var k=guess(q('dayTx').value);if(k)apply(k);else{var m=q('dayMsg');m.hidden=false;m.textContent='I did not understand. Please tap one of the four buttons.'}};
+  q('dayTx').onkeydown=function(e){if(e.key==='Enter')q('dayGo').onclick()};
+ }
+ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#dayBox [data-day]');if(!b)return;apply(b.dataset.day)});
+ function boot(){draw();if(location.hash==='#dayq')setTimeout(function(){var b=q('dayBox');if(b)b.scrollIntoView({block:'start'})},300)}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(boot,80)});else setTimeout(boot,80);
+ window.addEventListener('hashchange',function(){if(location.hash==='#dayq'){draw();var b=q('dayBox');if(b)b.scrollIntoView({block:'start'})}});
+ window.__dayq={draw:draw,guess:guess};
 })();
 </script>
 </body>

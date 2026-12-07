@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "id": "2026-12-07-music-breaks",
+   "date": "7 Dec 2026",
+   "title": "🎵 Study breaks inside your songs and stories",
+   "text": "Turn it on in the \"What is your day today?\" box. When you listen to songs or stories on any app, the app pauses them every 30 minutes (or 20 / 60), plays 5 minutes of news and GK, and then your song or story comes back by itself."
+  },
+  {
+   "id": "2026-12-07-day-question",
+   "date": "7 Dec 2026",
+   "title": "☀️ \"What is your day today?\"",
+   "text": "At 7:30 AM the app asks about your day: office, Ernakulam travel, working late, or a free day. Tap one, or type or speak it (keyboard mic). The study plan for the day changes to fit."
+  },
+  {
    "id": "2026-12-07-busy-fix",
    "date": "7 Dec 2026",
    "title": "💼 \"Busy with work?\" now also plans your week",

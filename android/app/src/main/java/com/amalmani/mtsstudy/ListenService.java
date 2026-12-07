@@ -9,6 +9,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ServiceInfo;
 import android.media.AudioAttributes;
+import android.media.AudioFocusRequest;
+import android.media.AudioManager;
 import android.media.MediaPlayer;
 import android.media.PlaybackParams;
 import android.media.session.MediaSession;
@@ -35,6 +37,8 @@ public class ListenService extends Service {
 
     private TextToSpeech tts;
     private boolean ready = false, playing = false;
+    private Object focusReq = null;
+    static boolean isPlaying() { return self != null && self.playing; }
     private final ArrayList<String[]> items = new ArrayList<>();
     private int idx = 0;
     private float rate = 0.9f;
@@ -113,9 +117,10 @@ public class ListenService extends Service {
                 idx = Math.max(0, Math.min(in.getIntExtra("start", 0), Math.max(0, items.size() - 1)));
                 rate = in.getFloatExtra("rate", rate);
                 playing = !items.isEmpty();
+                if (playing && in.getBooleanExtra("focus", false)) takeFocus();  // study break: other music pauses, and comes back after
                 if (playing) speakCurrent();
             } else if (A_TOGGLE.equals(a)) {
-                if (playing) { playing = false; tts.stop(); stopMp(); } else if (!items.isEmpty()) { playing = true; speakCurrent(); }
+                if (playing) { playing = false; tts.stop(); stopMp(); dropFocus(); } else if (!items.isEmpty()) { playing = true; speakCurrent(); }
             } else if (A_NEXT.equals(a)) {
                 if (idx + 1 < items.size()) { idx++; playing = true; speakCurrent(); }
             } else if (A_PREV.equals(a)) {
@@ -259,7 +264,32 @@ public class ListenService extends Service {
         }
     }
 
+    private void takeFocus() {
+        try {
+            AudioManager am = (AudioManager) getSystemService(AUDIO_SERVICE);
+            if (am == null) return;
+            if (Build.VERSION.SDK_INT >= 26) {
+                AudioFocusRequest r = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
+                        .setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build()).build();
+                am.requestAudioFocus(r); focusReq = r;
+            } else { am.requestAudioFocus(null, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN_TRANSIENT); focusReq = Boolean.TRUE; }
+        } catch (Exception e) { }
+    }
+
+    private void dropFocus() {
+        if (focusReq == null) return;
+        try {
+            AudioManager am = (AudioManager) getSystemService(AUDIO_SERVICE);
+            if (am != null) {
+                if (Build.VERSION.SDK_INT >= 26 && focusReq instanceof AudioFocusRequest) am.abandonAudioFocusRequest((AudioFocusRequest) focusReq);
+                else am.abandonAudioFocus(null);
+            }
+        } catch (Exception e) { }
+        focusReq = null;
+    }
+
     private void stopForegroundCompat() {
+        dropFocus();
         try { if (Build.VERSION.SDK_INT >= 24) stopForeground(STOP_FOREGROUND_DETACH); else stopForeground(false); } catch (Exception e) { }
     }
 
@@ -271,6 +301,7 @@ public class ListenService extends Service {
         playing = false;
         h.removeCallbacks(clickRun);
         stopMp();
+        dropFocus();
         if (ms != null) try { ms.setActive(false); ms.release(); } catch (Exception e) { }
         if (tts != null) tts.shutdown();
         if (wl != null && wl.isHeld()) wl.release();

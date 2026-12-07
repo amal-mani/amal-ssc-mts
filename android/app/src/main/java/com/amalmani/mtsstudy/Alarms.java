@@ -45,6 +45,39 @@ public class Alarms extends BroadcastReceiver {
             JSONObject b = a.optJSONObject(i);
             if (b != null) schedule(c, am, i, b);
         }
+        scheduleDayQ(c, am);
+        StudyBreak.schedule(c);
+    }
+
+    /** 7:30 AM every day: "What is your day today?" so the app can plan around office, Ernakulam travel or a free day. */
+    static PendingIntent dayQPi(Context c) {
+        return PendingIntent.getBroadcast(c, 150, new Intent(c, Alarms.class).setAction("com.amalmani.mtsstudy.DAYQ"),
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+    }
+
+    static void scheduleDayQ(Context c, AlarmManager am) {
+        Calendar t = Calendar.getInstance();
+        t.set(Calendar.HOUR_OF_DAY, 7); t.set(Calendar.MINUTE, 30); t.set(Calendar.SECOND, 0); t.set(Calendar.MILLISECOND, 0);
+        if (t.getTimeInMillis() <= System.currentTimeMillis() + 1000) t.add(Calendar.DAY_OF_MONTH, 1);
+        try {
+            if (Build.VERSION.SDK_INT >= 23) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), dayQPi(c));
+            else am.set(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), dayQPi(c));
+        } catch (Exception e) { }
+    }
+
+    static void dayQ(Context c) {
+        NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
+        String ch = "day_question";
+        if (Build.VERSION.SDK_INT >= 26 && nm != null && nm.getNotificationChannel(ch) == null)
+            nm.createNotificationChannel(new android.app.NotificationChannel(ch, "Morning question", NotificationManager.IMPORTANCE_DEFAULT));
+        Intent open = new Intent(c, MainActivity.class).putExtra("hash", "dayq")
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        PendingIntent tap = PendingIntent.getActivity(c, 151, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        String text = "Office, Ernakulam travel, working late, or a free day? One tap and the app plans your study for today.";
+        Notification.Builder nb = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(c, ch) : new Notification.Builder(c);
+        nb.setSmallIcon(android.R.drawable.ic_menu_my_calendar).setContentTitle("Good morning, what is your day today? ☀️")
+                .setContentText(text).setStyle(new Notification.BigTextStyle().bigText(text)).setContentIntent(tap).setAutoCancel(true);
+        try { if (nm != null) nm.notify(150, nb.build()); } catch (SecurityException e) { }
     }
 
     static void schedule(Context c, AlarmManager am, int i, JSONObject b) {
@@ -110,6 +143,13 @@ public class Alarms extends BroadcastReceiver {
         if (action.equals(Intent.ACTION_BOOT_COMPLETED) || action.equals("android.intent.action.MY_PACKAGE_REPLACED")) {
             scheduleSaved(c);
             QuickQuiz.schedule(c);
+            return;
+        }
+        if (action.equals(StudyBreak.ACTION)) { StudyBreak.fire(c); return; }
+        if (action.equals("com.amalmani.mtsstudy.DAYQ")) {
+            dayQ(c);
+            AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
+            if (am != null) scheduleDayQ(c, am);
             return;
         }
         String id = intent.getStringExtra("id"), label = intent.getStringExtra("label");

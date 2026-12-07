@@ -129,6 +129,10 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public String audioPack() { return AudioPack.ready(MainActivity.this); }
         @JavascriptInterface
+        public int studyBreak() { return StudyBreak.minutes(MainActivity.this); }
+        @JavascriptInterface
+        public void setStudyBreak(int min) { StudyBreak.set(MainActivity.this, Math.max(0, Math.min(min, 180))); }
+        @JavascriptInterface
         public void audioSync() { AudioPack.sync(MainActivity.this); }
         @JavascriptInterface
         public int version() {
