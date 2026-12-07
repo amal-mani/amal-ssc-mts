@@ -2250,20 +2250,34 @@ const _drawStSg=drawStates;drawStates=function(){_drawStSg.apply(this,arguments)
 let LS={list:[],i:0,name:'',playing:false,rate:+(st.lsRate||0.9)};
 const nativeLS=()=>!!(window.AndroidApp&&AndroidApp.listen);
 const lsItem=(title,text)=>({title:String(title||'').slice(0,200),text:String(text||'').replace(/\s+/g,' ').slice(0,1500)});
+/* audio quiz item: read the question, wait (gap ms) so you can answer in your head, then read the answer */
+const lsQ=(title,text,ans,gap)=>Object.assign(lsItem(title,text),{ans:String(ans||'').replace(/\s+/g,' ').slice(0,800),gap:gap||6000});
+const lsAB='ABCD';
+function lsQuizQ(q,n){const opts=q.o.map((o,i)=>'Option '+lsAB[i]+': '+o).join('. ');
+  return lsQ('Question '+n,String(q.q).replace(/_+/g,' blank ').replace(/[\s:.?]+$/,'')+'? '+opts+'. Think now.','The answer is '+lsAB[q.a]+': '+q.o[q.a]+'. '+(q.e||''),7000)}
+function lsAudioQs(pool,n){return shuffle(pool.filter(q=>(q.s==='GA'||q.s==='English')&&Array.isArray(q.o)&&q.o.length===4&&String(q.q).length<260&&!/\n/.test(q.q))).slice(0,n)}
 function lsLists(){const out=[];
   try{const d=CA&&CA.days&&CA.days[0];if(d)out.push({k:'today',name:'Latest news ('+fmtDate(d.date)+')',list:d.items.map(x=>lsItem(x.title,x.text+(x.gk?' Remember: '+x.gk:'')))})}catch(e){}
   try{(MON.months||[]).forEach((m,i)=>{if(i<6)out.push({k:'m'+i,name:m.name,list:m.items.map(x=>lsItem(x.title,x.text+(x.gk?' Remember: '+x.gk:'')))})});
     if((MON.months||[]).length)out.push({k:'all',name:'All 6 months of news',list:MON.months.flatMap(m=>m.items.map(x=>lsItem(m.name.split(' (')[0]+': '+x.title,x.text)))})}catch(e){}
   try{const d=TOP.daily&&TOP.daily[0];const v=vocabToday();const l=[];if(d)d.items.forEach(x=>l.push(lsItem(SL(x.s)+' trick: '+x.title,x.text)));v.forEach(x=>l.push(lsItem('Word: '+x.w,`${x.w} means ${x.m}. Same as ${x.syn}. Opposite of ${x.ant}. Example: ${x.ex}`)));if(l.length)out.push({k:'tricks',name:"Today's shortcuts and words",list:l})}catch(e){}
   try{const ids=Object.keys(TOP.lessons||{}),done=ids.filter(id=>st.course[id]),use=(done.length?done:ids).slice(-12);const l=use.map(id=>{const L=findL(id),n=TOP.lessons[id];return lsItem((L?L.title:id)+' — class notes',n.points.join('. ')+'. Memory tricks: '+n.tricks.join('. '))});if(l.length)out.push({k:'notes',name:done.length?'Notes of classes I passed':'Class notes',list:l})}catch(e){}
+  try{const d=CA&&CA.days&&CA.days[0];if(d){const l=d.items.map((x,i)=>lsQ('News quiz '+(i+1),(x.cat?x.cat+' news. ':'')+x.title+'. What do you remember about this? Say it in your mind.',x.text+(x.gk?' Remember: '+x.gk:''),6000));out.unshift({k:'caquiz',name:'🧠 Quiz on latest news ('+fmtDate(d.date)+')',list:l})}}catch(e){}
+  try{const qs=lsAudioQs(Q,15);if(qs.length)out.unshift({k:'minimock',name:'📝 Audio mini mock: 15 GK + English questions',list:qs.map((q,i)=>lsQuizQ(q,i+1))})}catch(e){}
+  try{const m=lsAudioQs((st.mistakes||[]).map(id=>Q.find(q=>q.id===id)).filter(Boolean),20);if(m.length)out.push({k:'mistakes',name:'❌ My mistakes (GK + English), as a quiz',list:m.map((q,i)=>lsQuizQ(q,i+1))})}catch(e){}
+  try{/* bus mode: one tap, plays everything one after another */
+    const g=k=>(out.find(x=>x.k===k)||{list:[]}).list,v=vocabToday();
+    const L=[lsItem('Bus mode','Bus mode started. First, the latest news. Then a quiz. Then today\'s words. Keep your phone in your pocket. Use the headset button to pause.')]
+      .concat(g('today').slice(0,10),g('caquiz').slice(0,5),lsAudioQs(Q,8).map((q,i)=>lsQuizQ(q,i+1)),v.map(x=>lsItem('Word: '+x.w,`${x.w} means ${x.m}. Same as ${x.syn}. Opposite of ${x.ant}. Example: ${x.ex}`)),g('mistakes').slice(0,5));
+    if(L.length>1)out.unshift({k:'bus',name:'🚌 Bus mode: news + quiz + words (one tap)',list:L})}catch(e){}
   return out}
 function lsBar(){let b=$('lsBar');if(!LS.list.length){if(b)b.hidden=true;return}
   if(!b){b=document.createElement('div');b.id='lsBar';document.body.appendChild(b)}b.hidden=false;
   b.innerHTML=`<span class="lst">🎧 <b>${esc(LS.name)}</b><br><span class="small">${LS.i+1} of ${LS.list.length}: ${esc((LS.list[LS.i]||{}).title||'')}</span></span>
    <span class="lsb"><button aria-label="Back" data-ls="prev">⏮</button><button aria-label="${LS.playing?'Pause':'Play'}" data-ls="toggle">${LS.playing?'⏸':'▶'}</button><button aria-label="Next" data-ls="next">⏭</button><button aria-label="Speed" data-ls="speed">${LS.rate}×</button><button aria-label="Stop" data-ls="stop">✕</button></span>`;
   b.querySelectorAll('[data-ls]').forEach(x=>x.onclick=()=>lsCmd(x.dataset.ls))}
-function lsWebSpeak(){try{speechSynthesis.cancel()}catch(e){}if(!LS.playing||!LS.list[LS.i])return;const it=LS.list[LS.i],u=new SpeechSynthesisUtterance(it.title+'. '+it.text);u.lang='en-IN';u.rate=LS.rate;
-  const my=LS.i;u.onend=()=>{if(!LS.playing||LS.i!==my)return;if(LS.i+1<LS.list.length){LS.i++;lsWebSpeak()}else{LS.playing=false}lsBar()};try{speechSynthesis.speak(u)}catch(e){}lsBar()}
+function lsWebSpeak(){LS.ansDone=0;try{speechSynthesis.cancel()}catch(e){}if(!LS.playing||!LS.list[LS.i])return;const it=LS.list[LS.i],u=new SpeechSynthesisUtterance(it.title+'. '+it.text);u.lang='en-IN';u.rate=LS.rate;
+  const my=LS.i;u.onend=()=>{if(!LS.playing||LS.i!==my)return;if(it.ans&&!LS.ansDone){LS.ansDone=1;setTimeout(()=>{if(!LS.playing||LS.i!==my)return;const a=new SpeechSynthesisUtterance(it.ans);a.lang='en-IN';a.rate=LS.rate;a.onend=u.onend;try{speechSynthesis.speak(a)}catch(e){}},it.gap||6000);return}LS.ansDone=0;if(LS.i+1<LS.list.length){LS.i++;lsWebSpeak()}else{LS.playing=false}lsBar()};try{speechSynthesis.speak(u)}catch(e){}lsBar()}
 /* current affairs: start at the tapped news and play on to the end of that day, then the older days (up to 7 days) */
 function caPlayFrom(di,i){try{const L=[];CA.days.slice(di,di+7).forEach((d,k)=>d.items.forEach((x,j)=>{if(k===0&&j<i)return;L.push(lsItem(fmtDate(d.date)+': '+x.title,x.text+(x.gk?' Remember: '+x.gk:'')))}));if(L.length)lsPlay({name:'Current affairs from '+fmtDate(CA.days[di].date),list:L},0)}catch(e){}}
 function lsPlay(p,start){LS={list:p.list,i:start||0,name:p.name,playing:true,rate:LS.rate};pxClose();
@@ -2277,7 +2291,7 @@ function lsCmd(c){if(c==='speed'){const r=[0.8,0.9,1,1.2];LS.rate=r[(r.indexOf(L
   else if(c==='stop'){LS.playing=false;LS.list=[];try{speechSynthesis.cancel()}catch(e){}}
   lsBar()}
 window.mtsListenStatus=s=>{if(!s)return;LS.playing=!!s.playing;LS.i=s.i||0;if(s.n===0){LS.list=[]}if(s.rate)LS.rate=Math.round(s.rate*10)/10;lsBar()};
-function lsMenu(){const L=lsLists();pxBox(`<h2>🎧 Listen mode</h2><p class="small">The app reads your notes aloud, like an audiobook. ${nativeLS()?'It keeps playing when the screen is off; use the buttons on your lock screen.':'Keep this window open while it plays.'}</p>
+function lsMenu(){const L=lsLists();pxBox(`<h2>🎧 Listen mode</h2><p class="small">The app reads your notes aloud, like an audiobook. ${nativeLS()?'It keeps playing when the screen is off and goes on to the next part by itself. Headset button: press once to pause or play, twice for next, three times to go back.':'Keep this window open while it plays.'}</p>
   <div style="display:grid;gap:8px;margin-top:10px">${L.map((p,i)=>`<button class="btn ghost" style="justify-content:space-between;display:flex;text-align:left" data-lsp="${i}"><span>${esc(p.name)}</span><span class="small">${p.list.length} parts</span></button>`).join('')||'<p>Nothing to read yet. Open the app with internet once.</p>'}</div>
   <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn ghost" id="lsX">Close</button></div>`);
   $('lsX').onclick=pxClose;$('pxBox').querySelectorAll('[data-lsp]').forEach(b=>b.onclick=()=>lsPlay(L[+b.dataset.lsp],0))}

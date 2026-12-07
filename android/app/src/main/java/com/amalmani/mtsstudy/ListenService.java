@@ -9,6 +9,9 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ServiceInfo;
 import android.media.AudioAttributes;
+import android.media.session.MediaSession;
+import android.media.session.PlaybackState;
+import android.view.KeyEvent;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.IBinder;
@@ -35,6 +38,10 @@ public class ListenService extends Service {
     private float rate = 0.9f;
     private String title = "MTS Study";
     private PowerManager.WakeLock wl;
+    private MediaSession ms;
+    private int clicks = 0;
+    private final android.os.Handler h = new android.os.Handler(android.os.Looper.getMainLooper());
+    private final Runnable clickRun = () -> { int c = clicks; clicks = 0; if (c >= 3) cmd(A_PREV); else if (c == 2) cmd(A_NEXT); else cmd(A_TOGGLE); };
 
     @Override public IBinder onBind(Intent i) { return null; }
 
@@ -44,6 +51,30 @@ public class ListenService extends Service {
         self = this;
         PowerManager pm = (PowerManager) getSystemService(Context.POWER_SERVICE);
         if (pm != null) { wl = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "mts:listen"); wl.setReferenceCounted(false); }
+        try {
+            // headset / earphone buttons: 1 press = play/pause, 2 = next, 3 = back
+            ms = new MediaSession(this, "mts-listen");
+            ms.setCallback(new MediaSession.Callback() {
+                @Override public boolean onMediaButtonEvent(Intent i) {
+                    KeyEvent k = i.getParcelableExtra(Intent.EXTRA_KEY_EVENT);
+                    if (k == null || k.getAction() != KeyEvent.ACTION_DOWN) return true;
+                    int c = k.getKeyCode();
+                    if (c == KeyEvent.KEYCODE_HEADSETHOOK || c == KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE) { clicks++; h.removeCallbacks(clickRun); h.postDelayed(clickRun, 450); }
+                    else if (c == KeyEvent.KEYCODE_MEDIA_PLAY || c == KeyEvent.KEYCODE_MEDIA_PAUSE) cmd(A_TOGGLE);
+                    else if (c == KeyEvent.KEYCODE_MEDIA_NEXT) cmd(A_NEXT);
+                    else if (c == KeyEvent.KEYCODE_MEDIA_PREVIOUS) cmd(A_PREV);
+                    else return super.onMediaButtonEvent(i);
+                    return true;
+                }
+                @Override public void onPlay() { if (!playing) cmd(A_TOGGLE); }
+                @Override public void onPause() { if (playing) cmd(A_TOGGLE); }
+                @Override public void onSkipToNext() { cmd(A_NEXT); }
+                @Override public void onSkipToPrevious() { cmd(A_PREV); }
+                @Override public void onStop() { cmd(A_STOP); }
+            });
+            ms.setFlags(MediaSession.FLAG_HANDLES_MEDIA_BUTTONS | MediaSession.FLAG_HANDLES_TRANSPORT_CONTROLS);
+            ms.setActive(true);
+        } catch (Exception e) { ms = null; }
         tts = new TextToSpeech(this, st -> {
             if (st == TextToSpeech.SUCCESS) {
                 tts.setLanguage(new Locale("en", "IN"));
@@ -71,7 +102,7 @@ public class ListenService extends Service {
                 items.clear();
                 for (int i = 0; i < arr.length(); i++) {
                     JSONObject o = arr.getJSONObject(i);
-                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en")});
+                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000))});
                 }
                 title = in.getStringExtra("name") == null ? "MTS Study" : in.getStringExtra("name");
                 idx = Math.max(0, Math.min(in.getIntExtra("start", 0), Math.max(0, items.size() - 1)));
@@ -110,6 +141,14 @@ public class ListenService extends Service {
             text = it[2] == null || it[2].isEmpty() ? text : it[2];
             ml = false;
         } else if (!ml) tts.setLanguage(new Locale("en", "IN"));
+        if (!ml && it.length > 3 && it[3] != null && !it[3].isEmpty()) {
+            // audio quiz: question, a pause to think, then the answer
+            int gap = 6000; try { gap = Integer.parseInt(it[4]); } catch (Exception e) { }
+            tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "s");
+            tts.playSilentUtterance(Math.max(1000, Math.min(gap, 20000)), TextToSpeech.QUEUE_ADD, "s");
+            tts.speak(it[3], TextToSpeech.QUEUE_ADD, b, "i" + idx);
+            return;
+        }
         if (!ml) { tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "i" + idx); return; }
         // Malayalam: one sentence at a time with a short pause, so it sounds like a person talking
         String[] parts = text.split("(?<=[.!?])\\s+");
@@ -157,7 +196,12 @@ public class ListenService extends Service {
           .addAction(new Notification.Action.Builder(playing ? android.R.drawable.ic_media_pause : android.R.drawable.ic_media_play, playing ? "Pause" : "Play", act(A_TOGGLE, 12)).build())
           .addAction(new Notification.Action.Builder(android.R.drawable.ic_media_next, "Next", act(A_NEXT, 13)).build())
           .addAction(new Notification.Action.Builder(android.R.drawable.ic_menu_close_clear_cancel, "Stop", act(A_STOP, 14)).build())
-          .setStyle(new Notification.MediaStyle().setShowActionsInCompactView(0, 1, 2));
+          .setStyle(ms != null ? new Notification.MediaStyle().setMediaSession(ms.getSessionToken()).setShowActionsInCompactView(0, 1, 2) : new Notification.MediaStyle().setShowActionsInCompactView(0, 1, 2));
+        if (ms != null) try {
+            ms.setPlaybackState(new PlaybackState.Builder()
+                .setActions(PlaybackState.ACTION_PLAY | PlaybackState.ACTION_PAUSE | PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SKIP_TO_NEXT | PlaybackState.ACTION_SKIP_TO_PREVIOUS | PlaybackState.ACTION_STOP)
+                .setState(playing ? PlaybackState.STATE_PLAYING : PlaybackState.STATE_PAUSED, idx, rate).build());
+        } catch (Exception e) { }
         Notification n = nb.build();
         try {
             if (playing) {
@@ -179,9 +223,14 @@ public class ListenService extends Service {
         try { if (Build.VERSION.SDK_INT >= 24) stopForeground(STOP_FOREGROUND_DETACH); else stopForeground(false); } catch (Exception e) { }
     }
 
+    /** run a command from the headset as if a notification button was pressed */
+    private void cmd(String a) { onStartCommand(new Intent(this, ListenService.class).setAction(a), 0, 0); }
+
     @Override
     public void onDestroy() {
         playing = false;
+        h.removeCallbacks(clickRun);
+        if (ms != null) try { ms.setActive(false); ms.release(); } catch (Exception e) { }
         if (tts != null) tts.shutdown();
         if (wl != null && wl.isHeld()) wl.release();
         NotificationManager nm = (NotificationManager) getSystemService(NOTIFICATION_SERVICE);
