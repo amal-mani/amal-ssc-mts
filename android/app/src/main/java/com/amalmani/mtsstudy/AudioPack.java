@@ -23,27 +23,43 @@ class AudioPack {
 
     static File dir(Context c) { File d = new File(c.getFilesDir(), "audio"); d.mkdirs(); return d; }
 
-    /** The ready pack (with full file paths), or "" if it is not fully downloaded yet. */
+    /**
+     * The pack (with full file paths) holding only the items whose mp3 files are all on the phone,
+     * or "" if none are. So a half-downloaded pack still plays what it has, instead of nothing.
+     */
     static String ready(Context c) {
         try {
             File f = new File(dir(c), "pack.json");
             if (!f.exists()) return "";
             JSONObject p = new JSONObject(read(new FileInputStream(f)));
-            JSONArray items = p.getJSONArray("items");
+            JSONArray items = p.getJSONArray("items"), ok = new JSONArray();
             for (int i = 0; i < items.length(); i++) {
-                JSONArray parts = items.getJSONObject(i).getJSONArray("parts");
-                for (int k = 0; k < parts.length(); k++) {
+                JSONObject it = items.getJSONObject(i);
+                JSONArray parts = it.getJSONArray("parts");
+                boolean all = parts.length() > 0;
+                for (int k = 0; k < parts.length() && all; k++) {
                     JSONObject x = parts.getJSONObject(k);
                     File m = new File(dir(c), x.getString("file"));
-                    if (!m.exists()) return "";
-                    x.put("path", m.getAbsolutePath());
+                    if (!m.exists() || m.length() == 0) all = false;
+                    else x.put("path", m.getAbsolutePath());
                 }
+                if (all) ok.put(it);
             }
+            if (ok.length() == 0) return "";
+            p.put("items", ok);
             return p.toString();
         } catch (Exception e) { return ""; }
     }
 
-    /** Download today's pack in the background (only the files we do not have yet). */
+    /** "have/total" mp3 files of the newest pack, for the Listen mode screen; "" if not known yet. */
+    static volatile String status = "";
+
+    /**
+     * Download today's pack in the background (only the files we do not have yet).
+     * One failed file no longer stops the rest: each file gets two tries, and the pack is saved
+     * even when a few files are missing, so the downloaded parts play. Old files are removed
+     * only when the new pack is complete.
+     */
     static void sync(Context ctx) {
         if (busy) return;
         busy = true;
@@ -55,24 +71,41 @@ class AudioPack {
                 JSONArray items = p.getJSONArray("items");
                 HashSet<String> keep = new HashSet<>();
                 keep.add("pack.json");
+                int total = 0, have = 0;
                 for (int i = 0; i < items.length(); i++) {
                     JSONArray parts = items.getJSONObject(i).getJSONArray("parts");
                     for (int k = 0; k < parts.length(); k++) {
                         String name = parts.getJSONObject(k).getString("file");
                         if (!name.matches("[0-9a-f]{16}\\.mp3")) continue;
                         keep.add(name);
+                        total++;
                         File m = new File(dir(c), name);
-                        if (m.exists() && m.length() > 0) continue;
-                        File tmp = new File(dir(c), name + ".part");
-                        try (OutputStream o = new FileOutputStream(tmp)) { o.write(get(BASE + name)); }
-                        tmp.renameTo(m);
+                        if (m.exists() && m.length() > 0) { have++; status = have + "/" + total; continue; }
+                        for (int t = 0; t < 2 && !(m.exists() && m.length() > 0); t++) {
+                            try {
+                                File tmp = new File(dir(c), name + ".part");
+                                try (OutputStream o = new FileOutputStream(tmp)) { o.write(get(BASE + name)); }
+                                if (tmp.length() > 0) tmp.renameTo(m); else tmp.delete();
+                            } catch (Exception e) {
+                                try { Thread.sleep(1500); } catch (InterruptedException x) { }
+                            }
+                        }
+                        if (m.exists() && m.length() > 0) have++;
+                        status = have + "/" + total;
                     }
                 }
-                File pf = new File(dir(c), "pack.json.part");
-                try (OutputStream o = new FileOutputStream(pf)) { o.write(json.getBytes("UTF-8")); }
-                pf.renameTo(new File(dir(c), "pack.json"));
-                File[] all = dir(c).listFiles();
-                if (all != null) for (File f : all) if (!keep.contains(f.getName())) f.delete();
+                status = have + "/" + total;
+                boolean complete = have == total && total > 0;
+                // a partial new pack replaces the old one only when the old one has nothing to play
+                if (complete || ready(c).isEmpty()) {
+                    File pf = new File(dir(c), "pack.json.part");
+                    try (OutputStream o = new FileOutputStream(pf)) { o.write(json.getBytes("UTF-8")); }
+                    pf.renameTo(new File(dir(c), "pack.json"));
+                }
+                if (complete) {
+                    File[] all = dir(c).listFiles();
+                    if (all != null) for (File f : all) if (!keep.contains(f.getName())) f.delete();
+                }
             } catch (Exception e) {
             } finally { busy = false; }
         }).start();

@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-09-bus-voice-fix",
+   "date": "9 Dec 2026",
+   "title": "🎙️ Bus mode natural voice: fixed",
+   "text": "The natural voice now plays the parts already on your phone, even if the download is not finished. If one file cannot play, that part is read by the phone voice instead of staying silent. Listen mode also tells you when the natural voice is still downloading."
+  },
+  {
    "id": "2026-12-07-work-quiet",
    "date": "7 Dec 2026",
    "title": "💼 Tell the app your work, and it keeps quiet",

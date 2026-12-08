@@ -138,6 +138,9 @@ public class MainActivity extends Activity {
         public void setStudyBreak(int min) { StudyBreak.set(MainActivity.this, Math.max(0, Math.min(min, 180))); }
         @JavascriptInterface
         public void audioSync() { AudioPack.sync(MainActivity.this); }
+        /** "have/total" files of today's natural-voice pack, so the Listen screen can say it is still downloading. */
+        @JavascriptInterface
+        public String audioStatus() { return AudioPack.status; }
         @JavascriptInterface
         public int version() {
             try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return 0; }
@@ -221,6 +224,9 @@ public class MainActivity extends Activity {
             });
         }
     }
+
+    /** coming back to the app also finishes or refreshes the natural-voice download */
+    @Override protected void onResume() { super.onResume(); AudioPack.sync(this); }
 
     @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
     @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }

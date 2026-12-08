@@ -49,6 +49,7 @@ public class ListenService extends Service {
     private MediaPlayer mp;
     private final android.os.Handler hp = new android.os.Handler(android.os.Looper.getMainLooper());
     private int gen = 0;
+    private boolean pendingTts = false;
     private final android.os.Handler h = new android.os.Handler(android.os.Looper.getMainLooper());
     private final Runnable clickRun = () -> { int c = clicks; clicks = 0; if (c >= 3) cmd(A_PREV); else if (c == 2) cmd(A_NEXT); else cmd(A_TOGGLE); };
 
@@ -89,7 +90,8 @@ public class ListenService extends Service {
                 tts.setLanguage(new Locale("en", "IN"));
                 tts.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build());
                 ready = true;
-                if (playing) speakCurrent();
+                if (playing && pendingTts) speakTts();
+                else if (playing && !curHasFiles()) speakCurrent();
             }
         });
         tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
@@ -159,9 +161,21 @@ public class ListenService extends Service {
             mp.prepare();
             if (Build.VERSION.SDK_INT >= 23) try { mp.setPlaybackParams(new PlaybackParams().setSpeed(Math.max(0.7f, Math.min(rate / 0.9f, 1.5f)))); } catch (Exception e) { }
             mp.setOnCompletionListener(m -> hp.postDelayed(() -> playParts(parts, k + 1, my), pause));
-            mp.setOnErrorListener((m, a, b) -> { hp.postDelayed(() -> playParts(parts, k + 1, my), 200); return true; });
+            mp.setOnErrorListener((m, a, b) -> { hp.post(() -> { if (my == gen && playing) fallback(); }); return true; });
             mp.start();
-        } catch (Exception e) { hp.postDelayed(() -> playParts(parts, k + 1, my), 200); }
+        } catch (Exception e) { hp.post(() -> { if (my == gen && playing) fallback(); }); }
+    }
+
+    private boolean curHasFiles() {
+        if (items.isEmpty()) return false;
+        String[] cur = items.get(idx);
+        return cur.length > 5 && cur[5] != null && cur[5].startsWith("[");
+    }
+
+    /** the natural-voice file could not play: read this part of Bus mode with the phone's own voice */
+    private void fallback() {
+        stopMp();
+        speakTts();
     }
 
     private void speakCurrent() {
@@ -170,11 +184,19 @@ public class ListenService extends Service {
         stopMp();
         update();
         String[] cur = items.get(idx);
+        pendingTts = false;
         if (cur.length > 5 && cur[5] != null && cur[5].startsWith("[")) {
             try { tts.stop(); } catch (Exception e) { }
             try { playParts(new JSONArray(cur[5]), 0, gen); return; } catch (Exception e) { }
         }
-        if (!ready) return;
+        speakTts();
+    }
+
+    /** read the current item with the phone's text-to-speech voice */
+    private void speakTts() {
+        if (items.isEmpty()) return;
+        if (!ready) { pendingTts = true; return; }
+        pendingTts = false;
         String[] it = items.get(idx);
         tts.setSpeechRate(rate);
         Bundle b = new Bundle();
