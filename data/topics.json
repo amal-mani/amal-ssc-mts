@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "daily": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Relative speed",
+     "text": "Opposite directions: add the speeds. Same direction: subtract the smaller from the bigger."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Total in a row",
+     "text": "Total = rank from top + rank from bottom − 1. Example: 7th and 14th → 20."
+    },
+    {
+     "s": "English",
+     "title": "Look forward to + -ing",
+     "text": "Say \"I look forward to meeting you\", not \"to meet you\". Also: object to doing, used to doing."
+    },
+    {
+     "s": "GA",
+     "title": "Classical dances",
+     "text": "Kathakali, Mohiniyattam: Kerala. Bharatanatyam: Tamil Nadu. Kuchipudi: Andhra Pradesh. Odissi: Odisha. Kathak: Uttar Pradesh. Sattriya: Assam. Manipuri: Manipur."
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "items": [

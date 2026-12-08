@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-09",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Simple interest",
+     "q": "Simple interest on ₹5,000 at 6% for 2 years is:",
+     "o": [
+      "₹600",
+      "₹300",
+      "₹5,600",
+      "₹1,200"
+     ],
+     "a": 0,
+     "e": "5000 × 6 × 2 ÷ 100 = 600.",
+     "ml": "= 600.",
+     "w": [
+      "",
+      "One year.",
+      "That is the amount.",
+      "Double."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "A watch marked ₹1,500 is sold at 20% off. Selling price:",
+     "o": [
+      "₹1,200",
+      "₹1,300",
+      "₹300",
+      "₹1,800"
+     ],
+     "a": 0,
+     "e": "80% of 1500 = 1200.",
+     "ml": "1500 − 300 = 1200.",
+     "w": [
+      "",
+      "Wrong.",
+      "That is the discount.",
+      "That is a 20% rise."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Mixture",
+     "q": "Equal amounts of tea at ₹60/kg and ₹40/kg are mixed. Price per kg of the mixture:",
+     "o": [
+      "₹50",
+      "₹100",
+      "₹45",
+      "₹55"
+     ],
+     "a": 0,
+     "e": "Equal amounts → average: (60 + 40) ÷ 2 = 50.",
+     "ml": "(60 + 40) ÷ 2 = 50.",
+     "w": [
+      "",
+      "Sum.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Algebra",
+     "q": "If 3x − 4 = 20, then x = ?",
+     "o": [
+      "8",
+      "16",
+      "24",
+      "6"
+     ],
+     "a": 0,
+     "e": "3x = 24, so x = 8.",
+     "ml": "3x = 24 → x = 8.",
+     "w": [
+      "",
+      "Wrong.",
+      "That is 3x.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and trains",
+     "q": "Two trains go the same way at 60 km/h and 45 km/h. Their relative speed is:",
+     "o": [
+      "15 km/h",
+      "105 km/h",
+      "52.5 km/h",
+      "60 km/h"
+     ],
+     "a": 0,
+     "e": "Same direction: subtract. 60 − 45 = 15.",
+     "ml": "60 − 45 = 15.",
+     "w": [
+      "",
+      "Opposite directions.",
+      "Average.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Dictionary order",
+     "q": "Which comes last in dictionary order: Mother, Motion, Motor, Mouse?",
+     "o": [
+      "Mouse",
+      "Motor",
+      "Motion",
+      "Mother"
+     ],
+     "a": 0,
+     "e": "Order: Mother, Motion, Motor, Mouse.",
+     "ml": "Mouse.",
+     "w": [
+      "",
+      "Third.",
+      "Second.",
+      "First."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If FISH is written as GJTI, how is BIRD written?",
+     "o": [
+      "CJSE",
+      "AHQC",
+      "CJSF",
+      "BJSE"
+     ],
+     "a": 0,
+     "e": "Each letter moves 1 forward: B→C, I→J, R→S, D→E.",
+     "ml": "+1: CJSE.",
+     "w": [
+      "",
+      "−1.",
+      "D+1 is E.",
+      "B was not changed."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Alphabet series",
+     "q": "Find the next: B, D, G, K, ?",
+     "o": [
+      "P",
+      "O",
+      "N",
+      "Q"
+     ],
+     "a": 0,
+     "e": "Gaps grow: +2, +3, +4, +5. K + 5 = P.",
+     "ml": "+5: P.",
+     "w": [
+      "",
+      "+4.",
+      "+3.",
+      "+6."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Order and ranking",
+     "q": "Raju is 7th from the top and 14th from the bottom. How many students are in the class?",
+     "o": [
+      "20",
+      "21",
+      "19",
+      "22"
+     ],
+     "a": 0,
+     "e": "7 + 14 − 1 = 20.",
+     "ml": "7 + 14 − 1 = 20.",
+     "w": [
+      "",
+      "Forgot −1.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Mirror image",
+     "q": "In a mirror, which of these letters looks the same?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "e": "A is symmetric left-to-right, so it looks the same in a mirror.",
+     "ml": "A.",
+     "w": [
+      "",
+      "B flips.",
+      "C flips.",
+      "D flips."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the error: \"Neither Ravi nor his friends was present.\"",
+     "o": [
+      "was present",
+      "Neither Ravi",
+      "nor his friends",
+      "No error"
+     ],
+     "a": 0,
+     "e": "With neither…nor, the verb agrees with the nearer subject \"friends\": were.",
+     "ml": "were present.",
+     "w": [
+      "",
+      "Correct.",
+      "Correct.",
+      "There is an error."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the error: \"The committee have given their report yesterday.\"",
+     "o": [
+      "have given",
+      "The committee",
+      "their report",
+      "yesterday"
+     ],
+     "a": 0,
+     "e": "With a past time like \"yesterday\", use the simple past: gave.",
+     "ml": "gave.",
+     "w": [
+      "",
+      "Correct.",
+      "Fine here.",
+      "Correct."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Cloze test",
+     "q": "Fill in: \"The doctor advised him ____ smoking.\"",
+     "o": [
+      "to give up",
+      "giving up",
+      "give up",
+      "gave up"
+     ],
+     "a": 0,
+     "e": "\"Advise someone to do\".",
+     "ml": "to give up.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idioms",
+     "q": "The idiom \"to hit the books\" means:",
+     "o": [
+      "To study hard",
+      "To hit someone with a book",
+      "To sell books",
+      "To read slowly"
+     ],
+     "a": 0,
+     "e": "It means to study seriously.",
+     "ml": "കഠിനമായി പഠിക്കുക.",
+     "w": [
+      "",
+      "Not literal.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Spelling",
+     "q": "Choose the correctly spelt word (necessary): N…",
+     "o": [
+      "Necessary",
+      "Neccessary",
+      "Necessery",
+      "Nesessary"
+     ],
+     "a": 0,
+     "e": "One c, double s: ne-C-e-SS-ary.",
+     "ml": "Necessary.",
+     "w": [
+      "",
+      "Only one c.",
+      "It is -ary.",
+      "Uses c, not s."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Static GK",
+     "q": "Mohiniyattam is a classical dance of:",
+     "o": [
+      "Kerala",
+      "Karnataka",
+      "Tamil Nadu",
+      "Odisha"
+     ],
+     "a": 0,
+     "e": "Mohiniyattam is from Kerala.",
+     "ml": "കേരളം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Bharatanatyam.",
+      "Odissi."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Static GK",
+     "q": "Ustad Bismillah Khan is linked with which instrument?",
+     "o": [
+      "Shehnai",
+      "Sitar",
+      "Sarod",
+      "Veena"
+     ],
+     "a": 0,
+     "e": "Bismillah Khan was the great shehnai player.",
+     "ml": "ഷെഹ്നായി.",
+     "w": [
+      "",
+      "Ravi Shankar.",
+      "Amjad Ali Khan.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "Article 40 asks the State to organise:",
+     "o": [
+      "Village panchayats",
+      "Free legal aid",
+      "Uniform Civil Code",
+      "Labour welfare"
+     ],
+     "a": 0,
+     "e": "Article 40: organisation of village panchayats.",
+     "ml": "ഗ്രാമപഞ്ചായത്ത്.",
+     "w": [
+      "",
+      "Article 39A.",
+      "Article 44.",
+      "Article 43."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "Loktak Lake, famous for floating islands (phumdis), is in:",
+     "o": [
+      "Manipur",
+      "Assam",
+      "Meghalaya",
+      "Mizoram"
+     ],
+     "a": 0,
+     "e": "Loktak Lake is in Manipur.",
+     "ml": "മണിപ്പൂർ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs",
+     "q": "In Dec 2026, Lok Sabha Speaker Om Birla started training for which batch of IRS officers at NADT Nagpur?",
+     "o": [
+      "80th",
+      "77th",
+      "75th",
+      "100th"
+     ],
+     "a": 0,
+     "e": "The 80th IRS batch.",
+     "ml": "80-ാം ബാച്ച്.",
+     "w": [
+      "",
+      "The 77th IRS (Customs) met the President.",
+      "Wrong.",
+      "Wrong."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "title": "Daily mock",
@@ -1621,412 +2027,6 @@
       "C: scurvy.",
       "D: rickets.",
       "K: blood does not clot."
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Daily mock",
-   "q": [
-    {
-     "s": "Quant",
-     "t": "HCF and LCM",
-     "q": "The HCF of 24 and 36 is:",
-     "o": [
-      "12",
-      "6",
-      "72",
-      "4"
-     ],
-     "a": 0,
-     "e": "24 = 12 × 2, 36 = 12 × 3. HCF = 12.",
-     "ml": "HCF = 12.",
-     "w": [
-      "",
-      "6 is not the highest.",
-      "72 is the LCM.",
-      "4 is not the highest."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Boat and stream",
-     "q": "Boat 15 km/h in still water, stream 3 km/h. Downstream speed?",
-     "o": [
-      "18 km/h",
-      "12 km/h",
-      "45 km/h",
-      "5 km/h"
-     ],
-     "a": 0,
-     "e": "Downstream = 15 + 3 = 18.",
-     "ml": "15 + 3 = 18.",
-     "w": [
-      "",
-      "12 is upstream.",
-      "45 is 15 × 3.",
-      "5 is 15 ÷ 3."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Interest",
-     "q": "SI on ₹4000 at 10% for 2 years is:",
-     "o": [
-      "₹800",
-      "₹400",
-      "₹840",
-      "₹80"
-     ],
-     "a": 0,
-     "e": "4000 × 10 × 2 ÷ 100 = 800.",
-     "ml": "= 800.",
-     "w": [
-      "",
-      "400 is one year.",
-      "840 is compound interest.",
-      "80 is wrong."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Simplification",
-     "q": "55² = ?",
-     "o": [
-      "3025",
-      "2525",
-      "3125",
-      "3005"
-     ],
-     "a": 0,
-     "e": "5 × 6 = 30, then 25: 3025.",
-     "ml": "5 × 6 = 30 → 3025.",
-     "w": [
-      "",
-      "Front part wrong.",
-      "100 too high.",
-      "Last two digits are 25."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Ratio and partnership",
-     "q": "₹1200 is shared between A and B in the ratio 1 : 3. B gets:",
-     "o": [
-      "₹900",
-      "₹300",
-      "₹400",
-      "₹800"
-     ],
-     "a": 0,
-     "e": "B = 3/4 × 1200 = 900.",
-     "ml": "3/4 × 1200 = 900.",
-     "w": [
-      "",
-      "300 is A's share.",
-      "400 is 1/3.",
-      "800 is 2/3."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Mathematical operations",
-     "q": "If + means × and × means +, then 6 + 3 × 2 = ?",
-     "o": [
-      "20",
-      "24",
-      "11",
-      "36"
-     ],
-     "a": 0,
-     "e": "Change: 6 × 3 + 2 = 18 + 2 = 20.",
-     "ml": "6×3 + 2 = 20.",
-     "w": [
-      "",
-      "24 is 6 × (3 + 1).",
-      "11 is 6 + 3 + 2.",
-      "36 is 6 × 3 × 2."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Venn diagram",
-     "q": "Which diagram fits: Fruits, Mangoes, Vegetables?",
-     "o": [
-      "Mangoes inside Fruits; Vegetables separate",
-      "All three separate",
-      "Fruits inside Mangoes",
-      "All overlap"
-     ],
-     "a": 0,
-     "e": "All mangoes are fruits. Fruits and vegetables are separate groups.",
-     "ml": "Fruits-നുള്ളിൽ Mangoes.",
-     "w": [
-      "",
-      "Mangoes are fruits.",
-      "Wrong way round.",
-      "Vegetables are not fruits."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Direction",
-     "q": "Ravi walks 10 m north, turns right and walks 10 m, then turns right again and walks 10 m. Which way is he facing?",
-     "o": [
-      "South",
-      "North",
-      "East",
-      "West"
-     ],
-     "a": 0,
-     "e": "North → right → East → right → South.",
-     "ml": "തെക്ക്.",
-     "w": [
-      "",
-      "He turned twice.",
-      "East was after one turn.",
-      "West is a left turn."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Odd one out",
-     "q": "Find the odd one: Tiger, Lion, Cow, Leopard",
-     "o": [
-      "Cow",
-      "Tiger",
-      "Lion",
-      "Leopard"
-     ],
-     "a": 0,
-     "e": "Tiger, lion and leopard are wild cats. A cow is a domestic animal.",
-     "ml": "പശു വളർത്തുമൃഗം.",
-     "w": [
-      "",
-      "Tiger is a wild cat.",
-      "Lion is a wild cat.",
-      "Leopard is a wild cat."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Ranking",
-     "q": "In a class of 35, Mini is 10th from the top. Her rank from the bottom is:",
-     "o": [
-      "26th",
-      "25th",
-      "24th",
-      "27th"
-     ],
-     "a": 0,
-     "e": "35 − 10 + 1 = 26.",
-     "ml": "35 − 10 + 1 = 26.",
-     "w": [
-      "",
-      "You forgot +1.",
-      "You subtracted 1.",
-      "You added 2."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Vocabulary",
-     "q": "A place where horses are kept is a:",
-     "o": [
-      "Stable",
-      "Kennel",
-      "Aviary",
-      "Den"
-     ],
-     "a": 0,
-     "e": "Horses are kept in a stable.",
-     "ml": "കുതിരാലയം = Stable.",
-     "w": [
-      "",
-      "Kennel is for dogs.",
-      "Aviary is for birds.",
-      "Den is for wild animals."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Synonyms",
-     "q": "Choose the synonym of FAMOUS.",
-     "o": [
-      "Well-known",
-      "Unknown",
-      "Poor",
-      "Shy"
-     ],
-     "a": 0,
-     "e": "Famous means known by many people.",
-     "ml": "Famous = പ്രശസ്തൻ.",
-     "w": [
-      "",
-      "Unknown is the opposite.",
-      "Poor is different.",
-      "Shy is different."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Antonyms",
-     "q": "Choose the antonym of ASCEND.",
-     "o": [
-      "Descend",
-      "Climb",
-      "Rise",
-      "Lift"
-     ],
-     "a": 0,
-     "e": "Ascend = go up. Descend = go down.",
-     "ml": "Ascend ↔ Descend.",
-     "w": [
-      "",
-      "Climb is close.",
-      "Rise is close.",
-      "Lift is close."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Fill in the blanks",
-     "q": "She is married ____ a doctor.",
-     "o": [
-      "to",
-      "with",
-      "by",
-      "for"
-     ],
-     "a": 0,
-     "e": "We say \"married to\".",
-     "ml": "married to.",
-     "w": [
-      "",
-      "\"With\" is a common mistake.",
-      "\"By\" is wrong.",
-      "\"For\" is wrong."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Spelling",
-     "q": "Choose the correctly spelt word (calendar): C…",
-     "o": [
-      "Calendar",
-      "Calender",
-      "Calandar",
-      "Callendar"
-     ],
-     "a": 0,
-     "e": "Calendar ends in -dar.",
-     "ml": "Calendar — -dar.",
-     "w": [
-      "",
-      "It ends in -dar, not -der.",
-      "The middle is -len-.",
-      "One l only."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Awards and honours",
-     "q": "The highest award for sports persons in India is the:",
-     "o": [
-      "Major Dhyan Chand Khel Ratna",
-      "Arjuna Award",
-      "Dronacharya Award",
-      "Padma Shri"
-     ],
-     "a": 0,
-     "e": "Khel Ratna is the highest sports honour.",
-     "ml": "ഖേൽ രത്ന.",
-     "w": [
-      "",
-      "Arjuna is the second level.",
-      "Dronacharya is for coaches.",
-      "Padma Shri is a civilian award."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Geography",
-     "q": "The Eight Degree Channel separates:",
-     "o": [
-      "Minicoy and Maldives",
-      "India and Sri Lanka",
-      "Andaman and Nicobar",
-      "Lakshadweep and Kerala"
-     ],
-     "a": 0,
-     "e": "The Eight Degree Channel lies between Minicoy (Lakshadweep) and the Maldives.",
-     "ml": "മിനിക്കോയ്–മാലിദ്വീപ്.",
-     "w": [
-      "",
-      "Palk Strait separates India and Sri Lanka.",
-      "The Ten Degree Channel separates Andaman and Nicobar.",
-      "Not this one."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Science",
-     "q": "Which gas do plants take in to make food?",
-     "o": [
-      "Carbon dioxide",
-      "Oxygen",
-      "Nitrogen",
-      "Hydrogen"
-     ],
-     "a": 0,
-     "e": "Plants use carbon dioxide, water and sunlight to make food (photosynthesis).",
-     "ml": "കാർബൺ ഡൈ ഓക്സൈഡ്.",
-     "w": [
-      "",
-      "Plants give out oxygen.",
-      "Nitrogen is taken from soil, not for food-making.",
-      "Hydrogen is wrong."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Current affairs",
-     "q": "UNDP's HDR 2026 puts India in which human development group for the first time?",
-     "o": [
-      "High",
-      "Very high",
-      "Medium",
-      "Low"
-     ],
-     "a": 0,
-     "e": "India's HDI is 0.700, which is in the \"high\" group.",
-     "ml": "High.",
-     "w": [
-      "",
-      "Very high starts at 0.800.",
-      "India was earlier in Medium.",
-      "Low is wrong."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Current affairs",
-     "q": "Navy Day in India is on:",
-     "o": [
-      "4 December",
-      "15 January",
-      "8 October",
-      "1 December"
-     ],
-     "a": 0,
-     "e": "Navy Day marks Operation Trident (4 December 1971).",
-     "ml": "ഡിസംബർ 4.",
-     "w": [
-      "",
-      "15 January is Army Day.",
-      "8 October is Air Force Day.",
-      "1 December is BSF Raising Day."
      ]
     }
    ]
