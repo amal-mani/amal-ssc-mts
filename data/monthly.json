@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 7 Dec)",
+   "name": "December 2026 (till 8 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -185,66 +185,29 @@
      "cat": "States",
      "title": "Ladakh hill council polls",
      "text": "Congress 50 of 100 seats."
+    },
+    {
+     "cat": "Polity",
+     "title": "132nd Amendment ratification",
+     "text": "AP, Assam, Bihar, MP, Manipur ratified on 7 Dec."
+    },
+    {
+     "cat": "International",
+     "title": "India–EU FTA",
+     "text": "To be signed in Brussels, 16–17 Dec."
+    },
+    {
+     "cat": "States",
+     "title": "Kerala anti-ragging Bill",
+     "text": "Sidharthan Anti-Ragging Bill passed unanimously."
+    },
+    {
+     "cat": "Appointments",
+     "title": "ONGC Chairman",
+     "text": "Sunil Kumar from 7 Dec."
     }
    ],
    "quiz": [
-    {
-     "q": "Which port became India's fastest to handle 1 million TEUs in a year?",
-     "o": [
-      "Vizhinjam",
-      "Kochi",
-      "Mundra",
-      "Chennai"
-     ],
-     "a": 0,
-     "e": "Vizhinjam (Kerala) did it in ten months.",
-     "t": "Current affairs",
-     "ml": "വിഴിഞ്ഞം.",
-     "w": [
-      "",
-      "Kochi is a different port.",
-      "Mundra is in Gujarat.",
-      "Chennai is in Tamil Nadu."
-     ]
-    },
-    {
-     "q": "Who was elected President of the Indian Olympic Association in December 2026?",
-     "o": [
-      "Gagan Narang",
-      "P.T. Usha",
-      "Abhinav Bindra",
-      "Anju Bobby George"
-     ],
-     "a": 0,
-     "e": "Gagan Narang was elected unopposed.",
-     "t": "Current affairs",
-     "ml": "ഗഗൻ നാരംഗ്.",
-     "w": [
-      "",
-      "P.T. Usha was the earlier President.",
-      "Bindra is not IOA President.",
-      "Anju Bobby George is Vice-President."
-     ]
-    },
-    {
-     "q": "Which state won Gold among states at IITF 2026?",
-     "o": [
-      "Tamil Nadu",
-      "Kerala",
-      "Madhya Pradesh",
-      "Tripura"
-     ],
-     "a": 0,
-     "e": "Tamil Nadu won Gold, Kerala Silver, MP Bronze.",
-     "t": "Current affairs",
-     "ml": "തമിഴ്നാട്.",
-     "w": [
-      "",
-      "Kerala won Silver.",
-      "MP won Bronze.",
-      "Tripura got a Commendation."
-     ]
-    },
     {
      "q": "In December 2026, the RBI raised the repo rate to:",
      "o": [
@@ -415,6 +378,63 @@
       "Wrong.",
       "Wrong."
      ]
+    },
+    {
+     "q": "Which five States ratified the 132nd Amendment on 7 December 2026?",
+     "o": [
+      "AP, Assam, Bihar, MP, Manipur",
+      "Kerala, TN, Goa, Punjab, Assam",
+      "UP, Bihar, Goa, Sikkim, Manipur",
+      "Gujarat, MP, Assam, Bihar, Goa"
+     ],
+     "a": 0,
+     "e": "Andhra Pradesh, Assam, Bihar, Madhya Pradesh and Manipur.",
+     "t": "Current affairs",
+     "ml": "AP, അസം, ബിഹാർ, MP, മണിപ്പൂർ.",
+     "w": [
+      "",
+      "Wrong set.",
+      "Wrong set.",
+      "Wrong set."
+     ]
+    },
+    {
+     "q": "India and the EU will sign their FTA in:",
+     "o": [
+      "Brussels",
+      "Paris",
+      "Berlin",
+      "New Delhi"
+     ],
+     "a": 0,
+     "e": "Signing is set for Brussels, 16–17 December.",
+     "t": "Current affairs",
+     "ml": "ബ്രസ്സൽസ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Kerala's new anti-ragging Bill is named after:",
+     "o": [
+      "J.S. Sidharthan",
+      "A.P.J. Abdul Kalam",
+      "K.R. Narayanan",
+      "Sree Narayana Guru"
+     ],
+     "a": 0,
+     "e": "It is named after J.S. Sidharthan, a veterinary student from Pookode.",
+     "t": "Current affairs",
+     "ml": "സിദ്ധാർഥൻ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
     }
    ],
    "sources": [
@@ -473,6 +493,10 @@
     {
      "name": "QuestionPaper4Exam, Daily Current Affairs 7 December 2026",
      "url": "https://questionpaper4exam.com/daily-current-affairs-7-december-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 8 December 2026",
+     "url": "https://cracktarget.com/current-affairs-8-december-2026/"
     }
    ],
    "videos": [

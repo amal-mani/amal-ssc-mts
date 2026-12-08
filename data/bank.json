@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -22726,6 +22726,72 @@
    ],
    "id": "bk-20261208-65",
    "added": "2026-12-08"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Pookode, linked to Kerala's new anti-ragging Bill, is in which district?",
+   "o": [
+    "Wayanad",
+    "Kottayam",
+    "Idukki",
+    "Kannur"
+   ],
+   "a": 0,
+   "e": "Pookode is in Wayanad, Kerala.",
+   "ml": "വയനാട്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261209-1",
+   "added": "2026-12-09"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Jagtial district, which issued a Nipah advisory in December 2026, is in:",
+   "o": [
+    "Telangana",
+    "Andhra Pradesh",
+    "Karnataka",
+    "Maharashtra"
+   ],
+   "a": 0,
+   "e": "Jagtial is a district of Telangana.",
+   "ml": "തെലങ്കാന.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261209-2",
+   "added": "2026-12-09"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Karaikal, where the Coast Guard rescued eight fishermen, is part of:",
+   "o": [
+    "Puducherry",
+    "Tamil Nadu",
+    "Kerala",
+    "Andhra Pradesh"
+   ],
+   "a": 0,
+   "e": "Karaikal is a district of the UT of Puducherry, though it lies inside Tamil Nadu.",
+   "ml": "പുതുച്ചേരി.",
+   "w": [
+    "",
+    "It is surrounded by TN but belongs to Puducherry.",
+    "Mahe (also Puducherry) is near Kerala.",
+    "Yanam (Puducherry) is near AP."
+   ],
+   "id": "bk-st-20261209-3",
+   "added": "2026-12-09"
   }
  ],
  "vocab": [

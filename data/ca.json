@@ -1,6 +1,330 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "cat": "Polity",
+     "title": "Five States ratify the 132nd Amendment",
+     "text": "Andhra Pradesh, Assam, Bihar, Madhya Pradesh and Manipur ratified the 132nd Amendment Bill (delimitation and 33% women's reservation) on 7 December. 14 States are needed.",
+     "gk": "Ratification by half the States is needed for some amendments (Article 368)."
+    },
+    {
+     "cat": "International",
+     "title": "India–EU trade deal to be signed on 16–17 December",
+     "text": "India and the EU will sign their Free Trade Agreement in Brussels on 16–17 December. India may also join Horizon Europe, the EU's research programme.",
+     "gk": "The EU has 27 member countries. Its headquarters is in Brussels, Belgium."
+    },
+    {
+     "cat": "International",
+     "title": "PM's Canada visit on 11–12 December",
+     "text": "PM Modi will visit Canada on 11–12 December, the first bilateral visit by an Indian PM since 2015. Trade talks with PM Mark Carney are planned.",
+     "gk": "Canada's capital is Ottawa."
+    },
+    {
+     "cat": "Economy",
+     "title": "Vehicle sales up 21% in November",
+     "text": "FADA data: vehicle retail sales rose 21.23% in November 2026 to 41.72 lakh units. Two-wheeler sales hit a record 33.85 lakh. Electric vehicles were over 10% of sales.",
+     "gk": "FADA = Federation of Automobile Dealers Associations."
+    },
+    {
+     "cat": "Economy",
+     "title": "16th round of coal mine auctions",
+     "text": "Seven coal mines were auctioned on the first day of the 16th round, with total reserves of 3,359.06 million tonnes.",
+     "gk": "Coal India is the world's largest coal producer company."
+    },
+    {
+     "cat": "Science",
+     "title": "RDI Fund releases ₹3,000 crore",
+     "text": "₹3,000 crore was released from the ₹1 lakh crore Research, Development and Innovation (RDI) Fund: ₹2,000 crore via TDB and ₹1,000 crore via BIRAC.",
+     "gk": "BIRAC = Biotechnology Industry Research Assistance Council."
+    },
+    {
+     "cat": "Science",
+     "title": "China's Tianwen-2 collects asteroid samples",
+     "text": "China's Tianwen-2 collected samples from asteroid Kamo'oalewa (2016 HO3) on 5 December. China is the third country to do this.",
+     "gk": "Japan (Hayabusa) and the USA (OSIRIS-REx) did it earlier."
+    },
+    {
+     "cat": "Defence",
+     "title": "AMCA prototypes: BEML-led team chosen",
+     "text": "A BEML-led group with Bharat Forge and Data Patterns will build five prototypes of the AMCA (about ₹15,000 crore).",
+     "gk": "AMCA = Advanced Medium Combat Aircraft, India's own 5th-generation fighter."
+    },
+    {
+     "cat": "Defence",
+     "title": "SRIJAN missile start-up village",
+     "text": "Rajnath Singh opened SRIJAN, a missile start-up village at DRDO's Abdul Kalam Missile Complex in Hyderabad. 19 start-ups got awards.",
+     "gk": "DRDO = Defence Research and Development Organisation (HQ: New Delhi).",
+     "state": "Telangana"
+    },
+    {
+     "cat": "Appointments",
+     "title": "Sunil Kumar takes charge as ONGC Chairman",
+     "text": "Sunil Kumar became Chairman of ONGC on 7 December, succeeding Arun Kumar Singh.",
+     "gk": "ONGC = Oil and Natural Gas Corporation (HQ: New Delhi)."
+    },
+    {
+     "cat": "Sports",
+     "title": "Gukesh wins Game 11",
+     "text": "D. Gukesh beat Javokhir Sindarov in Game 11 of the World Chess Championship in Geneva. Sindarov now leads 6–5, with three games left.",
+     "gk": "The match has 14 games."
+    },
+    {
+     "cat": "Sports",
+     "title": "HIL auction: Manpreet Singh top buy",
+     "text": "Manpreet Singh was the top men's buy in the Hockey India League auction at ₹58 lakh, bought by Tamil Nadu Strikers.",
+     "gk": "Manpreet Singh is a former India hockey captain."
+    },
+    {
+     "cat": "States",
+     "title": "Kerala passes anti-ragging Bill",
+     "text": "The Kerala Assembly unanimously passed the Sidharthan Anti-Ragging Bill, 2026, named after J.S. Sidharthan, a veterinary student from Pookode, Wayanad.",
+     "gk": "Ragging is a crime. UGC also has an anti-ragging helpline: 1800-180-5522.",
+     "state": "Kerala"
+    },
+    {
+     "cat": "States",
+     "title": "Telangana Logistics Policy 2026–31",
+     "text": "Telangana's new logistics policy gives Mega Project status and up to 25% capital subsidy (max ₹50 crore) to big projects with 1,000+ jobs.",
+     "gk": "Hyderabad is the capital of Telangana.",
+     "state": "Telangana"
+    },
+    {
+     "cat": "States",
+     "title": "Nipah review in Telangana",
+     "text": "Union Health Minister J.P. Nadda reviewed the Nipah situation in Telangana. Jagtial district issued an advisory.",
+     "gk": "Nipah virus is spread by fruit bats. Kerala has had Nipah outbreaks since 2018.",
+     "state": "Telangana"
+    },
+    {
+     "cat": "States",
+     "title": "Land given for NIFTEM campus at Vaishali",
+     "text": "The Food Processing Ministry got 99.94 acres in Vaishali district for a NIFTEM campus in Bihar.",
+     "gk": "NIFTEM = National Institute of Food Technology Entrepreneurship and Management.",
+     "state": "Bihar"
+    },
+    {
+     "cat": "States",
+     "title": "80th IRS batch at NADT Nagpur",
+     "text": "Lok Sabha Speaker Om Birla attended NADT's Foundation Day in Nagpur and started training for the 80th IRS batch.",
+     "gk": "NADT = National Academy of Direct Taxes, Nagpur.",
+     "state": "Maharashtra"
+    },
+    {
+     "cat": "States",
+     "title": "Coast Guard rescues 8 fishermen off Karaikal",
+     "text": "ICGS Sujay rescued eight fishermen off Karaikal after a 36-hour operation. They were brought to Nagapattinam.",
+     "gk": "Karaikal is part of the UT of Puducherry.",
+     "state": "Puducherry"
+    },
+    {
+     "cat": "Important days",
+     "title": "8 December: SAARC Charter Day and Navy Submarine Day",
+     "text": "8 December is SAARC Charter Day (SAARC was set up in Dhaka in 1985) and Indian Navy Submarine Day (INS Kalvari joined in 1967).",
+     "gk": "SAARC has 8 members. Its secretariat is in Kathmandu."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which five States ratified the 132nd Amendment on 7 December 2026?",
+     "o": [
+      "AP, Assam, Bihar, MP, Manipur",
+      "Kerala, TN, Goa, Punjab, Assam",
+      "UP, Bihar, Goa, Sikkim, Manipur",
+      "Gujarat, MP, Assam, Bihar, Goa"
+     ],
+     "a": 0,
+     "e": "Andhra Pradesh, Assam, Bihar, Madhya Pradesh and Manipur.",
+     "t": "Current affairs",
+     "ml": "AP, അസം, ബിഹാർ, MP, മണിപ്പൂർ.",
+     "w": [
+      "",
+      "Wrong set.",
+      "Wrong set.",
+      "Wrong set."
+     ]
+    },
+    {
+     "q": "India and the EU will sign their FTA in:",
+     "o": [
+      "Brussels",
+      "Paris",
+      "Berlin",
+      "New Delhi"
+     ],
+     "a": 0,
+     "e": "Signing is set for Brussels, 16–17 December.",
+     "t": "Current affairs",
+     "ml": "ബ്രസ്സൽസ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Kerala's new anti-ragging Bill is named after:",
+     "o": [
+      "J.S. Sidharthan",
+      "A.P.J. Abdul Kalam",
+      "K.R. Narayanan",
+      "Sree Narayana Guru"
+     ],
+     "a": 0,
+     "e": "It is named after J.S. Sidharthan, a veterinary student from Pookode.",
+     "t": "Current affairs",
+     "ml": "സിദ്ധാർഥൻ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Who became ONGC Chairman on 7 December 2026?",
+     "o": [
+      "Sunil Kumar",
+      "Arun Kumar Singh",
+      "A.S. Sahney",
+      "Sanjay Malhotra"
+     ],
+     "a": 0,
+     "e": "Sunil Kumar succeeded Arun Kumar Singh.",
+     "t": "Current affairs",
+     "ml": "സുനിൽ കുമാർ.",
+     "w": [
+      "",
+      "Previous Chairman.",
+      "IOC Chairman.",
+      "RBI Governor."
+     ]
+    },
+    {
+     "q": "AMCA, for which prototypes will be built by a BEML-led team, is a:",
+     "o": [
+      "Fighter aircraft",
+      "Missile",
+      "Submarine",
+      "Tank"
+     ],
+     "a": 0,
+     "e": "AMCA = Advanced Medium Combat Aircraft.",
+     "t": "Current affairs",
+     "ml": "യുദ്ധവിമാനം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "SRIJAN, the missile start-up village, is in:",
+     "o": [
+      "Hyderabad",
+      "Bengaluru",
+      "Pune",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "It is at DRDO's Abdul Kalam Missile Complex, Hyderabad.",
+     "t": "Current affairs",
+     "ml": "ഹൈദരാബാദ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "China's Tianwen-2 collected samples from asteroid:",
+     "o": [
+      "Kamo'oalewa",
+      "Bennu",
+      "Ryugu",
+      "Ceres"
+     ],
+     "a": 0,
+     "e": "Kamo'oalewa (2016 HO3).",
+     "t": "Current affairs",
+     "ml": "കാമോഓലേവ.",
+     "w": [
+      "",
+      "OSIRIS-REx went to Bennu.",
+      "Hayabusa2 went to Ryugu.",
+      "Ceres is a dwarf planet."
+     ]
+    },
+    {
+     "q": "Indian Navy Submarine Day is observed on:",
+     "o": [
+      "8 December",
+      "4 December",
+      "15 January",
+      "7 December"
+     ],
+     "a": 0,
+     "e": "8 December: INS Kalvari was commissioned in 1967.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 8.",
+     "w": [
+      "",
+      "Navy Day.",
+      "Army Day.",
+      "Flag Day."
+     ]
+    },
+    {
+     "q": "The SAARC secretariat is in:",
+     "o": [
+      "Kathmandu",
+      "Dhaka",
+      "New Delhi",
+      "Colombo"
+     ],
+     "a": 0,
+     "e": "SAARC was founded in Dhaka (1985); its secretariat is in Kathmandu.",
+     "t": "Current affairs",
+     "ml": "കാഠ്മണ്ഡു.",
+     "w": [
+      "",
+      "Founded here.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "In November 2026, electric vehicles were more than what share of vehicle retail sales?",
+     "o": [
+      "10%",
+      "1%",
+      "25%",
+      "50%"
+     ],
+     "a": 0,
+     "e": "EVs crossed 10% of retail sales.",
+     "t": "Current affairs",
+     "ml": "10%.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 8 December 2026",
+     "url": "https://cracktarget.com/current-affairs-8-december-2026/"
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "items": [
