@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 8 Dec)",
+   "name": "December 2026 (till 9 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -205,66 +205,29 @@
      "cat": "Appointments",
      "title": "ONGC Chairman",
      "text": "Sunil Kumar from 7 Dec."
+    },
+    {
+     "cat": "International",
+     "title": "PM's four-nation tour",
+     "text": "Czech Republic (first PM visit), Canada, USA, Belgium; 10–17 Dec."
+    },
+    {
+     "cat": "International",
+     "title": "High Seas Treaty",
+     "text": "Cabinet approves ratifying the BBNJ Agreement."
+    },
+    {
+     "cat": "States",
+     "title": "Telecom Manufacturing Zone",
+     "text": "Asia's first, at Gwalior (MP)."
+    },
+    {
+     "cat": "Defence",
+     "title": "AMCA prototypes",
+     "text": "Bharat Forge-led team with BEML and Data Patterns; ₹15,000 crore."
     }
    ],
    "quiz": [
-    {
-     "q": "In December 2026, the RBI raised the repo rate to:",
-     "o": [
-      "6.00%",
-      "5.50%",
-      "6.50%",
-      "5.75%"
-     ],
-     "a": 0,
-     "e": "The MPC raised it by 50 basis points to 6.00%.",
-     "t": "Current affairs",
-     "ml": "6%.",
-     "w": [
-      "",
-      "5.5% was after October.",
-      "Too high.",
-      "5.75% is the SDF rate."
-     ]
-    },
-    {
-     "q": "NVS-03, which became operational in December 2026, is part of:",
-     "o": [
-      "NavIC",
-      "GSAT",
-      "Chandrayaan",
-      "Aditya-L1"
-     ],
-     "a": 0,
-     "e": "NVS-03 restores NavIC navigation services.",
-     "t": "Current affairs",
-     "ml": "NavIC.",
-     "w": [
-      "",
-      "GSAT is for communication.",
-      "Chandrayaan is a Moon mission.",
-      "Aditya-L1 studies the Sun."
-     ]
-    },
-    {
-     "q": "Project Cheetah is run mainly at which national park?",
-     "o": [
-      "Kuno",
-      "Kanha",
-      "Bandhavgarh",
-      "Jim Corbett"
-     ],
-     "a": 0,
-     "e": "Cheetahs were brought to Kuno National Park, Madhya Pradesh.",
-     "t": "Current affairs",
-     "ml": "കുനോ.",
-     "w": [
-      "",
-      "Kanha is a tiger reserve.",
-      "Bandhavgarh is a tiger reserve.",
-      "Corbett is in Uttarakhand."
-     ]
-    },
     {
      "q": "How many States must ratify the 132nd Amendment Bill?",
      "o": [
@@ -435,6 +398,63 @@
       "Wrong.",
       "Wrong."
      ]
+    },
+    {
+     "q": "Which country did an Indian PM visit for the first time in December 2026?",
+     "o": [
+      "Czech Republic",
+      "Canada",
+      "USA",
+      "Belgium"
+     ],
+     "a": 0,
+     "e": "It is the first visit by an Indian PM to the Czech Republic.",
+     "t": "Current affairs",
+     "ml": "ചെക്ക് റിപ്പബ്ലിക്.",
+     "w": [
+      "",
+      "Visited before.",
+      "Visited before.",
+      "Visited before."
+     ]
+    },
+    {
+     "q": "The High Seas Treaty is also called the:",
+     "o": [
+      "BBNJ Agreement",
+      "Paris Agreement",
+      "Kyoto Protocol",
+      "Montreal Protocol"
+     ],
+     "a": 0,
+     "e": "BBNJ = Biodiversity Beyond National Jurisdiction.",
+     "t": "Current affairs",
+     "ml": "BBNJ.",
+     "w": [
+      "",
+      "Climate.",
+      "Climate.",
+      "Ozone layer."
+     ]
+    },
+    {
+     "q": "The UN Water Conference 2026 was held in:",
+     "o": [
+      "Abu Dhabi",
+      "New York",
+      "Dakar",
+      "Geneva"
+     ],
+     "a": 0,
+     "e": "It was held in Abu Dhabi, co-hosted by the UAE and Senegal.",
+     "t": "Current affairs",
+     "ml": "അബുദാബി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Senegal's capital, but not the venue.",
+      "Wrong."
+     ]
     }
    ],
    "sources": [
@@ -497,6 +517,14 @@
     {
      "name": "CrackTarget, Current Affairs 8 December 2026",
      "url": "https://cracktarget.com/current-affairs-8-december-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 9 December 2026",
+     "url": "https://cracktarget.com/current-affairs-9-december-2026/"
+    },
+    {
+     "name": "Defence Pathshala, Daily Current Affairs 9 December 2026",
+     "url": "https://www.defencepathshala.in/current-affairs/2026-12-09"
     }
    ],
    "videos": [

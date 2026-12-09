@@ -1,6 +1,333 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "cat": "International",
+     "title": "PM's four-nation tour, 10–17 December",
+     "text": "PM Modi visits the Czech Republic, Canada, the USA and Belgium from 10 to 17 December. It is the first visit by an Indian PM to the Czech Republic (Prague, 10–11 December).",
+     "gk": "The capital of the Czech Republic is Prague."
+    },
+    {
+     "cat": "International",
+     "title": "Cabinet approves ratifying the High Seas Treaty",
+     "text": "The Union Cabinet approved India's ratification of the High Seas Treaty (BBNJ Agreement), which protects sea life in the open ocean beyond any country's control. India signed it in September 2024.",
+     "gk": "BBNJ = Biodiversity Beyond National Jurisdiction. It works under UNCLOS."
+    },
+    {
+     "cat": "International",
+     "title": "UN Water Conference 2026 in Abu Dhabi",
+     "text": "The UN Water Conference 2026 was held in Abu Dhabi from 8 to 10 December, co-hosted by the UAE and Senegal. Jal Shakti Minister C.R. Paatil led India's team.",
+     "gk": "SDG 6 is about clean water and sanitation."
+    },
+    {
+     "cat": "Polity",
+     "title": "Supreme Court to rehear EC law case in January 2027",
+     "text": "A five-judge Constitution Bench will hear the challenge to the 2023 law on appointing the Chief Election Commissioner and Election Commissioners afresh in January 2027.",
+     "gk": "Article 324 deals with the Election Commission."
+    },
+    {
+     "cat": "Governance",
+     "title": "Prashasan Gaon Ki Ore 2026",
+     "text": "DARPG is preparing the 'Prashasan Gaon Ki Ore' campaign, to be held from 18 to 25 December during Good Governance Week.",
+     "gk": "Good Governance Day is 25 December (Atal Bihari Vajpayee's birthday)."
+    },
+    {
+     "cat": "Governance",
+     "title": "87 new MY Bharat district offices",
+     "text": "Mansukh Mandaviya opened 87 new district offices of MY Bharat in 18 States and UTs, the first phase of 163.",
+     "gk": "MY Bharat = Mera Yuva Bharat, a youth platform."
+    },
+    {
+     "cat": "Economy",
+     "title": "SEBI and Meta launch WhatsApp 'Scam Alert'",
+     "text": "SEBI and Meta launched a 'Scam Alert' on WhatsApp that warns users about suspicious messages from unknown numbers. SEBI Chairman: Tuhin Kanta Pandey.",
+     "gk": "SEBI's headquarters is in Mumbai."
+    },
+    {
+     "cat": "Economy",
+     "title": "PM-WANI completes six years",
+     "text": "PM-WANI, the public Wi-Fi scheme launched on 9 December 2020, completed six years.",
+     "gk": "WANI = Wi-Fi Access Network Interface."
+    },
+    {
+     "cat": "Science",
+     "title": "MTBVAC TB vaccine enters Phase III",
+     "text": "Bharat Biotech and Biofabri moved the MTBVAC tuberculosis vaccine to Phase III trials. India's TB cases fell about 21% from 2015 to 2024.",
+     "gk": "TB is caused by a bacterium, Mycobacterium tuberculosis."
+    },
+    {
+     "cat": "Defence",
+     "title": "Navy commissions Diving Support Craft A21",
+     "text": "The Navy commissioned Diving Support Craft A21 at Mumbai. It is the second of five built by Titagarh Rail Systems, with over 80% Indian parts.",
+     "gk": "The Western Naval Command is headquartered in Mumbai."
+    },
+    {
+     "cat": "Sports",
+     "title": "Esha Singh is ISSF Woman Pistol Shooter of the Year",
+     "text": "Esha Singh, 21, was named ISSF Woman Pistol Shooter of the Year and also won the People's Choice award.",
+     "gk": "ISSF = International Shooting Sport Federation."
+    },
+    {
+     "cat": "Sports",
+     "title": "Sindarov leads Gukesh 7–5",
+     "text": "Javokhir Sindarov won Game 12 and leads D. Gukesh 7–5 in the World Chess Championship. He needs half a point from the last two games.",
+     "gk": "The match is being played in Geneva."
+    },
+    {
+     "cat": "States",
+     "title": "Asia's first Telecom Manufacturing Zone at Gwalior",
+     "text": "Asia's first Telecom Manufacturing Zone will come up at Gwalior. Its foundation stone will be laid on 24 December with Amit Shah.",
+     "gk": "Gwalior Fort is in Madhya Pradesh.",
+     "state": "Madhya Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "Karnataka Council passes AI University Bill",
+     "text": "The Karnataka Legislative Council passed the AI University Bill, 2026 and the Innovation Authority (Amendment) Bill, 2026.",
+     "gk": "Karnataka is one of six States with a Legislative Council.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "States",
+     "title": "Maharashtra ratifies the 132nd Amendment",
+     "text": "Both Houses of the Maharashtra Legislature ratified the 132nd Amendment Bill on 8 December.",
+     "gk": "Article 82 is about readjusting seats after each Census.",
+     "state": "Maharashtra"
+    },
+    {
+     "cat": "States",
+     "title": "Viksit Bharat Yuva Samvad: Nari Shakti Edition",
+     "text": "The Nari Shakti edition of the Viksit Bharat Yuva Samvad runs in all 75 districts of Uttar Pradesh from 9 to 23 December.",
+     "gk": "Uttar Pradesh has 75 districts.",
+     "state": "Uttar Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "Telangana signs logistics MoU",
+     "text": "NICDC and Telangana signed an MoU at the Invest Telangana Global Summit to digitise logistics.",
+     "gk": "NICDC = National Industrial Corridor Development Corporation.",
+     "state": "Telangana"
+    },
+    {
+     "cat": "States",
+     "title": "Blue Valley Cluster MoU for Northeast cosmetics",
+     "text": "An MoU was signed to link Northeast India's plants and herbs with the global cosmetics industry. Jyotiraditya Scindia was present.",
+     "gk": "Scindia is the Minister of Development of North Eastern Region.",
+     "state": "Assam"
+    },
+    {
+     "cat": "Important days",
+     "title": "9 December: Constituent Assembly's first sitting",
+     "text": "The Constituent Assembly first met on 9 December 1946, with Dr Sachchidananda Sinha as temporary Chairman. 9 December is also International Anti-Corruption Day.",
+     "gk": "Dr Rajendra Prasad became the permanent President of the Assembly on 11 December 1946."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which country did an Indian PM visit for the first time in December 2026?",
+     "o": [
+      "Czech Republic",
+      "Canada",
+      "USA",
+      "Belgium"
+     ],
+     "a": 0,
+     "e": "It is the first visit by an Indian PM to the Czech Republic.",
+     "t": "Current affairs",
+     "ml": "ചെക്ക് റിപ്പബ്ലിക്.",
+     "w": [
+      "",
+      "Visited before.",
+      "Visited before.",
+      "Visited before."
+     ]
+    },
+    {
+     "q": "The High Seas Treaty is also called the:",
+     "o": [
+      "BBNJ Agreement",
+      "Paris Agreement",
+      "Kyoto Protocol",
+      "Montreal Protocol"
+     ],
+     "a": 0,
+     "e": "BBNJ = Biodiversity Beyond National Jurisdiction.",
+     "t": "Current affairs",
+     "ml": "BBNJ.",
+     "w": [
+      "",
+      "Climate.",
+      "Climate.",
+      "Ozone layer."
+     ]
+    },
+    {
+     "q": "The UN Water Conference 2026 was held in:",
+     "o": [
+      "Abu Dhabi",
+      "New York",
+      "Dakar",
+      "Geneva"
+     ],
+     "a": 0,
+     "e": "It was held in Abu Dhabi, co-hosted by the UAE and Senegal.",
+     "t": "Current affairs",
+     "ml": "അബുദാബി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Senegal's capital, but not the venue.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Asia's first Telecom Manufacturing Zone will be at:",
+     "o": [
+      "Gwalior",
+      "Noida",
+      "Chennai",
+      "Pune"
+     ],
+     "a": 0,
+     "e": "It will come up at Gwalior, Madhya Pradesh.",
+     "t": "Current affairs",
+     "ml": "ഗ്വാളിയോർ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "SEBI and which company launched a WhatsApp 'Scam Alert'?",
+     "o": [
+      "Meta",
+      "Google",
+      "Microsoft",
+      "Reliance Jio"
+     ],
+     "a": 0,
+     "e": "SEBI and Meta launched it.",
+     "t": "Current affairs",
+     "ml": "മെറ്റ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Prashasan Gaon Ki Ore 2026 will be held during:",
+     "o": [
+      "Good Governance Week (18–25 Dec)",
+      "Navy Week",
+      "Vigilance Week",
+      "Hindi Week"
+     ],
+     "a": 0,
+     "e": "It runs 18–25 December, in Good Governance Week.",
+     "t": "Current affairs",
+     "ml": "സദ്ഭരണ വാരം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Diving Support Craft A21 was built by:",
+     "o": [
+      "Titagarh Rail Systems",
+      "Cochin Shipyard",
+      "Mazagon Dock",
+      "GRSE"
+     ],
+     "a": 0,
+     "e": "Titagarh Rail Systems is building all five.",
+     "t": "Current affairs",
+     "ml": "ടിറ്റാഗഡ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Who was named ISSF Woman Pistol Shooter of the Year 2026?",
+     "o": [
+      "Esha Singh",
+      "Manu Bhaker",
+      "Rahi Sarnobat",
+      "Heena Sidhu"
+     ],
+     "a": 0,
+     "e": "Esha Singh, 21, won it.",
+     "t": "Current affairs",
+     "ml": "ഈഷ സിംഗ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "The Constituent Assembly of India first met on:",
+     "o": [
+      "9 December 1946",
+      "26 November 1949",
+      "26 January 1950",
+      "15 August 1947"
+     ],
+     "a": 0,
+     "e": "It first met on 9 December 1946.",
+     "t": "Current affairs",
+     "ml": "1946 ഡിസംബർ 9.",
+     "w": [
+      "",
+      "Constitution adopted.",
+      "Came into force.",
+      "Independence."
+     ]
+    },
+    {
+     "q": "Who led India's team at the UN Water Conference 2026?",
+     "o": [
+      "C.R. Paatil",
+      "S. Jaishankar",
+      "Bhupender Yadav",
+      "Hardeep Puri"
+     ],
+     "a": 0,
+     "e": "Jal Shakti Minister C.R. Paatil.",
+     "t": "Current affairs",
+     "ml": "സി.ആർ. പാട്ടീൽ.",
+     "w": [
+      "",
+      "External Affairs.",
+      "Environment.",
+      "Petroleum."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "CrackTarget, Current Affairs 9 December 2026",
+     "url": "https://cracktarget.com/current-affairs-9-december-2026/"
+    },
+    {
+     "name": "Defence Pathshala, Daily Current Affairs 9 December 2026",
+     "url": "https://www.defencepathshala.in/current-affairs/2026-12-09"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "items": [
@@ -48,8 +375,8 @@
     },
     {
      "cat": "Defence",
-     "title": "AMCA prototypes: BEML-led team chosen",
-     "text": "A BEML-led group with Bharat Forge and Data Patterns will build five prototypes of the AMCA (about ₹15,000 crore).",
+     "title": "AMCA prototypes: Bharat Forge-led team chosen",
+     "text": "A Bharat Forge-led group with BEML and Data Patterns won the contract to build five prototypes of the AMCA (about ₹15,000 crore).",
      "gk": "AMCA = Advanced Medium Combat Aircraft, India's own 5th-generation fighter."
     },
     {
@@ -204,7 +531,7 @@
      ]
     },
     {
-     "q": "AMCA, for which prototypes will be built by a BEML-led team, is a:",
+     "q": "AMCA, for which prototypes will be built by a Bharat Forge-led team, is a:",
      "o": [
       "Fighter aircraft",
       "Missile",

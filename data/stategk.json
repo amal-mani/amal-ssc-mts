@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "note": "Governors and Chief Ministers checked from the Wikipedia lists of current governors and chief ministers on 29 Nov 2026. Festivals, dances, parks, revolts and firsts are fixed GK.",
  "src": [
   "https://en.wikipedia.org/wiki/List_of_current_Indian_governors",
@@ -890,6 +890,14 @@
   {
    "f": "India's first advanced Microwave Radiometer (IMD Bantalab, Jammu, Dec 2026)",
    "who": "India Meteorological Department"
+  },
+  {
+   "f": "Asia's first Telecom Manufacturing Zone (Gwalior, Madhya Pradesh; announced Dec 2026)",
+   "who": "Department of Telecommunications and Madhya Pradesh"
+  },
+  {
+   "f": "First visit by an Indian Prime Minister to the Czech Republic (December 2026)",
+   "who": "Narendra Modi"
   }
  ],
  "revolts": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -24247,6 +24247,72 @@
    ],
    "id": "bk-20261209-65",
    "added": "2026-12-09"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Asia's first Telecom Manufacturing Zone will be in which state?",
+   "o": [
+    "Madhya Pradesh",
+    "Uttar Pradesh",
+    "Tamil Nadu",
+    "Gujarat"
+   ],
+   "a": 0,
+   "e": "It will be at Gwalior, Madhya Pradesh.",
+   "ml": "മധ്യപ്രദേശ്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261210-1",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "Which state's Legislative Council passed an AI University Bill in December 2026?",
+   "o": [
+    "Karnataka",
+    "Kerala",
+    "Tamil Nadu",
+    "Goa"
+   ],
+   "a": 0,
+   "e": "The Karnataka Legislative Council passed it.",
+   "ml": "കർണാടക.",
+   "w": [
+    "",
+    "Kerala has no Council.",
+    "Tamil Nadu has no Council.",
+    "Goa has no Council."
+   ],
+   "id": "bk-st-20261210-2",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "State news",
+   "q": "How many districts does Uttar Pradesh have, where the Yuva Samvad Nari Shakti edition is running?",
+   "o": [
+    "75",
+    "38",
+    "50",
+    "100"
+   ],
+   "a": 0,
+   "e": "Uttar Pradesh has 75 districts.",
+   "ml": "75.",
+   "w": [
+    "",
+    "Bihar has 38.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-st-20261210-3",
+   "added": "2026-12-10"
   }
  ],
  "vocab": [
