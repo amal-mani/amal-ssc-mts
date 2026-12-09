@@ -13,7 +13,8 @@ import java.util.Calendar;
 
 /**
  * Study breaks inside music and stories: every N minutes (6 AM to 10:30 PM), if another app is playing
- * music or a story, the app pauses it, plays about 5 minutes of the Bus mode audio, then gives the music back.
+ * music or a story, the app pauses it, plays about 2 minutes of a class topic and questions from the
+ * Bus mode audio, then gives the music back.
  */
 class StudyBreak {
     static final String ACTION = "com.amalmani.mtsstudy.BREAK";
@@ -61,32 +62,63 @@ class StudyBreak {
         schedule(c);
     }
 
+    /** about how many seconds an item plays: speech at roughly 9 letters a second (measured on the real files), plus its pauses */
+    static int secs(JSONObject it) {
+        JSONArray parts = it.optJSONArray("parts");
+        if (parts == null) return 0;
+        int ms = 0;
+        for (int k = 0; k < parts.length(); k++) {
+            JSONObject x = parts.optJSONObject(k);
+            if (x == null) continue;
+            ms += x.optString("text").length() * 1000 / 9 + x.optInt("pause", 500);
+        }
+        return ms / 1000;
+    }
+
+    /** the next item of these kinds, going round the pack from where the last break stopped */
+    static JSONObject next(Context c, JSONArray all, String key, String kinds) throws Exception {
+        int start = p(c).getInt(key, 0);
+        if (start >= all.length()) start = 0;
+        for (int t = 0; t < all.length(); t++) {
+            int i = (start + t) % all.length();
+            JSONObject it = all.getJSONObject(i);
+            if (kinds.contains("," + it.optString("kind") + ",")) { p(c).edit().putInt(key, i + 1).apply(); return it; }
+        }
+        return null;
+    }
+
+    static void add(JSONArray list, JSONObject it) throws Exception {
+        JSONArray parts = it.getJSONArray("parts"), files = new JSONArray();
+        StringBuilder text = new StringBuilder();
+        for (int k = 0; k < parts.length(); k++) {
+            JSONObject x = parts.getJSONObject(k);
+            files.put(new JSONObject().put("path", x.getString("path")).put("pause", x.optInt("pause", 500)));
+            text.append(x.optString("text")).append(' ');
+        }
+        list.put(new JSONObject().put("title", it.optString("title")).put("text", text.toString().trim()).put("files", files.toString()));
+    }
+
+    /**
+     * A 2-minute break: one class topic (today's class notes or a shortcut), then questions
+     * until about 2 minutes are filled. The next break goes on to the next topic and questions.
+     */
     static void play(Context c) throws Exception {
         String ready = AudioPack.ready(c);
         if (ready.isEmpty()) return;
         JSONArray all = new JSONObject(ready).getJSONArray("items"), list = new JSONArray();
-        list.put(new JSONObject().put("title", "Study break").put("text", "Study break! Five minutes of news, G K and English. Your music will come back after this."));
-        int start = p(c).getInt("brk_i", 0), n = 0, tried = 0;
-        if (start >= all.length()) start = 0;
-        int i = start;
-        while (n < 8 && tried < all.length()) {
-            JSONObject it = all.getJSONObject(i);
-            i = (i + 1) % all.length(); tried++;
-            if ("intro".equals(it.optString("kind"))) continue;
-            JSONArray parts = it.getJSONArray("parts"), files = new JSONArray();
-            StringBuilder text = new StringBuilder();
-            for (int k = 0; k < parts.length(); k++) {
-                JSONObject x = parts.getJSONObject(k);
-                files.put(new JSONObject().put("path", x.getString("path")).put("pause", x.optInt("pause", 500)));
-                text.append(x.optString("text")).append(' ');
-            }
-            list.put(new JSONObject().put("title", it.optString("title")).put("text", text.toString().trim()).put("files", files.toString()));
-            n++;
+        list.put(new JSONObject().put("title", "Study break").put("text", "Study break. Two minutes of class and questions. Your music will come back after this."));
+        int used = 0, n = 0;
+        JSONObject topic = next(c, all, "brk_t", ",lesson,trick,word,");
+        if (topic != null) { add(list, topic); used += secs(topic); n++; }
+        while (used < 105 && n < 6) {
+            JSONObject q = next(c, all, "brk_q", ",quiz,newsquiz,");
+            if (q == null) break;
+            add(list, q); used += secs(q); n++;
         }
-        p(c).edit().putInt("brk_i", i).apply();
-        list.put(new JSONObject().put("title", "Well done").put("text", "Well done. Five minutes of study done. Back to your music."));
+        if (n == 0) return;
+        list.put(new JSONObject().put("title", "Well done").put("text", "Well done. Back to your music."));
         Intent it = new Intent(c, ListenService.class).setAction(ListenService.A_PLAY)
-                .putExtra("list", list.toString()).putExtra("name", "5-minute study break").putExtra("start", 0)
+                .putExtra("list", list.toString()).putExtra("name", "2-minute study break").putExtra("start", 0)
                 .putExtra("rate", 0.9f).putExtra("focus", true);
         if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(it); else c.startService(it);
     }
