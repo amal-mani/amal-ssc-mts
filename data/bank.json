@@ -24313,6 +24313,1461 @@
    ],
    "id": "bk-st-20261210-3",
    "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who represented the Depressed Classes at all three Round Table Conferences?",
+   "o": [
+    "B.R. Ambedkar",
+    "Mahatma Gandhi",
+    "Muhammad Ali Jinnah",
+    "Tej Bahadur Sapru"
+   ],
+   "a": 0,
+   "e": "Dr B.R. Ambedkar attended all three conferences for the Depressed Classes.",
+   "ml": "അംബേദ്കർ.",
+   "w": [
+    "",
+    "Only the second.",
+    "Attended the first two.",
+    "A Liberal leader."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-1",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Gandhi attended which Round Table Conference?",
+   "o": [
+    "Second (1931)",
+    "First (1930)",
+    "Third (1932)",
+    "All three"
+   ],
+   "a": 0,
+   "e": "Gandhi went only to the Second Round Table Conference in 1931.",
+   "ml": "രണ്ടാമത്തേത്.",
+   "w": [
+    "",
+    "Congress boycotted it.",
+    "He did not go.",
+    "Only one."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-2",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Who founded the Slave (Mamluk) dynasty of Delhi?",
+   "o": [
+    "Qutb-ud-din Aibak",
+    "Iltutmish",
+    "Balban",
+    "Alauddin Khilji"
+   ],
+   "a": 0,
+   "e": "Qutb-ud-din Aibak founded it in 1206.",
+   "ml": "കുത്തുബുദ്ദീൻ ഐബക്.",
+   "w": [
+    "",
+    "His successor.",
+    "Later ruler of the same dynasty.",
+    "Khilji dynasty."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-3",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Which Delhi Sultan introduced token currency (copper coins)?",
+   "o": [
+    "Muhammad bin Tughlaq",
+    "Alauddin Khilji",
+    "Firoz Shah Tughlaq",
+    "Ibrahim Lodi"
+   ],
+   "a": 0,
+   "e": "Muhammad bin Tughlaq brought in token copper coins.",
+   "ml": "മുഹമ്മദ് ബിൻ തുഗ്ലക്.",
+   "w": [
+    "",
+    "Market reforms.",
+    "Canals.",
+    "Lost at Panipat."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-4",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "Maharana Pratap's famous horse was named:",
+   "o": [
+    "Chetak",
+    "Badal",
+    "Hiran",
+    "Kesari"
+   ],
+   "a": 0,
+   "e": "Chetak carried Maharana Pratap at Haldighati.",
+   "ml": "ചേതക്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-5",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "History",
+   "q": "The Battle of Talikota (1565) led to the fall of:",
+   "o": [
+    "Vijayanagara Empire",
+    "Mughal Empire",
+    "Maratha Empire",
+    "Chola Empire"
+   ],
+   "a": 0,
+   "e": "The Deccan Sultanates defeated Vijayanagara at Talikota.",
+   "ml": "വിജയനഗരം.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Much earlier."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-6",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "The President can be removed by:",
+   "o": [
+    "Impeachment (Article 61)",
+    "A Supreme Court order",
+    "The Prime Minister",
+    "A referendum"
+   ],
+   "a": 0,
+   "e": "Article 61 lays down impeachment of the President.",
+   "ml": "ഇംപീച്ച്മെന്റ്.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-7",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "A National Emergency is declared under:",
+   "o": [
+    "Article 352",
+    "Article 356",
+    "Article 360",
+    "Article 370"
+   ],
+   "a": 0,
+   "e": "352: National. 356: President's rule. 360: Financial.",
+   "ml": "ആർട്ടിക്കിൾ 352.",
+   "w": [
+    "",
+    "President's rule.",
+    "Financial emergency.",
+    "Old J&K article."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-8",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Fundamental Duties were added by the:",
+   "o": [
+    "42nd Amendment (1976)",
+    "44th Amendment",
+    "73rd Amendment",
+    "86th Amendment"
+   ],
+   "a": 0,
+   "e": "The 42nd Amendment added Part IVA (Article 51A).",
+   "ml": "42-ാം ഭേദഗതി.",
+   "w": [
+    "",
+    "Changed emergency rules.",
+    "Panchayats.",
+    "Added the 11th duty."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-9",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Hornbill Festival is held in:",
+   "o": [
+    "Nagaland",
+    "Meghalaya",
+    "Tripura",
+    "Assam"
+   ],
+   "a": 0,
+   "e": "Hornbill Festival, Nagaland, every December.",
+   "ml": "നാഗാലാൻഡ്.",
+   "w": [
+    "",
+    "Wangala.",
+    "Kharchi Puja.",
+    "Bihu."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-10",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Wangala, the \"100 drums\" harvest festival, is celebrated by the Garos of:",
+   "o": [
+    "Meghalaya",
+    "Mizoram",
+    "Manipur",
+    "Sikkim"
+   ],
+   "a": 0,
+   "e": "Wangala is a Garo festival of Meghalaya.",
+   "ml": "മേഘാലയ.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-11",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Cheraw (bamboo dance) is a folk dance of:",
+   "o": [
+    "Mizoram",
+    "Nagaland",
+    "Arunachal Pradesh",
+    "Assam"
+   ],
+   "a": 0,
+   "e": "Cheraw is from Mizoram.",
+   "ml": "മിസോറം.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-12",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Pandit Shivkumar Sharma made which instrument famous in classical music?",
+   "o": [
+    "Santoor",
+    "Sarangi",
+    "Sitar",
+    "Mridangam"
+   ],
+   "a": 0,
+   "e": "He took the santoor (from Kashmir) to classical stages.",
+   "ml": "സന്തൂർ.",
+   "w": [
+    "",
+    "Ram Narayan.",
+    "Ravi Shankar.",
+    "South Indian drum."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-13",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "Hariprasad Chaurasia is linked with the:",
+   "o": [
+    "Flute (bansuri)",
+    "Tabla",
+    "Veena",
+    "Shehnai"
+   ],
+   "a": 0,
+   "e": "He is a famous bansuri (flute) player.",
+   "ml": "ഓടക്കുഴൽ.",
+   "w": [
+    "",
+    "Zakir Hussain.",
+    "Wrong.",
+    "Bismillah Khan."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-14",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "\"The Race of My Life\" is the autobiography of:",
+   "o": [
+    "Milkha Singh",
+    "P.T. Usha",
+    "Neeraj Chopra",
+    "Dhyan Chand"
+   ],
+   "a": 0,
+   "e": "Milkha Singh (the Flying Sikh) wrote it with his daughter Sonia Sanwalka.",
+   "ml": "മിൽഖാ സിംഗ്.",
+   "w": [
+    "",
+    "She wrote Golden Girl.",
+    "No.",
+    "He wrote Goal."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-15",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Static GK",
+   "q": "\"Unbreakable\" is the autobiography of:",
+   "o": [
+    "Mary Kom",
+    "Saina Nehwal",
+    "P.V. Sindhu",
+    "Sania Mirza"
+   ],
+   "a": 0,
+   "e": "Boxer Mary Kom wrote \"Unbreakable\".",
+   "ml": "മേരി കോം.",
+   "w": [
+    "",
+    "Playing to Win.",
+    "Wrong.",
+    "Ace Against Odds."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-16",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "Nilgiri, India's first biosphere reserve (1986), lies in:",
+   "o": [
+    "Tamil Nadu, Kerala and Karnataka",
+    "Assam only",
+    "Odisha only",
+    "Gujarat only"
+   ],
+   "a": 0,
+   "e": "Nilgiri Biosphere Reserve covers parts of TN, Kerala and Karnataka.",
+   "ml": "TN, കേരളം, കർണാടക.",
+   "w": [
+    "",
+    "Manas.",
+    "Similipal.",
+    "Kachchh."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-17",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Geography",
+   "q": "The capital of Mizoram is:",
+   "o": [
+    "Aizawl",
+    "Kohima",
+    "Imphal",
+    "Shillong"
+   ],
+   "a": 0,
+   "e": "Aizawl is the capital of Mizoram.",
+   "ml": "ഐസ്വാൾ.",
+   "w": [
+    "",
+    "Nagaland.",
+    "Manipur.",
+    "Meghalaya."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-18",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "The Union Budget is presented under which article?",
+   "o": [
+    "Article 112",
+    "Article 110",
+    "Article 280",
+    "Article 265"
+   ],
+   "a": 0,
+   "e": "Article 112: Annual Financial Statement (Budget).",
+   "ml": "ആർട്ടിക്കിൾ 112.",
+   "w": [
+    "",
+    "Money Bill.",
+    "Finance Commission.",
+    "No tax without law."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-19",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Economy",
+   "q": "Income tax is an example of a:",
+   "o": [
+    "Direct tax",
+    "Indirect tax",
+    "Customs duty",
+    "Cess only"
+   ],
+   "a": 0,
+   "e": "It is paid directly by the earner to the government.",
+   "ml": "നേരിട്ടുള്ള നികുതി.",
+   "w": [
+    "",
+    "GST is indirect.",
+    "Import tax.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-20",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "The \"powerhouse of the cell\" is the:",
+   "o": [
+    "Mitochondria",
+    "Nucleus",
+    "Ribosome",
+    "Golgi body"
+   ],
+   "a": 0,
+   "e": "Mitochondria make energy (ATP).",
+   "ml": "മൈറ്റോകോൺഡ്രിയ.",
+   "w": [
+    "",
+    "Controls the cell.",
+    "Makes proteins.",
+    "Packs materials."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-21",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Biology",
+   "q": "Which part of a plant cell is NOT found in an animal cell?",
+   "o": [
+    "Cell wall",
+    "Nucleus",
+    "Cell membrane",
+    "Mitochondria"
+   ],
+   "a": 0,
+   "e": "Plant cells have a cell wall; animal cells do not.",
+   "ml": "കോശഭിത്തി.",
+   "w": [
+    "",
+    "Both have it.",
+    "Both have it.",
+    "Both have it."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-22",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "The IPL is a tournament of which sport?",
+   "o": [
+    "Cricket",
+    "Football",
+    "Kabaddi",
+    "Hockey"
+   ],
+   "a": 0,
+   "e": "IPL = Indian Premier League (T20 cricket).",
+   "ml": "ക്രിക്കറ്റ്.",
+   "w": [
+    "",
+    "ISL.",
+    "PKL.",
+    "HIL."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-23",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "In December 2026, which three-company team won the AMCA prototype contract?",
+   "o": [
+    "Bharat Forge, BEML and Data Patterns",
+    "Tata, L&T and HAL",
+    "L&T, BEL and Dynamatic",
+    "HAL, BEL and BEML"
+   ],
+   "a": 0,
+   "e": "The Bharat Forge-led consortium with BEML and Data Patterns won.",
+   "ml": "ഭാരത് ഫോർജ് ടീം.",
+   "w": [
+    "",
+    "Wrong.",
+    "The losing L&T team.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-24",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "GA",
+   "t": "Current affairs",
+   "q": "Which ministry runs the Prashasan Gaon Ki Ore campaign through DARPG?",
+   "o": [
+    "Personnel, Public Grievances and Pensions",
+    "Rural Development",
+    "Home Affairs",
+    "Panchayati Raj"
+   ],
+   "a": 0,
+   "e": "DARPG is under the Ministry of Personnel, Public Grievances and Pensions.",
+   "ml": "പേഴ്സണൽ മന്ത്രാലയം.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "src": "SSC MTS 2022 analysis",
+   "id": "bk-20261210-25",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"He has been ill ____ last Monday.\"",
+   "o": [
+    "since",
+    "for",
+    "from",
+    "by"
+   ],
+   "a": 0,
+   "e": "\"Since\" with a point of time.",
+   "ml": "since.",
+   "w": [
+    "",
+    "For a period.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-26",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"She was accused ____ stealing the money.\"",
+   "o": [
+    "of",
+    "for",
+    "with",
+    "about"
+   ],
+   "a": 0,
+   "e": "\"Accused of\".",
+   "ml": "accused of.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-27",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"The bridge was built ____ the river.\"",
+   "o": [
+    "across",
+    "along",
+    "into",
+    "through"
+   ],
+   "a": 0,
+   "e": "\"Across\" means from one side to the other.",
+   "ml": "across.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-28",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"He prides himself ____ his honesty.\"",
+   "o": [
+    "on",
+    "in",
+    "for",
+    "with"
+   ],
+   "a": 0,
+   "e": "\"Pride oneself on\".",
+   "ml": "pride on.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-29",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Cloze test",
+   "q": "Fill in: \"We should not laugh ____ the poor.\"",
+   "o": [
+    "at",
+    "on",
+    "with",
+    "over"
+   ],
+   "a": 0,
+   "e": "\"Laugh at\" = make fun of.",
+   "ml": "laugh at.",
+   "w": [
+    "",
+    "Wrong.",
+    "Laugh with = laugh together.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-30",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of EXEMPLARY.",
+   "o": [
+    "Ideal",
+    "Poor",
+    "Ordinary",
+    "Strange"
+   ],
+   "a": 0,
+   "e": "Exemplary = excellent, worth copying.",
+   "ml": "Exemplary = മാതൃകാപരമായ.",
+   "w": [
+    "",
+    "Opposite.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-31",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the synonym of INEVITABLE.",
+   "o": [
+    "Certain",
+    "Avoidable",
+    "Doubtful",
+    "Rare"
+   ],
+   "a": 0,
+   "e": "Inevitable = sure to happen.",
+   "ml": "Inevitable = ഒഴിവാക്കാനാവാത്ത.",
+   "w": [
+    "",
+    "Opposite.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-32",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of LETHARGIC.",
+   "o": [
+    "Energetic",
+    "Sluggish",
+    "Lazy",
+    "Tired"
+   ],
+   "a": 0,
+   "e": "Lethargic = slow and tired. Opposite: energetic.",
+   "ml": "Lethargic ↔ Energetic.",
+   "w": [
+    "",
+    "Synonym.",
+    "Synonym.",
+    "Close."
+   ],
+   "id": "bk-20261210-33",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Antonyms",
+   "q": "Choose the antonym of GREGARIOUS.",
+   "o": [
+    "Shy",
+    "Sociable",
+    "Friendly",
+    "Outgoing"
+   ],
+   "a": 0,
+   "e": "Gregarious = likes company. Opposite: shy.",
+   "ml": "Gregarious ↔ Shy.",
+   "w": [
+    "",
+    "Synonym.",
+    "Close.",
+    "Synonym."
+   ],
+   "id": "bk-20261210-34",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"Please tell me what is your name.\"",
+   "o": [
+    "what your name is",
+    "what is yours name",
+    "what name you are",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "In an indirect question, use statement order: what your name is.",
+   "ml": "what your name is.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "It needs a change."
+   ],
+   "id": "bk-20261210-35",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"Hardly I had reached when it began to rain.\"",
+   "o": [
+    "Hardly had I reached",
+    "Hardly I reached",
+    "Hardly did I reached",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "After \"Hardly\" at the start, use question order: had I.",
+   "ml": "Hardly had I.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "It needs a change."
+   ],
+   "id": "bk-20261210-36",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Sentence improvement",
+   "q": "Improve: \"The cattle is grazing in the field.\"",
+   "o": [
+    "are grazing",
+    "was grazing",
+    "grazes",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "\"Cattle\" is always plural: are.",
+   "ml": "cattle are.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "It needs a change."
+   ],
+   "id": "bk-20261210-37",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (maintenance): M…",
+   "o": [
+    "Maintenance",
+    "Maintainance",
+    "Maintanance",
+    "Mantenance"
+   ],
+   "a": 0,
+   "e": "Maintenance: main-te-nance (not \"maintain\").",
+   "ml": "Maintenance.",
+   "w": [
+    "",
+    "Common mistake.",
+    "Wrong.",
+    "The i is missing."
+   ],
+   "id": "bk-20261210-38",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (pronunciation): P…",
+   "o": [
+    "Pronunciation",
+    "Pronounciation",
+    "Pronunsiation",
+    "Prononciation"
+   ],
+   "a": 0,
+   "e": "Pronunciation has no \"o\" after the first n.",
+   "ml": "Pronunciation.",
+   "w": [
+    "",
+    "Common mistake.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-39",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Choose the correctly spelt word (privilege): P…",
+   "o": [
+    "Privilege",
+    "Priviledge",
+    "Privelege",
+    "Previlege"
+   ],
+   "a": 0,
+   "e": "Privilege: pri-vi-lege, no d.",
+   "ml": "Privilege.",
+   "w": [
+    "",
+    "No d.",
+    "Wrong vowel.",
+    "Wrong vowel."
+   ],
+   "id": "bk-20261210-40",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "A medicine that stops pain:",
+   "o": [
+    "Analgesic",
+    "Antibiotic",
+    "Antiseptic",
+    "Anaesthetic"
+   ],
+   "a": 0,
+   "e": "An analgesic relieves pain (like paracetamol).",
+   "ml": "Analgesic.",
+   "w": [
+    "",
+    "Kills bacteria.",
+    "Stops germs on skin.",
+    "Makes you lose feeling."
+   ],
+   "id": "bk-20261210-41",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "One who walks in sleep:",
+   "o": [
+    "Somnambulist",
+    "Insomniac",
+    "Pedestrian",
+    "Nomad"
+   ],
+   "a": 0,
+   "e": "A somnambulist walks in sleep.",
+   "ml": "Somnambulist.",
+   "w": [
+    "",
+    "Cannot sleep.",
+    "Walks on road.",
+    "Moves from place to place."
+   ],
+   "id": "bk-20261210-42",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Para jumble",
+   "q": "Arrange: (P) the farmers were happy (Q) after a long dry spell (R) because (S) it finally rained",
+   "o": [
+    "PRSQ",
+    "PQRS",
+    "SQPR",
+    "QSRP"
+   ],
+   "a": 0,
+   "e": "The farmers were happy (P) because (R) it finally rained (S) after a long dry spell (Q).",
+   "ml": "P-R-S-Q.",
+   "w": [
+    "",
+    "Wrong.",
+    "Possible but \"because\" is missing.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-43",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Para jumble",
+   "q": "Arrange: (P) to the hospital (Q) the injured man (R) was rushed (S) by the police",
+   "o": [
+    "QRPS",
+    "RQPS",
+    "PQRS",
+    "SRQP"
+   ],
+   "a": 0,
+   "e": "The injured man (Q) was rushed (R) to the hospital (P) by the police (S).",
+   "ml": "Q-R-P-S.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-44",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to keep one's chin up\" means:",
+   "o": [
+    "To stay brave in a hard time",
+    "To look up",
+    "To be proud",
+    "To keep quiet"
+   ],
+   "a": 0,
+   "e": "It means stay cheerful and brave.",
+   "ml": "ധൈര്യം കൈവിടാതിരിക്കുക.",
+   "w": [
+    "",
+    "Not literal.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-45",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "The idiom \"to go the extra mile\" means:",
+   "o": [
+    "To do more than expected",
+    "To walk a long way",
+    "To travel abroad",
+    "To give up"
+   ],
+   "a": 0,
+   "e": "It means to put in extra effort.",
+   "ml": "കൂടുതൽ ശ്രമിക്കുക.",
+   "w": [
+    "",
+    "Not literal.",
+    "Wrong.",
+    "Opposite."
+   ],
+   "id": "bk-20261210-46",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"Mathematics are my favourite subject.\"",
+   "o": [
+    "are",
+    "Mathematics",
+    "my favourite",
+    "subject"
+   ],
+   "a": 0,
+   "e": "\"Mathematics\" is singular: is.",
+   "ml": "is.",
+   "w": [
+    "",
+    "Correct.",
+    "Correct.",
+    "Correct."
+   ],
+   "id": "bk-20261210-47",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Error spotting",
+   "q": "Find the error: \"He is married with my cousin.\"",
+   "o": [
+    "married with",
+    "He is",
+    "my cousin",
+    "No error"
+   ],
+   "a": 0,
+   "e": "We say \"married to\".",
+   "ml": "married to.",
+   "w": [
+    "",
+    "Correct.",
+    "Correct.",
+    "There is an error."
+   ],
+   "id": "bk-20261210-48",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "The Earth ____ round the Sun.",
+   "o": [
+    "moves",
+    "moved",
+    "is moved",
+    "moving"
+   ],
+   "a": 0,
+   "e": "Universal truth: simple present.",
+   "ml": "moves.",
+   "w": [
+    "",
+    "Wrong tense.",
+    "Wrong voice.",
+    "Not a full verb."
+   ],
+   "id": "bk-20261210-49",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "English",
+   "t": "Fill in the blanks",
+   "q": "I wish I ____ a bird.",
+   "o": [
+    "were",
+    "was",
+    "am",
+    "be"
+   ],
+   "a": 0,
+   "e": "After \"I wish\" for an unreal wish, use \"were\".",
+   "ml": "were.",
+   "w": [
+    "",
+    "Informal.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-50",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The perimeter of a square is 48 cm. Its area is:",
+   "o": [
+    "144 cm²",
+    "48 cm²",
+    "96 cm²",
+    "12 cm²"
+   ],
+   "a": 0,
+   "e": "Side = 48 ÷ 4 = 12. Area = 12 × 12 = 144.",
+   "ml": "12 × 12 = 144.",
+   "w": [
+    "",
+    "That is the perimeter.",
+    "Wrong.",
+    "That is the side."
+   ],
+   "id": "bk-20261210-51",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "The circumference of a circle with radius 14 cm is (π = 22/7):",
+   "o": [
+    "88 cm",
+    "44 cm",
+    "616 cm",
+    "176 cm"
+   ],
+   "a": 0,
+   "e": "2πr = 2 × 22/7 × 14 = 88.",
+   "ml": "2 × 22 × 2 = 88.",
+   "w": [
+    "",
+    "Half.",
+    "That is the area.",
+    "Double."
+   ],
+   "id": "bk-20261210-52",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Quant",
+   "t": "Algebra",
+   "q": "If x + 1/x = 3, then x² + 1/x² = ?",
+   "o": [
+    "7",
+    "9",
+    "11",
+    "6"
+   ],
+   "a": 0,
+   "e": "(x + 1/x)² = x² + 1/x² + 2. So 9 − 2 = 7.",
+   "ml": "9 − 2 = 7.",
+   "w": [
+    "",
+    "Forgot −2.",
+    "+2 instead of −2.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-53",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Quant",
+   "t": "Algebra",
+   "q": "If a − b = 4 and ab = 5, then a² + b² = ?",
+   "o": [
+    "26",
+    "16",
+    "21",
+    "36"
+   ],
+   "a": 0,
+   "e": "a² + b² = (a − b)² + 2ab = 16 + 10 = 26.",
+   "ml": "16 + 10 = 26.",
+   "w": [
+    "",
+    "Forgot 2ab.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-54",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Quant",
+   "t": "Average",
+   "q": "The average of the first 10 natural numbers is:",
+   "o": [
+    "5.5",
+    "5",
+    "10",
+    "55"
+   ],
+   "a": 0,
+   "e": "Sum = 55. 55 ÷ 10 = 5.5.",
+   "ml": "(1 + 10) ÷ 2 = 5.5.",
+   "w": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "That is the sum."
+   ],
+   "id": "bk-20261210-55",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Quant",
+   "t": "Data interpretation",
+   "q": "A shop sold 40, 60 and 80 phones in three months. What is the average per month?",
+   "o": [
+    "60",
+    "180",
+    "70",
+    "50"
+   ],
+   "a": 0,
+   "e": "(40 + 60 + 80) ÷ 3 = 60.",
+   "ml": "180 ÷ 3 = 60.",
+   "w": [
+    "",
+    "That is the total.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-56",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Quant",
+   "t": "Speed and distance",
+   "q": "A man walks 6 km in 1.5 hours. His speed is:",
+   "o": [
+    "4 km/h",
+    "9 km/h",
+    "3 km/h",
+    "6 km/h"
+   ],
+   "a": 0,
+   "e": "6 ÷ 1.5 = 4 km/h.",
+   "ml": "6 ÷ 1.5 = 4.",
+   "w": [
+    "",
+    "Multiplied.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-57",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Book : Library :: Painting : ?",
+   "o": [
+    "Gallery",
+    "Artist",
+    "Brush",
+    "Frame"
+   ],
+   "a": 0,
+   "e": "Books are kept in a library; paintings in a gallery.",
+   "ml": "ഗാലറി.",
+   "w": [
+    "",
+    "Maker.",
+    "Tool.",
+    "Part."
+   ],
+   "id": "bk-20261210-58",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Thermometer : Temperature :: Barometer : ?",
+   "o": [
+    "Pressure",
+    "Rain",
+    "Height",
+    "Speed"
+   ],
+   "a": 0,
+   "e": "A thermometer measures temperature; a barometer measures air pressure.",
+   "ml": "മർദ്ദം.",
+   "w": [
+    "",
+    "Rain gauge.",
+    "Altimeter.",
+    "Speedometer."
+   ],
+   "id": "bk-20261210-59",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Which comes second in dictionary order: Cable, Cabin, Cabbage, Cactus?",
+   "o": [
+    "Cabin",
+    "Cable",
+    "Cabbage",
+    "Cactus"
+   ],
+   "a": 0,
+   "e": "Order: Cabbage, Cabin, Cable, Cactus.",
+   "ml": "Cabin.",
+   "w": [
+    "",
+    "Third.",
+    "First.",
+    "Fourth."
+   ],
+   "id": "bk-20261210-60",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Order and ranking",
+   "q": "Five friends: A is taller than B, B is taller than C, D is taller than A, E is shortest. Who is the tallest?",
+   "o": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ],
+   "a": 0,
+   "e": "D > A > B > C > E.",
+   "ml": "D.",
+   "w": [
+    "",
+    "Second.",
+    "Third.",
+    "Fourth."
+   ],
+   "id": "bk-20261210-61",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Paper folding",
+   "q": "A square paper is folded in half twice and one hole is punched through all layers. How many holes appear when opened?",
+   "o": [
+    "4",
+    "2",
+    "1",
+    "8"
+   ],
+   "a": 0,
+   "e": "Two folds make 4 layers, so one punch makes 4 holes.",
+   "ml": "4 പാളികൾ → 4.",
+   "w": [
+    "",
+    "One fold.",
+    "No fold.",
+    "Three folds."
+   ],
+   "id": "bk-20261210-62",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Mirror image",
+   "q": "In a mirror, the time 2:15 on a clock looks like:",
+   "o": [
+    "9:45",
+    "2:15",
+    "10:45",
+    "3:45"
+   ],
+   "a": 0,
+   "e": "Mirror time = 11:60 − 2:15 = 9:45.",
+   "ml": "11:60 − 2:15 = 9:45.",
+   "w": [
+    "",
+    "Same.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "id": "bk-20261210-63",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "A man walks 4 km east, then 3 km north. How far is he from the start?",
+   "o": [
+    "5 km",
+    "7 km",
+    "1 km",
+    "12 km"
+   ],
+   "a": 0,
+   "e": "Right triangle: √(4² + 3²) = √25 = 5.",
+   "ml": "√25 = 5.",
+   "w": [
+    "",
+    "Added.",
+    "Subtracted.",
+    "Multiplied."
+   ],
+   "id": "bk-20261210-64",
+   "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next: 1, 8, 27, 64, ?",
+   "o": [
+    "125",
+    "100",
+    "81",
+    "216"
+   ],
+   "a": 0,
+   "e": "Cubes: 1³, 2³, 3³, 4³, 5³ = 125.",
+   "ml": "5³ = 125.",
+   "w": [
+    "",
+    "10².",
+    "9².",
+    "6³."
+   ],
+   "id": "bk-20261210-65",
+   "added": "2026-12-10"
   }
  ],
  "vocab": [
@@ -25347,6 +26802,38 @@
    "syn": "flawless",
    "ant": "faulty",
    "ex": "Her handwriting is impeccable."
+  },
+  {
+   "w": "Abhor",
+   "m": "to hate very much",
+   "ml": "വെറുക്കുക",
+   "syn": "detest",
+   "ant": "love",
+   "ex": "I abhor cheating."
+  },
+  {
+   "w": "Brevity",
+   "m": "using few words",
+   "ml": "സംക്ഷിപ്തത",
+   "syn": "shortness",
+   "ant": "wordiness",
+   "ex": "Brevity is the soul of wit."
+  },
+  {
+   "w": "Credible",
+   "m": "easy to believe",
+   "ml": "വിശ്വസനീയമായ",
+   "syn": "believable",
+   "ant": "doubtful",
+   "ex": "Give a credible reason."
+  },
+  {
+   "w": "Diligence",
+   "m": "careful hard work",
+   "ml": "ഉത്സാഹം",
+   "syn": "effort",
+   "ant": "laziness",
+   "ex": "Diligence brings success."
   }
  ],
  "idioms": [
@@ -25594,6 +27081,16 @@
    "i": "Go the extra mile",
    "m": "To do more than expected",
    "ml": "പ്രതീക്ഷിച്ചതിലും കൂടുതൽ ചെയ്യുക"
+  },
+  {
+   "i": "Every cloud has a silver lining",
+   "m": "Something good comes even from bad times",
+   "ml": "എല്ലാ ദുഃഖത്തിലും ഒരു പ്രതീക്ഷയുണ്ട്"
+  },
+  {
+   "i": "Rome was not built in a day",
+   "m": "Big things take time",
+   "ml": "വലിയ കാര്യങ്ങൾക്ക് സമയം വേണം"
   }
  ],
  "ows": [
@@ -25800,6 +27297,14 @@
   {
    "p": "A medicine that stops pain",
    "w": "Analgesic"
+  },
+  {
+   "p": "A person who cannot sleep",
+   "w": "Insomniac"
+  },
+  {
+   "p": "A government by a few people",
+   "w": "Oligarchy"
   }
  ],
  "spell": [
@@ -27290,6 +28795,67 @@
      "ml": "right to."
     }
    ]
+  },
+  {
+   "id": "cz-20261210",
+   "p": "The Constituent Assembly of India met for the first time (1) 9 December 1946. Its members (2) the Constitution over almost three years. Dr B.R. Ambedkar was the chairman of the Drafting Committee, and Dr Rajendra Prasad was the President (3) the Assembly. The Constitution was adopted on 26 November 1949 and came (4) force on 26 January 1950. That is (5) we celebrate Republic Day on 26 January.",
+   "b": [
+    {
+     "o": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "a": 0,
+     "e": "Use \"on\" with a full date.",
+     "ml": "on."
+    },
+    {
+     "o": [
+      "wrote",
+      "write",
+      "writes",
+      "writing"
+     ],
+     "a": 0,
+     "e": "Past action: wrote.",
+     "ml": "wrote."
+    },
+    {
+     "o": [
+      "of",
+      "for",
+      "to",
+      "in"
+     ],
+     "a": 0,
+     "e": "\"President of the Assembly\".",
+     "ml": "President of."
+    },
+    {
+     "o": [
+      "into",
+      "in",
+      "to",
+      "on"
+     ],
+     "a": 0,
+     "e": "\"Came into force\" is the fixed phrase.",
+     "ml": "into force."
+    },
+    {
+     "o": [
+      "why",
+      "what",
+      "how",
+      "where"
+     ],
+     "a": 0,
+     "e": "\"That is why\" gives the reason.",
+     "ml": "why."
+    }
+   ]
   }
  ],
  "rc": [
@@ -28370,6 +29936,72 @@
      "a": 0,
      "e": "The last line lists roads, schools and hospitals.",
      "ml": "റോഡ്, സ്കൂൾ, ആശുപത്രി."
+    }
+   ]
+  },
+  {
+   "id": "rc-20261210",
+   "p": "In December 2026, Prime Minister Narendra Modi began an eight-day tour of four countries: the Czech Republic, Canada, the United States and Belgium. His visit to Prague was the first ever by an Indian Prime Minister to the Czech Republic. In Canada, the two countries hoped to sign a trade agreement, though officials said it might be delayed. The tour ends in Brussels, where India and the European Union plan to sign their Free Trade Agreement.",
+   "qs": [
+    {
+     "q": "How many countries are on the tour?",
+     "o": [
+      "Four",
+      "Three",
+      "Five",
+      "Two"
+     ],
+     "a": 0,
+     "e": "Czech Republic, Canada, USA, Belgium.",
+     "ml": "നാല്."
+    },
+    {
+     "q": "Which visit is a first for an Indian PM?",
+     "o": [
+      "Czech Republic",
+      "Canada",
+      "USA",
+      "Belgium"
+     ],
+     "a": 0,
+     "e": "The passage says Prague was the first ever.",
+     "ml": "ചെക്ക് റിപ്പബ്ലിക്."
+    },
+    {
+     "q": "Where does the tour end?",
+     "o": [
+      "Brussels",
+      "Prague",
+      "Ottawa",
+      "Washington"
+     ],
+     "a": 0,
+     "e": "The last line says Brussels.",
+     "ml": "ബ്രസ്സൽസ്."
+    },
+    {
+     "q": "What might be delayed?",
+     "o": [
+      "The India–Canada trade agreement",
+      "The Brussels meeting",
+      "The Prague visit",
+      "The US visit"
+     ],
+     "a": 0,
+     "e": "Officials said the Canada deal might be delayed.",
+     "ml": "കാനഡ കരാർ."
+    },
+    {
+     "q": "Which word in the passage means \"about to begin a journey to several places\"?",
+     "o": [
+      "Tour",
+      "Agreement",
+      "Trade",
+      "Visit only"
+     ],
+     "a": 0,
+     "e": "A tour is a journey to several places.",
+     "ml": "Tour."
     }
    ]
   }

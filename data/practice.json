@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-10",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Mensuration",
+     "q": "A rectangle is 10 cm long and 8 cm wide. Its perimeter is:",
+     "o": [
+      "36 cm",
+      "80 cm",
+      "18 cm",
+      "40 cm"
+     ],
+     "a": 0,
+     "e": "2 × (10 + 8) = 36.",
+     "ml": "2 × 18 = 36.",
+     "w": [
+      "",
+      "That is the area.",
+      "l + b only.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Algebra",
+     "q": "If x + 1/x = 4, then x² + 1/x² = ?",
+     "o": [
+      "14",
+      "16",
+      "18",
+      "12"
+     ],
+     "a": 0,
+     "e": "(x + 1/x)² − 2 = 16 − 2 = 14.",
+     "ml": "16 − 2 = 14.",
+     "w": [
+      "",
+      "Forgot −2.",
+      "+2.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Average",
+     "q": "The average of 20, 30, 40 and 50 is:",
+     "o": [
+      "35",
+      "140",
+      "40",
+      "30"
+     ],
+     "a": 0,
+     "e": "Sum 140 ÷ 4 = 35.",
+     "ml": "140 ÷ 4 = 35.",
+     "w": [
+      "",
+      "That is the sum.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "25% of 720 is:",
+     "o": [
+      "180",
+      "144",
+      "72",
+      "200"
+     ],
+     "a": 0,
+     "e": "720 ÷ 4 = 180.",
+     "ml": "720 ÷ 4 = 180.",
+     "w": [
+      "",
+      "20%.",
+      "10%.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Data interpretation",
+     "q": "A school had 200, 250 and 300 students in three years. By how much did it grow from year 1 to year 3?",
+     "o": [
+      "100",
+      "50",
+      "250",
+      "750"
+     ],
+     "a": 0,
+     "e": "300 − 200 = 100.",
+     "ml": "300 − 200 = 100.",
+     "w": [
+      "",
+      "One year only.",
+      "Average.",
+      "Total."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Analogy",
+     "q": "Ear : Hear :: Nose : ?",
+     "o": [
+      "Smell",
+      "Breathe",
+      "Face",
+      "Sneeze"
+     ],
+     "a": 0,
+     "e": "We hear with ears and smell with the nose.",
+     "ml": "മണക്കുക.",
+     "w": [
+      "",
+      "Also true, but the pair is about the sense.",
+      "Place.",
+      "Action, not sense."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Dictionary order",
+     "q": "Which comes first: Station, Statue, Status, Stable?",
+     "o": [
+      "Stable",
+      "Station",
+      "Statue",
+      "Status"
+     ],
+     "a": 0,
+     "e": "S-T-A-B comes before S-T-A-T.",
+     "ml": "Stable.",
+     "w": [
+      "",
+      "Second.",
+      "Third.",
+      "Fourth."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Order and ranking",
+     "q": "In a queue, Ravi is 9th from the front and 6th from the back. How many people are in the queue?",
+     "o": [
+      "14",
+      "15",
+      "13",
+      "16"
+     ],
+     "a": 0,
+     "e": "9 + 6 − 1 = 14.",
+     "ml": "9 + 6 − 1 = 14.",
+     "w": [
+      "",
+      "Forgot −1.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Paper folding",
+     "q": "A paper folded once is cut with one hole. When opened, how many holes are there?",
+     "o": [
+      "2",
+      "1",
+      "4",
+      "3"
+     ],
+     "a": 0,
+     "e": "One fold makes 2 layers, so 2 holes.",
+     "ml": "2.",
+     "w": [
+      "",
+      "Wrong.",
+      "Two folds.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series",
+     "q": "Find the next: 2, 4, 8, 16, ?",
+     "o": [
+      "32",
+      "24",
+      "30",
+      "20"
+     ],
+     "a": 0,
+     "e": "Doubles: 16 × 2 = 32.",
+     "ml": "× 2 = 32.",
+     "w": [
+      "",
+      "+8.",
+      "Wrong.",
+      "+4."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Cloze test",
+     "q": "Fill in: \"He apologised ____ being late.\"",
+     "o": [
+      "for",
+      "of",
+      "to",
+      "about"
+     ],
+     "a": 0,
+     "e": "\"Apologise for\" something.",
+     "ml": "apologise for.",
+     "w": [
+      "",
+      "Wrong.",
+      "Apologise TO a person.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Sentence improvement",
+     "q": "Improve: \"I am having a car.\"",
+     "o": [
+      "I have a car",
+      "I had having a car",
+      "I am have a car",
+      "No improvement"
+     ],
+     "a": 0,
+     "e": "\"Have\" for owning is not used in the -ing form.",
+     "ml": "I have a car.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "It needs a change."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Spelling",
+     "q": "Choose the correctly spelt word (definite): D…",
+     "o": [
+      "Definite",
+      "Definate",
+      "Defenite",
+      "Difinite"
+     ],
+     "a": 0,
+     "e": "Definite: defin-ITE.",
+     "ml": "Definite.",
+     "w": [
+      "",
+      "-ite, not -ate.",
+      "Wrong vowel.",
+      "Wrong vowel."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the synonym of ZEAL.",
+     "o": [
+      "Enthusiasm",
+      "Laziness",
+      "Anger",
+      "Fear"
+     ],
+     "a": 0,
+     "e": "Zeal = great energy and interest.",
+     "ml": "Zeal = ഉത്സാഹം.",
+     "w": [
+      "",
+      "Opposite.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One word substitution",
+     "q": "A person who cannot sleep:",
+     "o": [
+      "Insomniac",
+      "Somnambulist",
+      "Lunatic",
+      "Nomad"
+     ],
+     "a": 0,
+     "e": "An insomniac has trouble sleeping.",
+     "ml": "Insomniac.",
+     "w": [
+      "",
+      "Walks in sleep.",
+      "Wrong.",
+      "Wanderer."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The Delhi Sultanate ruler Razia Sultan was the daughter of:",
+     "o": [
+      "Iltutmish",
+      "Balban",
+      "Aibak",
+      "Alauddin Khilji"
+     ],
+     "a": 0,
+     "e": "Razia (1236–1240), the only woman Sultan of Delhi, was Iltutmish's daughter.",
+     "ml": "ഇൽത്തുമിഷ്.",
+     "w": [
+      "",
+      "Later ruler.",
+      "Earlier ruler.",
+      "Different dynasty."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The Third Round Table Conference was held in:",
+     "o": [
+      "1932",
+      "1930",
+      "1931",
+      "1935"
+     ],
+     "a": 0,
+     "e": "1930: 1st, 1931: 2nd, 1932: 3rd.",
+     "ml": "1932.",
+     "w": [
+      "",
+      "First.",
+      "Second.",
+      "Govt of India Act."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "President's Rule in a state is imposed under:",
+     "o": [
+      "Article 356",
+      "Article 352",
+      "Article 360",
+      "Article 123"
+     ],
+     "a": 0,
+     "e": "Article 356 = failure of constitutional machinery in a state.",
+     "ml": "ആർട്ടിക്കിൾ 356.",
+     "w": [
+      "",
+      "National emergency.",
+      "Financial emergency.",
+      "Ordinances."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Static GK",
+     "q": "Sangai Festival is celebrated in:",
+     "o": [
+      "Manipur",
+      "Mizoram",
+      "Tripura",
+      "Sikkim"
+     ],
+     "a": 0,
+     "e": "Sangai Festival (named after the Sangai deer) is held in Manipur.",
+     "ml": "മണിപ്പൂർ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Biology",
+     "q": "Ribosomes in a cell make:",
+     "o": [
+      "Proteins",
+      "Energy",
+      "Fat",
+      "Sugar"
+     ],
+     "a": 0,
+     "e": "Ribosomes make proteins.",
+     "ml": "പ്രോട്ടീൻ.",
+     "w": [
+      "",
+      "Mitochondria.",
+      "Wrong.",
+      "Chloroplasts (in plants)."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "title": "Daily mock",
@@ -1621,412 +2027,6 @@
       "Not the President.",
       "Not the PM.",
       "Not the Vice-President."
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Daily mock",
-   "q": [
-    {
-     "s": "Quant",
-     "t": "Pipes and cisterns",
-     "q": "Pipe A fills a tank in 6 hours and pipe B in 12 hours. Together they fill it in:",
-     "o": [
-      "4 hours",
-      "9 hours",
-      "6 hours",
-      "3 hours"
-     ],
-     "a": 0,
-     "e": "In 1 hour: 1/6 + 1/12 = 3/12 = 1/4. So 4 hours.",
-     "ml": "1/6 + 1/12 = 1/4 → 4 മണിക്കൂർ.",
-     "w": [
-      "",
-      "9 is the average.",
-      "6 is A alone.",
-      "3 is too fast."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Geometry",
-     "q": "Two angles of a triangle are 75° and 45°. The third angle is:",
-     "o": [
-      "60°",
-      "50°",
-      "70°",
-      "80°"
-     ],
-     "a": 0,
-     "e": "180 − 75 − 45 = 60°.",
-     "ml": "180 − 120 = 60.",
-     "w": [
-      "",
-      "Check the sum.",
-      "Check the sum.",
-      "Check the sum."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Percentage",
-     "q": "8% of 1500 is:",
-     "o": [
-      "120",
-      "80",
-      "150",
-      "180"
-     ],
-     "a": 0,
-     "e": "1500 × 8 ÷ 100 = 120.",
-     "ml": "15 × 8 = 120.",
-     "w": [
-      "",
-      "80 is 8% of 1000.",
-      "150 is 10%.",
-      "180 is 12%."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Square roots",
-     "q": "√64 + √36 = ?",
-     "o": [
-      "14",
-      "10",
-      "100",
-      "12"
-     ],
-     "a": 0,
-     "e": "8 + 6 = 14.",
-     "ml": "8 + 6 = 14.",
-     "w": [
-      "",
-      "10 is √100.",
-      "100 is 64 + 36.",
-      "12 is wrong."
-     ]
-    },
-    {
-     "s": "Quant",
-     "t": "Trigonometry",
-     "q": "cos 60° = ?",
-     "o": [
-      "1/2",
-      "√3/2",
-      "1",
-      "0"
-     ],
-     "a": 0,
-     "e": "cos 60° = 1/2.",
-     "ml": "cos 60° = 1/2.",
-     "w": [
-      "",
-      "√3/2 is cos 30°.",
-      "1 is cos 0°.",
-      "0 is cos 90°."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Venn diagram",
-     "q": "Which diagram fits: Doctors, Women, Mothers?",
-     "o": [
-      "Mothers inside Women; Doctors overlap both",
-      "All three separate",
-      "Women inside Mothers",
-      "Doctors inside Mothers"
-     ],
-     "a": 0,
-     "e": "All mothers are women. Some doctors are women, and some are mothers.",
-     "ml": "Women-നുള്ളിൽ Mothers.",
-     "w": [
-      "",
-      "They are linked.",
-      "Wrong way round.",
-      "Not all doctors are mothers."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Number series",
-     "q": "Find the next: 3, 6, 12, 24, ?",
-     "o": [
-      "48",
-      "36",
-      "30",
-      "42"
-     ],
-     "a": 0,
-     "e": "Each number is doubled: 24 × 2 = 48.",
-     "ml": "× 2 = 48.",
-     "w": [
-      "",
-      "36 adds 12.",
-      "30 adds 6.",
-      "42 is wrong."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Coding-decoding",
-     "q": "If BOOK is written as CPPL, how is PEN written?",
-     "o": [
-      "QFO",
-      "OFM",
-      "QEO",
-      "PFO"
-     ],
-     "a": 0,
-     "e": "Each letter moves 1 forward: P→Q, E→F, N→O.",
-     "ml": "+1: QFO.",
-     "w": [
-      "",
-      "That is −1.",
-      "E was not changed.",
-      "P was not changed."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Clock",
-     "q": "A clock shows 3:00. What is the angle between the hands?",
-     "o": [
-      "90°",
-      "60°",
-      "120°",
-      "180°"
-     ],
-     "a": 0,
-     "e": "Each hour mark is 30°. 3 × 30 = 90°.",
-     "ml": "3 × 30 = 90.",
-     "w": [
-      "",
-      "60° is 2:00.",
-      "120° is 4:00.",
-      "180° is 6:00."
-     ]
-    },
-    {
-     "s": "Reasoning",
-     "t": "Ranking",
-     "q": "Arun is 17th from the top in a class of 48. His rank from the bottom is:",
-     "o": [
-      "32nd",
-      "31st",
-      "33rd",
-      "30th"
-     ],
-     "a": 0,
-     "e": "48 − 17 + 1 = 32.",
-     "ml": "48 − 17 + 1 = 32.",
-     "w": [
-      "",
-      "You forgot +1.",
-      "You added 2.",
-      "Wrong."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Synonyms",
-     "q": "Choose the synonym of HUGE.",
-     "o": [
-      "Enormous",
-      "Tiny",
-      "Narrow",
-      "Light"
-     ],
-     "a": 0,
-     "e": "Huge means very big: enormous.",
-     "ml": "Huge = വളരെ വലിയ.",
-     "w": [
-      "",
-      "Tiny is the opposite.",
-      "Narrow is different.",
-      "Light is different."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Antonyms",
-     "q": "Choose the antonym of RARE.",
-     "o": [
-      "Common",
-      "Unusual",
-      "Scarce",
-      "Uncommon"
-     ],
-     "a": 0,
-     "e": "Rare means not found often. The opposite is common.",
-     "ml": "Rare ↔ Common.",
-     "w": [
-      "",
-      "Unusual is a synonym.",
-      "Scarce is a synonym.",
-      "Uncommon is a synonym."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "One word substitution",
-     "q": "One who cannot read or write:",
-     "o": [
-      "Illiterate",
-      "Ignorant",
-      "Innocent",
-      "Infant"
-     ],
-     "a": 0,
-     "e": "An illiterate person cannot read or write.",
-     "ml": "നിരക്ഷരൻ = Illiterate.",
-     "w": [
-      "",
-      "Ignorant means not knowing.",
-      "Innocent means not guilty.",
-      "An infant is a baby."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Fill in the blanks",
-     "q": "He prefers tea ____ coffee.",
-     "o": [
-      "to",
-      "than",
-      "over",
-      "from"
-     ],
-     "a": 0,
-     "e": "\"Prefer A to B\" is the rule.",
-     "ml": "prefer ... to.",
-     "w": [
-      "",
-      "\"Than\" is a common mistake.",
-      "\"Over\" is informal.",
-      "\"From\" is wrong."
-     ]
-    },
-    {
-     "s": "English",
-     "t": "Spelling",
-     "q": "Choose the correctly spelt word (receive): R…",
-     "o": [
-      "Receive",
-      "Recieve",
-      "Receeve",
-      "Receve"
-     ],
-     "a": 0,
-     "e": "After c, write ei: rec-EI-ve.",
-     "ml": "Receive — ei after c.",
-     "w": [
-      "",
-      "ei after c.",
-      "Not ee.",
-      "The i is missing."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Polity",
-     "q": "The 132nd Amendment and delimitation Bills were passed by Parliament in which month of 2026?",
-     "o": [
-      "December",
-      "July",
-      "March",
-      "October"
-     ],
-     "a": 0,
-     "e": "Parliament finished passing them on 3 December 2026.",
-     "ml": "ഡിസംബർ.",
-     "w": [
-      "",
-      "July was the start of the session.",
-      "Wrong.",
-      "Wrong."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Sports",
-     "q": "Who became the first Olympic medallist to be President of the Indian Olympic Association (Dec 2026)?",
-     "o": [
-      "Gagan Narang",
-      "Abhinav Bindra",
-      "Neeraj Chopra",
-      "Mary Kom"
-     ],
-     "a": 0,
-     "e": "Shooter Gagan Narang was elected unopposed.",
-     "ml": "ഗഗൻ നാരംഗ്.",
-     "w": [
-      "",
-      "Bindra is a gold medallist but not elected.",
-      "Neeraj is an athlete, not IOA head.",
-      "Mary Kom is a boxer."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Art and culture",
-     "q": "Which item was added to UNESCO's Intangible Cultural Heritage list in Dec 2026 with 17 countries?",
-     "o": [
-      "Henna (mehendi)",
-      "Yoga",
-      "Kumbh Mela",
-      "Garba"
-     ],
-     "a": 0,
-     "e": "Henna was added through a joint nomination of 17 countries.",
-     "ml": "മെഹന്ദി.",
-     "w": [
-      "",
-      "Yoga was added in 2016.",
-      "Kumbh Mela was added in 2017.",
-      "Garba was added in 2023."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "History",
-     "q": "Lord William Bentinck banned sati in:",
-     "o": [
-      "1829",
-      "1857",
-      "1919",
-      "1773"
-     ],
-     "a": 0,
-     "e": "Sati was banned in Bengal on 4 December 1829.",
-     "ml": "1829.",
-     "w": [
-      "",
-      "1857 is the Revolt.",
-      "1919 is Jallianwala Bagh.",
-      "1773 is the Regulating Act."
-     ]
-    },
-    {
-     "s": "GA",
-     "t": "Science",
-     "q": "Night blindness is caused by lack of which vitamin?",
-     "o": [
-      "Vitamin A",
-      "Vitamin C",
-      "Vitamin D",
-      "Vitamin K"
-     ],
-     "a": 0,
-     "e": "Too little vitamin A causes night blindness.",
-     "ml": "വിറ്റാമിൻ A.",
-     "w": [
-      "",
-      "C: scurvy.",
-      "D: rickets.",
-      "K: blood does not clot."
      ]
     }
    ]

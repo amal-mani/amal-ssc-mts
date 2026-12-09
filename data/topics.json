@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "daily": [
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "x + 1/x trick",
+     "text": "If x + 1/x = k, then x² + 1/x² = k² − 2. If x − 1/x = k, then x² + 1/x² = k² + 2."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Paper folding holes",
+     "text": "Each fold doubles the layers. 1 fold = 2 holes, 2 folds = 4, 3 folds = 8 (for one punch)."
+    },
+    {
+     "s": "English",
+     "title": "I wish I were",
+     "text": "For wishes that are not true now, use \"were\" for every subject: I wish I were rich."
+    },
+    {
+     "s": "GA",
+     "title": "Emergency articles",
+     "text": "352: National Emergency. 356: President's Rule in a state. 360: Financial Emergency (never used so far)."
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "items": [
