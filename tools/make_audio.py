@@ -59,11 +59,13 @@ def build():
     try:
         top, sched = load('topics.json'), load('schedule.json')
         notes = top.get('lessons', {})
-        days = sorted({x['date'] for x in sched.get('lessons', []) if x['date'] <= day['date'] and x['id'] in notes}, reverse=True)[:2]
+        # the class day is today in India (the news in the pack is usually from yesterday)
+        today = max(day['date'], (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date().isoformat())
+        days = sorted({x['date'] for x in sched.get('lessons', []) if x['date'] <= today and x['id'] in notes}, reverse=True)[:2]
         for d in reversed(days):
             for x in [x for x in sched['lessons'] if x['date'] == d and x['id'] in notes]:
                 n, maths = notes[x['id']], x['subject'] in ('Quant', 'Reasoning')
-                head = ('Today\'s class. ' if d == day['date'] else 'Revision of the last class. ') + x['subject'] + ': ' + re.sub(r'\s*\+.*$', '', x['title']) + '.'
+                head = ('Today\'s class. ' if d == today else 'Revision of the last class. ') + x['subject'] + ': ' + re.sub(r'\s*\+.*$', '', x['title']) + '.'
                 add('lesson', x['subject'] + ': ' + x['title'], part(head, 500),
                     *[part(say(t, maths), 700) for t in n.get('points', [])],
                     part('Memory tricks.', 300) if n.get('tricks') else None,
