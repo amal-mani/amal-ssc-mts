@@ -27,9 +27,21 @@ def clean(t):
     return re.sub(r'\s+', ' ', str(t or '')).strip()
 
 
-def part(text, pause=600):
+def part(text, pause=350):
     text = clean(text)
     return {'text': text, 'voice': ML if is_ml(text) else EN, 'pause': pause} if text else None
+
+
+def say(t, maths=False):
+    """Make notes speakable: arrows and maths signs as words, so the voice reads them properly."""
+    t = clean(t).replace('→', ', gives, ').replace('|', ',').replace('…', ' and so on')
+    if maths:
+        for a, b in (('×', ' times '), ('÷', ' divided by '), ('−', ' minus '), ('²', ' squared'), ('³', ' cubed'),
+                     ('√', ' square root of '), ('%', ' percent'), ('=', ' equals '), ('+', ' plus ')):
+            t = t.replace(a, b)
+        t = t.replace('⅓', ' and one third').replace('⅔', ' and two thirds').replace('½', ' and a half')
+        t = re.sub(r'(\d)\s*/\s*(\d)', r'\1 by \2', t).replace('/', ' divided by ')
+    return re.sub(r'\s+([,.])', r'\1', clean(t))
 
 
 def build():
@@ -42,13 +54,33 @@ def build():
         if ps:
             items.append({'kind': kind, 'title': clean(title)[:200], 'parts': ps})
 
-    add('intro', 'Bus mode', part('ബസ് മോഡ് തുടങ്ങുന്നു. ആദ്യം ഇന്നത്തെ വാർത്തകൾ, പിന്നെ ക്വിസ്, പിന്നെ ഇന്നത്തെ വാക്കുകൾ. ഹെഡ്സെറ്റ് ബട്ടൺ ഒരു തവണ അമർത്തിയാൽ നിർത്താം.', 800))
+    add('intro', 'Bus mode', part('ബസ് മോഡ് തുടങ്ങുന്നു. ആദ്യം ഇന്നത്തെ ക്ലാസ് നോട്ടുകൾ, പിന്നെ ഷോർട്ട്കട്ടുകൾ, പിന്നെ വാർത്തകൾ, ക്വിസ്, ഇന്നത്തെ വാക്കുകൾ. ഹെഡ്സെറ്റ് ബട്ടൺ ഒരു തവണ അമർത്തിയാൽ നിർത്താം.', 500))
+    # teaching first: the class notes of today's and the last class day's lessons, then today's shortcuts
+    try:
+        top, sched = load('topics.json'), load('schedule.json')
+        notes = top.get('lessons', {})
+        days = sorted({x['date'] for x in sched.get('lessons', []) if x['date'] <= day['date'] and x['id'] in notes}, reverse=True)[:2]
+        for d in reversed(days):
+            for x in [x for x in sched['lessons'] if x['date'] == d and x['id'] in notes]:
+                n, maths = notes[x['id']], x['subject'] in ('Quant', 'Reasoning')
+                head = ('Today\'s class. ' if d == day['date'] else 'Revision of the last class. ') + x['subject'] + ': ' + re.sub(r'\s*\+.*$', '', x['title']) + '.'
+                add('lesson', x['subject'] + ': ' + x['title'], part(head, 500),
+                    *[part(say(t, maths), 700) for t in n.get('points', [])],
+                    part('Memory tricks.', 300) if n.get('tricks') else None,
+                    *[part(say(t, maths), 900) for t in n.get('tricks', [])])
+        daily = (top.get('daily') or [{}])[0]
+        if daily.get('date', '') >= day['date']:
+            for x in daily.get('items', []):
+                add('trick', x['s'] + ' shortcut: ' + x['title'],
+                    part(x['s'] + ' shortcut. ' + x['title'] + '. ' + say(x['text'], x['s'] in ('Quant', 'Reasoning')), 600))
+    except Exception as e:
+        print('class notes skipped:', e, file=sys.stderr)
     for x in day['items']:
-        add('news', x['title'], part(x['title'] + '.', 400), part(x.get('ml') or x['text'], 400),
+        add('news', x['title'], part(x['title'] + '.', 250), part(x.get('ml') or x['text'], 300),
             part('Remember: ' + x['gk']) if x.get('gk') else None)
     for i, x in enumerate(day['items'][:10]):
         add('newsquiz', 'News quiz ' + str(i + 1),
-            part('News quiz. ' + x['title'] + '. What do you remember about this?', 6000),
+            part('News quiz. ' + x['title'] + '. What do you remember about this?', 2500),
             part(x.get('ml') or x['text']))
     # 15 GK and English questions, the same set for everyone today
     rnd = random.Random(day['date'])
@@ -59,14 +91,14 @@ def build():
         qt = re.sub(r'[\s:.?]+$', '', re.sub(r'_+', ' blank ', str(q['q'])))
         opts = '. '.join('Option ' + ABCD[k] + ': ' + str(o) for k, o in enumerate(q['o']))
         a = int(q['a'])
-        add('quiz', 'Question ' + str(i + 1), part('Question ' + str(i + 1) + '. ' + qt + '? ' + opts + '. Think now.', 7000),
-            part('The answer is ' + ABCD[a] + ': ' + str(q['o'][a]) + '.', 400), part(q.get('ml') or q.get('e')))
+        add('quiz', 'Question ' + str(i + 1), part('Question ' + str(i + 1) + '. ' + qt + '? ' + opts + '. Think now.', 3500),
+            part('The answer is ' + ABCD[a] + ': ' + str(q['o'][a]) + '.', 250), part(q.get('ml') or q.get('e')))
     voc = bank.get('vocab', [])
     if voc:
         s = (datetime.date.fromisoformat(day['date']).toordinal() * 5) % len(voc)
         for k in range(5):
             v = voc[(s + k) % len(voc)]
-            add('word', 'Word: ' + v['w'], part(f"{v['w']}. Meaning: {v['m']}. Same as {v['syn']}. Opposite of {v['ant']}. Example: {v['ex']}", 400),
+            add('word', 'Word: ' + v['w'], part(f"{v['w']}. Meaning: {v['m']}. Same as {v['syn']}. Opposite of {v['ant']}. Example: {v['ex']}", 300),
                 part(v.get('ml')))
     return day['date'], items
 
