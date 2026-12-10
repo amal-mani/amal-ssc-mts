@@ -66,6 +66,11 @@ def build():
             for x in [x for x in sched['lessons'] if x['date'] == d and x['id'] in notes]:
                 n, maths = notes[x['id']], x['subject'] in ('Quant', 'Reasoning')
                 head = ('Today\'s class. ' if d == today else 'Revision of the last class. ') + x['subject'] + ': ' + re.sub(r'\s*\+.*$', '', x['title']) + '.'
+                if n.get('story'):
+                    # the class told as the next part of one continuing Malayalam story (it carries the notes' facts)
+                    add('lesson', x['subject'] + ': ' + x['title'], part(head, 500),
+                        *[part(t, 600) for t in n['story'].split('\n') if t.strip()])
+                    continue
                 add('lesson', x['subject'] + ': ' + x['title'], part(head, 500),
                     *[part(say(t, maths), 700) for t in n.get('points', [])],
                     part('Memory tricks.', 300) if n.get('tricks') else None,
