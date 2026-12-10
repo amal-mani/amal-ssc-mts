@@ -12,7 +12,7 @@ import org.json.JSONObject;
 import java.util.Calendar;
 
 /**
- * Study breaks inside music and stories: every N minutes (6 AM to 10:30 PM), if another app is playing
+ * Study breaks inside music and stories: every N minutes (6 AM to 5 PM), if another app is playing
  * music or a story, the app pauses it, plays about 2 minutes of a class topic and questions from the
  * Bus mode audio, then gives the music back.
  */
@@ -55,7 +55,7 @@ class StudyBreak {
     static void fire(Context c) {
         try {
             int h = Calendar.getInstance().get(Calendar.HOUR_OF_DAY), mi = Calendar.getInstance().get(Calendar.MINUTE);
-            boolean day = h >= 6 && (h < 22 || (h == 22 && mi <= 30));
+            boolean day = h >= 6 && h < 17;  // 6 AM to 5 PM only
             AudioManager am = (AudioManager) c.getSystemService(Context.AUDIO_SERVICE);
             if (day && !quiet(c) && am != null && am.isMusicActive() && !ListenService.isPlaying()) play(c);
         } catch (Exception e) { }
@@ -75,14 +75,47 @@ class StudyBreak {
         return ms / 1000;
     }
 
-    /** the next item of these kinds, going round the pack from where the last break stopped */
-    static JSONObject next(Context c, JSONArray all, String key, String kinds) throws Exception {
-        int start = p(c).getInt(key, 0);
+    /** an item's own key: its first audio file (named from its words), so the same topic has the same key every day */
+    static String key(JSONObject it) {
+        JSONArray parts = it.optJSONArray("parts");
+        JSONObject x = parts != null && parts.length() > 0 ? parts.optJSONObject(0) : null;
+        return x != null && !x.optString("file").isEmpty() ? x.optString("file") : it.optString("kind") + "|" + it.optString("title");
+    }
+
+    /** a new topic: today's class (not the revision of an old class), today's shortcuts and today's words */
+    static boolean isTopic(JSONObject it) {
+        String k = it.optString("kind");
+        if ("trick".equals(k) || "word".equals(k)) return true;
+        if (!"lesson".equals(k)) return false;
+        JSONArray parts = it.optJSONArray("parts");
+        return parts != null && parts.length() > 0 && parts.optJSONObject(0).optString("text").startsWith("Today's class");
+    }
+
+    /** keys of topics and questions already played in a study break (the newest 1500) */
+    static JSONArray seen(Context c) {
+        try { return new JSONArray(p(c).getString("brk_seen", "[]")); } catch (Exception e) { return new JSONArray(); }
+    }
+
+    static boolean has(JSONArray a, String k) {
+        for (int i = 0; i < a.length(); i++) if (k.equals(a.optString(i))) return true;
+        return false;
+    }
+
+    static void remember(Context c, JSONArray seen) {
+        JSONArray keep = new JSONArray();
+        for (int i = Math.max(0, seen.length() - 1500); i < seen.length(); i++) keep.put(seen.optString(i));
+        p(c).edit().putString("brk_seen", keep.toString()).apply();
+    }
+
+    /** a question already heard, going round from where the last break stopped (only when no new one is left) */
+    static JSONObject again(Context c, JSONArray all) throws Exception {
+        int start = p(c).getInt("brk_q", 0);
         if (start >= all.length()) start = 0;
         for (int t = 0; t < all.length(); t++) {
             int i = (start + t) % all.length();
             JSONObject it = all.getJSONObject(i);
-            if (kinds.contains("," + it.optString("kind") + ",")) { p(c).edit().putInt(key, i + 1).apply(); return it; }
+            String k = it.optString("kind");
+            if ("quiz".equals(k) || "newsquiz".equals(k)) { p(c).edit().putInt("brk_q", i + 1).apply(); return it; }
         }
         return null;
     }
@@ -99,23 +132,32 @@ class StudyBreak {
     }
 
     /**
-     * A 2-minute break: one class topic (today's class notes or a shortcut), then questions
-     * until about 2 minutes are filled. The next break goes on to the next topic and questions.
+     * A 2-minute break: one new topic (today's class, a shortcut or a word not played in a break before),
+     * then questions until about 2 minutes are filled, new questions first. Old topics never come back.
+     * When today's new topics are used up, the break is questions only, until the next day's audio.
      */
     static void play(Context c) throws Exception {
         String ready = AudioPack.ready(c);
         if (ready.isEmpty()) return;
-        JSONArray all = new JSONObject(ready).getJSONArray("items"), list = new JSONArray();
-        list.put(new JSONObject().put("title", "Study break").put("text", "Study break. Two minutes of class and questions. Your music will come back after this."));
+        JSONArray all = new JSONObject(ready).getJSONArray("items"), list = new JSONArray(), seen = seen(c);
+        list.put(new JSONObject().put("title", "Study break").put("text", "Study break. Two minutes of study. Your music will come back after this."));
         int used = 0, n = 0;
-        JSONObject topic = next(c, all, "brk_t", ",lesson,trick,word,");
-        if (topic != null) { add(list, topic); used += secs(topic); n++; }
+        for (int i = 0; i < all.length(); i++) {
+            JSONObject it = all.getJSONObject(i);
+            if (isTopic(it) && !has(seen, key(it))) { add(list, it); seen.put(key(it)); used += secs(it); n++; break; }
+        }
+        for (int i = 0; i < all.length() && used < 105 && n < 6; i++) {
+            JSONObject it = all.getJSONObject(i);
+            String k = it.optString("kind");
+            if (("quiz".equals(k) || "newsquiz".equals(k)) && !has(seen, key(it))) { add(list, it); seen.put(key(it)); used += secs(it); n++; }
+        }
         while (used < 105 && n < 6) {
-            JSONObject q = next(c, all, "brk_q", ",quiz,newsquiz,");
+            JSONObject q = again(c, all);
             if (q == null) break;
             add(list, q); used += secs(q); n++;
         }
         if (n == 0) return;
+        remember(c, seen);
         list.put(new JSONObject().put("title", "Well done").put("text", "Well done. Back to your music."));
         Intent it = new Intent(c, ListenService.class).setAction(ListenService.A_PLAY)
                 .putExtra("list", list.toString()).putExtra("name", "2-minute study break").putExtra("start", 0)
