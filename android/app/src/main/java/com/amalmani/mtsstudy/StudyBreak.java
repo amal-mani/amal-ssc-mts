@@ -13,8 +13,8 @@ import java.util.Calendar;
 
 /**
  * Study breaks inside music and stories: every N minutes (6 AM to 5 PM), if another app is playing
- * music or a story, the app pauses it, plays about 2 minutes of a class topic and questions from the
- * Bus mode audio, then gives the music back.
+ * music or a story, the app pauses it, plays about 10 minutes of new topics and questions from the
+ * Bus mode audio, then gives the music back. The next break is counted from the end of this one.
  */
 class StudyBreak {
     static final String ACTION = "com.amalmani.mtsstudy.BREAK";
@@ -29,6 +29,9 @@ class StudyBreak {
 
     static int minutes(Context c) { return p(c).getInt("brk_min", 0); }
 
+    /** how long one break plays, in seconds (about 10 minutes), and how much of it may be topics */
+    static final int BREAK_S = 570, TOPIC_S = 330, MAX_ITEMS = 40;
+
     static void set(Context c, int min) { p(c).edit().putInt("brk_min", min).apply(); schedule(c); }
 
     static PendingIntent pi(Context c) {
@@ -36,13 +39,16 @@ class StudyBreak {
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
     }
 
-    static void schedule(Context c) {
+    static void schedule(Context c) { schedule(c, 0); }
+
+    /** the next break: N minutes from now, plus the time the break that just started will play */
+    static void schedule(Context c, long extraMs) {
         AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
         if (am == null) return;
         am.cancel(pi(c));
         int m = minutes(c);
         if (m <= 0) return;
-        long at = System.currentTimeMillis() + m * 60000L;
+        long at = System.currentTimeMillis() + extraMs + m * 60000L;
         try {
             // an exact alarm is allowed to start the player from the background (Android 12+)
             boolean exact = Build.VERSION.SDK_INT < 31 || am.canScheduleExactAlarms();
@@ -53,13 +59,14 @@ class StudyBreak {
     }
 
     static void fire(Context c) {
+        long played = 0;
         try {
             int h = Calendar.getInstance().get(Calendar.HOUR_OF_DAY), mi = Calendar.getInstance().get(Calendar.MINUTE);
             boolean day = h >= 6 && h < 17;  // 6 AM to 5 PM only
             AudioManager am = (AudioManager) c.getSystemService(Context.AUDIO_SERVICE);
-            if (day && !quiet(c) && am != null && am.isMusicActive() && !ListenService.isPlaying()) play(c);
+            if (day && !quiet(c) && am != null && am.isMusicActive() && !ListenService.isPlaying()) played = play(c);
         } catch (Exception e) { }
-        schedule(c);
+        schedule(c, played * 1000L);
     }
 
     /** about how many seconds an item plays: speech at roughly 9 letters a second (measured on the real files), plus its pauses */
@@ -132,36 +139,39 @@ class StudyBreak {
     }
 
     /**
-     * A 2-minute break: one new topic (today's class, a shortcut or a word not played in a break before),
-     * then questions until about 2 minutes are filled, new questions first. Old topics never come back.
+     * A 10-minute break: new topics first (today's class, shortcuts and words not played in a break before),
+     * then questions until about 10 minutes are filled, new questions first. Old topics never come back.
      * When today's new topics are used up, the break is questions only, until the next day's audio.
+     * Returns about how many seconds it plays (0 when nothing is played).
      */
-    static void play(Context c) throws Exception {
+    static long play(Context c) throws Exception {
         String ready = AudioPack.ready(c);
-        if (ready.isEmpty()) return;
+        if (ready.isEmpty()) return 0;
         JSONArray all = new JSONObject(ready).getJSONArray("items"), list = new JSONArray(), seen = seen(c);
-        list.put(new JSONObject().put("title", "Study break").put("text", "Study break. Two minutes of study. Your music will come back after this."));
+        list.put(new JSONObject().put("title", "Study break").put("text", "Study break. Ten minutes of study. Your music will come back after this."));
         int used = 0, n = 0;
         for (int i = 0; i < all.length(); i++) {
             JSONObject it = all.getJSONObject(i);
-            if (isTopic(it) && !has(seen, key(it))) { add(list, it); seen.put(key(it)); used += secs(it); n++; break; }
+            if (used >= TOPIC_S || n >= MAX_ITEMS) break;
+            if (isTopic(it) && !has(seen, key(it))) { add(list, it); seen.put(key(it)); used += secs(it); n++; }
         }
-        for (int i = 0; i < all.length() && used < 105 && n < 6; i++) {
+        for (int i = 0; i < all.length() && used < BREAK_S && n < MAX_ITEMS; i++) {
             JSONObject it = all.getJSONObject(i);
             String k = it.optString("kind");
             if (("quiz".equals(k) || "newsquiz".equals(k)) && !has(seen, key(it))) { add(list, it); seen.put(key(it)); used += secs(it); n++; }
         }
-        while (used < 105 && n < 6) {
+        while (used < BREAK_S && n < MAX_ITEMS) {
             JSONObject q = again(c, all);
             if (q == null) break;
             add(list, q); used += secs(q); n++;
         }
-        if (n == 0) return;
+        if (n == 0) return 0;
         remember(c, seen);
         list.put(new JSONObject().put("title", "Well done").put("text", "Well done. Back to your music."));
         Intent it = new Intent(c, ListenService.class).setAction(ListenService.A_PLAY)
-                .putExtra("list", list.toString()).putExtra("name", "2-minute study break").putExtra("start", 0)
+                .putExtra("list", list.toString()).putExtra("name", "10-minute study break").putExtra("start", 0)
                 .putExtra("rate", 0.9f).putExtra("focus", true);
         if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(it); else c.startService(it);
+        return used + 10;
     }
 }
