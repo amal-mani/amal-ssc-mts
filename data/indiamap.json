@@ -1,0 +1,1161 @@
+{
+ "updated": "2026-12-13",
+ "note": "Each state is one square, placed roughly where it is in India; this is a practice map, not a true border map. National parks checked against Wikipedia's list of national parks; dams against Wikipedia's list of dams and reservoirs; rivers are shown at the state where they rise.",
+ "states": {
+  "JK": {
+   "n": "Jammu & Kashmir",
+   "x": 3,
+   "y": 0
+  },
+  "LA": {
+   "n": "Ladakh",
+   "x": 4,
+   "y": 0
+  },
+  "PB": {
+   "n": "Punjab",
+   "x": 2,
+   "y": 1
+  },
+  "HP": {
+   "n": "Himachal Pradesh",
+   "x": 3,
+   "y": 1
+  },
+  "UK": {
+   "n": "Uttarakhand",
+   "x": 4,
+   "y": 1
+  },
+  "AR": {
+   "n": "Arunachal Pradesh",
+   "x": 8,
+   "y": 1
+  },
+  "RJ": {
+   "n": "Rajasthan",
+   "x": 1,
+   "y": 2
+  },
+  "HR": {
+   "n": "Haryana",
+   "x": 2,
+   "y": 2
+  },
+  "DL": {
+   "n": "Delhi",
+   "x": 3,
+   "y": 2
+  },
+  "UP": {
+   "n": "Uttar Pradesh",
+   "x": 4,
+   "y": 2
+  },
+  "BR": {
+   "n": "Bihar",
+   "x": 5,
+   "y": 2
+  },
+  "SK": {
+   "n": "Sikkim",
+   "x": 6,
+   "y": 2
+  },
+  "AS": {
+   "n": "Assam",
+   "x": 7,
+   "y": 2
+  },
+  "NL": {
+   "n": "Nagaland",
+   "x": 8,
+   "y": 2
+  },
+  "GJ": {
+   "n": "Gujarat",
+   "x": 1,
+   "y": 3
+  },
+  "MP": {
+   "n": "Madhya Pradesh",
+   "x": 2,
+   "y": 3
+  },
+  "CG": {
+   "n": "Chhattisgarh",
+   "x": 3,
+   "y": 3
+  },
+  "JH": {
+   "n": "Jharkhand",
+   "x": 4,
+   "y": 3
+  },
+  "WB": {
+   "n": "West Bengal",
+   "x": 5,
+   "y": 3
+  },
+  "ML": {
+   "n": "Meghalaya",
+   "x": 7,
+   "y": 3
+  },
+  "MN": {
+   "n": "Manipur",
+   "x": 8,
+   "y": 3
+  },
+  "DD": {
+   "n": "Dadra & Nagar Haveli and Daman & Diu",
+   "x": 0,
+   "y": 4
+  },
+  "MH": {
+   "n": "Maharashtra",
+   "x": 2,
+   "y": 4
+  },
+  "TS": {
+   "n": "Telangana",
+   "x": 3,
+   "y": 4
+  },
+  "OD": {
+   "n": "Odisha",
+   "x": 4,
+   "y": 4
+  },
+  "TR": {
+   "n": "Tripura",
+   "x": 7,
+   "y": 4
+  },
+  "MZ": {
+   "n": "Mizoram",
+   "x": 8,
+   "y": 4
+  },
+  "GA": {
+   "n": "Goa",
+   "x": 1,
+   "y": 5
+  },
+  "KA": {
+   "n": "Karnataka",
+   "x": 2,
+   "y": 5
+  },
+  "AP": {
+   "n": "Andhra Pradesh",
+   "x": 3,
+   "y": 5
+  },
+  "LD": {
+   "n": "Lakshadweep",
+   "x": 1,
+   "y": 6
+  },
+  "KL": {
+   "n": "Kerala",
+   "x": 2,
+   "y": 6
+  },
+  "TN": {
+   "n": "Tamil Nadu",
+   "x": 3,
+   "y": 6
+  },
+  "PY": {
+   "n": "Puducherry",
+   "x": 4,
+   "y": 6
+  },
+  "AN": {
+   "n": "Andaman & Nicobar",
+   "x": 7,
+   "y": 6
+  }
+ },
+ "places": [
+  {
+   "n": "Kaziranga",
+   "k": "park",
+   "st": "AS",
+   "note": "One-horned rhino; UNESCO site"
+  },
+  {
+   "n": "Manas",
+   "k": "park",
+   "st": "AS",
+   "note": "Tiger and elephant reserve; UNESCO site"
+  },
+  {
+   "n": "Dibru-Saikhowa",
+   "k": "park",
+   "st": "AS",
+   "note": "Feral horses; on the Brahmaputra"
+  },
+  {
+   "n": "Jim Corbett",
+   "k": "park",
+   "st": "UK",
+   "note": "India's first national park (1936)"
+  },
+  {
+   "n": "Rajaji",
+   "k": "park",
+   "st": "UK",
+   "note": "Elephants; near Haridwar"
+  },
+  {
+   "n": "Valley of Flowers",
+   "k": "park",
+   "st": "UK",
+   "note": "Alpine flowers; UNESCO site"
+  },
+  {
+   "n": "Gir",
+   "k": "park",
+   "st": "GJ",
+   "note": "Only home of the Asiatic lion"
+  },
+  {
+   "n": "Velavadar (Blackbuck)",
+   "k": "park",
+   "st": "GJ",
+   "note": "Blackbuck"
+  },
+  {
+   "n": "Marine National Park, Gulf of Kutch",
+   "k": "park",
+   "st": "GJ",
+   "note": "India's first marine national park"
+  },
+  {
+   "n": "Ranthambore",
+   "k": "park",
+   "st": "RJ",
+   "note": "Tigers; Ranthambore fort"
+  },
+  {
+   "n": "Keoladeo (Bharatpur)",
+   "k": "park",
+   "st": "RJ",
+   "note": "Birds; UNESCO site"
+  },
+  {
+   "n": "Desert National Park",
+   "k": "park",
+   "st": "RJ",
+   "note": "Great Indian Bustard; near Jaisalmer"
+  },
+  {
+   "n": "Sariska",
+   "k": "park",
+   "st": "RJ",
+   "note": "Tiger reserve in the Aravallis"
+  },
+  {
+   "n": "Kanha",
+   "k": "park",
+   "st": "MP",
+   "note": "Barasingha (swamp deer)"
+  },
+  {
+   "n": "Bandhavgarh",
+   "k": "park",
+   "st": "MP",
+   "note": "Many tigers"
+  },
+  {
+   "n": "Panna",
+   "k": "park",
+   "st": "MP",
+   "note": "Tigers; Ken river"
+  },
+  {
+   "n": "Satpura",
+   "k": "park",
+   "st": "MP",
+   "note": "Satpura range"
+  },
+  {
+   "n": "Tadoba-Andhari",
+   "k": "park",
+   "st": "MH",
+   "note": "Maharashtra's oldest tiger reserve"
+  },
+  {
+   "n": "Sanjay Gandhi",
+   "k": "park",
+   "st": "MH",
+   "note": "Inside Mumbai city"
+  },
+  {
+   "n": "Sundarbans",
+   "k": "park",
+   "st": "WB",
+   "note": "Royal Bengal tiger, mangroves; UNESCO site"
+  },
+  {
+   "n": "Simlipal",
+   "k": "park",
+   "st": "OD",
+   "note": "Tiger reserve; Mayurbhanj"
+  },
+  {
+   "n": "Bhitarkanika",
+   "k": "park",
+   "st": "OD",
+   "note": "Saltwater crocodiles, mangroves"
+  },
+  {
+   "n": "Dudhwa",
+   "k": "park",
+   "st": "UP",
+   "note": "Tigers, swamp deer; near Nepal"
+  },
+  {
+   "n": "Valmiki",
+   "k": "park",
+   "st": "BR",
+   "note": "Bihar's only tiger reserve"
+  },
+  {
+   "n": "Betla",
+   "k": "park",
+   "st": "JH",
+   "note": "Palamau tiger reserve"
+  },
+  {
+   "n": "Indravati",
+   "k": "park",
+   "st": "CG",
+   "note": "Wild buffalo; Bastar"
+  },
+  {
+   "n": "Nagarhole (Rajiv Gandhi)",
+   "k": "park",
+   "st": "KA",
+   "note": "Elephants, tigers"
+  },
+  {
+   "n": "Bandipur",
+   "k": "park",
+   "st": "KA",
+   "note": "Tiger reserve next to Mudumalai"
+  },
+  {
+   "n": "Kudremukh",
+   "k": "park",
+   "st": "KA",
+   "note": "Western Ghats"
+  },
+  {
+   "n": "Silent Valley",
+   "k": "park",
+   "st": "KL",
+   "note": "Lion-tailed macaque; Palakkad"
+  },
+  {
+   "n": "Eravikulam",
+   "k": "park",
+   "st": "KL",
+   "note": "Nilgiri tahr; Munnar"
+  },
+  {
+   "n": "Periyar",
+   "k": "park",
+   "st": "KL",
+   "note": "Tigers, elephants; Thekkady"
+  },
+  {
+   "n": "Mudumalai",
+   "k": "park",
+   "st": "TN",
+   "note": "Nilgiris; elephants"
+  },
+  {
+   "n": "Gulf of Mannar Marine",
+   "k": "park",
+   "st": "TN",
+   "note": "Coral reefs, dugong"
+  },
+  {
+   "n": "Great Himalayan",
+   "k": "park",
+   "st": "HP",
+   "note": "UNESCO site; Kullu"
+  },
+  {
+   "n": "Pin Valley",
+   "k": "park",
+   "st": "HP",
+   "note": "Snow leopard; cold desert, Spiti"
+  },
+  {
+   "n": "Hemis",
+   "k": "park",
+   "st": "LA",
+   "note": "Snow leopard; largest national park in India"
+  },
+  {
+   "n": "Dachigam",
+   "k": "park",
+   "st": "JK",
+   "note": "Hangul (Kashmir stag)"
+  },
+  {
+   "n": "Namdapha",
+   "k": "park",
+   "st": "AR",
+   "note": "Four big cats"
+  },
+  {
+   "n": "Keibul Lamjao",
+   "k": "park",
+   "st": "MN",
+   "note": "Only floating national park; Sangai deer; on Loktak lake"
+  },
+  {
+   "n": "Khangchendzonga",
+   "k": "park",
+   "st": "SK",
+   "note": "UNESCO mixed site"
+  },
+  {
+   "n": "Nokrek",
+   "k": "park",
+   "st": "ML",
+   "note": "Garo hills; wild citrus"
+  },
+  {
+   "n": "Papikonda",
+   "k": "park",
+   "st": "AP",
+   "note": "On the Godavari"
+  },
+  {
+   "n": "Kasu Brahmananda Reddy",
+   "k": "park",
+   "st": "TS",
+   "note": "Inside Hyderabad"
+  },
+  {
+   "n": "Sultanpur",
+   "k": "park",
+   "st": "HR",
+   "note": "Birds; near Gurugram"
+  },
+  {
+   "n": "Kalesar",
+   "k": "park",
+   "st": "HR",
+   "note": "Shivalik hills"
+  },
+  {
+   "n": "Murlen",
+   "k": "park",
+   "st": "MZ",
+   "note": "Near Myanmar border"
+  },
+  {
+   "n": "Intanki",
+   "k": "park",
+   "st": "NL",
+   "note": "Hoolock gibbon"
+  },
+  {
+   "n": "Mollem (Bhagwan Mahavir)",
+   "k": "park",
+   "st": "GA",
+   "note": "Dudhsagar falls"
+  },
+  {
+   "n": "Campbell Bay",
+   "k": "park",
+   "st": "AN",
+   "note": "Great Nicobar island"
+  },
+  {
+   "n": "Bhakra Nangal",
+   "k": "dam",
+   "st": "HP",
+   "note": "On the Sutlej; Gobind Sagar lake; Bilaspur"
+  },
+  {
+   "n": "Tehri",
+   "k": "dam",
+   "st": "UK",
+   "note": "On the Bhagirathi; tallest dam in India"
+  },
+  {
+   "n": "Sardar Sarovar",
+   "k": "dam",
+   "st": "GJ",
+   "note": "On the Narmada; Statue of Unity is near it"
+  },
+  {
+   "n": "Hirakud",
+   "k": "dam",
+   "st": "OD",
+   "note": "On the Mahanadi; one of the longest earthen dams"
+  },
+  {
+   "n": "Mettur",
+   "k": "dam",
+   "st": "TN",
+   "note": "On the Kaveri; Stanley reservoir"
+  },
+  {
+   "n": "Krishna Raja Sagar (KRS)",
+   "k": "dam",
+   "st": "KA",
+   "note": "On the Kaveri; Brindavan gardens"
+  },
+  {
+   "n": "Idukki",
+   "k": "dam",
+   "st": "KL",
+   "note": "On the Periyar; arch dam"
+  },
+  {
+   "n": "Mullaperiyar",
+   "k": "dam",
+   "st": "KL",
+   "note": "On the Periyar; managed by Tamil Nadu"
+  },
+  {
+   "n": "Rihand",
+   "k": "dam",
+   "st": "UP",
+   "note": "On the Rihand; Govind Ballabh Pant Sagar; Sonbhadra"
+  },
+  {
+   "n": "Indira Sagar",
+   "k": "dam",
+   "st": "MP",
+   "note": "On the Narmada"
+  },
+  {
+   "n": "Omkareshwar",
+   "k": "dam",
+   "st": "MP",
+   "note": "On the Narmada"
+  },
+  {
+   "n": "Koyna",
+   "k": "dam",
+   "st": "MH",
+   "note": "On the Koyna; Shivaji Sagar lake"
+  },
+  {
+   "n": "Tungabhadra",
+   "k": "dam",
+   "st": "KA",
+   "note": "On the Tungabhadra; near Hosapete"
+  },
+  {
+   "n": "Almatti",
+   "k": "dam",
+   "st": "KA",
+   "note": "On the Krishna"
+  },
+  {
+   "n": "Ukai",
+   "k": "dam",
+   "st": "GJ",
+   "note": "On the Tapi"
+  },
+  {
+   "n": "Maithon",
+   "k": "dam",
+   "st": "JH",
+   "note": "On the Barakar; DVC"
+  },
+  {
+   "n": "Panchet",
+   "k": "dam",
+   "st": "JH",
+   "note": "On the Damodar; DVC"
+  },
+  {
+   "n": "Pong",
+   "k": "dam",
+   "st": "HP",
+   "note": "On the Beas; Maharana Pratap Sagar"
+  },
+  {
+   "n": "Pandoh",
+   "k": "dam",
+   "st": "HP",
+   "note": "On the Beas"
+  },
+  {
+   "n": "Ranjit Sagar (Thein)",
+   "k": "dam",
+   "st": "PB",
+   "note": "On the Ravi"
+  },
+  {
+   "n": "Salal",
+   "k": "dam",
+   "st": "JK",
+   "note": "On the Chenab"
+  },
+  {
+   "n": "Baglihar",
+   "k": "dam",
+   "st": "JK",
+   "note": "On the Chenab"
+  },
+  {
+   "n": "Uri",
+   "k": "dam",
+   "st": "JK",
+   "note": "On the Jhelum"
+  },
+  {
+   "n": "Gandhi Sagar",
+   "k": "dam",
+   "st": "MP",
+   "note": "On the Chambal"
+  },
+  {
+   "n": "Rana Pratap Sagar",
+   "k": "dam",
+   "st": "RJ",
+   "note": "On the Chambal; Rawatbhata"
+  },
+  {
+   "n": "Jawahar Sagar",
+   "k": "dam",
+   "st": "RJ",
+   "note": "On the Chambal; Kota"
+  },
+  {
+   "n": "Bansagar",
+   "k": "dam",
+   "st": "MP",
+   "note": "On the Son"
+  },
+  {
+   "n": "Malampuzha",
+   "k": "dam",
+   "st": "KL",
+   "note": "Palakkad; Malampuzha garden"
+  },
+  {
+   "n": "Banasura Sagar",
+   "k": "dam",
+   "st": "KL",
+   "note": "Wayanad; largest earth dam in India"
+  },
+  {
+   "n": "Linganamakki",
+   "k": "dam",
+   "st": "KA",
+   "note": "On the Sharavathi; Jog falls downstream"
+  },
+  {
+   "n": "Jayakwadi",
+   "k": "dam",
+   "st": "MH",
+   "note": "On the Godavari; Paithan"
+  },
+  {
+   "n": "Polavaram",
+   "k": "dam",
+   "st": "AP",
+   "note": "On the Godavari"
+  },
+  {
+   "n": "Bhavanisagar",
+   "k": "dam",
+   "st": "TN",
+   "note": "On the Bhavani"
+  },
+  {
+   "n": "Ganga",
+   "k": "river",
+   "st": "UK",
+   "note": "Rises at Gangotri (Gaumukh)"
+  },
+  {
+   "n": "Yamuna",
+   "k": "river",
+   "st": "UK",
+   "note": "Rises at Yamunotri"
+  },
+  {
+   "n": "Narmada",
+   "k": "river",
+   "st": "MP",
+   "note": "Rises at Amarkantak; flows west"
+  },
+  {
+   "n": "Son",
+   "k": "river",
+   "st": "MP",
+   "note": "Rises at Amarkantak; joins the Ganga"
+  },
+  {
+   "n": "Tapi",
+   "k": "river",
+   "st": "MP",
+   "note": "Rises at Multai (Betul); flows west"
+  },
+  {
+   "n": "Chambal",
+   "k": "river",
+   "st": "MP",
+   "note": "Rises at Janapav near Mhow"
+  },
+  {
+   "n": "Betwa",
+   "k": "river",
+   "st": "MP",
+   "note": "Rises in Raisen; joins the Yamuna"
+  },
+  {
+   "n": "Mahi",
+   "k": "river",
+   "st": "MP",
+   "note": "Rises in the Vindhyas; crosses the Tropic of Cancer twice"
+  },
+  {
+   "n": "Ken",
+   "k": "river",
+   "st": "MP",
+   "note": "Joins the Yamuna"
+  },
+  {
+   "n": "Mahanadi",
+   "k": "river",
+   "st": "CG",
+   "note": "Rises at Sihawa (Dhamtari)"
+  },
+  {
+   "n": "Godavari",
+   "k": "river",
+   "st": "MH",
+   "note": "Rises at Trimbakeshwar (Nashik); longest peninsular river"
+  },
+  {
+   "n": "Krishna",
+   "k": "river",
+   "st": "MH",
+   "note": "Rises at Mahabaleshwar"
+  },
+  {
+   "n": "Kaveri",
+   "k": "river",
+   "st": "KA",
+   "note": "Rises at Talakaveri (Kodagu)"
+  },
+  {
+   "n": "Tungabhadra",
+   "k": "river",
+   "st": "KA",
+   "note": "Formed at Koodli by the Tunga and Bhadra"
+  },
+  {
+   "n": "Sharavathi",
+   "k": "river",
+   "st": "KA",
+   "note": "Jog falls"
+  },
+  {
+   "n": "Pennar",
+   "k": "river",
+   "st": "KA",
+   "note": "Rises in the Nandi hills"
+  },
+  {
+   "n": "Mandovi",
+   "k": "river",
+   "st": "KA",
+   "note": "Rises at Bhimgad; flows through Goa"
+  },
+  {
+   "n": "Damodar",
+   "k": "river",
+   "st": "JH",
+   "note": "Sorrow of Bengal; rises in Chotanagpur"
+  },
+  {
+   "n": "Subarnarekha",
+   "k": "river",
+   "st": "JH",
+   "note": "Rises near Ranchi"
+  },
+  {
+   "n": "Sabarmati",
+   "k": "river",
+   "st": "RJ",
+   "note": "Rises in the Aravallis; flows into Gujarat"
+  },
+  {
+   "n": "Luni",
+   "k": "river",
+   "st": "RJ",
+   "note": "Ends in the Rann of Kutch; salty"
+  },
+  {
+   "n": "Beas",
+   "k": "river",
+   "st": "HP",
+   "note": "Rises at Beas Kund near Rohtang"
+  },
+  {
+   "n": "Ravi",
+   "k": "river",
+   "st": "HP",
+   "note": "Rises in Kangra (Bara Bhangal)"
+  },
+  {
+   "n": "Chenab",
+   "k": "river",
+   "st": "HP",
+   "note": "Formed at Tandi by the Chandra and Bhaga"
+  },
+  {
+   "n": "Jhelum",
+   "k": "river",
+   "st": "JK",
+   "note": "Rises at Verinag spring"
+  },
+  {
+   "n": "Vaigai",
+   "k": "river",
+   "st": "TN",
+   "note": "Flows through Madurai"
+  },
+  {
+   "n": "Tamirabarani",
+   "k": "river",
+   "st": "TN",
+   "note": "Perennial river of the south"
+  },
+  {
+   "n": "Teesta",
+   "k": "river",
+   "st": "SK",
+   "note": "Rises in north Sikkim (Tso Lhamo lake area)"
+  },
+  {
+   "n": "Barak",
+   "k": "river",
+   "st": "MN",
+   "note": "Rises in Manipur hills"
+  },
+  {
+   "n": "Gomti",
+   "k": "river",
+   "st": "UP",
+   "note": "Rises near Pilibhit; Lucknow is on it"
+  },
+  {
+   "n": "Periyar",
+   "k": "river",
+   "st": "KL",
+   "note": "Kerala's longest river"
+  },
+  {
+   "n": "Bharathappuzha",
+   "k": "river",
+   "st": "KL",
+   "note": "Kerala's second longest river"
+  },
+  {
+   "n": "Wular",
+   "k": "lake",
+   "st": "JK",
+   "note": "Largest freshwater lake in India"
+  },
+  {
+   "n": "Dal",
+   "k": "lake",
+   "st": "JK",
+   "note": "Srinagar; houseboats"
+  },
+  {
+   "n": "Chilika",
+   "k": "lake",
+   "st": "OD",
+   "note": "Largest brackish water lake; Irrawaddy dolphins"
+  },
+  {
+   "n": "Loktak",
+   "k": "lake",
+   "st": "MN",
+   "note": "Phumdis (floating islands)"
+  },
+  {
+   "n": "Vembanad",
+   "k": "lake",
+   "st": "KL",
+   "note": "Longest lake in India"
+  },
+  {
+   "n": "Ashtamudi",
+   "k": "lake",
+   "st": "KL",
+   "note": "Kollam; gateway to backwaters"
+  },
+  {
+   "n": "Sambhar",
+   "k": "lake",
+   "st": "RJ",
+   "note": "Largest inland salt lake"
+  },
+  {
+   "n": "Kolleru",
+   "k": "lake",
+   "st": "AP",
+   "note": "Between Godavari and Krishna deltas"
+  },
+  {
+   "n": "Hussain Sagar",
+   "k": "lake",
+   "st": "TS",
+   "note": "Hyderabad; Buddha statue"
+  },
+  {
+   "n": "Pangong Tso",
+   "k": "lake",
+   "st": "LA",
+   "note": "Salt lake on the India–China border"
+  },
+  {
+   "n": "Tso Moriri",
+   "k": "lake",
+   "st": "LA",
+   "note": "High-altitude lake"
+  },
+  {
+   "n": "Nainital",
+   "k": "lake",
+   "st": "UK",
+   "note": "Naini lake"
+  },
+  {
+   "n": "Bhimtal",
+   "k": "lake",
+   "st": "UK",
+   "note": "Kumaon lake"
+  },
+  {
+   "n": "Gurudongmar",
+   "k": "lake",
+   "st": "SK",
+   "note": "One of the highest lakes"
+  },
+  {
+   "n": "Lonar",
+   "k": "lake",
+   "st": "MH",
+   "note": "Made by a meteorite; Buldhana"
+  },
+  {
+   "n": "Pulicat",
+   "k": "lake",
+   "st": "AP",
+   "note": "Second largest brackish lake; mostly in Andhra Pradesh"
+  },
+  {
+   "n": "Leh",
+   "k": "capital",
+   "st": "LA",
+   "note": "Capital of Ladakh"
+  },
+  {
+   "n": "Shimla",
+   "k": "capital",
+   "st": "HP",
+   "note": "Capital of Himachal Pradesh"
+  },
+  {
+   "n": "Dehradun",
+   "k": "capital",
+   "st": "UK",
+   "note": "Capital of Uttarakhand"
+  },
+  {
+   "n": "Itanagar",
+   "k": "capital",
+   "st": "AR",
+   "note": "Capital of Arunachal Pradesh"
+  },
+  {
+   "n": "Jaipur",
+   "k": "capital",
+   "st": "RJ",
+   "note": "Capital of Rajasthan"
+  },
+  {
+   "n": "New Delhi",
+   "k": "capital",
+   "st": "DL",
+   "note": "Capital of Delhi"
+  },
+  {
+   "n": "Lucknow",
+   "k": "capital",
+   "st": "UP",
+   "note": "Capital of Uttar Pradesh"
+  },
+  {
+   "n": "Patna",
+   "k": "capital",
+   "st": "BR",
+   "note": "Capital of Bihar"
+  },
+  {
+   "n": "Gangtok",
+   "k": "capital",
+   "st": "SK",
+   "note": "Capital of Sikkim"
+  },
+  {
+   "n": "Dispur",
+   "k": "capital",
+   "st": "AS",
+   "note": "Capital of Assam"
+  },
+  {
+   "n": "Kohima",
+   "k": "capital",
+   "st": "NL",
+   "note": "Capital of Nagaland"
+  },
+  {
+   "n": "Gandhinagar",
+   "k": "capital",
+   "st": "GJ",
+   "note": "Capital of Gujarat"
+  },
+  {
+   "n": "Bhopal",
+   "k": "capital",
+   "st": "MP",
+   "note": "Capital of Madhya Pradesh"
+  },
+  {
+   "n": "Raipur",
+   "k": "capital",
+   "st": "CG",
+   "note": "Capital of Chhattisgarh"
+  },
+  {
+   "n": "Ranchi",
+   "k": "capital",
+   "st": "JH",
+   "note": "Capital of Jharkhand"
+  },
+  {
+   "n": "Kolkata",
+   "k": "capital",
+   "st": "WB",
+   "note": "Capital of West Bengal"
+  },
+  {
+   "n": "Shillong",
+   "k": "capital",
+   "st": "ML",
+   "note": "Capital of Meghalaya"
+  },
+  {
+   "n": "Imphal",
+   "k": "capital",
+   "st": "MN",
+   "note": "Capital of Manipur"
+  },
+  {
+   "n": "Daman",
+   "k": "capital",
+   "st": "DD",
+   "note": "Capital of Dadra & Nagar Haveli and Daman & Diu"
+  },
+  {
+   "n": "Mumbai",
+   "k": "capital",
+   "st": "MH",
+   "note": "Capital of Maharashtra"
+  },
+  {
+   "n": "Hyderabad",
+   "k": "capital",
+   "st": "TS",
+   "note": "Capital of Telangana"
+  },
+  {
+   "n": "Bhubaneswar",
+   "k": "capital",
+   "st": "OD",
+   "note": "Capital of Odisha"
+  },
+  {
+   "n": "Agartala",
+   "k": "capital",
+   "st": "TR",
+   "note": "Capital of Tripura"
+  },
+  {
+   "n": "Aizawl",
+   "k": "capital",
+   "st": "MZ",
+   "note": "Capital of Mizoram"
+  },
+  {
+   "n": "Panaji",
+   "k": "capital",
+   "st": "GA",
+   "note": "Capital of Goa"
+  },
+  {
+   "n": "Bengaluru",
+   "k": "capital",
+   "st": "KA",
+   "note": "Capital of Karnataka"
+  },
+  {
+   "n": "Amaravati",
+   "k": "capital",
+   "st": "AP",
+   "note": "Capital of Andhra Pradesh"
+  },
+  {
+   "n": "Kavaratti",
+   "k": "capital",
+   "st": "LD",
+   "note": "Capital of Lakshadweep"
+  },
+  {
+   "n": "Thiruvananthapuram",
+   "k": "capital",
+   "st": "KL",
+   "note": "Capital of Kerala"
+  },
+  {
+   "n": "Chennai",
+   "k": "capital",
+   "st": "TN",
+   "note": "Capital of Tamil Nadu"
+  },
+  {
+   "n": "Puducherry",
+   "k": "capital",
+   "st": "PY",
+   "note": "Capital of Puducherry"
+  },
+  {
+   "n": "Sri Vijaya Puram (Port Blair)",
+   "k": "capital",
+   "st": "AN",
+   "note": "Capital of Andaman & Nicobar"
+  }
+ ]
+}

@@ -17,6 +17,12 @@ R.planText=document.getElementById('plan').textContent.length;
 // Audio Schedule: every week draws, and a class played to its end mark is passed (and ticked in My schedule)
 let abad=0;for(auWk=0;auWk<SCHED.length;auWk+=7){try{drawAudio()}catch(e){abad++;R.auErr=String(e)}}R.auWeekErrors=abad;auWk=null;drawAudio();
 R.auRows=document.querySelectorAll('#auDays li').length;
+try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.querySelectorAll('#pxBox [data-mst]').length;
+ const t=document.querySelector('#pxBox [data-mst]');if(t){t.click();R.mapAnswered=!!document.querySelector('#pxBox [data-mnext]')}
+ const lr=document.querySelector('#pxBox [data-mmode=learn]');if(lr){lr.click();const k=document.querySelector('#pxBox [data-mst=KL]');if(k){k.click();R.mapLearnKL=(document.querySelector('#pxBox h3')||{}).textContent||''}}
+ const px=document.querySelector('#pxBox [data-pxs=GA]');if(px){px.click();R.pyqQuiz=!!document.querySelector('#quiz .qtop')&&/Real past question/.test(document.getElementById('quiz').textContent)}
+ R.pyqBtns=document.querySelectorAll('#auDays [data-pyq]').length;
+}catch(e){R.pxErr=String(e)}
 // on a plan day, the day's first class must be open (not Locked) even for a fresh start: R.auFirst = id of first class + whether it can play
 {const f=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'))[0];if(f){R.auFirst=f.id;R.auFirstOpen=unlocked(f);R.auDayLocked=(SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'&&!unlocked(l)).map(l=>l.id)}
  if(dkey==='2026-12-15'){R.chain=[unlocked(findL('GA5')),(st.course.GA4=true,unlocked(findL('GA5')))];delete st.course.GA4}}
@@ -45,13 +51,17 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(errs.length)P.push(day+': script errors: '+errs.slice(0,3).join(' || '));
   if(!R){P.push(day+': app did not finish loading');continue}
   if(R.err)P.push(day+': '+R.err);if(R.weekErrors)P.push(day+': timetable error: '+R.schedErr);
+  if(R.pxErr)P.push(day+': map or past questions error: '+R.pxErr);
+  if(!R.pyqN)P.push(day+': past MTS questions did not load');if(!R.mapN||R.mapTiles<30)P.push(day+': India map did not draw');
+  if(!R.mapAnswered)P.push(day+': India map quiz did not take an answer');if(R.mapLearnKL!=='Kerala')P.push(day+': India map learn mode did not show Kerala');
+  if(!R.pyqQuiz)P.push(day+': past MTS questions quiz did not start');
   if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
   if(day==='2026-12-14'&&(!R.auFirstOpen||(R.auDayLocked||[]).length))P.push(day+': restart day: classes Locked on a fresh start: '+(R.auDayLocked||[]).join(','));
   if(R.chain&&!(R.chain[0]===false&&R.chain[1]===true))P.push(day+': pass-to-unlock chain broken inside the new plan: '+JSON.stringify(R.chain));
   if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not passed');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
   if(miss.length)P.push(day+': classes in schedule.json missing in the app: '+miss.join(','));
-  console.log(day,'today:',R.today.join(' '),R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
+  console.log(day,'today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
  const probe=JSON.parse(JSON.stringify(sched));const fresh=['2027-01-04','2027-01-09','2027-01-15','2027-01-20','2027-01-26','2027-02-01','2027-02-06','2027-02-12','2027-02-17']

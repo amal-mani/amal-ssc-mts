@@ -62,6 +62,31 @@ if lq:
     for k, v in lq.get('quizzes', {}).items():
         for i, q in enumerate(v): chk(q, f'lessonquiz {k} q{i}')
 for n in ('topics.json', 'updates.json', 'schedule.json', 'mocks.json'): load(n)
+pq = load('pyq.json')
+if pq:
+    papers = pq.get('papers', {}); seenq = set()
+    sch = load('schedule.json') or {}; lids = {l.get('id') for l in sch.get('lessons', [])}
+    for i, q in enumerate(pq.get('qs', [])):
+        w = f'pyq {q.get("p")} {q.get("n")}'; chk(q, w, True)
+        if q.get('p') not in papers: E.append(f'{w}: paper not listed')
+        if not q.get('l') or any(x not in lids for x in q.get('l', [])): E.append(f'{w}: class id not in schedule: {q.get("l")}')
+        k = (q.get('p'), q.get('n'))
+        if k in seenq: E.append(f'{w}: duplicate')
+        seenq.add(k)
+    for k, v in papers.items():
+        if not (v.get('date') and v.get('slot') and str(v.get('src', '')).startswith('https://')): E.append(f'pyq paper {k}: needs date, slot and source link')
+im = load('indiamap.json')
+if im:
+    S = im.get('states', {}); cells = set()
+    for c, v in S.items():
+        if (v.get('x'), v.get('y')) in cells: E.append(f'indiamap {c}: two states on one square')
+        cells.add((v.get('x'), v.get('y')))
+    names = set()
+    for p_ in im.get('places', []):
+        if p_.get('st') not in S: E.append(f'indiamap {p_.get("n")}: unknown state {p_.get("st")}')
+        if p_.get('k') not in ('park', 'dam', 'river', 'lake', 'capital'): E.append(f'indiamap {p_.get("n")}: bad kind')
+        if (p_.get('n'), p_.get('k')) in names: E.append(f'indiamap {p_.get("n")}: duplicate')
+        names.add((p_.get('n'), p_.get('k')))
 
 import datetime, re
 ex = load('exams.json')

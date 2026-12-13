@@ -489,6 +489,7 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
 <section id="practice" hidden>
   <div class="panel" style="margin-bottom:20px;border-top:4px solid #a16207"><h2>Today's mock</h2><p class="small" id="dmInfo" style="margin-top:-6px">Loading…</p><button class="btn" id="dmBtn" disabled>Start today's mock</button></div>
   <div id="smart"></div>
+  <div id="pxBox"></div>
   <h2>Practice questions</h2>
   <div class="chips" id="secs"></div>
   <div class="panel qcard" id="quiz"></div>
@@ -2387,13 +2388,58 @@ function auItems(l,P){const n=TOP.lessons[l.id];if(!n||!n.story)return[];
   else L=[lsItem(TNAME[l.t]+': '+l.title,'')].concat(n.story.split('\n').flatMap(auChunks).map(x=>lsItem('',x)));
   L[0].text=L[0].text||'ഇന്നത്തെ ക്ലാസ്.';return L.concat([auEnd(l.id)])}
 const auMin=l=>{const n=TOP.lessons[l.id];return n&&n.story?Math.max(1,Math.round(n.story.length/13.5/60)):0};
+/* ---------- Real past MTS questions (pyq.json) and India map practice (indiamap.json) ---------- */
+let PYQ=[],PYQP={},IMAP=null,mapMode='quiz',mapKind='all',mapQ=null,mapSel=null,mapAns=null,mapSc={c:0,n:0},mapLast=[];
+const pyqDate=s=>{if(!s)return'';const[y,m,d]=String(s).split('-');return +d+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y};
+const pyqFor=id=>PYQ.filter(q=>q.pyq.includes(id));
+function startPYQ(list,keep){if(!list.length)return;const L=list.map(q=>Object.assign({},q,{t:q.t||((findL(q.pyq[0])||{}).title)||undefined}));goPractice();startQuiz(keep?L:shuffle(L).slice(0,10),true,null)}
+getData('pyq.json').then(r=>r.json()).then(d=>{PYQP=(d&&d.papers)||{};
+  PYQ=((d&&d.qs)||[]).filter(q=>q&&Array.isArray(q.o)&&q.o.length===4&&Array.isArray(q.l)&&q.l.length).map(q=>{const p=PYQP[q.p]||{};const src=`SSC MTS 2023 · ${pyqDate(p.date)} · ${p.slot||''} shift · ${q.n}`;
+    return{id:'pyq-'+q.p+'-'+String(q.n).replace(/\s+/g,''),s:String(q.s),pyq:q.l.map(String),src,short:!!q.short,q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||'')+' (Real question: '+src+'.'+(q.short?' Long question shortened; options as in the paper.':'')+')'}});
+  try{drawAudio()}catch(e){}try{drawPX()}catch(e){}}).catch(()=>{});
+getData('indiamap.json').then(r=>r.json()).then(d=>{if(d&&d.states&&Array.isArray(d.places)){IMAP=d;try{drawPX()}catch(e){}}}).catch(()=>{});
+{const _dq=drawQ;drawQ=function(){const r=_dq.apply(this,arguments);try{const q=set[qi];if(q&&q.src){const t=document.querySelector('#quiz .qtop');if(t)t.insertAdjacentHTML('afterend',`<p class="small" style="margin:6px 0 0;color:#1d4ed8">📝 Real past question: ${esc(q.src)}${q.short?' (shortened)':''}</p>`)}}catch(e){}return r}}
+const MK={park:['National parks','national park'],dam:['Dams','dam'],river:['Rivers','river'],lake:['Lakes','lake'],capital:['Capitals','capital']};
+function mapAsk(p){return p.k==='river'?`Where does it rise? <b>${esc(p.n)}</b> (river)`:p.k==='capital'?`Whose capital is it? <b>${esc(p.n)}</b>`:`Where is it? <b>${esc(p.n)}</b> (${MK[p.k][1]})`}
+function mapNext(){const P=IMAP.places.filter(p=>mapKind==='all'||p.k===mapKind);const F=P.filter(p=>!mapLast.includes(p.n));const L=F.length?F:P;mapQ=L[Math.floor(Math.random()*L.length)];mapLast=[mapQ.n].concat(mapLast).slice(0,15);mapAns=null}
+function drawPX(){const el=$('pxBox');if(!el)return;let h='';
+  if(PYQ.length){const np=Object.keys(PYQP).length;const sub=['GA','English','Quant','Reasoning'].map(s=>[s,PYQ.filter(q=>q.s===s).length]).filter(x=>x[1]);
+    h+=`<div class="panel" style="margin-bottom:20px;border-top:4px solid #1d4ed8"><h2>Past MTS questions</h2><p class="small" style="margin-top:-6px">${PYQ.length} real questions from ${np} papers of SSC MTS 2023. Each class that has some also shows a 📝 button in Audio Schedule.</p><div class="chips" style="margin:0">${sub.map(([s,n])=>`<button class="chip" data-pxs="${s}">${esc(SL(s))} (${n})</button>`).join('')}<button class="chip" data-pxs="all">10 mixed</button></div></div>`}
+  if(IMAP){const P=IMAP.places,cnt=k=>P.filter(p=>p.k===k).length,S=IMAP.states;
+    if(mapMode==='quiz'&&(!mapQ||(mapKind!=='all'&&mapQ.k!==mapKind)))mapNext();
+    const cols=Math.max(...Object.values(S).map(v=>v.x))+1,rows=Math.max(...Object.values(S).map(v=>v.y))+1;
+    const tile=c=>{const v=S[c];let bg='#e2e8f0',fg='#0f172a';
+      if(mapMode==='quiz'&&mapAns){if(c===mapQ.st){bg='#16a34a';fg='#fff'}else if(c===mapAns){bg='#dc2626';fg='#fff'}}
+      if(mapMode==='learn'&&c===mapSel){bg='#1d4ed8';fg='#fff'}
+      return `<button data-mst="${c}" title="${esc(v.n)}" aria-label="${esc(v.n)}" style="grid-column:${v.x+1};grid-row:${v.y+1};aspect-ratio:1;border:0;border-radius:7px;background:${bg};color:${fg};font-weight:700;font-size:.72rem;padding:0;cursor:pointer">${c}</button>`};
+    const grid=`<div style="display:grid;grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},auto);gap:4px;max-width:440px;margin:12px 0">${Object.keys(S).map(tile).join('')}</div>`;
+    let body='';
+    if(mapMode==='quiz'){const v=S[mapQ.st]||{};
+      body=`<p style="margin:10px 0 0">${mapAsk(mapQ)}</p><p class="small" style="margin:4px 0 0">Tap the state on the map. Score: ${mapSc.c} / ${mapSc.n}</p>${grid}`+
+        (mapAns?`<div class="note" style="margin:0 0 10px;border-left:4px solid ${mapAns===mapQ.st?'#16a34a':'#dc2626'}">${mapAns===mapQ.st?'✓ Right! ':'✗ Not quite. '}<b>${esc(mapQ.n)}</b> ${mapQ.k==='river'?'rises in':mapQ.k==='capital'?'is the capital of':'is in'} <b>${esc(v.n||'')}</b>.${mapQ.note&&mapQ.k!=='capital'?' '+esc(mapQ.note)+'.':''}</div><button class="btn" data-mnext="1">Next place</button>`:'');
+    }else{const v=mapSel&&S[mapSel];const mine=v?P.filter(p=>p.st===mapSel):[];
+      body=`<p class="small" style="margin:10px 0 0">Tap a state to see its places.</p>${grid}`+(v?`<h3 style="margin:0 0 6px">${esc(v.n)}</h3>${mine.length?Object.keys(MK).map(k=>{const L=mine.filter(p=>p.k===k);return L.length?`<p style="margin:6px 0"><b>${MK[k][0]}${k==='river'?' that rise here':''}:</b> ${L.map(p=>esc(p.n)+(p.note&&k!=='capital'?` <span class="small">(${esc(p.note)})</span>`:'')).join('; ')}</p>`:''}).join(''):'<p class="small">No places from the list here yet.</p>'}`:'');}
+    h+=`<div class="panel" style="margin-bottom:20px;border-top:4px solid #0f766e"><h2>India map practice</h2><p class="small" style="margin-top:-6px">${P.length} places: ${cnt('park')} national parks, ${cnt('dam')} dams, ${cnt('river')} rivers, ${cnt('lake')} lakes, ${cnt('capital')} capitals. Each square is one state, placed roughly where it is.</p>
+      <div class="chips" style="margin:0 0 6px"><button class="chip" data-mmode="quiz" aria-pressed="${mapMode==='quiz'}">Quiz me</button><button class="chip" data-mmode="learn" aria-pressed="${mapMode==='learn'}">Learn by state</button></div>
+      ${mapMode==='quiz'?`<div class="chips" style="margin:0"><button class="chip" data-mkind="all" aria-pressed="${mapKind==='all'}">All</button>${Object.keys(MK).map(k=>`<button class="chip" data-mkind="${k}" aria-pressed="${mapKind===k}">${MK[k][0]}</button>`).join('')}</div>`:''}${body}</div>`}
+  el.innerHTML=h}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-pyq],[data-pxs],[data-mst],[data-mmode],[data-mkind],[data-mnext]');if(!t)return;
+  if(t.dataset.pyq){e.preventDefault();startPYQ(pyqFor(t.dataset.pyq),true);return}
+  if(t.dataset.pxs){const s=t.dataset.pxs;startPYQ(s==='all'?PYQ:PYQ.filter(q=>q.s===s),false);return}
+  if(!IMAP)return;
+  if(t.dataset.mmode){mapMode=t.dataset.mmode;drawPX();return}
+  if(t.dataset.mkind){mapKind=t.dataset.mkind;mapNext();drawPX();return}
+  if(t.dataset.mnext){mapNext();drawPX();return}
+  if(t.dataset.mst){const c=t.dataset.mst;if(mapMode==='learn'){mapSel=c;drawPX();return}
+    if(!mapAns&&mapQ){mapAns=c;mapSc.n++;if(c===mapQ.st)mapSc.c++;drawPX()}}});
 function auPlay(ids){const P=auPack();const ls=ids.map(findL).filter(l=>l&&unlocked(l));
   const L=ls.flatMap(l=>auItems(l,P));if(!L.length)return;lsPlay({name:'🎧 Audio Schedule',list:L},0)}
 function auRow(l,date){const n=TOP.lessons[l.id],has=!!(n&&n.story),h=st.heard[l.id],d=!!st.course[l.id];
   if(l.t==='Mock')return `<li style="--c:${COL[l.t]}"><span class="t">Mock</span><span class="what">${esc(l.title)}<span class="how">Same as My schedule: do it in 90 minutes with no breaks, then enter your score.</span></span>${act(l)}</li>`;
   const how=!unlocked(l)?lockNote(l):!has?'<span class="how">Audio story is being written. It will be here before this day.</span>':`<span class="how">${auMin(l)} min story${h?` · <b>Heard ${esc(fmtDate(h))} ✓</b>`:d?' · Passed ✓':' · plays to the end = passed'}</span>`;
   const btn=has&&unlocked(l)?`<button class="btn${d?' ghost':''}" style="padding:8px 14px" data-au="${l.id}">${d?'▶ Again':'▶ Play'}</button>`:`<span class="small" style="white-space:nowrap">${!unlocked(l)?'Locked':'Soon'}</span>`;
-  return `<li style="--c:${COL[l.t]}"><span class="t">${esc(TNAME[l.t])}</span><span class="what">${esc(l.title)}${how}</span>${btn}</li>`}
+  const np=unlocked(l)?pyqFor(l.id).length:0,pq=np?`<button class="btn ghost" style="padding:4px 10px;font-size:.8rem;margin-top:6px;display:block" data-pyq="${l.id}">📝 Past MTS questions (${np})</button>`:'';
+  return `<li style="--c:${COL[l.t]}"><span class="t">${esc(TNAME[l.t])}</span><span class="what">${esc(l.title)}${how}${pq}</span>${btn}</li>`}
 function drawAudio(){if(!$('auDays'))return;auSync();
   if(auWk==null)auWk=schedWeekStart();const start=Math.min(Math.max(0,auWk),Math.floor((SCHED.length-1)/7)*7);auWk=start;
   {const bw=blockWeek();$('auBanner').innerHTML=bw?`<h2 style="font-size:1.05rem;color:#b91c1c">Revision needed before new classes</h2><ul class="plan" style="margin-bottom:22px">${revRows(bw)}</ul>`:''}
