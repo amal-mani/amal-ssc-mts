@@ -240,6 +240,13 @@
 "falconDay": 8
 },
 {
+"date": "2026-12-16",
+"id": "Extra0",
+"subject": "Extra",
+"title": "Computer basics 1: hardware, software, internet terms (HTTP, JPG, URL)",
+"falconDay": 0
+},
+{
 "date": "2026-12-17",
 "id": "Mock2",
 "subject": "Mock",
@@ -338,6 +345,13 @@
 "falconDay": 13
 },
 {
+"date": "2026-12-21",
+"id": "Extra1",
+"subject": "Extra",
+"title": "Quant: squares, square roots and cubes",
+"falconDay": 0
+},
+{
 "date": "2026-12-22",
 "id": "CA4",
 "subject": "CA",
@@ -364,6 +378,13 @@
 "subject": "Quant",
 "title": "Ratio & proportion 5",
 "falconDay": 27
+},
+{
+"date": "2026-12-22",
+"id": "Extra2",
+"subject": "Extra",
+"title": "Reasoning: odd one out (similarities and differences)",
+"falconDay": 0
 },
 {
 "date": "2026-12-23",
@@ -464,6 +485,13 @@
 "falconDay": 16
 },
 {
+"date": "2026-12-26",
+"id": "Extra3",
+"subject": "Extra",
+"title": "Government schemes, projects and the funds given to them",
+"falconDay": 0
+},
+{
 "date": "2026-12-28",
 "id": "Reasoning12",
 "subject": "Reasoning",
@@ -490,6 +518,13 @@
 "subject": "CA",
 "title": "November 2025",
 "falconDay": 63
+},
+{
+"date": "2026-12-28",
+"id": "Extra4",
+"subject": "Extra",
+"title": "English: antonyms",
+"falconDay": 0
 },
 {
 "date": "2026-12-29",
@@ -590,6 +625,13 @@
 "falconDay": 42
 },
 {
+"date": "2027-01-01",
+"id": "Extra5",
+"subject": "Extra",
+"title": "GA: environment and ecology (ecosystem, pollution, climate)",
+"falconDay": 0
+},
+{
 "date": "2027-01-02",
 "id": "Reasoning15",
 "subject": "Reasoning",
@@ -618,6 +660,13 @@
 "falconDay": 65
 },
 {
+"date": "2027-01-02",
+"id": "Extra6",
+"subject": "Extra",
+"title": "Quant: lines, angles and triangles",
+"falconDay": 0
+},
+{
 "date": "2027-01-04",
 "id": "English16",
 "subject": "English",
@@ -644,6 +693,13 @@
 "subject": "Quant",
 "title": "Compound interest 1",
 "falconDay": 45
+},
+{
+"date": "2027-01-04",
+"id": "Extra24",
+"subject": "Extra",
+"title": "GA: science and technology (ISRO space missions, satellites, DRDO defence research)",
+"falconDay": 0
 },
 {
 "date": "2027-01-05",
@@ -709,6 +765,13 @@
 "falconDay": 45
 },
 {
+"date": "2027-01-06",
+"id": "Extra7",
+"subject": "Extra",
+"title": "Governors and Chief Ministers of every state",
+"falconDay": 0
+},
+{
 "date": "2027-01-07",
 "id": "Mock5",
 "subject": "Mock",
@@ -742,6 +805,13 @@
 "subject": "Reasoning",
 "title": "Venn diagram 1",
 "falconDay": 57
+},
+{
+"date": "2027-01-08",
+"id": "Extra8",
+"subject": "Extra",
+"title": "Reasoning: word order, dictionary order and jumbled words",
+"falconDay": 0
 },
 {
 "date": "2027-01-09",
@@ -835,6 +905,13 @@
 "falconDay": 71
 },
 {
+"date": "2027-01-12",
+"id": "Extra9",
+"subject": "Extra",
+"title": "GA: world geography and the countries next to India",
+"falconDay": 0
+},
+{
 "date": "2027-01-13",
 "id": "English22",
 "subject": "English",
@@ -861,6 +938,13 @@
 "subject": "Quant",
 "title": "Time and work 1",
 "falconDay": 62
+},
+{
+"date": "2027-01-13",
+"id": "Extra10",
+"subject": "Extra",
+"title": "New criminal laws (BNS, BNSS, BSA): key sections",
+"falconDay": 0
 },
 {
 "date": "2027-01-14",
@@ -961,6 +1045,13 @@
 "falconDay": 32
 },
 {
+"date": "2027-01-18",
+"id": "Extra11",
+"subject": "Extra",
+"title": "Quant: area and perimeter of basic figures",
+"falconDay": 0
+},
+{
 "date": "2027-01-19",
 "id": "Quant39",
 "subject": "Quant",
@@ -987,6 +1078,13 @@
 "subject": "English",
 "title": "Conjunction PYQ",
 "falconDay": 48
+},
+{
+"date": "2027-01-19",
+"id": "Extra12",
+"subject": "Extra",
+"title": "English: spelling errors and commonly confused words",
+"falconDay": 0
 },
 {
 "date": "2027-01-20",
@@ -1052,6 +1150,13 @@
 "falconDay": 63
 },
 {
+"date": "2027-01-22",
+"id": "Extra13",
+"subject": "Extra",
+"title": "Computer basics 2: MS Word and Excel shortcuts, formulas like =SUM",
+"falconDay": 0
+},
+{
 "date": "2027-01-23",
 "id": "GA28",
 "subject": "GA",
@@ -1115,6 +1220,13 @@
 "falconDay": 56
 },
 {
+"date": "2027-01-25",
+"id": "Extra14",
+"subject": "Extra",
+"title": "Reasoning: age problems",
+"falconDay": 0
+},
+{
 "date": "2027-01-26",
 "id": "Reasoning29",
 "subject": "Reasoning",
@@ -1169,6 +1281,13 @@
 "subject": "English",
 "title": "Sentence improvement 2",
 "falconDay": 69
+},
+{
+"date": "2027-01-27",
+"id": "Extra15",
+"subject": "Extra",
+"title": "GA: awards and honours",
+"falconDay": 0
 },
 {
 "date": "2027-01-28",
@@ -1241,6 +1360,13 @@
 "falconDay": 42
 },
 {
+"date": "2027-01-30",
+"id": "Extra16",
+"subject": "Extra",
+"title": "Union ministers and their ministries",
+"falconDay": 0
+},
+{
 "date": "2027-02-01",
 "id": "CA16",
 "subject": "CA",
@@ -1295,6 +1421,13 @@
 "subject": "GA",
 "title": "Respiratory & digestive system",
 "falconDay": 43
+},
+{
+"date": "2027-02-02",
+"id": "Extra17",
+"subject": "Extra",
+"title": "Quant: data interpretation (tables, bar and pie charts)",
+"falconDay": 0
 },
 {
 "date": "2027-02-03",
@@ -1367,6 +1500,13 @@
 "falconDay": 83
 },
 {
+"date": "2027-02-05",
+"id": "Extra18",
+"subject": "Extra",
+"title": "GA: physics of heat and temperature",
+"falconDay": 0
+},
+{
 "date": "2027-02-06",
 "id": "English54",
 "subject": "English",
@@ -1421,6 +1561,13 @@
 "subject": "GA",
 "title": "Biology miscellaneous",
 "falconDay": 49
+},
+{
+"date": "2027-02-08",
+"id": "Extra19",
+"subject": "Extra",
+"title": "Government targets for 2030 and 2047, Budget allocations",
+"falconDay": 0
 },
 {
 "date": "2027-02-09",
@@ -1486,6 +1633,13 @@
 "falconDay": 73
 },
 {
+"date": "2027-02-10",
+"id": "Extra20",
+"subject": "Extra",
+"title": "Reasoning: non-verbal (figure series, hidden and completing figures)",
+"falconDay": 0
+},
+{
 "date": "2027-02-11",
 "id": "Mock10",
 "subject": "Mock",
@@ -1547,6 +1701,13 @@
 "subject": "GA",
 "title": "Plateau, plains, deserts & islands",
 "falconDay": 82
+},
+{
+"date": "2027-02-13",
+"id": "Extra21",
+"subject": "Extra",
+"title": "GA: chemistry of acids, bases and salts",
+"falconDay": 0
 },
 {
 "date": "2027-02-15",
@@ -1612,6 +1773,13 @@
 "falconDay": 86
 },
 {
+"date": "2027-02-16",
+"id": "Extra22",
+"subject": "Extra",
+"title": "GA: important days and their themes",
+"falconDay": 0
+},
+{
 "date": "2027-02-17",
 "id": "GA66",
 "subject": "GA",
@@ -1673,6 +1841,13 @@
 "subject": "GA",
 "title": "Monuments",
 "falconDay": 66
+},
+{
+"date": "2027-02-19",
+"id": "Extra23",
+"subject": "Extra",
+"title": "Who inaugurated what: bridges, highways, DRDO and other projects",
+"falconDay": 0
 },
 {
 "date": "2027-02-20",

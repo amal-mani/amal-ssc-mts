@@ -7,7 +7,10 @@ on:
 permissions:
   contents: write
 jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
   android:
+    needs: checks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -34,6 +37,7 @@ jobs:
           tail -c 60000 build-android.log > last-build-log.txt
           git add last-build-log.txt && git commit -m "Android build log" && git push -f origin build-log
   windows:
+    needs: checks
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v5

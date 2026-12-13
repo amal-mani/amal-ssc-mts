@@ -1,0 +1,23 @@
+name: Voice samples (pick the voice for the story classes)
+# Makes 4 short MP3s of the same story lines, so Amal can choose a voice. Does not change the app.
+on:
+  push:
+    branches: [main]
+    paths: ['tools/voice_samples.py', '.github/workflows/voice-samples.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install --upgrade edge-tts
+      - run: python tools/voice_samples.py
+      - name: Publish to the voice-samples release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete voice-samples --yes --cleanup-tag 2>/dev/null || true
+          gh release create voice-samples --title "Voice samples for the story classes" --notes "Four voices reading the same lines. Pick one; the app voice stays the same until then. Not an app version." --latest=false --prerelease samples/*.mp3

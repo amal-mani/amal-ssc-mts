@@ -1,0 +1,29 @@
+name: Checks (timetable, syllabus, data, app loads without errors)
+# Runs on every push to main, and before every app build (build-apk.yml waits for it).
+# If any check fails, the app is not built, so a broken change never reaches the phone.
+on:
+  push:
+    branches: [main]
+  workflow_call:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v5
+        with: { node-version: '20' }
+      - name: Timetable (every class there, 4-5 a day, mocks on Thursday, no repeats, done by 20 Feb)
+        run: python tools/check_schedule.py
+      - name: Syllabus coverage (every part of the SSC MTS syllabus has a class)
+        run: python tools/check_syllabus.py
+      - name: Data files
+        run: python tools/check_data.py data
+      - name: App opens and draws every week without errors
+        run: |
+          npm install --no-save --no-audit --no-fund jsdom@24
+          node tools/app_load_test.js

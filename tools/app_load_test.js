@@ -1,0 +1,51 @@
+// App load test for the MTS Study app: opens index.html in a fake browser (jsdom) on several days,
+// draws every week of the timetable and the plan, and fails on any script error.
+// It also checks that a class added later to data/schedule.json (the daily gap check) shows up in the app.
+// Run: npm install jsdom@24 && node tools/app_load_test.js   (prints APP OK, exit 1 on problems)
+const {JSDOM,VirtualConsole}=require('jsdom');const fs=require('fs'),path=require('path');
+const W=path.join(__dirname,'..','android/app/src/main/assets/www/');const D=path.join(__dirname,'..','data/');
+const file=f=>fs.existsSync(D+f)?D+f:W+f;
+const sched=JSON.parse(fs.readFileSync(D+'schedule.json','utf8'));
+const days=['2026-12-13','2026-12-14','2026-12-16','2026-12-17','2027-01-04','2027-01-06','2027-02-20','2027-02-25'];
+let html=fs.readFileSync(W+'index.html','utf8');
+const cut=html.indexOf('<script>',html.indexOf('<script>')+1);const end=html.lastIndexOf('}',cut);
+html=html.slice(0,end)+`
+setTimeout(()=>{const R={};try{R.today=(SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l?i.l.id:i.weekly?'WEEKLY':'REVIEW');
+R.extra=TRACKS.Extra.map(l=>l.id);R.plan0118=PLAN['2027-01-18'];R.sched0118=(SCHED.find(x=>x.date==='2027-01-18')||{items:[]}).items.map(i=>i.l&&i.l.id);
+let bad=0;for(wk=0;wk<SCHED.length;wk+=7){try{drawSched()}catch(e){bad++;R.schedErr=String(e)}}R.weekErrors=bad;drawPlan();
+R.planText=document.getElementById('plan').textContent.length}catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
+`+html.slice(end);
+function run(day,seed){return new Promise(res=>{const errs=[];const vc=new VirtualConsole();
+ vc.on('jsdomError',e=>errs.push((e.detail&&e.detail.stack||e.message).split('\n').slice(0,2).join(' | ')));
+ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://appassets.androidplatform.net/assets/www/index.html',virtualConsole:vc,pretendToBeVisual:true,
+  beforeParse(w){const T=new Date(day+'T19:00:00+05:30').getTime(),RD=w.Date;
+   w.Date=class extends RD{constructor(...a){if(!a.length)super(T);else super(...a)}static now(){return T}};
+   if(seed)w.localStorage.setItem('data:schedule.json',JSON.stringify(seed));
+   w.fetch=async(u)=>{const f=String(u).split('/').pop().split('?')[0];const p=file(f);
+    if(f!=='schedule.json'&&fs.existsSync(p))return{ok:true,status:200,json:async()=>JSON.parse(fs.readFileSync(p,'utf8')),text:async()=>fs.readFileSync(p,'utf8')};
+    return{ok:false,status:404,json:async()=>{throw new Error('404')},text:async()=>''}};
+   w.speechSynthesis={speak(){},cancel(){},getVoices:()=>[]};w.SpeechSynthesisUtterance=function(){};
+   w.matchMedia=()=>({matches:false,addListener(){},addEventListener(){}});
+   w.HTMLMediaElement.prototype.play=()=>Promise.resolve();w.HTMLMediaElement.prototype.pause=()=>{};
+   w.scrollTo=()=>{};w.Element.prototype.scrollIntoView=()=>{};w.ResizeObserver=class{observe(){}unobserve(){}disconnect(){}};w.IntersectionObserver=w.ResizeObserver;
+   w.Notification=function(){};w.Notification.permission='default';}});
+ setTimeout(()=>{const t=dom.window.document.title;let R=null;try{R=t.startsWith('R:')?JSON.parse(t.slice(2)):null}catch(e){}const got=errs.slice();vc.removeAllListeners('jsdomError');vc.on('jsdomError',()=>{});dom.window.close();res({day,R,errs:got})},4000)})}
+(async()=>{const P=[];
+ const ids=new Set(sched.lessons.map(l=>l.id));
+ for(const day of days){const {R,errs}=await run(day,sched);
+  if(errs.length)P.push(day+': script errors: '+errs.slice(0,3).join(' || '));
+  if(!R){P.push(day+': app did not finish loading');continue}
+  if(R.err)P.push(day+': '+R.err);if(R.weekErrors)P.push(day+': timetable error: '+R.schedErr);
+  const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
+  if(miss.length)P.push(day+': classes in schedule.json missing in the app: '+miss.join(','));
+  console.log(day,'today:',R.today.join(' '));}
+ // a class added later only to schedule.json must appear on its day
+ const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
+ const probe=JSON.parse(JSON.stringify(sched));const fresh=['2027-01-04','2027-01-09','2027-01-15','2027-01-20','2027-01-26','2027-02-01','2027-02-06','2027-02-12','2027-02-17']
+  .find(d=>probe.lessons.filter(l=>l.date===d).length<5);
+ probe.lessons.push({date:fresh,id:'Extra'+n,subject:'Extra',title:'Test class added by the gap check',falconDay:0});
+ const {R,errs}=await run(fresh,probe);
+ if(!R||!R.extra.includes('Extra'+n)||!R.today.includes('Extra'+n))P.push('a class added only to schedule.json did not show up on '+fresh);
+ if(errs.length)P.push('added-class test: script errors: '+errs.slice(0,3).join(' || '));
+ if(P.length){console.log('APP PROBLEMS:\n  '+P.join('\n  '));process.exit(1)}
+ console.log('APP OK');process.exit(0)})();
