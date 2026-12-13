@@ -521,12 +521,12 @@
     "t": "Simplification",
     "q": "18 + 6 × 4 − 10 = ?",
     "o": [
+     "34",
      "32",
-     "62",
      "14",
-     "34"
+     "62"
     ],
-    "a": 0,
+    "a": 1,
     "e": "First × : 6 × 4 = 24. Then 18 + 24 − 10 = 32.",
     "ml": "ആദ്യം ഗുണനം: 24. പിന്നെ 18 + 24 − 10 = 32."
    },
@@ -535,12 +535,12 @@
     "t": "Simplification",
     "q": "100 ÷ 4 × 5 = ?",
     "o": [
-     "125",
      "5",
+     "100",
      "20",
-     "100"
+     "125"
     ],
-    "a": 0,
+    "a": 3,
     "e": "÷ and × go left to right: 100 ÷ 4 = 25, 25 × 5 = 125.",
     "ml": "÷, × ഇടത്തുനിന്ന് വലത്തോട്ട്: 25 × 5 = 125."
    },
@@ -549,12 +549,12 @@
     "t": "Simplification",
     "q": "(36 − 12) ÷ 6 + 3 = ?",
     "o": [
-     "7",
-     "4",
+     "10",
      "9",
-     "10"
+     "4",
+     "7"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Bracket first: 24. 24 ÷ 6 = 4. 4 + 3 = 7.",
     "ml": "ആദ്യം ബ്രാക്കറ്റ്: 24 ÷ 6 = 4, + 3 = 7."
    },
@@ -563,12 +563,12 @@
     "t": "Simplification",
     "q": "7² − 5 × 6 = ?",
     "o": [
-     "19",
+     "29",
      "264",
-     "24",
-     "29"
+     "19",
+     "24"
     ],
-    "a": 0,
+    "a": 2,
     "e": "7² = 49. 5 × 6 = 30. 49 − 30 = 19.",
     "ml": "49 − 30 = 19."
    },
@@ -577,12 +577,12 @@
     "t": "Simplification",
     "q": "1/2 + 1/4 = ?",
     "o": [
-     "3/4",
-     "2/6",
      "1/6",
-     "1"
+     "3/4",
+     "1",
+     "2/6"
     ],
-    "a": 0,
+    "a": 1,
     "e": "1/2 = 2/4. 2/4 + 1/4 = 3/4.",
     "ml": "1/2 = 2/4. 2/4 + 1/4 = 3/4."
    },
@@ -592,8 +592,8 @@
     "q": "0.5 × 0.4 = ?",
     "o": [
      "0.2",
-     "2",
      "0.02",
+     "2",
      "0.9"
     ],
     "a": 0,
@@ -605,12 +605,12 @@
     "t": "Simplification",
     "q": "45 − [15 + (8 − 3)] = ?",
     "o": [
-     "25",
      "35",
+     "29",
      "15",
-     "29"
+     "25"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Inner bracket: 5. Then 15 + 5 = 20. 45 − 20 = 25.",
     "ml": "ഉള്ളിലെ ബ്രാക്കറ്റ് ആദ്യം: 5, പിന്നെ 20. 45 − 20 = 25."
    },
@@ -620,8 +620,8 @@
     "q": "25% of 80 + 10 = ?",
     "o": [
      "30",
-     "28",
      "20",
+     "28",
      "40"
     ],
     "a": 0,
@@ -634,8 +634,8 @@
     "q": "√144 + √81 = ?",
     "o": [
      "21",
-     "15",
      "225",
+     "15",
      "23"
     ],
     "a": 0,
@@ -647,12 +647,12 @@
     "t": "Simplification",
     "q": "3.6 ÷ 0.6 = ?",
     "o": [
-     "6",
      "0.6",
-     "60",
-     "3"
+     "3",
+     "6",
+     "60"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Multiply both by 10: 36 ÷ 6 = 6.",
     "ml": "രണ്ടിനെയും 10 കൊണ്ട് ഗുണിക്കുക: 36 ÷ 6 = 6."
    }
@@ -663,12 +663,12 @@
     "t": "History",
     "q": "Which is the oldest Veda?",
     "o": [
-     "Rigveda",
      "Samaveda",
      "Yajurveda",
+     "Rigveda",
      "Atharvaveda"
     ],
-    "a": 0,
+    "a": 2,
     "e": "The Rigveda is the oldest of the four Vedas.",
     "ml": "ഏറ്റവും പഴയ വേദം ഋഗ്വേദം."
    },
@@ -677,12 +677,12 @@
     "t": "History",
     "q": "The Gayatri Mantra is found in the:",
     "o": [
-     "Rigveda",
-     "Samaveda",
      "Atharvaveda",
-     "Upanishads"
+     "Rigveda",
+     "Upanishads",
+     "Samaveda"
     ],
-    "a": 0,
+    "a": 1,
     "e": "The Gayatri Mantra is in the Rigveda (3rd Mandala).",
     "ml": "ഗായത്രി മന്ത്രം ഋഗ്വേദത്തിൽ."
    },
@@ -691,12 +691,12 @@
     "t": "History",
     "q": "Which Veda is linked with music?",
     "o": [
-     "Samaveda",
      "Rigveda",
-     "Yajurveda",
-     "Atharvaveda"
+     "Atharvaveda",
+     "Samaveda",
+     "Yajurveda"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Samaveda contains hymns set to music; Indian music has its roots here.",
     "ml": "സംഗീതവുമായി ബന്ധപ്പെട്ട വേദം സാമവേദം."
    },
@@ -706,8 +706,8 @@
     "q": "The Atharvaveda mainly deals with:",
     "o": [
      "Magic, medicine and daily life",
-     "Music",
      "Rules of sacrifice",
+     "Music",
      "War"
     ],
     "a": 0,
@@ -719,12 +719,12 @@
     "t": "History",
     "q": "The Early Vedic period is also called the:",
     "o": [
-     "Rigvedic period",
-     "Mauryan period",
+     "Harappan period",
      "Gupta period",
-     "Harappan period"
+     "Mauryan period",
+     "Rigvedic period"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Early Vedic = Rigvedic period (about 1500–1000 BCE).",
     "ml": "ആദ്യ വേദകാലം = ഋഗ്വേദ കാലം."
    },
@@ -733,12 +733,12 @@
     "t": "History",
     "q": "The most important god of the Rigvedic people was:",
     "o": [
-     "Indra",
      "Vishnu",
      "Shiva",
+     "Indra",
      "Brahma"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Indra, the god of rain and war, has the most hymns in the Rigveda.",
     "ml": "ഋഗ്വേദത്തിലെ പ്രധാന ദേവൻ ഇന്ദ്രൻ."
    },
@@ -748,9 +748,9 @@
     "q": "India's motto 'Satyameva Jayate' is taken from the:",
     "o": [
      "Mundaka Upanishad",
-     "Rigveda",
      "Bhagavad Gita",
-     "Ramayana"
+     "Ramayana",
+     "Rigveda"
     ],
     "a": 0,
     "e": "'Satyameva Jayate' (Truth alone wins) is from the Mundaka Upanishad.",
@@ -761,12 +761,12 @@
     "t": "History",
     "q": "How many Vedas are there?",
     "o": [
-     "4",
-     "3",
+     "6",
      "5",
-     "6"
+     "4",
+     "3"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Four: Rig, Sama, Yajur, Atharva.",
     "ml": "വേദങ്ങൾ നാല്: ഋക്, സാമം, യജുസ്, അഥർവം."
    },
@@ -775,12 +775,12 @@
     "t": "History",
     "q": "In the Vedic age, 'Sabha' and 'Samiti' were:",
     "o": [
-     "Assemblies of people",
      "Taxes",
      "Weapons",
-     "Temples"
+     "Temples",
+     "Assemblies of people"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Sabha and Samiti were popular assemblies that advised the king.",
     "ml": "സഭയും സമിതിയും രാജാവിനെ ഉപദേശിച്ച ജനസഭകൾ."
    },
@@ -789,12 +789,12 @@
     "t": "History",
     "q": "Which river is called 'Naditama' (best of rivers) in the Rigveda?",
     "o": [
-     "Saraswati",
+     "Narmada",
      "Ganga",
      "Yamuna",
-     "Narmada"
+     "Saraswati"
     ],
-    "a": 0,
+    "a": 3,
     "e": "The Rigveda calls the Saraswati 'Naditama'.",
     "ml": "ഋഗ്വേദത്തിൽ 'നദീതമ' എന്ന് വിളിക്കുന്നത് സരസ്വതിയെ."
    }
@@ -805,12 +805,12 @@
     "t": "Number series",
     "q": "Find the next number: 2, 4, 6, 8, ?",
     "o": [
-     "10",
      "12",
      "9",
+     "10",
      "16"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Add 2 each time.",
     "ml": "ഓരോ തവണയും 2 കൂട്ടുന്നു: 10."
    },
@@ -820,9 +820,9 @@
     "q": "Find the next number: 5, 10, 20, 40, ?",
     "o": [
      "80",
-     "60",
+     "45",
      "50",
-     "45"
+     "60"
     ],
     "a": 0,
     "e": "Multiply by 2 each time.",
@@ -833,12 +833,12 @@
     "t": "Number series",
     "q": "Find the next number: 1, 4, 9, 16, ?",
     "o": [
-     "25",
-     "20",
+     "36",
      "24",
-     "36"
+     "20",
+     "25"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Squares: 1², 2², 3², 4², so 5² = 25.",
     "ml": "വർഗ്ഗങ്ങൾ: അടുത്തത് 5² = 25."
    },
@@ -848,9 +848,9 @@
     "q": "Find the next number: 100, 90, 80, 70, ?",
     "o": [
      "60",
+     "75",
      "65",
-     "50",
-     "75"
+     "50"
     ],
     "a": 0,
     "e": "Subtract 10 each time.",
@@ -861,12 +861,12 @@
     "t": "Number series",
     "q": "Find the next number: 3, 6, 11, 18, ?",
     "o": [
-     "27",
-     "25",
+     "30",
      "24",
-     "30"
+     "27",
+     "25"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Gaps: +3, +5, +7, so next +9: 18 + 9 = 27.",
     "ml": "വ്യത്യാസം +3, +5, +7, അടുത്തത് +9: 27."
    },
@@ -875,12 +875,12 @@
     "t": "Number series",
     "q": "Find the next number: 2, 6, 18, 54, ?",
     "o": [
-     "162",
-     "108",
      "72",
-     "148"
+     "148",
+     "108",
+     "162"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Multiply by 3 each time: 54 × 3 = 162.",
     "ml": "ഓരോ തവണയും × 3: 162."
    },
@@ -889,12 +889,12 @@
     "t": "Number series",
     "q": "Find the next number: 1, 8, 27, 64, ?",
     "o": [
-     "125",
      "100",
-     "81",
-     "216"
+     "125",
+     "216",
+     "81"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Cubes: 1³, 2³, 3³, 4³, so 5³ = 125.",
     "ml": "ഘനങ്ങൾ: അടുത്തത് 5³ = 125."
    },
@@ -903,12 +903,12 @@
     "t": "Number series",
     "q": "Find the next number: 7, 14, 28, 56, ?",
     "o": [
-     "112",
-     "84",
+     "98",
      "70",
-     "98"
+     "112",
+     "84"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Multiply by 2: 56 × 2 = 112.",
     "ml": "× 2: 112."
    },
@@ -917,12 +917,12 @@
     "t": "Number series",
     "q": "Find the next number: 50, 45, 41, 38, ?",
     "o": [
-     "36",
-     "35",
+     "37",
      "34",
-     "37"
+     "35",
+     "36"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Gaps: −5, −4, −3, so next −2: 38 − 2 = 36.",
     "ml": "വ്യത്യാസം −5, −4, −3, അടുത്തത് −2: 36."
    },
@@ -931,12 +931,12 @@
     "t": "Number series",
     "q": "Find the next number: 2, 3, 5, 7, 11, ?",
     "o": [
-     "13",
-     "12",
+     "14",
      "15",
-     "14"
+     "12",
+     "13"
     ],
-    "a": 0,
+    "a": 3,
     "e": "These are prime numbers. After 11 comes 13.",
     "ml": "ഇവ അഭാജ്യ സംഖ്യകൾ. 11 കഴിഞ്ഞ് 13."
    }
@@ -947,12 +947,12 @@
     "t": "Grammar",
     "q": "Choose the correct option: I ___ you tomorrow.",
     "o": [
+     "calls",
      "will call",
      "called",
-     "calling",
-     "calls"
+     "calling"
     ],
-    "a": 0,
+    "a": 1,
     "e": "'Tomorrow' shows the future: will + base verb.",
     "ml": "tomorrow → future: will + verb."
    },
@@ -961,12 +961,12 @@
     "t": "Grammar",
     "q": "Choose the correct option: She will ___ the exam next year.",
     "o": [
-     "write",
-     "writes",
+     "writing",
      "wrote",
-     "writing"
+     "write",
+     "writes"
     ],
-    "a": 0,
+    "a": 2,
     "e": "After 'will', always use the base verb.",
     "ml": "will-ന് ശേഷം verb-ന്റെ അടിസ്ഥാന രൂപം: write."
    },
@@ -975,12 +975,12 @@
     "t": "Grammar",
     "q": "Choose the correct option: We ___ going to visit Kochi on Sunday.",
     "o": [
-     "are",
-     "is",
      "am",
-     "was"
+     "is",
+     "was",
+     "are"
     ],
-    "a": 0,
+    "a": 3,
     "e": "We + are + going to.",
     "ml": "We-യുടെ കൂടെ are: We are going to."
    },
@@ -1004,8 +1004,8 @@
     "q": "Choose the correct option: Tomorrow at 10 AM, I ___ in the office.",
     "o": [
      "will be working",
-     "worked",
      "work",
+     "worked",
      "am worked"
     ],
     "a": 0,
@@ -1017,12 +1017,12 @@
     "t": "Grammar",
     "q": "Which sentence is in the simple future tense?",
     "o": [
-     "They will play.",
      "They played.",
-     "They are playing.",
-     "They have played."
+     "They have played.",
+     "They will play.",
+     "They are playing."
     ],
-    "a": 0,
+    "a": 2,
     "e": "Simple future = will + base verb.",
     "ml": "Simple future = will + verb: They will play."
    },
@@ -1031,12 +1031,12 @@
     "t": "Grammar",
     "q": "Choose the correct sentence.",
     "o": [
-     "He will not come.",
      "He will not comes.",
-     "He will not coming.",
-     "He not will come."
+     "He not will come.",
+     "He will not come.",
+     "He will not coming."
     ],
-    "a": 0,
+    "a": 2,
     "e": "Negative: will not + base verb.",
     "ml": "നിഷേധം: will not + verb."
    },
@@ -1045,12 +1045,12 @@
     "t": "Grammar",
     "q": "Choose the correct option: Look at those dark clouds! It ___ rain.",
     "o": [
+     "rained",
      "is going to",
      "was going to",
-     "has",
-     "rained"
+     "has"
     ],
-    "a": 0,
+    "a": 1,
     "e": "A future event we can see coming → 'is going to'.",
     "ml": "കാണാവുന്ന സൂചനയുള്ള ഭാവി കാര്യം: is going to."
    },
@@ -1059,12 +1059,12 @@
     "t": "Grammar",
     "q": "Choose the correct option: If it rains, we ___ at home.",
     "o": [
-     "will stay",
-     "stayed",
      "stays",
-     "staying"
+     "stayed",
+     "staying",
+     "will stay"
     ],
-    "a": 0,
+    "a": 3,
     "e": "If + present, will + base verb.",
     "ml": "If + present → will + verb."
    },
@@ -1073,12 +1073,12 @@
     "t": "Grammar",
     "q": "Choose the correct option: ___ you help me tomorrow?",
     "o": [
-     "Will",
      "Did",
+     "Has",
      "Are",
-     "Has"
+     "Will"
     ],
-    "a": 0,
+    "a": 3,
     "e": "A question about the future starts with 'Will'.",
     "ml": "ഭാവിയെക്കുറിച്ചുള്ള ചോദ്യം Will കൊണ്ട് തുടങ്ങും."
    }
@@ -1089,12 +1089,12 @@
     "t": "History",
     "q": "How many Mahajanapadas were there?",
     "o": [
-     "16",
      "12",
-     "18",
-     "10"
+     "10",
+     "16",
+     "18"
     ],
-    "a": 0,
+    "a": 2,
     "e": "There were 16 Mahajanapadas in the 6th century BCE.",
     "ml": "മഹാജനപദങ്ങൾ 16."
    },
@@ -1105,8 +1105,8 @@
     "o": [
      "Magadha",
      "Kosala",
-     "Vatsa",
-     "Avanti"
+     "Avanti",
+     "Vatsa"
     ],
     "a": 0,
     "e": "Magadha became the strongest and later built an empire.",
@@ -1117,12 +1117,12 @@
     "t": "History",
     "q": "The early capital of Magadha was:",
     "o": [
-     "Rajagriha (Rajgir)",
-     "Taxila",
      "Ujjain",
-     "Kaushambi"
+     "Taxila",
+     "Kaushambi",
+     "Rajagriha (Rajgir)"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Rajagriha was the first capital; later Pataliputra.",
     "ml": "മഗധയുടെ ആദ്യ തലസ്ഥാനം രാജഗൃഹം."
    },
@@ -1131,12 +1131,12 @@
     "t": "History",
     "q": "The list of 16 Mahajanapadas is given in the Buddhist text:",
     "o": [
+     "Indica",
      "Anguttara Nikaya",
-     "Rigveda",
      "Arthashastra",
-     "Indica"
+     "Rigveda"
     ],
-    "a": 0,
+    "a": 1,
     "e": "The Anguttara Nikaya lists the 16 Mahajanapadas.",
     "ml": "16 മഹാജനപദങ്ങളുടെ പട്ടിക അംഗുത്തര നികായത്തിൽ."
    },
@@ -1146,8 +1146,8 @@
     "q": "Who founded the Haryanka dynasty of Magadha?",
     "o": [
      "Bimbisara",
-     "Ashoka",
      "Chandragupta Maurya",
+     "Ashoka",
      "Mahapadma Nanda"
     ],
     "a": 0,
@@ -1159,12 +1159,12 @@
     "t": "History",
     "q": "The capital of Avanti was:",
     "o": [
-     "Ujjain",
-     "Vaishali",
+     "Shravasti",
      "Champa",
-     "Shravasti"
+     "Vaishali",
+     "Ujjain"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Avanti's capital was Ujjain (Madhya Pradesh).",
     "ml": "അവന്തിയുടെ തലസ്ഥാനം ഉജ്ജയിനി."
    },
@@ -1174,9 +1174,9 @@
     "q": "Which was the only Mahajanapada in South India?",
     "o": [
      "Assaka (Ashmaka)",
-     "Anga",
+     "Gandhara",
      "Kuru",
-     "Gandhara"
+     "Anga"
     ],
     "a": 0,
     "e": "Assaka was on the Godavari river.",
@@ -1187,12 +1187,12 @@
     "t": "History",
     "q": "Vajji was a:",
     "o": [
-     "Republic (gana-sangha)",
+     "Temple town",
      "Kingdom of the Mauryas",
      "Sea port",
-     "Temple town"
+     "Republic (gana-sangha)"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Vajji was a republic of clans; capital Vaishali.",
     "ml": "വജ്ജി ഒരു ഗണസംഘം (റിപ്പബ്ലിക്); തലസ്ഥാനം വൈശാലി."
    },
@@ -1201,12 +1201,12 @@
     "t": "History",
     "q": "Ajatashatru was the son of:",
     "o": [
-     "Bimbisara",
      "Ashoka",
-     "Udayin",
-     "Bindusara"
+     "Bimbisara",
+     "Bindusara",
+     "Udayin"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Ajatashatru, son of Bimbisara, ruled Magadha after him.",
     "ml": "അജാതശത്രു ബിംബിസാരന്റെ മകൻ."
    },
@@ -1215,12 +1215,12 @@
     "t": "History",
     "q": "The capital of Kosala was:",
     "o": [
-     "Shravasti",
      "Vaishali",
      "Champa",
-     "Mathura"
+     "Mathura",
+     "Shravasti"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Kosala's capital was Shravasti (Uttar Pradesh).",
     "ml": "കോസലത്തിന്റെ തലസ്ഥാനം ശ്രാവസ്തി."
    }
@@ -1230,19 +1230,19 @@
     "t": "Percentage",
     "q": "25% of 80 = ?",
     "o": [
+     "32",
      "20",
      "25",
-     "16",
-     "32"
+     "16"
     ],
-    "a": 0,
+    "a": 1,
     "e": "25% = 1/4. 80 ÷ 4 = 20.",
     "ml": "25% = 1/4. 80 ÷ 4 = 20.",
     "w": [
+     "That is 40% of 80.",
      "",
      "You took 25 as the answer itself.",
-     "That is 20% of 80.",
-     "That is 40% of 80."
+     "That is 20% of 80."
     ],
     "s": "Quant"
    },
@@ -1250,19 +1250,19 @@
     "t": "Percentage",
     "q": "15% of 200 = ?",
     "o": [
-     "30",
      "15",
      "20",
-     "35"
+     "35",
+     "30"
     ],
-    "a": 0,
+    "a": 3,
     "e": "1% of 200 = 2. 15% = 15 × 2 = 30.",
     "ml": "200-ന്റെ 1% = 2. 15% = 30.",
     "w": [
-     "",
      "15% of 100 is 15, but this is 200.",
      "That is 10% of 200.",
-     "You added an extra 5."
+     "You added an extra 5.",
+     ""
     ],
     "s": "Quant"
    },
@@ -1270,17 +1270,17 @@
     "t": "Percentage",
     "q": "40% of 350 = ?",
     "o": [
-     "140",
      "120",
+     "140",
      "175",
      "160"
     ],
-    "a": 0,
+    "a": 1,
     "e": "10% of 350 = 35. 40% = 4 × 35 = 140.",
     "ml": "350-ന്റെ 10% = 35. 40% = 140.",
     "w": [
-     "",
      "You may have taken 10% as 30.",
+     "",
      "That is 50% of 350.",
      "You may have taken 10% as 40."
     ],
@@ -1290,18 +1290,18 @@
     "t": "Percentage",
     "q": "Write 3/4 as a percentage.",
     "o": [
+     "60%",
      "75%",
      "34%",
-     "60%",
      "80%"
     ],
-    "a": 0,
+    "a": 1,
     "e": "3/4 = 75/100 = 75%.",
     "ml": "3/4 = 75/100 = 75%.",
     "w": [
+     "3/5 is 60%, not 3/4.",
      "",
      "You wrote the digits 3 and 4 together.",
-     "3/5 is 60%, not 3/4.",
      "4/5 is 80%."
     ],
     "s": "Quant"
@@ -1310,19 +1310,19 @@
     "t": "Percentage",
     "q": "Write 20% as a fraction.",
     "o": [
-     "1/5",
-     "1/4",
      "1/20",
-     "2/5"
+     "2/5",
+     "1/4",
+     "1/5"
     ],
-    "a": 0,
+    "a": 3,
     "e": "20% = 20/100 = 1/5.",
     "ml": "20% = 20/100 = 1/5.",
     "w": [
-     "",
-     "1/4 is 25%.",
      "1/20 is 5%.",
-     "2/5 is 40%."
+     "2/5 is 40%.",
+     "1/4 is 25%.",
+     ""
     ],
     "s": "Quant"
    },
@@ -1331,18 +1331,18 @@
     "q": "What percentage of 72 is 18?",
     "o": [
      "25%",
-     "18%",
+     "30%",
      "20%",
-     "30%"
+     "18%"
     ],
     "a": 0,
     "e": "18 ÷ 72 = 1/4 = 25%.",
     "ml": "18 ÷ 72 = 1/4 = 25%.",
     "w": [
      "",
-     "You took the number 18 as the percent.",
+     "30% of 72 is 21.6.",
      "20% of 72 is 14.4.",
-     "30% of 72 is 21.6."
+     "You took the number 18 as the percent."
     ],
     "s": "Quant"
    },
@@ -1350,18 +1350,18 @@
     "t": "Percentage",
     "q": "120% of 50 = ?",
     "o": [
-     "60",
-     "70",
      "55",
+     "70",
+     "60",
      "120"
     ],
-    "a": 0,
+    "a": 2,
     "e": "120% = 100% + 20%. 50 + 10 = 60.",
     "ml": "50-ന്റെ 120% = 50 + 10 = 60.",
     "w": [
-     "",
-     "You added 20 instead of 20% of 50 (= 10).",
      "That is 110% of 50.",
+     "You added 20 instead of 20% of 50 (= 10).",
+     "",
      "You took 120 as the answer."
     ],
     "s": "Quant"
@@ -1371,8 +1371,8 @@
     "q": "5% of 640 = ?",
     "o": [
      "32",
-     "64",
      "30",
+     "64",
      "3.2"
     ],
     "a": 0,
@@ -1380,8 +1380,8 @@
     "ml": "10% = 64. 5% = പകുതി = 32.",
     "w": [
      "",
-     "That is 10%, not 5%.",
      "Close, but 5% of 640 is exactly 32.",
+     "That is 10%, not 5%.",
      "That is 0.5%. Move the decimal one place less."
     ],
     "s": "Quant"
@@ -1390,19 +1390,19 @@
     "t": "Percentage",
     "q": "35% of 120 = ?",
     "o": [
-     "42",
      "35",
-     "48",
-     "38"
+     "38",
+     "42",
+     "48"
     ],
-    "a": 0,
+    "a": 2,
     "e": "10% of 120 = 12. 30% = 36 and 5% = 6. 36 + 6 = 42.",
     "ml": "30% = 36, 5% = 6. ആകെ 42.",
     "w": [
-     "",
      "You took 35 as the answer.",
-     "That is 40% of 120.",
-     "You may have taken 5% as 2."
+     "You may have taken 5% as 2.",
+     "",
+     "That is 40% of 120."
     ],
     "s": "Quant"
    },
@@ -1410,19 +1410,19 @@
     "t": "Percentage",
     "q": "A student scored 9 marks out of 45. What is his percentage?",
     "o": [
-     "20%",
-     "9%",
      "25%",
-     "45%"
+     "9%",
+     "45%",
+     "20%"
     ],
-    "a": 0,
+    "a": 3,
     "e": "9 ÷ 45 = 1/5 = 20%.",
     "ml": "9 ÷ 45 = 1/5 = 20%.",
     "w": [
-     "",
-     "You took the marks as the percent.",
      "25% of 45 is 11.25.",
-     "You took the total as the percent."
+     "You took the marks as the percent.",
+     "You took the total as the percent.",
+     ""
     ],
     "s": "Quant"
    }
@@ -1432,18 +1432,18 @@
     "t": "Percentage",
     "q": "1/8 as a percentage = ?",
     "o": [
+     "18%",
      "12.5%",
      "8%",
-     "18%",
      "15%"
     ],
-    "a": 0,
+    "a": 1,
     "e": "From the table: 1/8 = 12.5%.",
     "ml": "പട്ടിക: 1/8 = 12.5%.",
     "w": [
+     "You wrote 1 and 8 together.",
      "",
      "You took 8 as the percent.",
-     "You wrote 1 and 8 together.",
      "1/8 is less than 15%. It is 12.5%."
     ],
     "s": "Quant"
@@ -1453,18 +1453,18 @@
     "q": "1/3 as a percentage = ?",
     "o": [
      "33⅓%",
-     "30%",
+     "13%",
      "3%",
-     "13%"
+     "30%"
     ],
     "a": 0,
     "e": "1/3 = 33⅓% (about 33.33%).",
     "ml": "1/3 = 33⅓%.",
     "w": [
      "",
-     "1/3 is a little more than 30%.",
+     "You wrote 1 and 3 together.",
      "You took 3 as the percent.",
-     "You wrote 1 and 3 together."
+     "1/3 is a little more than 30%."
     ],
     "s": "Quant"
    },
@@ -1472,19 +1472,19 @@
     "t": "Percentage",
     "q": "1/6 as a percentage = ?",
     "o": [
-     "16⅔%",
      "6%",
+     "20%",
      "15%",
-     "20%"
+     "16⅔%"
     ],
-    "a": 0,
+    "a": 3,
     "e": "1/6 = half of 1/3 = half of 33⅓% = 16⅔%.",
     "ml": "1/6 = 16⅔%.",
     "w": [
-     "",
      "You took 6 as the percent.",
+     "1/5 is 20%, not 1/6.",
      "1/6 is a little more than 15%.",
-     "1/5 is 20%, not 1/6."
+     ""
     ],
     "s": "Quant"
    },
@@ -1492,19 +1492,19 @@
     "t": "Percentage",
     "q": "Increase 300 by 20%.",
     "o": [
+     "600",
      "360",
      "320",
-     "340",
-     "600"
+     "340"
     ],
-    "a": 0,
+    "a": 1,
     "e": "20% of 300 = 60. 300 + 60 = 360.",
     "ml": "300-ന്റെ 20% = 60. 300 + 60 = 360.",
     "w": [
+     "You doubled it.",
      "",
      "You added 20, not 20% of 300.",
-     "You added 40. 20% of 300 is 60.",
-     "You doubled it."
+     "You added 40. 20% of 300 is 60."
     ],
     "s": "Quant"
    },
@@ -1512,19 +1512,19 @@
     "t": "Percentage",
     "q": "Decrease 500 by 10%.",
     "o": [
-     "450",
-     "490",
      "400",
-     "550"
+     "550",
+     "490",
+     "450"
     ],
-    "a": 0,
+    "a": 3,
     "e": "10% of 500 = 50. 500 − 50 = 450.",
     "ml": "500 − 50 = 450.",
     "w": [
-     "",
-     "You took away 10, not 10% of 500.",
      "You took away 20%.",
-     "You increased it instead of decreasing."
+     "You increased it instead of decreasing.",
+     "You took away 10, not 10% of 500.",
+     ""
     ],
     "s": "Quant"
    },
@@ -1532,19 +1532,19 @@
     "t": "Percentage",
     "q": "Increase 800 by 25%.",
     "o": [
-     "1000",
-     "825",
      "900",
-     "1025"
+     "825",
+     "1025",
+     "1000"
     ],
-    "a": 0,
+    "a": 3,
     "e": "25% = 1/4. 800 ÷ 4 = 200. 800 + 200 = 1000.",
     "ml": "25% = 1/4. 800 + 200 = 1000.",
     "w": [
-     "",
-     "You added 25, not 25% of 800.",
      "You added 100. 25% of 800 is 200.",
-     "You added 225."
+     "You added 25, not 25% of 800.",
+     "You added 225.",
+     ""
     ],
     "s": "Quant"
    },
@@ -1554,8 +1554,8 @@
     "o": [
      "50",
      "48",
-     "40",
-     "72"
+     "72",
+     "40"
     ],
     "a": 0,
     "e": "120% of the number = 60. Number = 60 ÷ 1.2 = 50.",
@@ -1563,8 +1563,8 @@
     "w": [
      "",
      "You took 20% of 60 away. The 20% is on the old number.",
-     "You took 1/3 off.",
-     "You increased 60 by 20%."
+     "You increased 60 by 20%.",
+     "You took 1/3 off."
     ],
     "s": "Quant"
    },
@@ -1572,19 +1572,19 @@
     "t": "Percentage",
     "q": "1/5 = 20%. So 2/5 = ?",
     "o": [
-     "40%",
-     "25%",
+     "50%",
      "20%",
-     "50%"
+     "25%",
+     "40%"
     ],
-    "a": 0,
+    "a": 3,
     "e": "2/5 is twice 1/5. 2 × 20% = 40%.",
     "ml": "2/5 = 2 × 20% = 40%.",
     "w": [
-     "",
-     "2/5 is not 25%. 1/4 is 25%.",
+     "1/2 is 50%.",
      "That is 1/5, not 2/5.",
-     "1/2 is 50%."
+     "2/5 is not 25%. 1/4 is 25%.",
+     ""
     ],
     "s": "Quant"
    },
@@ -1592,18 +1592,18 @@
     "t": "Percentage",
     "q": "What is 75% as a fraction?",
     "o": [
-     "3/4",
-     "7/5",
      "3/5",
+     "7/5",
+     "3/4",
      "1/75"
     ],
-    "a": 0,
+    "a": 2,
     "e": "75% = 75/100 = 3/4.",
     "ml": "75% = 3/4.",
     "w": [
-     "",
-     "You wrote 7 and 5 as a fraction.",
      "3/5 is 60%.",
+     "You wrote 7 and 5 as a fraction.",
+     "",
      "That is 0.0133, not 75%."
     ],
     "s": "Quant"
@@ -1612,19 +1612,19 @@
     "t": "Percentage",
     "q": "Price goes up from ₹40 to ₹50. What is the percentage increase?",
     "o": [
-     "25%",
      "20%",
-     "10%",
-     "50%"
+     "50%",
+     "25%",
+     "10%"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Increase = 10. 10 ÷ 40 = 1/4 = 25%. Always divide by the old price.",
     "ml": "കൂടിയത് 10. 10 ÷ 40 = 25%.",
     "w": [
-     "",
      "You divided by the new price (50). Use the old price.",
-     "You took the increase (10) as the percent.",
-     "50% of 40 is 20, not 10."
+     "50% of 40 is 20, not 10.",
+     "",
+     "You took the increase (10) as the percent."
     ],
     "s": "Quant"
    }
@@ -1634,19 +1634,19 @@
     "t": "Number series",
     "q": "2, 5, 10, 17, 26, ?",
     "o": [
-     "37",
-     "35",
+     "39",
      "36",
-     "39"
+     "37",
+     "35"
     ],
-    "a": 0,
+    "a": 2,
     "e": "The gaps are 3, 5, 7, 9, 11 (odd numbers). 26 + 11 = 37.",
     "ml": "വ്യത്യാസം 3, 5, 7, 9, 11. 26 + 11 = 37.",
     "w": [
-     "",
-     "You added 9 again. The gap grows by 2.",
+     "You added 13.",
      "You added 10.",
-     "You added 13."
+     "",
+     "You added 9 again. The gap grows by 2."
     ],
     "s": "Reasoning"
    },
@@ -1654,19 +1654,19 @@
     "t": "Number series",
     "q": "1, 4, 9, 16, 25, ?",
     "o": [
-     "36",
      "30",
+     "49",
      "35",
-     "49"
+     "36"
     ],
-    "a": 0,
+    "a": 3,
     "e": "These are squares: 1², 2², 3², 4², 5². Next is 6² = 36.",
     "ml": "വർഗ്ഗങ്ങൾ. 6² = 36.",
     "w": [
-     "",
      "You added 5.",
+     "That is 7², one too far.",
      "You added 10.",
-     "That is 7², one too far."
+     ""
     ],
     "s": "Reasoning"
    },
@@ -1676,8 +1676,8 @@
     "o": [
      "125",
      "100",
-     "81",
-     "216"
+     "216",
+     "81"
     ],
     "a": 0,
     "e": "These are cubes: 1³, 2³, 3³, 4³. Next is 5³ = 125.",
@@ -1685,8 +1685,8 @@
     "w": [
      "",
      "100 is 10², not a cube.",
-     "81 is 9², not the next cube.",
-     "216 is 6³, one too far."
+     "216 is 6³, one too far.",
+     "81 is 9², not the next cube."
     ],
     "s": "Reasoning"
    },
@@ -1695,8 +1695,8 @@
     "q": "5, 11, 23, 47, ?",
     "o": [
      "95",
-     "94",
      "71",
+     "94",
      "96"
     ],
     "a": 0,
@@ -1704,8 +1704,8 @@
     "ml": "×2 + 1. 47 × 2 + 1 = 95.",
     "w": [
      "",
-     "You did ×2 only. Add 1 too.",
      "You added 24.",
+     "You did ×2 only. Add 1 too.",
      "You did ×2 + 2."
     ],
     "s": "Reasoning"
@@ -1714,17 +1714,17 @@
     "t": "Number series",
     "q": "100, 95, 85, 70, ?",
     "o": [
-     "50",
      "55",
+     "50",
      "45",
      "60"
     ],
-    "a": 0,
+    "a": 1,
     "e": "The gaps are −5, −10, −15, −20. 70 − 20 = 50.",
     "ml": "−5, −10, −15, −20. 70 − 20 = 50.",
     "w": [
-     "",
      "You subtracted 15 again.",
+     "",
      "You subtracted 25.",
      "You subtracted 10."
     ],
@@ -1735,18 +1735,18 @@
     "q": "A, C, E, G, ?",
     "o": [
      "I",
-     "H",
      "J",
-     "K"
+     "K",
+     "H"
     ],
     "a": 0,
     "e": "Skip one letter each time: A (B) C (D) E (F) G (H) I.",
     "ml": "ഓരോ അക്ഷരം ഒഴിവാക്കുന്നു. G-ക്ക് ശേഷം I.",
     "w": [
      "",
-     "H is the very next letter. You must skip one.",
      "You skipped two letters.",
-     "You skipped three letters."
+     "You skipped three letters.",
+     "H is the very next letter. You must skip one."
     ],
     "s": "Reasoning"
    },
@@ -1754,19 +1754,19 @@
     "t": "Letter series",
     "q": "Z, X, V, T, ?",
     "o": [
-     "R",
-     "S",
      "Q",
-     "U"
+     "S",
+     "U",
+     "R"
     ],
-    "a": 0,
+    "a": 3,
     "e": "The letters go back by 2: Z, X, V, T, R.",
     "ml": "2 അക്ഷരം പിന്നോട്ട്. T → R.",
     "w": [
-     "",
-     "S is only one step back.",
      "Q is three steps back.",
-     "U goes forward, not back."
+     "S is only one step back.",
+     "U goes forward, not back.",
+     ""
     ],
     "s": "Reasoning"
    },
@@ -1774,18 +1774,18 @@
     "t": "Letter series",
     "q": "B, E, H, K, ?",
     "o": [
-     "N",
      "M",
      "O",
+     "N",
      "L"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Each step is +3: B(2), E(5), H(8), K(11), N(14).",
     "ml": "+3 വീതം. K(11) + 3 = N(14).",
     "w": [
-     "",
      "M is +2.",
      "O is +4.",
+     "",
      "L is +1."
     ],
     "s": "Reasoning"
@@ -1794,17 +1794,17 @@
     "t": "Letter series",
     "q": "AZ, BY, CX, DW, ?",
     "o": [
-     "EV",
      "EU",
+     "EV",
      "FV",
      "EW"
     ],
-    "a": 0,
+    "a": 1,
     "e": "First letter goes forward (A, B, C, D, E). Second letter goes back (Z, Y, X, W, V). Answer: EV.",
     "ml": "ആദ്യ അക്ഷരം മുന്നോട്ട്, രണ്ടാമത്തേത് പിന്നോട്ട്: EV.",
     "w": [
-     "",
      "The second letter after W is V, not U.",
+     "",
      "The first letter after D is E, not F.",
      "The second letter must change from W to V."
     ],
@@ -1814,19 +1814,19 @@
     "t": "Number series",
     "q": "2, 6, 12, 20, 30, ?",
     "o": [
-     "42",
      "40",
-     "36",
-     "44"
+     "42",
+     "44",
+     "36"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Gaps are 4, 6, 8, 10, 12. 30 + 12 = 42.",
     "ml": "വ്യത്യാസം 4, 6, 8, 10, 12. 30 + 12 = 42.",
     "w": [
-     "",
      "You added 10 again.",
-     "You added 6.",
-     "You added 14."
+     "",
+     "You added 14.",
+     "You added 6."
     ],
     "s": "Reasoning"
    }
@@ -1836,19 +1836,19 @@
     "t": "Fill in the blanks",
     "q": "Which word is a proper noun?",
     "o": [
-     "Kochi",
-     "city",
      "river",
-     "teacher"
+     "teacher",
+     "city",
+     "Kochi"
     ],
-    "a": 0,
+    "a": 3,
     "e": "A proper noun is the name of a particular person, place or thing. Kochi is the name of one city, so it starts with a capital letter.",
     "ml": "Proper noun = പ്രത്യേക പേര്. Kochi.",
     "w": [
-     "",
-     "'city' is a common noun.",
      "'river' is a common noun.",
-     "'teacher' is a common noun."
+     "'teacher' is a common noun.",
+     "'city' is a common noun.",
+     ""
     ],
     "s": "English"
    },
@@ -1856,19 +1856,19 @@
     "t": "Fill in the blanks",
     "q": "Which word is a collective noun?",
     "o": [
+     "farm",
      "herd",
      "cow",
-     "grass",
-     "farm"
+     "grass"
     ],
-    "a": 0,
+    "a": 1,
     "e": "A collective noun names a group. A herd is a group of cows.",
     "ml": "Collective noun = കൂട്ടം. herd.",
     "w": [
+     "'farm' is a common noun for a place.",
      "",
      "'cow' is one animal, a common noun.",
-     "'grass' is a material noun.",
-     "'farm' is a common noun for a place."
+     "'grass' is a material noun."
     ],
     "s": "English"
    },
@@ -1876,19 +1876,19 @@
     "t": "Fill in the blanks",
     "q": "Which word is an abstract noun?",
     "o": [
-     "honesty",
      "table",
      "gold",
-     "boy"
+     "boy",
+     "honesty"
     ],
-    "a": 0,
+    "a": 3,
     "e": "An abstract noun is a quality or feeling we cannot touch. Honesty is a quality.",
     "ml": "Abstract noun = തൊടാൻ കഴിയാത്തത്. honesty.",
     "w": [
-     "",
      "A table can be touched. It is a common noun.",
      "Gold is a material noun.",
-     "Boy is a common noun."
+     "Boy is a common noun.",
+     ""
     ],
     "s": "English"
    },
@@ -1896,19 +1896,19 @@
     "t": "Fill in the blanks",
     "q": "Which word is a material noun?",
     "o": [
-     "silver",
      "happiness",
-     "army",
-     "Delhi"
+     "silver",
+     "Delhi",
+     "army"
     ],
-    "a": 0,
+    "a": 1,
     "e": "A material noun names a substance things are made of. Silver is a material.",
     "ml": "Material noun = വസ്തു. silver.",
     "w": [
-     "",
      "Happiness is an abstract noun.",
-     "Army is a collective noun.",
-     "Delhi is a proper noun."
+     "",
+     "Delhi is a proper noun.",
+     "Army is a collective noun."
     ],
     "s": "English"
    },
@@ -1916,19 +1916,19 @@
     "t": "Fill in the blanks",
     "q": "A ____ of fish.",
     "o": [
-     "school",
+     "pack",
      "herd",
      "flock",
-     "pack"
+     "school"
     ],
-    "a": 0,
+    "a": 3,
     "e": "A group of fish is called a school (or shoal).",
     "ml": "മീൻ കൂട്ടം = school.",
     "w": [
-     "",
+     "Pack is for wolves or dogs.",
      "Herd is for cattle.",
      "Flock is for birds or sheep.",
-     "Pack is for wolves or dogs."
+     ""
     ],
     "s": "English"
    },
@@ -1936,17 +1936,17 @@
     "t": "Fill in the blanks",
     "q": "A ____ of birds.",
     "o": [
-     "flock",
      "herd",
+     "flock",
      "swarm",
      "pride"
     ],
-    "a": 0,
+    "a": 1,
     "e": "A group of birds is a flock.",
     "ml": "പക്ഷിക്കൂട്ടം = flock.",
     "w": [
-     "",
      "Herd is for cattle.",
+     "",
      "Swarm is for bees or insects.",
      "Pride is for lions."
     ],
@@ -1956,17 +1956,17 @@
     "t": "Error spotting",
     "q": "Find the error: The jury (A) / have given (B) / its decision. (C) / No error (D)",
     "o": [
-     "B",
      "A",
+     "B",
      "C",
      "D"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Here the jury acts as one group ('its decision'), so the verb is singular: 'has given'. The error is in B.",
     "ml": "Jury ഒരു ഗ്രൂപ്പായി പ്രവർത്തിക്കുന്നു: has given.",
     "w": [
-     "",
      "'The jury' is correct.",
+     "",
      "'its decision' is correct, it matches one group.",
      "There is an error in B."
     ],
@@ -1976,18 +1976,18 @@
     "t": "Fill in the blanks",
     "q": "Choose the abstract noun of 'brave'.",
     "o": [
-     "bravery",
      "bravely",
      "braver",
+     "bravery",
      "braves"
     ],
-    "a": 0,
+    "a": 2,
     "e": "The noun form of the quality 'brave' is 'bravery'.",
     "ml": "Brave-ന്റെ abstract noun: bravery.",
     "w": [
-     "",
      "Bravely is an adverb.",
      "Braver is a comparative adjective.",
+     "",
      "Braves is not the noun of the quality."
     ],
     "s": "English"
@@ -1996,19 +1996,19 @@
     "t": "Fill in the blanks",
     "q": "Which is a countable noun?",
     "o": [
-     "chair",
      "water",
-     "milk",
-     "sugar"
+     "sugar",
+     "chair",
+     "milk"
     ],
-    "a": 0,
+    "a": 2,
     "e": "We can count chairs: one chair, two chairs. Water, milk and sugar are uncountable.",
     "ml": "Chair എണ്ണാം. ബാക്കി എണ്ണാൻ കഴിയില്ല.",
     "w": [
-     "",
      "Water is uncountable.",
-     "Milk is uncountable.",
-     "Sugar is uncountable."
+     "Sugar is uncountable.",
+     "",
+     "Milk is uncountable."
     ],
     "s": "English"
    },
@@ -2016,19 +2016,19 @@
     "t": "Fill in the blanks",
     "q": "Choose the correct plural of 'child'.",
     "o": [
-     "children",
-     "childs",
+     "childrens",
      "childes",
-     "childrens"
+     "childs",
+     "children"
     ],
-    "a": 0,
+    "a": 3,
     "e": "'Child' has an irregular plural: 'children'.",
     "ml": "Child-ന്റെ plural: children.",
     "w": [
-     "",
-     "Child does not take -s.",
+     "Children is already plural, no -s.",
      "Child does not take -es.",
-     "Children is already plural, no -s."
+     "Child does not take -s.",
+     ""
     ],
     "s": "English"
    }
@@ -2040,18 +2040,18 @@
     "q": "A price goes up 10% and then up 10% again. Total increase?",
     "o": [
      "21%",
-     "20%",
      "11%",
-     "10%"
+     "10%",
+     "20%"
     ],
     "a": 0,
     "e": "Successive change: 10 + 10 + (10 × 10)/100 = 21%.",
     "ml": "10 + 10 + 1 = 21%.",
     "w": [
      "",
-     "You added the two numbers only. Add 10×10/100 = 1 too.",
      "You added only the extra 1.",
-     "That is only one increase."
+     "That is only one increase.",
+     "You added the two numbers only. Add 10×10/100 = 1 too."
     ]
    },
    {
@@ -2059,18 +2059,18 @@
     "t": "Percentage",
     "q": "A price goes up 20% and then down 20%. Net change?",
     "o": [
-     "4% loss",
      "No change",
      "4% gain",
+     "4% loss",
      "2% loss"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Use a + b + ab/100: 20 − 20 + (20 × −20)/100 = −4. So a 4% loss.",
     "ml": "20 − 20 − 4 = −4%. 4% കുറവ്.",
     "w": [
-     "",
      "+20% then −20% does not cancel. The second 20% is on a bigger number.",
      "The result is a loss, not a gain.",
+     "",
      "ab/100 = 400/100 = 4, not 2."
     ]
    },
@@ -2080,18 +2080,18 @@
     "q": "₹500 is reduced by 10% twice. New amount?",
     "o": [
      "₹405",
-     "₹400",
+     "₹450",
      "₹410",
-     "₹450"
+     "₹400"
     ],
     "a": 0,
     "e": "500 − 10% = 450. 450 − 10% = 450 − 45 = 405.",
     "ml": "500 → 450 → 405.",
     "w": [
      "",
-     "You took 20% off at once. The second 10% is on 450.",
+     "That is after one cut only.",
      "You took away too little.",
-     "That is after one cut only."
+     "You took 20% off at once. The second 10% is on 450."
     ]
    },
    {
@@ -2099,19 +2099,19 @@
     "t": "Percentage",
     "q": "A is 25% more than B. By what percent is B less than A?",
     "o": [
-     "20%",
-     "25%",
      "30%",
-     "15%"
+     "15%",
+     "25%",
+     "20%"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Take B = 100, so A = 125. B is less by 25. 25 ÷ 125 = 1/5 = 20%.",
     "ml": "B = 100, A = 125. 25/125 = 20%.",
     "w": [
-     "",
-     "Divide by A (125), not by B.",
      "That is too high.",
-     "That is too low."
+     "That is too low.",
+     "Divide by A (125), not by B.",
+     ""
     ]
    },
    {
@@ -2119,19 +2119,19 @@
     "t": "Percentage",
     "q": "A is 20% less than B. By what percent is B more than A?",
     "o": [
-     "25%",
+     "30%",
      "20%",
-     "15%",
-     "30%"
+     "25%",
+     "15%"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Take B = 100, so A = 80. B is more by 20. 20 ÷ 80 = 1/4 = 25%.",
     "ml": "B = 100, A = 80. 20/80 = 25%.",
     "w": [
-     "",
+     "That is too high.",
      "Divide by A (80), not by B.",
-     "That is too low.",
-     "That is too high."
+     "",
+     "That is too low."
     ]
    },
    {
@@ -2139,18 +2139,18 @@
     "t": "Percentage",
     "q": "Ravi got 360 out of 600. What is his percentage?",
     "o": [
-     "60%",
      "36%",
      "66%",
+     "60%",
      "50%"
     ],
-    "a": 0,
+    "a": 2,
     "e": "360 ÷ 600 = 0.6 = 60%.",
     "ml": "360/600 = 60%.",
     "w": [
-     "",
      "You took the marks as the percent.",
      "You added 6 extra.",
+     "",
      "Half of 600 is 300, not 360."
     ]
    },
@@ -2159,18 +2159,18 @@
     "t": "Percentage",
     "q": "In a town, 40% are men and 35% are women. The rest are 2,500 children. Total people?",
     "o": [
-     "10,000",
-     "2,500",
      "7,500",
+     "2,500",
+     "10,000",
      "12,500"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Children = 100 − 40 − 35 = 25%. 25% = 2,500, so 100% = 10,000.",
     "ml": "കുട്ടികൾ 25% = 2,500. ആകെ 10,000.",
     "w": [
-     "",
-     "2,500 is only the children.",
      "7,500 is the adults only.",
+     "2,500 is only the children.",
+     "",
      "You took children as 20%."
     ]
    },
@@ -2179,19 +2179,19 @@
     "t": "Percentage",
     "q": "If 15% of a number is 45, what is the number?",
     "o": [
-     "300",
      "675",
+     "450",
      "30",
-     "450"
+     "300"
     ],
-    "a": 0,
+    "a": 3,
     "e": "15% = 45, so 1% = 3. 100% = 300.",
     "ml": "1% = 3, 100% = 300.",
     "w": [
-     "",
      "You multiplied 45 by 15.",
+     "You took 10% as 45.",
      "You divided 45 by 1.5.",
-     "You took 10% as 45."
+     ""
     ]
    },
    {
@@ -2199,19 +2199,19 @@
     "t": "Percentage",
     "q": "A salary of ₹20,000 goes up by 15%. New salary?",
     "o": [
-     "₹23,000",
+     "₹23,500",
      "₹21,500",
-     "₹35,000",
-     "₹23,500"
+     "₹23,000",
+     "₹35,000"
     ],
-    "a": 0,
+    "a": 2,
     "e": "15% of 20,000 = 3,000. 20,000 + 3,000 = ₹23,000.",
     "ml": "20,000-ന്റെ 15% = 3,000. പുതിയത് ₹23,000.",
     "w": [
-     "",
+     "You added 3,500.",
      "You added 1,500 (7.5%).",
-     "You added 15,000.",
-     "You added 3,500."
+     "",
+     "You added 15,000."
     ]
    },
    {
@@ -2219,19 +2219,19 @@
     "t": "Percentage",
     "q": "Population 10,000 grows 10% each year. After 2 years?",
     "o": [
-     "12,100",
-     "12,000",
      "11,000",
-     "12,200"
+     "12,100",
+     "12,200",
+     "12,000"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Year 1: 10,000 + 1,000 = 11,000. Year 2: 11,000 + 1,100 = 12,100.",
     "ml": "10,000 → 11,000 → 12,100.",
     "w": [
-     "",
-     "The second year's growth is on 11,000, not 10,000.",
      "That is after 1 year.",
-     "You added 200 extra."
+     "",
+     "You added 200 extra.",
+     "The second year's growth is on 11,000, not 10,000."
     ]
    }
   ],
@@ -2242,18 +2242,18 @@
     "q": "Gautama Buddha was born at ____.",
     "o": [
      "Lumbini",
-     "Bodh Gaya",
+     "Kushinagar",
      "Sarnath",
-     "Kushinagar"
+     "Bodh Gaya"
     ],
     "a": 0,
     "e": "Buddha was born at Lumbini (now in Nepal).",
     "ml": "ബുദ്ധൻ ജനിച്ചത് ലുംബിനിയിൽ.",
     "w": [
      "",
-     "He got enlightenment at Bodh Gaya.",
+     "He died (Mahaparinirvana) at Kushinagar.",
      "He gave his first sermon at Sarnath.",
-     "He died (Mahaparinirvana) at Kushinagar."
+     "He got enlightenment at Bodh Gaya."
     ]
    },
    {
@@ -2261,18 +2261,18 @@
     "t": "History",
     "q": "Buddha gave his first sermon at ____.",
     "o": [
-     "Sarnath",
      "Lumbini",
      "Kushinagar",
+     "Sarnath",
      "Vaishali"
     ],
-    "a": 0,
+    "a": 2,
     "e": "The first sermon was at Sarnath, near Varanasi. It is called Dharmachakra Pravartana.",
     "ml": "ആദ്യ പ്രഭാഷണം സാരനാഥിൽ.",
     "w": [
-     "",
      "Lumbini is his birthplace.",
      "Kushinagar is where he died.",
+     "",
      "Vaishali hosted the Second Buddhist Council."
     ]
    },
@@ -2281,19 +2281,19 @@
     "t": "History",
     "q": "The 24th Tirthankara of Jainism was ____.",
     "o": [
-     "Mahavira",
-     "Rishabhanatha",
+     "Neminatha",
      "Parshvanatha",
-     "Neminatha"
+     "Rishabhanatha",
+     "Mahavira"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Mahavira was the 24th and last Tirthankara.",
     "ml": "24-ാം തീർത്ഥങ്കരൻ മഹാവീരൻ.",
     "w": [
-     "",
-     "Rishabhanatha was the 1st.",
+     "Neminatha was the 22nd.",
      "Parshvanatha was the 23rd.",
-     "Neminatha was the 22nd."
+     "Rishabhanatha was the 1st.",
+     ""
     ]
    },
    {
@@ -2302,18 +2302,18 @@
     "q": "The 'Three Jewels' (Triratna) belong to which religion?",
     "o": [
      "Jainism",
+     "Zoroastrianism",
      "Hinduism",
-     "Sikhism",
-     "Zoroastrianism"
+     "Sikhism"
     ],
     "a": 0,
     "e": "Jainism's Triratna: right faith, right knowledge, right conduct. (Buddhism also has its own Three Jewels: Buddha, Dhamma, Sangha.)",
     "ml": "ത്രിരത്നങ്ങൾ: ജൈനമതം.",
     "w": [
      "",
+     "Zoroastrianism is from Persia.",
      "Hinduism does not use the Triratna this way.",
-     "Sikhism is much later.",
-     "Zoroastrianism is from Persia."
+     "Sikhism is much later."
     ]
    },
    {
@@ -2323,8 +2323,8 @@
     "o": [
      "Chandragupta Maurya",
      "Ashoka",
-     "Bindusara",
-     "Harsha"
+     "Harsha",
+     "Bindusara"
     ],
     "a": 0,
     "e": "Chandragupta Maurya founded the Maurya Empire with Chanakya's help.",
@@ -2332,8 +2332,8 @@
     "w": [
      "",
      "Ashoka was his grandson.",
-     "Bindusara was his son.",
-     "Harsha came much later."
+     "Harsha came much later.",
+     "Bindusara was his son."
     ]
    },
    {
@@ -2341,17 +2341,17 @@
     "t": "History",
     "q": "Which war changed Ashoka's mind and made him follow Buddhism?",
     "o": [
-     "Kalinga War",
      "Battle of Hydaspes",
+     "Kalinga War",
      "Battle of Plassey",
      "Battle of Panipat"
     ],
-    "a": 0,
+    "a": 1,
     "e": "After the Kalinga War (261 BCE), Ashoka gave up war and followed Buddhism.",
     "ml": "കലിംഗ യുദ്ധത്തിന് ശേഷം അശോകൻ ബുദ്ധമതം സ്വീകരിച്ചു.",
     "w": [
-     "",
      "Hydaspes was Alexander vs Porus.",
+     "",
      "Plassey was in 1757.",
      "Panipat battles were much later."
     ]
@@ -2361,18 +2361,18 @@
     "t": "History",
     "q": "Who wrote the Arthashastra?",
     "o": [
+     "Kalidasa",
      "Kautilya (Chanakya)",
      "Megasthenes",
-     "Kalidasa",
      "Banabhatta"
     ],
-    "a": 0,
+    "a": 1,
     "e": "The Arthashastra, a book on statecraft, was written by Kautilya, also called Chanakya.",
     "ml": "അർത്ഥശാസ്ത്രം എഴുതിയത് കൗടില്യൻ.",
     "w": [
+     "Kalidasa wrote Shakuntalam.",
      "",
      "Megasthenes wrote Indica.",
-     "Kalidasa wrote Shakuntalam.",
      "Banabhatta wrote Harshacharita."
     ]
    },
@@ -2381,19 +2381,19 @@
     "t": "History",
     "q": "'Indica' was written by ____.",
     "o": [
+     "Hiuen Tsang",
      "Megasthenes",
-     "Fa-Hien",
      "Kautilya",
-     "Hiuen Tsang"
+     "Fa-Hien"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Megasthenes, the Greek ambassador at Chandragupta's court, wrote Indica.",
     "ml": "ഇൻഡിക്ക എഴുതിയത് മെഗസ്തനീസ്.",
     "w": [
+     "Hiuen Tsang came during Harsha's time.",
      "",
-     "Fa-Hien came during the Gupta period.",
      "Kautilya wrote the Arthashastra.",
-     "Hiuen Tsang came during Harsha's time."
+     "Fa-Hien came during the Gupta period."
     ]
    },
    {
@@ -2402,18 +2402,18 @@
     "q": "The Third Buddhist Council was held under which king?",
     "o": [
      "Ashoka",
-     "Kanishka",
+     "Kalashoka",
      "Ajatashatru",
-     "Kalashoka"
+     "Kanishka"
     ],
     "a": 0,
     "e": "The Third Buddhist Council was at Pataliputra under Ashoka.",
     "ml": "മൂന്നാം ബുദ്ധമത സമ്മേളനം അശോകന്റെ കാലത്ത്.",
     "w": [
      "",
-     "Kanishka held the Fourth Council.",
+     "Kalashoka held the Second Council.",
      "Ajatashatru held the First Council.",
-     "Kalashoka held the Second Council."
+     "Kanishka held the Fourth Council."
     ]
    },
    {
@@ -2421,18 +2421,18 @@
     "t": "History",
     "q": "The capital of the Maurya Empire was ____.",
     "o": [
-     "Pataliputra",
      "Taxila",
      "Ujjain",
+     "Pataliputra",
      "Rajgir"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Pataliputra (near present-day Patna) was the Maurya capital.",
     "ml": "മൗര്യ തലസ്ഥാനം പാടലീപുത്രം.",
     "w": [
-     "",
      "Taxila was a centre of learning.",
      "Ujjain was a provincial centre.",
+     "",
      "Rajgir was the older capital of Magadha."
     ]
    }
@@ -2443,19 +2443,19 @@
     "t": "Coding-decoding",
     "q": "If CAT is coded as DBU, how is DOG coded?",
     "o": [
-     "EPH",
-     "CNF",
      "EPI",
-     "DPH"
+     "CNF",
+     "DPH",
+     "EPH"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Each letter moves 1 step forward: C→D, A→B, T→U. So D→E, O→P, G→H.",
     "ml": "ഓരോ അക്ഷരവും +1: DOG → EPH.",
     "w": [
-     "",
-     "That is −1, not +1.",
      "G + 1 is H, not I.",
-     "You did not change the first letter."
+     "That is −1, not +1.",
+     "You did not change the first letter.",
+     ""
     ]
    },
    {
@@ -2464,18 +2464,18 @@
     "q": "If RAIN is written as QZHM, how is SUN written?",
     "o": [
      "RTM",
-     "TVO",
+     "QSM",
      "RTO",
-     "QSM"
+     "TVO"
     ],
     "a": 0,
     "e": "Each letter moves 1 step back: R→Q, A→Z, I→H, N→M. So S→R, U→T, N→M.",
     "ml": "ഓരോ അക്ഷരവും −1: SUN → RTM.",
     "w": [
      "",
-     "That is +1, not −1.",
+     "That is −2.",
      "N − 1 is M, not O.",
-     "That is −2."
+     "That is +1, not −1."
     ]
    },
    {
@@ -2484,18 +2484,18 @@
     "q": "If TABLE is written as ELBAT, how is CHAIR written?",
     "o": [
      "RIAHC",
-     "RIACH",
+     "HCRIA",
      "CHAIR",
-     "HCRIA"
+     "RIACH"
     ],
     "a": 0,
     "e": "The word is written in reverse order. CHAIR backwards is RIAHC.",
     "ml": "വാക്ക് തിരിച്ചെഴുതുന്നു: CHAIR → RIAHC.",
     "w": [
      "",
-     "Check the order of the last letters again.",
+     "The letters are mixed, not reversed.",
      "That is the same word, not reversed.",
-     "The letters are mixed, not reversed."
+     "Check the order of the last letters again."
     ]
    },
    {
@@ -2503,19 +2503,19 @@
     "t": "Coding-decoding",
     "q": "If ABC is coded as ZYX (opposite letters), how is MILK coded?",
     "o": [
-     "NROP",
-     "NRPO",
      "OPRN",
-     "LHKJ"
+     "LHKJ",
+     "NRPO",
+     "NROP"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Opposite letter pairs add to 27: A↔Z, B↔Y. M↔N, I↔R, L↔O, K↔P. So MILK → NROP.",
     "ml": "എതിർ അക്ഷരം (A↔Z): MILK → NROP.",
     "w": [
-     "",
-     "The last two letters are in the wrong order.",
      "The letters are mixed up.",
-     "That is −1, not the opposite letter."
+     "That is −1, not the opposite letter.",
+     "The last two letters are in the wrong order.",
+     ""
     ]
    },
    {
@@ -2523,19 +2523,19 @@
     "t": "Coding-decoding",
     "q": "If A = 1, B = 2, C = 3, what is the total of the word BAD?",
     "o": [
-     "7",
-     "6",
+     "10",
      "8",
-     "10"
+     "6",
+     "7"
     ],
-    "a": 0,
+    "a": 3,
     "e": "B = 2, A = 1, D = 4. So 2 + 1 + 4 = 7.",
     "ml": "B(2) + A(1) + D(4) = 7.",
     "w": [
-     "",
-     "That is the total of CAB.",
+     "You may have taken D as 7.",
      "You took D as 5.",
-     "You may have taken D as 7."
+     "That is the total of CAB.",
+     ""
     ]
    },
    {
@@ -2543,19 +2543,19 @@
     "t": "Coding-decoding",
     "q": "If A = 1, B = 2 … Z = 26, which word is 8, 5, 1, 4?",
     "o": [
-     "HEAD",
+     "HAND",
      "HEAL",
-     "HERD",
-     "HAND"
+     "HEAD",
+     "HERD"
     ],
-    "a": 0,
+    "a": 2,
     "e": "8 = H, 5 = E, 1 = A, 4 = D. So the word is HEAD.",
     "ml": "8-H, 5-E, 1-A, 4-D: HEAD.",
     "w": [
-     "",
+     "A is 1 but N is 14, not 5.",
      "L is 12, not 4.",
-     "R is 18, not 1.",
-     "A is 1 but N is 14, not 5."
+     "",
+     "R is 18, not 1."
     ]
    },
    {
@@ -2563,18 +2563,18 @@
     "t": "Coding-decoding",
     "q": "If GOLD is coded as JROG, how is IRON coded?",
     "o": [
-     "LURQ",
      "KTQP",
      "LURP",
+     "LURQ",
      "JSPO"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Each letter moves 3 steps forward: G→J, O→R, L→O, D→G. So I→L, R→U, O→R, N→Q.",
     "ml": "ഓരോ അക്ഷരവും +3: IRON → LURQ.",
     "w": [
-     "",
      "That is +2, not +3.",
      "N + 3 is Q, not P.",
+     "",
      "That is +1."
     ]
    },
@@ -2583,19 +2583,19 @@
     "t": "Coding-decoding",
     "q": "If BOOK is coded as CNPJ (+1, −1, +1, −1), how is LAMP coded?",
     "o": [
-     "MZNO",
+     "MZNQ",
      "MBNQ",
-     "KZLO",
-     "MZNQ"
+     "MZNO",
+     "KZLO"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Letters go +1, −1, +1, −1: L→M, A→Z, M→N, P→O. So LAMP → MZNO.",
     "ml": "+1, −1, +1, −1: LAMP → MZNO.",
     "w": [
-     "",
+     "The last letter should be −1 (P→O).",
      "That is +1 for all letters.",
-     "That is −1 for the first letter.",
-     "The last letter should be −1 (P→O)."
+     "",
+     "That is −1 for the first letter."
     ]
    },
    {
@@ -2603,19 +2603,19 @@
     "t": "Coding-decoding",
     "q": "Which pair of letters are opposites (their positions add to 27)?",
     "o": [
-     "D and W",
      "D and V",
-     "E and W",
-     "C and W"
+     "C and W",
+     "D and W",
+     "E and W"
     ],
-    "a": 0,
+    "a": 2,
     "e": "D = 4 and W = 23. 4 + 23 = 27, so they are opposites.",
     "ml": "D(4) + W(23) = 27.",
     "w": [
-     "",
      "4 + 22 = 26, not 27.",
-     "5 + 23 = 28, not 27.",
-     "3 + 23 = 26, not 27."
+     "3 + 23 = 26, not 27.",
+     "",
+     "5 + 23 = 28, not 27."
     ]
    },
    {
@@ -2623,19 +2623,19 @@
     "t": "Coding-decoding",
     "q": "In a code, \"sun is hot\" = \"ka pa ta\" and \"sun is bright\" = \"pa ka ma\". What is the code for \"hot\"?",
     "o": [
-     "ta",
      "ka",
-     "pa",
-     "ma"
+     "ta",
+     "ma",
+     "pa"
     ],
-    "a": 0,
+    "a": 1,
     "e": "\"sun\" and \"is\" are in both sentences, so they are \"ka\" and \"pa\". \"hot\" is left, so hot = ta.",
     "ml": "രണ്ടിലും ഉള്ളത് sun, is = ka, pa. ബാക്കി hot = ta.",
     "w": [
-     "",
      "\"ka\" is common to both, so it is sun or is.",
-     "\"pa\" is common to both, so it is sun or is.",
-     "\"ma\" means bright."
+     "",
+     "\"ma\" means bright.",
+     "\"pa\" is common to both, so it is sun or is."
     ]
    }
   ],
@@ -2645,18 +2645,18 @@
     "t": "Fill in the blanks",
     "q": "The plural of \"child\" is:",
     "o": [
+     "childrens",
      "children",
      "childs",
-     "childrens",
      "childes"
     ],
-    "a": 0,
+    "a": 1,
     "e": "\"Child\" has a special plural: children. Do not add -s.",
     "ml": "child → children.",
     "w": [
+     "Children is already plural; no extra -s.",
      "",
      "We do not add -s to child.",
-     "Children is already plural; no extra -s.",
      "We do not add -es to child."
     ]
    },
@@ -2665,17 +2665,17 @@
     "t": "Fill in the blanks",
     "q": "The plural of \"box\" is:",
     "o": [
-     "boxes",
      "boxs",
+     "boxes",
      "boxen",
      "boxies"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Nouns ending in -x, -s, -ch, -sh take -es. So box → boxes.",
     "ml": "-x ൽ അവസാനിച്ചാൽ -es: boxes.",
     "w": [
-     "",
      "After -x we add -es, not -s.",
+     "",
      "Boxen is not a real plural.",
      "We change y to -ies, but box has no y."
     ]
@@ -2686,18 +2686,18 @@
     "q": "The plural of \"baby\" is:",
     "o": [
      "babies",
-     "babys",
      "babyes",
-     "babeis"
+     "babeis",
+     "babys"
     ],
     "a": 0,
     "e": "If a noun ends in consonant + y, change y to i and add -es. Baby → babies.",
     "ml": "consonant + y → ies: babies.",
     "w": [
      "",
-     "Change y to i first.",
      "Change y to i, then add -es.",
-     "The spelling is wrong."
+     "The spelling is wrong.",
+     "Change y to i first."
     ]
    },
    {
@@ -2705,19 +2705,19 @@
     "t": "Fill in the blanks",
     "q": "Which of these nouns is uncountable?",
     "o": [
-     "Water",
-     "Book",
      "Chair",
-     "Pen"
+     "Pen",
+     "Water",
+     "Book"
     ],
-    "a": 0,
+    "a": 2,
     "e": "We cannot count water as 1, 2, 3. So it is uncountable. Book, chair and pen can be counted.",
     "ml": "Water എണ്ണാൻ പറ്റില്ല: uncountable.",
     "w": [
-     "",
-     "We can count books.",
      "We can count chairs.",
-     "We can count pens."
+     "We can count pens.",
+     "",
+     "We can count books."
     ]
    },
    {
@@ -2726,18 +2726,18 @@
     "q": "Find the error: \"He gave me many informations.\"",
     "o": [
      "informations",
-     "He gave",
+     "He",
      "me",
-     "He"
+     "He gave"
     ],
     "a": 0,
     "e": "\"Information\" is uncountable. It has no plural. Say \"a lot of information\".",
     "ml": "Information ന് plural ഇല്ല.",
     "w": [
      "",
-     "\"He gave\" is correct.",
+     "\"He\" is correct.",
      "\"me\" is correct.",
-     "\"He\" is correct."
+     "\"He gave\" is correct."
     ]
    },
    {
@@ -2745,17 +2745,17 @@
     "t": "Fill in the blanks",
     "q": "Ravi and I are friends. ____ go to school together.",
     "o": [
-     "We",
      "Us",
+     "We",
      "They",
      "He"
     ],
-    "a": 0,
+    "a": 1,
     "e": "\"Ravi and I\" = we. We is the subject of \"go\".",
     "ml": "Ravi and I = We.",
     "w": [
-     "",
      "\"Us\" is used after a verb or preposition.",
+     "",
      "\"They\" does not include me.",
      "\"He\" is only one person."
     ]
@@ -2765,19 +2765,19 @@
     "t": "Fill in the blanks",
     "q": "This book is ____. (belongs to me)",
     "o": [
-     "mine",
-     "my",
+     "I",
      "me",
-     "I"
+     "mine",
+     "my"
     ],
-    "a": 0,
+    "a": 2,
     "e": "\"Mine\" stands alone without a noun: This book is mine.",
     "ml": "സ്വന്തം: mine.",
     "w": [
-     "",
-     "\"My\" needs a noun after it (my book).",
+     "\"I\" is a subject pronoun.",
      "\"Me\" is an object pronoun.",
-     "\"I\" is a subject pronoun."
+     "",
+     "\"My\" needs a noun after it (my book)."
     ]
    },
    {
@@ -2786,8 +2786,8 @@
     "q": "The teacher called Meena and ____.",
     "o": [
      "me",
-     "I",
      "my",
+     "I",
      "mine"
     ],
     "a": 0,
@@ -2795,8 +2795,8 @@
     "ml": "Verb നു ശേഷം object: me.",
     "w": [
      "",
-     "\"I\" is used as the subject, before the verb.",
      "\"My\" needs a noun after it.",
+     "\"I\" is used as the subject, before the verb.",
      "\"Mine\" means belonging to me."
     ]
    },
@@ -2805,19 +2805,19 @@
     "t": "Fill in the blanks",
     "q": "Each of the boys ____ a bat.",
     "o": [
-     "has",
+     "were having",
      "have",
-     "are having",
-     "were having"
+     "has",
+     "are having"
     ],
-    "a": 0,
+    "a": 2,
     "e": "\"Each\" is singular. So use the singular verb: has.",
     "ml": "Each singular ആണ്: has.",
     "w": [
-     "",
+     "\"Were\" is plural and past.",
      "\"Have\" is plural.",
-     "\"Are\" is plural.",
-     "\"Were\" is plural and past."
+     "",
+     "\"Are\" is plural."
     ]
    },
    {
@@ -2825,19 +2825,19 @@
     "t": "Fill in the blanks",
     "q": "The cattle ____ grazing in the field.",
     "o": [
-     "are",
-     "is",
      "was",
-     "has"
+     "is",
+     "has",
+     "are"
     ],
-    "a": 0,
+    "a": 3,
     "e": "\"Cattle\" is always plural. So use \"are\".",
     "ml": "Cattle എപ്പോഴും plural: are.",
     "w": [
-     "",
-     "\"Is\" is singular, but cattle is plural.",
      "\"Was\" is singular.",
-     "\"Has\" is singular."
+     "\"Is\" is singular, but cattle is plural.",
+     "\"Has\" is singular.",
+     ""
     ]
    }
   ],
@@ -2849,8 +2849,8 @@
     "o": [
      "Pushyamitra Shunga",
      "Vasudeva Kanva",
-     "Simuka",
-     "Kanishka"
+     "Kanishka",
+     "Simuka"
     ],
     "a": 0,
     "e": "Pushyamitra Shunga killed the last Maurya king Brihadratha and started the Shunga dynasty.",
@@ -2858,8 +2858,8 @@
     "w": [
      "",
      "Vasudeva founded the Kanva dynasty.",
-     "Simuka founded the Satavahana dynasty.",
-     "Kanishka was a Kushana king."
+     "Kanishka was a Kushana king.",
+     "Simuka founded the Satavahana dynasty."
     ]
    },
    {
@@ -2867,17 +2867,17 @@
     "t": "History",
     "q": "Who founded the Satavahana dynasty?",
     "o": [
-     "Simuka",
      "Gautamiputra Satakarni",
+     "Simuka",
      "Pushyamitra",
      "Menander"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Simuka founded the Satavahana dynasty in the Deccan. Gautamiputra Satakarni was its greatest king.",
     "ml": "ശാതവാഹന സ്ഥാപകൻ സിമുകൻ.",
     "w": [
-     "",
      "Gautamiputra Satakarni was the greatest king, not the founder.",
+     "",
      "Pushyamitra founded the Shungas.",
      "Menander was an Indo-Greek king."
     ]
@@ -2888,18 +2888,18 @@
     "q": "The Saka era, used in the national calendar of India, started in:",
     "o": [
      "78 CE",
-     "58 BCE",
      "320 CE",
-     "606 CE"
+     "606 CE",
+     "58 BCE"
     ],
     "a": 0,
     "e": "The Saka era started in 78 CE. It is linked to the Kushana king Kanishka.",
     "ml": "ശക വർഷം തുടങ്ങിയത് 78 CE.",
     "w": [
      "",
-     "58 BCE is the Vikram Samvat.",
      "320 CE is the Gupta era.",
-     "606 CE is the Harsha era."
+     "606 CE is the Harsha era.",
+     "58 BCE is the Vikram Samvat."
     ]
    },
    {
@@ -2907,19 +2907,19 @@
     "t": "History",
     "q": "The Fourth Buddhist Council was held during the rule of:",
     "o": [
-     "Kanishka",
-     "Ashoka",
      "Ajatashatru",
-     "Harsha"
+     "Kanishka",
+     "Harsha",
+     "Ashoka"
     ],
-    "a": 0,
+    "a": 1,
     "e": "The Fourth Buddhist Council was held in Kashmir under Kanishka.",
     "ml": "നാലാം ബുദ്ധമത സമ്മേളനം കനിഷ്കന്റെ കാലത്ത് കാശ്മീരിൽ.",
     "w": [
-     "",
-     "The Third Council was under Ashoka.",
      "The First Council was under Ajatashatru.",
-     "Harsha held an assembly at Kannauj, not this council."
+     "",
+     "Harsha held an assembly at Kannauj, not this council.",
+     "The Third Council was under Ashoka."
     ]
    },
    {
@@ -2928,18 +2928,18 @@
     "q": "Who was the founder of the Gupta dynasty?",
     "o": [
      "Sri Gupta",
-     "Chandragupta I",
+     "Skandagupta",
      "Samudragupta",
-     "Skandagupta"
+     "Chandragupta I"
     ],
     "a": 0,
     "e": "Sri Gupta founded the Gupta dynasty. Chandragupta I was its first great king.",
     "ml": "ഗുപ്ത വംശ സ്ഥാപകൻ ശ്രീഗുപ്തൻ.",
     "w": [
      "",
-     "Chandragupta I started the Gupta era (320 CE).",
+     "Skandagupta fought the Huns.",
      "Samudragupta was a great conqueror.",
-     "Skandagupta fought the Huns."
+     "Chandragupta I started the Gupta era (320 CE)."
     ]
    },
    {
@@ -2947,19 +2947,19 @@
     "t": "History",
     "q": "Which Gupta king is called the \"Napoleon of India\"?",
     "o": [
+     "Sri Gupta",
      "Samudragupta",
      "Chandragupta II",
-     "Kumaragupta",
-     "Sri Gupta"
+     "Kumaragupta"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Historian V.A. Smith called Samudragupta the \"Napoleon of India\" because he won many wars.",
     "ml": "സമുദ്രഗുപ്തൻ — ഇന്ത്യയുടെ നെപ്പോളിയൻ.",
     "w": [
+     "Sri Gupta was the founder.",
      "",
      "Chandragupta II had the title Vikramaditya.",
-     "Kumaragupta is linked to Nalanda.",
-     "Sri Gupta was the founder."
+     "Kumaragupta is linked to Nalanda."
     ]
    },
    {
@@ -2967,19 +2967,19 @@
     "t": "History",
     "q": "The Prayag Prashasti (Allahabad Pillar inscription) of Samudragupta was written by:",
     "o": [
-     "Harisena",
+     "Aryabhata",
      "Kalidasa",
-     "Banabhatta",
-     "Aryabhata"
+     "Harisena",
+     "Banabhatta"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Harisena, the court poet of Samudragupta, wrote the Prayag Prashasti.",
     "ml": "പ്രയാഗ് പ്രശസ്തി എഴുതിയത് ഹരിസേനൻ.",
     "w": [
-     "",
+     "Aryabhata was a mathematician.",
      "Kalidasa was in the court of Chandragupta II.",
-     "Banabhatta was the court poet of Harsha.",
-     "Aryabhata was a mathematician."
+     "",
+     "Banabhatta was the court poet of Harsha."
     ]
    },
    {
@@ -2987,19 +2987,19 @@
     "t": "History",
     "q": "The Chinese traveller Fa-Hien (Faxian) came to India during the rule of:",
     "o": [
-     "Chandragupta II",
+     "Kanishka",
      "Harsha",
      "Ashoka",
-     "Kanishka"
+     "Chandragupta II"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Fa-Hien visited India during the time of Chandragupta II (Vikramaditya).",
     "ml": "ഫാഹിയാൻ വന്നത് ചന്ദ്രഗുപ്തൻ II-ന്റെ കാലത്ത്.",
     "w": [
-     "",
+     "Kanishka is not linked to Fa-Hien.",
      "Hiuen Tsang came during Harsha's time.",
      "No Chinese traveller is linked to Ashoka in exams.",
-     "Kanishka is not linked to Fa-Hien."
+     ""
     ]
    },
    {
@@ -3007,19 +3007,19 @@
     "t": "History",
     "q": "Nalanda University was founded by which Gupta king?",
     "o": [
-     "Kumaragupta I",
-     "Samudragupta",
      "Chandragupta I",
-     "Skandagupta"
+     "Skandagupta",
+     "Samudragupta",
+     "Kumaragupta I"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Kumaragupta I founded Nalanda University in Bihar.",
     "ml": "നളന്ദ സർവകലാശാല സ്ഥാപിച്ചത് കുമാരഗുപ്തൻ I.",
     "w": [
-     "",
-     "Samudragupta is known for wars.",
      "Chandragupta I started the Gupta era.",
-     "Skandagupta fought the Huns."
+     "Skandagupta fought the Huns.",
+     "Samudragupta is known for wars.",
+     ""
     ]
    },
    {
@@ -3028,18 +3028,18 @@
     "q": "Kalidasa, the poet who wrote \"Abhijnanashakuntalam\", was in the court of:",
     "o": [
      "Chandragupta II",
-     "Samudragupta",
+     "Kanishka",
      "Harsha",
-     "Kanishka"
+     "Samudragupta"
     ],
     "a": 0,
     "e": "Kalidasa was one of the Navaratnas (nine gems) in the court of Chandragupta II.",
     "ml": "കാളിദാസൻ ചന്ദ്രഗുപ്തൻ II-ന്റെ നവരത്നങ്ങളിൽ ഒരാൾ.",
     "w": [
      "",
-     "Samudragupta had Harisena.",
+     "Kanishka had Ashvaghosha.",
      "Harsha had Banabhatta.",
-     "Kanishka had Ashvaghosha."
+     "Samudragupta had Harisena."
     ]
    }
   ],
@@ -3089,19 +3089,19 @@
     "t": "Percentage",
     "q": "Ravi scored 240 out of 600. What is his percentage?",
     "o": [
-     "40%",
-     "24%",
+     "45%",
      "36%",
-     "45%"
+     "40%",
+     "24%"
     ],
-    "a": 0,
+    "a": 2,
     "e": "240 ÷ 600 × 100 = 40%.",
     "ml": "240/600 = 2/5 = 40%.",
     "w": [
-     "",
-     "24 is just the first digits.",
+     "45% is 270 marks.",
      "36% is 216 marks.",
-     "45% is 270 marks."
+     "",
+     "24 is just the first digits."
     ]
    },
    {
@@ -3109,19 +3109,19 @@
     "t": "Percentage",
     "q": "A price of ₹1200 falls by 10% and then by 10% again. What is the final price?",
     "o": [
-     "₹972",
-     "₹960",
+     "₹1000",
      "₹980",
-     "₹1000"
+     "₹960",
+     "₹972"
     ],
-    "a": 0,
+    "a": 3,
     "e": "1200 × 0.9 = 1080; 1080 × 0.9 = 972.",
     "ml": "1200 → 1080 → 972.",
     "w": [
-     "",
-     "960 is a single 20% cut. Two 10% cuts give 19% less.",
+     "1000 is wrong.",
      "980 is wrong.",
-     "1000 is wrong."
+     "960 is a single 20% cut. Two 10% cuts give 19% less.",
+     ""
     ]
    },
    {
@@ -3129,19 +3129,19 @@
     "t": "Percentage",
     "q": "36% of 50 is:",
     "o": [
-     "18",
      "16",
-     "20",
-     "14"
+     "18",
+     "14",
+     "20"
     ],
-    "a": 0,
+    "a": 1,
     "e": "x% of y = y% of x. 36% of 50 = 50% of 36 = 18.",
     "ml": "50% of 36 = 18.",
     "w": [
-     "",
      "16 is wrong.",
-     "20 is 40% of 50.",
-     "14 is wrong."
+     "",
+     "14 is wrong.",
+     "20 is 40% of 50."
     ]
    },
    {
@@ -3149,19 +3149,19 @@
     "t": "Percentage",
     "q": "12.5% of 800 is:",
     "o": [
-     "100",
-     "125",
      "80",
-     "96"
+     "100",
+     "96",
+     "125"
     ],
-    "a": 0,
+    "a": 1,
     "e": "12.5% = 1/8. 800 ÷ 8 = 100.",
     "ml": "1/8 × 800 = 100.",
     "w": [
-     "",
-     "125 is wrong.",
      "80 is 10%.",
-     "96 is 12%."
+     "",
+     "96 is 12%.",
+     "125 is wrong."
     ]
    },
    {
@@ -3169,19 +3169,19 @@
     "t": "Percentage",
     "q": "45 is what percent of 150?",
     "o": [
-     "30%",
+     "35%",
      "45%",
-     "25%",
-     "35%"
+     "30%",
+     "25%"
     ],
-    "a": 0,
+    "a": 2,
     "e": "45 ÷ 150 × 100 = 30%.",
     "ml": "45/150 = 3/10 = 30%.",
     "w": [
-     "",
+     "35% is 52.5.",
      "45% is just the number.",
-     "25% is 37.5.",
-     "35% is 52.5."
+     "",
+     "25% is 37.5."
     ]
    },
    {
@@ -3189,19 +3189,19 @@
     "t": "Percentage",
     "q": "A number 250 is increased by 20%. The new number is:",
     "o": [
+     "280",
      "300",
      "270",
-     "320",
-     "280"
+     "320"
     ],
-    "a": 0,
+    "a": 1,
     "e": "20% of 250 = 50. 250 + 50 = 300.",
     "ml": "250 + 50 = 300.",
     "w": [
+     "That is 12%.",
      "",
      "You added 20, not 20%.",
-     "That is 28%.",
-     "That is 12%."
+     "That is 28%."
     ]
    },
    {
@@ -3209,19 +3209,19 @@
     "t": "Percentage",
     "q": "A cost price is ₹120 and the profit is ₹20. What is the profit percent?",
     "o": [
-     "16.67%",
+     "25%",
      "20%",
-     "14.29%",
-     "25%"
+     "16.67%",
+     "14.29%"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Profit % = 20 ÷ 120 × 100 = 16.67%. Always divide by the cost price.",
     "ml": "20/120 = 1/6 = 16.67%.",
     "w": [
-     "",
+     "25% is wrong.",
      "20% is wrong: divide by 120, not 100.",
-     "14.29% divides by 140 (the selling price).",
-     "25% is wrong."
+     "",
+     "14.29% divides by 140 (the selling price)."
     ]
    },
    {
@@ -3229,19 +3229,19 @@
     "t": "Percentage",
     "q": "In a class of 600, 75% passed. How many passed?",
     "o": [
-     "450",
-     "400",
      "475",
-     "150"
+     "150",
+     "450",
+     "400"
     ],
-    "a": 0,
+    "a": 2,
     "e": "75% = 3/4. 600 × 3/4 = 450.",
     "ml": "3/4 × 600 = 450.",
     "w": [
-     "",
-     "400 is 66.7%.",
      "475 is wrong.",
-     "150 is the number who failed."
+     "150 is the number who failed.",
+     "",
+     "400 is 66.7%."
     ]
    }
   ],
@@ -3251,19 +3251,19 @@
     "t": "Pronouns",
     "q": "Choose the correct pronoun: \"This book is ____.\"",
     "o": [
+     "I",
      "mine",
      "my",
-     "me",
-     "I"
+     "me"
     ],
-    "a": 0,
+    "a": 1,
     "e": "Use a possessive pronoun (mine) when no noun comes after it.",
     "ml": "This book is mine.",
     "w": [
+     "\"I\" is a subject pronoun.",
      "",
      "\"My\" needs a noun after it (my book).",
-     "\"Me\" is an object pronoun.",
-     "\"I\" is a subject pronoun."
+     "\"Me\" is an object pronoun."
     ]
    },
    {
@@ -3271,19 +3271,19 @@
     "t": "Pronouns",
     "q": "Choose the correct pronoun: \"He hurt ____ while playing.\"",
     "o": [
-     "himself",
      "him",
      "his",
-     "he"
+     "he",
+     "himself"
     ],
-    "a": 0,
+    "a": 3,
     "e": "When the doer and receiver are the same person, use a reflexive pronoun: himself.",
     "ml": "Reflexive: himself.",
     "w": [
-     "",
      "\"Him\" would mean another person.",
      "\"His\" needs a noun.",
-     "\"He\" is a subject pronoun."
+     "\"He\" is a subject pronoun.",
+     ""
     ]
    },
    {
@@ -3291,19 +3291,19 @@
     "t": "Pronouns",
     "q": "\"Who is at the door?\" — \"Who\" here is a/an:",
     "o": [
-     "Interrogative pronoun",
+     "Possessive pronoun",
      "Personal pronoun",
      "Reflexive pronoun",
-     "Possessive pronoun"
+     "Interrogative pronoun"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Pronouns used to ask questions (who, whom, which, what) are interrogative pronouns.",
     "ml": "ചോദ്യം ചോദിക്കുന്ന pronoun = interrogative.",
     "w": [
-     "",
+     "Possessive pronouns are mine, yours.",
      "Personal pronouns are I, you, he, she.",
      "Reflexive pronouns end in -self.",
-     "Possessive pronouns are mine, yours."
+     ""
     ]
    },
    {
@@ -3311,18 +3311,18 @@
     "t": "Pronouns",
     "q": "\"The boy who won the prize is my brother.\" — \"who\" is a/an:",
     "o": [
+     "Demonstrative pronoun",
      "Relative pronoun",
      "Interrogative pronoun",
-     "Demonstrative pronoun",
      "Indefinite pronoun"
     ],
-    "a": 0,
+    "a": 1,
     "e": "\"Who\" joins two parts of the sentence and refers to \"the boy\". It is a relative pronoun.",
     "ml": "രണ്ട് ഭാഗം ചേർക്കുന്ന who = relative.",
     "w": [
+     "Demonstrative pronouns are this, that.",
      "",
      "It does not ask a question here.",
-     "Demonstrative pronouns are this, that.",
      "Indefinite pronouns are someone, anybody."
     ]
    },
@@ -3333,8 +3333,8 @@
     "o": [
      "Demonstrative pronoun",
      "Relative pronoun",
-     "Reflexive pronoun",
-     "Personal pronoun"
+     "Personal pronoun",
+     "Reflexive pronoun"
     ],
     "a": 0,
     "e": "This, that, these, those point to things. They are demonstrative pronouns.",
@@ -3342,8 +3342,8 @@
     "w": [
      "",
      "Relative pronouns are who, which, that (joining).",
-     "Reflexive pronouns end in -self.",
-     "Personal pronouns are I, you, he."
+     "Personal pronouns are I, you, he.",
+     "Reflexive pronouns end in -self."
     ]
    },
    {
@@ -3351,19 +3351,19 @@
     "t": "Pronouns",
     "q": "Choose the correct sentence (pronoun after \"between\").",
     "o": [
+     "Between yours and mine, he is wrong.",
      "Between you and me, he is wrong.",
      "Between you and I, he is wrong.",
-     "Between I and you, he is wrong.",
-     "Between yours and mine, he is wrong."
+     "Between I and you, he is wrong."
     ],
-    "a": 0,
+    "a": 1,
     "e": "After a preposition (between), use the object form: me.",
     "ml": "preposition-ന് ശേഷം me.",
     "w": [
+     "\"Yours and mine\" is wrong here.",
      "",
      "\"I\" is wrong after \"between\".",
-     "\"I\" is wrong after \"between\".",
-     "\"Yours and mine\" is wrong here."
+     "\"I\" is wrong after \"between\"."
     ]
    },
    {
@@ -3373,8 +3373,8 @@
     "o": [
      "his or her",
      "their",
-     "our",
-     "your"
+     "your",
+     "our"
     ],
     "a": 0,
     "e": "\"Everyone\" is singular. In exams, use \"his or her\" (or \"his\").",
@@ -3382,8 +3382,8 @@
     "w": [
      "",
      "\"Their\" is common in speech but not the exam answer.",
-     "\"Our\" does not match.",
-     "\"Your\" does not match."
+     "\"Your\" does not match.",
+     "\"Our\" does not match."
     ]
    },
    {
@@ -3393,8 +3393,8 @@
     "o": [
      "Indefinite pronoun",
      "Personal pronoun",
-     "Relative pronoun",
-     "Reflexive pronoun"
+     "Reflexive pronoun",
+     "Relative pronoun"
     ],
     "a": 0,
     "e": "Pronouns that do not name a fixed person (somebody, anyone, nobody) are indefinite.",
@@ -3402,8 +3402,8 @@
     "w": [
      "",
      "Personal pronouns are I, you, he.",
-     "Relative pronouns join clauses.",
-     "Reflexive pronouns end in -self."
+     "Reflexive pronouns end in -self.",
+     "Relative pronouns join clauses."
     ]
    },
    {
@@ -3411,19 +3411,19 @@
     "t": "Pronouns",
     "q": "Choose the correct pronoun: \"She is taller than ____.\"",
     "o": [
-     "I",
      "me",
+     "myself",
      "mine",
-     "myself"
+     "I"
     ],
-    "a": 0,
+    "a": 3,
     "e": "In formal English: \"taller than I (am)\".",
     "ml": "than I (am).",
     "w": [
-     "",
      "\"Me\" is used in speech, but the exam answer is \"I\".",
+     "\"Myself\" is reflexive.",
      "\"Mine\" is possessive.",
-     "\"Myself\" is reflexive."
+     ""
     ]
    },
    {
@@ -3432,18 +3432,18 @@
     "q": "Choose the correct pronoun: \"Ravi and ____ went to the market.\"",
     "o": [
      "I",
-     "me",
      "myself",
-     "mine"
+     "mine",
+     "me"
     ],
     "a": 0,
     "e": "\"Ravi and I\" are the subjects, so use the subject form: I.",
     "ml": "Subject: Ravi and I.",
     "w": [
      "",
-     "\"Me\" is the object form.",
      "\"Myself\" is reflexive.",
-     "\"Mine\" is possessive."
+     "\"Mine\" is possessive.",
+     "\"Me\" is the object form."
     ]
    }
   ],
@@ -4463,12 +4463,12 @@
     "t": "Current Affairs March 2026",
     "q": "Who won the ICC Men's T20 World Cup 2026?",
     "o": [
-     "India",
      "New Zealand",
-     "South Africa",
-     "Australia"
+     "India",
+     "Australia",
+     "South Africa"
     ],
-    "a": 0,
+    "a": 1,
     "e": "India beat New Zealand by 96 runs in the final at Ahmedabad on 8 March 2026.",
     "ml": "ഇന്ത്യ, ന്യൂസിലാൻഡിനെ തോൽപ്പിച്ചു."
    },
@@ -4478,9 +4478,9 @@
     "q": "Who was the Player of the Tournament at the 2026 Men's T20 World Cup?",
     "o": [
      "Sanju Samson",
-     "Jasprit Bumrah",
      "Suryakumar Yadav",
-     "Abhishek Sharma"
+     "Abhishek Sharma",
+     "Jasprit Bumrah"
     ],
     "a": 0,
     "e": "Sanju Samson was Player of the Tournament; Bumrah was Player of the Final.",
@@ -4491,12 +4491,12 @@
     "t": "Current Affairs March 2026",
     "q": "Which film won Best Picture at the 98th Academy Awards (2026)?",
     "o": [
-     "One Battle After Another",
+     "Sentimental Value",
      "Sinners",
-     "Hamnet",
-     "Sentimental Value"
+     "One Battle After Another",
+     "Hamnet"
     ],
-    "a": 0,
+    "a": 2,
     "e": "One Battle After Another won Best Picture; Paul Thomas Anderson won Best Director.",
     "ml": "വൺ ബാറ്റിൽ ആഫ്റ്റർ അനദർ."
    },
@@ -4505,12 +4505,12 @@
     "t": "Current Affairs March 2026",
     "q": "Who won Best Actor at the 2026 Oscars?",
     "o": [
-     "Michael B. Jordan",
      "Sean Penn",
      "Paul Thomas Anderson",
+     "Michael B. Jordan",
      "Jessie Buckley"
     ],
-    "a": 0,
+    "a": 2,
     "e": "Michael B. Jordan won for Sinners. Sean Penn won Best Supporting Actor.",
     "ml": "മൈക്കൽ ബി ജോർഡൻ, സിന്നേഴ്സ്."
    },
@@ -4520,8 +4520,8 @@
     "q": "India's rank in the World Happiness Report 2026 was:",
     "o": [
      "116",
-     "118",
      "126",
+     "118",
      "104"
     ],
     "a": 0,
@@ -4534,9 +4534,9 @@
     "q": "What are the names of the mascots of Census 2027?",
     "o": [
      "Pragati and Vikas",
+     "Jan and Gan",
      "Shakti and Bharat",
-     "Gyan and Vigyan",
-     "Jan and Gan"
+     "Gyan and Vigyan"
     ],
     "a": 0,
     "e": "Amit Shah unveiled Pragati and Vikas on 5 March 2026 for India's first digital census.",
@@ -4561,12 +4561,12 @@
     "t": "Current Affairs March 2026",
     "q": "Which body replaced the Dental Council of India in March 2026?",
     "o": [
-     "National Dental Commission",
-     "National Medical Commission",
      "Dental Board of India",
-     "National Health Authority"
+     "National Health Authority",
+     "National Dental Commission",
+     "National Medical Commission"
     ],
-    "a": 0,
+    "a": 2,
     "e": "The National Dental Commission came into force on 19 March 2026; its first chairperson is Dr Sanjay Tewari.",
     "ml": "ദേശീയ ദന്തൽ കമ്മീഷൻ."
    },
@@ -4575,12 +4575,12 @@
     "t": "Current Affairs March 2026",
     "q": "Which state became the second to pass a Uniform Civil Code Bill, in March 2026?",
     "o": [
-     "Gujarat",
      "Goa",
+     "Uttar Pradesh",
      "Assam",
-     "Uttar Pradesh"
+     "Gujarat"
     ],
-    "a": 0,
+    "a": 3,
     "e": "Gujarat passed it on 24 March 2026, after Uttarakhand.",
     "ml": "ഗുജറാത്ത്, ഉത്തരാഖണ്ഡിന് ശേഷം."
    },
@@ -4590,13 +4590,417 @@
     "q": "Noida International Airport, inaugurated on 28 March 2026, is located at:",
     "o": [
      "Jewar",
-     "Hindon",
      "Greater Noida West",
+     "Hindon",
      "Palwal"
     ],
     "a": 0,
     "e": "It is at Jewar in Gautam Buddha Nagar district, Uttar Pradesh.",
     "ml": "ജേവാർ."
+   }
+  ],
+  "Reasoning6": [
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "Rows: 5, 8, 13 | 6, 9, 15 | 7, 4, ?. Find the missing number.",
+    "o": [
+     "11",
+     "16",
+     "28",
+     "3"
+    ],
+    "a": 0,
+    "e": "Third = first + second: 5 + 8 = 13, 6 + 9 = 15, so 7 + 4 = 11.",
+    "ml": "ഒന്നും രണ്ടും കൂട്ടിയാൽ മൂന്നാമത്: 7 + 4 = 11.",
+    "w": [
+     "",
+     "You added 9 from the row above.",
+     "That is 7 × 4; the rows add, they do not multiply.",
+     "That is 7 − 4."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "Rows: 3, 4, 12 | 5, 2, 10 | 6, ?, 42. Find the missing number.",
+    "o": [
+     "6",
+     "8",
+     "7",
+     "36"
+    ],
+    "a": 2,
+    "e": "First × second = third: 3 × 4 = 12, 5 × 2 = 10, so 6 × ? = 42 → ? = 42 ÷ 6 = 7.",
+    "ml": "ഗുണനം: 6 × ? = 42, അതിനാൽ 7.",
+    "w": [
+     "6 × 6 = 36, not 42.",
+     "6 × 8 = 48, not 42.",
+     "",
+     "That is 42 − 6; the rule is multiplication."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "Rows: 3, 5, 14 | 4, 2, 18 | 5, 6, ?. Find the missing number.",
+    "o": [
+     "11",
+     "30",
+     "31",
+     "41"
+    ],
+    "a": 2,
+    "e": "Third = (first)² + second: 3² + 5 = 14, 4² + 2 = 18, so 5² + 6 = 31.",
+    "ml": "ആദ്യത്തേതിന്റെ വർഗം + രണ്ടാമത്തേത്: 25 + 6 = 31.",
+    "w": [
+     "That is 5 + 6.",
+     "That is 5 × 6; check row 1: 3 × 5 = 15, not 14.",
+     "",
+     "That is 6² + 5; the first number is squared, not the second."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "In a circle, opposite sectors are 3 and 9, 4 and 16, 5 and 25, 6 and ?. Find the missing number.",
+    "o": [
+     "36",
+     "30",
+     "35",
+     "12"
+    ],
+    "a": 0,
+    "e": "Each number is opposite its square: 6² = 36.",
+    "ml": "എതിർ കഷണം വർഗം: 6² = 36.",
+    "w": [
+     "",
+     "That is 6 × 5.",
+     "Square of 6 is 36, not 35.",
+     "That is 6 × 2."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "Triangles (top, left, right → centre): (4, 5, 6 → 14), (3, 7, 5 → 16), (6, 2, 8 → ?). Find the missing number.",
+    "o": [
+     "4",
+     "20",
+     "16",
+     "12"
+    ],
+    "a": 0,
+    "e": "Top × left − right: 4 × 5 − 6 = 14, 3 × 7 − 5 = 16, so 6 × 2 − 8 = 4.",
+    "ml": "മുകൾ × ഇടത് − വലത്: 12 − 8 = 4.",
+    "w": [
+     "",
+     "That is 6 × 2 + 8; the rule subtracts the right corner.",
+     "That is the sum 6 + 2 + 8; check: 4 + 5 + 6 = 15, not 14.",
+     "That is only 6 × 2."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "Boxes (top, bottom, left, right → centre): (6, 4, 3, 5 → 9), (7, 5, 4, 6 → 11), (8, 3, 2, 7 → ?). Find the missing number.",
+    "o": [
+     "8",
+     "20",
+     "38",
+     "10"
+    ],
+    "a": 3,
+    "e": "Top × bottom − left × right: 24 − 15 = 9, 35 − 24 = 11, so 24 − 14 = 10.",
+    "ml": "മുകൾ × താഴെ − ഇടത് × വലത്: 24 − 14 = 10.",
+    "w": [
+     "That is 8 × 3 − 2 × 8; use the right side, 7.",
+     "That is the sum of all four numbers.",
+     "That adds the two products; the rule takes their difference.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "3 (12) 4, 5 (30) 6, 7 (?) 2. Find the missing number.",
+    "o": [
+     "81",
+     "9",
+     "14",
+     "5"
+    ],
+    "a": 2,
+    "e": "The number in brackets is the product of the outer numbers: 3 × 4 = 12, 5 × 6 = 30, so 7 × 2 = 14.",
+    "ml": "പുറത്തുള്ളവ ഗുണിച്ചാൽ അകത്ത്: 7 × 2 = 14.",
+    "w": [
+     "That is (7 + 2)²; check 3 and 4: (3 + 4)² = 49, not 12.",
+     "That is 7 + 2.",
+     "",
+     "That is 7 − 2."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "4 (25) 1, 3 (36) 3, 2 (?) 5. Find the missing number.",
+    "o": [
+     "29",
+     "49",
+     "7",
+     "10"
+    ],
+    "a": 1,
+    "e": "Bracket = (sum of outer numbers)²: (4 + 1)² = 25, (3 + 3)² = 36, so (2 + 5)² = 49.",
+    "ml": "തുകയുടെ വർഗം: (2 + 5)² = 49.",
+    "w": [
+     "That is 2² + 5².",
+     "",
+     "That is only the sum; square it.",
+     "That is 2 × 5; check 4 and 1: 4 × 1 = 4, not 25."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "Columns read top to bottom: 2, 4, 8 | 3, 9, 27 | 4, 16, ?. Find the missing number.",
+    "o": [
+     "32",
+     "64",
+     "20",
+     "48"
+    ],
+    "a": 1,
+    "e": "Each column is n, n², n³. So 4, 16, 64.",
+    "ml": "സംഖ്യ, വർഗം, ഘനം: 4³ = 64.",
+    "w": [
+     "That doubles 16; the column for 3 gives 27, not 18.",
+     "",
+     "That is 16 + 4.",
+     "That is 16 × 3."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number",
+    "q": "Going clockwise round a circle: 3, 6, 12, 24, ?. Find the missing number.",
+    "o": [
+     "36",
+     "48",
+     "27",
+     "30"
+    ],
+    "a": 1,
+    "e": "Each number is double the one before: 24 × 2 = 48.",
+    "ml": "ഓരോന്നും ഇരട്ടി: 24 × 2 = 48.",
+    "w": [
+     "That adds 12; the steps grow (3, 6, 12), so it is doubling.",
+     "",
+     "That adds 3.",
+     "That adds 6 each time; check 6 → 12 is +6 but 12 → 24 is +12."
+    ]
+   }
+  ],
+  "English6": [
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Choose the correct word: This is the boy ___ father is a pilot.",
+    "o": [
+     "who's",
+     "whose",
+     "whom",
+     "which"
+    ],
+    "a": 1,
+    "e": "Possession (the boy's father) needs whose, followed by the noun father.",
+    "ml": "ആരുടെ = whose, പിന്നാലെ നൗൺ.",
+    "w": [
+     "who's means who is: 'who is father' makes no sense.",
+     "",
+     "whom is an object form; it cannot show possession.",
+     "which is for things, and it does not show possession here."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Choose the correct word: The man to ___ I spoke is my uncle.",
+    "o": [
+     "that",
+     "whom",
+     "which",
+     "who"
+    ],
+    "a": 1,
+    "e": "After a preposition (to) use the object form whom.",
+    "ml": "പ്രിപ്പോസിഷന് ശേഷം whom.",
+    "w": [
+     "that never comes right after a preposition.",
+     "",
+     "which is for things, not people.",
+     "who cannot come right after a preposition."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Spot the error: (A) This is the ring / (B) which Arjun gave it / (C) to Deepa. / (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "which already stands for the ring, so 'it' is extra: which Arjun gave to Deepa.",
+    "ml": "which ഉള്ളപ്പോൾ it വേണ്ട.",
+    "w": [
+     "Part A is correct.",
+     "",
+     "Part C is correct.",
+     "There is an error: the extra 'it'."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Choose the correct option: My grandmother, ___ is eighty, danced at the wedding.",
+    "o": [
+     "that",
+     "whom",
+     "who",
+     "which"
+    ],
+    "a": 2,
+    "e": "A clause inside commas (non-defining) takes who for a person, never that.",
+    "ml": "കോമ ഉണ്ടെങ്കിൽ that ഇല്ല.",
+    "w": [
+     "that is not used in a clause set off by commas.",
+     "whom is an object; here the word is the subject of 'is'.",
+     "",
+     "which is for things, not people."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Spot the error: (A) The reason for his absence / (B) is because / (C) he was ill. / (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "'Reason' already means 'because', so use 'is that': The reason ... is that he was ill.",
+    "ml": "reason കഴിഞ്ഞ് that, because അല്ല.",
+    "w": [
+     "Part A is correct.",
+     "",
+     "Part C is correct.",
+     "There is an error: 'reason ... because' says the same thing twice."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Choose the correct word: Give this book to ___ needs it.",
+    "o": [
+     "whoever",
+     "whomever",
+     "whom",
+     "which"
+    ],
+    "a": 0,
+    "e": "The word is the subject of 'needs', so whoever, even though it comes after 'to'.",
+    "ml": "needs ന്റെ സബ്ജക്ട്, അതിനാൽ whoever.",
+    "w": [
+     "",
+     "whomever is an object form; here the word does the needing.",
+     "whom would need a noun before it and cannot be the subject.",
+     "which is for things."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Choose the correct sentence.",
+    "o": [
+     "This is the gift who I wanted.",
+     "This is the gift what I wanted.",
+     "This is the gift whom I wanted.",
+     "This is the gift that I wanted."
+    ],
+    "a": 3,
+    "e": "what means 'the thing which', so it cannot follow a noun. After 'the gift' use that or which.",
+    "ml": "നൗണിന് ശേഷം what ഇല്ല.",
+    "w": [
+     "who is for people.",
+     "what cannot follow a noun.",
+     "whom is for people.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "In which sentence can the relative pronoun be left out?",
+    "o": [
+     "The man who took the photos is Johny.",
+     "My father, who is a farmer, grows rice.",
+     "The saree that Deepa wore was red.",
+     "The girl who sings well is my cousin."
+    ],
+    "a": 2,
+    "e": "Only an object relative can be dropped: 'The saree Deepa wore' (Deepa is the new subject).",
+    "ml": "ഒബ്ജക്ട് ആയ റിലേറ്റീവ് മാത്രം ഒഴിവാക്കാം.",
+    "w": [
+     "who is the subject of 'took'; dropping it breaks the sentence.",
+     "A clause with commas cannot drop its relative.",
+     "",
+     "who is the subject of 'sings'."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Choose the correct option: Invite such guests ___ will bless them.",
+    "o": [
+     "as",
+     "who",
+     "which",
+     "that"
+    ],
+    "a": 0,
+    "e": "After 'such' the relative is 'as': such guests as will bless them.",
+    "ml": "such പിന്നാലെ as.",
+    "w": [
+     "",
+     "'such ... who' is wrong in formal English.",
+     "which is for things.",
+     "'such ... that' starts a result clause, not this meaning."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Relative pronoun",
+    "q": "Choose the correct sentence.",
+    "o": [
+     "The girls who sings well are my cousins.",
+     "The girls whom sing well are my cousins.",
+     "The girls which sing well are my cousins.",
+     "The girls who sing well are my cousins."
+    ],
+    "a": 3,
+    "e": "The verb after who agrees with its noun: girls (plural) → sing.",
+    "ml": "who ന്റെ വെർബ് മുന്നിലെ നൗൺ നോക്കി.",
+    "w": [
+     "girls is plural, so sing, not sings.",
+     "whom is an object; here it is the subject of sing.",
+     "which is for things.",
+     ""
+    ]
    }
   ]
  }

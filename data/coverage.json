@@ -2814,6 +2814,286 @@
     "number decoding HELLO",
     "എച്ച്, ഇ, എൽ, എൽ, ഒ"
    ]
+  ],
+  "Reasoning6": [
+   [
+    "intro",
+    "മിസ്സിംഗ് നമ്പർ, ഒന്നാം ഭാഗം"
+   ],
+   [
+    "row sum",
+    "അഞ്ചും എട്ടും കൂട്ടിയാൽ പതിമൂന്ന്"
+   ],
+   [
+    "guess, confirm, use",
+    "ഒരു വരിയിൽ ഊഹിക്കുക, രണ്ടാം വരിയിൽ ഉറപ്പിക്കുക"
+   ],
+   [
+    "rows then columns",
+    "വരിയിൽ കിട്ടിയില്ലെങ്കിൽ നിരയിൽ"
+   ],
+   [
+    "product rule",
+    "മൂന്ന് ഗുണം നാല് പന്ത്രണ്ട്"
+   ],
+   [
+    "blank in the middle: divide",
+    "നാൽപ്പത്തിരണ്ടിനെ ആറ് കൊണ്ട് ഹരിക്കുക"
+   ],
+   [
+    "order of operations to try",
+    "കൂട്ടൽ, പിന്നെ ഗുണനം, പിന്നെ കുറയ്ക്കൽ, പിന്നെ ഹരണം"
+   ],
+   [
+    "a² + b",
+    "മൂന്നിന്റെ വർഗം ഒൻപത്, അതിനോട് അഞ്ച് കൂട്ടിയാൽ പതിനാല്"
+   ],
+   [
+    "squares to 30, cubes to 15",
+    "ഒന്ന് മുതൽ മുപ്പത് വരെ വർഗം, ഒന്ന് മുതൽ പതിനഞ്ച് വരെ ഘനം"
+   ],
+   [
+    "circle opposite sectors",
+    "എതിർ കഷണം വർഗം"
+   ],
+   [
+    "circle clockwise series",
+    "ഘടികാരം പോലെ ചുറ്റി പോകുമ്പോൾ ഒരു ശ്രേണി"
+   ],
+   [
+    "circle opposite sums",
+    "എതിർ കഷണങ്ങളുടെ തുക"
+   ],
+   [
+    "triangle a×b − c",
+    "നാല് ഗുണം അഞ്ച് ഇരുപത്, മൈനസ് ആറ്, പതിനാല്"
+   ],
+   [
+    "triangle answer 4",
+    "ആറ് ഗുണം രണ്ട് പന്ത്രണ്ട്, മൈനസ് എട്ട്, നാല്"
+   ],
+   [
+    "box opposite pairs",
+    "എതിർവശങ്ങളെ ജോഡിയാക്കുക"
+   ],
+   [
+    "box top×bottom − left×right",
+    "ആറ് ഗുണം നാല് ഇരുപത്തിനാല്, മൂന്ന് ഗുണം അഞ്ച് പതിനഞ്ച്, വ്യത്യാസം ഒൻപത്"
+   ],
+   [
+    "bracket product",
+    "പുറത്തുള്ള രണ്ടിനെ ഗുണിച്ചാൽ അകത്ത്"
+   ],
+   [
+    "bracket (a+b)²",
+    "കൂട്ടിയാൽ അഞ്ച്, അതിന്റെ വർഗം ഇരുപത്തിയഞ്ച്"
+   ],
+   [
+    "bracket answer 49",
+    "വർഗം നാൽപ്പത്തിയൊൻപത്"
+   ],
+   [
+    "column n, n², n³",
+    "സംഖ്യ, അതിന്റെ വർഗം, അതിന്റെ ഘനം"
+   ],
+   [
+    "answer 64",
+    "നാലിന്റെ ഘനം അറുപത്തിനാല്"
+   ],
+   [
+    "practice",
+    "അമ്മു കുട്ടന് അഞ്ച് ചോദ്യം കൊടുത്തു"
+   ],
+   [
+    "practice: subtraction row",
+    "ആദ്യത്തേതിൽ നിന്ന് രണ്ടാമത്തേത് കുറച്ചാൽ മൂന്നാമത്തേത്"
+   ],
+   [
+    "practice: clockwise ×2",
+    "ഉത്തരം നാൽപ്പത്തിയെട്ട്"
+   ],
+   [
+    "check on every number",
+    "ബോർഡിലെ മറ്റ് എല്ലാ സംഖ്യയിലും ഒന്ന് കൂടി ഉറപ്പിക്കുക"
+   ],
+   [
+    "trap: one row fits many rules",
+    "ഒരു വരിക്ക് പല നിയമം ചേരും"
+   ],
+   [
+    "trap: options from wrong rules",
+    "തെറ്റായ നിയമം കൊണ്ട് കിട്ടുന്ന സംഖ്യയും ഓപ്ഷനിൽ ഇടും"
+   ],
+   [
+    "trap: same position, same role",
+    "ഒരേ സ്ഥാനത്ത് ഒരേ പങ്ക്"
+   ],
+   [
+    "time: skip after a minute",
+    "ഒരു മിനിറ്റിൽ കൂടുതൽ എടുത്താൽ വിട്ട്"
+   ],
+   [
+    "revision",
+    "അബു ഇക്കയുടെ എട്ട് കളി"
+   ]
+  ],
+  "English6": [
+   [
+    "intro: only new parts",
+    "ഇന്ന് പുതിയത് മാത്രം"
+   ],
+   [
+    "whose replaces 's",
+    "Rahul's എന്നതിന് പകരം whose"
+   ],
+   [
+    "whose for things",
+    "The house whose roof is red"
+   ],
+   [
+    "of which",
+    "The house the roof of which is red"
+   ],
+   [
+    "whose + noun",
+    "whose കഴിഞ്ഞ് എപ്പോഴും ഒരു നൗൺ വരും"
+   ],
+   [
+    "whom as object",
+    "This is the singer whom we invited"
+   ],
+   [
+    "who as subject",
+    "This is the singer who sang all night"
+   ],
+   [
+    "who/whom test",
+    "who പിന്നാലെ വെർബ്, whom പിന്നാലെ പുതിയ ആൾ"
+   ],
+   [
+    "preposition + whom",
+    "with whom, to whom, from whom, for whom"
+   ],
+   [
+    "preposition at end",
+    "This is my uncle whom I stayed with"
+   ],
+   [
+    "in which",
+    "The hall in which the wedding took place"
+   ],
+   [
+    "no that after preposition",
+    "പ്രിപ്പോസിഷന് തൊട്ടുപിന്നാലെ that വരില്ല"
+   ],
+   [
+    "defining clause",
+    "ഡിഫൈനിംഗ് ക്ലോസ്"
+   ],
+   [
+    "non-defining clause",
+    "നോൺ ഡിഫൈനിംഗ് ക്ലോസ്"
+   ],
+   [
+    "proper noun + comma",
+    "പേരുള്ള ആളിനോ സ്ഥലത്തിനോ ശേഷം സാധാരണ കോമ"
+   ],
+   [
+    "no that with comma",
+    "കോമ ഉള്ള ഭാഗത്ത് that ഉപയോഗിക്കില്ല"
+   ],
+   [
+    "object relative omitted",
+    "The saree Deepa wore was from Kanchipuram"
+   ],
+   [
+    "subject relative not omitted",
+    "കാരണം who ഇവിടെ സബ്ജക്ട്"
+   ],
+   [
+    "no extra pronoun",
+    "which തന്നെ ring നെ കാണിക്കുന്നു, it കൂടി വേണ്ട"
+   ],
+   [
+    "who he ✗",
+    "The boy who he sang, തെറ്റ്"
+   ],
+   [
+    "relative next to its noun",
+    "റിലേറ്റീവ് പ്രൊനൗൺ അതിന്റെ നൗണിന്റെ തൊട്ടടുത്ത് വരണം"
+   ],
+   [
+    "agreement with antecedent",
+    "The girls who sing well, ബഹുവചനം"
+   ],
+   [
+    "what = the thing which",
+    "what എന്നാൽ the thing which"
+   ],
+   [
+    "noun + what ✗",
+    "The gift what I wanted, തെറ്റ്"
+   ],
+   [
+    "all what ✗",
+    "all what, everything what, തെറ്റ്"
+   ],
+   [
+    "whoever after to",
+    "to കഴിഞ്ഞിട്ടും whomever അല്ല, whoever"
+   ],
+   [
+    "whichever",
+    "Take whichever saree you like"
+   ],
+   [
+    "where = in which",
+    "where എന്നാൽ in which"
+   ],
+   [
+    "when = on which",
+    "when എന്നാൽ on which"
+   ],
+   [
+    "why = for which",
+    "why എന്നാൽ for which"
+   ],
+   [
+    "reason ... that",
+    "The reason why she cried was that she was happy"
+   ],
+   [
+    "which for a whole clause",
+    "Arjun danced, which surprised everyone"
+   ],
+   [
+    "such ... as",
+    "such കഴിഞ്ഞ് as, who അല്ല"
+   ],
+   [
+    "same ... as/that",
+    "same നോടൊപ്പം as അല്ലെങ്കിൽ that"
+   ],
+   [
+    "practice",
+    "ജോണി ചേട്ടൻ ആറ് വാചകം കൊടുത്തു"
+   ],
+   [
+    "practice: no error",
+    "ഇതിൽ തെറ്റില്ല, നോ എറർ"
+   ],
+   [
+    "traps",
+    "ഏഴ് കെണി, ഏഴ് ഫോട്ടോ"
+   ],
+   [
+    "whose vs who's",
+    "whose ഉം who's ഉം മാറിപ്പോകുന്നത്"
+   ],
+   [
+    "revision",
+    "ആൽബം ഒറ്റ നോട്ടത്തിൽ"
+   ]
   ]
  },
  "pending": []
