@@ -5002,6 +5002,410 @@
      ""
     ]
    }
+  ],
+  "GA7": [
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "Who led the Arab conquest of Sindh in 712 CE?",
+    "o": [
+     "Mahmud of Ghazni",
+     "Muhammad Ghori",
+     "Muhammad bin Qasim",
+     "Hajjaj bin Yusuf"
+    ],
+    "a": 2,
+    "e": "Muhammad bin Qasim conquered Sindh in 712 CE, defeating Raja Dahir.",
+    "ml": "712, ഖാസിം, സിന്ധ്.",
+    "w": [
+     "Mahmud raided from 1000 CE onward.",
+     "Ghori came in the 12th century.",
+     "",
+     "Hajjaj was the governor of Iraq who sent Qasim."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "Which ruler of Sindh was defeated by Muhammad bin Qasim?",
+    "o": [
+     "Anandapala",
+     "Dahir",
+     "Prithviraj Chauhan",
+     "Jayapala"
+    ],
+    "a": 1,
+    "e": "Raja Dahir of Sindh (capital Aror) was killed in 712.",
+    "ml": "സിന്ധിലെ രാജാവ് ദാഹിർ.",
+    "w": [
+     "Anandapala lost to Mahmud at Waihind.",
+     "",
+     "Prithviraj fought Ghori at Tarain.",
+     "Jayapala was the Hindu Shahi king beaten by Mahmud in 1001."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "Which Persian text describes the Arab conquest of Sindh?",
+    "o": [
+     "Tarikh-i-Yamini",
+     "Kitab-ul-Hind",
+     "Shahnama",
+     "Chachnama"
+    ],
+    "a": 3,
+    "e": "Chachnama is the history of the Arab conquest of Sindh.",
+    "ml": "ചച്ച്നാമ.",
+    "w": [
+     "Tarikh-i-Yamini by Utbi is about Mahmud.",
+     "Kitab-ul-Hind by Al-Biruni is about India's people and learning.",
+     "Shahnama is Firdausi's Persian epic.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "In which year did Mahmud of Ghazni attack the Somnath temple?",
+    "o": [
+     "1001",
+     "1025",
+     "1018",
+     "1191"
+    ],
+    "a": 1,
+    "e": "Mahmud raided Somnath in Gujarat in 1025.",
+    "ml": "സോമനാഥം 1025.",
+    "w": [
+     "In 1001 Mahmud beat Jayapala near Peshawar.",
+     "",
+     "In 1018 he raided Mathura and Kannauj.",
+     "1191 is the First Battle of Tarain."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "Who wrote Kitab-ul-Hind (Tahqiq-i-Hind)?",
+    "o": [
+     "Ibn Battuta",
+     "Utbi",
+     "Al-Biruni",
+     "Firdausi"
+    ],
+    "a": 2,
+    "e": "Al-Biruni came with Mahmud, learnt Sanskrit and wrote Kitab-ul-Hind.",
+    "ml": "കിതാബ് ഉൽ ഹിന്ദ്, അൽ ബിറൂനി.",
+    "w": [
+     "Ibn Battuta came much later, under Muhammad bin Tughlaq.",
+     "Utbi wrote Tarikh-i-Yamini.",
+     "",
+     "Firdausi wrote the Shahnama."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "Who won the First Battle of Tarain (1191)?",
+    "o": [
+     "Qutbuddin Aibak",
+     "Jaichand",
+     "Muhammad Ghori",
+     "Prithviraj Chauhan"
+    ],
+    "a": 3,
+    "e": "Prithviraj Chauhan III defeated Ghori in 1191; Ghori won the second battle in 1192.",
+    "ml": "1191 പൃഥ്വിരാജ്, 1192 ഗോറി.",
+    "w": [
+     "Aibak was Ghori's general and later sultan.",
+     "Jaichand did not fight at Tarain.",
+     "Ghori won the second battle, in 1192.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "In the Battle of Chandawar (1194), Muhammad Ghori defeated",
+    "o": [
+     "Bhima I of Gujarat",
+     "Prithviraj Chauhan",
+     "Jaichand of Kannauj",
+     "Lakshmana Sena"
+    ],
+    "a": 2,
+    "e": "Ghori beat the Gahadavala king Jaichand of Kannauj at Chandawar in 1194.",
+    "ml": "ചന്ദാവർ, ജയചന്ദ്രൻ.",
+    "w": [
+     "Bhima I ruled Gujarat at the time of Mahmud's Somnath raid.",
+     "Prithviraj was beaten at Tarain in 1192.",
+     "",
+     "Lakshmana Sena of Bengal fled from Bakhtiyar Khalji."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "Who destroyed Nalanda University?",
+    "o": [
+     "Alauddin Khalji",
+     "Muhammad bin Qasim",
+     "Bakhtiyar Khalji",
+     "Mahmud of Ghazni"
+    ],
+    "a": 2,
+    "e": "Bakhtiyar Khalji, Ghori's general, destroyed Nalanda and Vikramashila.",
+    "ml": "ബക്തിയാർ ഖിൽജി നളന്ദ.",
+    "w": [
+     "Alauddin Khalji was a later Delhi sultan; the shared name is the trap.",
+     "Qasim conquered Sindh.",
+     "",
+     "Mahmud did not reach Bihar."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "Who wrote Prithviraj Raso?",
+    "o": [
+     "Kalhana",
+     "Al-Biruni",
+     "Jayanaka",
+     "Chand Bardai"
+    ],
+    "a": 3,
+    "e": "Chand Bardai, Prithviraj's court poet, wrote Prithviraj Raso.",
+    "ml": "റാസോ, ചന്ദ് ബർദായി.",
+    "w": [
+     "Kalhana wrote Rajatarangini.",
+     "Al-Biruni wrote Kitab-ul-Hind.",
+     "Jayanaka wrote Prithviraja Vijaya.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Arab & Turkish invasions",
+    "q": "How many times did Mahmud of Ghazni invade India?",
+    "o": [
+     "7",
+     "17",
+     "12",
+     "21"
+    ],
+    "a": 1,
+    "e": "Mahmud led 17 raids into India between 1000 and 1027.",
+    "ml": "പതിനേഴ് ആക്രമണം.",
+    "w": [
+     "7 is not the count; it was 17 raids.",
+     "",
+     "12 is not the count; it was 17 raids (1000 to 1027).",
+     "21 is too many; it was 17 raids."
+    ]
+   }
+  ],
+  "CA3": [
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "What is the fiscal deficit target in the Union Budget 2026-27?",
+    "o": [
+     "4.8% of GDP",
+     "3.0% of GDP",
+     "4.3% of GDP",
+     "4.4% of GDP"
+    ],
+    "a": 2,
+    "e": "The 2026-27 target is 4.3% of GDP; 4.4% is the revised figure for 2025-26.",
+    "ml": "ലക്ഷ്യം 4.3, പുതുക്കിയത് 4.4.",
+    "w": [
+     "4.8% was an older target.",
+     "3% is the FRBM long-term goal, not this year's target.",
+     "",
+     "4.4% is the 2025-26 revised estimate."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "At its February 2026 meeting, the RBI kept the repo rate at",
+    "o": [
+     "6.00%",
+     "5.25%",
+     "5.00%",
+     "5.50%"
+    ],
+    "a": 1,
+    "e": "On 6 Feb 2026 the MPC kept the repo rate unchanged at 5.25% with a neutral stance.",
+    "ml": "റിപ്പോ 5.25, മാറ്റമില്ല.",
+    "w": [
+     "6.00% is an older rate.",
+     "",
+     "The rate was not cut to 5.00%.",
+     "5.50% was the rate before the December 2025 cut."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "Where was the India AI Impact Summit 2026 held?",
+    "o": [
+     "Yashobhoomi, New Delhi",
+     "Jio World Centre, Mumbai",
+     "HICC, Hyderabad",
+     "Bharat Mandapam, New Delhi"
+    ],
+    "a": 3,
+    "e": "The summit was held at Bharat Mandapam, New Delhi, 16-21 February 2026.",
+    "ml": "ഭാരത് മണ്ഡപം.",
+    "w": [
+     "Yashobhoomi is another Delhi venue, not this one.",
+     "The summit was in Delhi, not Mumbai.",
+     "The summit was in Delhi, not Hyderabad.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "The International Fleet Review 2026 was held at",
+    "o": [
+     "Visakhapatnam",
+     "Kochi",
+     "Mumbai",
+     "Port Blair"
+    ],
+    "a": 0,
+    "e": "IFR 2026 was held at Visakhapatnam (Eastern Naval Command) along with Exercise MILAN 2026.",
+    "ml": "ഫ്ലീറ്റ് റിവ്യൂ വിശാഖപട്ടണം.",
+    "w": [
+     "",
+     "Kochi is the Southern Naval Command.",
+     "Mumbai hosted the 2001 review.",
+     "Port Blair was not the venue."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "'Seva Teerth', inaugurated on 13 February 2026, is",
+    "o": [
+     "A pilgrimage corridor in Varanasi",
+     "The new Prime Minister's Office complex",
+     "The new Supreme Court annexe",
+     "The new Parliament building"
+    ],
+    "a": 1,
+    "e": "Seva Teerth houses the PMO, the NSCS and the Cabinet Secretariat; the PMO moved there from South Block.",
+    "ml": "സേവാ തീർത്ഥ് = പുതിയ പി എം ഒ.",
+    "w": [
+     "It is in New Delhi, not a pilgrimage project.",
+     "",
+     "It is not a court building.",
+     "The new Parliament opened in 2023."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "India's first Regional Rapid Transit System (Namo Bharat) connects",
+    "o": [
+     "Mumbai and Pune",
+     "Delhi and Jaipur",
+     "Delhi and Meerut",
+     "Delhi and Agra"
+    ],
+    "a": 2,
+    "e": "The 82 km Delhi-Meerut Namo Bharat corridor was fully opened on 22 Feb 2026.",
+    "ml": "നമോ ഭാരത്, ഡൽഹി മീററ്റ്, 82 കി.മീ.",
+    "w": [
+     "Mumbai-Pune has no RRTS.",
+     "Delhi-Jaipur is not the first corridor.",
+     "",
+     "Delhi-Agra is not an RRTS corridor."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "Who became Chief Minister of Manipur on 4 February 2026?",
+    "o": [
+     "Thokchom Radheshyam Singh",
+     "Ajay Kumar Bhalla",
+     "Yumnam Khemchand Singh",
+     "N. Biren Singh"
+    ],
+    "a": 2,
+    "e": "President's rule was revoked and Yumnam Khemchand Singh (BJP) took oath on 4 Feb 2026.",
+    "ml": "മണിപ്പൂർ മുഖ്യമന്ത്രി ഖേംചന്ദ് സിംഗ്.",
+    "w": [
+     "He was not chosen as CM.",
+     "Ajay Kumar Bhalla is the Governor who gave the oath.",
+     "",
+     "Biren Singh resigned before President's rule in 2025."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "Who was sworn in as Prime Minister of Bangladesh on 17 February 2026?",
+    "o": [
+     "Muhammad Yunus",
+     "Tarique Rahman",
+     "Sheikh Hasina",
+     "Sanae Takaichi"
+    ],
+    "a": 1,
+    "e": "BNP leader Tarique Rahman became PM after the BNP-led alliance won the 12 Feb election.",
+    "ml": "ബംഗ്ലാദേശ്, താരിഖ് റഹ്മാൻ.",
+    "w": [
+     "Yunus led the interim government before the election.",
+     "",
+     "Sheikh Hasina was removed in 2024.",
+     "Takaichi is Japan's PM."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "Who scored 175 in the ICC U19 World Cup 2026 final against England?",
+    "o": [
+     "Vaibhav Sooryavanshi",
+     "Sanju Samson",
+     "Ayush Mhatre",
+     "Abhishek Sharma"
+    ],
+    "a": 0,
+    "e": "Vaibhav Sooryavanshi hit 175 off 80 balls; India won by 100 runs for a record 6th title.",
+    "ml": "സൂര്യവംശി 175.",
+    "w": [
+     "",
+     "Sanju Samson starred in the senior T20 World Cup.",
+     "Ayush Mhatre was the captain.",
+     "Abhishek Sharma plays for the senior side."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "February 2026",
+    "q": "Which team won the 79th Santosh Trophy (February 2026)?",
+    "o": [
+     "Goa",
+     "West Bengal",
+     "Services",
+     "Kerala"
+    ],
+    "a": 2,
+    "e": "Services beat Kerala 1-0 in extra time at Dhakuakhana, Assam, for their 8th title.",
+    "ml": "സന്തോഷ് ട്രോഫി സർവീസസ്, കേരളം തോറ്റു.",
+    "w": [
+     "Goa did not reach this final.",
+     "West Bengal did not reach this final.",
+     "",
+     "Kerala lost the final."
+    ]
+   }
   ]
  }
 }
