@@ -1,6 +1,6 @@
 """Make the daily Bus mode audio pack with natural Microsoft neural voices (free, via edge-tts).
 
-Malayalam text is read by ml-IN-MidhunNeural, English by en-IN-PrabhatNeural.
+Malayalam text is read by ml-IN-MidhunNeural (lively: faster and higher, see ML_STYLE), English by en-IN-PrabhatNeural.
 Output: audio/pack.json plus mp3 files in audio/. The workflow uploads them to the
 'audio-latest' release, and the phone app downloads them so they play offline.
 """
@@ -11,6 +11,11 @@ import edge_tts
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'audio')
 ML, EN = 'ml-IN-MidhunNeural', 'en-IN-PrabhatNeural'
+# How each voice speaks. Malayalam = "Midhun lively" (voice sample 2, Amal's pick on 13 Dec 2026).
+# To go back to the old Midhun voice, set ML_STYLE to ('-5%', '+0Hz').
+ML_STYLE = ('+15%', '+12Hz')   # (rate, pitch)
+EN_STYLE = ('-5%', '+0Hz')
+STYLE = {ML: ML_STYLE, EN: EN_STYLE}
 ABCD = 'ABCD'
 
 
@@ -123,7 +128,8 @@ def build():
 async def speak(text, voice, path):
     for attempt in range(4):
         try:
-            await edge_tts.Communicate(text, voice, rate='-5%').save(path)
+            rate, pitch = STYLE.get(voice, ('-5%', '+0Hz'))
+            await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(path)
             if os.path.getsize(path) > 500:
                 return
         except Exception as e:
@@ -138,7 +144,7 @@ async def main():
     n = 0
     for it in items:
         for p in it['parts']:
-            name = hashlib.sha1((p['voice'] + '|' + p['text']).encode()).hexdigest()[:16] + '.mp3'
+            name = hashlib.sha1((p['voice'] + '|' + '|'.join(STYLE.get(p['voice'], ('-5%', '+0Hz'))) + '|' + p['text']).encode()).hexdigest()[:16] + '.mp3'
             path = os.path.join(OUT, name)
             if not os.path.exists(path):
                 await speak(p['text'], p['voice'], path)
