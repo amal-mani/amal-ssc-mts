@@ -4,7 +4,8 @@ on:
     branches: [main]
     paths: ['data/ca.json', 'data/bank.json', 'tools/make_audio.py', '.github/workflows/audio.yml']
   schedule:
-    - cron: '17 1 * * *'
+    - cron: '30 22 * * *'   # 4:00 AM in India, so the day's class audio is ready before the 5 AM study slot
+    - cron: '17 1 * * *'    # 6:47 AM in India, again after the morning news update
   workflow_dispatch:
 permissions:
   contents: write
