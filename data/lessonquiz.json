@@ -4456,6 +4456,148 @@
      "Application software."
     ]
    }
+  ],
+  "CA2": [
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "Who won the ICC Men's T20 World Cup 2026?",
+    "o": [
+     "India",
+     "New Zealand",
+     "South Africa",
+     "Australia"
+    ],
+    "a": 0,
+    "e": "India beat New Zealand by 96 runs in the final at Ahmedabad on 8 March 2026.",
+    "ml": "ഇന്ത്യ, ന്യൂസിലാൻഡിനെ തോൽപ്പിച്ചു."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "Who was the Player of the Tournament at the 2026 Men's T20 World Cup?",
+    "o": [
+     "Sanju Samson",
+     "Jasprit Bumrah",
+     "Suryakumar Yadav",
+     "Abhishek Sharma"
+    ],
+    "a": 0,
+    "e": "Sanju Samson was Player of the Tournament; Bumrah was Player of the Final.",
+    "ml": "ടൂർണമെന്റ് സഞ്ജു, ഫൈനൽ ബുമ്ര."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "Which film won Best Picture at the 98th Academy Awards (2026)?",
+    "o": [
+     "One Battle After Another",
+     "Sinners",
+     "Hamnet",
+     "Sentimental Value"
+    ],
+    "a": 0,
+    "e": "One Battle After Another won Best Picture; Paul Thomas Anderson won Best Director.",
+    "ml": "വൺ ബാറ്റിൽ ആഫ്റ്റർ അനദർ."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "Who won Best Actor at the 2026 Oscars?",
+    "o": [
+     "Michael B. Jordan",
+     "Sean Penn",
+     "Paul Thomas Anderson",
+     "Jessie Buckley"
+    ],
+    "a": 0,
+    "e": "Michael B. Jordan won for Sinners. Sean Penn won Best Supporting Actor.",
+    "ml": "മൈക്കൽ ബി ജോർഡൻ, സിന്നേഴ്സ്."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "India's rank in the World Happiness Report 2026 was:",
+    "o": [
+     "116",
+     "118",
+     "126",
+     "104"
+    ],
+    "a": 0,
+    "e": "India was 116th of 147 countries (118th in 2025). Finland was 1st for the 9th year.",
+    "ml": "ഇന്ത്യ 116, ഫിൻലാൻഡ് ഒന്നാമത്."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "What are the names of the mascots of Census 2027?",
+    "o": [
+     "Pragati and Vikas",
+     "Shakti and Bharat",
+     "Gyan and Vigyan",
+     "Jan and Gan"
+    ],
+    "a": 0,
+    "e": "Amit Shah unveiled Pragati and Vikas on 5 March 2026 for India's first digital census.",
+    "ml": "പ്രഗതി, വികാസ്."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "In March 2026 the Supreme Court allowed India's first passive euthanasia in the case of:",
+    "o": [
+     "Harish Rana",
+     "Aruna Shanbaug",
+     "Common Cause",
+     "Navtej Johar"
+    ],
+    "a": 0,
+    "e": "Harish Rana had been in a vegetative state since 2013. The right to die with dignity was recognised in the 2018 Common Cause judgment.",
+    "ml": "ഹരീഷ് റാണ."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "Which body replaced the Dental Council of India in March 2026?",
+    "o": [
+     "National Dental Commission",
+     "National Medical Commission",
+     "Dental Board of India",
+     "National Health Authority"
+    ],
+    "a": 0,
+    "e": "The National Dental Commission came into force on 19 March 2026; its first chairperson is Dr Sanjay Tewari.",
+    "ml": "ദേശീയ ദന്തൽ കമ്മീഷൻ."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "Which state became the second to pass a Uniform Civil Code Bill, in March 2026?",
+    "o": [
+     "Gujarat",
+     "Goa",
+     "Assam",
+     "Uttar Pradesh"
+    ],
+    "a": 0,
+    "e": "Gujarat passed it on 24 March 2026, after Uttarakhand.",
+    "ml": "ഗുജറാത്ത്, ഉത്തരാഖണ്ഡിന് ശേഷം."
+   },
+   {
+    "s": "GA",
+    "t": "Current Affairs March 2026",
+    "q": "Noida International Airport, inaugurated on 28 March 2026, is located at:",
+    "o": [
+     "Jewar",
+     "Hindon",
+     "Greater Noida West",
+     "Palwal"
+    ],
+    "a": 0,
+    "e": "It is at Jewar in Gautam Buddha Nagar district, Uttar Pradesh.",
+    "ml": "ജേവാർ."
+   }
   ]
  }
 }
