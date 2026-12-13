@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 9 Dec)",
+   "name": "December 2026 (till 13 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -225,6 +225,46 @@
      "cat": "Defence",
      "title": "AMCA prototypes",
      "text": "Bharat Forge-led team with BEML and Data Patterns; ₹15,000 crore."
+    },
+    {
+     "cat": "Important days",
+     "title": "Human Rights Day, 10 December",
+     "text": "The world marks Human Rights Day on 10 December. On this day in 1948 the UN adopted the Universal Declaration of Human Rights (UDHR). The 2026 theme is 'Making Humanity Together'."
+    },
+    {
+     "cat": "Science",
+     "title": "New coral found in Lakshadweep",
+     "text": "Zoological Survey of India (ZSI) scientists found a new hard coral, Blastomussa angularis, at Bangaram Island, Lakshadweep, 35 metres deep."
+    },
+    {
+     "cat": "Schemes",
+     "title": "Sagarmala 2.0 approved",
+     "text": "The Union Cabinet approved Sagarmala 2.0 with ₹8,872.85 crore for 10 years (2026–27 to 2035–36). It covers ports, islands, coastal shipping and a Maritime Research Institute at Lothal."
+    },
+    {
+     "cat": "Economy",
+     "title": "Copra MSP for 2027 raised",
+     "text": "The Cabinet Committee on Economic Affairs raised the copra MSP for 2027: milling copra ₹12,428 per quintal and ball copra ₹12,917 per quintal."
+    },
+    {
+     "cat": "Economy",
+     "title": "IRFC becomes a Maharatna",
+     "text": "Indian Railway Finance Corporation (IRFC) got Maharatna status. It is the first railway company and the 15th Maharatna CPSE."
+    },
+    {
+     "cat": "Important days",
+     "title": "National Energy Conservation Day on 14 December",
+     "text": "National Energy Conservation Day is on 14 December. The National Energy Conservation Awards 2026 will be given at Vigyan Bhawan."
+    },
+    {
+     "cat": "Polity",
+     "title": "Women's reservation: 107th Amendment Act",
+     "text": "The Constitution (132nd Amendment) Bill became the Constitution (107th Amendment) Act, 2026, after enough states approved it. It gives one-third of seats in the Lok Sabha and Assemblies to women, with a 50% rise in seats through delimitation."
+    },
+    {
+     "cat": "International",
+     "title": "India and Canada finish trade deal talks",
+     "text": "PM Modi and Canada's PM Mark Carney announced the end of talks on the India–Canada CEPA trade deal in Ottawa. It will be signed in 2027. The aim is 70 billion Canadian dollars of trade by 2030."
     }
    ],
    "quiz": [
@@ -455,6 +495,82 @@
       "Senegal's capital, but not the venue.",
       "Wrong."
      ]
+    },
+    {
+     "q": "Human Rights Day is observed on:",
+     "o": [
+      "10 December",
+      "11 December",
+      "1 December",
+      "26 November"
+     ],
+     "a": 0,
+     "e": "Human Rights Day is on 10 December. The UDHR was adopted on this day in 1948.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 10.",
+     "w": [
+      "",
+      "That is International Mountain Day.",
+      "That is World AIDS Day.",
+      "That is Constitution Day."
+     ]
+    },
+    {
+     "q": "What is the outlay of Sagarmala 2.0?",
+     "o": [
+      "₹8,872.85 crore",
+      "₹30,000 crore",
+      "₹10,000 crore",
+      "₹1,769 crore"
+     ],
+     "a": 0,
+     "e": "Sagarmala 2.0 has ₹8,872.85 crore for 10 years.",
+     "t": "Current affairs",
+     "ml": "8,872 കോടി.",
+     "w": [
+      "",
+      "That is for North-East schemes.",
+      "Not this scheme.",
+      "That is PM-SETU."
+     ]
+    },
+    {
+     "q": "Which company became India's 15th Maharatna?",
+     "o": [
+      "IRFC",
+      "RVNL",
+      "IRCTC",
+      "RITES"
+     ],
+     "a": 0,
+     "e": "IRFC got Maharatna status. It is the first railway company to get it.",
+     "t": "Current affairs",
+     "ml": "IRFC.",
+     "w": [
+      "",
+      "Railway company, but not this news.",
+      "Railway company, but not this news.",
+      "Railway company, but not this news."
+     ]
+    },
+    {
+     "q": "Women's reservation in the Lok Sabha came as which Amendment Act in 2026?",
+     "o": [
+      "107th",
+      "106th",
+      "104th",
+      "101st"
+     ],
+     "a": 0,
+     "e": "The 132nd Amendment Bill became the Constitution (107th Amendment) Act, 2026.",
+     "t": "Current affairs",
+     "ml": "107-ാം ഭേദഗതി.",
+     "w": [
+      "",
+      "That was the 2023 Act (Nari Shakti Vandan).",
+      "That ended Anglo-Indian seats.",
+      "That was GST."
+     ]
     }
    ],
    "sources": [
@@ -525,6 +641,42 @@
     {
      "name": "Defence Pathshala, Daily Current Affairs 9 December 2026",
      "url": "https://www.defencepathshala.in/current-affairs/2026-12-09"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 10 December 2026",
+     "url": "https://affairscloud.com/current-affairs-10-december-2026/"
+    },
+    {
+     "name": "Guidely, Daily Current Affairs 10th December 2026",
+     "url": "https://guidely.in/current-affairs/daily-current-affairs-10th-december-2026"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 11 December 2026",
+     "url": "https://affairscloud.com/current-affairs-11-december-2026/"
+    },
+    {
+     "name": "Guidely, Daily Current Affairs 11th December 2026",
+     "url": "https://guidely.in/current-affairs/daily-current-affairs-11th-december-2026"
+    },
+    {
+     "name": "Clarity 4 Sure, Daily Current Affairs 11 December 2026",
+     "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-11-december-2026/"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 12 December 2026",
+     "url": "https://cracktarget.com/current-affairs-12-december-2026/"
+    },
+    {
+     "name": "Book of Exams, Current Affairs 12 December 2026",
+     "url": "https://www.bookofexams.in/current-affairs/today-current-affairs-12-december-2026/"
+    },
+    {
+     "name": "Drishti IAS, State PCS Current Affairs 12 December 2026",
+     "url": "https://www.drishtiias.com/statepcs/12-12-2026"
+    },
+    {
+     "name": "CrackTarget, Current Affairs 13 December 2026",
+     "url": "https://cracktarget.com/current-affairs-13-december-2026/"
     }
    ],
    "videos": [
