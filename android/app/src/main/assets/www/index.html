@@ -2394,7 +2394,7 @@ const pyqDate=s=>{if(!s)return'';const[y,m,d]=String(s).split('-');return +d+' '
 const pyqFor=id=>PYQ.filter(q=>q.pyq.includes(id));
 function startPYQ(list,keep){if(!list.length)return;const L=list.map(q=>Object.assign({},q,{t:q.t||((findL(q.pyq[0])||{}).title)||undefined}));goPractice();startQuiz(keep?L:shuffle(L).slice(0,10),true,null)}
 getData('pyq.json').then(r=>r.json()).then(d=>{PYQP=(d&&d.papers)||{};
-  PYQ=((d&&d.qs)||[]).filter(q=>q&&Array.isArray(q.o)&&q.o.length===4&&Array.isArray(q.l)&&q.l.length).map(q=>{const p=PYQP[q.p]||{};const src=`SSC MTS 2023 · ${pyqDate(p.date)} · ${p.slot||''} shift · ${q.n}`;
+  PYQ=((d&&d.qs)||[]).filter(q=>q&&Array.isArray(q.o)&&q.o.length===4&&Array.isArray(q.l)&&q.l.length).map(q=>{const p=PYQP[q.p]||{};const src=`SSC MTS ${String(p.date||'').slice(0,4)} · ${pyqDate(p.date)} · ${p.slot||''} shift · ${q.n}`;
     return{id:'pyq-'+q.p+'-'+String(q.n).replace(/\s+/g,''),s:String(q.s),pyq:q.l.map(String),src,short:!!q.short,q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||'')+' (Real question: '+src+'.'+(q.short?' Long question shortened; options as in the paper.':'')+')'}});
   try{drawAudio()}catch(e){}try{drawPX()}catch(e){}}).catch(()=>{});
 getData('indiamap.json').then(r=>r.json()).then(d=>{if(d&&d.states&&Array.isArray(d.places)){IMAP=d;try{drawPX()}catch(e){}}}).catch(()=>{});
@@ -2404,7 +2404,7 @@ function mapAsk(p){return p.k==='river'?`Where does it rise? <b>${esc(p.n)}</b> 
 function mapNext(){const P=IMAP.places.filter(p=>mapKind==='all'||p.k===mapKind);const F=P.filter(p=>!mapLast.includes(p.n));const L=F.length?F:P;mapQ=L[Math.floor(Math.random()*L.length)];mapLast=[mapQ.n].concat(mapLast).slice(0,15);mapAns=null}
 function drawPX(){const el=$('pxBox');if(!el)return;let h='';
   if(PYQ.length){const np=Object.keys(PYQP).length;const sub=['GA','English','Quant','Reasoning'].map(s=>[s,PYQ.filter(q=>q.s===s).length]).filter(x=>x[1]);
-    h+=`<div class="panel" style="margin-bottom:20px;border-top:4px solid #1d4ed8"><h2>Past MTS questions</h2><p class="small" style="margin-top:-6px">${PYQ.length} real questions from ${np} papers of SSC MTS 2023. Each class that has some also shows a 📝 button in Audio Schedule.</p><div class="chips" style="margin:0">${sub.map(([s,n])=>`<button class="chip" data-pxs="${s}">${esc(SL(s))} (${n})</button>`).join('')}<button class="chip" data-pxs="all">10 mixed</button></div></div>`}
+    h+=`<div class="panel" style="margin-bottom:20px;border-top:4px solid #1d4ed8"><h2>Past MTS questions</h2><p class="small" style="margin-top:-6px">${PYQ.length} real questions from ${np} papers of SSC MTS ${[...new Set(Object.values(PYQP).map(p=>String(p.date||'').slice(0,4)).filter(Boolean))].sort().join(' and ')}. Each class that has some also shows a 📝 button in Audio Schedule.</p><div class="chips" style="margin:0">${sub.map(([s,n])=>`<button class="chip" data-pxs="${s}">${esc(SL(s))} (${n})</button>`).join('')}<button class="chip" data-pxs="all">10 mixed</button></div></div>`}
   if(IMAP){const P=IMAP.places,cnt=k=>P.filter(p=>p.k===k).length,S=IMAP.states;
     if(mapMode==='quiz'&&(!mapQ||(mapKind!=='all'&&mapQ.k!==mapKind)))mapNext();
     const cols=Math.max(...Object.values(S).map(v=>v.x))+1,rows=Math.max(...Object.values(S).map(v=>v.y))+1;

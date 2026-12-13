@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-13",
- "note": "Real SSC MTS questions. Each one is from a 2023 MTS & Havaldar paper (date and shift shown), taken from the candidate response sheets of SSC's own answer keys. The sheets do not mark answers, so the answers here were worked out and checked by us. 'Shortened' means the long question was cut short; the options are as in the paper. Quant and Reasoning questions in these papers were pictures, so only a few are here.",
+ "note": "Real SSC MTS questions from SSC MTS & Havaldar 2023 (Sept 2023) and 2024 (Oct–Nov 2024) papers, date and shift shown, taken from the candidate response sheets of SSC's own answer keys. The sheets do not mark the right answer, so the answers here were worked out and checked by us; questions we could not be sure of are left out. 'Shortened' means a long question was cut short; the options are as in the paper. Questions that are pictures are left out. No real 2025 paper (exam held Feb 2026) has been released yet, so none is here.",
  "papers": {
   "m0906a": {
    "exam": "SSC MTS & Havaldar 2023",
@@ -31,6 +31,48 @@
    "date": "2023-09-13",
    "slot": "4–6 PM",
    "src": "https://download.oliveboard.in/pdf/24-MTS-13-09-2023-Evening-Shift.pdf"
+  },
+  "m241023a": {
+   "exam": "SSC MTS & Havaldar 2024",
+   "date": "2024-10-23",
+   "slot": "9–11 AM",
+   "src": "https://download.oliveboard.in/pdf/23rd-october-2024-shift.pdf"
+  },
+  "m241023b": {
+   "exam": "SSC MTS & Havaldar 2024",
+   "date": "2024-10-23",
+   "slot": "12:30–2:30 PM",
+   "src": "https://download.oliveboard.in/pdf/Shift-2.pdf"
+  },
+  "m241023c": {
+   "exam": "SSC MTS & Havaldar 2024",
+   "date": "2024-10-23",
+   "slot": "4–5:30 PM",
+   "src": "https://download.oliveboard.in/pdf/EN_SSC_MTS_2024_Official_Question_Papers_65_sets_23-10-2024_S3-min.pdf"
+  },
+  "m241104a": {
+   "exam": "SSC MTS & Havaldar 2024",
+   "date": "2024-11-04",
+   "slot": "9–11 AM",
+   "src": "https://download.oliveboard.in/pdf/4th-November-2024-Shift-1.pdf"
+  },
+  "m0906b": {
+   "exam": "SSC MTS & Havaldar 2023",
+   "date": "2023-09-06",
+   "slot": "12:30–2:30 PM",
+   "src": "https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/39ce5a90-9aeb-41d6-b33c-2865161c8d7e.pdf"
+  },
+  "m0904b": {
+   "exam": "SSC MTS & Havaldar 2023",
+   "date": "2023-09-04",
+   "slot": "12:30–2:30 PM",
+   "src": "https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/1b2c538b-26c6-4e61-9436-464d310d2cd2.pdf"
+  },
+  "m0901c": {
+   "exam": "SSC MTS & Havaldar 2023",
+   "date": "2023-09-01",
+   "slot": "4–6 PM",
+   "src": "https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/e5d92c75-14cd-47b7-9ad6-45eaa6fc2364.pdf"
   }
  },
  "qs": [
@@ -2463,6 +2505,3390 @@
    "a": 3,
    "e": "MFIs serve poor and disadvantaged people.",
    "short": 1
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 1",
+   "l": [
+    "GA57"
+   ],
+   "s": "GA",
+   "q": "The Zaskar and the Nubra are tributaries of which river?",
+   "o": [
+    "Indus",
+    "Ganga",
+    "Kaveri",
+    "Mahanadi"
+   ],
+   "a": 0,
+   "e": "Zanskar and Nubra (via Shyok) join the Indus in Ladakh."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 2",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "'Once a Dancer' is the autobiography of ________________.",
+   "o": [
+    "Sudha Chandran",
+    "Audrey Hepburn",
+    "Yamini Krishnamurthy",
+    "Allegra Kent"
+   ],
+   "a": 3,
+   "e": "Once a Dancer (1997) is the autobiography of American ballerina Allegra Kent."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 3",
+   "l": [
+    "GA21"
+   ],
+   "s": "GA",
+   "q": "In February 2024, who was sworn in as the first woman Chief Justice of the Uttarakhand High Court?",
+   "o": [
+    "Sujata Manohar",
+    "Gyan Sudha Mishra",
+    "Ranjana Desai",
+    "Ritu Bahri"
+   ],
+   "a": 3,
+   "e": "Justice Ritu Bahri took oath on 4 February 2024."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 4",
+   "l": [
+    "GA8"
+   ],
+   "s": "GA",
+   "q": "Which chronicler of the medieval age recognised that Raziyya was more able and qualified than all her brothers?",
+   "o": [
+    "Taj-ud-din",
+    "Minhaj-i-Siraj",
+    "Muhammad Junaidi",
+    "Fakhrul-Mulk-Isami"
+   ],
+   "a": 1,
+   "e": "Minhaj-i-Siraj, author of Tabaqat-i-Nasiri, praised Razia."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 5",
+   "l": [
+    "GA71"
+   ],
+   "s": "GA",
+   "q": "In which of the following states is Aoleang Monyü celebrated, which is an ancient spring festival celebrated by all Konyaks in the month of April?",
+   "o": [
+    "Telangana",
+    "Bihar",
+    "Odisha",
+    "Nagaland"
+   ],
+   "a": 3,
+   "e": "Aoleang is the spring festival of the Konyak Nagas of Mon district, Nagaland."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 6",
+   "l": [
+    "GA21"
+   ],
+   "s": "GA",
+   "q": "Which Article of the Indian Constitution has provisions for the appointment of High Court Judges?",
+   "o": [
+    "Article 217",
+    "Article 119",
+    "Article 252",
+    "Article 202"
+   ],
+   "a": 0,
+   "e": "Article 217: appointment and conditions of office of High Court judges."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 7",
+   "l": [
+    "GA62"
+   ],
+   "s": "GA",
+   "q": "Which of the following is an example of a private sector Industry?",
+   "o": [
+    "Steel Authority of India Limited",
+    "Bharat Heavy Electricals Limited",
+    "Tata Iron and Steel Company",
+    "Life Insurance Corporation"
+   ],
+   "a": 2,
+   "e": "TISCO is owned by the Tata group; SAIL, BHEL and LIC are government owned."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 8",
+   "l": [
+    "GA49"
+   ],
+   "s": "GA",
+   "q": "JJ Thomson is known for developing which model in 1898?",
+   "o": [
+    "Gold foil model",
+    "Plum pudding model",
+    "Double-slit model",
+    "Oil drop model"
+   ],
+   "a": 1,
+   "e": "Thomson's plum pudding model: electrons stuck in a positive sphere. Gold foil was Rutherford, oil drop was Millikan."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 9",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "'Dashain' and 'Tihar' are popular festivals of which neighbouring country of India?",
+   "o": [
+    "Bangladesh",
+    "Sri Lanka",
+    "Nepal",
+    "Pakistan"
+   ],
+   "a": 2,
+   "e": "Dashain and Tihar are the biggest festivals of Nepal."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 10",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Which of the following countries won the maximum number of T20 Women's Cricket World Cup titles?",
+   "o": [
+    "India",
+    "England",
+    "West Indies",
+    "Australia"
+   ],
+   "a": 3,
+   "e": "Australia has won the Women's T20 World Cup the most times (six)."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 11",
+   "l": [
+    "GA71"
+   ],
+   "s": "GA",
+   "q": "Which of the following Indian tribal dances is prevalent in the Araku Valley near Visakhapatnam?",
+   "o": [
+    "Bagurumba",
+    "Dhimsa",
+    "Jhumur",
+    "Bardo Chham"
+   ],
+   "a": 1,
+   "e": "Dhimsa is the tribal dance of the Araku Valley, Andhra Pradesh."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 12",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Which track and field event has a water jump?",
+   "o": [
+    "Hurdles running",
+    "Decathlon",
+    "Cross country running",
+    "Steeplechase"
+   ],
+   "a": 3,
+   "e": "The 3000 m steeplechase has barriers and a water jump."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 13",
+   "l": [
+    "GA38"
+   ],
+   "s": "GA",
+   "q": "If after being bitten by a mosquito, the person is detected as being malaria positive, which of the following will hold true?",
+   "o": [
+    "The person did not have a balanced diet.",
+    "The mosquito was carrying plasmodium.",
+    "The mosquito was suffering from malaria.",
+    "The person was not vaccinated as a child."
+   ],
+   "a": 1,
+   "e": "The female Anopheles mosquito only carries the Plasmodium parasite; it does not suffer from malaria."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 14",
+   "l": [
+    "GA19"
+   ],
+   "s": "GA",
+   "q": "Right of a prisoner to speedy trial will be categorised in which of the following Fundamental Rights?",
+   "o": [
+    "Right to Life",
+    "Right against Exploitation",
+    "Right to Constitutional Remedies",
+    "Right to Equality"
+   ],
+   "a": 0,
+   "e": "The Supreme Court (Hussainara Khatoon case) read speedy trial into Article 21, right to life."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 15",
+   "l": [
+    "GA66"
+   ],
+   "s": "GA",
+   "q": "Which of the following is NOT the principle laid down by the OECD about budgetary governance?",
+   "o": [
+    "Design the capital budgeting framework to meet national development needs.",
+    "It does not allow the citizen to participate in budgetary debates.",
+    "Alignment of budgets with medium-term strategic priorities of the government.",
+    "The execution of the budget must be proactively planned, managed, and monitored."
+   ],
+   "a": 1,
+   "e": "OECD principles call for an open, inclusive budget debate, so keeping citizens out is not one of them."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 16",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "Epic Poem, Savitri, described by its author as 'A Legend and a Symbol', was written by _____.",
+   "o": [
+    "Aurobindo Ghosh",
+    "Mahatma Phule",
+    "Bal Gangadhar Tilak",
+    "Baba Saheb Ambedkar"
+   ],
+   "a": 0,
+   "e": "Savitri: A Legend and a Symbol is Sri Aurobindo's epic poem."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 17",
+   "l": [
+    "GA54"
+   ],
+   "s": "GA",
+   "q": "All natural earthquakes take place in the:",
+   "o": [
+    "Asthenosphere",
+    "Biosphere",
+    "Lithosphere",
+    "Hydrosphere"
+   ],
+   "a": 2,
+   "e": "Natural earthquakes happen in the lithosphere, the rigid outer layer (up to about 200 km)."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 18",
+   "l": [
+    "Extra15"
+   ],
+   "s": "GA",
+   "q": "Carnatic singer Bombay Jayashri has been selected for which music award in 2023?",
+   "o": [
+    "Sangeetha Choodamani",
+    "Sangeetha Kalasikhamani",
+    "Sangita Kalanidhi",
+    "Sangeetha Kalasarathy"
+   ],
+   "a": 2,
+   "e": "The Madras Music Academy chose Bombay Jayashri for the Sangita Kalanidhi 2023."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 19",
+   "l": [
+    "GA4"
+   ],
+   "s": "GA",
+   "q": "In which of the following years did Alexander invade Punjab and in which of the following years did he die?",
+   "o": [
+    "320 BC and 323 BC",
+    "323 BC and 328 BC",
+    "326 BC and 323 BC",
+    "326 BC and 327 BC"
+   ],
+   "a": 2,
+   "e": "Alexander fought Porus at the Hydaspes in 326 BC and died at Babylon in 323 BC."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 20",
+   "l": [
+    "GA17"
+   ],
+   "s": "GA",
+   "q": "Which of the following Acts provided for a system of tribunals and a ban on strikes?",
+   "o": [
+    "The Trade Disputes Act, 1929",
+    "Government of India Act, 1912",
+    "Indian Partnership Act, 1932",
+    "Age of Consent Act, 1891"
+   ],
+   "a": 0,
+   "e": "The Trade Disputes Act 1929 set up courts of inquiry and boards and curbed strikes."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 21",
+   "l": [
+    "GA4"
+   ],
+   "s": "GA",
+   "q": "Who excavated the Chira Tope stupa at Taxila?",
+   "o": [
+    "James Mill",
+    "Alexander Cunningham",
+    "John Marshall",
+    "James Princip"
+   ],
+   "a": 2,
+   "e": "Sir John Marshall excavated Taxila, including the Dharmarajika (Chir Tope) stupa."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 22",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "According to the Census of India 2011, what is the population density of India?",
+   "o": [
+    "382/km2",
+    "388/km2",
+    "360/km2",
+    "375/km2"
+   ],
+   "a": 0,
+   "e": "Census 2011: 382 persons per sq km."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 24",
+   "l": [
+    "GA26"
+   ],
+   "s": "GA",
+   "q": "Which specific chemical can be applied to achieve staining of chromosomes?",
+   "o": [
+    "Acetocarmine",
+    "Methanol",
+    "Ethanol",
+    "Hydrochloric acid"
+   ],
+   "a": 0,
+   "e": "Acetocarmine stains chromosomes red in onion root tip slides."
+  },
+  {
+   "p": "m241023a",
+   "n": "GA 25",
+   "l": [
+    "Extra3"
+   ],
+   "s": "GA",
+   "q": "iGOT Karmayogi is an integrated online training platform to provide continuous learning opportunities to ______________ in order to upgrade their skills.",
+   "o": [
+    "Lawyers",
+    "Journalists",
+    "Individual Civil Service Officials",
+    "Unorganised Workers"
+   ],
+   "a": 2,
+   "e": "iGOT Karmayogi (Mission Karmayogi) trains government civil servants."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 1",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "The famous novel 'The house of blue mangoes' is written by:",
+   "o": [
+    "Anees Salim",
+    "David Davidar",
+    "Shashi Tharoor",
+    "Romila Thapar"
+   ],
+   "a": 1,
+   "e": "The House of Blue Mangoes (2002) is by David Davidar."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 2",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "What is the name of the German Chancellor who visited India in February 2023?",
+   "o": [
+    "Angela Markel",
+    "Willy Brandt",
+    "Olaf Scholz",
+    "Wilhem Steinberg"
+   ],
+   "a": 2,
+   "e": "Olaf Scholz visited India on 25–26 February 2023."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 3",
+   "l": [
+    "GA49"
+   ],
+   "s": "GA",
+   "q": "Which of the following statements are correct postulates of Dalton's atomic theory? A. All matter is made up of atoms. These atoms participate in chemical reactions. B. Atoms might be created or destroyed during a chemical reaction. C. Atoms of different elements vary in mass and chemical properties. D. Compounds are combination of atoms in the ratio of whole or fractional numbers. E. A compound will always have constant relative number and kind of atoms.",
+   "o": [
+    "B, D, E",
+    "B, C, D",
+    "A, C, E",
+    "A, B, D"
+   ],
+   "a": 2,
+   "e": "Dalton: atoms are neither created nor destroyed (B wrong) and combine in small whole-number ratios (D wrong). So A, C, E."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 4",
+   "l": [
+    "GA60"
+   ],
+   "s": "GA",
+   "q": "Atmospheric temperature usually decreases with altitude, but sometimes this phenomenon gets reversed in the troposphere. This phenomenon is known as _________.",
+   "o": [
+    "Temperature Convection",
+    "Temperature Inversion",
+    "Global Warming",
+    "Adiabatic Lapse Rate"
+   ],
+   "a": 1,
+   "e": "When temperature rises with height instead of falling, it is temperature inversion."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 5",
+   "l": [
+    "GA58"
+   ],
+   "s": "GA",
+   "q": "The Tunga and Bhadra are tributaries of which river?",
+   "o": [
+    "Krishna",
+    "Godavari",
+    "Tapti",
+    "Narmada"
+   ],
+   "a": 0,
+   "e": "Tunga and Bhadra form the Tungabhadra, a tributary of the Krishna."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 6",
+   "l": [
+    "GA18"
+   ],
+   "s": "GA",
+   "q": "When did India declare itself a Sovereign, Democratic and Republic state with the adoption of the Constitution?",
+   "o": [
+    "15 August 1947",
+    "2 October 1949",
+    "14 November 1952",
+    "26 January 1950"
+   ],
+   "a": 3,
+   "e": "The Constitution came into force on 26 January 1950."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 7",
+   "l": [
+    "GA73"
+   ],
+   "s": "GA",
+   "q": "Diwan-i-Am, containing the marble canopy ornamented with beautiful panels of pietra dura work, is a part of which monument?",
+   "o": [
+    "Red Fort",
+    "Bibi ka Makbara",
+    "Humayun Tomb",
+    "Taj Mahal"
+   ],
+   "a": 0,
+   "e": "The Diwan-i-Am of the Red Fort, Delhi, has the marble throne canopy with pietra dura panels."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 8",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "As per the World Happiness Index 2023, which of the following countries secured the highest rank?",
+   "o": [
+    "Nepal",
+    "Sri Lanka",
+    "Bangladesh",
+    "Pakistan"
+   ],
+   "a": 0,
+   "e": "World Happiness Report 2023: Nepal 78th, Pakistan 108th, Sri Lanka 112th, Bangladesh 118th."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 9",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Who among the following founded his Kuchipudi Art Academy at Madras in 1963?",
+   "o": [
+    "Raja Reddy",
+    "Kamalakar Kameshwar Rao",
+    "Vempati Chinna Satyam",
+    "Lakshmi Narayan Shastri"
+   ],
+   "a": 2,
+   "e": "Vempati Chinna Satyam set up the Kuchipudi Art Academy in Madras in 1963."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 10",
+   "l": [
+    "GA5"
+   ],
+   "s": "GA",
+   "q": "The famous Sanskrit grammar book 'Mahabhasya' was written by:",
+   "o": [
+    "Bharatmuni",
+    "Vedvyas",
+    "Patanjali",
+    "Panini"
+   ],
+   "a": 2,
+   "e": "Patanjali wrote the Mahabhashya, a commentary on Panini's Ashtadhyayi."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 11",
+   "l": [
+    "GA10"
+   ],
+   "s": "GA",
+   "q": "Who among the following Portuguese travellers visited the Vijayanagar empire during the reign of Krishnadevaraya?",
+   "o": [
+    "Nicolo de Conti",
+    "Athanasius Nikitin",
+    "Domingo Paes",
+    "Ludovico de Varthema"
+   ],
+   "a": 2,
+   "e": "Domingo Paes came in Krishnadevaraya's time. Nicolo de Conti was Italian, Nikitin Russian."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 12",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "The 2011 census was the ____________ official survey conducted in India.",
+   "o": [
+    "18th",
+    "16th",
+    "14th",
+    "15th"
+   ],
+   "a": 3,
+   "e": "2011 was India's 15th census (the 7th after Independence)."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 13",
+   "l": [
+    "Extra16"
+   ],
+   "s": "GA",
+   "q": "As on February 2024, who among the following is the Union Minister for Ports, Shipping and Waterways?",
+   "o": [
+    "Prahlad Joshi",
+    "Sarbananda Sonowal",
+    "Hardeep Singh Puri",
+    "Giraj Singh"
+   ],
+   "a": 1,
+   "e": "Sarbananda Sonowal holds Ports, Shipping and Waterways."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 14",
+   "l": [
+    "GA31"
+   ],
+   "s": "GA",
+   "q": "If the Glycemic Index (GI) of a specific food is from 70 to 100, then the type of that food is:",
+   "o": [
+    "Extremely low-GI food",
+    "High-GI food",
+    "Medium-GI food",
+    "Low-GI food"
+   ],
+   "a": 1,
+   "e": "GI 70 or more is high, 56–69 medium, 55 or less low."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 15",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "In the final match of the Asian Games _________ held in Jakarta, Indonesia, India secured gold by defeating South Korea with a score of 2-1 in football.",
+   "o": [
+    "1958",
+    "1970",
+    "1962",
+    "1966"
+   ],
+   "a": 2,
+   "e": "India won football gold at the 1962 Jakarta Asian Games, beating South Korea 2-1."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 16",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "'Alarippu' is the first dance item of which of the following Indian classical dance forms?",
+   "o": [
+    "Odissi",
+    "Bharatanatyam",
+    "Kathakali",
+    "Kuchipudi"
+   ],
+   "a": 1,
+   "e": "A Bharatanatyam recital opens with Alarippu."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 17",
+   "l": [
+    "GA21"
+   ],
+   "s": "GA",
+   "q": "As per the Constitution of India, every Governor, before entering upon his office, will make and subscribe an oath in the presence of the ________.",
+   "o": [
+    "President",
+    "Chief Minister",
+    "Chief Justice of India",
+    "Chief Justice of the High Court"
+   ],
+   "a": 3,
+   "e": "Article 159: the Governor takes oath before the Chief Justice of the state High Court."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 18",
+   "l": [
+    "GA27"
+   ],
+   "s": "GA",
+   "q": "Which of the following characteristics was used by Aristotle to classify animals?",
+   "o": [
+    "Specialised organs",
+    "Habitat",
+    "Photosynthesis",
+    "Types of body cells"
+   ],
+   "a": 1,
+   "e": "Aristotle grouped animals by where they lived: land, water, air."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 19",
+   "l": [
+    "GA23"
+   ],
+   "s": "GA",
+   "q": "The 'Secular' word in the Indian Constitution was added to the constitution by __________ Constitutional Amendment Act.",
+   "o": [
+    "42nd",
+    "46th",
+    "48th",
+    "44th"
+   ],
+   "a": 0,
+   "e": "The 42nd Amendment (1976) added Socialist, Secular and Integrity to the Preamble."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 20",
+   "l": [
+    "Extra15"
+   ],
+   "s": "GA",
+   "q": "Hariharan was conferred the Padma Shri in 2004 for his contribution to which of the following fields?",
+   "o": [
+    "Medicine",
+    "Civil Service",
+    "Sports",
+    "Art - Music"
+   ],
+   "a": 3,
+   "e": "Singer Hariharan got the Padma Shri in 2004 for music."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 21",
+   "l": [
+    "GA60"
+   ],
+   "s": "GA",
+   "q": "Which of the following is a crop grown in Rabi season in India?",
+   "o": [
+    "Rice",
+    "Wheat",
+    "Maize",
+    "Soyabean"
+   ],
+   "a": 1,
+   "e": "Wheat is the main Rabi (winter) crop; rice, maize and soyabean are Kharif."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 22",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "In badminton, how high above the ground is the net positioned at the centre?",
+   "o": [
+    "5.5 feet",
+    "5 feet",
+    "4 feet",
+    "6 feet"
+   ],
+   "a": 1,
+   "e": "The net is 5 ft at the centre and 5 ft 1 in at the posts."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 23",
+   "l": [
+    "GA15"
+   ],
+   "s": "GA",
+   "q": "In 1905, Hindus and Muslims tied 'Rakhi' on each other's hands to show their unity and their protest against the _________.",
+   "o": [
+    "Partition of Punjab",
+    "Rowlatt Act",
+    "Partition of Bengal",
+    "Morley-Minto Reforms"
+   ],
+   "a": 2,
+   "e": "On 16 October 1905 Tagore led Raksha Bandhan against the Partition of Bengal."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 24",
+   "l": [
+    "GA63"
+   ],
+   "s": "GA",
+   "q": "Which of the following are recognised as final goods while estimating the gross domestic product in India? a. Wheat purchased for making roti in a house b. Wheat purchased for making roti in a hotel c. Tea bags used to make tea in a house d. Tea bags used to make tea in a university hostel canteen",
+   "o": [
+    "Only b and d",
+    "Only a and c",
+    "Only b and c",
+    "Only a and b"
+   ],
+   "a": 1,
+   "e": "Bought by a household for its own use = final good. Used by a hotel or canteen to make something it sells = intermediate."
+  },
+  {
+   "p": "m241023b",
+   "n": "GA 25",
+   "l": [
+    "GA14"
+   ],
+   "s": "GA",
+   "q": "Who among the following social reformers established the 'Prarthana Samaj' in Bombay in 1876?",
+   "o": [
+    "Gopal Hari Deshmukh",
+    "Atmaram Pandurang",
+    "Ganesh Agarkar",
+    "Bal Gangadhar Tilak"
+   ],
+   "a": 1,
+   "e": "Atmaram Pandurang founded the Prarthana Samaj (most books give 1867), helped by M G Ranade."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 1",
+   "l": [
+    "Extra5"
+   ],
+   "s": "GA",
+   "q": "The condition when the amount of dissolved oxygen in a water body is alarmingly decreased is called:",
+   "o": [
+    "hypoxia",
+    "anoxia",
+    "hypothermia",
+    "acidification"
+   ],
+   "a": 0,
+   "e": "Low dissolved oxygen is hypoxia; anoxia means none at all."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 2",
+   "l": [
+    "GA63"
+   ],
+   "s": "GA",
+   "q": "Which among the following data was used to compute the estimates in the national Multidimensional Poverty Index (MPI) Baseline Report?",
+   "o": [
+    "National Census data",
+    "Economic Survey data",
+    "National Family Health Survey (NFHS-4)",
+    "Annual Employment-Unemployment Survey data"
+   ],
+   "a": 2,
+   "e": "NITI Aayog's baseline MPI (2021) used NFHS-4 (2015–16) data."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 3",
+   "l": [
+    "GA2"
+   ],
+   "s": "GA",
+   "q": "Which of the following statements is/are true about the Iron Age? 1 The establishment of large cities took place on the basis of sizeable surplus. 2 The ceramic associated with this age was Painted Grey Ware. 3 The Indus Valley Civilization flourished during the Iron Age",
+   "o": [
+    "Only 1",
+    "Only 2 and 3",
+    "All 1, 2 and 3",
+    "Only 1 and 2"
+   ],
+   "a": 3,
+   "e": "Iron Age (later Vedic) had PGW pottery and surplus-based towns; the Indus Valley was Bronze Age."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 5",
+   "l": [
+    "GA28"
+   ],
+   "s": "GA",
+   "q": "Match the columns. Column A (Plant Group) Column B (Example): i. Bryophyta a. Rose; ii. Pteridophyta b. Pine; iii. Gymnosperms c. Mosses; iv. Angiosperms d. Selaginella",
+   "o": [
+    "i-c, ii-d, iii-b, iv-a",
+    "i-c, ii-d, iii-a, iv-b",
+    "i-d, ii-c, iii-b, iv-a",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "a": 0,
+   "e": "Bryophyta–mosses, Pteridophyta–Selaginella, Gymnosperms–pine, Angiosperms–rose."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 6",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "Running for My Life: One Lost Boy's Journey from the Killing Fields of Sudan to the Olympic Games, an autobiography depicting the struggle for life to success in life, is written by who among the following personalities?",
+   "o": [
+    "Jesse Owens",
+    "Lopez Lomong",
+    "Noah Lyles",
+    "Arnold Palmer"
+   ],
+   "a": 1,
+   "e": "Lopez Lomong, a lost boy of Sudan who ran for the USA."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 7",
+   "l": [
+    "GA17"
+   ],
+   "s": "GA",
+   "q": "The All-India Kisan Sabha was founded in Lucknow in April _______ with Swami Sahjanand Saraswati as the president.",
+   "o": [
+    "1937",
+    "1934",
+    "1936",
+    "1935"
+   ],
+   "a": 2,
+   "e": "All India Kisan Sabha: Lucknow, April 1936."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 8",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "In badminton, how high above the ground is the net positioned at the edges?",
+   "o": [
+    "5.1 feet",
+    "5.2 feet",
+    "5.3 feet",
+    "5.4 feet"
+   ],
+   "a": 0,
+   "e": "At the posts the net is 1.55 m (5 ft 1 in); at the centre 5 ft."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 9",
+   "l": [
+    "Extra3"
+   ],
+   "s": "GA",
+   "q": "Kudumbashree is a poverty eradication and women empowerment programme. In which state of India does this programme operate?",
+   "o": [
+    "Andhra Pradesh",
+    "Kerala",
+    "Karnataka",
+    "Tamil Nadu"
+   ],
+   "a": 1,
+   "e": "Kudumbashree is Kerala's mission, started in 1998."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 10",
+   "l": [
+    "GA9"
+   ],
+   "s": "GA",
+   "q": "Who among the following musicians was a member of Navratnas of Akbar?",
+   "o": [
+    "Naubat Khan",
+    "Amir Khusrau",
+    "Tansen",
+    "Nizamuddin Auliya"
+   ],
+   "a": 2,
+   "e": "Tansen was one of Akbar's nine gems."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 11",
+   "l": [
+    "GA39"
+   ],
+   "s": "GA",
+   "q": "What is the specific field of study focused on examining extinct animals?",
+   "o": [
+    "Glaciology",
+    "Palaeontology",
+    "Gemology",
+    "Economic geology"
+   ],
+   "a": 1,
+   "e": "Palaeontology studies fossils of extinct life."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 12",
+   "l": [
+    "GA19"
+   ],
+   "s": "GA",
+   "q": "Under which of the following Articles is Right to Equality mentioned?",
+   "o": [
+    "Articles 10–12",
+    "Articles 19–22",
+    "Articles 14-18",
+    "Articles 1-4"
+   ],
+   "a": 2,
+   "e": "Right to Equality: Articles 14 to 18."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 13",
+   "l": [
+    "GA70"
+   ],
+   "s": "GA",
+   "q": "The Sun Temple at Konark, the Khajuraho Temple in Madhya Pradesh and the recently constructed Ram Temple in Ayodhya are examples of temples designed in which style of temple architecture?",
+   "o": [
+    "Nagara",
+    "Dravida",
+    "Hoysala",
+    "Vesara"
+   ],
+   "a": 0,
+   "e": "All three are North Indian Nagara style."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 14",
+   "l": [
+    "GA21"
+   ],
+   "s": "GA",
+   "q": "Who among the following appoints the Acting Chief Justice in the absence of the Chief Justice of India?",
+   "o": [
+    "Senior most Judge of the Supreme Court",
+    "Prime Minister",
+    "President",
+    "Council of Ministers"
+   ],
+   "a": 2,
+   "e": "Article 126: the President appoints an acting Chief Justice."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 15",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Which Indian classical dance form has composition in Meitei language?",
+   "o": [
+    "Sattriya",
+    "Chhau",
+    "Manipuri",
+    "Bharatanatyam"
+   ],
+   "a": 2,
+   "e": "Manipuri dance songs are in Meitei (Manipuri)."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 16",
+   "l": [
+    "GA17"
+   ],
+   "s": "GA",
+   "q": "Which of the following leaders died after being hit by sticks while protesting against the Simon Commission?",
+   "o": [
+    "Bal Gangadhar Tilak",
+    "Lala Lajpat Rai",
+    "Bhagat Singh",
+    "Chandra Shekhar Azad"
+   ],
+   "a": 1,
+   "e": "Lala Lajpat Rai was lathi-charged at Lahore in 1928 and died soon after."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 17",
+   "l": [
+    "GA78",
+    "Extra15"
+   ],
+   "s": "GA",
+   "q": "Padma Shri awardee (2023) Guru K Kalyanasundaram Pillai is an exponent of which of the following classical dance genres?",
+   "o": [
+    "Bharatnatyam",
+    "Sattriya",
+    "Kathak",
+    "Kathakali"
+   ],
+   "a": 0,
+   "e": "Guru K Kalyanasundaram Pillai is a Bharatanatyam guru (Thanjavur style)."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 18",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "In which of the following years was India the host of Women's T20 World Cup Cricket?",
+   "o": [
+    "2016",
+    "2010",
+    "2012",
+    "2014"
+   ],
+   "a": 0,
+   "e": "India hosted the 2016 Women's T20 World Cup."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 19",
+   "l": [
+    "GA66"
+   ],
+   "s": "GA",
+   "q": "In Union Budget 2023-24, an aspirational Blocks Programme covering how many blocks has been launched?",
+   "o": [
+    "500",
+    "300",
+    "450",
+    "250"
+   ],
+   "a": 0,
+   "e": "Budget 2023-24 launched the Aspirational Blocks Programme for 500 blocks."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 20",
+   "l": [
+    "GA51"
+   ],
+   "s": "GA",
+   "q": "Which of the following represents the chemical formula for sulphur hexafluoride?",
+   "o": [
+    "S2F6",
+    "SF6",
+    "S6F",
+    "SF2"
+   ],
+   "a": 1,
+   "e": "Hexa = six fluorine atoms on one sulphur: SF6."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 21",
+   "l": [
+    "GA10"
+   ],
+   "s": "GA",
+   "q": "The founder of Bahmani kingdom who assumed the title of 'Alauddin Hasan Bahman Shah' was _________.",
+   "o": [
+    "Hasan Gangu",
+    "Feroz Shah Bahmani",
+    "Muhammad Shah",
+    "Ahmad Shah"
+   ],
+   "a": 0,
+   "e": "Hasan Gangu founded the Bahmani kingdom in 1347."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 22",
+   "l": [
+    "Extra3"
+   ],
+   "s": "GA",
+   "q": "'NISHTHA' stands for ____________.",
+   "o": [
+    "National Initiative for School Heads' and Teachers' Holistic Advancement",
+    "National Inauguration for School Heads' and Teachers' Holistic Advancement",
+    "National Inauguration for School Heads' and Teachers' Holistic Assessment",
+    "National Initiative for School Heads' and Teachers' Holistic Assessment"
+   ],
+   "a": 0,
+   "e": "NISHTHA is a teacher training programme: National Initiative for School Heads' and Teachers' Holistic Advancement."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 23",
+   "l": [
+    "GA55"
+   ],
+   "s": "GA",
+   "q": "A famous hill station 'Ranikhet' is located on which mountain?",
+   "o": [
+    "Eastern Ghats",
+    "Himalaya",
+    "Western Ghats",
+    "Aravali"
+   ],
+   "a": 1,
+   "e": "Ranikhet is in the Kumaon Himalaya, Uttarakhand."
+  },
+  {
+   "p": "m241023c",
+   "n": "GA 24",
+   "l": [
+    "GA60"
+   ],
+   "s": "GA",
+   "q": "Which type of tea in large amount is exported from India to importing countries?",
+   "o": [
+    "Black tea",
+    "Herbal tea",
+    "Green tea",
+    "Regular tea"
+   ],
+   "a": 0,
+   "e": "Most of India's tea exports are black tea."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 1",
+   "l": [
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "Select the correct spelling of the underlined word in the given sentence. The princepal of the college announced his early retirement today.",
+   "o": [
+    "princepil",
+    "princeaple",
+    "principal",
+    "principel"
+   ],
+   "a": 2,
+   "e": "Principal = head of a college."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 2",
+   "l": [
+    "Extra4"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate ANTONYM of the highlighted word in the given sentence. The negotiations were conducted in an amicable atmosphere, leading to a peaceful resolution.",
+   "o": [
+    "Serene",
+    "Cordial",
+    "Hostile",
+    "Agreeable"
+   ],
+   "a": 2,
+   "e": "Amicable means friendly; the opposite is hostile."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 4",
+   "l": [
+    "English48"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate meaning of the underlined word in the given sentence. A conscious understanding of the environmental issues can bring positive changes in human life.",
+   "o": [
+    "Reflex",
+    "Mechanical",
+    "Beware",
+    "Mindful"
+   ],
+   "a": 3,
+   "e": "Conscious here means aware, mindful."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 6",
+   "l": [
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "Rectify the error in the given sentence by selecting the correct spelling from the options provided. The chord of my voilin is not tuned properly.",
+   "o": [
+    "violin",
+    "wiolin",
+    "voilen",
+    "woilin"
+   ],
+   "a": 0,
+   "e": "Correct spelling: violin."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 7",
+   "l": [
+    "English8"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate degree of comparison to fill in the blank. Hunny is _____ person in his family.",
+   "o": [
+    "more taller",
+    "tall",
+    "taller",
+    "the tallest"
+   ],
+   "a": 3,
+   "e": "Comparing with the whole family needs the superlative: the tallest."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 8",
+   "l": [
+    "English54"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate option to fill in the blank. She _______ to be understood by the society.",
+   "o": [
+    "sought",
+    "hunted",
+    "chased",
+    "looked"
+   ],
+   "a": 0,
+   "e": "Sought to = tried to."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 9",
+   "l": [
+    "Extra4"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate ANTONYM of the given word. Harmony",
+   "o": [
+    "Unity",
+    "Concord",
+    "Accord",
+    "Discord"
+   ],
+   "a": 3,
+   "e": "Harmony is agreement; the opposite is discord."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 10",
+   "l": [
+    "English40"
+   ],
+   "s": "English",
+   "q": "If someone mentions that 'the ball is in your court', what does this idiom imply?",
+   "o": [
+    "It's time for a break.",
+    "It's time to play a sport.",
+    "It's your turn to make a decision or take action.",
+    "It's a reference to tennis."
+   ],
+   "a": 2,
+   "e": "The ball is in your court = now it is your move."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 11",
+   "l": [
+    "English19"
+   ],
+   "s": "English",
+   "q": "Identify the segment that contains a grammatical error. I have been / looking by my / cream sweater for / a few weeks now.",
+   "o": [
+    "cream sweater for",
+    "a few weeks now",
+    "looking by my",
+    "I have been"
+   ],
+   "a": 2,
+   "e": "It should be 'looking for my'."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 12",
+   "l": [
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "Select the INCORRECTLY spelt word.",
+   "o": [
+    "lascivious",
+    "navigate",
+    "tangible",
+    "rhetericol"
+   ],
+   "a": 3,
+   "e": "Correct spelling: rhetorical."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 13",
+   "l": [
+    "English40"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate meaning of the given idiom. Rain cats and dogs",
+   "o": [
+    "Do something unplanned",
+    "Raining heavily",
+    "Doing something pointless",
+    "Very rarely"
+   ],
+   "a": 1,
+   "e": "Raining cats and dogs = raining very heavily."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 14",
+   "l": [
+    "English17"
+   ],
+   "s": "English",
+   "q": "Select the option that contains an error. It was an interesting chat with an European gymnast that changed my mindset towards the sport.",
+   "o": [
+    "my mindset towards the sport",
+    "It was an interesting",
+    "an European gymnast that changed",
+    "chat with"
+   ],
+   "a": 2,
+   "e": "European starts with a 'yu' sound, so 'a European'."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 15",
+   "l": [
+    "English48"
+   ],
+   "s": "English",
+   "q": "Which of the following options is similar in meaning to the given word? Pensive",
+   "o": [
+    "Tired",
+    "Troubled",
+    "Thoughtful",
+    "Talkative"
+   ],
+   "a": 2,
+   "e": "Pensive = deep in thought."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 16",
+   "l": [
+    "English8"
+   ],
+   "s": "English",
+   "q": "Select the correct option of the given sentence. Vishnu is the more courageous than all other boys in the class.",
+   "o": [
+    "Vishnu is much more courageous than all other boys in the class.",
+    "Vishnu is most courageous than all other boys in the class.",
+    "Vishnu is more courageous than all other boys in the class.",
+    "Vishnu is the most courageous than all other boys in the class."
+   ],
+   "a": 2,
+   "e": "Comparative with 'than all other' takes 'more' with no 'the'."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 17",
+   "l": [
+    "English54"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate option to fill in the blank. The speaker requested the audience to pay _________.",
+   "o": [
+    "ears",
+    "silence",
+    "attention",
+    "activeness"
+   ],
+   "a": 2,
+   "e": "Pay attention is the fixed phrase."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 18",
+   "l": [
+    "English12"
+   ],
+   "s": "English",
+   "q": "Identify the segment that contains a grammatical error. How long / have you / been learn / English now?",
+   "o": [
+    "How long",
+    "English now",
+    "been learn",
+    "have you"
+   ],
+   "a": 2,
+   "e": "Present perfect continuous needs -ing: been learning."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 19",
+   "l": [
+    "English54"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate option to fill in the blank. The council never _________ the new complex to be constructed, nor did local residents.",
+   "o": [
+    "refreshed",
+    "occurred",
+    "liked",
+    "wanted"
+   ],
+   "a": 3,
+   "e": "'wanted ... to be constructed' fits the pattern want + object + to."
+  },
+  {
+   "p": "m241023c",
+   "n": "Eng 20",
+   "l": [
+    "English8"
+   ],
+   "s": "English",
+   "q": "Select the most appropriate form of comparative degree that can substitute the underlined segment in the given sentence. Food prices in Switzerland are expensiver to the rest of Western Europe.",
+   "o": [
+    "more expensive to",
+    "the most expensive than",
+    "more expensive than",
+    "as expensiver to"
+   ],
+   "a": 2,
+   "e": "Long adjectives take 'more ... than'."
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 3",
+   "l": [
+    "Quant28"
+   ],
+   "s": "Quant",
+   "q": "Five readings of the refractive index of water are 1.32, 1.37, 1.36, 1.39 and 1.31. Find their average.",
+   "o": [
+    "1.33",
+    "1.34",
+    "1.36",
+    "1.35"
+   ],
+   "a": 3,
+   "e": "Sum 6.75 ÷ 5 = 1.35.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 4",
+   "l": [
+    "Quant29"
+   ],
+   "s": "Quant",
+   "q": "The average weight of cadets in an NCC camp is 72 kg. 5 cadets with average 76 kg leave and 11 cadets with average 79 kg join; the average rises by 0.6 kg. Find the initial number of cadets.",
+   "o": [
+    "91",
+    "85",
+    "89",
+    "81"
+   ],
+   "a": 2,
+   "e": "72n − 380 + 869 = 72.6(n + 6) → 489 − 435.6 = 0.6n → n = 89.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 6",
+   "l": [
+    "Quant16"
+   ],
+   "s": "Quant",
+   "q": "An item sold for ₹125 gives a 12% profit. Find its cost price (to 2 decimal places).",
+   "o": [
+    "116.61",
+    "111.61",
+    "116.16",
+    "111.16"
+   ],
+   "a": 1,
+   "e": "CP = 125 ÷ 1.12 = 111.61.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 7",
+   "l": [
+    "Quant22"
+   ],
+   "s": "Quant",
+   "q": "At 9% per annum simple interest, in how many years will ₹8,925 become ₹12,941.25?",
+   "o": [
+    "5 years",
+    "4 years",
+    "3 years",
+    "6 years"
+   ],
+   "a": 0,
+   "e": "SI = 4,016.25; one year's interest = 803.25; 4,016.25 ÷ 803.25 = 5.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 8",
+   "l": [
+    "Quant22"
+   ],
+   "s": "Quant",
+   "q": "Find the simple interest on ₹3000 at 8% per year for 3 years.",
+   "o": [
+    "720",
+    "760",
+    "660",
+    "680"
+   ],
+   "a": 0,
+   "e": "3000 × 8 × 3 ÷ 100 = 720.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 9",
+   "l": [
+    "Quant39"
+   ],
+   "s": "Quant",
+   "q": "Find the least five-digit number divisible by 12, 15 and 18.",
+   "o": [
+    "10020",
+    "10080",
+    "10010",
+    "10015"
+   ],
+   "a": 1,
+   "e": "LCM = 180. 10000 ÷ 180 = 55.5, so 56 × 180 = 10080.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 12",
+   "l": [
+    "Quant28"
+   ],
+   "s": "Quant",
+   "q": "Find the average of 1, −1, 0 and 2.",
+   "o": [
+    "4",
+    "2",
+    "0.5",
+    "1.5"
+   ],
+   "a": 2,
+   "e": "Sum 2 ÷ 4 = 0.5.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 13",
+   "l": [
+    "Quant22"
+   ],
+   "s": "Quant",
+   "q": "Find the simple interest on ₹2000 at 9% per year for 3 years.",
+   "o": [
+    "480",
+    "580",
+    "540",
+    "500"
+   ],
+   "a": 2,
+   "e": "2000 × 9 × 3 ÷ 100 = 540.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 15",
+   "l": [
+    "Quant6"
+   ],
+   "s": "Quant",
+   "q": "A book's price rises by 10%, then by 20%, and becomes ₹33. Find the original price.",
+   "o": [
+    "30",
+    "32",
+    "33",
+    "25"
+   ],
+   "a": 3,
+   "e": "33 ÷ (1.1 × 1.2) = 33 ÷ 1.32 = 25.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 18",
+   "l": [
+    "Quant29"
+   ],
+   "s": "Quant",
+   "q": "A class of 60 has average 52. 8 boys averaging 40 leave and 10 boys averaging 43 join. Find the new average (to one decimal place).",
+   "o": [
+    "50.5",
+    "53.9",
+    "55.7",
+    "52.1"
+   ],
+   "a": 3,
+   "e": "3120 − 320 + 430 = 3230; 3230 ÷ 62 = 52.1.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Quant 20",
+   "l": [
+    "Quant33"
+   ],
+   "s": "Quant",
+   "q": "A boat goes 40 km/h downstream and 20 km/h upstream. Find the speed of the stream (km/h).",
+   "o": [
+    "15",
+    "10",
+    "40",
+    "20"
+   ],
+   "a": 1,
+   "e": "Stream = (40 − 20) ÷ 2 = 10.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 1",
+   "l": [
+    "Reasoning4"
+   ],
+   "s": "Reasoning",
+   "q": "IRIG is coded as OXOM and DLEC as JRKI. How is SBUS coded?",
+   "o": [
+    "YHYA",
+    "YHAY",
+    "AYYH",
+    "AYHY"
+   ],
+   "a": 1,
+   "e": "Each letter +6: S→Y, B→H, U→A, S→Y.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 3",
+   "l": [
+    "Reasoning4"
+   ],
+   "s": "Reasoning",
+   "q": "FIRE is coded 9571 and ROAD is coded 2146. What is the code for R?",
+   "o": [
+    "2",
+    "1",
+    "7",
+    "6"
+   ],
+   "a": 1,
+   "e": "R is the only common letter and 1 is the only common digit.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 5",
+   "l": [
+    "Reasoning5"
+   ],
+   "s": "Reasoning",
+   "q": "'pass the ball' is coded 'bq tr vl' and 'ball is red' is coded 'hx vo bq'. How is 'ball' coded?",
+   "o": [
+    "bq",
+    "tr",
+    "vl",
+    "hx"
+   ],
+   "a": 0,
+   "e": "Common word ball, common code bq.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 6",
+   "l": [
+    "Reasoning8"
+   ],
+   "s": "Reasoning",
+   "q": "If + and − are interchanged and × and ÷ are interchanged, what is 16 ÷ 4 + 18 − 14 × 7?",
+   "o": [
+    "62",
+    "52",
+    "48",
+    "65"
+   ],
+   "a": 2,
+   "e": "16 × 4 − 18 + 14 ÷ 7 = 64 − 18 + 2 = 48.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 7",
+   "l": [
+    "Reasoning6"
+   ],
+   "s": "Reasoning",
+   "q": "Which set follows the same rule as (17, 10, 95) and (2, 11, 21)?",
+   "o": [
+    "(20, 16, 26)",
+    "(24, 18, 128)",
+    "(19, 18, 30)",
+    "(10, 6, 56)"
+   ],
+   "a": 3,
+   "e": "Rule: first × 5 + second = third. 10 × 5 + 6 = 56.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 8",
+   "l": [
+    "Reasoning23"
+   ],
+   "s": "Reasoning",
+   "q": "Seven people A–G sit around a table. B is immediately right of F, A is immediately right of B, E is a neighbour of both F and D, and G is a neighbour of both D and C. Who sits immediately right of A?",
+   "o": [
+    "C",
+    "E",
+    "D",
+    "B"
+   ],
+   "a": 0,
+   "e": "Order round the table: F, B, A, C, G, D, E. So C is right of A.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 9",
+   "l": [
+    "Reasoning1"
+   ],
+   "s": "Reasoning",
+   "q": "EMHD is coded GOJF and IQLH is coded KSNJ. How is LTOK coded?",
+   "o": [
+    "NVQM",
+    "NVMQ",
+    "VNQM",
+    "VNMQ"
+   ],
+   "a": 0,
+   "e": "Each letter +2.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 11",
+   "l": [
+    "Reasoning34"
+   ],
+   "s": "Reasoning",
+   "q": "Statements: All vases are portraits. Some portraits are flowers. Conclusions: I. All flowers are vases. II. Some flowers may be portraits.",
+   "o": [
+    "Only conclusion II follows",
+    "Neither conclusion I nor II follows",
+    "Both conclusions I and II follow",
+    "Only conclusion I follows"
+   ],
+   "a": 0,
+   "e": "Some portraits are flowers, so some flowers are portraits: II follows. I does not.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 12",
+   "l": [
+    "Reasoning2"
+   ],
+   "s": "Reasoning",
+   "q": "What comes next: 17, 32, 93, 460, 3213, ?",
+   "o": [
+    "35332",
+    "22484",
+    "25696",
+    "28908"
+   ],
+   "a": 0,
+   "e": "×2−2, ×3−3, ×5−5, ×7−7, ×11−11: 3213 × 11 − 11 = 35332.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 13",
+   "l": [
+    "Reasoning8"
+   ],
+   "s": "Reasoning",
+   "q": "If − and × are interchanged and + and ÷ are interchanged, what is 99 + 9 − 19 × 59 ÷ 29?",
+   "o": [
+    "169",
+    "189",
+    "179",
+    "153"
+   ],
+   "a": 2,
+   "e": "99 ÷ 9 × 19 − 59 + 29 = 209 − 59 + 29 = 179.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 14",
+   "l": [
+    "Reasoning3"
+   ],
+   "s": "Reasoning",
+   "q": "What comes next: EVD, ITH, MRL, QPP, ?",
+   "o": [
+    "UNS",
+    "UMS",
+    "UMT",
+    "UNT"
+   ],
+   "a": 3,
+   "e": "1st letter +4, 2nd −2, 3rd +4: U, N, T.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 16",
+   "l": [
+    "Reasoning5"
+   ],
+   "s": "Reasoning",
+   "q": "'under the impression' is coded 'ly ga po' and 'first impression matters' is coded 'ka mo po'. How is 'impression' coded?",
+   "o": [
+    "ka",
+    "po",
+    "mo",
+    "ly"
+   ],
+   "a": 1,
+   "e": "Common word impression, common code po.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 17",
+   "l": [
+    "Reasoning1"
+   ],
+   "s": "Reasoning",
+   "q": "8 is related to 62 and 11 is related to 119. In the same way, 15 is related to?",
+   "o": [
+    "123",
+    "223",
+    "423",
+    "323"
+   ],
+   "a": 1,
+   "e": "n² − 2: 15² − 2 = 223.",
+   "short": 1
+  },
+  {
+   "p": "m241023c",
+   "n": "Reas 18",
+   "l": [
+    "Reasoning34"
+   ],
+   "s": "Reasoning",
+   "q": "Statements: Some pigs are frogs. All bats are pigs. Conclusions: I. At least some bats are frogs. II. All pigs are bats.",
+   "o": [
+    "Neither conclusion follows",
+    "Both conclusions follow",
+    "Only conclusion I follows",
+    "Only conclusion II follows"
+   ],
+   "a": 0,
+   "e": "Bats are inside pigs but need not touch frogs; all bats are pigs does not mean all pigs are bats.",
+   "short": 1
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 1",
+   "l": [
+    "GA9"
+   ],
+   "s": "GA",
+   "q": "To which position in the Mughal administration under Akbar does Diwan-i-Ala refer?",
+   "o": [
+    "Defence Minister",
+    "Finance Minister",
+    "Court Writer",
+    "Prime Minister"
+   ],
+   "a": 1,
+   "e": "Diwan-i-Ala (Wazir) looked after revenue and finance."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 2",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "According to Census 2011 of India, which Indian state has the highest urban population percentage?",
+   "o": [
+    "Maharashtra",
+    "Goa",
+    "Kerala",
+    "Mizoram"
+   ],
+   "a": 1,
+   "e": "Goa is the most urbanised state (about 62%)."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 3",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "When did the Hockey wizard Major Dhyan Chand make his Olympic debut?",
+   "o": [
+    "1924, Paris",
+    "1936, Berlin",
+    "1932, Los Angeles",
+    "1928, Amsterdam"
+   ],
+   "a": 3,
+   "e": "Dhyan Chand's first Olympics was Amsterdam 1928, where India won gold."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 4",
+   "l": [
+    "GA2"
+   ],
+   "s": "GA",
+   "q": "In the Vedic period, education was begun with which of the following?",
+   "o": [
+    "Niyoga",
+    "Vanaprastha",
+    "Upanayana",
+    "Grihastha"
+   ],
+   "a": 2,
+   "e": "Upanayana (sacred thread ceremony) started a child's education."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 5",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "The memoir of which of the following actors is titled 'Unfinished'?",
+   "o": [
+    "Deepika Padukone",
+    "Katrina Kaif",
+    "Priyanka Chopra",
+    "Alia Bhatt"
+   ],
+   "a": 2,
+   "e": "Unfinished (2021) is Priyanka Chopra's memoir."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 6",
+   "l": [
+    "GA49"
+   ],
+   "s": "GA",
+   "q": "The space-filling model emphasises the relative size of each atom based on its _______.",
+   "o": [
+    "fixed radius for all atoms",
+    "covalent radius",
+    "van der Waals radius",
+    "ionic radius"
+   ],
+   "a": 2,
+   "e": "Space-filling models draw atoms to their van der Waals radii."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 7",
+   "l": [
+    "GA64"
+   ],
+   "s": "GA",
+   "q": "What is the primary objective of Microfinance Institutions (MFIs) in India?",
+   "o": [
+    "To fund government projects",
+    "To provide financial services to large corporations",
+    "To generate profits for shareholders",
+    "To offer financial assistance and services to low-income individuals and entrepreneurs"
+   ],
+   "a": 3,
+   "e": "MFIs give small loans and services to low-income people."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 8",
+   "l": [
+    "GA56"
+   ],
+   "s": "GA",
+   "q": "'Doabs' are found in which physical feature of India?",
+   "o": [
+    "The Coastal Plains",
+    "The Himalayan Mountains",
+    "The Peninsular Plateau",
+    "The Northern Plains"
+   ],
+   "a": 3,
+   "e": "A doab is land between two rivers, as in the Ganga–Yamuna doab of the Northern Plains."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 9",
+   "l": [
+    "GA1"
+   ],
+   "s": "GA",
+   "q": "Which of the following Harappan cities was found without a citadel?",
+   "o": [
+    "Banawali",
+    "Kalibangan",
+    "Chanhudaro",
+    "Lothal"
+   ],
+   "a": 2,
+   "e": "Chanhudaro is the only major Harappan city without a citadel."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 10",
+   "l": [
+    "GA38"
+   ],
+   "s": "GA",
+   "q": "A person with a very low count of red blood cells is medically known to have _______.",
+   "o": [
+    "Jaundice",
+    "Scurvy",
+    "Anaemia",
+    "Goitre"
+   ],
+   "a": 2,
+   "e": "Too few red blood cells or too little haemoglobin is anaemia."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 11",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Australia won the Men's T20 World Cup Cricket in 2021 defeating New Zealand by ______.",
+   "o": [
+    "8 wickets",
+    "10 runs",
+    "8 runs",
+    "10 wickets"
+   ],
+   "a": 0,
+   "e": "Final in Dubai, 14 November 2021: Australia won by 8 wickets."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 12",
+   "l": [
+    "GA54"
+   ],
+   "s": "GA",
+   "q": "The Republic Day parade is held every year at Kartavya Path, in which of the following cities?",
+   "o": [
+    "Jaipur",
+    "Dispur",
+    "Bangalore",
+    "New Delhi"
+   ],
+   "a": 3,
+   "e": "Kartavya Path (old Rajpath) is in New Delhi."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 13",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "With which Kathak gharana was Pandit Janki Prasad affiliated?",
+   "o": [
+    "Lucknow",
+    "Benaras",
+    "Jaipur",
+    "Rajgarh"
+   ],
+   "a": 1,
+   "e": "Janki Prasad is the founder of the Benaras gharana of Kathak."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 14",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Sitara Devi was a classical dancer of India who used to perform _____________.",
+   "o": [
+    "Kathakali",
+    "Kathak",
+    "Odissi",
+    "Sattriya"
+   ],
+   "a": 1,
+   "e": "Sitara Devi was a Kathak dancer, called Nritya Samragni by Tagore."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 15",
+   "l": [
+    "GA57"
+   ],
+   "s": "GA",
+   "q": "Water from melting snow or rainfall or the spring drains downwards through an area of land and finally gets mixed into a large water body like river or ocean. This area of land is called:",
+   "o": [
+    "Estuary",
+    "Bay",
+    "Delta",
+    "Drainage Basin"
+   ],
+   "a": 3,
+   "e": "The area drained by a river and its tributaries is its drainage basin."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 16",
+   "l": [
+    "GA13"
+   ],
+   "s": "GA",
+   "q": "Which of the following Acts was the first intervention by the British government in the East India Company's territorial affairs?",
+   "o": [
+    "The Pitt's India Act, 1784",
+    "The Charter Act of 1793",
+    "The Charter Act of 1813",
+    "The Regulating Act, 1773"
+   ],
+   "a": 3,
+   "e": "The Regulating Act 1773 was the first step by Parliament to control the Company."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 17",
+   "l": [
+    "GA66"
+   ],
+   "s": "GA",
+   "q": "Who among the following is appointed as the chairman of the 16th Finance Commission?",
+   "o": [
+    "Dr Vijay Kelkar",
+    "Arvind Panagariya",
+    "NK Singh",
+    "YV Reddy"
+   ],
+   "a": 1,
+   "e": "Arvind Panagariya heads the 16th Finance Commission (NK Singh headed the 15th)."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 18",
+   "l": [
+    "GA15"
+   ],
+   "s": "GA",
+   "q": "What is the year of foundation of the Women's Indian Association (WIA)?",
+   "o": [
+    "1927",
+    "1917",
+    "1937",
+    "1907"
+   ],
+   "a": 1,
+   "e": "WIA was founded in 1917 at Adyar, Madras, by Annie Besant, Margaret Cousins and others."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 19",
+   "l": [
+    "GA60"
+   ],
+   "s": "GA",
+   "q": "In which of the following groups of States and Union Territories is 'slash and burn' agriculture known as 'Dipa'?",
+   "o": [
+    "Odisha and Puducherry",
+    "Chhattisgarh and Lakshadweep",
+    "Rajasthan and Andaman & Nicobar Islands",
+    "Chhattisgarh and Andaman & Nicobar Islands"
+   ],
+   "a": 3,
+   "e": "Shifting cultivation is called Dipa in Bastar (Chhattisgarh) and the Andaman & Nicobar Islands."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 20",
+   "l": [
+    "Extra3"
+   ],
+   "s": "GA",
+   "q": "Mukhya Mantri Sikho Kamao Yojana was launched by which of these state governments?",
+   "o": [
+    "Uttar Pradesh",
+    "Gujarat",
+    "Maharashtra",
+    "Madhya Pradesh"
+   ],
+   "a": 3,
+   "e": "Madhya Pradesh started it in 2023: paid training for youth aged 18–29."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 21",
+   "l": [
+    "Extra5"
+   ],
+   "s": "GA",
+   "q": "What is the term for the maximum population size that an environment can sustain indefinitely?",
+   "o": [
+    "Ecological niche",
+    "Biotic potential",
+    "Pioneer species",
+    "Carrying capacity"
+   ],
+   "a": 3,
+   "e": "Carrying capacity (K) is the largest population an environment can support."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 22",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "In which neighbouring country of India is the Haa Summer Festival celebrated?",
+   "o": [
+    "Bhutan",
+    "Maldives",
+    "Sri Lanka",
+    "Afghanistan"
+   ],
+   "a": 0,
+   "e": "The Haa Summer Festival is held in Haa valley, Bhutan."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 23",
+   "l": [
+    "Extra7"
+   ],
+   "s": "GA",
+   "q": "On 16 February 2023, who was sworn in as the new Governor of Sikkim at Raj Bhawan, Gangtok?",
+   "o": [
+    "Pawan Chamling",
+    "Lakshman Prasad Acharya",
+    "Shriniwas Dadasaheb Patil",
+    "Ganga Prasad"
+   ],
+   "a": 1,
+   "e": "Lakshman Prasad Acharya became Sikkim's Governor in February 2023."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 24",
+   "l": [
+    "GA18"
+   ],
+   "s": "GA",
+   "q": "The Indian Constitution originally consisted of how many Articles?",
+   "o": [
+    "345",
+    "595",
+    "495",
+    "395"
+   ],
+   "a": 3,
+   "e": "The original Constitution had 395 Articles, 22 Parts and 8 Schedules."
+  },
+  {
+   "p": "m241104a",
+   "n": "GA 25",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Which dance guru of Kuchipudi dance got Padma Bhushan in 1998?",
+   "o": [
+    "Guru Kelucharan Mohapatra",
+    "Guru Vempati Chinna Satyam",
+    "Shobana Chandrakumar Pilai",
+    "Sonal Mansingh"
+   ],
+   "a": 1,
+   "e": "Vempati Chinna Satyam received the Padma Bhushan in 1998."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 1",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Who inaugurated the 2023 World Squash Championships that was held in India?",
+   "o": [
+    "KN Nehru",
+    "K Ponmudi",
+    "EV Velu",
+    "Udhayanidhi Stalin"
+   ],
+   "a": 3,
+   "e": "Tamil Nadu Sports Minister Udhayanidhi Stalin opened the Squash World Cup 2023 in Chennai."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 3",
+   "l": [
+    "GA60"
+   ],
+   "s": "GA",
+   "q": "What is 'Mahawat' in India?",
+   "o": [
+    "Cold waves during the winter season",
+    "Cloud burst during the monsoon season",
+    "Cyclonic rainfall during the winter season",
+    "Hot and dry winds during the summer season"
+   ],
+   "a": 2,
+   "e": "Mahawat is the winter rain in north-west India brought by western disturbances."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 5",
+   "l": [
+    "GA20"
+   ],
+   "s": "GA",
+   "q": "Which Article of the Constitution of India deals with the organization of village panchayat?",
+   "o": [
+    "Article 38",
+    "Article 45",
+    "Article 40",
+    "Article 36"
+   ],
+   "a": 2,
+   "e": "Article 40 (a Directive Principle): organise village panchayats."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 6",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Bharati Shivaji and Kanak Rele are exponents of ______.",
+   "o": [
+    "Manipuri",
+    "Mohiniyattam",
+    "Kathak",
+    "Odissi"
+   ],
+   "a": 1,
+   "e": "Both are Mohiniyattam dancers."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 7",
+   "l": [
+    "GA52"
+   ],
+   "s": "GA",
+   "q": "Most common ore of oxidised mercury occurring in granular crusts or veins linked to volcanic activity and hot springs?",
+   "o": [
+    "Diaspore",
+    "Siderite",
+    "Cinnabar",
+    "Corundum"
+   ],
+   "a": 2,
+   "e": "Cinnabar (HgS) is the main ore of mercury.",
+   "short": 1
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 8",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Women's World Boxing Championship 2023 was held in which city in India?",
+   "o": [
+    "Goa",
+    "Punjab",
+    "New Delhi",
+    "Gujarat"
+   ],
+   "a": 2,
+   "e": "It was held at the KD Jadhav Hall, New Delhi, in March 2023."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 9",
+   "l": [
+    "GA15"
+   ],
+   "s": "GA",
+   "q": "Who is regarded as the 'Mother of Indian Revolution'?",
+   "o": [
+    "Annie Besant",
+    "Usha Mehta",
+    "Madame Cama",
+    "Kasturba Gandhi"
+   ],
+   "a": 2,
+   "e": "Madame Bhikaiji Cama, who raised an Indian flag at Stuttgart in 1907."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 10",
+   "l": [
+    "Extra5"
+   ],
+   "s": "GA",
+   "q": "Which microscopic, single-celled photosynthetic organisms are the primary producers of the ocean?",
+   "o": [
+    "Phytoplankton",
+    "Zooplankton",
+    "Bacterioplankton",
+    "Virioplankton"
+   ],
+   "a": 0,
+   "e": "Phytoplankton make food by photosynthesis; zooplankton eat them.",
+   "short": 1
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 11",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "Which of the following novels is correctly paired with its author?",
+   "o": [
+    "The Shadow Lines – RK Narayan",
+    "Malgudi Days – Vikram Seth",
+    "The Namesake – Jhumpa Lahiri",
+    "Train to Pakistan – Amitav Ghosh"
+   ],
+   "a": 2,
+   "e": "The Namesake is by Jhumpa Lahiri. Shadow Lines is Amitav Ghosh, Malgudi Days R K Narayan, Train to Pakistan Khushwant Singh."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 13",
+   "l": [
+    "Extra23"
+   ],
+   "s": "GA",
+   "q": "Under Ujjwal Bharat Ujjwal Bhavishya–Power @ 2047, the PM inaugurated which 100 MW Solar Project in Telangana?",
+   "o": [
+    "Jurala Solar Power Plant",
+    "ReNew Solar Power Plant",
+    "Ramagundam Floating Solar Project",
+    "Dharmaraopet Solar Power Plant"
+   ],
+   "a": 2,
+   "e": "PM Modi dedicated NTPC's 100 MW Ramagundam floating solar plant in July 2022.",
+   "short": 1
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 14",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "What is the name of the geographic feature that serves as a boundary between Europe and Africa?",
+   "o": [
+    "Bosporus Strait",
+    "Strait of Gibraltar",
+    "Dardanelles Strait",
+    "Malacca Strait"
+   ],
+   "a": 1,
+   "e": "The Strait of Gibraltar separates Spain (Europe) from Morocco (Africa)."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 16",
+   "l": [
+    "GA64"
+   ],
+   "s": "GA",
+   "q": "What is the primary purpose of microfinance institutions (MFIs) in India?",
+   "o": [
+    "To promote consumer spending among middle-class households",
+    "To offer financial services exclusively to large businesses",
+    "To provide small loans to low-income individuals",
+    "To facilitate foreign investment in the Indian economy"
+   ],
+   "a": 2,
+   "e": "MFIs give small loans to low-income people."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 17",
+   "l": [
+    "GA63"
+   ],
+   "s": "GA",
+   "q": "Which of the following is true about transfer payments in relation to personal income?",
+   "o": [
+    "Transfer payments are included in personal income.",
+    "Transfer payments have no impact on personal income.",
+    "Transfer payments are included in personal income only for businesses.",
+    "Transfer payments are excluded from personal income."
+   ],
+   "a": 0,
+   "e": "Pensions, scholarships and other transfers add to personal income, though not to national income."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 18",
+   "l": [
+    "GA14"
+   ],
+   "s": "GA",
+   "q": "Who among the following reformers initially set up a school for girls in Calcutta?",
+   "o": [
+    "Narayana Guru",
+    "Mahatma Phule",
+    "Swami Dayanand Saraswati",
+    "Ishwar Chandra Vidyasagar"
+   ],
+   "a": 3,
+   "e": "Vidyasagar helped start girls' schools in Calcutta and Bengal."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 19",
+   "l": [
+    "GA73"
+   ],
+   "s": "GA",
+   "q": "Bharhut Stupa is located in which of the following states?",
+   "o": [
+    "Punjab",
+    "Madhya Pradesh",
+    "Uttar Pradesh",
+    "Bihar"
+   ],
+   "a": 1,
+   "e": "Bharhut is in Satna district, Madhya Pradesh."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 20",
+   "l": [
+    "GA70"
+   ],
+   "s": "GA",
+   "q": "Mahamastakabhisheka is performed every 12 years at the Digambara sacred complex at ______ in Karnataka.",
+   "o": [
+    "Keelakuilkudi",
+    "Jinanathapura",
+    "Shravanabelagola",
+    "Puliyarmala"
+   ],
+   "a": 2,
+   "e": "The Gommateshwara (Bahubali) statue at Shravanabelagola is anointed every 12 years.",
+   "short": 1
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 21",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "Which religion has the maximum number of followers in Bhutan?",
+   "o": [
+    "Hindu",
+    "Islam",
+    "Buddhism",
+    "Christian"
+   ],
+   "a": 2,
+   "e": "Most Bhutanese follow Vajrayana Buddhism."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 22",
+   "l": [
+    "GA72"
+   ],
+   "s": "GA",
+   "q": "The Madhavpur fair is held at _________.",
+   "o": [
+    "Bhatinda",
+    "Moradabad",
+    "Porbandar",
+    "Jaisalmer"
+   ],
+   "a": 2,
+   "e": "Madhavpur Ghed fair is in Porbandar district, Gujarat."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 23",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "The former captain of the Indian women's hockey team ______ was conferred with the BBC Lifetime Achievement Award.",
+   "o": [
+    "Rani Rampal",
+    "Vandana Katariya",
+    "Savita Punia",
+    "Pritam Siwach"
+   ],
+   "a": 3,
+   "e": "Pritam Rani Siwach got the BBC Indian Sportswoman of the Year Lifetime Achievement Award.",
+   "short": 1
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 24",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Who among the following is a Bharatanatyam and Kathakali dancer?",
+   "o": [
+    "Padma Subrahmanyam",
+    "Sonal Mansingh",
+    "Shovana Narayan",
+    "Mrinalini Sarabhai"
+   ],
+   "a": 3,
+   "e": "Mrinalini Sarabhai trained in both Bharatanatyam and Kathakali."
+  },
+  {
+   "p": "m0906b",
+   "n": "GA 25",
+   "l": [
+    "GA19"
+   ],
+   "s": "GA",
+   "q": "Which Article guarantees the right to move the Supreme Court for enforcement of fundamental rights?",
+   "o": [
+    "Article 21",
+    "Article 32",
+    "Article 25",
+    "Article 29"
+   ],
+   "a": 1,
+   "e": "Article 32, right to constitutional remedies.",
+   "short": 1
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 1",
+   "l": [
+    "GA54"
+   ],
+   "s": "GA",
+   "q": "The Gua and Noamundi mines are located in with state of India?",
+   "o": [
+    "Assam",
+    "Haryana",
+    "Rajasthan",
+    "Jharkhand"
+   ],
+   "a": 3,
+   "e": "Gua and Noamundi are iron ore mines in West Singhbhum, Jharkhand."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 2",
+   "l": [
+    "GA66"
+   ],
+   "s": "GA",
+   "q": "What is a fiscal year?",
+   "o": [
+    "A year that represents the financial reporting period for the government",
+    "A year with a surplus in government revenue",
+    "A year with a deficit in government revenue",
+    "A year in which tax rates are increased"
+   ],
+   "a": 0,
+   "e": "In India the fiscal year runs from 1 April to 31 March."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 5",
+   "l": [
+    "GA4"
+   ],
+   "s": "GA",
+   "q": "Buddha Purnima is marked on a full moon day in the Hindu month of ____________.",
+   "o": [
+    "Vaisakh",
+    "Jyaistha",
+    "Bhadra",
+    "Ashadha"
+   ],
+   "a": 0,
+   "e": "Buddha Purnima falls on the full moon of Vaisakh."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 6",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "Which of the following is the official language of Afghanistan?",
+   "o": [
+    "Sinhala",
+    "Burmese",
+    "Dari",
+    "Dzongkha"
+   ],
+   "a": 2,
+   "e": "Dari and Pashto are Afghanistan's official languages. Sinhala is Sri Lanka, Burmese Myanmar, Dzongkha Bhutan."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 7",
+   "l": [
+    "GA17"
+   ],
+   "s": "GA",
+   "q": "Who started the temple entry movement in 1927?",
+   "o": [
+    "Mahadev Govind Ranade",
+    "Bhimrao Ambedkar",
+    "Mahatma Gandhi",
+    "Annie Besant"
+   ],
+   "a": 1,
+   "e": "Dr B R Ambedkar began the temple entry movement in 1927 (also the Mahad Satyagraha that year)."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 8",
+   "l": [
+    "GA74"
+   ],
+   "s": "GA",
+   "q": "In which state is Gobind Sagar (Bhakra Nangal Project) located?",
+   "o": [
+    "Himachal Pradesh",
+    "Gujarat",
+    "Rajasthan",
+    "Punjab"
+   ],
+   "a": 0,
+   "e": "Gobind Sagar, the reservoir of Bhakra dam on the Sutlej, is in Bilaspur, Himachal Pradesh."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 9",
+   "l": [
+    "GA77"
+   ],
+   "s": "GA",
+   "q": "Pandit Ravi Shankar is known worldwide for playing which of the following musical instruments?",
+   "o": [
+    "Mohan Veena",
+    "Sarod",
+    "Been",
+    "Sitar"
+   ],
+   "a": 3,
+   "e": "Ravi Shankar was a sitar maestro."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 11",
+   "l": [
+    "GA64"
+   ],
+   "s": "GA",
+   "q": "Which of the following is a dimension of microfinance institutions (MFIs) in India?",
+   "o": [
+    "Outreach to rural areas",
+    "Loan interest rates",
+    "Investment in the stock market",
+    "Availability of credit cards"
+   ],
+   "a": 0,
+   "e": "MFIs are about reaching the rural poor."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 12",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Shambhu Maharaj was a renowned guru of which of the following Gharanas of Kathak?",
+   "o": [
+    "Lucknow",
+    "Jaipur",
+    "Raigarh",
+    "Banaras"
+   ],
+   "a": 0,
+   "e": "Shambhu Maharaj belonged to the Lucknow gharana."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 14",
+   "l": [
+    "GA22"
+   ],
+   "s": "GA",
+   "q": "Who conducts elections for both the houses of Parliament in India?",
+   "o": [
+    "Ministry of Parliamentary Affairs",
+    "Election Commission",
+    "President",
+    "Prime Minister"
+   ],
+   "a": 1,
+   "e": "Article 324: the Election Commission conducts elections to Parliament."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 15",
+   "l": [
+    "GA11"
+   ],
+   "s": "GA",
+   "q": "The third battle of Panipat was fought in which of the following years?",
+   "o": [
+    "1761",
+    "1707",
+    "1786",
+    "1751"
+   ],
+   "a": 0,
+   "e": "1761: Ahmad Shah Abdali defeated the Marathas."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 17",
+   "l": [
+    "GA78"
+   ],
+   "s": "GA",
+   "q": "Which dance form is associated with Natwari Dance?",
+   "o": [
+    "Kathak",
+    "Kuchipudi",
+    "Odissi",
+    "Kathakali"
+   ],
+   "a": 0,
+   "e": "Natwari Nritya is the old name of Kathak, linked to Krishna (Natwar)."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 18",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Birsa Munda hockey stadium is one of the India's largest hockey stadium. In which state is this stadium situated?",
+   "o": [
+    "Madhya Pradesh",
+    "Bihar",
+    "Odisha",
+    "Chhattisgarh"
+   ],
+   "a": 2,
+   "e": "Birsa Munda International Hockey Stadium is in Rourkela, Odisha.",
+   "short": 1
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 19",
+   "l": [
+    "GA20"
+   ],
+   "s": "GA",
+   "q": "The directive principles are largely classified into three broad categories. Which of the following is NOT the part of this classification?",
+   "o": [
+    "Liberal",
+    "Socialistic",
+    "Gandhian",
+    "Authoritative"
+   ],
+   "a": 3,
+   "e": "The three groups are Socialistic, Gandhian and Liberal-intellectual.",
+   "short": 1
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 20",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Which of the following countries did India defeat to clinch its maiden Women's Junior Hockey Asia Cup title?",
+   "o": [
+    "Japan",
+    "Chinese Taipei",
+    "Malaysia",
+    "South Korea"
+   ],
+   "a": 3,
+   "e": "India beat South Korea 2-1 in Japan in June 2023."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 22",
+   "l": [
+    "GA50"
+   ],
+   "s": "GA",
+   "q": "Which soft metal in group 1 of the periodic table tarnishes within a few seconds of exposure to air?",
+   "o": [
+    "Barium",
+    "Sodium",
+    "Strontium",
+    "Francium"
+   ],
+   "a": 1,
+   "e": "Sodium is soft and tarnishes at once in air, so it is kept in kerosene. Barium and strontium are group 2."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 24",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "What is the weight of the ball in handball for men?",
+   "o": [
+    "425 to 475 gm",
+    "325 to 375 gm",
+    "525 to 575 gm",
+    "225 to 275 gm"
+   ],
+   "a": 0,
+   "e": "A men's handball (size 3) weighs 425–475 g."
+  },
+  {
+   "p": "m0904b",
+   "n": "GA 25",
+   "l": [
+    "GA31"
+   ],
+   "s": "GA",
+   "q": "Which vitamin is needed for a healthy immune system, low-light vision, and healthy skin?",
+   "o": [
+    "Vitamin K",
+    "Vitamin B2",
+    "Vitamin B9",
+    "Vitamin A"
+   ],
+   "a": 3,
+   "e": "Vitamin A: lack of it causes night blindness."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 1",
+   "l": [
+    "GA41"
+   ],
+   "s": "GA",
+   "q": "If 7 N force is applied on a brick and it moves through 5 m, then what will be the work done?",
+   "o": [
+    "25 J",
+    "40 J",
+    "35 J",
+    "35 Erg"
+   ],
+   "a": 2,
+   "e": "Work = force × distance = 7 × 5 = 35 J."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 2",
+   "l": [
+    "GA72"
+   ],
+   "s": "GA",
+   "q": "________________ is celebrated in Jharkhand immediately after Diwali on the new moon day in the honour of cattle.",
+   "o": [
+    "Bhagta Parab",
+    "Makar",
+    "Rohini",
+    "Sohrai"
+   ],
+   "a": 3,
+   "e": "Sohrai is the cattle festival of Jharkhand after Diwali."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 5",
+   "l": [
+    "GA21"
+   ],
+   "s": "GA",
+   "q": "Which of the following is a duty of the Attorney General of India?",
+   "o": [
+    "To give advice to the Government of India on legal matters",
+    "To act as a judge in the Supreme Court",
+    "To advise the State Government",
+    "To represent India in international bodies"
+   ],
+   "a": 0,
+   "e": "Article 76: the Attorney General advises the Government of India on legal matters. The Advocate General advises a state."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 6",
+   "l": [
+    "GA71"
+   ],
+   "s": "GA",
+   "q": "The cultural heritage of Siddhis from _________ dates back to almost 300 years and their Siddhi Dhamal dance is an exquisite art form.",
+   "o": [
+    "Uttar Pradesh",
+    "Gujarat",
+    "Madhya Pradesh",
+    "Rajasthan"
+   ],
+   "a": 1,
+   "e": "Siddi Dhamal is performed by the Siddis of Gujarat."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 8",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "In which of the following cities was the 2023 IPL final match held?",
+   "o": [
+    "Kolkata",
+    "Chennai",
+    "Mumbai",
+    "Ahmedabad"
+   ],
+   "a": 3,
+   "e": "Narendra Modi Stadium, Ahmedabad; Chennai Super Kings won."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 10",
+   "l": [
+    "GA66"
+   ],
+   "s": "GA",
+   "q": "What is a budget deficit?",
+   "o": [
+    "The excess of government revenue over expenditure",
+    "The amount of money allocated for defence spending",
+    "The amount of money allocated for social welfare programmes",
+    "The excess of government expenditure over revenue"
+   ],
+   "a": 3,
+   "e": "Deficit: spending more than income."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 11",
+   "l": [
+    "GA66"
+   ],
+   "s": "GA",
+   "q": "What is a revenue expenditure?",
+   "o": [
+    "Money spent on day-to-day government operations",
+    "Money spent on debt repayment",
+    "Money spent on purchasing assets",
+    "Money spent on construction of roads"
+   ],
+   "a": 0,
+   "e": "Revenue expenditure creates no asset: salaries, running costs. Assets and roads are capital expenditure."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 13",
+   "l": [
+    "Extra9"
+   ],
+   "s": "GA",
+   "q": "The holy mountain 'Kailash' is located in which neighbouring country of India?",
+   "o": [
+    "Pakistan",
+    "Afghanistan",
+    "Bangladesh",
+    "China"
+   ],
+   "a": 3,
+   "e": "Mount Kailash is in Tibet, China."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 14",
+   "l": [
+    "GA60"
+   ],
+   "s": "GA",
+   "q": "In which of the following states of India the 'Loo' wind does NOT blow during the summer season?",
+   "o": [
+    "Punjab",
+    "Rajasthan",
+    "Goa",
+    "Haryana"
+   ],
+   "a": 2,
+   "e": "Loo is a hot dry wind of the north-western plains; Goa is on the west coast."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 15",
+   "l": [
+    "Extra5"
+   ],
+   "s": "GA",
+   "q": "The Wild Life (Protection) Amendment Act, 2022 seeks to implement CITES. Which statements about CITES are correct? 1. An agreement between governments so that international trade in wild animals and plants does not threaten their survival. 2. Specimens are classified into five categories. 3. Countries must regulate trade of all listed specimens through permits. 4. It also seeks to regulate the possession of live animal specimens.",
+   "o": [
+    "1, 2 and 4",
+    "1, 3 and 4",
+    "2, 3 and 4",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "e": "CITES has three appendices, not five, so statement 2 is wrong.",
+   "short": 1
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 16",
+   "l": [
+    "GA68"
+   ],
+   "s": "GA",
+   "q": "'My Story' is the autobiography of which female writer?",
+   "o": [
+    "Amrita Pritam",
+    "Pratibha Ray",
+    "Kamala Das",
+    "Ashapurna Devi"
+   ],
+   "a": 2,
+   "e": "My Story (Ente Katha) is Kamala Das's autobiography."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 17",
+   "l": [
+    "Extra3"
+   ],
+   "s": "GA",
+   "q": "Which age group of the population are covered under the Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY) scheme of the Government of India?",
+   "o": [
+    "25 to 60 years",
+    "30 to 60 years",
+    "15 to 35 years",
+    "14 to 40 years"
+   ],
+   "a": 2,
+   "e": "DDU-GKY trains rural youth aged 15–35 (up to 45 for some groups)."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 18",
+   "l": [
+    "GA16"
+   ],
+   "s": "GA",
+   "q": "Who was the founder of Naujawan Bharat Sabha?",
+   "o": [
+    "Chandra Shekhar Azad",
+    "Ajeet Singh",
+    "Lala Lajpat Rai",
+    "Bhagat Singh"
+   ],
+   "a": 3,
+   "e": "Bhagat Singh founded the Naujawan Bharat Sabha at Lahore in 1926."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 19",
+   "l": [
+    "GA36"
+   ],
+   "s": "GA",
+   "q": "Which gland gets enlarged in the goitre due to which there is a swelling in the front part of the throat?",
+   "o": [
+    "Adrenal gland",
+    "Thyroid gland",
+    "Pineal gland",
+    "Pituitary gland"
+   ],
+   "a": 1,
+   "e": "Goitre is a swollen thyroid, usually from lack of iodine."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 20",
+   "l": [
+    "GA70"
+   ],
+   "s": "GA",
+   "q": "In which state is the Bhitari temple situated?",
+   "o": [
+    "Uttar Pradesh",
+    "Odisha",
+    "Jharkhand",
+    "Bihar"
+   ],
+   "a": 0,
+   "e": "Bhitari (Ghazipur) and the Gupta-era Bhitargaon brick temple are both in Uttar Pradesh."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 21",
+   "l": [
+    "GA75"
+   ],
+   "s": "GA",
+   "q": "Shubman Gill was in the news for creating a record in his sport. What sport does he play?",
+   "o": [
+    "Chess",
+    "Cricket",
+    "Hockey",
+    "Badminton"
+   ],
+   "a": 1,
+   "e": "Shubman Gill is an Indian cricketer."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 22",
+   "l": [
+    "GA20"
+   ],
+   "s": "GA",
+   "q": "Which of the following does NOT come under Fundamental Duties?",
+   "o": [
+    "To develop the scientific temper",
+    "To pay taxes",
+    "To promote harmony",
+    "To respect National Anthem"
+   ],
+   "a": 1,
+   "e": "Paying taxes is not in Article 51A."
+  },
+  {
+   "p": "m0901c",
+   "n": "GA 25",
+   "l": [
+    "GA17"
+   ],
+   "s": "GA",
+   "q": "In which year did the All-India Muslim League move a resolution demanding 'Independent States' for Muslims in the north-western and eastern areas of the country?",
+   "o": [
+    "1942",
+    "1940",
+    "1939",
+    "1941"
+   ],
+   "a": 1,
+   "e": "Lahore Resolution, March 1940."
   }
  ]
 }
