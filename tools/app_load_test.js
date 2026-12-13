@@ -13,7 +13,13 @@ html=html.slice(0,end)+`
 setTimeout(()=>{const R={};try{R.today=(SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l?i.l.id:i.weekly?'WEEKLY':'REVIEW');
 R.extra=TRACKS.Extra.map(l=>l.id);R.plan0118=PLAN['2027-01-18'];R.sched0118=(SCHED.find(x=>x.date==='2027-01-18')||{items:[]}).items.map(i=>i.l&&i.l.id);
 let bad=0;for(wk=0;wk<SCHED.length;wk+=7){try{drawSched()}catch(e){bad++;R.schedErr=String(e)}}R.weekErrors=bad;drawPlan();
-R.planText=document.getElementById('plan').textContent.length}catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
+R.planText=document.getElementById('plan').textContent.length;
+// Audio Schedule: every week draws, and a class played to its end mark is passed (and ticked in My schedule)
+let abad=0;for(auWk=0;auWk<SCHED.length;auWk+=7){try{drawAudio()}catch(e){abad++;R.auErr=String(e)}}R.auWeekErrors=abad;auWk=null;drawAudio();
+R.auRows=document.querySelectorAll('#auDays li').length;
+const aid=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&TOP.lessons[l.id]&&TOP.lessons[l.id].story&&unlocked(l))[0]||{}).id;
+if(aid){auPlay([aid]);const k=LS.list.findIndex(x=>x.mark===aid);R.auList=LS.list.length;R.auBefore=!!st.course[aid];LS.i=k;lsBar();R.auPassed=k>0&&!R.auBefore&&!!st.course[aid]&&!!st.heard[aid];R.auId=aid;lsCmd('stop')}
+}catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
 `+html.slice(end);
 function run(day,seed){return new Promise(res=>{const errs=[];const vc=new VirtualConsole();
  vc.on('jsdomError',e=>errs.push((e.detail&&e.detail.stack||e.message).split('\n').slice(0,2).join(' | ')));
@@ -36,9 +42,11 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(errs.length)P.push(day+': script errors: '+errs.slice(0,3).join(' || '));
   if(!R){P.push(day+': app did not finish loading');continue}
   if(R.err)P.push(day+': '+R.err);if(R.weekErrors)P.push(day+': timetable error: '+R.schedErr);
+  if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
+  if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not passed');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
   if(miss.length)P.push(day+': classes in schedule.json missing in the app: '+miss.join(','));
-  console.log(day,'today:',R.today.join(' '));}
+  console.log(day,'today:',R.today.join(' '),R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
  const probe=JSON.parse(JSON.stringify(sched));const fresh=['2027-01-04','2027-01-09','2027-01-15','2027-01-20','2027-01-26','2027-02-01','2027-02-06','2027-02-12','2027-02-17']

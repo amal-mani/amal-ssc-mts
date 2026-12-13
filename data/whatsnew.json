@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-13-audio-schedule",
+   "date": "13 Dec 2026",
+   "title": "🎧 New: Audio Schedule",
+   "text": "A new tab, Audio Schedule, lists your story classes day by day, in the same order and with the same rules as My schedule (locked classes, Thursday mock and weekly test, Sunday rest). Tap ▶ Play, or ▶ Play all for the whole day. When a class plays to its last part (ഈ ക്ലാസ് കഴിഞ്ഞു), it is passed by itself and the same class in My schedule is ticked. A class heard in Bus mode to its end counts too."
+  },
+  {
    "id": "2026-12-13-break-off",
    "date": "13 Dec 2026",
    "title": "📖 New timetable to 20 Feb, Thursday mock + weekly test, song breaks off",

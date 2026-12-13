@@ -113,7 +113,7 @@ public class ListenService extends Service {
                 items.clear();
                 for (int i = 0; i < arr.length(); i++) {
                     JSONObject o = arr.getJSONObject(i);
-                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000)), o.optString("files")});
+                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000)), o.optString("files"), o.optString("mark")});
                 }
                 title = in.getStringExtra("name") == null ? "MTS Study" : in.getStringExtra("name");
                 idx = Math.max(0, Math.min(in.getIntExtra("start", 0), Math.max(0, items.size() - 1)));
@@ -135,6 +135,16 @@ public class ListenService extends Service {
         } catch (Exception e) { }
         update();
         return START_NOT_STICKY;
+    }
+
+    /** Audio Schedule: this item is the end of a class, so the whole class was heard. Saved here, because the
+     *  app page may be asleep while the screen is off; the page reads it with AndroidApp.heardIds(). */
+    private void markHeard(String id) {
+        try {
+            android.content.SharedPreferences p = getSharedPreferences("mts_heard", MODE_PRIVATE);
+            String s = p.getString("ids", "");
+            if (!("," + s + ",").contains("," + id + ",")) p.edit().putString("ids", s.isEmpty() ? id : s + "," + id).apply();
+        } catch (Exception e) { }
     }
 
     private void nextItem() {
@@ -185,6 +195,7 @@ public class ListenService extends Service {
         update();
         String[] cur = items.get(idx);
         pendingTts = false;
+        if (cur.length > 6 && cur[6] != null && !cur[6].isEmpty()) markHeard(cur[6]);
         if (cur.length > 5 && cur[5] != null && cur[5].startsWith("[")) {
             try { tts.stop(); } catch (Exception e) { }
             try { playParts(new JSONArray(cur[5]), 0, gen); return; } catch (Exception e) { }

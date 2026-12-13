@@ -382,6 +382,7 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
     <button role="tab" data-tab="today" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Today</span></button>
     <button role="tab" data-tab="course" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M10 8l5 3-5 3z"/></svg><span>Course</span></button>
     <button role="tab" data-tab="sched" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Schedule</span></button>
+    <button role="tab" data-tab="audio" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Audio Schedule</span></button>
     <button role="tab" data-tab="ca" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg><span>Current affairs</span></button>
     <button role="tab" data-tab="news" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span>Exam alerts</span></button>
     <button role="tab" data-tab="practice" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>Practice</span></button>
@@ -455,6 +456,15 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
   <div id="wkBanner"></div>
   <div id="wkDays" style="display:grid;gap:18px"></div>
   <p class="small" style="margin-top:18px">Missed a day? No problem. Your Today page always shows your next unticked lesson, so you never fall behind on what to watch.</p>
+</section>
+
+<section id="audio" hidden>
+  <div class="hello"><div><h1>🎧 Audio Schedule</h1><p>Your story classes, day by day, in the same order and with the same rules as My schedule. Tap ▶ to listen. When a class plays to its end, it is passed by itself, and the same class in My schedule is ticked too.</p></div>
+    <div class="row"><button class="btn ghost" id="auPrev">← Week</button><button class="btn" id="auToday">This week</button><button class="btn ghost" id="auNext">Week →</button></div></div>
+  <p class="small" id="auLabel"></p>
+  <div id="auBanner"></div>
+  <div id="auDays" style="display:grid;gap:18px"></div>
+  <p class="small" style="margin-top:18px">A class counts as heard only when it plays to its last part ("ഈ ക്ലാസ് കഴിഞ്ഞു"). Pausing in the middle does not pass it. Mock days and the Thursday weekly test are the same as in My schedule.</p>
 </section>
 
 <section id="ca" hidden>
@@ -2321,7 +2331,10 @@ function lsLists(){const out=[];
   try{/* natural voice pack (Microsoft Midhun + Prabhat), downloaded to the phone every morning */
     const raw=window.AndroidApp&&AndroidApp.audioPack?AndroidApp.audioPack():'';const P=raw?JSON.parse(raw):null;
     if(P&&P.items&&P.items.length){const b=out.findIndex(x=>x.k==='bus');if(b>=0){out[b].k='busm';out[b].name='🚌 Bus mode (phone voice)'}
-      out.unshift({k:'bus',name:'🚌 Bus mode: natural voice ('+fmtDate(P.date)+')',list:P.items.map(it=>Object.assign(lsItem(it.title,it.parts.map(p=>p.text).join(' ')),{files:JSON.stringify(it.parts.map(p=>({path:p.path,pause:p.pause})))}))})}
+      out.unshift({k:'bus',name:'🚌 Bus mode: natural voice ('+fmtDate(P.date)+')',list:P.items.flatMap(it=>{const x=Object.assign(lsItem(it.title,it.parts.map(p=>p.text).join(' ')),{files:JSON.stringify(it.parts.map(p=>({path:p.path,pause:p.pause})))});
+      /* a class in Bus mode heard to its end also passes it (Audio Schedule) */
+      let l=null;try{if(it.kind==='lesson')for(const t in TRACKS){l=TRACKS[t].find(y=>String(it.title)===t+': '+y.title)||null;if(l)break}}catch(e){}
+      return l&&typeof auEnd==='function'?[x,auEnd(l.id)]:[x]})})}
     else if(window.AndroidApp&&AndroidApp.audioSync)AndroidApp.audioSync()}catch(e){}
   return out}
 function lsBar(){let b=$('lsBar');if(!LS.list.length){if(b)b.hidden=true;return}
@@ -2350,6 +2363,53 @@ function lsMenu(){const L=lsLists();pxBox(`<h2>🎧 Listen mode</h2><p class="sm
   <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn ghost" id="lsX">Close</button></div>`);
   $('lsX').onclick=pxClose;$('pxBox').querySelectorAll('[data-lsp]').forEach(b=>b.onclick=()=>lsPlay(L[+b.dataset.lsp],0))}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-px=listen]');if(!b)return;e.preventDefault();e.stopPropagation();const k=b.dataset.k;if(k){const p=lsLists().find(x=>x.k===k);if(p)return lsPlay(p,0)}lsMenu()},true);
+
+/* ================= AUDIO SCHEDULE (13 Dec 2026): the story classes day by day, same days, order and rules as My schedule.
+   Played to the end (its last part "ഈ ക്ലാസ് കഴിഞ്ഞു") = heard: the class is passed, so the same class in My schedule is ticked. ============ */
+st.heard=st.heard||{};let auWk=null;
+const auEnd=id=>Object.assign(lsItem('','ഈ ക്ലാസ് കഴിഞ്ഞു. ഇത് പാസായി.'),{mark:id});
+function auPassed(id){if(!id||!findL(id))return false;let ch=false;
+  if(!st.heard[id]){st.heard[id]=dkey;ch=true}
+  if(!st.course[id]){st.course[id]=true;(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey);ch=true}
+  if(ch){save();try{refreshAll()}catch(e){}try{drawAudio()}catch(e){}}return ch}
+function auSync(){try{if(window.AndroidApp&&AndroidApp.heardIds)String(AndroidApp.heardIds()||'').split(',').filter(Boolean).forEach(auPassed)}catch(e){}}
+function auChunks(t){t=String(t||'').replace(/\s+/g,' ').trim();if(t.length<=1400)return t?[t]:[];const out=[];let cur='';
+  t.split(/(?<=[.!?])\s+/).forEach(x=>{if((cur+' '+x).length>1400&&cur){out.push(cur);cur=x}else cur=cur?cur+' '+x:x});if(cur)out.push(cur);return out}
+function auPack(){try{const raw=window.AndroidApp&&AndroidApp.audioPack?AndroidApp.audioPack():'';return raw?JSON.parse(raw):null}catch(e){return null}}
+/* one class as a play list: the natural voice if today's pack has it, else the phone voice reading the story; then the end mark */
+function auItems(l,P){const n=TOP.lessons[l.id];if(!n||!n.story)return[];
+  const pi=P&&P.items?P.items.find(x=>x.kind==='lesson'&&String(x.title).startsWith(l.t+':')&&String(x.title).endsWith(l.title)):null;
+  let L;if(pi)L=[Object.assign(lsItem(TNAME[l.t]+': '+l.title,pi.parts.map(p=>p.text).join(' ')),{files:JSON.stringify(pi.parts.map(p=>({path:p.path,pause:p.pause})))})];
+  else L=[lsItem(TNAME[l.t]+': '+l.title,'')].concat(n.story.split('\n').flatMap(auChunks).map(x=>lsItem('',x)));
+  L[0].text=L[0].text||'ഇന്നത്തെ ക്ലാസ്.';return L.concat([auEnd(l.id)])}
+const auMin=l=>{const n=TOP.lessons[l.id];return n&&n.story?Math.max(1,Math.round(n.story.length/13.5/60)):0};
+function auPlay(ids){const P=auPack();const ls=ids.map(findL).filter(l=>l&&unlocked(l));
+  const L=ls.flatMap(l=>auItems(l,P));if(!L.length)return;lsPlay({name:'🎧 Audio Schedule',list:L},0)}
+function auRow(l,date){const n=TOP.lessons[l.id],has=!!(n&&n.story),h=st.heard[l.id],d=!!st.course[l.id];
+  if(l.t==='Mock')return `<li style="--c:${COL[l.t]}"><span class="t">Mock</span><span class="what">${esc(l.title)}<span class="how">Same as My schedule: do it in 90 minutes with no breaks, then enter your score.</span></span>${act(l)}</li>`;
+  const how=!unlocked(l)?lockNote(l):!has?'<span class="how">Audio story is being written. It will be here before this day.</span>':`<span class="how">${auMin(l)} min story${h?` · <b>Heard ${esc(fmtDate(h))} ✓</b>`:d?' · Passed ✓':' · plays to the end = passed'}</span>`;
+  const btn=has&&unlocked(l)?`<button class="btn${d?' ghost':''}" style="padding:8px 14px" data-au="${l.id}">${d?'▶ Again':'▶ Play'}</button>`:`<span class="small" style="white-space:nowrap">${!unlocked(l)?'Locked':'Soon'}</span>`;
+  return `<li style="--c:${COL[l.t]}"><span class="t">${esc(TNAME[l.t])}</span><span class="what">${esc(l.title)}${how}</span>${btn}</li>`}
+function drawAudio(){if(!$('auDays'))return;auSync();
+  if(auWk==null)auWk=schedWeekStart();const start=Math.min(Math.max(0,auWk),Math.floor((SCHED.length-1)/7)*7);auWk=start;
+  {const bw=blockWeek();$('auBanner').innerHTML=bw?`<h2 style="font-size:1.05rem;color:#b91c1c">Revision needed before new classes</h2><ul class="plan" style="margin-bottom:22px">${revRows(bw)}</ul>`:''}
+  const days=SCHED.slice(start,start+7);
+  $('auLabel').textContent='Week of '+fmtDate(days[0].date)+' to '+fmtDate(days[days.length-1].date);
+  $('auDays').innerHTML=days.map(day=>{const today=day.date===dkey;
+    const ls=day.items.filter(it=>it.l&&it.l.t!=='Mock'&&unlocked(it.l)&&(TOP.lessons[it.l.id]||{}).story&&!st.course[it.l.id]).map(it=>it.l.id);
+    const rows=day.items.length?day.items.map(it=>{
+      if(it.weekly)return weeklyRow(day.date);
+      if(it.review)return `<li style="--c:${COL.Review}"><span class="t">Review</span><span class="what">Review today's mock<span class="how">Check every wrong answer, then Progress → Practise my mistakes</span></span><span></span></li>`;
+      return auRow(it.l,day.date)}).join('')
+      :`<li style="--c:#64748b"><span class="t">Rest</span><span class="what">Rest day<span class="how">No classes today.</span></span><span></span></li>`;
+    return `<div><h2 style="font-size:1.05rem;margin:0 0 8px;display:flex;justify-content:space-between;gap:8px;align-items:center;${today?'color:#c2410c':''}"><span>${esc(fmtDate(day.date))}${today?' · Today':''}</span>${ls.length>1?`<button class="btn ghost" style="padding:6px 12px;font-size:.85rem" data-au="${ls.join(',')}">▶ Play all ${ls.length}</button>`:''}</h2><ul class="plan">${rows}</ul></div>`}).join('')}
+$('auPrev').onclick=()=>{auWk-=7;drawAudio()};$('auNext').onclick=()=>{auWk+=7;drawAudio()};$('auToday').onclick=()=>{auWk=schedWeekStart();drawAudio()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-au]');if(!b)return;e.preventDefault();auPlay(b.dataset.au.split(','))});
+document.querySelectorAll('nav button[data-tab=audio]').forEach(b=>b.addEventListener('click',()=>setTimeout(drawAudio,20)));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)auSync()});
+/* the end mark, seen live (phone voice in the browser, or a status from the phone while the page is awake) */
+{const ob=lsBar;lsBar=function(){try{const it=LS.list[LS.i];if(it&&it.mark&&LS.list.length)auPassed(it.mark)}catch(e){}return ob.apply(this,arguments)}}
+try{auSync();drawAudio()}catch(e){}
 
 /* ---------- Exam alerts: application dates, apply links, simple English ---------- */
 let EX={items:[]};st.applied=st.applied||{};let exF='All';

@@ -128,6 +128,9 @@ public class MainActivity extends Activity {
         }
         @JavascriptInterface
         public String audioPack() { return AudioPack.ready(MainActivity.this); }
+        /** Audio Schedule: ids of the classes that were played to the end (see ListenService.markHeard) */
+        @JavascriptInterface
+        public String heardIds() { try { return getSharedPreferences("mts_heard", MODE_PRIVATE).getString("ids", ""); } catch (Exception e) { return ""; } }
         @JavascriptInterface
         public int studyBreak() { return StudyBreak.minutes(MainActivity.this); }
         @JavascriptInterface
