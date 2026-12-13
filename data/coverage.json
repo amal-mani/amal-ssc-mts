@@ -1,0 +1,491 @@
+{
+ "note": "Per class: points a ~30-minute SSC MTS video class on that part teaches, and a phrase the story must contain. Checked by tools/check_coverage.py.",
+ "classes": {
+  "Quant6": [
+   [
+    "per hundred",
+    "നൂറിൽ എത്ര"
+   ],
+   [
+    "% to fraction",
+    "നൂറ് കൊണ്ട് ഹരിക്കുക"
+   ],
+   [
+    "fraction to %",
+    "നൂറ് കൊണ്ട് ഗുണിക്കുക"
+   ],
+   [
+    "decimal to %",
+    "ദശാംശം"
+   ],
+   [
+    "fraction table",
+    "എട്ടിലൊന്ന് പന്ത്രണ്ടര"
+   ],
+   [
+    "table multiples",
+    "എട്ടിൽ അഞ്ച്"
+   ],
+   [
+    "new value formula",
+    "നൂറ് പ്ലസ് അല്ലെങ്കിൽ മൈനസ് r"
+   ],
+   [
+    "old from new",
+    "പുതിയതിൽ നിന്ന് പഴയത്"
+   ],
+   [
+    "% change base",
+    "മാറ്റം ഹരണം പഴയ"
+   ],
+   [
+    "same up/down",
+    "x സ്ക്വയർ ഹരണം നൂറ്"
+   ],
+   [
+    "successive a+b+ab/100",
+    "a പ്ലസ് b പ്ലസ് a"
+   ],
+   [
+    "two discounts",
+    "ഇരുപത്തെട്ട് ശതമാനം"
+   ],
+   [
+    "three changes",
+    "മൂന്ന് മാറ്റം"
+   ],
+   [
+    "more/less than",
+    "x ഹരണം നൂറ് പ്ലസ് x"
+   ],
+   [
+    "population",
+    "ജനസംഖ്യ"
+   ],
+   [
+    "population reverse",
+    "രണ്ട് വർഷം മുമ്പ്"
+   ],
+   [
+    "percentage point",
+    "ശതമാന പോയിന്റ്"
+   ],
+   [
+    "traps",
+    "കെണി"
+   ]
+  ],
+  "GA4": [
+   [
+    "mahajanapadas",
+    "മഹാജനപദ"
+   ],
+   [
+    "Lumbini",
+    "ലുംബിനി"
+   ],
+   [
+    "parents",
+    "ശുദ്ധോദനൻ"
+   ],
+   [
+    "wife/son",
+    "യശോധര"
+   ],
+   [
+    "four sights",
+    "നാല് കാഴ്ച"
+   ],
+   [
+    "renunciation",
+    "മഹാഭിനിഷ്ക്രമണം"
+   ],
+   [
+    "Kanthaka",
+    "കന്തക"
+   ],
+   [
+    "Bodh Gaya",
+    "ബോധ്ഗയ"
+   ],
+   [
+    "middle path",
+    "മധ്യമ മാർഗം"
+   ],
+   [
+    "Sarnath",
+    "സാരനാഥ്"
+   ],
+   [
+    "Dharmachakra",
+    "ധർമചക്ര"
+   ],
+   [
+    "four truths",
+    "നാല് ആര്യ സത്യ"
+   ],
+   [
+    "eightfold",
+    "അഷ്ടാംഗ"
+   ],
+   [
+    "Kushinagar",
+    "കുശിനഗർ"
+   ],
+   [
+    "symbols",
+    "ചിഹ്നങ്ങൾ"
+   ],
+   [
+    "triratna buddhist",
+    "ബുദ്ധൻ, ധമ്മം, സംഘം"
+   ],
+   [
+    "Tripitaka",
+    "ത്രിപിടകം"
+   ],
+   [
+    "Pali",
+    "പാലി"
+   ],
+   [
+    "Jataka",
+    "ജാതക"
+   ],
+   [
+    "councils",
+    "സമ്മേളന"
+   ],
+   [
+    "Kanishka",
+    "കനിഷ്ക"
+   ],
+   [
+    "Mahayana",
+    "മഹായാനം"
+   ],
+   [
+    "24 tirthankaras",
+    "ഇരുപത്തിനാല് തീർത്ഥങ്കര"
+   ],
+   [
+    "Rishabhanatha",
+    "ഋഷഭനാഥ"
+   ],
+   [
+    "Parshvanath",
+    "പാർശ്വനാഥ"
+   ],
+   [
+    "Vardhamana",
+    "വർധമാന"
+   ],
+   [
+    "Kundagrama",
+    "കുണ്ഡഗ്രാമ"
+   ],
+   [
+    "Kaivalya",
+    "കൈവല്യ"
+   ],
+   [
+    "Pavapuri",
+    "പാവാപുരി"
+   ],
+   [
+    "jain triratna",
+    "ശരിയായ അറിവ്"
+   ],
+   [
+    "five vows",
+    "മഹാവ്രത"
+   ],
+   [
+    "Digambara",
+    "ദിഗംബര"
+   ],
+   [
+    "Shvetambara",
+    "ശ്വേതാംബര"
+   ],
+   [
+    "Vallabhi",
+    "വല്ലഭി"
+   ],
+   [
+    "Prakrit",
+    "പ്രാകൃതം"
+   ],
+   [
+    "Shravanabelagola",
+    "ശ്രാവണബെലഗോള"
+   ],
+   [
+    "Dhana Nanda",
+    "ധനനന്ദ"
+   ],
+   [
+    "Chanakya",
+    "കൗടില്യ"
+   ],
+   [
+    "Arthashastra",
+    "അർത്ഥശാസ്ത്രം"
+   ],
+   [
+    "Seleucus",
+    "സെല്യൂക്കസ്"
+   ],
+   [
+    "Megasthenes",
+    "മെഗസ്തനീസ്"
+   ],
+   [
+    "Bindusara",
+    "ബിന്ദുസാര"
+   ],
+   [
+    "Deimachus",
+    "ഡൈമാക്കസ്"
+   ],
+   [
+    "Kalinga",
+    "കലിംഗ"
+   ],
+   [
+    "Dhamma",
+    "ധമ്മ"
+   ],
+   [
+    "Sri Lanka",
+    "ശ്രീലങ്ക"
+   ],
+   [
+    "Brahmi",
+    "ബ്രാഹ്മി"
+   ],
+   [
+    "Prinsep",
+    "പ്രിൻസെപ്"
+   ],
+   [
+    "Maski",
+    "മസ്കി"
+   ],
+   [
+    "emblem",
+    "ദേശീയ ചിഹ്നം"
+   ],
+   [
+    "Satyameva",
+    "സത്യമേവ ജയതേ"
+   ],
+   [
+    "Brihadratha",
+    "ബൃഹദ്രഥ"
+   ],
+   [
+    "traps",
+    "കെണി"
+   ]
+  ],
+  "Reasoning4": [
+   [
+    "EJOTY",
+    "എജോട്ടി"
+   ],
+   [
+    "reverse position",
+    "ഇരുപത്തിയേഴ് മൈനസ്"
+   ],
+   [
+    "rough sheet tip",
+    "റഫ് ഷീറ്റി"
+   ],
+   [
+    "fixed shift",
+    "ഒരു പടി മുന്നോട്ട്"
+   ],
+   [
+    "wrap Z→A",
+    "ഇസഡ് കഴിഞ്ഞാൽ വീണ്ടും എ"
+   ],
+   [
+    "backward shift",
+    "പിന്നോട്ട്"
+   ],
+   [
+    "increasing shift",
+    "ഒന്ന്, രണ്ട്, മൂന്ന്"
+   ],
+   [
+    "alternating",
+    "മാറി മാറി"
+   ],
+   [
+    "reverse word",
+    "തിരിച്ച് എഴുത"
+   ],
+   [
+    "pair swap",
+    "ജോഡി"
+   ],
+   [
+    "opposite letters",
+    "ഇരട്ട"
+   ],
+   [
+    "number codes",
+    "നമ്പർ കോഡ്"
+   ],
+   [
+    "sum code",
+    "ഇരുപത്തിനാല്"
+   ],
+   [
+    "sentence codes",
+    "പൊതുവായ വാക്കിന് പൊതുവായ കോഡ്"
+   ],
+   [
+    "decoding",
+    "ഡീകോഡിംഗ്"
+   ],
+   [
+    "analogy pair",
+    "ജോഡി തന്ന്"
+   ],
+   [
+    "traps",
+    "കെണി"
+   ]
+  ],
+  "English4": [
+   [
+    "kinds of noun",
+    "അബ്സ്ട്രാക്ട്"
+   ],
+   [
+    "collective",
+    "കളക്ടീവ്"
+   ],
+   [
+    "-es rule",
+    "ഇ എസ്"
+   ],
+   [
+    "consonant+y",
+    "ഐ ഇ എസ്"
+   ],
+   [
+    "-o words",
+    "photos"
+   ],
+   [
+    "f→ves",
+    "knives"
+   ],
+   [
+    "roof exception",
+    "roofs"
+   ],
+   [
+    "irregular",
+    "oxen"
+   ],
+   [
+    "same sg/pl",
+    "sheep"
+   ],
+   [
+    "uncountable",
+    "advice, information, furniture"
+   ],
+   [
+    "a piece of",
+    "a piece of"
+   ],
+   [
+    "always plural",
+    "scissors"
+   ],
+   [
+    "cattle/police",
+    "cattle, police, people"
+   ],
+   [
+    "news singular",
+    "news is"
+   ],
+   [
+    "amount singular",
+    "Ten kilometres is"
+   ],
+   [
+    "number adjective",
+    "a five-year-old boy"
+   ],
+   [
+    "dozen",
+    "two dozen"
+   ],
+   [
+    "compound",
+    "mothers-in-law"
+   ],
+   [
+    "collective verb",
+    "team are"
+   ],
+   [
+    "gender",
+    "heroine"
+   ],
+   [
+    "possessive",
+    "girls'"
+   ],
+   [
+    "non-living of",
+    "the leg of the table"
+   ],
+   [
+    "subject/object",
+    "I called him"
+   ],
+   [
+    "between you and me",
+    "between you and me"
+   ],
+   [
+    "order you he I",
+    "you, he and I"
+   ],
+   [
+    "mine/yours",
+    "your's"
+   ],
+   [
+    "its/it's",
+    "it's"
+   ],
+   [
+    "each every",
+    "each, every"
+   ],
+   [
+    "traps",
+    "കെണി"
+   ]
+  ]
+ },
+ "pending": [
+  "GA5",
+  "Quant7",
+  "English5",
+  "Quant8",
+  "Quant9",
+  "Reasoning5",
+  "GA6",
+  "Extra0"
+ ]
+}

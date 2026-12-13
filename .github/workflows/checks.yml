@@ -21,6 +21,8 @@ jobs:
         run: python tools/check_schedule.py
       - name: Syllabus coverage (every part of the SSC MTS syllabus has a class)
         run: python tools/check_syllabus.py
+      - name: Every rewritten class story teaches all points on its checklist
+        run: python tools/check_coverage.py --report
       - name: Data files
         run: python tools/check_data.py data
       - name: App opens and draws every week without errors
