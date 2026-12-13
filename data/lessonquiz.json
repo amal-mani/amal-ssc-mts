@@ -6416,6 +6416,1016 @@
      ""
     ]
    }
+  ],
+  "GA8": [
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Who founded the Delhi Sultanate in 1206?",
+    "o": [
+     "Qutbuddin Aibak",
+     "Iltutmish",
+     "Muhammad Ghori",
+     "Balban"
+    ],
+    "a": 0,
+    "e": "Aibak, Ghori's slave general, became sultan in 1206 and founded the Slave (Mamluk) dynasty.",
+    "ml": "സ്ഥാപകൻ ഐബക്ക്, 1206.",
+    "w": [
+     "",
+     "Iltutmish consolidated it and moved the capital to Delhi.",
+     "Ghori never ruled as Sultan of Delhi; he died in 1206.",
+     "Balban ruled from 1266."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Who completed the construction of the Qutub Minar?",
+    "o": [
+     "Qutbuddin Aibak",
+     "Alauddin Khalji",
+     "Iltutmish",
+     "Sikandar Lodi"
+    ],
+    "a": 2,
+    "e": "Aibak began it; Iltutmish completed it; Firoz Shah Tughlaq repaired it.",
+    "ml": "തുടങ്ങി ഐബക്ക്, പൂർത്തിയാക്കി ഇൽത്തുമിഷ്.",
+    "w": [
+     "Aibak only began it.",
+     "Alauddin built the Alai Darwaza nearby.",
+     "",
+     "Sikandar Lodi founded Agra."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "The 'Turkan-i-Chahalgani' (Group of Forty) was formed by",
+    "o": [
+     "Balban",
+     "Razia Sultan",
+     "Jalaluddin Khalji",
+     "Iltutmish"
+    ],
+    "a": 3,
+    "e": "Iltutmish formed the Forty; Balban later broke its power.",
+    "ml": "ചാലീസ ഉണ്ടാക്കി ഇൽത്തുമിഷ്, തകർത്തു ബാൽബൻ.",
+    "w": [
+     "Balban destroyed the Forty.",
+     "Razia was opposed by the Forty.",
+     "Jalaluddin founded the Khalji dynasty.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Who was the only woman ruler of the Delhi Sultanate?",
+    "o": [
+     "Nur Jahan",
+     "Rani Durgavati",
+     "Razia Sultan",
+     "Chand Bibi"
+    ],
+    "a": 2,
+    "e": "Razia, daughter of Iltutmish, ruled 1236-1240.",
+    "ml": "റസിയ, ഏക വനിതാ സുൽത്താൻ.",
+    "w": [
+     "Nur Jahan was a Mughal empress, not a sultan.",
+     "Rani Durgavati ruled Gondwana.",
+     "",
+     "Chand Bibi defended Ahmednagar."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Which Sultan introduced 'sijda' and 'paibos' at court?",
+    "o": [
+     "Iltutmish",
+     "Alauddin Khalji",
+     "Balban",
+     "Muhammad bin Tughlaq"
+    ],
+    "a": 2,
+    "e": "Balban stressed royal dignity: sijda (prostration) and paibos (kissing the feet), and called the Sultan Zil-i-Ilahi.",
+    "ml": "സിജ്ദ പൈബോസ്, ബാൽബൻ.",
+    "w": [
+     "Iltutmish formed the Forty.",
+     "Alauddin is known for market control.",
+     "",
+     "Muhammad bin Tughlaq is known for his experiments."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Market control (price regulation) was introduced by",
+    "o": [
+     "Sher Shah Suri",
+     "Alauddin Khalji",
+     "Firoz Shah Tughlaq",
+     "Balban"
+    ],
+    "a": 1,
+    "e": "Alauddin fixed prices to pay his large standing army in cash; the market officer was Shahna-i-Mandi.",
+    "ml": "മാർക്കറ്റ് നിയന്ത്രണം, അലാവുദ്ദീൻ.",
+    "w": [
+     "Sher Shah came later and is known for Rupiya and roads.",
+     "",
+     "Firoz Shah is known for canals and charity.",
+     "Balban is known for blood and iron."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Which Sultan shifted the capital from Delhi to Daulatabad?",
+    "o": [
+     "Muhammad bin Tughlaq",
+     "Alauddin Khalji",
+     "Firoz Shah Tughlaq",
+     "Ghiyasuddin Tughlaq"
+    ],
+    "a": 0,
+    "e": "Muhammad bin Tughlaq moved the capital to Devagiri, renamed Daulatabad, in 1327.",
+    "ml": "ദൗലത്താബാദ്, മുഹമ്മദ് ബിൻ തുഗ്ലക്ക്.",
+    "w": [
+     "",
+     "Alauddin captured Devagiri but did not move the capital.",
+     "Firoz Shah built new towns like Hisar.",
+     "Ghiyasuddin built Tughlaqabad."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "The Moroccan traveller Ibn Battuta visited India during the reign of",
+    "o": [
+     "Alauddin Khalji",
+     "Mahmud of Ghazni",
+     "Ibrahim Lodi",
+     "Muhammad bin Tughlaq"
+    ],
+    "a": 3,
+    "e": "Ibn Battuta came in 1333, was made qazi of Delhi, and wrote the Rihla.",
+    "ml": "ഇബ്ൻ ബത്തൂത്ത, മുഹമ്മദ് ബിൻ തുഗ്ലക്ക്.",
+    "w": [
+     "Alauddin's court poet was Amir Khusrau.",
+     "Al-Biruni came with Mahmud of Ghazni.",
+     "Ibrahim Lodi was the last sultan.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Who founded the city of Agra in 1504?",
+    "o": [
+     "Bahlul Lodi",
+     "Akbar",
+     "Sikandar Lodi",
+     "Babur"
+    ],
+    "a": 2,
+    "e": "Sikandar Lodi founded Agra and made it his capital.",
+    "ml": "ആഗ്ര, സിക്കന്ദർ ലോദി.",
+    "w": [
+     "Bahlul Lodi founded the Lodi dynasty.",
+     "Akbar built Agra Fort, but the city already existed.",
+     "",
+     "Babur came in 1526."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Delhi Sultanate",
+    "q": "Which Sultan brought two Ashokan pillars to Delhi from Topra and Meerut?",
+    "o": [
+     "Balban",
+     "Muhammad bin Tughlaq",
+     "Firoz Shah Tughlaq",
+     "Qutbuddin Aibak"
+    ],
+    "a": 2,
+    "e": "Firoz Shah Tughlaq moved the Topra and Meerut pillars to Delhi.",
+    "ml": "അശോക സ്തംഭങ്ങൾ, ഫിറോസ് ഷാ.",
+    "w": [
+     "Balban is known for sijda and paibos.",
+     "Muhammad bin Tughlaq is known for token currency.",
+     "",
+     "Aibak began the Qutub Minar."
+    ]
+   }
+  ],
+  "Reasoning8": [
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "Find the value: 20 − 12 ÷ 4 × 3 + 2",
+    "o": [
+     "21",
+     "13",
+     "8",
+     "9"
+    ],
+    "a": 1,
+    "e": "12 ÷ 4 = 3, × 3 = 9; 20 − 9 + 2 = 13.",
+    "ml": "ഹരണം, ഗുണനം ഇടത്ത് നിന്ന്: 20 − 9 + 2 = 13.",
+    "w": [
+     "That does 4 × 3 first, so 12 ÷ 12 = 1 and 20 − 1 + 2 = 21.",
+     "",
+     "That works left to right with no BODMAS: (20 − 12) ÷ 4 × 3 + 2.",
+     "That subtracts 2 at the end instead of adding it."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If + means ×, − means ÷, × means − and ÷ means +, find 18 − 3 + 4 × 6 ÷ 2.",
+    "o": [
+     "27",
+     "16",
+     "20",
+     "32"
+    ],
+    "a": 2,
+    "e": "Rewrite: 18 ÷ 3 × 4 − 6 + 2 = 24 − 6 + 2 = 20.",
+    "ml": "മാറ്റിയെഴുതി: 18 ÷ 3 × 4 − 6 + 2 = 20.",
+    "w": [
+     "That works the original signs without changing them.",
+     "That subtracts 2 instead of adding it.",
+     "",
+     "That adds 6 instead of subtracting it."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If P means +, Q means −, R means × and S means ÷, find 16 S 4 R 5 P 8 Q 3.",
+    "o": [
+     "25",
+     "9",
+     "15",
+     "31"
+    ],
+    "a": 0,
+    "e": "16 ÷ 4 × 5 + 8 − 3 = 20 + 8 − 3 = 25.",
+    "ml": "16 ÷ 4 × 5 + 8 − 3 = 25.",
+    "w": [
+     "",
+     "That reads P as minus too: 20 − 8 − 3.",
+     "That swaps P and Q: 20 − 8 + 3.",
+     "That adds 3 instead of subtracting it."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If + and ÷ are interchanged, which equation is correct?",
+    "o": [
+     "18 + 6 ÷ 3 = 9",
+     "20 + 5 ÷ 2 = 10",
+     "15 + 3 ÷ 4 = 9",
+     "12 + 4 ÷ 2 = 6"
+    ],
+    "a": 2,
+    "e": "15 + 3 ÷ 4 → 15 ÷ 3 + 4 = 5 + 4 = 9. True.",
+    "ml": "15 ÷ 3 + 4 = 9, ശരി.",
+    "w": [
+     "18 ÷ 6 + 3 = 6, not 9.",
+     "20 ÷ 5 + 2 = 6, not 10.",
+     "",
+     "12 ÷ 4 + 2 = 5, not 6."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If 3 and 6 are interchanged, which equation is correct?",
+    "o": [
+     "3 + 6 × 2 = 18",
+     "6 + 3 × 4 = 21",
+     "6 × 3 − 4 = 10",
+     "3 ÷ 6 × 4 + 2 = 10"
+    ],
+    "a": 3,
+    "e": "3 ÷ 6 × 4 + 2 → 6 ÷ 3 × 4 + 2 = 8 + 2 = 10. True.",
+    "ml": "6 ÷ 3 × 4 + 2 = 10, ശരി.",
+    "w": [
+     "6 + 3 × 2 = 12, not 18.",
+     "3 + 6 × 4 = 27, not 21.",
+     "3 × 6 − 4 = 14, not 10.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If − and × are interchanged, find 10 − 2 × 3.",
+    "o": [
+     "4",
+     "−10",
+     "23",
+     "17"
+    ],
+    "a": 3,
+    "e": "10 − 2 × 3 → 10 × 2 − 3 = 20 − 3 = 17.",
+    "ml": "10 × 2 − 3 = 17.",
+    "w": [
+     "That uses the original signs: 10 − 6 = 4.",
+     "That subtracts before multiplying: 10 × (2 − 3).",
+     "That adds 3 instead of subtracting it.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If A means ×, B means − and C means +, find 7 A 3 B 5 C 2.",
+    "o": [
+     "14",
+     "23",
+     "28",
+     "18"
+    ],
+    "a": 3,
+    "e": "7 × 3 − 5 + 2 = 21 − 5 + 2 = 18.",
+    "ml": "7 × 3 − 5 + 2 = 18.",
+    "w": [
+     "That reads C as minus: 21 − 5 − 2.",
+     "That leaves out the − 5.",
+     "That reads B as plus: 21 + 5 + 2.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If × means + and + means ×, find (8 × 2) + 5 − 6.",
+    "o": [
+     "15",
+     "44",
+     "74",
+     "50"
+    ],
+    "a": 1,
+    "e": "Rewrite: (8 + 2) × 5 − 6 = 10 × 5 − 6 = 44.",
+    "ml": "ബ്രാക്കറ്റിനകത്തും മാറ്റുക: 10 × 5 − 6 = 44.",
+    "w": [
+     "That changes no signs: 16 + 5 − 6.",
+     "",
+     "That changes the signs outside the bracket but not inside: 16 × 5 − 6.",
+     "That forgets to subtract 6."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "Find the value: 36 ÷ 6 × 2 + 5 − 3",
+    "o": [
+     "5",
+     "20",
+     "14",
+     "12"
+    ],
+    "a": 2,
+    "e": "36 ÷ 6 = 6, × 2 = 12, + 5 = 17, − 3 = 14.",
+    "ml": "ഹരണം ആദ്യം: 12 + 5 − 3 = 14.",
+    "w": [
+     "That multiplies first: 36 ÷ 12 = 3, then 3 + 5 − 3.",
+     "That adds 3 instead of subtracting it.",
+     "",
+     "That stops after 36 ÷ 6 × 2."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If + means ÷ and ÷ means +, find 24 + 8 ÷ 4.",
+    "o": [
+     "3",
+     "7",
+     "26",
+     "2"
+    ],
+    "a": 1,
+    "e": "Rewrite: 24 ÷ 8 + 4 = 3 + 4 = 7.",
+    "ml": "24 ÷ 8 + 4 = 7.",
+    "w": [
+     "That stops at 24 ÷ 8.",
+     "",
+     "That works the original signs: 24 + 2.",
+     "That adds first: 24 ÷ (8 + 4)."
+    ]
+   }
+  ],
+  "English8": [
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Find the error: (A) Of all the mats in the shop, (B) this one is (C) more softer than the rest. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "softer is already comparative; 'more softer' is a double comparative. Say 'softer than the rest'.",
+    "ml": "softer തന്നെ കംപാരിറ്റീവ്, more വേണ്ട.",
+    "w": [
+     "Part A is fine.",
+     "Part B is fine.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Find the error: (A) My aunt is (B) elder than (C) my mother by three years. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "elder is never followed by than; use 'older than'.",
+    "ml": "elder ന് ശേഷം than വരില്ല, older than.",
+    "w": [
+     "Part A is fine.",
+     "",
+     "Part C is fine.",
+     "There is an error in part B."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Fill in the blank: Mount Everest is higher than any other ___ in the world.",
+    "o": [
+     "of the mountains",
+     "mountain",
+     "mountains",
+     "mountain's"
+    ],
+    "a": 1,
+    "e": "than any other + singular noun: any other mountain.",
+    "ml": "than any other കഴിഞ്ഞ് സിംഗുലർ.",
+    "w": [
+     "'any other of the mountains' is not correct English here.",
+     "",
+     "any other needs a singular noun.",
+     "That is a possessive, not the noun needed."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Fill in the blank: There were ___ mistakes in her second test than in the first.",
+    "o": [
+     "fewer",
+     "less",
+     "lesser",
+     "few"
+    ],
+    "a": 0,
+    "e": "mistakes can be counted, so fewer.",
+    "ml": "എണ്ണാവുന്നതിന് fewer.",
+    "w": [
+     "",
+     "less is for things that cannot be counted.",
+     "lesser means smaller in importance, not smaller in number.",
+     "A comparison with than needs the comparative fewer."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Choose the correct sentence.",
+    "o": [
+     "He has the few friends, so he feels lonely.",
+     "He has a few friends, so he feels lonely.",
+     "He has little friends, so he feels lonely.",
+     "He has few friends, so he feels lonely."
+    ],
+    "a": 3,
+    "e": "'so he feels lonely' shows a negative sense: few = hardly any.",
+    "ml": "ഏകാന്തത, മോശം അർത്ഥം: few.",
+    "w": [
+     "the few means all of a small number; it does not fit here.",
+     "a few is positive and does not fit 'lonely'.",
+     "friends can be counted, so little is wrong.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Find the error: (A) This is (B) the most unique (C) design in our shop. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "unique has no degrees: 'the unique design' or 'a unique design', not 'most unique'.",
+    "ml": "unique ന് most ഇല്ല.",
+    "w": [
+     "Part A is fine.",
+     "",
+     "Part C is fine.",
+     "There is an error in part B."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Fill in the blank: Of the two brothers, Rahul is ___ .",
+    "o": [
+     "the taller",
+     "more tall",
+     "taller",
+     "the tallest"
+    ],
+    "a": 0,
+    "e": "For two, use the + comparative: the taller of the two.",
+    "ml": "രണ്ടുപേരിൽ the taller.",
+    "w": [
+     "",
+     "tall takes -er, not more.",
+     "With 'of the two', the comparative takes the.",
+     "The superlative is for three or more."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Choose the correct order: 'a ___ box'",
+    "o": [
+     "small beautiful wooden old",
+     "beautiful small old wooden",
+     "wooden small old beautiful",
+     "old wooden beautiful small"
+    ],
+    "a": 1,
+    "e": "OSASCOMP: opinion (beautiful), size (small), age (old), material (wooden).",
+    "ml": "അഭിപ്രായം, വലിപ്പം, പ്രായം, വസ്തു.",
+    "w": [
+     "Opinion comes before size.",
+     "",
+     "Material comes last of these.",
+     "Opinion and size come before age and material."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Fill in the blank: The lamp is ___ brighter after cleaning.",
+    "o": [
+     "more",
+     "much",
+     "most",
+     "very"
+    ],
+    "a": 1,
+    "e": "much goes with a comparative: much brighter.",
+    "ml": "കംപാരിറ്റീവിനൊപ്പം much.",
+    "w": [
+     "more brighter is a double comparative.",
+     "",
+     "most cannot go with a comparative.",
+     "very goes with the positive, like very bright."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjectives",
+    "q": "Find the error: (A) The two last pages (B) of the book (C) are missing. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 0,
+    "e": "first, last and next come before the number: the last two pages.",
+    "ml": "the last two pages എന്ന ക്രമം.",
+    "w": [
+     "",
+     "Part B is fine.",
+     "Part C is fine.",
+     "There is an error in part A."
+    ]
+   }
+  ],
+  "GA9": [
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "In the Second Battle of Panipat (1556), Akbar's forces defeated:",
+    "o": [
+     "Rana Sanga",
+     "Ibrahim Lodi",
+     "Hemu",
+     "Sher Shah Suri"
+    ],
+    "a": 2,
+    "e": "Akbar's army under Bairam Khan defeated Hemu, general of Adil Shah Sur.",
+    "ml": "രണ്ടാം പാനിപ്പത്ത്, ഹേമു.",
+    "w": [
+     "Rana Sanga lost to Babur at Khanwa in 1527.",
+     "Ibrahim Lodi lost the First Battle of Panipat (1526) to Babur.",
+     "",
+     "Sher Shah died in 1545."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "Humayun's Tomb in Delhi was built by:",
+    "o": [
+     "Hamida Banu Begum",
+     "Nur Jahan",
+     "Gulbadan Begum",
+     "Mumtaz Mahal"
+    ],
+    "a": 0,
+    "e": "His widow Hamida Banu Begum (Haji Begum) had it built.",
+    "ml": "ഹമീദ ബാനു ബീഗം.",
+    "w": [
+     "",
+     "Nur Jahan built Itimad-ud-Daulah's tomb.",
+     "Gulbadan Begum wrote the Humayun-nama.",
+     "The Taj Mahal is Mumtaz Mahal's tomb."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "Who introduced the silver coin called 'rupiya'?",
+    "o": [
+     "Akbar",
+     "Muhammad bin Tughlaq",
+     "Sher Shah Suri",
+     "Alauddin Khalji"
+    ],
+    "a": 2,
+    "e": "Sher Shah Suri issued the silver rupiya.",
+    "ml": "റുപിയ, ഷേർ ഷാ.",
+    "w": [
+     "Akbar kept Sher Shah's system but did not start the rupiya.",
+     "Muhammad bin Tughlaq is known for token currency.",
+     "",
+     "Alauddin Khalji is known for market control."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "The dahsala (zabt) land revenue system under Akbar was worked out by:",
+    "o": [
+     "Birbal",
+     "Abul Fazl",
+     "Raja Todar Mal",
+     "Bairam Khan"
+    ],
+    "a": 2,
+    "e": "Todar Mal's dahsala (1580) fixed tax on a ten-year average of yield and prices.",
+    "ml": "ദഹ്സാല, തോഡർ മൽ.",
+    "w": [
+     "Birbal was a courtier known for wit.",
+     "Abul Fazl wrote the Akbarnama.",
+     "",
+     "Bairam Khan was Akbar's regent."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "In the mansabdari system, 'sawar' meant:",
+    "o": [
+     "the personal rank and salary",
+     "the province governor",
+     "the number of cavalrymen to be kept",
+     "the tax collected from land"
+    ],
+    "a": 2,
+    "e": "zat = personal rank; sawar = cavalry the mansabdar had to maintain.",
+    "ml": "സവാർ, കുതിരപ്പടയാളികളുടെ എണ്ണം.",
+    "w": [
+     "That is zat.",
+     "A province governor was the subedar.",
+     "",
+     "Land tax was handled under dahsala and jagir."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "Ain-i-Akbari was written by:",
+    "o": [
+     "Gulbadan Begum",
+     "Badauni",
+     "Faizi",
+     "Abul Fazl"
+    ],
+    "a": 3,
+    "e": "Abul Fazl wrote the Akbarnama; the Ain-i-Akbari is its third part.",
+    "ml": "ഐൻ ഇ അക്ബരി, അബുൽ ഫസൽ.",
+    "w": [
+     "Gulbadan Begum wrote the Humayun-nama.",
+     "Badauni was a historian who worked on translations; he did not write the Ain.",
+     "Faizi was Abul Fazl's brother, a poet.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "Sir Thomas Roe came to the court of which Mughal emperor?",
+    "o": [
+     "Shah Jahan",
+     "Aurangzeb",
+     "Akbar",
+     "Jahangir"
+    ],
+    "a": 3,
+    "e": "Roe, ambassador of James I, reached Jahangir's court in 1615.",
+    "ml": "തോമസ് റോ, ജഹാംഗീർ.",
+    "w": [
+     "Shah Jahan ruled from 1628.",
+     "Aurangzeb ruled from 1658.",
+     "Akbar died in 1605, before Roe came.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "The chief architect of the Taj Mahal was:",
+    "o": [
+     "Ustad Mansur",
+     "Mirak Mirza Ghiyas",
+     "Ustad Ahmad Lahori",
+     "Ustad Ali"
+    ],
+    "a": 2,
+    "e": "Ustad Ahmad Lahori is credited as the Taj's chief architect (and of the Red Fort).",
+    "ml": "താജ്, ഉസ്താദ് അഹമ്മദ് ലാഹോരി.",
+    "w": [
+     "Ustad Mansur was Jahangir's painter.",
+     "Mirak Mirza Ghiyas designed Humayun's Tomb.",
+     "",
+     "Ustad Ali was Babur's artillery expert."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "Which Mughal ruler reimposed the jizya in 1679?",
+    "o": [
+     "Aurangzeb",
+     "Akbar",
+     "Jahangir",
+     "Shah Jahan"
+    ],
+    "a": 0,
+    "e": "Akbar ended jizya in 1564; Aurangzeb brought it back in 1679.",
+    "ml": "ജസിയ തിരികെ, ഔറംഗസീബ്.",
+    "w": [
+     "",
+     "Akbar abolished it.",
+     "Jahangir did not bring it back.",
+     "Shah Jahan did not bring it back."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Mughal Empire",
+    "q": "Nadir Shah invaded India in 1739 during the reign of:",
+    "o": [
+     "Aurangzeb",
+     "Muhammad Shah",
+     "Bahadur Shah Zafar",
+     "Farrukhsiyar"
+    ],
+    "a": 1,
+    "e": "Nadir Shah defeated Muhammad Shah at Karnal in 1739 and took the Peacock Throne and Koh-i-Noor.",
+    "ml": "നാദിർ ഷാ, മുഹമ്മദ് ഷാ രംഗീല.",
+    "w": [
+     "Aurangzeb died in 1707.",
+     "",
+     "Bahadur Shah Zafar ruled from 1837, long after 1739.",
+     "Farrukhsiyar died in 1719."
+    ]
+   }
+  ],
+  "Extra1": [
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "√5329 = ?",
+    "o": [
+     "77",
+     "83",
+     "63",
+     "73"
+    ],
+    "a": 3,
+    "e": "Ends in 9 → 3 or 7; 53 is between 49 and 64 → 7; 7 × 8 = 56 > 53 → 73.",
+    "ml": "അവസാനം ഒൻപത്, 53 < 56, ചെറിയത്: 73.",
+    "w": [
+     "77² = 5929.",
+     "83² = 6889.",
+     "63² = 3969.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "∛13824 = ?",
+    "o": [
+     "34",
+     "26",
+     "28",
+     "24"
+    ],
+    "a": 3,
+    "e": "Ends in 4 → root ends in 4; 13 lies between 8 and 27 → 2; answer 24.",
+    "ml": "അവസാനം 4, ബാക്കി 13 → 2: 24.",
+    "w": [
+     "34³ = 39304.",
+     "A cube root ending in 6 would make the number end in 6.",
+     "A cube root ending in 8 would make the number end in 2.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "What is the smallest number by which 1176 must be multiplied to get a perfect square?",
+    "o": [
+     "7",
+     "6",
+     "2",
+     "3"
+    ],
+    "a": 1,
+    "e": "1176 = 2³ × 3 × 7². One 2 and one 3 are left over: multiply by 2 × 3 = 6 → 7056 = 84².",
+    "ml": "ഒറ്റയ്ക്ക് 2, 3: ഗുണിക്കേണ്ടത് 6.",
+    "w": [
+     "7 already has its pair.",
+     "",
+     "Multiplying by 2 still leaves 3 alone.",
+     "Multiplying by 3 still leaves one 2 alone."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "Which of these is NOT a perfect square?",
+    "o": [
+     "5329",
+     "5776",
+     "5832",
+     "6889"
+    ],
+    "a": 2,
+    "e": "5832 ends in 2, and no square ends in 2. (It is 18³.)",
+    "ml": "2 ൽ അവസാനിക്കുന്നത് വർഗ്ഗമല്ല.",
+    "w": [
+     "5329 = 73².",
+     "5776 = 76².",
+     "",
+     "6889 = 83²."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "65² = ?",
+    "o": [
+     "4325",
+     "4125",
+     "4225",
+     "3625"
+    ],
+    "a": 2,
+    "e": "6 × 7 = 42, then 25: 4225.",
+    "ml": "6 × 7 = 42, പിന്നിൽ 25.",
+    "w": [
+     "That uses 43 in front.",
+     "That puts 41 in front; 6 × 7 = 42.",
+     "",
+     "That uses 6 × 6 = 36."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "If 1² + 2² + … + 10² = 385, then 2² + 4² + … + 20² = ?",
+    "o": [
+     "3080",
+     "1540",
+     "1520",
+     "770"
+    ],
+    "a": 1,
+    "e": "Each term is (2k)² = 4k², so the sum is 4 × 385 = 1540.",
+    "ml": "ഓരോന്നും 4 മടങ്ങ്: 4 × 385 = 1540.",
+    "w": [
+     "That multiplies by 8.",
+     "",
+     "Close, but 4 × 385 = 1540.",
+     "That multiplies by 2, not by 2² = 4."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "√0.0144 = ?",
+    "o": [
+     "0.012",
+     "0.12",
+     "0.0012",
+     "1.2"
+    ],
+    "a": 1,
+    "e": "4 decimal places → 2 in the root: 0.12.",
+    "ml": "ദശാംശ സ്ഥാനം പകുതി: 0.12.",
+    "w": [
+     "0.012 is √0.000144.",
+     "",
+     "0.0012 is √0.00000144.",
+     "1.2 is √1.44."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "What is the smallest number by which 3087 must be divided to get a perfect cube?",
+    "o": [
+     "3",
+     "7",
+     "21",
+     "9"
+    ],
+    "a": 3,
+    "e": "3087 = 3² × 7³. Remove the two 3s: 3087 ÷ 9 = 343 = 7³.",
+    "ml": "3² പുറത്താക്കുക: ÷ 9 = 343.",
+    "w": [
+     "Dividing by 3 leaves one 3, so it is not a cube.",
+     "7 is already in a full triple.",
+     "Dividing by 21 leaves 147, not a cube.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "What is the unit digit of 157³?",
+    "o": [
+     "7",
+     "9",
+     "1",
+     "3"
+    ],
+    "a": 3,
+    "e": "For cubes, 7 → 3 (7³ = 343).",
+    "ml": "ഘനത്തിൽ 7 → 3.",
+    "w": [
+     "7 does not stay the same in a cube; 3 and 7 swap.",
+     "9 is the unit digit of 157², not 157³.",
+     "1 is wrong; 7³ ends in 3.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Squares, roots and cubes",
+    "q": "How many digits does the square root of 15129 have?",
+    "o": [
+     "5",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 2,
+    "e": "5 digits (odd) → (5 + 1)/2 = 3 digits; √15129 = 123.",
+    "ml": "5 അക്കം → 3 അക്കം, 123.",
+    "w": [
+     "The root always has fewer digits than the number.",
+     "Two-digit numbers have squares of at most 4 digits.",
+     "",
+     "A 4-digit root has a square of 7 or 8 digits."
+    ]
+   }
   ]
  }
 }
