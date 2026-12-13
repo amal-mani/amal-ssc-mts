@@ -3446,6 +3446,1016 @@
      "\"Mine\" is possessive."
     ]
    }
+  ],
+  "Quant8": [
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "The price of sugar rises by 25%. By what percent must a family cut its use to keep spending the same?",
+    "o": [
+     "25%",
+     "30%",
+     "20%",
+     "15%"
+    ],
+    "a": 2,
+    "e": "Cut = 25 ÷ 125 × 100 = 20%.",
+    "ml": "25 ÷ 125 = 20%.",
+    "w": [
+     "That is the rise, not the cut.",
+     "Too big: spending would fall.",
+     "",
+     "Too small: 15% less use still costs more."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "The price of rice falls by 20%. By what percent can a family increase its use for the same spend?",
+    "o": [
+     "30%",
+     "20%",
+     "25%",
+     "16%"
+    ],
+    "a": 2,
+    "e": "Increase = 20 ÷ 80 × 100 = 25%.",
+    "ml": "20 ÷ 80 = 25%.",
+    "w": [
+     "Too big.",
+     "That is the fall, not the increase.",
+     "",
+     "That is not 20 ÷ 80."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "Ravi earns ₹20000 and saves 25% of it. How much does he save?",
+    "o": [
+     "₹15000",
+     "₹5000",
+     "₹4000",
+     "₹2500"
+    ],
+    "a": 1,
+    "e": "25% of 20000 = 5000.",
+    "ml": "20000 ന്റെ നാലിലൊന്ന് 5000.",
+    "w": [
+     "That is what he spends.",
+     "",
+     "That is 20%.",
+     "That is 12.5%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A person earns ₹25000 and saves ₹5000. What percent of income does he spend?",
+    "o": [
+     "75%",
+     "85%",
+     "20%",
+     "80%"
+    ],
+    "a": 3,
+    "e": "Spent = 20000. 20000 ÷ 25000 × 100 = 80%.",
+    "ml": "ചെലവ് 20000, അത് 80%.",
+    "w": [
+     "Spent is 20000, which is 80%, not 75%.",
+     "Too big.",
+     "That is the saving percent.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A's salary is 25% more than B's. By what percent is B's salary less than A's?",
+    "o": [
+     "30%",
+     "15%",
+     "20%",
+     "25%"
+    ],
+    "a": 2,
+    "e": "Less = 25 ÷ 125 × 100 = 20%.",
+    "ml": "25 ÷ 125 = 20%.",
+    "w": [
+     "Too big.",
+     "Not 25 ÷ 125.",
+     "",
+     "The base changes, so it is not 25%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A price is first raised by 10% and then cut by 10%. What is the net change?",
+    "o": [
+     "1% decrease",
+     "No change",
+     "2% decrease",
+     "1% increase"
+    ],
+    "a": 0,
+    "e": "10 − 10 − (10 × 10 ÷ 100) = −1, a 1% decrease.",
+    "ml": "+10, −10 ആയാൽ 1% കുറവ്.",
+    "w": [
+     "",
+     "The second 10% is on a bigger amount, so it is not zero.",
+     "Only 1%, not 2%.",
+     "It goes down, not up."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "Income rises by 20% and expenditure rises by 10%. Saving was 25% of the old income. By what percent does saving rise?",
+    "o": [
+     "30%",
+     "40%",
+     "10%",
+     "50%"
+    ],
+    "a": 3,
+    "e": "Old: income 100, spend 75, save 25. New: income 120, spend 82.5, save 37.5. Rise = 12.5 ÷ 25 = 50%.",
+    "ml": "പഴയ സേവിംഗ് 25, പുതിയത് 37.5, കൂടിയത് 50%.",
+    "w": [
+     "Saving goes from 25 to 37.5, a rise of 12.5 on 25.",
+     "Saving rises by 12.5 on 25, which is 50%.",
+     "That is just 20 − 10.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "Petrol price rises by 20%. A man spends only 8% more on petrol. By what percent did he cut his use?",
+    "o": [
+     "10%",
+     "20%",
+     "12%",
+     "8%"
+    ],
+    "a": 0,
+    "e": "New use = 108 ÷ 120 = 0.9, so the cut is 10%.",
+    "ml": "108 ÷ 120 = 0.9, 10% കുറച്ചു.",
+    "w": [
+     "",
+     "That would keep spend the same.",
+     "That is just 20 − 8.",
+     "That is the extra spend, not the cut."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "12000 is 40% of what number?",
+    "o": [
+     "48000",
+     "28000",
+     "30000",
+     "4800"
+    ],
+    "a": 2,
+    "e": "12000 ÷ 40 × 100 = 30000.",
+    "ml": "12000 ÷ 0.4 = 30000.",
+    "w": [
+     "Check: 40% of 48000 is 19200.",
+     "Check: 40% of 28000 is 11200.",
+     "",
+     "That is 40% of 12000."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A man has ₹30000. He spends 30% on rent and then 25% of the rest on food. How much is left?",
+    "o": [
+     "₹14000",
+     "₹15750",
+     "₹13500",
+     "₹16500"
+    ],
+    "a": 1,
+    "e": "After rent: 21000. Food = 25% of 21000 = 5250. Left = 15750.",
+    "ml": "വാടക കഴിഞ്ഞ് 21000, ഭക്ഷണം 5250, ബാക്കി 15750.",
+    "w": [
+     "Not matching any step.",
+     "",
+     "That takes 55% of 30000; 'of the rest' means 25% of 21000.",
+     "That is the money spent if both were taken on 30000."
+    ]
+   }
+  ],
+  "Quant9": [
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A student needs 40% to pass. He gets 180 marks and fails by 20. What are the maximum marks?",
+    "o": [
+     "450",
+     "550",
+     "500",
+     "400"
+    ],
+    "a": 2,
+    "e": "Pass mark = 200 = 40%, so total = 500.",
+    "ml": "200 = 40%, മൊത്തം 500.",
+    "w": [
+     "180 ÷ 40% is 450, but pass mark is 200.",
+     "40% of 550 is 220.",
+     "",
+     "40% of 400 is 160."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "In an election between two people, the winner gets 60% of the votes and wins by 300 votes. How many votes were cast?",
+    "o": [
+     "1800",
+     "1200",
+     "1500",
+     "1000"
+    ],
+    "a": 2,
+    "e": "Margin = 60 − 40 = 20% = 300, so total = 1500.",
+    "ml": "20% = 300, മൊത്തം 1500.",
+    "w": [
+     "20% of 1800 is 360.",
+     "20% of 1200 is 240.",
+     "",
+     "20% of 1000 is 200."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "10000 people voted. 10% of votes were invalid. A candidate got 55% of the valid votes. How many votes did he get?",
+    "o": [
+     "4950",
+     "5500",
+     "4500",
+     "5000"
+    ],
+    "a": 0,
+    "e": "Valid = 9000. 55% of 9000 = 4950.",
+    "ml": "സാധുവായ വോട്ട് 9000, അതിന്റെ 55% 4950.",
+    "w": [
+     "",
+     "That is 55% of all 10000.",
+     "That is 50% of 9000.",
+     "Not 55% of 9000."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "The length of a rectangle rises by 20% and the breadth by 10%. By what percent does the area rise?",
+    "o": [
+     "32%",
+     "30%",
+     "28%",
+     "22%"
+    ],
+    "a": 0,
+    "e": "20 + 10 + (20 × 10 ÷ 100) = 32%.",
+    "ml": "20 + 10 + 2 = 32%.",
+    "w": [
+     "",
+     "You forgot the 2% extra.",
+     "Not 20 + 10 + 2.",
+     "Not 20 + 10 + 2."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "Each side of a square rises by 10%. By what percent does its area rise?",
+    "o": [
+     "20%",
+     "11%",
+     "10%",
+     "21%"
+    ],
+    "a": 3,
+    "e": "10 + 10 + 1 = 21%.",
+    "ml": "10 + 10 + 1 = 21%.",
+    "w": [
+     "You forgot the 1% extra.",
+     "Not 10 + 10 + 1.",
+     "Area uses both sides.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A machine worth ₹50000 loses 10% of its value every year. What is it worth after 2 years?",
+    "o": [
+     "₹41000",
+     "₹40500",
+     "₹40000",
+     "₹45000"
+    ],
+    "a": 1,
+    "e": "50000 → 45000 → 40500.",
+    "ml": "50000 → 45000 → 40500.",
+    "w": [
+     "Not 90% of 45000.",
+     "",
+     "Second year's 10% is on 45000, not 50000.",
+     "That is after only 1 year."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "20% of A equals 30% of B. What is A : B?",
+    "o": [
+     "2 : 3",
+     "1 : 2",
+     "3 : 4",
+     "3 : 2"
+    ],
+    "a": 3,
+    "e": "A : B = 30 : 20 = 3 : 2.",
+    "ml": "A : B = y : x = 30 : 20 = 3 : 2.",
+    "w": [
+     "That is upside down.",
+     "Not 30 : 20.",
+     "Not 30 : 20.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "Length rises by 25% and breadth falls by 20%. What happens to the area?",
+    "o": [
+     "5% rise",
+     "1% fall",
+     "No change",
+     "5% fall"
+    ],
+    "a": 2,
+    "e": "25 − 20 − (25 × 20 ÷ 100) = 0. No change.",
+    "ml": "25 − 20 − 5 = 0.",
+    "w": [
+     "You forgot −5.",
+     "Not 25 − 20 − 5.",
+     "",
+     "25 − 20 − 5 is 0, not −5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "In an exam, 70% passed in Maths, 60% in English and 40% in both. What percent failed in both?",
+    "o": [
+     "30%",
+     "20%",
+     "0%",
+     "10%"
+    ],
+    "a": 3,
+    "e": "Passed in at least one = 70 + 60 − 40 = 90%. Failed both = 10%.",
+    "ml": "70 + 60 − 40 = 90, ബാക്കി 10%.",
+    "w": [
+     "Not 100 − 90.",
+     "Not 100 − 90.",
+     "90% passed at least one, so 10% failed both.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Percentage",
+    "q": "A candidate scoring 33% fails by 40 marks. He got 125 marks. What are the maximum marks?",
+    "o": [
+     "600",
+     "400",
+     "500",
+     "450"
+    ],
+    "a": 2,
+    "e": "Pass mark = 165 = 33%, so total = 500.",
+    "ml": "165 = 33%, മൊത്തം 500.",
+    "w": [
+     "33% of 600 is 198.",
+     "33% of 400 is 132.",
+     "",
+     "33% of 450 is 148.5."
+    ]
+   }
+  ],
+  "Reasoning5": [
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If A = 1, B = 2, … Z = 26, what is the code of DOG as a sum of letter values?",
+    "o": [
+     "25",
+     "27",
+     "26",
+     "24"
+    ],
+    "a": 2,
+    "e": "D 4 + O 15 + G 7 = 26.",
+    "ml": "4 + 15 + 7 = 26.",
+    "w": [
+     "Check: 4 + 15 + 7.",
+     "Check: 4 + 15 + 7.",
+     "",
+     "That is CAT."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If APPLE is written ELPPA, how is MANGO written?",
+    "o": [
+     "OGANM",
+     "OGNAM",
+     "GNAMO",
+     "MOGNA"
+    ],
+    "a": 1,
+    "e": "The word is written backwards: MANGO → OGNAM.",
+    "ml": "തിരിച്ച് എഴുതുക.",
+    "w": [
+     "Letters mixed, not reversed.",
+     "",
+     "Not reversed.",
+     "Not reversed."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If FISH is written GJTI, how is BIRD written?",
+    "o": [
+     "AHQC",
+     "CJSE",
+     "CKSE",
+     "DJSE"
+    ],
+    "a": 1,
+    "e": "Each letter moves one step forward: B→C, I→J, R→S, D→E.",
+    "ml": "ഓരോ അക്ഷരവും ഒന്ന് മുന്നോട്ട്.",
+    "w": [
+     "That moves backwards.",
+     "",
+     "I→K is two steps.",
+     "B→D is two steps."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "In a code each letter is written as its opposite (A↔Z, B↔Y …). How is BOMBAY written?",
+    "o": [
+     "YMNYZB",
+     "YLNYZB",
+     "XLNYZB",
+     "YLNYZA"
+    ],
+    "a": 1,
+    "e": "B→Y, O→L, M→N, B→Y, A→Z, Y→B.",
+    "ml": "27 − സ്ഥാനം.",
+    "w": [
+     "O's opposite is L, not M.",
+     "",
+     "B's opposite is Y, not X.",
+     "Y's opposite is B, not A."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If water is called air, air is called fire, and fire is called sky, where does a fish live?",
+    "o": [
+     "Fire",
+     "Water",
+     "Air",
+     "Sky"
+    ],
+    "a": 2,
+    "e": "A fish lives in water, and water is called air.",
+    "ml": "വെള്ളത്തിന്റെ പുതിയ പേര് air.",
+    "w": [
+     "Fire is the code for air.",
+     "Give the code name, not the real name.",
+     "",
+     "Sky is the code for fire."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If A = 1, B = 2, C = 3, what is CAB as a product of letter values?",
+    "o": [
+     "3",
+     "5",
+     "9",
+     "6"
+    ],
+    "a": 3,
+    "e": "3 × 1 × 2 = 6.",
+    "ml": "3 × 1 × 2 = 6.",
+    "w": [
+     "Not 3 × 1 × 2.",
+     "Not 3 × 1 × 2.",
+     "Not 3 × 1 × 2.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If TEAM is coded 7395, how is MEAT coded?",
+    "o": [
+     "3597",
+     "5397",
+     "5937",
+     "7395"
+    ],
+    "a": 1,
+    "e": "T=7, E=3, A=9, M=5, so MEAT = 5 3 9 7.",
+    "ml": "ഓരോ അക്ഷരത്തിനും ഒരു നമ്പർ.",
+    "w": [
+     "M is 5, so it must start with 5.",
+     "",
+     "E is 3, A is 9: order 5 3 9 7.",
+     "That is TEAM."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "'pit na sa' means 'tea is hot' and 'na ka la' means 'hot and cold'. What is the code for 'hot'?",
+    "o": [
+     "sa",
+     "pit",
+     "ka",
+     "na"
+    ],
+    "a": 3,
+    "e": "'hot' is the common word and 'na' is the common code.",
+    "ml": "രണ്ടിലും ഉള്ള വാക്ക്, രണ്ടിലും ഉള്ള കോഡ്.",
+    "w": [
+     "sa is only in the first sentence.",
+     "pit is only in the first sentence.",
+     "ka is only in the second sentence.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "If each letter moves two steps back, how is GOOD written?",
+    "o": [
+     "IQQF",
+     "EMNB",
+     "FNNC",
+     "EMMB"
+    ],
+    "a": 3,
+    "e": "G→E, O→M, O→M, D→B.",
+    "ml": "ഓരോ അക്ഷരവും രണ്ട് പിന്നോട്ട്.",
+    "w": [
+     "That moves forward.",
+     "Both O's become M.",
+     "That is one step back.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding",
+    "q": "In reverse alphabet order (Z = 1, Y = 2 …), what number is K?",
+    "o": [
+     "15",
+     "17",
+     "11",
+     "16"
+    ],
+    "a": 3,
+    "e": "Reverse position = 27 − 11 = 16.",
+    "ml": "27 − 11 = 16.",
+    "w": [
+     "27 − 11 is 16.",
+     "27 − 11 is 16.",
+     "That is the normal position.",
+     ""
+    ]
+   }
+  ],
+  "GA6": [
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "What was the later capital of Harshavardhana?",
+    "o": [
+     "Kannauj",
+     "Thanesar",
+     "Ujjain",
+     "Pataliputra"
+    ],
+    "a": 0,
+    "e": "Harsha moved his capital from Thanesar to Kannauj.",
+    "ml": "ആദ്യം താനേശ്വർ, പിന്നെ കനൗജ്.",
+    "w": [
+     "",
+     "Thanesar was his first capital.",
+     "Ujjain was not Harsha's capital.",
+     "Pataliputra was the Maurya and Gupta capital."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who wrote Harshacharita?",
+    "o": [
+     "Ravikirti",
+     "Banabhatta",
+     "Kalidasa",
+     "Harsha"
+    ],
+    "a": 1,
+    "e": "Banabhatta, Harsha's court poet, wrote Harshacharita.",
+    "ml": "ബാണഭട്ടൻ, ഹർഷചരിതം.",
+    "w": [
+     "Ravikirti wrote the Aihole inscription.",
+     "",
+     "Kalidasa was in the Gupta period.",
+     "Harsha wrote plays like Nagananda."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Which Chinese traveller visited India in Harsha's time?",
+    "o": [
+     "Megasthenes",
+     "I-Tsing",
+     "Fa-Hien",
+     "Hiuen Tsang"
+    ],
+    "a": 3,
+    "e": "Hiuen Tsang (Xuanzang) came in Harsha's reign and studied at Nalanda.",
+    "ml": "ഹർഷന്റെ കാലത്ത് ഹ്യുയാൻ സാങ്.",
+    "w": [
+     "Megasthenes was Greek, in the Maurya period.",
+     "I-Tsing came later in the 7th century.",
+     "Fa-Hien came in the Gupta period.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who defeated Harsha on the banks of the Narmada?",
+    "o": [
+     "Dantidurga",
+     "Pulakeshin II",
+     "Shashanka",
+     "Narasimhavarman I"
+    ],
+    "a": 1,
+    "e": "The Chalukya king Pulakeshin II stopped Harsha at the Narmada.",
+    "ml": "പുലകേശി, ഹർഷൻ, നർമദ.",
+    "w": [
+     "Dantidurga founded the Rashtrakutas later.",
+     "",
+     "Shashanka of Gauda killed Harsha's brother.",
+     "Narasimhavarman I fought Pulakeshin II."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who wrote the Aihole inscription?",
+    "o": [
+     "Ravikirti",
+     "Harisena",
+     "Kalhana",
+     "Banabhatta"
+    ],
+    "a": 0,
+    "e": "Ravikirti, court poet of Pulakeshin II.",
+    "ml": "ഐഹോളെ, രവികീർത്തി.",
+    "w": [
+     "",
+     "Harisena wrote the Allahabad pillar inscription.",
+     "Kalhana wrote Rajatarangini.",
+     "Banabhatta wrote Harshacharita."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Which Pallava king took Vatapi and was called 'Vatapikonda'?",
+    "o": [
+     "Mahendravarman I",
+     "Nandivarman",
+     "Narasimhavarman I",
+     "Narasimhavarman II"
+    ],
+    "a": 2,
+    "e": "Narasimhavarman I (Mamalla) defeated Pulakeshin II and took Vatapi.",
+    "ml": "വാതാപി പിടിച്ചത് നരസിംഹവർമൻ ഒന്നാമൻ.",
+    "w": [
+     "He was his father.",
+     "Not this king.",
+     "",
+     "He built the Shore Temple."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who built the Kailasa temple at Ellora?",
+    "o": [
+     "Pulakeshin II",
+     "Narasimhavarman II",
+     "Amoghavarsha I",
+     "Krishna I"
+    ],
+    "a": 3,
+    "e": "Rashtrakuta king Krishna I cut it from one rock.",
+    "ml": "എല്ലോറ കൈലാസം, കൃഷ്ണൻ ഒന്നാമൻ.",
+    "w": [
+     "He was a Chalukya king.",
+     "He built Kanchi's Kailasanatha temple.",
+     "Amoghavarsha I wrote Kavirajamarga.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Who founded the Pala dynasty of Bengal?",
+    "o": [
+     "Dharmapala",
+     "Devapala",
+     "Gopala",
+     "Mihira Bhoja"
+    ],
+    "a": 2,
+    "e": "Gopala was chosen king and founded the Palas.",
+    "ml": "പാല, ഗോപാലൻ.",
+    "w": [
+     "Dharmapala was his son.",
+     "Devapala came later.",
+     "",
+     "Mihira Bhoja was a Pratihara."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "Which Pala king founded Vikramashila university?",
+    "o": [
+     "Dharmapala",
+     "Harsha",
+     "Kumaragupta",
+     "Gopala"
+    ],
+    "a": 0,
+    "e": "Dharmapala founded Vikramashila.",
+    "ml": "ധർമപാലൻ, വിക്രമശില.",
+    "w": [
+     "",
+     "Harsha supported Nalanda.",
+     "Kumaragupta founded Nalanda.",
+     "Gopala was the founder of the dynasty."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "History",
+    "q": "The tripartite struggle was fought for control of which city?",
+    "o": [
+     "Pataliputra",
+     "Ujjain",
+     "Vatapi",
+     "Kannauj"
+    ],
+    "a": 3,
+    "e": "Palas, Pratiharas and Rashtrakutas fought for Kannauj.",
+    "ml": "ത്രികക്ഷി സമരം കനൗജിന്.",
+    "w": [
+     "Not this city.",
+     "Not this city.",
+     "Vatapi was the Chalukya capital.",
+     ""
+    ]
+   }
+  ],
+  "Extra0": [
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "What is the full form of URL?",
+    "o": [
+     "Universal Resource Link",
+     "Uniform Reference Link",
+     "Uniform Resource Locator",
+     "Universal Record Locator"
+    ],
+    "a": 2,
+    "e": "URL = Uniform Resource Locator.",
+    "ml": "യു ആർ എൽ, യൂണിഫോം റിസോഴ്സ് ലൊക്കേറ്റർ.",
+    "w": [
+     "Wrong words.",
+     "Wrong words.",
+     "",
+     "Wrong words."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "What is the full form of HTTP?",
+    "o": [
+     "HyperText Transmission Process",
+     "Home Tool Transfer Protocol",
+     "High Text Transfer Program",
+     "HyperText Transfer Protocol"
+    ],
+    "a": 3,
+    "e": "HTTP = HyperText Transfer Protocol.",
+    "ml": "എച്ച് ടി ടി പി, ഹൈപ്പർടെക്സ്റ്റ് ട്രാൻസ്ഫർ പ്രോട്ടോക്കോൾ.",
+    "w": [
+     "Wrong words.",
+     "Wrong words.",
+     "Wrong words.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "JPEG stands for:",
+    "o": [
+     "Joint Photo Electronic Graph",
+     "Joint Picture Editing Graphics",
+     "Joint Photographic Experts Group",
+     "Java Photo Exchange Group"
+    ],
+    "a": 2,
+    "e": "JPEG = Joint Photographic Experts Group.",
+    "ml": "ജെ പെഗ്, ജോയിന്റ് ഫോട്ടോഗ്രാഫിക് എക്സ്പെർട്സ് ഗ്രൂപ്പ്.",
+    "w": [
+     "Wrong words.",
+     "Wrong words.",
+     "",
+     "Wrong words."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "Which memory loses its data when the power goes off?",
+    "o": [
+     "Hard disk",
+     "RAM",
+     "ROM",
+     "Pen drive"
+    ],
+    "a": 1,
+    "e": "RAM is volatile.",
+    "ml": "റാം മായും.",
+    "w": [
+     "A hard disk keeps data.",
+     "",
+     "ROM keeps its data.",
+     "A pen drive keeps data."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "1 byte = ?",
+    "o": [
+     "1024 bits",
+     "16 bits",
+     "4 bits",
+     "8 bits"
+    ],
+    "a": 3,
+    "e": "1 byte = 8 bits.",
+    "ml": "എട്ട് ബിറ്റ് ഒരു ബൈറ്റ്.",
+    "w": [
+     "1024 bytes make 1 KB.",
+     "Too many.",
+     "4 bits is a nibble.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "1 KB = ?",
+    "o": [
+     "1024 bits",
+     "1000 bytes",
+     "1024 bytes",
+     "8 bytes"
+    ],
+    "a": 2,
+    "e": "1 kilobyte = 1024 bytes.",
+    "ml": "ആയിരത്തി ഇരുപത്തിനാല് ബൈറ്റ്.",
+    "w": [
+     "It is bytes, not bits.",
+     "Computers count in 1024.",
+     "",
+     "8 bits make 1 byte."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "Which of these is an input device?",
+    "o": [
+     "Keyboard",
+     "Printer",
+     "Monitor",
+     "Speaker"
+    ],
+    "a": 0,
+    "e": "A keyboard sends data into the computer.",
+    "ml": "കീബോർഡ് അകത്തേക്ക്, ഇൻപുട്ട്.",
+    "w": [
+     "",
+     "Output device.",
+     "Output device.",
+     "Output device."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "Which part is called the brain of the computer?",
+    "o": [
+     "Monitor",
+     "CPU",
+     "RAM",
+     "Hard disk"
+    ],
+    "a": 1,
+    "e": "The CPU processes everything.",
+    "ml": "സി പി യു തലച്ചോറ്.",
+    "w": [
+     "Monitor is output.",
+     "",
+     "RAM is working memory.",
+     "Hard disk is storage."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "Who invented the World Wide Web?",
+    "o": [
+     "Charles Babbage",
+     "Vint Cerf",
+     "Bill Gates",
+     "Tim Berners-Lee"
+    ],
+    "a": 3,
+    "e": "Tim Berners-Lee invented the WWW in 1989.",
+    "ml": "ടിം ബെർണേഴ്സ് ലീ.",
+    "w": [
+     "Father of the computer.",
+     "Known for internet protocols (TCP/IP), not the WWW.",
+     "Co-founded Microsoft.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Static GK",
+    "q": "Which of these is an operating system?",
+    "o": [
+     "Excel",
+     "Google Chrome",
+     "Linux",
+     "MS Word"
+    ],
+    "a": 2,
+    "e": "Linux is an operating system.",
+    "ml": "ലിനക്സ് ഓപ്പറേറ്റിംഗ് സിസ്റ്റം.",
+    "w": [
+     "Application software.",
+     "A browser.",
+     "",
+     "Application software."
+    ]
+   }
   ]
  }
 }
