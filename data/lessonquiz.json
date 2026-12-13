@@ -5406,6 +5406,1016 @@
      "Kerala lost the final."
     ]
    }
+  ],
+  "Quant10": [
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "Express 45 minutes : 2 hours in its simplest form.",
+    "o": [
+     "3 : 8",
+     "3 : 4",
+     "9 : 4",
+     "45 : 2"
+    ],
+    "a": 0,
+    "e": "2 hours = 120 minutes; 45 : 120 = 3 : 8 (HCF 15).",
+    "ml": "ആദ്യം മിനിറ്റാക്കുക: 45 : 120 = 3 : 8.",
+    "w": [
+     "",
+     "That treats 2 hours as 60 minutes.",
+     "45 : 20 is not the ratio; 2 hours is 120 minutes.",
+     "The units were not made the same."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "Find the ratio 2/3 : 3/4 : 5/6 in whole numbers.",
+    "o": [
+     "10 : 9 : 8",
+     "4 : 9 : 15",
+     "2 : 3 : 5",
+     "8 : 9 : 10"
+    ],
+    "a": 3,
+    "e": "Multiply each by the LCM 12: 8, 9, 10.",
+    "ml": "എൽ സി എം 12 കൊണ്ട് ഗുണിക്കുക: 8 : 9 : 10.",
+    "w": [
+     "That is the right numbers in the wrong order.",
+     "That multiplies the fractions wrongly.",
+     "That only takes the numerators.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "Which ratio is the greatest: 3 : 5, 4 : 7, 5 : 9?",
+    "o": [
+     "All are equal",
+     "5 : 9",
+     "4 : 7",
+     "3 : 5"
+    ],
+    "a": 3,
+    "e": "3/5 = 0.6, 4/7 ≈ 0.571, 5/9 ≈ 0.556; so 3 : 5 is greatest.",
+    "ml": "ദശാംശം: 0.6 ആണ് വലുത്.",
+    "w": [
+     "They are different values.",
+     "5/9 is about 0.556, the smallest.",
+     "4/7 is about 0.571, less than 0.6.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "The sub-duplicate ratio of 49 : 64 is",
+    "o": [
+     "7 : 8",
+     "64 : 49",
+     "49 : 64",
+     "2401 : 4096"
+    ],
+    "a": 0,
+    "e": "Sub-duplicate means the square roots: √49 : √64 = 7 : 8.",
+    "ml": "സബ് ഡ്യൂപ്ലിക്കേറ്റ് = വർഗമൂലം: 7 : 8.",
+    "w": [
+     "",
+     "That is the inverse ratio.",
+     "That is the same ratio, not its root.",
+     "That is the duplicate (squares)."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "The compound ratio of 2 : 3, 6 : 11 and 11 : 2 is",
+    "o": [
+     "11 : 6",
+     "2 : 1",
+     "3 : 2",
+     "1 : 2"
+    ],
+    "a": 1,
+    "e": "(2 × 6 × 11) : (3 × 11 × 2) = 132 : 66 = 2 : 1.",
+    "ml": "മുകളിൽ ഗുണിക്കുക, താഴെ ഗുണിക്കുക: 132 : 66 = 2 : 1.",
+    "w": [
+     "The 11s cancel; it is 12 : 6, so 2 : 1.",
+     "",
+     "Check the product: 132 : 66 is 2 : 1.",
+     "That is the inverse of the answer."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "₹1,560 is divided among three people in the ratio 1/2 : 1/3 : 1/4. What is the largest share?",
+    "o": [
+     "₹480",
+     "₹720",
+     "₹780",
+     "₹520"
+    ],
+    "a": 1,
+    "e": "Ratio = 6 : 4 : 3 (13 parts); one part = 1,560 ÷ 13 = 120; largest = 6 × 120 = ₹720.",
+    "ml": "6 : 4 : 3, ഒരു ഭാഗം 120, വലുത് 720.",
+    "w": [
+     "That is the middle share (4 × 120).",
+     "",
+     "That is simply half of 1,560; the ratio must be cleared first.",
+     "That is one-third of 1,560."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "Two amounts are in the ratio 7 : 4 and differ by ₹630. What is the larger amount?",
+    "o": [
+     "₹630",
+     "₹1,100",
+     "₹1,470",
+     "₹840"
+    ],
+    "a": 2,
+    "e": "Difference of parts = 3 = ₹630, so one part = 210; larger = 7 × 210 = ₹1,470.",
+    "ml": "3 ഭാഗം = 630, ഒരു ഭാഗം 210, വലുത് 1,470.",
+    "w": [
+     "That is the difference itself.",
+     "That divides by 7 instead of 3.",
+     "",
+     "That is the smaller amount (4 × 210)."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "If a : b = 1 : 2, b : c = 3 : 4 and c : d = 5 : 6, find a : d.",
+    "o": [
+     "5 : 16",
+     "1 : 6",
+     "5 : 12",
+     "15 : 24"
+    ],
+    "a": 0,
+    "e": "a : d = (1 × 3 × 5) : (2 × 4 × 6) = 15 : 48 = 5 : 16.",
+    "ml": "എല്ലാ മുകളിൽ : എല്ലാ താഴെ = 15 : 48 = 5 : 16.",
+    "w": [
+     "",
+     "That only takes the first and last terms.",
+     "15 : 36 is wrong; the product is 48.",
+     "The consequents are 2 × 4 × 6 = 48, not 24."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "If 2A = 3B = 4C, then A : B : C is",
+    "o": [
+     "4 : 3 : 2",
+     "3 : 4 : 6",
+     "6 : 4 : 3",
+     "2 : 3 : 4"
+    ],
+    "a": 2,
+    "e": "Flip the coefficients: 1/2 : 1/3 : 1/4 = 6 : 4 : 3. Check: 12 = 12 = 12.",
+    "ml": "ഗുണിച്ച് തുല്യം → തലതിരിക്കുക: 6 : 4 : 3.",
+    "w": [
+     "That reverses the coefficients but does not take reciprocals.",
+     "That is the reverse order of the answer.",
+     "",
+     "That copies the coefficients; equal products need the reciprocals."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio basics",
+    "q": "If x : y = 5 : 3, find (x + y) : (x − y).",
+    "o": [
+     "5 : 3",
+     "4 : 1",
+     "1 : 4",
+     "8 : 3"
+    ],
+    "a": 1,
+    "e": "Put x = 5, y = 3: (5 + 3) : (5 − 3) = 8 : 2 = 4 : 1.",
+    "ml": "x = 5, y = 3 ഇടുക: 8 : 2 = 4 : 1.",
+    "w": [
+     "That is just x : y.",
+     "",
+     "That is the inverse.",
+     "The denominator should be x − y = 2, not 3."
+    ]
+   }
+  ],
+  "Quant11": [
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "Find the fourth proportional to 4, 9 and 12.",
+    "o": [
+     "16",
+     "27",
+     "21",
+     "108"
+    ],
+    "a": 1,
+    "e": "d = bc/a = 9 × 12 ÷ 4 = 27.",
+    "ml": "ബി സി ബൈ എ: 108 ÷ 4 = 27.",
+    "w": [
+     "That is the third proportional of 9 and 12.",
+     "",
+     "That adds 9 to 12.",
+     "That is bc without dividing by a."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "Find the third proportional to 16 and 36.",
+    "o": [
+     "81",
+     "24",
+     "64",
+     "56"
+    ],
+    "a": 0,
+    "e": "c = b²/a = 36² ÷ 16 = 1296 ÷ 16 = 81.",
+    "ml": "രണ്ടാമത്തേതിന്റെ വർഗം ബൈ ആദ്യത്തേത്: 81.",
+    "w": [
+     "",
+     "That is the mean proportional √(16 × 36).",
+     "That squares the wrong number.",
+     "That only adds 20 again."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "Find the mean proportional between 0.08 and 0.18.",
+    "o": [
+     "0.13",
+     "0.0144",
+     "0.12",
+     "1.2"
+    ],
+    "a": 2,
+    "e": "√(0.08 × 0.18) = √0.0144 = 0.12.",
+    "ml": "ഗുണിച്ച് റൂട്ട്: 0.12.",
+    "w": [
+     "That is the average, not the mean proportional.",
+     "That is the product before taking the root.",
+     "",
+     "The decimal point is in the wrong place."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "If 15 : x :: 25 : 40, find x.",
+    "o": [
+     "20",
+     "24",
+     "30",
+     "66.67"
+    ],
+    "a": 1,
+    "e": "15 × 40 = 25x → x = 600 ÷ 25 = 24.",
+    "ml": "എക്സ്ട്രീംസ് = മീൻസ്: 600 = 25x, x = 24.",
+    "w": [
+     "Check: 25 × 20 = 500, not 600.",
+     "",
+     "Check: 15 × 40 = 600, 25 × 30 = 750, not equal.",
+     "That solves 15x = 25 × 40, putting x in the wrong place."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "If 2, x and 18 are in continued proportion, find x.",
+    "o": [
+     "6",
+     "9",
+     "10",
+     "36"
+    ],
+    "a": 0,
+    "e": "x² = 2 × 18 = 36, so x = 6.",
+    "ml": "നടുവിലത്തേതിന്റെ വർഗം = 2 × 18: x = 6.",
+    "w": [
+     "",
+     "That is 18 ÷ 2.",
+     "That is the average of 2 and 18.",
+     "That is x², not x."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "Which of these sets is in proportion?",
+    "o": [
+     "2, 7, 4, 15",
+     "10, 14, 15, 21",
+     "4, 6, 8, 10",
+     "3, 5, 9, 16"
+    ],
+    "a": 1,
+    "e": "10 × 21 = 210 = 14 × 15, so 10 : 14 :: 15 : 21.",
+    "ml": "എക്സ്ട്രീംസ് = മീൻസ്: 210 = 210.",
+    "w": [
+     "2 × 15 = 30 but 7 × 4 = 28.",
+     "",
+     "4 × 10 = 40 but 6 × 8 = 48.",
+     "3 × 16 = 48 but 5 × 9 = 45."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "What number must be added to each of 6, 15, 20 and 43 so that they are in proportion?",
+    "o": [
+     "3",
+     "4",
+     "2",
+     "5"
+    ],
+    "a": 0,
+    "e": "x = (bc − ad)/((a+d) − (b+c)) = (300 − 258)/(49 − 35) = 42/14 = 3. Check: 9 : 18 :: 23 : 46.",
+    "ml": "42 ÷ 14 = 3; 9, 18, 23, 46 ശരി.",
+    "w": [
+     "",
+     "10 : 19 and 24 : 47 are not equal.",
+     "8 : 17 and 22 : 45 are not equal.",
+     "11 : 20 and 25 : 48 are not equal."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "What number must be subtracted from each of 15, 28, 20 and 38 to make them proportional?",
+    "o": [
+     "2",
+     "1",
+     "4",
+     "3"
+    ],
+    "a": 0,
+    "e": "x = (ad − bc)/((a+d) − (b+c)) = (570 − 560)/(53 − 48) = 2. Check: 13 : 26 :: 18 : 36.",
+    "ml": "10 ÷ 5 = 2; 13, 26, 18, 36 ശരി.",
+    "w": [
+     "",
+     "14 : 27 and 19 : 37 are not equal.",
+     "11 : 24 and 16 : 34 are not equal.",
+     "12 : 25 and 17 : 35 are not equal."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "If (√(x+1) + √(x−1)) / (√(x+1) − √(x−1)) = 3, find x.",
+    "o": [
+     "2",
+     "5/3",
+     "3/5",
+     "4/3"
+    ],
+    "a": 1,
+    "e": "Componendo-dividendo: √(x+1)/√(x−1) = 4/2 = 2; squaring, (x+1)/(x−1) = 4, so 3x = 5 and x = 5/3.",
+    "ml": "കമ്പോണെൻഡോ ഡിവിഡെൻഡോ: 2, വർഗം 4, x = 5/3.",
+    "w": [
+     "Check: (2 + 1)/(2 − 1) = 3, not 4.",
+     "",
+     "That is the reciprocal of the answer.",
+     "Check: (4/3 + 1)/(4/3 − 1) = 7, not 4."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Proportion",
+    "q": "The third proportional to (a² − b²) and (a + b) is",
+    "o": [
+     "(a + b)²",
+     "(a − b)/(a + b)",
+     "a² − b²",
+     "(a + b)/(a − b)"
+    ],
+    "a": 3,
+    "e": "c = (a + b)² ÷ (a² − b²) = (a + b)²/((a + b)(a − b)) = (a + b)/(a − b).",
+    "ml": "വർഗം ബൈ ആദ്യത്തേത്, ഒരു (a + b) വെട്ടിപ്പോകും.",
+    "w": [
+     "That forgets to divide by the first term.",
+     "That is the reciprocal.",
+     "That is the first term itself.",
+     ""
+    ]
+   }
+  ],
+  "Quant12": [
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from each, the ratio becomes 12 : 23. Find the smaller number.",
+    "o": [
+     "33",
+     "27",
+     "45",
+     "24"
+    ],
+    "a": 0,
+    "e": "(3x − 9)/(5x − 9) = 12/23 → 69x − 207 = 60x − 108 → x = 11; smaller = 33.",
+    "ml": "x = 11, ചെറിയ സംഖ്യ 33.",
+    "w": [
+     "",
+     "27 : 45 gives 18 : 36 = 1 : 2, not 12 : 23.",
+     "45 is not in 3 : 5 with any pair giving 12 : 23.",
+     "That is 33 − 9, the number after subtracting."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "Three numbers are in the ratio 2 : 3 : 5 and the sum of their squares is 152. Find the largest number.",
+    "o": [
+     "10",
+     "15",
+     "25",
+     "8"
+    ],
+    "a": 0,
+    "e": "4x² + 9x² + 25x² = 38x² = 152 → x = 2; largest = 5 × 2 = 10.",
+    "ml": "38x² = 152, x = 2, വലുത് 10.",
+    "w": [
+     "",
+     "That takes x = 3.",
+     "That is 5² instead of 5x.",
+     "That is not 5x for any x that fits."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "What number must be added to both 7 and 11 so that the ratio becomes 2 : 3?",
+    "o": [
+     "5",
+     "1",
+     "3",
+     "2"
+    ],
+    "a": 1,
+    "e": "The difference 4 stays; 3 − 2 = 1 part = 4 → new numbers 8 and 12; 7 + 1 = 8.",
+    "ml": "വ്യത്യാസം 4 = ഒരു ഭാഗം, 8 : 12, കൂട്ടേണ്ടത് 1.",
+    "w": [
+     "12 : 16 = 3 : 4.",
+     "",
+     "10 : 14 = 5 : 7.",
+     "9 : 13 is not 2 : 3."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "In a class, boys and girls are in the ratio 5 : 3. After 8 more girls join, the ratio becomes 5 : 4. How many boys are there?",
+    "o": [
+     "35",
+     "40",
+     "32",
+     "24"
+    ],
+    "a": 1,
+    "e": "Boys stay 5 parts; girls go from 3 to 4 parts, so 1 part = 8; boys = 5 × 8 = 40.",
+    "ml": "ആൺകുട്ടികൾ മാറിയില്ല, ഒരു ഭാഗം 8, ആൺ 40.",
+    "w": [
+     "35 would need 1 part = 7.",
+     "",
+     "That is the number of girls now.",
+     "That is the number of girls before."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "The salaries of A and B are in the ratio 2 : 3. If each gets an increase of ₹4,000, the ratio becomes 3 : 4. What is A's salary now?",
+    "o": [
+     "₹6,000",
+     "₹16,000",
+     "₹8,000",
+     "₹12,000"
+    ],
+    "a": 3,
+    "e": "Difference stays 1 part in both, so 1 part = ₹4,000; A was ₹8,000 and is now ₹12,000.",
+    "ml": "ഒരു ഭാഗം 4,000; A ഇപ്പോൾ 12,000.",
+    "w": [
+     "That is half of A's new salary.",
+     "That is B's new salary.",
+     "That is A's salary before the increase.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "The incomes of A and B are in the ratio 5 : 4 and their expenditures in the ratio 3 : 2. If each saves ₹1,600, find A's income.",
+    "o": [
+     "₹8,000",
+     "₹3,200",
+     "₹4,000",
+     "₹2,400"
+    ],
+    "a": 2,
+    "e": "5x − 3y = 4x − 2y → x = y; 2x = 1,600 → x = 800; A's income = 5 × 800 = ₹4,000.",
+    "ml": "x = y = 800, A = 4,000.",
+    "w": [
+     "That doubles the right answer.",
+     "That is B's income.",
+     "",
+     "That is A's expenditure."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "The ratio of the present ages of a father and son is 4 : 1. After 5 years it will be 3 : 1. What is the father's present age?",
+    "o": [
+     "35 years",
+     "45 years",
+     "40 years",
+     "50 years"
+    ],
+    "a": 2,
+    "e": "Make the difference equal: 8 : 2 and 9 : 3; son 2 → 3 parts, 1 part = 5 years; father = 8 × 5 = 40.",
+    "ml": "വ്യത്യാസം തുല്യമാക്കി, ഒരു ഭാഗം 5, അച്ഛൻ 40.",
+    "w": [
+     "35 : 8.75 is not a possible pair.",
+     "That is the father's age after 5 years.",
+     "",
+     "50 years would give son 12.5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "The ages of A and B are in the ratio 4 : 5. After 6 years the ratio will be 5 : 6. What is B's present age?",
+    "o": [
+     "30 years",
+     "25 years",
+     "36 years",
+     "24 years"
+    ],
+    "a": 0,
+    "e": "Difference is 1 part in both; A goes 4 → 5 parts, 1 part = 6 years; B = 5 × 6 = 30.",
+    "ml": "ഒരു ഭാഗം 6, B = 30.",
+    "w": [
+     "",
+     "25 would give A 20, and 26 : 31 is not 5 : 6.",
+     "That is B's age after 6 years.",
+     "That is A's present age."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "The ages of three children are in the ratio 3 : 5 : 7 and their total is 60 years. What was the ratio of their ages 4 years ago?",
+    "o": [
+     "1 : 2 : 3",
+     "1 : 3 : 5",
+     "2 : 3 : 4",
+     "3 : 5 : 7"
+    ],
+    "a": 0,
+    "e": "Ages: 12, 20, 28. Four years ago: 8, 16, 24 = 1 : 2 : 3.",
+    "ml": "യഥാർത്ഥ വയസ്സിൽ നിന്ന് കുറയ്ക്കുക: 8 : 16 : 24.",
+    "w": [
+     "",
+     "That subtracts 2 from each ratio term directly.",
+     "That subtracts 1 from each ratio term; years come off the actual ages.",
+     "The ratio changes when years are subtracted."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio word problems",
+    "q": "Two salaries in the ratio 2 : 3 are raised by 20% and 10% respectively. What is the new ratio?",
+    "o": [
+     "3 : 4",
+     "2 : 3",
+     "11 : 8",
+     "8 : 11"
+    ],
+    "a": 3,
+    "e": "2 × 1.2 : 3 × 1.1 = 2.4 : 3.3 = 8 : 11.",
+    "ml": "ഓരോന്നും വെവ്വേറെ ഗുണിക്കുക: 8 : 11.",
+    "w": [
+     "That treats the rises as equal amounts.",
+     "The ratio changes because the rises differ.",
+     "That is the inverse.",
+     ""
+    ]
+   }
+  ],
+  "English7": [
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Find the error: (A) Our teacher told us (B) that English has (C) twenty-six alphabets. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "One symbol is a letter; the alphabet is the whole set: twenty-six letters.",
+    "ml": "ഒറ്റ അക്ഷരം letter, alphabet മുഴുവൻ കൂട്ടം.",
+    "w": [
+     "Part A is fine.",
+     "Part B is fine.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Fill in the blank: The poor ___ our help.",
+    "o": [
+     "is needing",
+     "need",
+     "needs",
+     "has need"
+    ],
+    "a": 1,
+    "e": "'The poor' means poor people, so it is plural: The poor need.",
+    "ml": "the + adjective = പ്ലൂറൽ: need.",
+    "w": [
+     "The continuous form is not used for a general fact, and it is singular.",
+     "",
+     "needs treats 'the poor' as singular.",
+     "has is singular; the poor is plural."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Find the error: (A) My hairs (B) have turned grey (C) in the last two years. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 0,
+    "e": "Hair as a whole is uncountable: My hair has turned grey.",
+    "ml": "മുഴുവൻ മുടി hair, സിംഗുലർ: My hair has.",
+    "w": [
+     "",
+     "The verb changes too, but the root error is 'hairs' in part A.",
+     "Part C is fine.",
+     "There is an error in part A."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Fill in the blank: Many a student ___ failed in this subject.",
+    "o": [
+     "were",
+     "has",
+     "have",
+     "are"
+    ],
+    "a": 1,
+    "e": "many a + singular noun + singular verb: Many a student has failed.",
+    "ml": "many a കഴിഞ്ഞ് സിംഗുലർ വെർബ്: has.",
+    "w": [
+     "were is plural.",
+     "",
+     "have is plural.",
+     "are is plural."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Fill in the blank: Sachin is one of the greatest ___ of all time.",
+    "o": [
+     "batsman",
+     "batsmens",
+     "batsman's",
+     "batsmen"
+    ],
+    "a": 3,
+    "e": "one of the + plural noun: one of the greatest batsmen.",
+    "ml": "one of the കഴിഞ്ഞ് പ്ലൂറൽ നൗൺ: batsmen.",
+    "w": [
+     "batsman is singular.",
+     "batsmens is not a word; batsmen is already plural.",
+     "That is a possessive, not a plural.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Find the error: (A) The committee have submitted (B) its report (C) to the minister. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 0,
+    "e": "'its' shows the committee acts as one unit, so the verb must be singular: The committee has submitted.",
+    "ml": "its ഉള്ളതുകൊണ്ട് has.",
+    "w": [
+     "",
+     "'its' is correct for a single unit.",
+     "Part C is fine.",
+     "There is an error in part A."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Fill in the blank: He is as tall as ___.",
+    "o": [
+     "mine",
+     "myself",
+     "I",
+     "me"
+    ],
+    "a": 2,
+    "e": "Complete it: as tall as I (am).",
+    "ml": "as കഴിഞ്ഞ് വാചകം പൂർത്തിയാക്കുക: as I am.",
+    "w": [
+     "mine is possessive.",
+     "myself cannot stand here.",
+     "",
+     "me is the object form; the hidden verb 'am' needs I."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Find the error: (A) The temple can be reached (B) by either of (C) the three roads. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "either is for two; for three or more say any one of.",
+    "ml": "മൂന്നിന് any one of.",
+    "w": [
+     "Part A is fine.",
+     "",
+     "Part C is fine; the error is the word either.",
+     "There is an error in part B."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Find the error: (A) Although he is (B) only two years older, (C) he is senior than me. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "senior takes to: he is senior to me.",
+    "ml": "senior to, than അല്ല.",
+    "w": [
+     "Part A is fine.",
+     "Part B is fine.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Nouns & pronouns PYQ",
+    "q": "Find the error: (A) Each of the girls (B) have brought (C) her books. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "each is singular, so the verb is has brought; 'her books' already agrees.",
+    "ml": "each സിംഗുലർ: has brought.",
+    "w": [
+     "'Each of the girls' is correct with a plural noun after of.",
+     "",
+     "'her' agrees with each.",
+     "There is an error in part B."
+    ]
+   }
+  ],
+  "Reasoning7": [
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "Find the missing number: (24, 35 → 14), (16, 27 → 16), (38, 41 → ?).",
+    "o": [
+     "17",
+     "79",
+     "16",
+     "15"
+    ],
+    "a": 2,
+    "e": "Centre = sum of all digits: 3 + 8 + 4 + 1 = 16.",
+    "ml": "എല്ലാ അക്കങ്ങളും കൂട്ടുക: 3+8+4+1 = 16.",
+    "w": [
+     "Check the digits again: 3 + 8 + 4 + 1 = 16.",
+     "That adds the numbers, not the digits.",
+     "",
+     "Check the digits again: 3 + 8 + 4 + 1 = 16."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "47 : 28 :: 36 : 18 :: 59 : ?",
+    "o": [
+     "95",
+     "45",
+     "14",
+     "54"
+    ],
+    "a": 1,
+    "e": "Product of the digits: 4 × 7 = 28, 3 × 6 = 18, 5 × 9 = 45.",
+    "ml": "അക്കങ്ങളുടെ ഗുണനം: 5 × 9 = 45.",
+    "w": [
+     "That is just 59 reversed.",
+     "",
+     "That is the sum of the digits.",
+     "That reverses 45; the product is 45."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "Find the missing number: (81, 18 → 63), (94, 49 → 45), (72, 27 → ?).",
+    "o": [
+     "54",
+     "99",
+     "45",
+     "36"
+    ],
+    "a": 2,
+    "e": "Number − its reverse = 9 × digit difference: 72 − 27 = 45 (9 × 5).",
+    "ml": "വ്യത്യാസം = 9 × (7 − 2) = 45.",
+    "w": [
+     "That reverses the answer.",
+     "That is the sum 72 + 27.",
+     "",
+     "36 would need a digit difference of 4."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "3 : 28 :: 4 : ?",
+    "o": [
+     "64",
+     "17",
+     "63",
+     "65"
+    ],
+    "a": 3,
+    "e": "n³ + 1: 3³ + 1 = 28, so 4³ + 1 = 65.",
+    "ml": "ഘനം + 1: 64 + 1 = 65.",
+    "w": [
+     "That is only 4³.",
+     "That is 4² + 1; the first pair uses the cube.",
+     "That is 4³ − 1.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "5 : 124 :: 6 : ?",
+    "o": [
+     "215",
+     "217",
+     "216",
+     "35"
+    ],
+    "a": 0,
+    "e": "n³ − 1: 5³ − 1 = 124, so 6³ − 1 = 215.",
+    "ml": "ഘനം − 1: 216 − 1 = 215.",
+    "w": [
+     "",
+     "That is 6³ + 1.",
+     "That is 6³ without subtracting 1.",
+     "That is 6² − 1."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "Find the next letter: A, C, F, J, ?",
+    "o": [
+     "O",
+     "P",
+     "K",
+     "N"
+    ],
+    "a": 0,
+    "e": "Positions 1, 3, 6, 10: add 2, 3, 4, then 5 → 15 = O.",
+    "ml": "+2, +3, +4, +5: 15 = O.",
+    "w": [
+     "",
+     "16 = P adds 6.",
+     "K = 11 adds only 1.",
+     "14 = N adds only 4 again."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "B4, D16, F?",
+    "o": [
+     "32",
+     "36",
+     "12",
+     "24"
+    ],
+    "a": 1,
+    "e": "Number = square of the letter's position: B = 2 → 4, D = 4 → 16, F = 6 → 36.",
+    "ml": "സ്ഥാനത്തിന്റെ വർഗം: F = 6, 36.",
+    "w": [
+     "That doubles 16.",
+     "",
+     "That is 6 × 2.",
+     "That adds 8 again; check: 4 to 16 is +12."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "Rows: (3, 4, 14), (5, 2, 14), (6, 7, ?). Find the missing number.",
+    "o": [
+     "26",
+     "42",
+     "28",
+     "13"
+    ],
+    "a": 0,
+    "e": "Third = (first + second) × 2: (6 + 7) × 2 = 26.",
+    "ml": "കൂട്ടി ഇരട്ടി: 13 × 2 = 26.",
+    "w": [
+     "",
+     "That multiplies; check: 3 × 4 = 12, not 14.",
+     "That is (6 + 7) × 2 + 2.",
+     "That is only the sum."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "Rows: (5, 3, 16), (7, 4, 33), (9, 5, ?). Find the missing number.",
+    "o": [
+     "45",
+     "106",
+     "14",
+     "56"
+    ],
+    "a": 3,
+    "e": "Third = a² − b²: 81 − 25 = 56 (or 14 × 4).",
+    "ml": "വർഗങ്ങളുടെ വ്യത്യാസം: 81 − 25 = 56.",
+    "w": [
+     "That is 9 × 5.",
+     "That is 81 + 25, the sum of squares.",
+     "That is 9 + 5.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Missing number 2",
+    "q": "In a magic square the rows are 8, 1, 6 | 3, 5, 7 | 4, 9, ?. Find the missing number.",
+    "o": [
+     "3",
+     "15",
+     "13",
+     "2"
+    ],
+    "a": 3,
+    "e": "Every row, column and diagonal adds to 15: 4 + 9 + ? = 15 → 2.",
+    "ml": "ഓരോ വരിയും 15: 4 + 9 + 2.",
+    "w": [
+     "4 + 9 + 3 = 16, not 15.",
+     "15 is the total, not the missing number.",
+     "13 is 4 + 9, not the missing number.",
+     ""
+    ]
+   }
   ]
  }
 }
