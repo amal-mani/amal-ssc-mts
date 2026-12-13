@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "days": [
+  {
+   "date": "2026-12-13",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "What is 15% of 640?",
+     "o": [
+      "96",
+      "86",
+      "106",
+      "64"
+     ],
+     "a": 0,
+     "e": "10% of 640 = 64. 5% = 32. 64 + 32 = 96.",
+     "ml": "10% 64, 5% 32, ആകെ 96.",
+     "w": [
+      "",
+      "Calculation slip.",
+      "Too much.",
+      "That is only 10%."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "A number is increased by 25%. It becomes 450. What was the number?",
+     "o": [
+      "360",
+      "337.5",
+      "425",
+      "562.5"
+     ],
+     "a": 0,
+     "e": "New = old × 125/100. Old = 450 × 100 ÷ 125 = 360.",
+     "ml": "450-നെ 125 കൊണ്ട് ഹരിച്ച് 100 കൊണ്ട് ഗുണിക്കുക: 360.",
+     "w": [
+      "",
+      "You took 25% off 450.",
+      "You took 25 off 450.",
+      "You added 25% again."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "Ravi got 45 marks out of 60. What is his percentage?",
+     "o": [
+      "75%",
+      "70%",
+      "80%",
+      "45%"
+     ],
+     "a": 0,
+     "e": "45 ÷ 60 = 3/4. 3/4 × 100 = 75%.",
+     "ml": "45/60 = 3/4 = 75%.",
+     "w": [
+      "",
+      "Check the division.",
+      "Check the division.",
+      "Marks are not the percent."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "A price falls by 20% and then by 25%. What is the total fall?",
+     "o": [
+      "40%",
+      "45%",
+      "5%",
+      "50%"
+     ],
+     "a": 0,
+     "e": "100 → 80 → 60. Total fall = 40%.",
+     "ml": "100 → 80 → 60. കുറവ് 40%.",
+     "w": [
+      "",
+      "You just added 20 and 25.",
+      "You took the difference.",
+      "Too much."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "A bag costs ₹240. It is sold at 12.5% less. What is the new price?",
+     "o": [
+      "₹210",
+      "₹215",
+      "₹228",
+      "₹180"
+     ],
+     "a": 0,
+     "e": "12.5% = 1/8. 240 ÷ 8 = 30. 240 − 30 = 210.",
+     "ml": "12.5% = 1/8. 240-ൽ 30 കുറയ്ക്കുക: 210.",
+     "w": [
+      "",
+      "Calculation slip.",
+      "You took 12 off.",
+      "You took 25% off."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "How many Mahajanapadas were there in ancient India?",
+     "o": [
+      "16",
+      "12",
+      "8",
+      "24"
+     ],
+     "a": 0,
+     "e": "Buddhist and Jain books name 16 Mahajanapadas.",
+     "ml": "പതിനാറ് മഹാജനപദങ്ങൾ.",
+     "w": [
+      "",
+      "Too few.",
+      "Too few.",
+      "Too many."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If CAT is coded as DBU, how is DOG coded?",
+     "o": [
+      "EPH",
+      "EOH",
+      "CNF",
+      "EPG"
+     ],
+     "a": 0,
+     "e": "Each letter moves one step forward: D→E, O→P, G→H.",
+     "ml": "ഓരോ അക്ഷരവും ഒന്ന് മുന്നോട്ട്: EPH.",
+     "w": [
+      "",
+      "O was not moved.",
+      "You moved back.",
+      "G was not moved."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If BOOK is written as KOOB, how is DOOR written?",
+     "o": [
+      "ROOD",
+      "RODO",
+      "DROO",
+      "OORD"
+     ],
+     "a": 0,
+     "e": "The word is written in reverse order.",
+     "ml": "വാക്ക് തിരിച്ച് എഴുതുന്നു: ROOD.",
+     "w": [
+      "",
+      "Letters mixed.",
+      "Letters mixed.",
+      "Letters mixed."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If A = 1, B = 2, C = 3, what is the sum for the word BAD?",
+     "o": [
+      "7",
+      "6",
+      "8",
+      "9"
+     ],
+     "a": 0,
+     "e": "B = 2, A = 1, D = 4. 2 + 1 + 4 = 7.",
+     "ml": "2 + 1 + 4 = 7.",
+     "w": [
+      "",
+      "D is 4, not 3.",
+      "Check the sum.",
+      "Check the sum."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "In a code, PEN is written as 16-5-14. How is INK written?",
+     "o": [
+      "9-14-11",
+      "9-13-11",
+      "8-14-11",
+      "9-14-12"
+     ],
+     "a": 0,
+     "e": "Each letter is its place in the alphabet: I=9, N=14, K=11.",
+     "ml": "I 9, N 14, K 11.",
+     "w": [
+      "",
+      "N is 14.",
+      "I is 9.",
+      "K is 11."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one out.",
+     "o": [
+      "Rose",
+      "Lotus",
+      "Lily",
+      "Mango"
+     ],
+     "a": 3,
+     "e": "Rose, Lotus and Lily are flowers. Mango is a fruit.",
+     "ml": "മാങ്ങ പഴമാണ്, ബാക്കി പൂക്കൾ.",
+     "w": [
+      "It is a flower.",
+      "It is a flower.",
+      "It is a flower.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the correct sentence.",
+     "o": [
+      "Between you and me, it is a secret.",
+      "Between you and I, it is a secret.",
+      "Between I and you, it is a secret.",
+      "Among you and I, it is a secret."
+     ],
+     "a": 0,
+     "e": "After a preposition like \"between\", use the object form \"me\".",
+     "ml": "between കഴിഞ്ഞ് me ആണ് ശരി.",
+     "w": [
+      "",
+      "\"I\" is wrong after a preposition.",
+      "\"I\" is wrong after a preposition.",
+      "Two people take \"between\", and \"I\" is wrong."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "Everyone must bring ___ own book.",
+     "o": [
+      "his or her",
+      "their",
+      "our",
+      "your"
+     ],
+     "a": 0,
+     "e": "\"Everyone\" is singular, so use \"his or her\".",
+     "ml": "Everyone ഒറ്റ ആളാണ്: his or her.",
+     "w": [
+      "",
+      "Exam rule: \"everyone\" takes his or her.",
+      "Does not match \"everyone\".",
+      "Does not match \"everyone\"."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "The dog wagged ___ tail.",
+     "o": [
+      "its",
+      "it's",
+      "its'",
+      "it is"
+     ],
+     "a": 0,
+     "e": "\"Its\" shows ownership. \"It's\" means \"it is\".",
+     "ml": "its = അതിന്റെ.",
+     "w": [
+      "",
+      "That means \"it is\".",
+      "Not a word.",
+      "That makes no sense here."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Choose the correct plural.",
+     "o": [
+      "knives",
+      "knifes",
+      "knive",
+      "knifies"
+     ],
+     "a": 0,
+     "e": "Some words ending in -fe change to -ves: knife → knives.",
+     "ml": "knife → knives.",
+     "w": [
+      "",
+      "Wrong plural.",
+      "Not a word.",
+      "Not a word."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "She hurt ___ while cooking.",
+     "o": [
+      "herself",
+      "her",
+      "she",
+      "hers"
+     ],
+     "a": 0,
+     "e": "The doer and the receiver are the same, so use a reflexive pronoun.",
+     "ml": "ചെയ്യുന്നതും കിട്ടുന്നതും ഒരാൾ: herself.",
+     "w": [
+      "",
+      "Needs the reflexive form.",
+      "Subject form is wrong here.",
+      "That shows ownership."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who founded the Maurya Empire?",
+     "o": [
+      "Chandragupta Maurya",
+      "Ashoka",
+      "Bindusara",
+      "Bimbisara"
+     ],
+     "a": 0,
+     "e": "Chandragupta Maurya founded it with Chanakya's help.",
+     "ml": "ചന്ദ്രഗുപ്ത മൗര്യൻ.",
+     "w": [
+      "",
+      "His grandson.",
+      "His son.",
+      "A Haryanka king of Magadha."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Where did Gautama Buddha get enlightenment?",
+     "o": [
+      "Bodh Gaya",
+      "Sarnath",
+      "Lumbini",
+      "Kushinagar"
+     ],
+     "a": 0,
+     "e": "He got enlightenment under the Bodhi tree at Bodh Gaya.",
+     "ml": "ബോധ് ഗയ.",
+     "w": [
+      "",
+      "First sermon place.",
+      "Birth place.",
+      "Place of death."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who was the 24th Tirthankara of Jainism?",
+     "o": [
+      "Mahavira",
+      "Rishabhanatha",
+      "Parshvanatha",
+      "Neminatha"
+     ],
+     "a": 0,
+     "e": "Mahavira was the 24th and last Tirthankara.",
+     "ml": "മഹാവീരൻ.",
+     "w": [
+      "",
+      "He was the 1st.",
+      "He was the 23rd.",
+      "He was the 22nd."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Static GK",
+     "q": "India's national emblem is taken from the Lion Capital at:",
+     "o": [
+      "Sarnath",
+      "Sanchi",
+      "Bodh Gaya",
+      "Kushinagar"
+     ],
+     "a": 0,
+     "e": "It comes from Ashoka's Lion Capital at Sarnath.",
+     "ml": "സാരനാഥ്.",
+     "w": [
+      "",
+      "Famous stupa, not the emblem.",
+      "Enlightenment place.",
+      "Buddha died here."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "title": "Daily mock",

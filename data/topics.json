@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "daily": [
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "s": "Quant",
+     "title": "Percent of a percent",
+     "text": "To find x% of y fast, swap them if easier: 16% of 25 = 25% of 16 = 4."
+    },
+    {
+     "s": "Reasoning",
+     "title": "Opposite letter pairs",
+     "text": "Opposite letters add to 27: A-Z, B-Y, C-X. Remember \"BOY\" for B-Y and \"LOVE\" for L-O, V-E."
+    },
+    {
+     "s": "English",
+     "title": "Each other vs one another",
+     "text": "Use \"each other\" for two people and \"one another\" for more than two: The two sisters help each other."
+    },
+    {
+     "s": "GA",
+     "title": "Buddha's four places",
+     "text": "Lumbini = born, Bodh Gaya = enlightenment, Sarnath = first sermon, Kushinagar = death. Say \"Lumbini, Bodh, Sar, Kushi\"."
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "items": [
