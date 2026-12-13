@@ -7426,6 +7426,1016 @@
      "A 4-digit root has a square of 7 or 8 digits."
     ]
    }
+  ],
+  "CA4": [
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "Who were the chief guests at India's 77th Republic Day (26 January 2026)?",
+    "o": [
+     "Emmanuel Macron only",
+     "Prabowo Subianto",
+     "Antonio Costa and Ursula von der Leyen",
+     "Keir Starmer and Friedrich Merz"
+    ],
+    "a": 2,
+    "e": "Both EU leaders were chief guests: European Council President Antonio Costa and European Commission President Ursula von der Leyen.",
+    "ml": "കോസ്റ്റയും ഉർസുലയും, രണ്ട് പേരും.",
+    "w": [
+     "Macron was the 2024 chief guest.",
+     "Prabowo was the 2025 chief guest.",
+     "",
+     "Merz visited India on 12-13 January, not as chief guest."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "The theme of the Republic Day 2026 celebrations marked",
+    "o": [
+     "50 years of the Emergency",
+     "100 years of the RSS",
+     "150 years of Vande Mataram",
+     "75 years of the Constitution"
+    ],
+    "a": 2,
+    "e": "Republic Day 2026 celebrated 150 years of Vande Mataram; tableaux followed 'Swatantrata ka Mantra' and 'Samriddhi ka Mantra'.",
+    "ml": "വന്ദേമാതരം 150.",
+    "w": [
+     "This was not the Republic Day theme.",
+     "This was not the Republic Day theme.",
+     "",
+     "75 years of the Constitution was marked in 2025."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "On 27 January 2026, India and the European Union announced",
+    "o": [
+     "India joining the EU as an observer",
+     "A visa-free travel zone",
+     "A common currency",
+     "Conclusion of negotiations on their Free Trade Agreement"
+    ],
+    "a": 3,
+    "e": "At the India-EU Summit in New Delhi, FTA talks were concluded (the 'mother of all deals') and a Security and Defence Partnership was signed.",
+    "ml": "ഇന്ത്യ ഇ യു എഫ് ടി എ, ജനുവരി 27.",
+    "w": [
+     "India did not join the EU in any form.",
+     "No visa-free zone was announced.",
+     "No common currency was announced.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "How many Padma Awards were announced in 2026?",
+    "o": [
+     "145",
+     "128",
+     "139",
+     "131"
+    ],
+    "a": 3,
+    "e": "131 awards: 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri.",
+    "ml": "പത്മ 131: 5, 13, 113.",
+    "w": [
+     "145 is not the 2026 total.",
+     "128 is not the 2026 total.",
+     "139 was the 2025 total.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "Which award did actor Mammootty receive in 2026?",
+    "o": [
+     "Padma Vibhushan",
+     "Bharat Ratna",
+     "Padma Shri",
+     "Padma Bhushan"
+    ],
+    "a": 3,
+    "e": "Mammootty received the Padma Bhushan; the three Keralites in Padma Vibhushan were V S Achuthanandan, K T Thomas and P Narayanan.",
+    "ml": "മമ്മൂട്ടി പത്മ ഭൂഷൺ.",
+    "w": [
+     "Vibhushan went to five people, not Mammootty.",
+     "No Bharat Ratna was announced for him.",
+     "He already had the Padma Shri (1998).",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "Where was the 78th Army Day parade (15 January 2026) held?",
+    "o": [
+     "Lucknow",
+     "Jaipur",
+     "New Delhi",
+     "Pune"
+    ],
+    "a": 1,
+    "e": "The parade was on Mahal Road, Jaipur, the first Army Day parade held outside a cantonment area.",
+    "ml": "കരസേനാ ദിനം ജയ്പൂർ.",
+    "w": [
+     "Lucknow hosted it in 2024.",
+     "",
+     "It was not held in Delhi this time.",
+     "Pune hosted the 2025 parade."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "PSLV-C62, launched on 12 January 2026, carried which main satellite?",
+    "o": [
+     "GSAT-7R",
+     "EOS-N1",
+     "NISAR",
+     "Aditya-L1"
+    ],
+    "a": 1,
+    "e": "PSLV-C62 carried EOS-N1 and 15 co-passengers; a third-stage anomaly caused the mission to fail.",
+    "ml": "പി എസ് എൽ വി സി 62, ഇ ഒ എസ് എൻ വൺ, പരാജയം.",
+    "w": [
+     "GSAT-7R appeared in the Navy's Republic Day tableau.",
+     "",
+     "NISAR flew on a GSLV in 2025.",
+     "Aditya-L1 was launched in 2023."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "Who became the national president of the BJP in January 2026?",
+    "o": [
+     "Shivraj Singh Chouhan",
+     "Dharmendra Pradhan",
+     "Nitin Nabin",
+     "J P Nadda"
+    ],
+    "a": 2,
+    "e": "Nitin Nabin, 45, a Bihar MLA, took charge on 20 January 2026 as the youngest BJP national president, succeeding J P Nadda.",
+    "ml": "ബി ജെ പി അധ്യക്ഷൻ നിതിൻ നബീൻ.",
+    "w": [
+     "Chouhan is a Union minister.",
+     "Pradhan is a Union minister.",
+     "",
+     "Nadda was the president he replaced."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "The theme of the WEF Annual Meeting 2026 at Davos was",
+    "o": [
+     "Cooperation in a Fragmented World",
+     "Rebuilding Trust",
+     "A Spirit of Dialogue",
+     "Collaboration for the Intelligent Age"
+    ],
+    "a": 2,
+    "e": "The 56th Annual Meeting (19-23 January 2026) was held under the theme 'A Spirit of Dialogue'.",
+    "ml": "ദാവോസ്, സ്പിരിറ്റ് ഓഫ് ഡയലോഗ്.",
+    "w": [
+     "'Cooperation in a Fragmented World' was the 2023 theme.",
+     "'Rebuilding Trust' was the 2024 theme.",
+     "",
+     "'Collaboration for the Intelligent Age' was the 2025 theme."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "January 2026",
+    "q": "Who won the men's singles title at the Australian Open 2026?",
+    "o": [
+     "Novak Djokovic",
+     "Alexander Zverev",
+     "Jannik Sinner",
+     "Carlos Alcaraz"
+    ],
+    "a": 3,
+    "e": "Alcaraz beat Djokovic in four sets for his first Australian Open and a career Grand Slam.",
+    "ml": "അൽക്കരാസ്, കരിയർ ഗ്രാൻഡ്സ്ലാം.",
+    "w": [
+     "Djokovic lost the final.",
+     "Zverev did not win the 2026 title.",
+     "Sinner won the 2024 and 2025 titles.",
+     ""
+    ]
+   }
+  ],
+  "Quant13": [
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "A bag has ₹1, 50 paise and 25 paise coins in the ratio 5 : 6 : 8 by number. The total is ₹210. How many 50 paise coins are there?",
+    "o": [
+     "168",
+     "105",
+     "126",
+     "63"
+    ],
+    "a": 2,
+    "e": "Values 5 × 1 : 6 × 0.5 : 8 × 0.25 = 5 : 3 : 2; 210 ÷ 10 = 21; 50 p value = ₹63 → 126 coins.",
+    "ml": "വില റേഷ്യോ 5 : 3 : 2, ഒരു ഭാഗം 21, 50 പൈസ നാണയം 126.",
+    "w": [
+     "168 is the number of 25 paise coins.",
+     "105 is the number of ₹1 coins.",
+     "",
+     "₹63 is the value of the 50 paise coins, not their number."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "The values of ₹1, 50 paise and 25 paise coins in a box are in the ratio 1 : 2 : 3. There are 170 coins in all. How many 25 paise coins are there?",
+    "o": [
+     "30",
+     "90",
+     "120",
+     "40"
+    ],
+    "a": 2,
+    "e": "Numbers = value ÷ coin value: 1 : 4 : 12 (17 parts); 170 ÷ 17 = 10; 25 p coins = 12 × 10 = 120.",
+    "ml": "എണ്ണം 1 : 4 : 12, ഒരു ഭാഗം 10, 25 പൈസ 120.",
+    "w": [
+     "₹30 is their value, not their number.",
+     "That divides 170 in 1 : 2 : 3 directly.",
+     "",
+     "40 is the number of 50 paise coins."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "A purse has an equal number of ₹1, 50 paise and 25 paise coins worth ₹140 in all. How many coins of each kind are there?",
+    "o": [
+     "56",
+     "80",
+     "140",
+     "70"
+    ],
+    "a": 1,
+    "e": "One of each = ₹1.75; 140 ÷ 1.75 = 80.",
+    "ml": "ഒരു സെറ്റ് 1.75, 140 ÷ 1.75 = 80.",
+    "w": [
+     "That divides by 2.5.",
+     "",
+     "That assumes all coins are ₹1.",
+     "That divides by 2 instead of 1.75."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "₹100, ₹50 and ₹10 notes are in the ratio 3 : 4 : 5 by number and total ₹5,500. How many ₹50 notes are there?",
+    "o": [
+     "50",
+     "20",
+     "30",
+     "40"
+    ],
+    "a": 3,
+    "e": "Values 300 : 200 : 50 = 550 parts; 5,500 ÷ 550 = 10; ₹50 notes = 4 × 10 = 40.",
+    "ml": "വില 300 : 200 : 50, x = 10, 50ന്റെ നോട്ട് 40.",
+    "w": [
+     "50 is the number of ₹10 notes.",
+     "That is half the right answer.",
+     "30 is the number of ₹100 notes.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "If the price of a ticket is increased in the ratio 4 : 5, the percentage increase is",
+    "o": [
+     "20%",
+     "80%",
+     "25%",
+     "125%"
+    ],
+    "a": 2,
+    "e": "Increase = (5 − 4)/4 × 100 = 25%; the base is the old value, 4.",
+    "ml": "വ്യത്യാസം ÷ പഴയത് = 1/4 = 25%.",
+    "w": [
+     "20% is the fall when it goes back in 5 : 4.",
+     "80% is 4/5 as a percent.",
+     "",
+     "125% is the new price as a percent of the old."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "First and second class fares are in the ratio 3 : 1 and the passengers in the ratio 1 : 50. If ₹1,325 was collected, how much came from first class?",
+    "o": [
+     "₹1,250",
+     "₹25",
+     "₹993.75",
+     "₹75"
+    ],
+    "a": 3,
+    "e": "Collections = fare × passengers = 3 : 50 (53 parts); 1,325 ÷ 53 = 25; first class = 3 × 25 = ₹75.",
+    "ml": "തുക 3 : 50, ഒരു ഭാഗം 25, ഫസ്റ്റ് ക്ലാസ് 75.",
+    "w": [
+     "₹1,250 is second class.",
+     "₹25 is one part.",
+     "That uses only the fare ratio 3 : 1 and ignores the passengers.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "x varies directly as y. If x = 12 when y = 4, find x when y = 10.",
+    "o": [
+     "30",
+     "4.8",
+     "18",
+     "40"
+    ],
+    "a": 0,
+    "e": "k = 12/4 = 3; x = 3 × 10 = 30.",
+    "ml": "k = 3, x = 30.",
+    "w": [
+     "",
+     "That is inverse variation (48 ÷ 10).",
+     "That adds 6 instead of using k.",
+     "That uses k = 4."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "12 workers can build a pandal in 15 days. How many days will 20 workers take?",
+    "o": [
+     "10",
+     "25",
+     "9",
+     "12"
+    ],
+    "a": 2,
+    "e": "Workers × days is fixed: 12 × 15 = 180; 180 ÷ 20 = 9.",
+    "ml": "180 ÷ 20 = 9 ദിവസം.",
+    "w": [
+     "10 is not 180 ÷ 20.",
+     "25 treats it as direct variation.",
+     "",
+     "12 is the number of workers."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "A store has food for 300 people for 30 days. After 10 days, 100 more people join. How long will the rest of the food last?",
+    "o": [
+     "15 days",
+     "10 days",
+     "22.5 days",
+     "20 days"
+    ],
+    "a": 0,
+    "e": "Left: 300 × 20 = 6,000 person-days; 6,000 ÷ 400 = 15 days.",
+    "ml": "കഴിഞ്ഞ 10 ദിവസം കുറച്ച്, 6,000 ÷ 400 = 15.",
+    "w": [
+     "",
+     "10 days is the time already used.",
+     "That uses all 30 days (9,000 ÷ 400).",
+     "20 days is for the original 300 people."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Coins, ratio change and variation",
+    "q": "A hostel's monthly cost is partly fixed and partly varies with the number of residents. It is ₹3,500 for 25 residents and ₹6,000 for 50. What is it for 100 residents?",
+    "o": [
+     "₹7,000",
+     "₹14,000",
+     "₹12,000",
+     "₹11,000"
+    ],
+    "a": 3,
+    "e": "25 more residents add ₹2,500 → ₹100 each; fixed = 3,500 − 2,500 = ₹1,000; 100 residents → 1,000 + 10,000 = ₹11,000.",
+    "ml": "ഒരാൾക്ക് 100, സ്ഥിരം 1,000, ആകെ 11,000.",
+    "w": [
+     "That doubles ₹3,500 and ignores the given ₹6,000.",
+     "That multiplies ₹3,500 by 4.",
+     "That doubles ₹6,000, doubling the fixed part too.",
+     ""
+    ]
+   }
+  ],
+  "English9": [
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Find the error: (A) The athletes worked (B) very hardly (C) before the meet. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "hardly means scarcely; 'with effort' is hard: worked very hard.",
+    "ml": "കഠിനമായി = hard, hardly അല്ല.",
+    "w": [
+     "Part A is fine.",
+     "",
+     "Part C is fine.",
+     "There is an error in part B."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Fill in the blank: No sooner had the whistle blown ___ the runners started.",
+    "o": [
+     "than",
+     "that",
+     "when",
+     "then"
+    ],
+    "a": 0,
+    "e": "No sooner ... than is the fixed pair.",
+    "ml": "No sooner ന് than.",
+    "w": [
+     "",
+     "that does not complete No sooner.",
+     "when goes with hardly or scarcely.",
+     "then is a different word; the pair needs than."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Fill in the blank: Hardly had the race begun ___ it started to rain.",
+    "o": [
+     "then",
+     "than",
+     "so",
+     "when"
+    ],
+    "a": 3,
+    "e": "Hardly/Scarcely ... when is the fixed pair.",
+    "ml": "Hardly ക്ക് when.",
+    "w": [
+     "then is not used in this pair.",
+     "than goes with No sooner.",
+     "so does not complete Hardly.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Choose the correct sentence.",
+    "o": [
+     "Never I had seen such a fast runner.",
+     "Never I have seen such a fast runner.",
+     "Never seen I have such a fast runner.",
+     "Never have I seen such a fast runner."
+    ],
+    "a": 3,
+    "e": "A negative adverb at the start needs question order: Never have I seen.",
+    "ml": "Never ആദ്യം വന്നാൽ have I.",
+    "w": [
+     "The auxiliary must come before the subject, and the tense changes.",
+     "The auxiliary must come before the subject.",
+     "The word order is broken.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Find the error: (A) The box is (B) too heavy (C) that I cannot lift it. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "too ... to: too heavy to lift; or so heavy that I cannot lift it.",
+    "ml": "too ടു to, that വേണമെങ്കിൽ so.",
+    "w": [
+     "Part A is fine.",
+     "too heavy is fine if followed by to.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Find the error: (A) I have met (B) the new coach (C) two days ago. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 0,
+    "e": "ago takes the simple past: I met the new coach two days ago.",
+    "ml": "ago കൂടെ സിമ്പിൾ പാസ്റ്റ്, met.",
+    "w": [
+     "",
+     "Part B is fine.",
+     "two days ago is fine with the simple past.",
+     "There is an error in part A."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Fill in the blank: Ravi does not like swimming, and I do not like it ___ .",
+    "o": [
+     "too",
+     "neither",
+     "either",
+     "also"
+    ],
+    "a": 2,
+    "e": "In a negative sentence, use either at the end.",
+    "ml": "നെഗറ്റീവിൽ either.",
+    "w": [
+     "too is for positive sentences.",
+     "neither already has the negative; with 'do not' it becomes a double negative.",
+     "",
+     "also is for positive sentences."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Choose the correctly placed word: He ___ has fifty rupees, not a paisa more.",
+    "o": [
+     "He only has fifty rupees, not a paisa more.",
+     "He has only fifty rupees, not a paisa more.",
+     "He has fifty rupees only not, a paisa more.",
+     "Only he has fifty rupees, not a paisa more."
+    ],
+    "a": 1,
+    "e": "only goes just before what it limits: only fifty rupees.",
+    "ml": "only, fifty rupees ന് തൊട്ടുമുമ്പ്.",
+    "w": [
+     "In formal English only should sit next to fifty rupees.",
+     "",
+     "The word order is broken.",
+     "That means nobody else has fifty rupees."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Find the error: (A) Meera speaks (B) fluently English (C) at the meetings. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "Do not put an adverb between a verb and its object: speaks English fluently.",
+    "ml": "വെർബിനും ഒബ്ജക്ടിനും ഇടയിൽ അഡ്വെർബ് വേണ്ട.",
+    "w": [
+     "Part A is fine.",
+     "",
+     "Part C is fine.",
+     "There is an error in part B."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adverbs",
+    "q": "Fill in the blank: Of all the runners, Kuttan ran ___ .",
+    "o": [
+     "fastly",
+     "the more faster",
+     "the most fast",
+     "the fastest"
+    ],
+    "a": 3,
+    "e": "fast is a one-part word: fast, faster, fastest.",
+    "ml": "fast, faster, fastest.",
+    "w": [
+     "fastly is not a word.",
+     "more faster is a double comparative.",
+     "fast takes -est, not most.",
+     ""
+    ]
+   }
+  ],
+  "Quant14": [
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "40 litres of a mixture has milk and water in the ratio 3 : 2. How much water must be added to make the ratio 1 : 1?",
+    "o": [
+     "4 litres",
+     "8 litres",
+     "24 litres",
+     "16 litres"
+    ],
+    "a": 1,
+    "e": "Milk 24 L stays; water must become 24 L; it is 16 L now, so add 8 L.",
+    "ml": "പാൽ 24 മാറില്ല, വെള്ളം 16 → 24, 8 ലിറ്റർ.",
+    "w": [
+     "4 L gives 24 : 20, not 1 : 1.",
+     "",
+     "24 L is the water needed in all, not the amount to add.",
+     "16 L is the water already there."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "Two vessels hold milk and water in the ratios 3 : 1 and 5 : 3. Equal quantities are mixed. Find the new ratio.",
+    "o": [
+     "11 : 5",
+     "15 : 3",
+     "4 : 1",
+     "8 : 4"
+    ],
+    "a": 0,
+    "e": "Make totals equal: 3 : 1 = 6 : 2 (total 8) and 5 : 3 (total 8) → 11 : 5.",
+    "ml": "ആകെ തുല്യമാക്കി കൂട്ടുക, 11 : 5.",
+    "w": [
+     "",
+     "That multiplies the ratios.",
+     "That is not the sum of the parts.",
+     "That adds the ratios without equalising the totals."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "In what ratio should rice at ₹30/kg be mixed with rice at ₹45/kg to get a mixture worth ₹40/kg?",
+    "o": [
+     "3 : 4",
+     "1 : 2",
+     "1 : 3",
+     "2 : 1"
+    ],
+    "a": 1,
+    "e": "(45 − 40) : (40 − 30) = 5 : 10 = 1 : 2 (cheaper : dearer).",
+    "ml": "കുരിശ്: 5 : 10 = 1 : 2.",
+    "w": [
+     "That compares the prices 30 : 40.",
+     "",
+     "That is not what the cross gives.",
+     "That gives the parts to the wrong rice."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "The average marks of a class are 50. Boys average 52 and girls average 47. Find the ratio of boys to girls.",
+    "o": [
+     "52 : 47",
+     "2 : 3",
+     "3 : 2",
+     "1 : 1"
+    ],
+    "a": 2,
+    "e": "Boys : girls = (50 − 47) : (52 − 50) = 3 : 2.",
+    "ml": "ആൺ : പെൺ = 3 : 2.",
+    "w": [
+     "That is the ratio of the averages.",
+     "That gives each part to the wrong group.",
+     "",
+     "Equal numbers would give an average of 49.5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "Tea at ₹200/kg and ₹250/kg is mixed and sold at ₹264/kg for a 20% profit. In what ratio were they mixed?",
+    "o": [
+     "2 : 3",
+     "3 : 2",
+     "7 : 3",
+     "1 : 1"
+    ],
+    "a": 1,
+    "e": "CP of the mixture = 264 ÷ 1.2 = 220; (250 − 220) : (220 − 200) = 30 : 20 = 3 : 2.",
+    "ml": "വാങ്ങൽ വില 220 നടുക്ക്, 3 : 2.",
+    "w": [
+     "That gives the parts to the wrong tea.",
+     "",
+     "That puts the selling price ₹264 in the middle.",
+     "Equal amounts would cost ₹225."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "Milk costs ₹60 a litre. In what ratio must water be added to milk so that selling the mixture at ₹60 a litre gives 20% profit?",
+    "o": [
+     "5 : 1",
+     "1 : 6",
+     "1 : 5",
+     "1 : 4"
+    ],
+    "a": 2,
+    "e": "CP of the mixture = 60 ÷ 1.2 = 50; milk : water = (50 − 0) : (60 − 50) = 5 : 1, so water : milk = 1 : 5.",
+    "ml": "പാൽ : വെള്ളം 5 : 1, വെള്ളം : പാൽ 1 : 5.",
+    "w": [
+     "That is milk : water, not water : milk.",
+     "That would give about 16.7% profit.",
+     "",
+     "That would give 25% profit."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "From 40 litres of milk, 4 litres are taken out and replaced with water. This is done twice. How much milk is left?",
+    "o": [
+     "36 litres",
+     "32 litres",
+     "32.4 litres",
+     "30.4 litres"
+    ],
+    "a": 2,
+    "e": "40 × (1 − 4/40)² = 40 × 0.81 = 32.4 L.",
+    "ml": "40 × 0.9 × 0.9 = 32.4.",
+    "w": [
+     "That is after one replacement.",
+     "That subtracts 4 L twice; the second draw also has water.",
+     "",
+     "That is not 40 × 0.81."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "A vessel has 3 parts water and 5 parts syrup. What part of the mixture must be drawn off and replaced with water so that it becomes half water and half syrup?",
+    "o": [
+     "1/8",
+     "1/3",
+     "1/5",
+     "1/4"
+    ],
+    "a": 2,
+    "e": "Alligation of the old mixture (syrup 5/8) with water (0) at 1/2 → 1/2 : 1/8 = 4 : 1 → water is 1/5 of the new mixture.",
+    "ml": "4 : 1, എടുത്തുമാറ്റേണ്ടത് 1/5.",
+    "w": [
+     "1/8 is the syrup above half, not the part to draw off.",
+     "1/3 takes out too much.",
+     "",
+     "1/4 takes out too much."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "₹12,000 is lent partly at 5% and partly at 8% simple interest. The total interest for a year is ₹720. How much was lent at 5%?",
+    "o": [
+     "₹6,000",
+     "₹4,000",
+     "₹8,000",
+     "₹7,200"
+    ],
+    "a": 2,
+    "e": "Average rate = 720/12,000 = 6%; 5% : 8% = (8 − 6) : (6 − 5) = 2 : 1 → ₹8,000 at 5%.",
+    "ml": "ശരാശരി 6%, 2 : 1, അഞ്ച് ശതമാനത്തിൽ 8,000.",
+    "w": [
+     "Equal parts would give ₹780.",
+     "₹4,000 is the part at 8%.",
+     "",
+     "That is not a 2 : 1 split of ₹12,000."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixtures and alligation",
+    "q": "80 litres of milk: the same quantity is drawn off and replaced with water twice, and 45 litres of milk remain. How much was drawn off each time?",
+    "o": [
+     "17.5 litres",
+     "35 litres",
+     "20 litres",
+     "10 litres"
+    ],
+    "a": 2,
+    "e": "(1 − x/80)² = 45/80 = 9/16 → 1 − x/80 = 3/4 → x = 20 L.",
+    "ml": "9/16 ന്റെ റൂട്ട് 3/4, 80 ന്റെ 1/4 = 20.",
+    "w": [
+     "That halves 35, treating it as straight subtraction.",
+     "35 is the total milk lost, not one draw.",
+     "",
+     "10 L twice would leave 61.25 L."
+    ]
+   }
+  ],
+  "Extra2": [
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: Veena, Sitar, Sarod, Flute",
+    "o": [
+     "Veena",
+     "Flute",
+     "Sarod",
+     "Sitar"
+    ],
+    "a": 1,
+    "e": "Veena, Sitar and Sarod are string instruments; Flute is a wind instrument.",
+    "ml": "ഫ്ലൂട്ട് ഊതി വായിക്കുന്നത്, ബാക്കി കമ്പി വാദ്യം.",
+    "w": [
+     "Veena is a string instrument like Sitar and Sarod.",
+     "",
+     "Sarod is a string instrument.",
+     "Sitar is a string instrument."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: Whale, Bat, Dolphin, Shark",
+    "o": [
+     "Whale",
+     "Shark",
+     "Dolphin",
+     "Bat"
+    ],
+    "a": 1,
+    "e": "Whale, Bat and Dolphin are mammals; Shark is a fish.",
+    "ml": "സ്രാവ് മത്സ്യം, ബാക്കി സസ്തനികൾ.",
+    "w": [
+     "Whale is a mammal.",
+     "",
+     "Dolphin is a mammal.",
+     "Bat flies, but it is a mammal like the others."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: Periyar, Bharathappuzha, Chaliyar, Kabini",
+    "o": [
+     "Bharathappuzha",
+     "Chaliyar",
+     "Periyar",
+     "Kabini"
+    ],
+    "a": 3,
+    "e": "Kabini flows east into the Kaveri; the other three flow west into the Arabian Sea.",
+    "ml": "കബനി കിഴക്കോട്ട്, ബാക്കി പടിഞ്ഞാറോട്ട്.",
+    "w": [
+     "The name ending is not the rule; it flows west.",
+     "Chaliyar flows west.",
+     "Periyar flows west.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: 41, 43, 47, 51",
+    "o": [
+     "41",
+     "43",
+     "51",
+     "47"
+    ],
+    "a": 2,
+    "e": "51 = 3 × 17 is not prime; 41, 43 and 47 are prime.",
+    "ml": "51 = 3 × 17, പ്രൈം അല്ല.",
+    "w": [
+     "41 is prime.",
+     "43 is prime.",
+     "",
+     "47 is prime."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: 143, 187, 209, 221",
+    "o": [
+     "187",
+     "143",
+     "209",
+     "221"
+    ],
+    "a": 3,
+    "e": "143 = 11×13, 187 = 11×17, 209 = 11×19; 221 = 13×17 is not a multiple of 11.",
+    "ml": "221 പതിനൊന്നിന്റെ ഗുണിതം അല്ല.",
+    "w": [
+     "187 = 11 × 17.",
+     "143 = 11 × 13.",
+     "209 = 11 × 19.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd number pair: (2, 9), (3, 28), (4, 65), (5, 124)",
+    "o": [
+     "(2, 9)",
+     "(3, 28)",
+     "(4, 65)",
+     "(5, 124)"
+    ],
+    "a": 3,
+    "e": "Rule: n³ + 1. 2³+1 = 9, 3³+1 = 28, 4³+1 = 65, but 5³+1 = 126, not 124.",
+    "ml": "5³ + 1 = 126, 124 അല്ല.",
+    "w": [
+     "2³ + 1 = 9 fits.",
+     "3³ + 1 = 28 fits.",
+     "4³ + 1 = 65 fits.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: DW, FU, HS, JP",
+    "o": [
+     "HS",
+     "FU",
+     "JP",
+     "DW"
+    ],
+    "a": 2,
+    "e": "Opposite letters add to 27: D4+W23, F6+U21, H8+S19 = 27; J10+P16 = 26.",
+    "ml": "ജെ യുടെ എതിർ ക്യു, ജെ പി ഓഡ്.",
+    "w": [
+     "H + S = 8 + 19 = 27.",
+     "F + U = 6 + 21 = 27.",
+     "",
+     "D + W = 4 + 23 = 27."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: ACE, FHJ, KMO, PRU",
+    "o": [
+     "KMO",
+     "ACE",
+     "FHJ",
+     "PRU"
+    ],
+    "a": 3,
+    "e": "ACE, FHJ and KMO skip one letter each time (gap 2); PRU has gaps 2 and 3.",
+    "ml": "പി ആർ യു വിൽ വിടവ് മാറി.",
+    "w": [
+     "KMO has a gap of 2 each time.",
+     "ACE has a gap of 2 each time.",
+     "FHJ has a gap of 2 each time.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd one out: B4, D16, F36, H62",
+    "o": [
+     "H62",
+     "B4",
+     "F36",
+     "D16"
+    ],
+    "a": 0,
+    "e": "Number = square of the letter's position: B2→4, D4→16, F6→36, H8→64, not 62.",
+    "ml": "എച്ച് എട്ട്, വർഗ്ഗം 64 വേണം.",
+    "w": [
+     "",
+     "B is 2 and 2² = 4.",
+     "F is 6 and 6² = 36.",
+     "D is 4 and 4² = 16."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Odd one out",
+    "q": "Select the odd pair: Japan–Tokyo, France–Paris, Nepal–Kathmandu, Australia–Sydney",
+    "o": [
+     "Japan–Tokyo",
+     "Australia–Sydney",
+     "Nepal–Kathmandu",
+     "France–Paris"
+    ],
+    "a": 1,
+    "e": "The relation is country and capital. Australia's capital is Canberra; Sydney is its largest city.",
+    "ml": "ഓസ്ട്രേലിയയുടെ തലസ്ഥാനം കാൻബറ.",
+    "w": [
+     "Tokyo is the capital of Japan.",
+     "",
+     "Kathmandu is the capital of Nepal.",
+     "Paris is the capital of France."
+    ]
+   }
   ]
  }
 }
