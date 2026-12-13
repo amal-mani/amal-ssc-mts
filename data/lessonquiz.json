@@ -3854,202 +3854,202 @@
   "Reasoning5": [
    {
     "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "If A = 1, B = 2, … Z = 26, what is the code of DOG as a sum of letter values?",
+    "t": "Coding-decoding part 3",
+    "q": "In a code, vowels move one letter forward and all other letters one letter back. CAKE is BBJF. How is ROAD written?",
     "o": [
-     "25",
+     "QPBC",
+     "SPBE",
+     "QNZC",
+     "SPBC"
+    ],
+    "a": 0,
+    "e": "R→Q, O→P (vowel), A→B (vowel), D→C.",
+    "ml": "ആർ ക്യു, ഒ പി, എ ബി, ഡി സി.",
+    "w": [
+     "",
+     "R is not a vowel, so it moves back.",
+     "O and A are vowels, so they move forward.",
+     "R moves back, not forward."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding part 3",
+    "q": "DOG is written as XMU. How is CAT written in that code?",
+    "o": [
+     "XZG",
+     "YAH",
+     "DBU",
+     "ZAH"
+    ],
+    "a": 1,
+    "e": "Opposite letters (C→X, A→Z, T→G), then one step forward: Y, A, H.",
+    "ml": "എതിർ അക്ഷരം, പിന്നെ ഒരു പടി: YAH.",
+    "w": [
+     "That is only the opposite letters; the +1 step is missing.",
+     "",
+     "That is only +1; the opposite step is missing.",
+     "C → X → Y, not Z."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding part 3",
+    "q": "BAT is written as EDW and FISH as JMWL. How is RAIN written?",
+    "o": [
+     "UDLQ",
+     "VEMR",
+     "SBJO",
+     "WFNS"
+    ],
+    "a": 1,
+    "e": "Each letter moves as many steps as the word has letters. RAIN has 4 letters: +4 gives VEMR.",
+    "ml": "നാല് അക്ഷരം, നാല് പടി: VEMR.",
+    "w": [
+     "That is +3; RAIN has 4 letters.",
+     "",
+     "That is +1.",
+     "That is +5."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coding-decoding part 3",
+    "q": "CAT = 72 and DOG = 78 in a code. What is BALL?",
+    "o": [
      "27",
-     "26",
-     "24"
+     "81",
+     "108",
+     "104"
     ],
     "a": 2,
-    "e": "D 4 + O 15 + G 7 = 26.",
-    "ml": "4 + 15 + 7 = 26.",
+    "e": "Code = sum of positions × number of letters. BALL: 2 + 1 + 12 + 12 = 27, × 4 = 108.",
+    "ml": "ഇരുപത്തിയേഴ് ഗുണം നാല്, നൂറ്റിയെട്ട്.",
     "w": [
-     "Check: 4 + 15 + 7.",
-     "Check: 4 + 15 + 7.",
+     "27 is only the sum; multiply by 4 letters.",
+     "That is 27 × 3; BALL has 4 letters.",
      "",
-     "That is CAT."
+     "Check: 27 × 4 = 108."
     ]
    },
    {
     "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "If APPLE is written ELPPA, how is MANGO written?",
+    "t": "Coding-decoding part 3",
+    "q": "Each letter is replaced by its reverse position (Z = 1, … A = 26) and the values are added. What is CAT?",
     "o": [
-     "OGANM",
-     "OGNAM",
-     "GNAMO",
-     "MOGNA"
+     "24",
+     "57",
+     "81",
+     "51"
     ],
     "a": 1,
-    "e": "The word is written backwards: MANGO → OGNAM.",
-    "ml": "തിരിച്ച് എഴുതുക.",
+    "e": "C = 24, A = 26, T = 7; total 57. Shortcut: 27 × 3 − 24 = 57.",
+    "ml": "ഇരുപത്തിയേഴ് ഗുണം മൂന്ന് മൈനസ് ഇരുപത്തിനാല്, അമ്പത്തിയേഴ്.",
     "w": [
-     "Letters mixed, not reversed.",
+     "24 is the normal (forward) sum.",
      "",
-     "Not reversed.",
-     "Not reversed."
+     "81 is 27 × 3 before taking away 24.",
+     "Check: 24 + 26 + 7 = 57."
     ]
    },
    {
     "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "If FISH is written GJTI, how is BIRD written?",
+    "t": "Coding-decoding part 3",
+    "q": "STAR is written as ARST. How is MOON written?",
     "o": [
-     "AHQC",
-     "CJSE",
-     "CKSE",
-     "DJSE"
+     "NOOM",
+     "MNOO",
+     "OONM",
+     "NMOO"
     ],
     "a": 1,
-    "e": "Each letter moves one step forward: B→C, I→J, R→S, D→E.",
-    "ml": "ഓരോ അക്ഷരവും ഒന്ന് മുന്നോട്ട്.",
+    "e": "Letters are arranged in alphabetical order: M, N, O, O.",
+    "ml": "അക്ഷരമാല ക്രമം: MNOO.",
     "w": [
-     "That moves backwards.",
+     "That is the word reversed.",
      "",
-     "I→K is two steps.",
-     "B→D is two steps."
+     "Not alphabetical.",
+     "N comes after M."
     ]
    },
    {
     "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "In a code each letter is written as its opposite (A↔Z, B↔Y …). How is BOMBAY written?",
+    "t": "Coding-decoding part 3",
+    "q": "'Ammu sang song' = 'lo mi ta', 'Kichu heard song' = 'mi ri so', 'Ammu heard story' = 'so ta nu'. What is the code for 'Kichu'?",
     "o": [
-     "YMNYZB",
-     "YLNYZB",
-     "XLNYZB",
-     "YLNYZA"
+     "mi",
+     "ri",
+     "so",
+     "ta"
     ],
     "a": 1,
-    "e": "B→Y, O→L, M→N, B→Y, A→Z, Y→B.",
-    "ml": "27 − സ്ഥാനം.",
+    "e": "song = mi (sentences 1 and 2), heard = so (2 and 3), so Kichu is the leftover code in sentence 2: ri.",
+    "ml": "പാട്ട് മി, കേട്ടു സോ, ബാക്കി കിച്ചു റി.",
     "w": [
-     "O's opposite is L, not M.",
+     "mi is song.",
      "",
-     "B's opposite is Y, not X.",
-     "Y's opposite is B, not A."
+     "so is heard.",
+     "ta is Ammu."
     ]
    },
    {
     "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "If water is called air, air is called fire, and fire is called sky, where does a fish live?",
+    "t": "Coding-decoding part 3",
+    "q": "Only these are given: 'Ammu sang song' = 'lo mi ta' and 'Kichu heard song' = 'mi ri so'. What is the code for 'Ammu'?",
     "o": [
-     "Fire",
-     "Water",
-     "Air",
-     "Sky"
-    ],
-    "a": 2,
-    "e": "A fish lives in water, and water is called air.",
-    "ml": "വെള്ളത്തിന്റെ പുതിയ പേര് air.",
-    "w": [
-     "Fire is the code for air.",
-     "Give the code name, not the real name.",
-     "",
-     "Sky is the code for fire."
-    ]
-   },
-   {
-    "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "If A = 1, B = 2, C = 3, what is CAB as a product of letter values?",
-    "o": [
-     "3",
-     "5",
-     "9",
-     "6"
+     "lo",
+     "ta",
+     "mi",
+     "Cannot be determined"
     ],
     "a": 3,
-    "e": "3 × 1 × 2 = 6.",
-    "ml": "3 × 1 × 2 = 6.",
+    "e": "Only song = mi is certain. Ammu and sang share lo and ta, so Ammu cannot be fixed.",
+    "ml": "രണ്ട് വാചകം മാത്രം, നിർണ്ണയിക്കാൻ കഴിയില്ല.",
     "w": [
-     "Not 3 × 1 × 2.",
-     "Not 3 × 1 × 2.",
-     "Not 3 × 1 × 2.",
+     "lo or ta: we cannot tell which.",
+     "lo or ta: we cannot tell which.",
+     "mi is song.",
      ""
     ]
    },
    {
     "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "If TEAM is coded 7395, how is MEAT coded?",
+    "t": "Coding-decoding part 3",
+    "q": "In matrix coding, the code 23 for a letter means:",
     "o": [
-     "3597",
-     "5397",
-     "5937",
-     "7395"
+     "Row 2, column 3",
+     "Column 2, row 3",
+     "The 5th letter (2 + 3)",
+     "Matrix 2, letter 3"
     ],
-    "a": 1,
-    "e": "T=7, E=3, A=9, M=5, so MEAT = 5 3 9 7.",
-    "ml": "ഓരോ അക്ഷരത്തിനും ഒരു നമ്പർ.",
+    "a": 0,
+    "e": "The first digit is the row and the second is the column.",
+    "ml": "ആദ്യം വരി, പിന്നെ നിര.",
     "w": [
-     "M is 5, so it must start with 5.",
      "",
-     "E is 3, A is 9: order 5 3 9 7.",
-     "That is TEAM."
+     "The order is row first, then column.",
+     "The digits are not added.",
+     "Matrix II uses numbers 5–9, not a matrix number."
     ]
    },
    {
     "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "'pit na sa' means 'tea is hot' and 'na ka la' means 'hot and cold'. What is the code for 'hot'?",
+    "t": "Coding-decoding part 3",
+    "q": "First and last letters swap and the middle letters move one step forward. PLANT is TMBOP. How is WATER written?",
     "o": [
-     "sa",
-     "pit",
-     "ka",
-     "na"
+     "RBUFW",
+     "RZSDW",
+     "WBUFR",
+     "REUFW"
     ],
-    "a": 3,
-    "e": "'hot' is the common word and 'na' is the common code.",
-    "ml": "രണ്ടിലും ഉള്ള വാക്ക്, രണ്ടിലും ഉള്ള കോഡ്.",
+    "a": 0,
+    "e": "Swap W and R; A→B, T→U, E→F: RBUFW.",
+    "ml": "ആദ്യവും അവസാനവും മാറി, നടുവിൽ ഒരു പടി: RBUFW.",
     "w": [
-     "sa is only in the first sentence.",
-     "pit is only in the first sentence.",
-     "ka is only in the second sentence.",
-     ""
-    ]
-   },
-   {
-    "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "If each letter moves two steps back, how is GOOD written?",
-    "o": [
-     "IQQF",
-     "EMNB",
-     "FNNC",
-     "EMMB"
-    ],
-    "a": 3,
-    "e": "G→E, O→M, O→M, D→B.",
-    "ml": "ഓരോ അക്ഷരവും രണ്ട് പിന്നോട്ട്.",
-    "w": [
-     "That moves forward.",
-     "Both O's become M.",
-     "That is one step back.",
-     ""
-    ]
-   },
-   {
-    "s": "Reasoning",
-    "t": "Coding-decoding",
-    "q": "In reverse alphabet order (Z = 1, Y = 2 …), what number is K?",
-    "o": [
-     "15",
-     "17",
-     "11",
-     "16"
-    ],
-    "a": 3,
-    "e": "Reverse position = 27 − 11 = 16.",
-    "ml": "27 − 11 = 16.",
-    "w": [
-     "27 − 11 is 16.",
-     "27 − 11 is 16.",
-     "That is the normal position.",
-     ""
+     "",
+     "The middle letters move forward, not back.",
+     "The first and last letters must swap.",
+     "A moves to B, not E."
     ]
    }
   ],
