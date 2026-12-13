@@ -82,10 +82,20 @@ def build():
                     part(x['s'] + ' shortcut. ' + x['title'] + '. ' + say(x['text'], x['s'] in ('Quant', 'Reasoning')), 600))
     except Exception as e:
         print('class notes skipped:', e, file=sys.stderr)
-    for x in day['items']:
-        add('news', x['title'], part(x['title'] + '.', 250), part(x.get('ml') or x['text'], 300),
-            part('Remember: ' + x['gk']) if x.get('gk') else None)
-    for i, x in enumerate(day['items'][:10]):
+    # current affairs: only the newest day's news (yesterday's or today's in India), never an older day again.
+    # When the daily update wrote 'story' (one simple Malayalam story per news item, one per line), today's
+    # current affairs is told as those stories, right after the class; otherwise as the plain news items.
+    india = (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date()
+    fresh = day['date'] >= (india - datetime.timedelta(days=1)).isoformat()
+    news = day['items'] if fresh else []
+    stories = [t for t in (day.get('story') or []) if str(t).strip()] if fresh else []
+    if stories:
+        add('castory', "Today's current affairs", part("Today's current affairs.", 500), *[part(t, 600) for t in stories])
+    else:
+        for x in news:
+            add('news', x['title'], part(x['title'] + '.', 250), part(x.get('ml') or x['text'], 300),
+                part('Remember: ' + x['gk']) if x.get('gk') else None)
+    for i, x in enumerate(news[:10]):
         add('newsquiz', 'News quiz ' + str(i + 1),
             part('News quiz. ' + x['title'] + '. What do you remember about this?', 2500),
             part(x.get('ml') or x['text']))

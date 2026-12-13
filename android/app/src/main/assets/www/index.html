@@ -449,7 +449,7 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
 </section>
 
 <section id="sched" hidden>
-  <div class="hello"><div><h1>My schedule</h1><p>25 Nov 2026 → 29 Apr 2027. Every lesson with its video and the test to do after the class.</p></div>
+  <div class="hello"><div><h1>My schedule</h1><p>25 Nov 2026 → 27 Feb 2027. Every lesson with its video and the test to do after the class.</p></div>
     <div class="row"><button class="btn ghost" id="wkPrev">← Week</button><button class="btn" id="wkToday">This week</button><button class="btn ghost" id="wkNext">Week →</button></div></div>
   <p class="small" id="wkLabel"></p>
   <div id="wkBanner"></div>
@@ -670,14 +670,22 @@ const TRACKS={};Object.entries(RAW).forEach(([t,s])=>{TRACKS[t]=s.split(';').map
 /* weekday slots: index = getDay() */
 const SLOTS=[['Weekly'],['Quant','English'],['Quant','Reasoning'],['Quant','GA'],['Reasoning','English'],['GA','CA'],['Mock','Review']];
 const FALLBACK=['Quant','English','Reasoning','GA','CA','Mock'];
+/* timetable from Mon 14 Dec 2026 (13 Dec 2026): 4-5 classes a day so every class is done by Sat 20 Feb 2027.
+   Thursday = mock + weekly test on that week's classes. Sunday = rest. 9-13 Dec = leave. 22-27 Feb = revision + last mock. */
+const PLAN_FROM='2026-12-14',LEAVE=['2026-12-09','2026-12-13'];
+const PLAN=Object.fromEntries('2026-12-14:Quant6,GA4,Reasoning4,English4;2026-12-15:GA5,CA2,Quant7,English5;2026-12-16:Quant8,Reasoning5,Quant9,GA6;2026-12-17:Mock2;2026-12-18:Reasoning6,English6,GA7,CA3;2026-12-19:Quant10,English7,Quant11,Reasoning7,Quant12;2026-12-21:GA8,Reasoning8,English8,GA9;2026-12-22:CA4,Quant13,English9,Quant14;2026-12-23:Reasoning9,Quant15,GA10,Reasoning10;2026-12-24:Mock3;2026-12-25:English10,GA11,CA5,Quant16,English11;2026-12-26:Quant17,Reasoning11,Quant18,GA12;2026-12-28:Reasoning12,English12,GA13,CA6;2026-12-29:Quant19,English13,Quant20,Reasoning13;2026-12-30:Quant21,GA14,Reasoning14,English14,GA15;2026-12-31:Mock4;2027-01-01:CA7,Quant22,English15,Quant23;2027-01-02:Reasoning15,Quant24,GA16,Reasoning16;2027-01-04:English16,GA17,CA8,Quant25;2027-01-05:English17,Quant26,Reasoning17,Quant27,GA18;2027-01-06:Reasoning18,English18,GA19,CA9;2027-01-07:Mock5;2027-01-08:Quant28,English19,Quant29,Reasoning19;2027-01-09:Quant30,GA20,Reasoning20,English20;2027-01-11:GA21,CA10,Quant31,English21,Quant32;2027-01-12:Reasoning21,Quant33,GA22,Reasoning22;2027-01-13:English22,GA23,CA11,Quant34;2027-01-14:Mock6;2027-01-15:English23,Quant35,Reasoning23,Quant36;2027-01-16:GA24,Reasoning24,English24,GA25,CA12;2027-01-18:Quant37,English25,Quant38,Reasoning25;2027-01-19:Quant39,GA26,Reasoning26,English26;2027-01-20:GA27,CA13,Quant40,Quant41;2027-01-21:Mock7;2027-01-22:English27,English28,Reasoning27,English29;2027-01-23:GA28,Reasoning28,English30,GA29,CA14;2027-01-25:English31,English32,English33,English34;2027-01-26:Reasoning29,English35,GA30,Reasoning30;2027-01-27:English36,GA31,CA15,English37;2027-01-28:Mock8;2027-01-29:English38,English39,English40,Reasoning31,English41;2027-01-30:GA32,Reasoning32,English42,GA33;2027-02-01:CA16,English43,English44,English45;2027-02-02:English46,Reasoning33,English47,GA34;2027-02-03:Reasoning34,English48,GA35,English49,English50;2027-02-04:Mock9;2027-02-05:English51,English52,English53,Reasoning35;2027-02-06:English54,GA36,Reasoning36,English55;2027-02-08:GA37,Reasoning37,GA38,GA39;2027-02-09:GA40,GA41,GA42,GA43,GA44;2027-02-10:GA45,GA46,GA47,GA48;2027-02-11:Mock10;2027-02-12:GA49,GA50,GA51,GA52;2027-02-13:GA53,GA54,GA55,GA56;2027-02-15:GA57,GA58,GA59,GA60,GA61;2027-02-16:GA62,GA63,GA64,GA65;2027-02-17:GA66,GA67,GA68,GA69;2027-02-18:Mock11;2027-02-19:GA70,GA71,GA72,GA73;2027-02-20:GA74,GA75,GA76,GA77,GA78;2027-02-25:Mock12'.split(';').map(x=>{const[d,ids]=x.split(':');return[d,ids.split(',')]}));
+const PLAN_ID_T=id=>id.replace(/[0-9]+$/,'');
+function slotsFor(d){if(d>=LEAVE[0]&&d<=LEAVE[1])return[];if(d<PLAN_FROM)return SLOTS[new Date(d+'T12:00:00').getDay()]||[];
+  const wd=new Date(d+'T12:00:00').getDay(),ids=PLAN[d]||[];if(wd===4)return ids.length?['Mock','Weekly','Review']:['Weekly'];if(wd===0)return[];
+  if(d>'2027-02-20')return d<='2027-02-27'?['Review']:[];return ids.map(PLAN_ID_T)}
 const WEEK=[
-['Sunday','Weekly test: this week\'s lessons + earlier weeks','Rest'],
-['Monday','Quant lesson','English lesson'],
-['Tuesday','Quant lesson','Reasoning lesson'],
-['Wednesday','Quant lesson','General Awareness lesson'],
-['Thursday','Reasoning lesson','English lesson'],
-['Friday','General Awareness lesson','Current affairs (newest month first)'],
-['Saturday','Course mock test or PYQ set','Check every wrong answer + practise your mistake book']
+['Sunday','Rest','No classes'],
+['Monday','4 or 5 classes (Quant, Reasoning, English, General Awareness, Current affairs)','Bus mode plays them as stories'],
+['Tuesday','4 or 5 classes','Bus mode plays them as stories'],
+['Wednesday','4 or 5 classes','Bus mode plays them as stories'],
+['Thursday','Mock test + weekly test on this week\'s classes','Check every wrong answer + practise your mistake book'],
+['Friday','4 or 5 classes','Bus mode plays them as stories'],
+['Saturday','4 or 5 classes','Bus mode plays them as stories']
 ];
 const SECS=['Quant','Reasoning','English','GA','CA'];
 const $=id=>document.getElementById(id);
@@ -792,21 +800,21 @@ function lessonFor(slot,taken){
 }
 function drawStats(){
   const h=new Date().getHours();$('greet').textContent=(h<12?'Good morning':h<17?'Good afternoon':'Good evening')+'!';
-  try{$('todayDate').textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'})+' · '+(SLOTS[dow].length?"tonight's lessons are ready":'rest day')}catch(e){}
+  try{$('todayDate').textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'})+' · '+(slotsFor(dkey).length?"tonight's lessons are ready":'rest day')}catch(e){}
   $('sLessons').textContent=Object.keys(st.course).length;
   $('sPomo').textContent=st.pomo[dkey]||0;
   let a=0,c=0;Object.values(st.stats).forEach(x=>{a+=x.a;c+=x.c});$('sAcc').textContent=a?Math.round(c/a*100)+'%':'–';
   const m=(typeof allMocks==='function')?allMocks():[];$('sMock').textContent=m.length?m[m.length-1].score+'/'+m[m.length-1].max:'–';
 }
-function weeklyRow(date){const r=st.wk[date];return `<li style="--c:#a16207"><span class="t">Sunday</span><span class="what">Weekly test<span class="how">About 15 questions on this week's lessons + 10 from earlier weeks.${r!=null?` Best score: <b>${r}%</b>`:''}</span></span><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">${r!=null?'Retake':'Start'}</button></li>`}
+function weeklyRow(date){const r=st.wk[date];return `<li style="--c:#a16207"><span class="t">${date>=PLAN_FROM?'Thursday':'Sunday'}</span><span class="what">Weekly test<span class="how">About 15 questions on this week's classes + 10 from earlier weeks.${r!=null?` Best score: <b>${r}%</b>`:''}</span></span><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">${r!=null?'Retake':'Start'}</button></li>`}
 function drawPlan(){drawStats();
   {const bw=blockWeek();if(bw){$('plan').innerHTML=revRows(bw);return}}
-  const slots=SLOTS[dow];
+  const slots=slotsFor(dkey);
   if(!slots.length){$('plan').innerHTML='<li><span class="t">Today</span><span class="what">Rest day<span class="how">Relax. Your brain stores what you learned this week while you rest.</span></span><span></span></li>';return}
   const taken=[];
   $('plan').innerHTML=slots.map((s,i)=>{
     if(s==='Weekly')return weeklyRow(dkey);
-    if(s==='Review')return `<li><span class="t">Session ${i+1}</span><span class="what">Review today's mock<span class="how">Look at every wrong answer, then open My progress → Practise my mistakes</span></span><span></span></li>`;
+    if(s==='Review')return dkey>'2027-02-20'?`<li><span class="t">Revision</span><span class="what">Revision week: no new classes<span class="how">Go over your notes, your mistake book and old weekly tests. Last mock on Thursday 25 Feb.</span></span><span></span></li>`:`<li><span class="t">Session ${i+1}</span><span class="what">Review today's mock<span class="how">Look at every wrong answer, then open My progress → Practise my mistakes</span></span><span></span></li>`;
     const l=lessonFor(s,taken);if(!l)return '';taken.push(l.id);const d=!!st.course[l.id];
     return `<li style="--c:${COL[l.t]}"><span class="t">Session ${i+1}</span><span class="what">${TNAME[l.t]}: ${l.title}<span class="how">Falcon course → <span class="mark">Day ${l.day}</span> · <a href="${dayUrl(l.day)}" target="_blank" rel="noopener">open Day ${l.day} ↗</a>${noteLink(l)}</span></span>${act(l)}</li>`}).join('');
 }
@@ -1023,6 +1031,9 @@ const TESTS={Quant:['Testbook SSC Maths PYQ bank','https://testbook.com/ssc-math
 const SCHED_=0;const SCHED=(()=>{const out=[];const ix={};Object.keys(TRACKS).forEach(k=>ix[k]=0);const left=()=>Object.keys(TRACKS).some(k=>ix[k]<TRACKS[k].length);
   const d=new Date(2026,10,25);let guard=0;
   while(left()&&guard++<400){const wd=d.getDay();const ds=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');const items=[];
+    if(ds>=PLAN_FROM){const ids=PLAN[ds]||[];ids.forEach((id,i)=>{const l=findL(id);if(l){items.push({l,i});if(TRACKS[l.t].indexOf(l)>=ix[l.t])ix[l.t]=TRACKS[l.t].indexOf(l)+1}});
+      if(wd===4)items.push({weekly:true,i:ids.length},{review:true,i:ids.length+1});out.push({date:ds,wd,items});d.setDate(d.getDate()+1);if(ds>='2027-02-27')break;continue}
+    if(ds>=LEAVE[0]&&ds<=LEAVE[1]){out.push({date:ds,wd,items});d.setDate(d.getDate()+1);continue}
     (SLOTS[wd]||[]).forEach((slot,i)=>{if(slot==='Review'){items.push({review:true,i});return}if(slot==='Weekly'){items.push({weekly:true,i});return}
       const t=[slot].concat(FALLBACK.filter(x=>x!==slot)).find(x=>ix[x]<TRACKS[x].length);if(!t)return;items.push({l:TRACKS[t][ix[t]++],i})});
     out.push({date:ds,wd,items});d.setDate(d.getDate()+1)}
@@ -1210,7 +1221,7 @@ function dmGo(){const days=(typeof DM!=='undefined'&&DM&&DM.days)||[];const last
 try{const b=$('dmBtn');if(b)b.onclick=dmGo}catch(e){}
 setTimeout(()=>{try{const b=$('dmBtn');if(b&&b.disabled){b.disabled=false;$('dmInfo').textContent="Today's mock file did not load (check your internet). Tap Start for a 20-question mock from your question bank. It still counts as today's mock."}}catch(e){}},8000);
 const START_RULES='2026-11-28';
-function mockBlock(){try{const d=new Date(dkey+'T12:00:00');let back=(d.getDay()+1)%7;if(back===0)back=7;const lastSat=addD(dkey,-back);if(lastSat<START_RULES)return null;
+function mockBlock(){try{const d=new Date(dkey+'T12:00:00');if(dkey>=LEAVE[0]&&dkey<'2026-12-18')return null;const thu=dkey>='2026-12-18';let back=(d.getDay()+(thu?3:1))%7;if(back===0)back=7;const lastSat=addD(dkey,-back);if(lastSat<START_RULES)return null;
   const from=addD(lastSat,-6);if(wkBusyOn(lastSat)||wkBusyOn(dkey))return null;
   if(st.fmHist.some(r=>r.kind==='full'&&r.date>=from))return null;
   /* a busy week: 2 daily mocks (from that week or since) also count as the weekly mock */
@@ -1466,7 +1477,7 @@ function drawExam(showLast){const el=$('examBody');if(!el)return;const run=st.fm
   let x=`${run?`<div class="panel" style="border-top:4px solid #b91c1c;margin-bottom:18px"><h2>Mock in progress</h2><p>${esc(run.title)}: the timer kept running. Continue now.</p><button class="btn" data-px="resume">Continue mock</button> <button class="btn ghost" data-px="quit">Quit this mock</button></div>`:''}
   ${mb?`<div class="note" style="border-left:4px solid #b91c1c;color:var(--ink)"><b>Compulsory:</b> you missed the weekly full mock (week ending ${esc(fmtDate(mb))}). New classes stay locked until you take one.</div>`:''}
   <div class="grid2"><div class="panel"><h2>Full mock (real SSC pattern)</h2><ul class="rep"><li>Session 1: Maths 20 + Reasoning 20 · +3 each · <b>no negative</b></li><li>Session 2: GA 25 + English 25 · +3 each · <b>−1 per wrong</b></li><li>${st.set.extra?60:45} minutes per session${st.set.extra?' (PwD extra time on, change in My day)':''} · 270 marks</li><li>New questions every time: maths and reasoning are made fresh, GA and English come from the bank that grows every morning.</li></ul>
-   <p class="small">Compulsory: one full mock every week (Saturday is mock day).</p><button class="btn" data-px="fm">Start full mock (expected 2026 pattern)</button><button class="btn ghost" data-px="learn">Learning mock (20 Q, explains every mistake)</button></div>
+   <p class="small">Compulsory: one full mock every week (Thursday is mock day).</p><button class="btn" data-px="fm">Start full mock (expected 2026 pattern)</button><button class="btn ghost" data-px="learn">Learning mock (20 Q, explains every mistake)</button></div>
    <div class="panel"><h2>Sectional mocks</h2><p class="small">After you learn and practise a weak topic, test the whole subject.</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${['Quant','Reasoning','GA','English'].map(s=>`<button class="btn ghost" data-px="sect" data-s="${s}">${esc(SL(s))}</button>`).join('')}<button class="btn ghost" data-px="sect" data-s="CA">Current affairs</button></div>
    <h3 style="margin:18px 0 6px">Testbook mocks</h3><p class="small">In the phone and PC app, Testbook opens inside the app. Log in once. After each Testbook mock, add your score in <a href="#mocks">My mocks</a>.</p><a class="btn ghost" href="${TB}" target="_blank" rel="noopener">Open Testbook MTS tests ↗</a></div></div>`;
   try{x+=bpHTML()}catch(e){}
@@ -3138,7 +3149,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-busy],[dat
    (Sundays = weekly test, busy days skipped). If you fall behind, Today adds catch-up classes. */
 const SCHED_END=(()=>{try{return SCHED[SCHED.length-1].date}catch(e){return'2027-04-29'}})();
 const tgtEnd=()=>st.set.finish||SCHED_END;
-function classDays(from,to){let n=0,b=0,d=from;while(d<=to){const wd=new Date(d+'T12:00:00').getDay();if((SLOTS[wd]||[]).some(x=>x!=='Weekly'&&x!=='Review')){if(isBusy(d))b++;else n++}d=addD(d,1)}return{n,b}}
+function classDays(from,to){let n=0,b=0,d=from;while(d<=to){if(slotsFor(d).some(x=>x!=='Weekly'&&x!=='Review')){if(isBusy(d))b++;else n++}d=addD(d,1)}return{n,b}}
 function tgtCalc(){try{const all=[];Object.keys(TRACKS).forEach(t=>TRACKS[t].forEach(l=>all.push(l)));
   const doneN=all.filter(l=>st.course[l.id]).length,left=all.length-doneN,end=tgtEnd();
   const doneToday=classesOn(dkey);
@@ -3151,7 +3162,7 @@ function tgtCalc(){try{const all=[];Object.keys(TRACKS).forEach(t=>TRACKS[t].for
   /* speed in the last 14 days */
   const D={...(st.passed||{}),...(st.doneOn||{})},from=addD(dkey,-13);let recent=0;Object.values(D).forEach(d=>{if(d>=from&&d<=dkey)recent++});
   const past=classDays(from<st.set.since?st.set.since:from,dkey),pace=past.n>=3?recent/past.n:0;
-  let proj=null;if(pace>0&&left>0){let k=0,d=dkey,g=0;while(k<left&&g++<1500){d=addD(d,1);const wd=new Date(d+'T12:00:00').getDay();if((SLOTS[wd]||[]).some(x=>x!=='Weekly'&&x!=='Review')&&!isBusy(d))k+=pace}proj=d}
+  let proj=null;if(pace>0&&left>0){let k=0,d=dkey,g=0;while(k<left&&g++<1500){d=addD(d,1);if(slotsFor(d).some(x=>x!=='Weekly'&&x!=='Review')&&!isBusy(d))k+=pace}proj=d}
   return{total:all.length,doneN,left,end,behind:Math.max(behind,deficit),deficit,days:cd.n,busy:cd.b,need,normal,extra,pace,proj,examGap:daysBetween(end,st.set.exam)}}catch(e){return null}}
 function tgtBox(){const T=tgtCalc();if(!T)return'';const pct=Math.round(T.doneN/T.total*100),late=T.proj&&T.proj>T.end;
   const status=T.left===0?'<b style="color:#15803d">All classes done! Now full mocks every day.</b>':T.behind===0?'<b style="color:#15803d">On track ✓</b>':`<b style="color:${T.extra?'#b91c1c':'#a16207'}">${T.behind} class${T.behind>1?'es':''} behind</b>`;
@@ -3312,7 +3323,7 @@ refreshAll();
   try{if(typeof busyToggle==='function')busyToggle(null,p.busy)}catch(e){}
   draw();try{var b=q('dayBox');if(b)b.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}}
  /* study breaks inside music and stories (phone app only) */
- function brkRow(){try{if(!(window.AndroidApp&&AndroidApp.setStudyBreak))return'';var m=AndroidApp.studyBreak();
+ function brkRow(){return'';/* study breaks in songs were taken out (13 Dec 2026) */try{if(!(window.AndroidApp&&AndroidApp.setStudyBreak))return'';var m=AndroidApp.studyBreak();
   var b=function(v,l){return '<button type="button" class="chip" data-brk="'+v+'" aria-pressed="'+(m===v)+'">'+l+'</button>'};
   return '<details style="margin-top:10px"'+(m?' open':'')+'><summary class="small"><b>🎵 Study breaks in my songs and stories</b>'+(m?' (on: every '+m+' min)':'')+'</summary><p class="small" style="margin:6px 0">When you listen to songs or stories on any app, the app will pause them every '+(m||30)+' minutes, play about 10 minutes of new topics and questions in your earphones, then your song or story comes back by itself. The next break is counted from the end of the last one. A topic you already heard in a break does not come again. Only between 6 AM and 5 PM.</p><div class="row" style="justify-content:flex-start;gap:6px;flex-wrap:wrap">'+b(0,'Off')+b(10,'Every 10 min')+b(15,'Every 15 min')+b(20,'Every 20 min')+b(30,'Every 30 min')+b(60,'Every 1 hour')+'</div></details>'}catch(e){return''}}
  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#dayBox [data-brk]');if(!b)return;e.preventDefault();try{AndroidApp.setStudyBreak(+b.dataset.brk);if(AndroidApp.audioSync)AndroidApp.audioSync()}catch(x){}draw()});

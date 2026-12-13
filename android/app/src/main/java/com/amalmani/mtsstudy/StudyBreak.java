@@ -46,6 +46,9 @@ class StudyBreak {
         AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
         if (am == null) return;
         am.cancel(pi(c));
+        // Study breaks in songs were taken out on Amal's word (13 Dec 2026): he learns from the story classes now.
+        // The alarm is only cancelled, so a break set up on an older version never plays again.
+        if (am != null) return;
         int m = minutes(c);
         if (m <= 0) return;
         long at = System.currentTimeMillis() + extraMs + m * 60000L;
@@ -59,6 +62,7 @@ class StudyBreak {
     }
 
     static void fire(Context c) {
+        if (c != null) { schedule(c); return; }  // study breaks are off for good (see schedule)
         long played = 0;
         try {
             int h = Calendar.getInstance().get(Calendar.HOUR_OF_DAY), mi = Calendar.getInstance().get(Calendar.MINUTE);
