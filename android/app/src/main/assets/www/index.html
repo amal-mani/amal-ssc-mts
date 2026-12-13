@@ -758,7 +758,7 @@ const prevL=l=>{const a=TRACKS[l.t],i=a.indexOf(l);return i>0?a[i-1]:null};
 /* weekly test gate: a failed or missed Sunday test must be cleared first */
 function weekLessons(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)return[];const out=[];SCHED.slice(Math.max(0,i-6),i).forEach(d=>d.items.forEach(it=>{if(it.l&&TESTED.includes(it.l.t))out.push(it.l)}));return out}
 function wkStatus(date){if((st.wk[date]||0)>=PASS)return'pass';if(st.wkTry[date])return'fail';if(date<dkey)return'missed';return'open'}
-function blockWeek(){let sc;try{sc=SCHED}catch(e){return null}for(const d of sc){if(d.date>dkey)break;if(!d.items.some(it=>it.weekly))continue;const s=wkStatus(d.date);
+function blockWeek(){let sc;try{sc=SCHED}catch(e){return null}for(const d of sc){if(d.date>dkey)break;if(d.date<PLAN_FROM||!d.items.some(it=>it.weekly))continue;const s=wkStatus(d.date);
   if((s==='fail')||(s==='missed'))if(weekLessons(d.date).some(l=>LQ[l.id]))return d.date}return null}
 function revRows(date){const s=wkStatus(date);const ls=weekLessons(date);
   if(s==='missed')return `<li style="--c:#a16207"><span class="t">Missed</span><span class="what">Weekly test of ${esc(fmtDate(date))} was not taken<span class="how">Take it now. New classes stay locked until you pass it.</span></span><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">Start</button></li>`;
@@ -766,7 +766,11 @@ function revRows(date){const s=wkStatus(date);const ls=weekLessons(date);
   return `<li style="--c:#b91c1c"><span class="t">Revision</span><span class="what">Week of ${esc(fmtDate(date))}: weekly test ${st.wk[date]||0}%, below ${PASS}%<span class="how">Watch these ${ls.length} classes again, tick each one, then retake the weekly test. New classes are locked until you pass.</span></span><span class="small" style="white-space:nowrap">${done}/${ls.length}</span></li>`
    +ls.map(l=>{const r=!!st.rev[date+'|'+l.id];return `<li style="--c:${COL[l.t]}"><span class="t">${TNAME[l.t]}</span><span class="what">${esc(l.title)}<span class="how"><a href="${dayUrl(l.day)}" target="_blank" rel="noopener">▶ Watch Day ${l.day} again ↗</a>${noteLink(l)} · then <a href="#" data-lt="test" data-id="${l.id}">practise its test</a></span></span><button class="tick" aria-pressed="${r}" data-lt="rew" data-id="${l.id}" data-date="${date}" aria-label="Rewatched">${r?'✓':''}</button></li>`}).join('')
    +`<li style="--c:#a16207"><span class="t">Retake</span><span class="what">Weekly test of ${esc(fmtDate(date))}<span class="how">${all?'Ready: all classes rewatched.':'Unlocks when all classes above are ticked.'}</span></span><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}" ${all?'':'disabled'}>Retake</button></li>`}
-const unlocked=l=>{if(!TESTED.includes(l.t))return true;if(!st.course[l.id]&&(blockWeek()||mockBlock()||dmBlock()))return false;return !prevL(l)||!!st.course[prevL(l).id]};
+/* 13 Dec 2026: the plan restarts on PLAN_FROM (14 Dec) after the leave. A class planned from that day on is not held back by a class,
+   weekly test or mock from before the break; those older classes stay open to catch up, in their own order. */
+let _sDate=null;const sDate=id=>{if(!_sDate){_sDate={};try{SCHED.forEach(d=>d.items.forEach(it=>{if(it.l&&!_sDate[it.l.id])_sDate[it.l.id]=d.date}))}catch(e){_sDate=null;return null}}return _sDate[id]||null};
+const afterBreak=(l,p)=>{const a=sDate(l.id),b=sDate(p.id);return !!(a&&b&&a>=PLAN_FROM&&b<PLAN_FROM)};
+const unlocked=l=>{if(!TESTED.includes(l.t))return true;if(!st.course[l.id]&&(blockWeek()||mockBlock()||dmBlock()))return false;const p=prevL(l);return !p||!!st.course[p.id]||afterBreak(l,p)};
 function act(l){
   if(st.course[l.id])return `<button class="tick" aria-pressed="true" data-lt="${TESTED.includes(l.t)?'test':'undo'}" data-id="${l.id}" title="${TESTED.includes(l.t)?'Passed. Tap to take the test again':'Done. Tap to undo'}">${st.lq[l.id]!=null?st.lq[l.id]+'%':'✓'}</button>`;
   if(!unlocked(l))return (TESTED.includes(l.t)&&(!prevL(l)||st.course[prevL(l).id]))?`<span class="actCol"><span class="small" style="white-space:nowrap">Locked</span><a href="#" class="small otherDev" data-lt="other" data-id="${l.id}">Passed on your other device?</a></span>`:`<span class="small" style="white-space:nowrap">Locked</span>`;
@@ -1254,7 +1258,7 @@ function wkBusyLeft(){return 2-(st.wkBusy||[]).filter(b=>b>addD(dkey,-30)).lengt
 function wkBusyStart(){if(wkBusyLeft()<=0)return;st.wkBusy=(st.wkBusy||[]).filter(b=>b>addD(dkey,-60)&&b!==dkey);st.wkBusy.push(dkey);
   /* the next 7 days also become busy days: 20-minute target, classes move to free days */
   try{if(!st.busy||typeof st.busy!=='object'||Array.isArray(st.busy))st.busy={};for(let i=0;i<7;i++)st.busy[addD(dkey,i)]=1}catch(e){}save();refreshAll()}
-function dmBlock(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;if(wkBusyOn(dkey))return null;const did=d=>wkBusyOn(d)||st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d);return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}
+function dmBlock(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;if(wkBusyOn(dkey))return null;const did=d=>(d>=LEAVE[0]&&d<=LEAVE[1])||wkBusyOn(d)||st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d);return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}
 const _drawPlan=drawPlan;drawPlan=function(){_drawPlan();const mb=mockBlock(),db=dmBlock();if(!mb&&!db)return;
   const li=document.createElement('li');li.style.setProperty('--c','#b91c1c');
   li.innerHTML=mb?`<span class="t">Compulsory</span><span class="what">Weekly full mock not taken (week ending ${esc(fmtDate(mb))})<span class="how">New classes are locked until you take one 90-question full mock, or 2 daily mocks (20 questions each).</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="fm">Full mock</button><button class="btn ghost" style="padding:8px 14px" data-px="dm">Daily mock</button>${wkBusyLeft()>0?'<a href="#" class="small otherDev" id="busyWk">Busy with work?</a>':''}</span>`
@@ -3183,7 +3187,7 @@ function busyToggle(d,on){d=d||dkey;if(on)st.busy[d]=1;else delete st.busy[d];sa
 try{const _hdB=habitDay;habitDay=function(d){if(isBusy(d)&&d<=dkey){const L=st.log[d]||{};if((L.q||0)>=10||mockOn(d))return'done';return d===dkey?'open':'rest'}return _hdB(d)}}catch(e){}
 /* a busy day where you did your short sessions also counts for the "no mock for 2 days" lock */
 {dmBlock=function(){try{const y1=addD(dkey,-1),y2=addD(dkey,-2);if(y2<'2026-11-26')return null;if(wkBusyOn(dkey))return null;
-  const did=d=>wkBusyOn(d)||st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d)||(isBusy(d)&&((st.log[d]||{}).q||0)>=10);
+  const did=d=>(d>=LEAVE[0]&&d<=LEAVE[1])||wkBusyOn(d)||st.dmDone[d]!=null||(st.dmOther&&st.dmOther[d])||st.fmHist.some(r=>r.date===d)||(isBusy(d)&&((st.log[d]||{}).q||0)>=10);
   return(!did(y1)&&!did(y2)&&!did(dkey))?y1:null}catch(e){return null}}}
 function busyMix(a,na,b,nb){let L=[];try{L=fresh(a,na*2).sort((x,y)=>seenN(x)-seenN(y)).slice(0,na).concat(fresh(b,nb*2).sort((x,y)=>seenN(x)-seenN(y)).slice(0,nb))}catch(e){}return shuffle(L.filter(q=>!/^Read the passage/.test(q.q)))}
 function busyStart(kind){const L=kind==='mr'?busyMix('Quant',5,'Reasoning',5):busyMix('GA',6,'English',4);if(!L.length){alert('Questions are still loading. Try again in a moment.');return}
