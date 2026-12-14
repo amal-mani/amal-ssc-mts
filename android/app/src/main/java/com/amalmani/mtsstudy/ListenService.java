@@ -50,6 +50,12 @@ public class ListenService extends Service {
     private final android.os.Handler hp = new android.os.Handler(android.os.Looper.getMainLooper());
     private int gen = 0;
     private boolean pendingTts = false;
+    /** Stall guard: when the voice goes quiet with no reason (phone voice engine killed or stuck, network voice lost),
+     *  carry on from the same sentence instead of staying silent until the app is opened again. */
+    private volatile long beat = 0, cbBeat = 0;
+    private volatile int seg = 0;
+    private int stalls = 0, ttsGen = 0;
+    private final Runnable watch = new Runnable() { @Override public void run() { checkStall(); if (playing) h.postDelayed(this, 8000); } };
     private final android.os.Handler h = new android.os.Handler(android.os.Looper.getMainLooper());
     private final Runnable clickRun = () -> { int c = clicks; clicks = 0; if (c >= 3) cmd(A_PREV); else if (c == 2) cmd(A_NEXT); else cmd(A_TOGGLE); };
 
@@ -85,22 +91,40 @@ public class ListenService extends Service {
             ms.setFlags(MediaSession.FLAG_HANDLES_MEDIA_BUTTONS | MediaSession.FLAG_HANDLES_TRANSPORT_CONTROLS);
             ms.setActive(true);
         } catch (Exception e) { ms = null; }
-        tts = new TextToSpeech(this, st -> {
+        makeTts();
+    }
+
+    private void makeTts() {
+        final int my = ++ttsGen;
+        ready = false;
+        if (tts != null) { final TextToSpeech old = tts; try { old.setOnUtteranceProgressListener(null); old.stop(); old.shutdown(); } catch (Exception e) { } }
+        tts = new TextToSpeech(this, st -> h.post(() -> {
+            if (my != ttsGen) return;
             if (st == TextToSpeech.SUCCESS) {
-                tts.setLanguage(new Locale("en", "IN"));
-                tts.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build());
+                try {
+                    tts.setLanguage(new Locale("en", "IN"));
+                    tts.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build());
+                } catch (Exception e) { }
                 ready = true;
                 if (playing && pendingTts) speakTts();
-                else if (playing && !curHasFiles()) speakCurrent();
+                else if (playing && !curHasFiles()) speakCurrent(true);
             }
-        });
+        }));
         tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
-            @Override public void onStart(String id) { }
-            @Override public void onDone(String id) {
-                if (!playing || !("i" + idx).equals(id)) return;
-                nextItem();
+            @Override public void onStart(String id) {
+                if (my != ttsGen) return;
+                beat = cbBeat = android.os.SystemClock.elapsedRealtime();
+                if (id == null) return;
+                String pre = "k" + idx + ":";
+                if (id.startsWith(pre)) { try { seg = Integer.parseInt(id.substring(pre.length())); } catch (Exception e) { } }
+            }
+            @Override public void onDone(final String id) {
+                if (my != ttsGen) return;
+                beat = cbBeat = android.os.SystemClock.elapsedRealtime();
+                h.post(() -> { if (my != ttsGen || !playing || !("i" + idx).equals(id)) return; nextItem(); });
             }
             @Override public void onError(String id) { onDone(id); }
+            @Override public void onError(String id, int code) { onDone(id); }
         });
     }
 
@@ -122,13 +146,13 @@ public class ListenService extends Service {
                 if (playing && in.getBooleanExtra("focus", false)) takeFocus();  // study break: other music pauses, and comes back after
                 if (playing) speakCurrent();
             } else if (A_TOGGLE.equals(a)) {
-                if (playing) { playing = false; tts.stop(); stopMp(); dropFocus(); } else if (!items.isEmpty()) { playing = true; speakCurrent(); }
+                if (playing) { playing = false; tts.stop(); stopMp(); dropFocus(); } else if (!items.isEmpty()) { playing = true; speakCurrent(true); }
             } else if (A_NEXT.equals(a)) {
                 if (idx + 1 < items.size()) { idx++; playing = true; speakCurrent(); }
             } else if (A_PREV.equals(a)) {
                 if (idx > 0) idx--; playing = true; speakCurrent();
             } else if (A_SPEED.equals(a)) {
-                rate = in.getFloatExtra("rate", rate); if (playing) speakCurrent();
+                rate = in.getFloatExtra("rate", rate); if (playing) speakCurrent(true);
             } else if (A_STOP.equals(a)) {
                 playing = false; tts.stop(); stopMp(); items.clear(); update(); stopForegroundCompat(); stopSelf(); return START_NOT_STICKY;
             }
@@ -148,7 +172,7 @@ public class ListenService extends Service {
     }
 
     private void nextItem() {
-        if (idx + 1 < items.size()) { idx++; speakCurrent(); } else { playing = false; update(); stopForegroundCompat(); }
+        if (idx + 1 < items.size()) { idx++; speakCurrent(); } else { playing = false; h.removeCallbacks(watch); update(); stopForegroundCompat(); }
     }
 
     private void stopMp() {
@@ -160,6 +184,7 @@ public class ListenService extends Service {
     /** Natural-voice mp3 parts (Bus mode pack): play one after another, with the pause written in the pack. */
     private void playParts(final JSONArray parts, final int k, final int my) {
         if (my != gen || !playing) return;
+        seg = k; beat = cbBeat = android.os.SystemClock.elapsedRealtime();
         if (k >= parts.length()) { hp.post(() -> { if (my == gen && playing) nextItem(); }); return; }
         try {
             JSONObject x = parts.getJSONObject(k);
@@ -170,7 +195,7 @@ public class ListenService extends Service {
             mp.setDataSource(x.getString("path"));
             mp.prepare();
             if (Build.VERSION.SDK_INT >= 23) try { mp.setPlaybackParams(new PlaybackParams().setSpeed(Math.max(0.7f, Math.min(rate / 0.9f, 1.5f)))); } catch (Exception e) { }
-            mp.setOnCompletionListener(m -> hp.postDelayed(() -> playParts(parts, k + 1, my), pause));
+            mp.setOnCompletionListener(m -> { beat = cbBeat = android.os.SystemClock.elapsedRealtime(); hp.postDelayed(() -> playParts(parts, k + 1, my), pause); });
             mp.setOnErrorListener((m, a, b) -> { hp.post(() -> { if (my == gen && playing) fallback(); }); return true; });
             mp.start();
         } catch (Exception e) { hp.post(() -> { if (my == gen && playing) fallback(); }); }
@@ -188,8 +213,14 @@ public class ListenService extends Service {
         speakTts();
     }
 
-    private void speakCurrent() {
+    private void speakCurrent() { speakCurrent(false); }
+
+    /** resume = carry on from the sentence (or natural-voice part) that was playing, not from the top of the item */
+    private void speakCurrent(boolean resume) {
         if (items.isEmpty()) return;
+        if (!resume) seg = 0;
+        beat = cbBeat = android.os.SystemClock.elapsedRealtime();
+        h.removeCallbacks(watch); h.postDelayed(watch, 8000);
         if (wl != null && !wl.isHeld()) wl.acquire(3 * 60 * 60 * 1000L);
         stopMp();
         update();
@@ -198,7 +229,7 @@ public class ListenService extends Service {
         if (cur.length > 6 && cur[6] != null && !cur[6].isEmpty()) markHeard(cur[6]);
         if (cur.length > 5 && cur[5] != null && cur[5].startsWith("[")) {
             try { tts.stop(); } catch (Exception e) { }
-            try { playParts(new JSONArray(cur[5]), 0, gen); return; } catch (Exception e) { }
+            try { JSONArray pa = new JSONArray(cur[5]); playParts(pa, Math.max(0, Math.min(seg, pa.length() - 1)), gen); return; } catch (Exception e) { }
         }
         speakTts();
     }
@@ -222,19 +253,42 @@ public class ListenService extends Service {
         if (!ml && it.length > 3 && it[3] != null && !it[3].isEmpty()) {
             // audio quiz: question, a pause to think, then the answer
             int gap = 6000; try { gap = Integer.parseInt(it[4]); } catch (Exception e) { }
-            tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "s");
+            said(tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "s"));
             tts.playSilentUtterance(Math.max(1000, Math.min(gap, 20000)), TextToSpeech.QUEUE_ADD, "s");
             tts.speak(it[3], TextToSpeech.QUEUE_ADD, b, "i" + idx);
             return;
         }
-        if (!ml) { tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "i" + idx); return; }
+        if (!ml) { said(tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "i" + idx)); return; }
         // Malayalam: one sentence at a time with a short pause, so it sounds like a person talking
         String[] parts = text.split("(?<=[.!?])\\s+");
         tts.speak("", TextToSpeech.QUEUE_FLUSH, b, "s");
-        for (int k = 0; k < parts.length; k++) {
-            tts.speak(parts[k], TextToSpeech.QUEUE_ADD, b, k == parts.length - 1 ? "i" + idx : "s");
+        int from = Math.max(0, Math.min(seg, parts.length - 1));
+        for (int k = from; k < parts.length; k++) {
+            said(tts.speak(parts[k], TextToSpeech.QUEUE_ADD, b, k == parts.length - 1 ? "i" + idx : "k" + idx + ":" + k));
             if (k < parts.length - 1) tts.playSilentUtterance(450, TextToSpeech.QUEUE_ADD, "s");
         }
+    }
+
+    /** the phone's voice refused the text: let the stall guard restart the voice straight away */
+    private void said(int r) { if (r == TextToSpeech.ERROR) { beat = cbBeat = 0; h.removeCallbacks(watch); h.postDelayed(watch, 1500); } }
+
+    /** Every 8 s while playing. Sound going on = fine. Quiet for 30 s (longest planned pause is 20 s), or no new
+     *  sentence started for 3 minutes, = stuck: speak the same sentence again; the second time, restart the phone voice. */
+    private void checkStall() {
+        if (!playing || items.isEmpty()) return;
+        long now = android.os.SystemClock.elapsedRealtime();
+        boolean busy = false;
+        try { if (mp != null && mp.isPlaying()) busy = true; } catch (Exception e) { }
+        try { if (!busy && ready && tts != null && tts.isSpeaking()) busy = true; } catch (Exception e) { }
+        if (busy) beat = now;
+        boolean quiet = now - beat > 30000, stuck = now - cbBeat > 180000;
+        if (!quiet && !stuck) { if (busy) stalls = 0; return; }
+        stalls++;
+        beat = cbBeat = now;
+        if (wl != null && !wl.isHeld()) wl.acquire(3 * 60 * 60 * 1000L);
+        if (curHasFiles() && mp != null) { speakCurrent(true); return; }
+        if (!ready || stalls >= 2 || stuck) { stopMp(); pendingTts = !curHasFiles(); makeTts(); if (curHasFiles()) speakCurrent(true); return; }
+        speakCurrent(true);
     }
 
     /** Pick the best Malayalam voice on the phone (the most natural one). False if the phone has none. */
@@ -245,13 +299,16 @@ public class ListenService extends Service {
             if (tts.getVoices() != null) for (Voice v : tts.getVoices()) {
                 if (v.getLocale() == null || !"ml".equals(v.getLocale().getLanguage())) continue;
                 if (v.getFeatures() != null && v.getFeatures().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)) continue;
-                if (best == null || v.getQuality() > best.getQuality()) best = v;
+                // a voice on the phone itself first: the internet voice goes silent when the signal drops
+                if (best == null || score(v) > score(best)) best = v;
             }
             if (best != null && tts.setVoice(best) == TextToSpeech.SUCCESS) return true;
             int r = tts.setLanguage(ml);
             return r != TextToSpeech.LANG_MISSING_DATA && r != TextToSpeech.LANG_NOT_SUPPORTED;
         } catch (Exception e) { return false; }
     }
+
+    private static int score(Voice v) { boolean net = true; try { net = v.isNetworkConnectionRequired(); } catch (Exception e) { } return (net ? 0 : 10000) + v.getQuality(); }
 
     private PendingIntent act(String a, int rc) {
         return PendingIntent.getService(this, rc, new Intent(this, ListenService.class).setAction(a), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
@@ -333,6 +390,7 @@ public class ListenService extends Service {
     public void onDestroy() {
         playing = false;
         h.removeCallbacks(clickRun);
+        h.removeCallbacks(watch);
         stopMp();
         dropFocus();
         if (ms != null) try { ms.setActive(false); ms.release(); } catch (Exception e) { }

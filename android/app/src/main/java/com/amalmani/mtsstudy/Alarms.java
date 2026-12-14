@@ -131,6 +131,7 @@ public class Alarms extends BroadcastReceiver {
             JSONArray all = saved(c); String say = null;
             for (int k = 0; k < all.length(); k++) { JSONObject o = all.optJSONObject(k); if (o != null && "motiv".equals(o.optString("id"))) say = o.optString("say", null); }
             if (say == null || say.isEmpty()) return;
+            if (ListenService.isPlaying()) return;  // an audio class is playing: don't cut it; the talk is on the motivation screen
             JSONArray talks = new JSONArray(say);
             if (talks.length() == 0) return;
             int day = (int) ((System.currentTimeMillis() + 19800000L) / 86400000L);
