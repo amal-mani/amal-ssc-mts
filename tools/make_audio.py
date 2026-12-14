@@ -67,6 +67,8 @@ def build():
         # the class day is today in India (the news in the pack is usually from yesterday)
         today = max(day['date'], (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date().isoformat())
         days = sorted({x['date'] for x in sched.get('lessons', []) if x['date'] <= today and x['id'] in notes}, reverse=True)[:2]
+        # no revision of a class day from before a break (more than three days back), so a restart plays only the new classes
+        days = [d for d in days if (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(d)).days <= 3]
         for d in reversed(days):
             for x in [x for x in sched['lessons'] if x['date'] == d and x['id'] in notes]:
                 n, maths = notes[x['id']], x['subject'] in ('Quant', 'Reasoning')
