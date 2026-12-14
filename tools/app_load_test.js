@@ -6,7 +6,7 @@ const {JSDOM,VirtualConsole}=require('jsdom');const fs=require('fs'),path=requir
 const W=path.join(__dirname,'..','android/app/src/main/assets/www/');const D=path.join(__dirname,'..','data/');
 const file=f=>fs.existsSync(D+f)?D+f:W+f;
 const sched=JSON.parse(fs.readFileSync(D+'schedule.json','utf8'));
-const days=['2026-12-13','2026-12-14','2026-12-15','2026-12-16','2026-12-17','2027-01-04','2027-01-06','2027-02-20','2027-02-25'];
+const days=['2026-12-13','2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2027-01-04','2027-01-06','2027-02-20','2027-02-25'];
 let html=fs.readFileSync(W+'index.html','utf8');
 const cut=html.indexOf('<script>',html.indexOf('<script>')+1);const end=html.lastIndexOf('}',cut);
 html=html.slice(0,end)+`
@@ -25,7 +25,7 @@ try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.query
 }catch(e){R.pxErr=String(e)}
 // on a plan day, the day's first class must be open (not Locked) even for a fresh start: R.auFirst = id of first class + whether it can play
 {const f=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'))[0];if(f){R.auFirst=f.id;R.auFirstOpen=unlocked(f);R.auDayLocked=(SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'&&!unlocked(l)).map(l=>l.id)}
- if(dkey==='2026-12-15'){R.chain=[unlocked(findL('GA5')),(st.course.GA4=true,unlocked(findL('GA5')))];delete st.course.GA4}}
+ if(dkey==='2026-12-16'){R.chain=[unlocked(findL('GA5')),(st.course.GA4=true,unlocked(findL('GA5')))];delete st.course.GA4}}
 const aid=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&TOP.lessons[l.id]&&TOP.lessons[l.id].story&&unlocked(l))[0]||{}).id;
 if(aid){auPlay([aid]);const k=LS.list.findIndex(x=>x.mark===aid);R.auList=LS.list.length;R.auBefore=!!st.course[aid];LS.i=k;lsBar();R.auPassed=k>0&&!R.auBefore&&!!st.course[aid]&&!!st.heard[aid];R.auId=aid;lsCmd('stop')}
 }catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
@@ -56,7 +56,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(!R.mapAnswered)P.push(day+': India map quiz did not take an answer');if(R.mapLearnKL!=='Kerala')P.push(day+': India map learn mode did not show Kerala');
   if(!R.pyqQuiz)P.push(day+': past MTS questions quiz did not start');
   if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
-  if(day==='2026-12-14'&&(!R.auFirstOpen||(R.auDayLocked||[]).length))P.push(day+': restart day: classes Locked on a fresh start: '+(R.auDayLocked||[]).join(','));
+  if(day==='2026-12-15'&&(!R.auFirstOpen||(R.auDayLocked||[]).length))P.push(day+': restart day: classes Locked on a fresh start: '+(R.auDayLocked||[]).join(','));
   if(R.chain&&!(R.chain[0]===false&&R.chain[1]===true))P.push(day+': pass-to-unlock chain broken inside the new plan: '+JSON.stringify(R.chain));
   if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not passed');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
@@ -64,7 +64,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   console.log(day,'today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
- const probe=JSON.parse(JSON.stringify(sched));const fresh=['2027-01-04','2027-01-09','2027-01-15','2027-01-20','2027-01-26','2027-02-01','2027-02-06','2027-02-12','2027-02-17']
+ const probe=JSON.parse(JSON.stringify(sched));const fresh=[...new Set(probe.lessons.map(l=>l.date))].sort().filter(d=>d>='2027-01-04'&&d<='2027-02-20'&&![0,4].includes(new Date(d+'T12:00:00').getDay()))
   .find(d=>probe.lessons.filter(l=>l.date===d).length<5);
  probe.lessons.push({date:fresh,id:'Extra'+n,subject:'Extra',title:'Test class added by the gap check',falconDay:0});
  const {R,errs}=await run(fresh,probe);

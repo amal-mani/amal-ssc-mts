@@ -46,10 +46,10 @@ for l in new:
     if l['subject'] != 'Mock' and l['date'] > '2027-02-20': E.append('class after 20 Feb ' + l['id'])
     cnt[l['date']] += 1
 for l in L:
-    if '2026-12-09' <= l['date'] <= '2026-12-13': E.append('class in the 9-13 Dec leave ' + l['id'])
+    if '2026-12-09' <= l['date'] <= '2026-12-14': E.append('class in the 9-14 Dec leave ' + l['id'])
 bad = sorted(d for d, c in cnt.items() if datetime.date.fromisoformat(d).weekday() != 3 and not 4 <= c <= 5)
 if bad: E.append(f'days without 4-5 classes: {bad}')
-d = datetime.date(2026, 12, 14)
+d = datetime.date(2026, 12, 15)
 while d <= datetime.date(2027, 2, 20):
     if d.weekday() not in (3, 6) and d.isoformat() not in cnt: E.append(f'no classes on {d}')
     if d.weekday() == 3 and d.isoformat() <= '2027-02-18' and not any(l['date'] == d.isoformat() and l['subject'] == 'Mock' for l in L):
