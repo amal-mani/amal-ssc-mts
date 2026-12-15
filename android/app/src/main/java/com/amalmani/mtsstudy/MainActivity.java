@@ -137,6 +137,9 @@ public class MainActivity extends Activity {
         public double quietUntil() { return (double) StudyBreak.quietUntil(MainActivity.this); }
         @JavascriptInterface
         public void setQuiet(double untilMs) { StudyBreak.setQuiet(MainActivity.this, (long) untilMs); }
+        /** a test is going on until this time (0 = finished): pop-up quiz and mock reminders wait till he is done */
+        @JavascriptInterface
+        public void setStudying(double untilMs) { StudyBreak.setStudying(MainActivity.this, (long) untilMs); }
         @JavascriptInterface
         public void setStudyBreak(int min) { StudyBreak.set(MainActivity.this, Math.max(0, Math.min(min, 180))); }
         @JavascriptInterface

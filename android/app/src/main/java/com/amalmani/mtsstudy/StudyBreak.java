@@ -27,6 +27,13 @@ class StudyBreak {
     static boolean quiet(Context c) { return quietUntil(c) > System.currentTimeMillis(); }
     static void setQuiet(Context c, long until) { p(c).edit().putLong("quiet_until", until).apply(); }
 
+    /** Is he studying right now? An audio class is playing (or paused for a phone call), a video class is open in the
+     *  app's browser, or a test is going on (the page marks that, and the mark runs out by itself 15 minutes after the last question). */
+    static boolean studying(Context c) {
+        return ListenService.isPlaying() || BrowserActivity.shown || p(c).getLong("study_until", 0) > System.currentTimeMillis();
+    }
+    static void setStudying(Context c, long until) { p(c).edit().putLong("study_until", until).apply(); }
+
     static int minutes(Context c) { return p(c).getInt("brk_min", 0); }
 
     /** how long one break plays, in seconds (about 10 minutes), and how much of it may be topics */

@@ -121,6 +121,18 @@ public class QuickQuiz extends BroadcastReceiver {
         }
     }
 
+    /** He is studying: try the pop-up again in 10 minutes (it still shows only inside his pop-up hours). */
+    static void holdLater(Context c) {
+        AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
+        if (am == null) return;
+        long t = System.currentTimeMillis() + 10 * 60000L;
+        p(c).edit().putLong("next", t).apply();
+        try {
+            if (Build.VERSION.SDK_INT >= 23) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, alarmPi(c));
+            else am.set(AlarmManager.RTC_WAKEUP, t, alarmPi(c));
+        } catch (Exception e) { schedule(c); }
+    }
+
     static String subj(String s) {
         switch (s == null ? "" : s) {
             case "Quant": return "Maths";
@@ -192,6 +204,7 @@ public class QuickQuiz extends BroadcastReceiver {
             Calendar now = Calendar.getInstance();
             int m = now.get(Calendar.HOUR_OF_DAY) * 60 + now.get(Calendar.MINUTE);
             if (StudyBreak.quiet(c)) { schedule(c); return; }  // busy with work: no pop-up quiz until the time he gave
+            if (StudyBreak.studying(c)) { holdLater(c); return; }  // studying now: ask again in 10 minutes, not in the middle of a class
             if (cfg.optBoolean("on", false) && dayOn(cfg, now.get(Calendar.DAY_OF_WEEK) - 1)
                     && m >= mins(cfg.optString("from", "10:00"), 600) - 1 && m <= mins(cfg.optString("to", "17:00"), 1020))
             {

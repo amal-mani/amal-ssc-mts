@@ -887,7 +887,7 @@ function startQuiz(list,keep,ctx){qctx=ctx||null;
 function drawQ(){
   if(!set.length){$('quiz').innerHTML='<p class="empty">No questions here yet. Great job!</p>';return}
   if(qi>=set.length)return drawEnd();
-  answered=false;const q=set[qi];
+  studyMark(1);answered=false;const q=set[qi];
   $('quiz').innerHTML=`<div class="qtop"><span>Question ${qi+1} of ${set.length} · ${SL(q.s)}</span><button class="speak" id="say">🔊 Read</button></div>
   <p class="qtext">${esc(q.q)}</p>${q.img?`<div class="qimg">${q.img}</div>`:''}
   <div class="opts">${q.o.map((o,i)=>`<button class="opt" data-i="${i}"><span class="b">${'ABCD'[i]}</span><span>${q&&q.oh?o:esc(o)}</span></button>`).join('')}</div>
@@ -910,7 +910,8 @@ function answer(i){
   $('next').onclick=()=>{qi++;drawQ()};$('next').focus();
   $('sayE').onclick=()=>speak('The answer is '+q.o[q.a]+'. '+q.e);
 }
-function drawEnd(){
+function studyMark(on){try{if(window.AndroidApp&&AndroidApp.setStudying)AndroidApp.setStudying(on?Date.now()+15*60000:0)}catch(e){}}
+function drawEnd(){studyMark(0);
   if(qctx){const pct=Math.round(score.c/set.length*100);
     if(qctx.lesson){const l=findL(qctx.lesson);const best=Math.max(pct,st.lq[l.id]||0);st.lq[l.id]=best;let msg;
       if(pct>=PASS){(st.course[l.id]=true,(st.doneOn=st.doneOn||{})[l.id]=(st.doneOn[l.id]||dkey));st.today.ids[l.id]=l.t;const a=TRACKS[l.t],nx=a[a.indexOf(l)+1];msg=`<p class="result" style="color:#15803d">Passed: ${pct}%</p><p>Well done! ${nx?`Next class unlocked: <b>${esc(nx.title)}</b> (Falcon Day ${nx.day}).`:'You finished this subject!'}</p>`}

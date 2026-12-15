@@ -24,6 +24,8 @@ import android.widget.TextView;
 
 /** In-app browser for Falcon (Classplus) videos and Testbook tests. Log in once; the login is kept. */
 public class BrowserActivity extends Activity {
+    /** true while a video or test page is on screen (see StudyBreak.studying) */
+    static volatile boolean shown = false;
     private WebView web;
     private FrameLayout root;
     private View fullView;
@@ -120,6 +122,8 @@ public class BrowserActivity extends Activity {
     }
 
     @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
+    @Override protected void onStart() { super.onStart(); shown = true; }
+    @Override protected void onStop() { shown = false; super.onStop(); }
     @Override protected void onPause() { super.onPause(); web.onPause(); CookieManager.getInstance().flush(); }
     @Override protected void onResume() { super.onResume(); web.onResume(); }
     @Override

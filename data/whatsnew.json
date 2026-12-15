@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-16-call-pause",
+   "date": "16 Dec 2026",
+   "title": "📞 Class pauses for a phone call, and no quiz pop-ups while you study",
+   "text": "Update the app to get this. When a call comes while a class is playing, the class stops at once and plays on from the same sentence when the call ends. The pop-up quiz and the daily mock reminder now wait while a class is playing, a video class is open or a test is going on, and come once you stop."
+  },
+  {
    "id": "2026-12-16-news-episode",
    "date": "16 Dec 2026",
    "title": "📰 New: the day's news as the next part of the serial",

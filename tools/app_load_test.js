@@ -17,7 +17,7 @@ R.planText=document.getElementById('plan').textContent.length;
 // Audio Schedule: every week draws, and a class played to its end mark is passed (and ticked in My schedule)
 let abad=0;for(auWk=0;auWk<SCHED.length;auWk+=7){try{drawAudio()}catch(e){abad++;R.auErr=String(e)}}R.auWeekErrors=abad;auWk=null;drawAudio();
 R.auRows=document.querySelectorAll('#auDays li').length;
-R.evBtns=document.querySelectorAll('#auDays [data-ev]').length;R.newsRows=document.querySelectorAll('#auDays [data-au^="news:"]').length;{const nb=document.querySelector('#auDays [data-au^="news:"]');if(nb){nb.click();R.newsPlay=LS.list.length}}{const eb=document.querySelector('#auDays [data-ev]');if(eb){eb.click();R.evQuiz=!!document.querySelector('#quiz .qtop');R.evN=set.length}}
+R.evBtns=document.querySelectorAll('#auDays [data-ev]').length;R.newsRows=document.querySelectorAll('#auDays [data-au^="news:"]').length;{const nb=document.querySelector('#auDays [data-au^="news:"]');if(nb){nb.click();R.newsPlay=LS.list.length}}{const eb=document.querySelector('#auDays [data-ev]');if(eb){R.sm=[];window.AndroidApp={setStudying:v=>R.sm.push(v)};eb.click();R.evQuiz=!!document.querySelector('#quiz .qtop');R.evN=set.length;R.studyOn=R.sm.length>0&&R.sm[R.sm.length-1]>Date.now();qi=set.length;drawQ();R.studyOff=R.sm[R.sm.length-1]===0;delete window.AndroidApp}}
 try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.querySelectorAll('#pxBox [data-mst]').length;
  const t=document.querySelector('#pxBox [data-mst]');if(t){t.click();R.mapAnswered=!!document.querySelector('#pxBox [data-mnext]')}
  const lr=document.querySelector('#pxBox [data-mmode=learn]');if(lr){lr.click();const k=document.querySelector('#pxBox [data-mst=KL]');if(k){k.click();R.mapLearnKL=(document.querySelector('#pxBox h3')||{}).textContent||''}}
@@ -59,10 +59,11 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
   if(day==='2026-12-15'&&(!R.auFirstOpen||(R.auDayLocked||[]).length))P.push(day+': restart day: classes Locked on a fresh start: '+(R.auDayLocked||[]).join(','));
   if(R.chain&&!(R.chain[0]===false&&R.chain[1]===true))P.push(day+': pass-to-unlock chain broken inside the new plan: '+JSON.stringify(R.chain));
+  if(R.sm&&!(R.studyOn&&R.studyOff))P.push(day+': test-in-progress mark for holding pop-ups was not set and cleared');
   if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not passed');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
   if(miss.length)P.push(day+': classes in schedule.json missing in the app: '+miss.join(','));
-  console.log(day,'today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| news rows',R.newsRows,'list',R.newsPlay,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
+  console.log(day,'today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| news rows',R.newsRows,'list',R.newsPlay,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.sm?'| study mark '+(R.studyOn?'on':'MISSING')+'/'+(R.studyOff?'off':'MISSING'):'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
  const probe=JSON.parse(JSON.stringify(sched));const fresh=[...new Set(probe.lessons.map(l=>l.date))].sort().filter(d=>d>='2027-01-04'&&d<='2027-02-20'&&![0,4].includes(new Date(d+'T12:00:00').getDay()))

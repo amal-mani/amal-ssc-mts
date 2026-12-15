@@ -113,6 +113,21 @@ public class Alarms extends BroadcastReceiver {
         }
     }
 
+    static void holdMock(Context c, Intent intent) {
+        AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
+        if (am == null) return;
+        int i = intent.getIntExtra("i", 0);
+        Intent it = new Intent(c, Alarms.class).setAction("com.amalmani.mtsstudy.ALARM_LATER_" + i);
+        if (intent.getExtras() != null) it.putExtras(intent.getExtras());
+        it.putExtra("held", intent.getIntExtra("held", 0) + 1);
+        PendingIntent p = PendingIntent.getBroadcast(c, 400 + i, it, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        long t = System.currentTimeMillis() + 10 * 60000L;
+        try {
+            if (Build.VERSION.SDK_INT >= 23) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t, p);
+            else am.set(AlarmManager.RTC_WAKEUP, t, p);
+        } catch (Exception e) { }
+    }
+
     /** 7 PM: show a notification and play today's motivation talk aloud, even when the app is closed. */
     static void motivation(Context c, Intent intent) {
         NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
@@ -169,6 +184,12 @@ public class Alarms extends BroadcastReceiver {
         for (int k = 0; k < all.length(); k++) { JSONObject o = all.optJSONObject(k); if (o != null && "sleep".equals(o.optString("id"))) night = true; }
         if (night && "am".equals(id) && Calendar.getInstance().get(Calendar.DAY_OF_WEEK) == Calendar.SUNDAY) { scheduleSaved(c); return; }
         if ("motiv".equals(id)) { motivation(c, intent); scheduleSaved(c); return; }
+        // daily mock reminder while he is studying: hold it, look again every 10 minutes (at most 6 hours), show it once he stops
+        if ("mock".equals(id) && StudyBreak.studying(c) && intent.getIntExtra("held", 0) < 36) {
+            holdMock(c, intent);
+            if (intent.getIntExtra("held", 0) == 0) scheduleSaved(c);
+            return;
+        }
         String hash = "am".equals(id) ? "wake" : "mock".equals(id) ? "practice" : "myday";
         Intent open = new Intent(c, MainActivity.class).putExtra("hash", hash)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);

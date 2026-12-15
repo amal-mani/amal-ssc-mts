@@ -38,7 +38,10 @@ public class ListenService extends Service {
     private TextToSpeech tts;
     private boolean ready = false, playing = false;
     private Object focusReq = null;
-    static boolean isPlaying() { return self != null && self.playing; }
+    /** paused because a phone call (or another app that talks) took the sound for a while; plays again by itself after */
+    private boolean callPause = false, shortFocus = false;
+    static boolean isPlaying() { return self != null && (self.playing || self.callPause); }
+    private final AudioManager.OnAudioFocusChangeListener focusL = fc -> this.h.post(() -> onFocus(fc));
     private final ArrayList<String[]> items = new ArrayList<>();
     private int idx = 0;
     private float rate = 0.9f;
@@ -144,7 +147,7 @@ public class ListenService extends Service {
                     playing = true;
                     speakCurrent(true);
                 }
-                if (!playing) { stopSelf(); return START_NOT_STICKY; }
+                if (!playing && !callPause) { stopSelf(); return START_NOT_STICKY; }
             } else if (A_PLAY.equals(a)) {
                 String list = in.getStringExtra("list");
                 loadList(list);
@@ -153,10 +156,11 @@ public class ListenService extends Service {
                 rate = in.getFloatExtra("rate", rate);
                 playing = !items.isEmpty();
                 try { getSharedPreferences(PREF, MODE_PRIVATE).edit().putString("list", list).putString("name", title).putFloat("rate", rate).apply(); } catch (Exception e) { }
-                if (playing && in.getBooleanExtra("focus", false)) takeFocus();  // study break: other music pauses, and comes back after
-                if (playing) speakCurrent();
+                callPause = false;
+                shortFocus = in.getBooleanExtra("focus", false);  // study break: other music pauses, and comes back after
+                if (playing) { dropFocus(); speakCurrent(); }
             } else if (A_TOGGLE.equals(a)) {
-                if (playing) { playing = false; tts.stop(); stopMp(); dropFocus(); savePos(); } else if (!items.isEmpty()) { playing = true; speakCurrent(true); }
+                if (playing || callPause) { playing = false; callPause = false; tts.stop(); stopMp(); dropFocus(); savePos(); } else if (!items.isEmpty()) { playing = true; speakCurrent(true); }
             } else if (A_NEXT.equals(a)) {
                 if (idx + 1 < items.size()) { idx++; playing = true; speakCurrent(); }
             } else if (A_PREV.equals(a)) {
@@ -164,13 +168,13 @@ public class ListenService extends Service {
             } else if (A_SPEED.equals(a)) {
                 rate = in.getFloatExtra("rate", rate); if (playing) speakCurrent(true);
             } else if (A_STOP.equals(a)) {
-                playing = false; tts.stop(); stopMp(); items.clear(); savePos(); update(); stopForegroundCompat(); stopSelf(); return START_NOT_STICKY;
+                playing = false; callPause = false; tts.stop(); stopMp(); items.clear(); savePos(); update(); stopForegroundCompat(); stopSelf(); return START_NOT_STICKY;
             }
         } catch (Exception e) { }
         savePos();
         update();
         // while a class plays, ask Android to start the app again if it has to stop it
-        return playing ? START_STICKY : START_NOT_STICKY;
+        return playing || callPause ? START_STICKY : START_NOT_STICKY;
     }
 
     static final String PREF = "mts_listen";
@@ -189,7 +193,7 @@ public class ListenService extends Service {
 
     /** where the class is, so it can carry on from here if Android stops the app */
     private void savePos() {
-        try { getSharedPreferences(PREF, MODE_PRIVATE).edit().putBoolean("playing", playing).putInt("idx", idx).putInt("seg", seg).apply(); } catch (Exception e) { }
+        try { getSharedPreferences(PREF, MODE_PRIVATE).edit().putBoolean("playing", playing || callPause).putInt("idx", idx).putInt("seg", seg).apply(); } catch (Exception e) { }
     }
 
     /** Audio Schedule: this item is the end of a class, so the whole class was heard. Saved here, because the
@@ -260,6 +264,12 @@ public class ListenService extends Service {
     /** resume = carry on from the sentence (or natural-voice part) that was playing, not from the top of the item */
     private void speakCurrent(boolean resume) {
         if (items.isEmpty()) return;
+        if (focusReq == null && takeFocus() == AudioManager.AUDIOFOCUS_REQUEST_DELAYED) {
+            // a call is going on now: wait, and start when the call ends
+            playing = false; callPause = true; savePos(); update(); return;
+        }
+        if (phoneCall()) { playing = false; callPause = true; dropFocus(); savePos(); update(); h.removeCallbacks(callWait); h.postDelayed(callWait, 2000); return; }
+        callPause = false;
         if (!resume) seg = 0;
         beat = cbBeat = android.os.SystemClock.elapsedRealtime();
         h.removeCallbacks(watch); h.postDelayed(watch, 8000);
@@ -397,15 +407,62 @@ public class ListenService extends Service {
         }
     }
 
-    private void takeFocus() {
+    /** Ask Android for the sound. A phone call takes it away for a while (we pause) and gives it back after (we play on). */
+    private int takeFocus() {
         try {
             AudioManager am = (AudioManager) getSystemService(AUDIO_SERVICE);
-            if (am == null) return;
+            if (am == null) return AudioManager.AUDIOFOCUS_REQUEST_GRANTED;
+            int g = shortFocus ? AudioManager.AUDIOFOCUS_GAIN_TRANSIENT : AudioManager.AUDIOFOCUS_GAIN;
+            int r;
             if (Build.VERSION.SDK_INT >= 26) {
-                AudioFocusRequest r = new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
-                        .setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build()).build();
-                am.requestAudioFocus(r); focusReq = r;
-            } else { am.requestAudioFocus(null, AudioManager.STREAM_MUSIC, AudioManager.AUDIOFOCUS_GAIN_TRANSIENT); focusReq = Boolean.TRUE; }
+                AudioFocusRequest q = new AudioFocusRequest.Builder(g)
+                        .setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build())
+                        .setAcceptsDelayedFocusGain(true).setWillPauseWhenDucked(false).setOnAudioFocusChangeListener(focusL, h).build();
+                r = am.requestAudioFocus(q); focusReq = q;
+            } else { r = am.requestAudioFocus(focusL, AudioManager.STREAM_MUSIC, g); focusReq = Boolean.TRUE; }
+            if (r == AudioManager.AUDIOFOCUS_REQUEST_FAILED) r = AudioManager.AUDIOFOCUS_REQUEST_GRANTED;  // play anyway, as before
+            return r;
+        } catch (Exception e) { return AudioManager.AUDIOFOCUS_REQUEST_GRANTED; }
+    }
+
+    private int audioMode() {
+        try { AudioManager am = (AudioManager) getSystemService(AUDIO_SERVICE); return am == null ? AudioManager.MODE_NORMAL : am.getMode(); }
+        catch (Exception e) { return AudioManager.MODE_NORMAL; }
+    }
+    /** a phone call is ringing or going on (no permission needed to see this) */
+    private boolean phoneCall() { int m = audioMode(); return m == AudioManager.MODE_RINGTONE || m == AudioManager.MODE_IN_CALL; }
+    /** a phone call, or a WhatsApp-type internet call */
+    private boolean inCall() { return phoneCall() || audioMode() == AudioManager.MODE_IN_COMMUNICATION; }
+
+    /** paused for a call: look every 2 seconds; when the call is over, ask for the sound again and play on from the same sentence.
+     *  If another app still holds the sound, Android tells us when it lets go (onFocus GAIN). */
+    private final Runnable callWait = new Runnable() { @Override public void run() {
+        if (!callPause || items.isEmpty()) return;
+        if (phoneCall()) { h.postDelayed(this, 2000); return; }
+        if (focusReq == null && takeFocus() == AudioManager.AUDIOFOCUS_REQUEST_DELAYED) return;
+        callPause = false; playing = true; savePos(); update();
+        h.postDelayed(() -> { if (playing) speakCurrent(true); }, 1000);
+    } };
+
+    /** sound taken or given back. A short loss (incoming call, ringing, a voice message) pauses and comes back by itself.
+     *  A notification beep only asks us to be quieter (duck): keep playing. Another player taking the sound for good: pause. */
+    private void onFocus(int fc) {
+        try {
+            if (fc == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) {
+                if (playing) { playing = false; callPause = true; tts.stop(); stopMp(); h.removeCallbacks(watch); savePos(); update(); }
+            } else if (fc == AudioManager.AUDIOFOCUS_LOSS && (playing || callPause) && inCall()) {
+                // some phones take the sound for good when a call comes: pause, wait for the call to end, then play on
+                playing = false; callPause = true; tts.stop(); stopMp(); h.removeCallbacks(watch); dropFocus(); savePos(); update();
+                h.removeCallbacks(callWait); h.postDelayed(callWait, 2000);
+            } else if (fc == AudioManager.AUDIOFOCUS_LOSS) {
+                if (playing || callPause) { playing = false; callPause = false; tts.stop(); stopMp(); h.removeCallbacks(watch); dropFocus(); savePos(); update(); }
+            } else if (fc == AudioManager.AUDIOFOCUS_GAIN) {
+                if (callPause && !items.isEmpty()) {
+                    callPause = false; playing = true; savePos(); update();
+                    // a second for the call sound to end, then on from the same sentence
+                    h.postDelayed(() -> { if (playing && !callPause) speakCurrent(true); }, 1000);
+                }
+            }
         } catch (Exception e) { }
     }
 
@@ -415,7 +472,7 @@ public class ListenService extends Service {
             AudioManager am = (AudioManager) getSystemService(AUDIO_SERVICE);
             if (am != null) {
                 if (Build.VERSION.SDK_INT >= 26 && focusReq instanceof AudioFocusRequest) am.abandonAudioFocusRequest((AudioFocusRequest) focusReq);
-                else am.abandonAudioFocus(null);
+                else am.abandonAudioFocus(focusL);
             }
         } catch (Exception e) { }
         focusReq = null;
