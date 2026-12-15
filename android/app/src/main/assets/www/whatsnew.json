@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-16-evening-test",
+   "date": "16 Dec 2026",
+   "title": "📝 New: Evening test",
+   "text": "Update the app to get this. In Audio Schedule, each day now ends with an Evening test. It asks the questions of that day's classes, so after listening you can check what you learned. Your best score shows on the day."
+  },
+  {
    "id": "2026-12-15-audio-keeps-going",
    "date": "15 Dec 2026",
    "title": "🎧 Classes keep playing to the end",

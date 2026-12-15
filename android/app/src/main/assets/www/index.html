@@ -2440,6 +2440,14 @@ function auRow(l,date){const n=TOP.lessons[l.id],has=!!(n&&n.story),h=st.heard[l
   const btn=has&&unlocked(l)?`<button class="btn${d?' ghost':''}" style="padding:8px 14px" data-au="${l.id}">${d?'▶ Again':'▶ Play'}</button>`:`<span class="small" style="white-space:nowrap">${!unlocked(l)?'Locked':'Soon'}</span>`;
   const np=unlocked(l)?pyqFor(l.id).length:0,pq=np?`<button class="btn ghost" style="padding:4px 10px;font-size:.8rem;margin-top:6px;display:block" data-pyq="${l.id}">📝 Past MTS questions (${np})</button>`:'';
   return `<li style="--c:${COL[l.t]}"><span class="t">${esc(TNAME[l.t])}</span><span class="what">${esc(l.title)}${how}${pq}</span>${btn}</li>`}
+/* Evening test: after a day's audio classes, one test made of the class tests of that day's classes (Amal, 15 Dec 2026) */
+function evIds(day){return day.items.filter(it=>it.l&&it.l.t!=='Mock'&&LQ[it.l.id]&&unlocked(it.l)).map(it=>it.l.id)}
+function evQs(day){const ids=evIds(day);return shuffle(Q.filter(q=>ids.includes(q.lesson)&&!st.hiddenQ.includes(q.id)))}
+function evRow(day){const ids=evIds(day);if(!ids.length)return '';const n=evQs(day).length;if(!n)return '';st.ev=st.ev||{};const b=st.ev[day.date];
+  return `<li style="--c:#7c3aed"><span class="t">Evening test</span><span class="what">Evening test: today's ${ids.length} class${ids.length>1?'es':''}<span class="how">${n} questions from what these classes taught. Do it in the evening after listening.${b!=null?` · <b>Best ${b}%</b>`:''}</span></span><button class="btn${b!=null?' ghost':''}" style="padding:8px 14px" data-ev="${day.date}">📝 ${b!=null?'Again':'Start'}</button></li>`}
+function startEvening(date){const day=SCHED.find(d=>d.date===date);const qs=day?evQs(day):[];if(!qs.length)return;goPractice();startQuiz(qs,true,{evening:date})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ev]');if(!b)return;e.preventDefault();startEvening(b.dataset.ev)});
+{const _evEnd=drawEnd;drawEnd=function(){const c=qctx;const r=_evEnd.apply(this,arguments);try{if(c&&c.evening&&set.length){const pct=Math.round(score.c/set.length*100);st.ev=st.ev||{};st.ev[c.evening]=Math.max(pct,st.ev[c.evening]||0);save();try{drawAudio()}catch(e){}}}catch(e){}return r}}
 function drawAudio(){if(!$('auDays'))return;auSync();
   if(auWk==null)auWk=schedWeekStart();const start=Math.min(Math.max(0,auWk),Math.floor((SCHED.length-1)/7)*7);auWk=start;
   {const bw=blockWeek();$('auBanner').innerHTML=bw?`<h2 style="font-size:1.05rem;color:#b91c1c">Revision needed before new classes</h2><ul class="plan" style="margin-bottom:22px">${revRows(bw)}</ul>`:''}
@@ -2450,7 +2458,7 @@ function drawAudio(){if(!$('auDays'))return;auSync();
     const rows=day.items.length?day.items.map(it=>{
       if(it.weekly)return weeklyRow(day.date);
       if(it.review)return `<li style="--c:${COL.Review}"><span class="t">Review</span><span class="what">Review today's mock<span class="how">Check every wrong answer, then Progress → Practise my mistakes</span></span><span></span></li>`;
-      return auRow(it.l,day.date)}).join('')
+      return auRow(it.l,day.date)}).join('')+evRow(day)
       :`<li style="--c:#64748b"><span class="t">Rest</span><span class="what">Rest day<span class="how">No classes today.</span></span><span></span></li>`;
     return `<div><h2 style="font-size:1.05rem;margin:0 0 8px;display:flex;justify-content:space-between;gap:8px;align-items:center;${today?'color:#c2410c':''}"><span>${esc(fmtDate(day.date))}${today?' · Today':''}</span>${ls.length>1?`<button class="btn ghost" style="padding:6px 12px;font-size:.85rem" data-au="${ls.join(',')}">▶ Play all ${ls.length}</button>`:''}</h2><ul class="plan">${rows}</ul></div>`}).join('')}
 $('auPrev').onclick=()=>{auWk-=7;drawAudio()};$('auNext').onclick=()=>{auWk+=7;drawAudio()};$('auToday').onclick=()=>{auWk=schedWeekStart();drawAudio()};

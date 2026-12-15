@@ -17,6 +17,7 @@ R.planText=document.getElementById('plan').textContent.length;
 // Audio Schedule: every week draws, and a class played to its end mark is passed (and ticked in My schedule)
 let abad=0;for(auWk=0;auWk<SCHED.length;auWk+=7){try{drawAudio()}catch(e){abad++;R.auErr=String(e)}}R.auWeekErrors=abad;auWk=null;drawAudio();
 R.auRows=document.querySelectorAll('#auDays li').length;
+R.evBtns=document.querySelectorAll('#auDays [data-ev]').length;{const eb=document.querySelector('#auDays [data-ev]');if(eb){eb.click();R.evQuiz=!!document.querySelector('#quiz .qtop');R.evN=set.length}}
 try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.querySelectorAll('#pxBox [data-mst]').length;
  const t=document.querySelector('#pxBox [data-mst]');if(t){t.click();R.mapAnswered=!!document.querySelector('#pxBox [data-mnext]')}
  const lr=document.querySelector('#pxBox [data-mmode=learn]');if(lr){lr.click();const k=document.querySelector('#pxBox [data-mst=KL]');if(k){k.click();R.mapLearnKL=(document.querySelector('#pxBox h3')||{}).textContent||''}}
@@ -61,7 +62,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not passed');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
   if(miss.length)P.push(day+': classes in schedule.json missing in the app: '+miss.join(','));
-  console.log(day,'today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
+  console.log(day,'today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
  const probe=JSON.parse(JSON.stringify(sched));const fresh=[...new Set(probe.lessons.map(l=>l.date))].sort().filter(d=>d>='2027-01-04'&&d<='2027-02-20'&&![0,4].includes(new Date(d+'T12:00:00').getDay()))
