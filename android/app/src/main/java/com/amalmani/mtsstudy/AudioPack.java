@@ -102,7 +102,7 @@ class AudioPack {
                     try (OutputStream o = new FileOutputStream(pf)) { o.write(json.getBytes("UTF-8")); }
                     pf.renameTo(new File(dir(c), "pack.json"));
                 }
-                if (complete) {
+                if (complete && !ListenService.isPlaying()) {  // never delete the files of a class that is playing now
                     File[] all = dir(c).listFiles();
                     if (all != null) for (File f : all) if (!keep.contains(f.getName())) f.delete();
                 }

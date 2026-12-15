@@ -116,7 +116,7 @@ public class ListenService extends Service {
                 beat = cbBeat = android.os.SystemClock.elapsedRealtime();
                 if (id == null) return;
                 String pre = "k" + idx + ":";
-                if (id.startsWith(pre)) { try { seg = Integer.parseInt(id.substring(pre.length())); } catch (Exception e) { } }
+                if (id.startsWith(pre)) { try { seg = Integer.parseInt(id.substring(pre.length())); savePos(); } catch (Exception e) { } }
             }
             @Override public void onDone(final String id) {
                 if (my != ttsGen) return;
@@ -132,21 +132,31 @@ public class ListenService extends Service {
     public int onStartCommand(Intent in, int flags, int startId) {
         String a = in == null || in.getAction() == null ? "" : in.getAction();
         try {
-            if (A_PLAY.equals(a)) {
-                JSONArray arr = new JSONArray(in.getStringExtra("list"));
-                items.clear();
-                for (int i = 0; i < arr.length(); i++) {
-                    JSONObject o = arr.getJSONObject(i);
-                    items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000)), o.optString("files"), o.optString("mark")});
+            if (in == null) {
+                // Android stopped the app to save battery (screen off, phone in pocket) and has now started it again:
+                // carry on from the same part of the class instead of staying silent
+                android.content.SharedPreferences sp = getSharedPreferences(PREF, MODE_PRIVATE);
+                if (sp.getBoolean("playing", false) && items.isEmpty() && loadList(sp.getString("list", "[]"))) {
+                    title = sp.getString("name", "MTS Study");
+                    idx = Math.max(0, Math.min(sp.getInt("idx", 0), items.size() - 1));
+                    seg = sp.getInt("seg", 0);
+                    rate = sp.getFloat("rate", rate);
+                    playing = true;
+                    speakCurrent(true);
                 }
+                if (!playing) { stopSelf(); return START_NOT_STICKY; }
+            } else if (A_PLAY.equals(a)) {
+                String list = in.getStringExtra("list");
+                loadList(list);
                 title = in.getStringExtra("name") == null ? "MTS Study" : in.getStringExtra("name");
                 idx = Math.max(0, Math.min(in.getIntExtra("start", 0), Math.max(0, items.size() - 1)));
                 rate = in.getFloatExtra("rate", rate);
                 playing = !items.isEmpty();
+                try { getSharedPreferences(PREF, MODE_PRIVATE).edit().putString("list", list).putString("name", title).putFloat("rate", rate).apply(); } catch (Exception e) { }
                 if (playing && in.getBooleanExtra("focus", false)) takeFocus();  // study break: other music pauses, and comes back after
                 if (playing) speakCurrent();
             } else if (A_TOGGLE.equals(a)) {
-                if (playing) { playing = false; tts.stop(); stopMp(); dropFocus(); } else if (!items.isEmpty()) { playing = true; speakCurrent(true); }
+                if (playing) { playing = false; tts.stop(); stopMp(); dropFocus(); savePos(); } else if (!items.isEmpty()) { playing = true; speakCurrent(true); }
             } else if (A_NEXT.equals(a)) {
                 if (idx + 1 < items.size()) { idx++; playing = true; speakCurrent(); }
             } else if (A_PREV.equals(a)) {
@@ -154,11 +164,32 @@ public class ListenService extends Service {
             } else if (A_SPEED.equals(a)) {
                 rate = in.getFloatExtra("rate", rate); if (playing) speakCurrent(true);
             } else if (A_STOP.equals(a)) {
-                playing = false; tts.stop(); stopMp(); items.clear(); update(); stopForegroundCompat(); stopSelf(); return START_NOT_STICKY;
+                playing = false; tts.stop(); stopMp(); items.clear(); savePos(); update(); stopForegroundCompat(); stopSelf(); return START_NOT_STICKY;
             }
         } catch (Exception e) { }
+        savePos();
         update();
-        return START_NOT_STICKY;
+        // while a class plays, ask Android to start the app again if it has to stop it
+        return playing ? START_STICKY : START_NOT_STICKY;
+    }
+
+    static final String PREF = "mts_listen";
+
+    private boolean loadList(String json) {
+        try {
+            JSONArray arr = new JSONArray(json);
+            items.clear();
+            for (int i = 0; i < arr.length(); i++) {
+                JSONObject o = arr.getJSONObject(i);
+                items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000)), o.optString("files"), o.optString("mark")});
+            }
+            return !items.isEmpty();
+        } catch (Exception e) { return false; }
+    }
+
+    /** where the class is, so it can carry on from here if Android stops the app */
+    private void savePos() {
+        try { getSharedPreferences(PREF, MODE_PRIVATE).edit().putBoolean("playing", playing).putInt("idx", idx).putInt("seg", seg).apply(); } catch (Exception e) { }
     }
 
     /** Audio Schedule: this item is the end of a class, so the whole class was heard. Saved here, because the
@@ -172,7 +203,7 @@ public class ListenService extends Service {
     }
 
     private void nextItem() {
-        if (idx + 1 < items.size()) { idx++; speakCurrent(); } else { playing = false; h.removeCallbacks(watch); update(); stopForegroundCompat(); }
+        if (idx + 1 < items.size()) { idx++; speakCurrent(); } else { playing = false; h.removeCallbacks(watch); savePos(); update(); stopForegroundCompat(); }
     }
 
     private void stopMp() {
@@ -182,12 +213,17 @@ public class ListenService extends Service {
     }
 
     /** Natural-voice mp3 parts (Bus mode pack): play one after another, with the pause written in the pack. */
+    private int badParts = 0;
+
     private void playParts(final JSONArray parts, final int k, final int my) {
         if (my != gen || !playing) return;
         seg = k; beat = cbBeat = android.os.SystemClock.elapsedRealtime();
+        savePos();
+        if (wl != null && !wl.isHeld()) wl.acquire(3 * 60 * 60 * 1000L);
         if (k >= parts.length()) { hp.post(() -> { if (my == gen && playing) nextItem(); }); return; }
         try {
             JSONObject x = parts.getJSONObject(k);
+            if (!new java.io.File(x.optString("path")).exists()) throw new Exception("part missing");
             final int pause = Math.max(0, Math.min(x.optInt("pause", 500), 20000));
             if (mp != null) { try { mp.release(); } catch (Exception e) { } }
             mp = new MediaPlayer();
@@ -195,10 +231,16 @@ public class ListenService extends Service {
             mp.setDataSource(x.getString("path"));
             mp.prepare();
             if (Build.VERSION.SDK_INT >= 23) try { mp.setPlaybackParams(new PlaybackParams().setSpeed(Math.max(0.7f, Math.min(rate / 0.9f, 1.5f)))); } catch (Exception e) { }
-            mp.setOnCompletionListener(m -> { beat = cbBeat = android.os.SystemClock.elapsedRealtime(); hp.postDelayed(() -> playParts(parts, k + 1, my), pause); });
-            mp.setOnErrorListener((m, a, b) -> { hp.post(() -> { if (my == gen && playing) fallback(); }); return true; });
+            mp.setOnCompletionListener(m -> { badParts = 0; beat = cbBeat = android.os.SystemClock.elapsedRealtime(); hp.postDelayed(() -> playParts(parts, k + 1, my), pause); });
+            mp.setOnErrorListener((m, a, b) -> { hp.post(() -> { if (my == gen && playing) partFailed(parts, k, my); }); return true; });
             mp.start();
-        } catch (Exception e) { hp.post(() -> { if (my == gen && playing) fallback(); }); }
+        } catch (Exception e) { hp.post(() -> { if (my == gen && playing) partFailed(parts, k, my); }); }
+    }
+
+    /** one natural-voice part could not play: go on with the next part; only when several fail in a row, use the phone voice */
+    private void partFailed(JSONArray parts, int k, int my) {
+        if (++badParts >= 3) { badParts = 0; fallback(); return; }
+        hp.postDelayed(() -> playParts(parts, k + 1, my), 300);
     }
 
     private boolean curHasFiles() {
@@ -277,10 +319,11 @@ public class ListenService extends Service {
     private void checkStall() {
         if (!playing || items.isEmpty()) return;
         long now = android.os.SystemClock.elapsedRealtime();
-        boolean busy = false;
-        try { if (mp != null && mp.isPlaying()) busy = true; } catch (Exception e) { }
+        boolean busy = false, mpOn = false;
+        try { if (mp != null && mp.isPlaying()) busy = mpOn = true; } catch (Exception e) { }
         try { if (!busy && ready && tts != null && tts.isSpeaking()) busy = true; } catch (Exception e) { }
         if (busy) beat = now;
+        if (mpOn) cbBeat = now;  // a natural-voice part longer than 3 minutes is still playing: not stuck
         boolean quiet = now - beat > 30000, stuck = now - cbBeat > 180000;
         if (!quiet && !stuck) { if (busy) stalls = 0; return; }
         stalls++;

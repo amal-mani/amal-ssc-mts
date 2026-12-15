@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-15-audio-keeps-going",
+   "date": "15 Dec 2026",
+   "title": "🎧 Classes keep playing to the end",
+   "text": "Update the app to get this. If the phone stops the app to save battery while the screen is off, the class now starts again by itself from the same part. A long part of a story is no longer mistaken for a stuck voice, a part that will not play is skipped instead of stopping the class, and new audio downloads no longer remove the files of a class that is playing. If it still stops: Settings, Apps, MTS Study, Battery, set to Unrestricted."
+  },
+  {
    "id": "2026-12-13-audio-schedule",
    "date": "13 Dec 2026",
    "title": "🎧 New: Audio Schedule",
