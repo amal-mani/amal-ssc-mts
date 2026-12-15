@@ -95,7 +95,8 @@ def build():
     india = (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date()
     fresh = day['date'] >= (india - datetime.timedelta(days=1)).isoformat()
     news = day['items'] if fresh else []
-    stories = [t for t in (day.get('story') or []) if str(t).strip()] if fresh else []
+    # 'episode' = the day's news told as the next part of the class serial (Amal, 15 Dec 2026); else the older 'story'
+    stories = [t for t in (day.get('episode') or day.get('story') or []) if str(t).strip()] if fresh else []
     if stories:
         add('castory', "Today's current affairs", part("Today's current affairs.", 500), *[part(t, 600) for t in stories])
     else:

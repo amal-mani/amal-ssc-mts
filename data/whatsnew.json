@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-16-news-episode",
+   "date": "16 Dec 2026",
+   "title": "📰 New: the day's news as the next part of the serial",
+   "text": "Update the app to get this. In Audio Schedule, each day now starts with Today's newspaper: the day's current affairs told as the next part of the same village serial, with real names, dates and places. Play all plays it first, then the classes."
+  },
+  {
    "id": "2026-12-16-evening-test",
    "date": "16 Dec 2026",
    "title": "📝 New: Evening test",
