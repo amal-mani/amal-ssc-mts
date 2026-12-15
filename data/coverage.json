@@ -1070,123 +1070,123 @@
   "Quant7": [
    [
     "10% decimal shift",
-    "ദശാംശം ഒരു സ്ഥാനം"
+    "move the decimal point one place"
    ],
    [
     "1%",
-    "ഒരു ശതമാനം കാണാൻ രണ്ട് സ്ഥാനം"
+    "To find 1 percent, move it two places"
    ],
    [
     "build 35%",
-    "കഷണങ്ങളായി കൂട്ടി"
+    "build any percentage from pieces"
    ],
    [
     "50/25/20%",
-    "ഇരുപത് ശതമാനം അഞ്ചിലൊന്ന്"
+    "20 percent is one-fifth"
    ],
    [
     "swap x% of y",
-    "x ന്റെ y ശതമാനവും y യുടെ x ശതമാനവും"
+    "x percent of y equals y percent of x"
    ],
    [
     "1/3",
-    "മൂന്നിലൊന്നും ശതമാനം, മൂന്നിലൊന്ന്"
+    "33 and one-third percent is one-third"
    ],
    [
     "1/6",
-    "ആറിലൊന്ന്"
+    "16 and two-thirds percent is one-sixth"
    ],
    [
     "5/6",
-    "ആറിൽ അഞ്ച്"
+    "five-sixths"
    ],
    [
     "1/7",
-    "ഏഴിലൊന്ന്"
+    "14 and two-sevenths percent is one-seventh"
    ],
    [
     "1/9",
-    "ഒൻപതിലൊന്ന്"
+    "11 and one-ninth percent is one-ninth"
    ],
    [
     "1/11",
-    "പതിനൊന്നിലൊന്ന്"
+    "9 and one-eleventh percent is one-eleventh"
    ],
    [
     "what % A of B",
-    "എ ഹരണം ബി, ഗുണം നൂറ്"
+    "A divided by B, multiplied by 100"
    ],
    [
     "same units",
-    "യൂണിറ്റ് ശ്രദ്ധിക്കണം"
+    "Watch the units"
    ],
    [
     "whole from part",
-    "ഭാഗം ഹരണം ശതമാനം, ഗുണം നൂറ്"
+    "part divided by percentage, times 100"
    ],
    [
     "12.5% = 1/8",
-    "പന്ത്രണ്ടര ശതമാനം എട്ടിലൊന്ന്"
+    "12 and a half percent is one-eighth"
    ],
    [
     "more than base",
-    "ഇരുപത് ശതമാനം കൂടുതൽ"
+    "20 percent more"
    ],
    [
     "less than base",
-    "പതിനാറും മൂന്നിൽ രണ്ടും ശതമാനം കുറവ്"
+    "16 and two-thirds percent less"
    ],
    [
     "change on old",
-    "പഴയ വില താഴെ"
+    "the old value goes at the bottom"
    ],
    [
     "marks %",
-    "മാർക്ക് കൂട്ടണം"
+    "Add the marks"
    ],
    [
     "no average of %",
-    "ശതമാനങ്ങളുടെ ശരാശരി"
+    "Never average percentages directly"
    ],
    [
     "saving + spending",
-    "ചെലവും സമ്പാദ്യവും ചേർന്നാൽ നൂറ്"
+    "Expenditure plus saving is always 100 percent"
    ],
    [
     "% of rest",
-    "ബാക്കി ബാക്കികളുടെ ഗുണനം"
+    "multiply the remainders"
    ],
    [
     "CP SP MP",
-    "മാർക്കഡ് പ്രൈസ്"
+    "Marked price, MP"
    ],
    [
     "profit on CP",
-    "ലാഭ ശതമാനവും നഷ്ട ശതമാനവും എപ്പോഴും സി പി യിൽ"
+    "Profit percent and loss percent are always calculated on CP"
    ],
    [
     "discount on MP",
-    "ഡിസ്കൗണ്ട് എപ്പോഴും എം പി യിൽ"
+    "Discount is always calculated on MP"
    ],
    [
     "loss SP",
-    "എട്ട് ശതമാനം നഷ്ടത്തിൽ"
+    "sold at 8 percent loss"
    ],
    [
     "mixture",
-    "മാറാത്ത ഭാഗം പിടിക്കുക"
+    "hold on to the part that does not change"
    ],
    [
     "alloy",
-    "ചെമ്പ് ആറ് കിലോ"
+    "6 kilograms of copper"
    ],
    [
     "error %",
-    "തെറ്റിന്റെ ശതമാനം"
+    "Error percent equals"
    ],
    [
     "assume 100",
-    "നൂറോ പത്തോ സങ്കൽപ്പിക്കുക"
+    "assume 100 or 10"
    ],
    [
     "traps",
@@ -1202,15 +1202,23 @@
    ],
    [
     "mixture add water",
-    "അഞ്ച് ലിറ്റർ വെള്ളം ചേർക്കണം"
+    "Add 5 litres of water"
    ],
    [
     "error ×÷",
-    "തൊണ്ണൂറ്റിയാറ് ശതമാനം"
+    "96 percent"
    ],
    [
     "marks % practice",
-    "അറുന്നൂറിൽ നാനൂറ്റി അമ്പത്"
+    "450 marks out of 600"
+   ],
+   [
+    "increase to find original",
+    "120 percent is 360"
+   ],
+   [
+    "election",
+    "won by 400 votes"
    ]
   ],
   "English5": [
