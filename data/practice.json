@@ -1,6 +1,1224 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "days": [
+  {
+   "date": "2026-12-16",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "A shopkeeper buys 12 pens for ₹90 and sells 10 pens for ₹90. What is his profit percent?",
+     "o": [
+      "16.67%",
+      "25%",
+      "20%",
+      "15%"
+     ],
+     "a": 2,
+     "e": "CP of 1 pen = 90 ÷ 12 = ₹7.50. SP of 1 pen = 90 ÷ 10 = ₹9. Profit = ₹1.50. Profit % = 1.50 ÷ 7.50 × 100 = 20%.",
+     "ml": "ഒരു pen-ന്റെ CP 7.50, SP 9. Profit 1.50. 1.50 ÷ 7.50 × 100 = 20%.",
+     "w": [
+      "That is profit on SP (1.5 ÷ 9), not on CP.",
+      "Wrong: profit is ₹1.50 on ₹7.50, not 25%.",
+      "",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Time and work",
+     "q": "A can finish a work in 18 days and B can finish it in 27 days. Working together, in how many days will they finish it?",
+     "o": [
+      "10.8 days",
+      "22.5 days",
+      "9 days",
+      "12 days"
+     ],
+     "a": 0,
+     "e": "Take total work = 54 units (LCM of 18 and 27). A does 3 units/day, B does 2 units/day. Together 5 units/day. Days = 54 ÷ 5 = 10.8.",
+     "ml": "ആകെ work 54 units. A 3, B 2, ഒരുമിച്ച് 5 units/day. 54 ÷ 5 = 10.8 days.",
+     "w": [
+      "",
+      "That is the average of 18 and 27; working together is faster than either alone.",
+      "Too few: that would need 6 units a day.",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Simple interest",
+     "q": "At what rate percent per annum will ₹2,400 amount to ₹2,976 in 3 years at simple interest?",
+     "o": [
+      "6%",
+      "8%",
+      "9%",
+      "7%"
+     ],
+     "a": 1,
+     "e": "SI = 2976 − 2400 = ₹576. Rate = (576 × 100) ÷ (2400 × 3) = 57600 ÷ 7200 = 8%.",
+     "ml": "SI = 576. Rate = 576 × 100 ÷ (2400 × 3) = 8%.",
+     "w": [
+      "At 6% the SI would be only ₹432.",
+      "",
+      "At 9% the SI would be ₹648.",
+      "At 7% the SI would be ₹504."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and distance",
+     "q": "A car covers 234 km in 3 hours 15 minutes. What is its speed?",
+     "o": [
+      "78 km/h",
+      "70 km/h",
+      "65 km/h",
+      "72 km/h"
+     ],
+     "a": 3,
+     "e": "3 h 15 min = 3.25 hours. Speed = 234 ÷ 3.25 = 72 km/h.",
+     "ml": "3 h 15 min = 3.25 hours. 234 ÷ 3.25 = 72 km/h.",
+     "w": [
+      "That is 234 ÷ 3, ignoring the 15 minutes.",
+      "Calculation slip.",
+      "Too slow: 65 × 3.25 = 211.25 km only.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Mensuration",
+     "q": "What is the circumference of a circle of radius 21 cm? (Take π = 22/7)",
+     "o": [
+      "66 cm",
+      "1386 cm",
+      "132 cm",
+      "264 cm"
+     ],
+     "a": 2,
+     "e": "Circumference = 2πr = 2 × 22/7 × 21 = 132 cm.",
+     "ml": "Circumference = 2πr = 2 × 22/7 × 21 = 132 cm.",
+     "w": [
+      "That is πr, only half the circle.",
+      "1386 is the area (πr²) in cm², not the circumference.",
+      "",
+      "That is 4πr, double the answer."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "In a certain code, LAMP is written as OZNK. How will DUST be written in that code?",
+     "o": [
+      "WFGH",
+      "WFHG",
+      "VFHG",
+      "XGIH"
+     ],
+     "a": 1,
+     "e": "Each letter is replaced by its opposite letter (A↔Z, B↔Y ...): L→O, A→Z, M→N, P→K. So D→W, U→F, S→H, T→G = WFHG.",
+     "ml": "ഓരോ letter-ഉം അതിന്റെ opposite letter ആക്കുന്നു (A↔Z). D→W, U→F, S→H, T→G = WFHG.",
+     "w": [
+      "Last two letters are swapped; S→H and T→G.",
+      "",
+      "D's opposite is W, not V.",
+      "Each letter is shifted by one too many."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series",
+     "q": "Find the next number: 3, 8, 18, 38, 78, ?",
+     "o": [
+      "156",
+      "160",
+      "148",
+      "158"
+     ],
+     "a": 3,
+     "e": "Rule: × 2 + 2. 3×2+2 = 8, 8×2+2 = 18, 18×2+2 = 38, 38×2+2 = 78, 78×2+2 = 158.",
+     "ml": "ഓരോ number × 2 + 2. 78 × 2 + 2 = 158.",
+     "w": [
+      "That is only 78 × 2; the +2 is missing.",
+      "That adds 4 instead of 2.",
+      "Differences double (5, 10, 20, 40, 80), so next is 78 + 80.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Analogy",
+     "q": "Thermometer : Temperature :: Anemometer : ?",
+     "o": [
+      "Pressure",
+      "Humidity",
+      "Wind speed",
+      "Rainfall"
+     ],
+     "a": 2,
+     "e": "A thermometer measures temperature; an anemometer measures wind speed.",
+     "ml": "Thermometer temperature അളക്കുന്നു; anemometer കാറ്റിന്റെ വേഗം (wind speed) അളക്കുന്നു.",
+     "w": [
+      "Pressure is measured by a barometer.",
+      "Humidity is measured by a hygrometer.",
+      "",
+      "Rainfall is measured by a rain gauge."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Blood relation",
+     "q": "Pointing to a girl, Ravi said, \"She is the daughter of my paternal grandfather's only son.\" How is the girl related to Ravi?",
+     "o": [
+      "Cousin",
+      "Sister",
+      "Aunt",
+      "Mother"
+     ],
+     "a": 1,
+     "e": "Ravi's paternal grandfather's only son is Ravi's father. The daughter of Ravi's father is Ravi's sister.",
+     "ml": "Ravi-യുടെ അച്ഛന്റെ അച്ഛന്റെ ഏക മകൻ = Ravi-യുടെ അച്ഛൻ. അച്ഛന്റെ മകൾ = Ravi-യുടെ സഹോദരി (sister).",
+     "w": [
+      "A cousin would be the child of the father's brother, but the father is the only son.",
+      "",
+      "An aunt would be the grandfather's daughter, not his son's daughter.",
+      "A mother is the father's wife, not his daughter."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Meena walks 10 m north, turns right and walks 6 m, turns right again and walks 10 m, then turns left and walks 4 m. How far and in which direction is she from the starting point?",
+     "o": [
+      "4 m East",
+      "10 m West",
+      "10 m East",
+      "6 m North"
+     ],
+     "a": 2,
+     "e": "North 10 m, then east 6 m, then south 10 m brings her 6 m east of the start. Turning left while facing south means facing east; 4 m more gives 6 + 4 = 10 m East.",
+     "ml": "North 10, east 6, south 10 — start-ൽ നിന്ന് 6 m east. പിന്നെ left = east, 4 m കൂടി. ആകെ 10 m East.",
+     "w": [
+      "Only the last 4 m is counted; she was already 6 m east.",
+      "Left while facing south is east, not west.",
+      "",
+      "The north and south walks cancel out."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the word closest in meaning to FRUGAL.",
+     "o": [
+      "Wasteful",
+      "Generous",
+      "Fragile",
+      "Thrifty"
+     ],
+     "a": 3,
+     "e": "Frugal means careful with money, spending little. Thrifty has the same meaning.",
+     "ml": "Frugal = പണം ശ്രദ്ധിച്ച് ചെലവാക്കുന്ന, മിതവ്യയമുള്ള. Thrifty എന്നതും അതുതന്നെ.",
+     "w": [
+      "Wasteful is the opposite.",
+      "Generous means giving freely, not saving.",
+      "Fragile means easily broken; it only looks similar.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Choose the word opposite in meaning to SCARCE.",
+     "o": [
+      "Abundant",
+      "Rare",
+      "Meagre",
+      "Limited"
+     ],
+     "a": 0,
+     "e": "Scarce means in short supply. Its opposite is abundant, meaning plentiful.",
+     "ml": "Scarce = കുറവുള്ള, ദുർലഭമായ. Opposite: Abundant = ധാരാളമുള്ള.",
+     "w": [
+      "",
+      "Rare is a synonym of scarce.",
+      "Meagre also means small in amount, a synonym.",
+      "Limited is close to scarce, not opposite."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the part with an error: He is senior than (A) / me by (B) / three years. (C) / No error (D)",
+     "o": [
+      "He is senior than",
+      "me by",
+      "three years.",
+      "No error"
+     ],
+     "a": 0,
+     "e": "Words like senior, junior, superior and inferior take 'to', not 'than'. Correct: He is senior to me by three years.",
+     "ml": "Senior, junior, superior, inferior എന്നിവയ്ക്ക് ശേഷം 'than' അല്ല, 'to' വരണം. He is senior to me.",
+     "w": [
+      "",
+      "'me by' is correct.",
+      "'three years' is correct.",
+      "There is an error in part A."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idioms",
+     "q": "Choose the correct meaning of the idiom: A white elephant",
+     "o": [
+      "A rare and lucky animal",
+      "A very honest person",
+      "A costly possession that is of little use",
+      "A peace offering"
+     ],
+     "a": 2,
+     "e": "A white elephant is something that costs a lot to own or keep but gives little benefit.",
+     "ml": "A white elephant = വലിയ ചെലവുള്ളതും എന്നാൽ ഉപയോഗമില്ലാത്തതുമായ വസ്തു.",
+     "w": [
+      "The idiom is not about a real animal.",
+      "That is not its meaning; it is about cost and use.",
+      "",
+      "A peace offering is an 'olive branch'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One word substitution",
+     "q": "A place where bees are kept is called:",
+     "o": [
+      "Aviary",
+      "Apiary",
+      "Aquarium",
+      "Granary"
+     ],
+     "a": 1,
+     "e": "An apiary is a place where bees are kept (beekeeping is apiculture).",
+     "ml": "തേനീച്ചകളെ വളർത്തുന്ന സ്ഥലം = Apiary.",
+     "w": [
+      "An aviary is a place for birds.",
+      "",
+      "An aquarium is for fish.",
+      "A granary is a store for grain."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The Chinese pilgrim Fa-Hien visited India during the reign of which Gupta ruler?",
+     "o": [
+      "Samudragupta",
+      "Chandragupta II",
+      "Skandagupta",
+      "Kumaragupta I"
+     ],
+     "a": 1,
+     "e": "Fa-Hien (Faxian) came to India around 399–411 CE, during the reign of Chandragupta II (Vikramaditya).",
+     "ml": "Fa-Hien എത്തിയത് Chandragupta II (Vikramaditya)-ന്റെ കാലത്ത് ആണ്.",
+     "w": [
+      "Samudragupta ruled before Fa-Hien's visit.",
+      "",
+      "Skandagupta ruled later and faced the Huna invasions.",
+      "Kumaragupta I came after Chandragupta II."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The Champaran Satyagraha of 1917, led by Mahatma Gandhi, was mainly against:",
+     "o": [
+      "The salt tax",
+      "The Rowlatt Act",
+      "Land revenue in Kheda",
+      "Forced indigo cultivation by planters"
+     ],
+     "a": 3,
+     "e": "In Champaran (Bihar), European planters forced peasants to grow indigo (the tinkathia system). Gandhi's 1917 satyagraha opposed this.",
+     "ml": "Champaran (Bihar)-ൽ കർഷകരെ indigo കൃഷി ചെയ്യാൻ നിർബന്ധിച്ചതിനെതിരെ (tinkathia system) ആയിരുന്നു 1917-ലെ satyagraha.",
+     "w": [
+      "The salt tax was opposed in the Dandi March of 1930.",
+      "The Rowlatt Act was opposed in 1919.",
+      "Kheda Satyagraha (1918) was about land revenue in Gujarat.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "What is the minimum age to become a member of the Rajya Sabha?",
+     "o": [
+      "25 years",
+      "30 years",
+      "35 years",
+      "21 years"
+     ],
+     "a": 1,
+     "e": "Article 84 of the Constitution sets the minimum age for the Rajya Sabha at 30 years (25 for the Lok Sabha).",
+     "ml": "Rajya Sabha അംഗമാകാൻ കുറഞ്ഞ പ്രായം 30 വയസ്സ് (Lok Sabha-ക്ക് 25).",
+     "w": [
+      "25 years is for the Lok Sabha.",
+      "",
+      "35 years is for the President.",
+      "21 years is not the age for Parliament; it is for panchayat/municipal membership."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "The Palghat (Palakkad) Gap lies in which mountain range?",
+     "o": [
+      "Eastern Ghats",
+      "Aravalli Range",
+      "Western Ghats",
+      "Vindhya Range"
+     ],
+     "a": 2,
+     "e": "The Palghat Gap is a low pass in the Western Ghats between the Nilgiri and Anaimalai hills, linking Kerala and Tamil Nadu.",
+     "ml": "Palghat Gap, Western Ghats-ൽ Nilgiri-ക്കും Anaimalai-ക്കും ഇടയിലുള്ള ചുരം; Kerala-യെയും Tamil Nadu-വിനെയും ബന്ധിപ്പിക്കുന്നു.",
+     "w": [
+      "The Eastern Ghats are on the east coast.",
+      "The Aravallis are in Rajasthan.",
+      "",
+      "The Vindhyas are in central India."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Science",
+     "q": "Which gas, produced by fruits themselves, helps in the natural ripening of fruits?",
+     "o": [
+      "Methane",
+      "Ethylene",
+      "Acetylene",
+      "Carbon monoxide"
+     ],
+     "a": 1,
+     "e": "Ethylene is a plant hormone that fruits release to ripen naturally.",
+     "ml": "പഴങ്ങൾ സ്വാഭാവികമായി പഴുക്കാൻ സഹായിക്കുന്ന plant hormone ആണ് Ethylene.",
+     "w": [
+      "Methane is not a ripening gas.",
+      "",
+      "Acetylene comes from calcium carbide used for artificial ripening, not natural.",
+      "Carbon monoxide is a poisonous gas, not a fruit hormone."
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Time and work",
+     "q": "A can finish a work in 12 days and B in 18 days. In how many days can they finish it together?",
+     "o": [
+      "7.2 days",
+      "15 days",
+      "6 days",
+      "8 days"
+     ],
+     "a": 0,
+     "e": "One day's work = 1/12 + 1/18 = 3/36 + 2/36 = 5/36. Time = 36/5 = 7.2 days.",
+     "ml": "ഒരു ദിവസം 5/36 work. ആകെ 36/5 = 7.2 days.",
+     "w": [
+      "",
+      "15 is the average of 12 and 18; working together is faster.",
+      "Too little.",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and distance",
+     "q": "A car covers 270 km in 4 hours 30 minutes. What is its speed?",
+     "o": [
+      "54 km/h",
+      "65 km/h",
+      "67.5 km/h",
+      "60 km/h"
+     ],
+     "a": 3,
+     "e": "4 h 30 min = 4.5 h. Speed = 270 ÷ 4.5 = 60 km/h.",
+     "ml": "4 h 30 min എന്നത് 4.5 h ആണ്. 270 ÷ 4.5 = 60 km/h.",
+     "w": [
+      "270 ÷ 5 = 54; the time is 4.5 h, not 5 h.",
+      "Calculation slip.",
+      "270 ÷ 4 = 67.5; the 30 minutes were left out.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "HCF and LCM",
+     "q": "Find the LCM of 12, 15 and 20.",
+     "o": [
+      "120",
+      "30",
+      "60",
+      "180"
+     ],
+     "a": 2,
+     "e": "12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5. LCM = 2² × 3 × 5 = 60.",
+     "ml": "ഓരോ prime factor-ന്റെയും ഏറ്റവും വലിയ power എടുക്കുക: 2² × 3 × 5 = 60.",
+     "w": [
+      "120 is a multiple of 60, not the least.",
+      "30 is not divisible by 12 or 20.",
+      "",
+      "180 is a common multiple but not the least."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "An article is marked at ₹1,200 and sold at a 15% discount. What is the selling price?",
+     "o": [
+      "₹1,050",
+      "₹180",
+      "₹1,020",
+      "₹1,080"
+     ],
+     "a": 2,
+     "e": "Discount = 15% of 1,200 = 180. Selling price = 1,200 − 180 = ₹1,020.",
+     "ml": "Discount 180 കുറച്ചാൽ selling price = 1,200 − 180 = 1,020.",
+     "w": [
+      "That is a 12.5% discount.",
+      "₹180 is the discount, not the selling price.",
+      "",
+      "That is only a 10% discount."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Mensuration",
+     "q": "Find the area of a triangle with base 16 cm and height 9 cm.",
+     "o": [
+      "144 cm²",
+      "72 cm²",
+      "25 cm²",
+      "36 cm²"
+     ],
+     "a": 1,
+     "e": "Area = ½ × base × height = ½ × 16 × 9 = 72 cm².",
+     "ml": "Triangle-ന്റെ area = ½ × base × height = ½ × 16 × 9 = 72 cm².",
+     "w": [
+      "You forgot the ½.",
+      "",
+      "25 is base + height.",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Analogy",
+     "q": "Pen : Write :: Knife : ?",
+     "o": [
+      "Sharp",
+      "Steel",
+      "Cut",
+      "Kitchen"
+     ],
+     "a": 2,
+     "e": "A pen is used to write; a knife is used to cut.",
+     "ml": "Pen എഴുതാൻ, knife മുറിക്കാൻ (cut).",
+     "w": [
+      "Sharp is a quality, not the use.",
+      "Steel is what it is made of.",
+      "",
+      "Kitchen is where it is kept."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Letter series",
+     "q": "Find the next letter: A, C, F, J, O, ?",
+     "o": [
+      "T",
+      "U",
+      "V",
+      "S"
+     ],
+     "a": 1,
+     "e": "Positions 1, 3, 6, 10, 15: gaps are +2, +3, +4, +5. Next gap is +6: 15 + 6 = 21 = U.",
+     "ml": "Gap 2, 3, 4, 5, പിന്നെ 6. O(15) + 6 = U(21).",
+     "w": [
+      "T is 20; the gap should be 6.",
+      "",
+      "V is 22; one step too far.",
+      "S is 19; the gap was taken as 4."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Order and ranking",
+     "q": "In a row of 41 children, Meera is 17th from the right end. What is Meera's position from the left end?",
+     "o": [
+      "24th",
+      "26th",
+      "25th",
+      "23rd"
+     ],
+     "a": 2,
+     "e": "Position from left = total − position from right + 1 = 41 − 17 + 1 = 25th.",
+     "ml": "ഇടത്തുനിന്നുള്ള സ്ഥാനം = 41 − 17 + 1 = 25.",
+     "w": [
+      "You forgot the + 1.",
+      "One place too many.",
+      "",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Calendar",
+     "q": "1 January 2025 was a Wednesday. What day of the week was 1 January 2026?",
+     "o": [
+      "Thursday",
+      "Tuesday",
+      "Friday",
+      "Wednesday"
+     ],
+     "a": 0,
+     "e": "2025 is not a leap year: 365 days = 52 weeks + 1 odd day. So the day moves 1 forward: Wednesday → Thursday.",
+     "ml": "2025 leap year അല്ല; 1 odd day. Wednesday + 1 = Thursday.",
+     "w": [
+      "",
+      "The day moves forward, not back.",
+      "Friday needs 2 odd days (a leap year).",
+      "The same day would need a year of exactly 52 weeks."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Syllogism",
+     "q": "Statements: Some cats are dogs. All dogs are rats. Conclusions: I. Some cats are rats. II. All rats are cats.",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+     ],
+     "a": 0,
+     "e": "The cats that are dogs are also rats, so some cats are rats (I follows). Nothing says all rats are cats (II does not follow).",
+     "ml": "Dogs ആയ cats എല്ലാം rats ആണ്, അതിനാൽ I ശരി. II-ന് തെളിവില്ല.",
+     "w": [
+      "",
+      "II does not follow; some rats may not be cats.",
+      "II does not follow.",
+      "I does follow through the dogs."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the synonym of ELOQUENT.",
+     "o": [
+      "Silent",
+      "Fluent",
+      "Rude",
+      "Shy"
+     ],
+     "a": 1,
+     "e": "Eloquent means speaking well and fluently.",
+     "ml": "Eloquent = വാക്ചാതുര്യമുള്ള (fluent).",
+     "w": [
+      "Silent is nearly the opposite.",
+      "",
+      "Rude means impolite.",
+      "Shy means timid."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Choose the antonym of TIMID.",
+     "o": [
+      "Shy",
+      "Fearful",
+      "Meek",
+      "Bold"
+     ],
+     "a": 3,
+     "e": "Timid means shy and easily afraid; its opposite is bold.",
+     "ml": "Timid = ഭീരുവായ. Opposite: bold = ധൈര്യമുള്ള.",
+     "w": [
+      "Shy is a synonym.",
+      "Fearful is a synonym.",
+      "Meek is close in meaning.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idioms",
+     "q": "What does the idiom 'to be in hot water' mean?",
+     "o": [
+      "To have a warm bath",
+      "To be very angry",
+      "To be in trouble",
+      "To feel feverish"
+     ],
+     "a": 2,
+     "e": "'To be in hot water' means to be in trouble.",
+     "ml": "In hot water = കുഴപ്പത്തിൽ പെടുക.",
+     "w": [
+      "That is the literal meaning, not the idiom.",
+      "Being angry is a different idiom ('hot-headed').",
+      "",
+      "Not about health."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Voice",
+     "q": "Change to passive voice: 'The boys are playing football.'",
+     "o": [
+      "Football was being played by the boys.",
+      "Football is played by the boys.",
+      "Football is being played by the boys.",
+      "Football has been played by the boys."
+     ],
+     "a": 2,
+     "e": "Present continuous active becomes is/are being + past participle: Football is being played by the boys.",
+     "ml": "Present continuous passive-ൽ is being + past participle (played) വരും.",
+     "w": [
+      "'Was being' is past continuous.",
+      "'Is played' is simple present; 'being' is missing.",
+      "",
+      "'Has been' is present perfect."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Spelling",
+     "q": "Which of these words is spelt correctly?",
+     "o": [
+      "Occurence",
+      "Occurrence",
+      "Ocurrence",
+      "Occurrance"
+     ],
+     "a": 1,
+     "e": "The correct spelling is Occurrence: double c, double r, ending -ence.",
+     "ml": "ശരി: Occurrence — cc, rr, -ence.",
+     "w": [
+      "It needs a double r.",
+      "",
+      "It needs a double c.",
+      "It ends in -ence, not -ance."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Which Chola king built the Brihadeeswara Temple at Thanjavur?",
+     "o": [
+      "Rajendra I",
+      "Karikala",
+      "Vijayalaya",
+      "Rajaraja I"
+     ],
+     "a": 3,
+     "e": "Rajaraja Chola I built the Brihadeeswara (Rajarajeswaram) Temple at Thanjavur, completed around 1010 CE.",
+     "ml": "Rajaraja Chola I ആണ് Thanjavur Brihadeeswara ക്ഷേത്രം പണിതത് (ഏകദേശം 1010 CE).",
+     "w": [
+      "Rajendra I (his son) built Gangaikonda Cholapuram.",
+      "Karikala was an early Chola king (Kallanai dam).",
+      "Vijayalaya founded the later (imperial) Chola line.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "The Right to Property was removed from the Fundamental Rights by which Constitutional Amendment?",
+     "o": [
+      "42nd Amendment",
+      "44th Amendment",
+      "52nd Amendment",
+      "61st Amendment"
+     ],
+     "a": 1,
+     "e": "The 44th Amendment (1978) removed the Right to Property from Fundamental Rights. It is now a legal right under Article 300A.",
+     "ml": "44-ാം Amendment (1978). ഇപ്പോൾ Article 300A പ്രകാരം legal right മാത്രം.",
+     "w": [
+      "42nd (1976) added 'Socialist' and 'Secular' to the Preamble.",
+      "",
+      "52nd (1985) brought the anti-defection law.",
+      "61st (1989) lowered the voting age to 18."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "Which channel separates the Andaman Islands from the Nicobar Islands?",
+     "o": [
+      "Ten Degree Channel",
+      "Nine Degree Channel",
+      "Eight Degree Channel",
+      "Palk Strait"
+     ],
+     "a": 0,
+     "e": "The Ten Degree Channel lies between Little Andaman and Car Nicobar.",
+     "ml": "Andaman-നും Nicobar-നും ഇടയിൽ Ten Degree Channel.",
+     "w": [
+      "",
+      "Nine Degree Channel separates Minicoy from the main Lakshadweep islands.",
+      "Eight Degree Channel separates Minicoy from the Maldives.",
+      "Palk Strait separates India from Sri Lanka."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Physics",
+     "q": "Which colour of visible light has the longest wavelength?",
+     "o": [
+      "Violet",
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "a": 3,
+     "e": "In the visible spectrum, red has the longest wavelength and violet the shortest.",
+     "ml": "ദൃശ്യപ്രകാശത്തിൽ red-ന് ഏറ്റവും കൂടിയ wavelength, violet-ന് ഏറ്റവും കുറഞ്ഞത്.",
+     "w": [
+      "Violet has the shortest wavelength.",
+      "Blue has a short wavelength.",
+      "Green is in the middle.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Chemistry",
+     "q": "Which element has the chemical symbol K?",
+     "o": [
+      "Krypton",
+      "Potassium",
+      "Calcium",
+      "Phosphorus"
+     ],
+     "a": 1,
+     "e": "K comes from the Latin name Kalium, which is potassium.",
+     "ml": "K എന്ന symbol Potassium-ന്റേതാണ് (Latin പേര്: Kalium).",
+     "w": [
+      "Krypton is Kr.",
+      "",
+      "Calcium is Ca.",
+      "Phosphorus is P."
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "The price of a shirt rose from ₹400 to ₹460. What is the percentage increase?",
+     "o": [
+      "12%",
+      "60%",
+      "15%",
+      "13%"
+     ],
+     "a": 2,
+     "e": "Increase = 460 − 400 = 60. Percentage = 60/400 × 100 = 15%.",
+     "ml": "വർദ്ധന 60. പഴയ വില base: 60/400 × 100 = 15%.",
+     "w": [
+      "Calculation slip.",
+      "60 is the increase in rupees, not the percentage.",
+      "",
+      "About 13% uses ₹460 as base; use the old price ₹400."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "A man buys a cycle for ₹2,500 and sells it for ₹2,200. What is his loss percent?",
+     "o": [
+      "10%",
+      "12%",
+      "13.6%",
+      "15%"
+     ],
+     "a": 1,
+     "e": "Loss = 2,500 − 2,200 = 300. Loss% = 300/2,500 × 100 = 12%.",
+     "ml": "Loss 300. Cost price base ആക്കി: 300/2,500 × 100 = 12%.",
+     "w": [
+      "Calculation slip.",
+      "",
+      "This uses the selling price as base; use the cost price.",
+      "Too much."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Simple interest",
+     "q": "Find the simple interest on ₹7,500 at 6% per annum for 4 years.",
+     "o": [
+      "₹2,400",
+      "₹450",
+      "₹1,800",
+      "₹1,500"
+     ],
+     "a": 2,
+     "e": "SI = P × R × T / 100 = 7,500 × 6 × 4 / 100 = ₹1,800.",
+     "ml": "SI = P × R × T / 100 എന്ന formula: 7,500 × 6 × 4 / 100 = 1,800.",
+     "w": [
+      "Too much; check the rate.",
+      "₹450 is the interest for one year only.",
+      "",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Average",
+     "q": "Find the average of 12, 18, 25, 31 and 39.",
+     "o": [
+      "24",
+      "26",
+      "31",
+      "25"
+     ],
+     "a": 3,
+     "e": "Sum = 12 + 18 + 25 + 31 + 39 = 125. Average = 125 ÷ 5 = 25.",
+     "ml": "ആകെ 125. 5 കൊണ്ട് ഹരിച്ചാൽ average 25.",
+     "w": [
+      "Calculation slip; the sum is 125.",
+      "Too much.",
+      "31 is just one of the numbers.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "₹1,800 is divided between A and B in the ratio 4 : 5. What is B's share?",
+     "o": [
+      "₹800",
+      "₹900",
+      "₹1,000",
+      "₹1,200"
+     ],
+     "a": 2,
+     "e": "Total parts = 4 + 5 = 9. One part = 1,800 ÷ 9 = 200. B's share = 5 × 200 = ₹1,000.",
+     "ml": "ആകെ 9 parts, ഒരു part 200. B-ക്ക് 5 parts = 1,000.",
+     "w": [
+      "₹800 is A's share.",
+      "That is half; the ratio is not equal.",
+      "",
+      "Too much."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series",
+     "q": "Find the next number: 3, 7, 15, 31, 63, ?",
+     "o": [
+      "125",
+      "127",
+      "126",
+      "95"
+     ],
+     "a": 1,
+     "e": "Each term = previous × 2 + 1. 63 × 2 + 1 = 127.",
+     "ml": "ഓരോ സംഖ്യയും × 2 + 1. 63 × 2 + 1 = 127.",
+     "w": [
+      "63 × 2 − 1 = 125; the rule adds 1.",
+      "",
+      "63 × 2 = 126; you forgot + 1.",
+      "The gaps double (4, 8, 16, 32), so the next gap is 64, not 32."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If GOLD is coded as JROG, how is SILK coded?",
+     "o": [
+      "VLNO",
+      "UKNM",
+      "VLON",
+      "TJML"
+     ],
+     "a": 2,
+     "e": "Each letter moves 3 steps forward: G→J, O→R, L→O, D→G. So S→V, I→L, L→O, K→N = VLON.",
+     "ml": "ഓരോ letter-ഉം 3 സ്ഥാനം മുന്നോട്ട്. SILK → VLON.",
+     "w": [
+      "The last two letters are swapped.",
+      "Letters moved only 2 steps.",
+      "",
+      "Letters moved only 1 step."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Blood relation",
+     "q": "A is the brother of B. B is the daughter of C. C is the husband of D. How is A related to D?",
+     "o": [
+      "Son",
+      "Brother",
+      "Husband",
+      "Nephew"
+     ],
+     "a": 0,
+     "e": "C is D's husband, so B (C's daughter) is D's child too. A is B's brother, so A is D's son.",
+     "ml": "C, D-യുടെ ഭർത്താവ്. B അവരുടെ മകൾ. A, B-യുടെ സഹോദരൻ, അതിനാൽ A, D-യുടെ മകൻ.",
+     "w": [
+      "",
+      "A is B's brother, not D's.",
+      "C is D's husband, not A.",
+      "A is D's own child, not a nephew."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Suresh walks 7 km south, turns left and walks 4 km, then turns left again and walks 7 km. Where is Suresh now from the starting point?",
+     "o": [
+      "4 km West",
+      "4 km East",
+      "7 km North",
+      "11 km East"
+     ],
+     "a": 1,
+     "e": "Facing south, a left turn faces east: 4 km east. The next left turn faces north: 7 km north cancels the 7 km south. So 4 km east of the start.",
+     "ml": "South-ലേക്ക് പോകുമ്പോൾ left = East. പിന്നെ left = North. 7 km south-ഉം 7 km north-ഉം cancel. ബാക്കി 4 km East.",
+     "w": [
+      "Facing south, left is east, not west.",
+      "",
+      "The 7 km north cancels the 7 km south.",
+      "Distances should not simply be added."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one out: 8, 27, 100, 125",
+     "o": [
+      "8",
+      "27",
+      "100",
+      "125"
+     ],
+     "a": 2,
+     "e": "8 = 2³, 27 = 3³ and 125 = 5³ are cubes. 100 is not a cube (it is 10²).",
+     "ml": "8, 27, 125 cube numbers ആണ്. 100 cube അല്ല (10²).",
+     "w": [
+      "8 = 2³, a cube.",
+      "27 = 3³, a cube.",
+      "",
+      "125 = 5³, a cube."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the synonym of VIVID.",
+     "o": [
+      "Bright",
+      "Dull",
+      "Faint",
+      "Plain"
+     ],
+     "a": 0,
+     "e": "Vivid means bright, clear and full of life.",
+     "ml": "Vivid = തെളിഞ്ഞ, ഉജ്ജ്വലമായ (bright).",
+     "w": [
+      "",
+      "Dull is the opposite.",
+      "Faint means not clear, the opposite.",
+      "Plain means simple."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Choose the antonym of FRUGAL.",
+     "o": [
+      "Thrifty",
+      "Careful",
+      "Simple",
+      "Extravagant"
+     ],
+     "a": 3,
+     "e": "Frugal means spending very little; its opposite is extravagant (spending too much).",
+     "ml": "Frugal = മിതവ്യയമുള്ള. Opposite: extravagant = ധൂർത്തുള്ള.",
+     "w": [
+      "Thrifty is a synonym.",
+      "Careful (with money) is close in meaning.",
+      "Simple is near in meaning, not opposite.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "The match was called ___ because of the heavy rain.",
+     "o": [
+      "off",
+      "up",
+      "out",
+      "on"
+     ],
+     "a": 0,
+     "e": "'Call off' means to cancel.",
+     "ml": "Call off = റദ്ദാക്കുക (cancel).",
+     "w": [
+      "",
+      "'Call up' means to phone or summon.",
+      "'Call out' means to shout or criticise.",
+      "'Call on' means to visit."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the error: 'My uncle gave me (A) / a very useful advice (B) / before the exam. (C) / No error (D)'",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 1,
+     "e": "'Advice' is uncountable, so 'a' cannot be used. Say 'very useful advice' or 'a very useful piece of advice'.",
+     "ml": "Advice uncountable noun ആണ്; 'a' ചേർക്കാൻ പാടില്ല.",
+     "w": [
+      "Part A is correct.",
+      "",
+      "Part C is correct.",
+      "There is an error in part B."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One word substitution",
+     "q": "A person who loves mankind and works for the good of others is called a:",
+     "o": [
+      "Philanthropist",
+      "Misanthrope",
+      "Philatelist",
+      "Pessimist"
+     ],
+     "a": 0,
+     "e": "A philanthropist loves mankind and helps others, often by giving money.",
+     "ml": "Philanthropist = മനുഷ്യസ്നേഹി.",
+     "w": [
+      "",
+      "A misanthrope hates mankind.",
+      "A philatelist collects stamps.",
+      "A pessimist always expects the worst."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who was the first Governor-General of Bengal?",
+     "o": [
+      "Robert Clive",
+      "Lord Cornwallis",
+      "Warren Hastings",
+      "Lord Wellesley"
+     ],
+     "a": 2,
+     "e": "Warren Hastings became the first Governor-General of Bengal under the Regulating Act of 1773.",
+     "ml": "1773-ലെ Regulating Act പ്രകാരം Warren Hastings ബംഗാളിലെ ആദ്യ Governor-General ആയി.",
+     "w": [
+      "Clive was Governor of Bengal, not Governor-General.",
+      "Cornwallis came later (1786).",
+      "",
+      "Wellesley came later (1798)."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "Which Schedule of the Indian Constitution lists the recognised languages of India?",
+     "o": [
+      "Seventh Schedule",
+      "Eighth Schedule",
+      "Ninth Schedule",
+      "Tenth Schedule"
+     ],
+     "a": 1,
+     "e": "The Eighth Schedule lists the languages; there are 22 languages in it now.",
+     "ml": "എട്ടാം Schedule-ൽ 22 ഭാഷകൾ ഉണ്ട്.",
+     "w": [
+      "Seventh Schedule has the Union, State and Concurrent lists.",
+      "",
+      "Ninth Schedule protects certain laws (like land reforms) from court review.",
+      "Tenth Schedule is the anti-defection law."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "Which is the longest river of peninsular India?",
+     "o": [
+      "Krishna",
+      "Kaveri",
+      "Mahanadi",
+      "Godavari"
+     ],
+     "a": 3,
+     "e": "The Godavari, about 1,465 km long, is the longest river of peninsular India. It rises at Trimbakeshwar in Maharashtra.",
+     "ml": "ഉപദ്വീപിയ ഇന്ത്യയിലെ ഏറ്റവും നീളമുള്ള നദി ഗോദാവരി (ഏകദേശം 1,465 km). ഉത്ഭവം Trimbakeshwar, Maharashtra.",
+     "w": [
+      "Krishna is the second longest.",
+      "Kaveri is shorter.",
+      "Mahanadi is shorter.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Biology",
+     "q": "Which part of a plant cell contains chlorophyll?",
+     "o": [
+      "Mitochondria",
+      "Nucleus",
+      "Chloroplast",
+      "Vacuole"
+     ],
+     "a": 2,
+     "e": "Chlorophyll is found in chloroplasts, where photosynthesis takes place.",
+     "ml": "Chlorophyll chloroplast-ൽ ആണ്. അവിടെയാണ് photosynthesis നടക്കുന്നത്.",
+     "w": [
+      "Mitochondria release energy (respiration).",
+      "The nucleus controls the cell and holds DNA.",
+      "",
+      "The vacuole stores water and cell sap."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Economy",
+     "q": "In which year was the Reserve Bank of India nationalised?",
+     "o": [
+      "1935",
+      "1949",
+      "1969",
+      "1950"
+     ],
+     "a": 1,
+     "e": "RBI was set up on 1 April 1935 and nationalised on 1 January 1949.",
+     "ml": "1935-ൽ സ്ഥാപിച്ചു; 1949 ജനുവരി 1-ന് ദേശസാൽക്കരിച്ചു.",
+     "w": [
+      "1935 is the year RBI was set up.",
+      "",
+      "1969 is when 14 commercial banks were nationalised.",
+      "1950 is when the Constitution came into force."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "title": "Daily mock",
