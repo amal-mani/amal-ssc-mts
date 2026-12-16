@@ -23,8 +23,13 @@ jobs:
           gradle-version: '8.9'
       - name: Build APK
         working-directory: android
+        env:
+          APP_KEY_B64: ${{ secrets.APP_KEY_B64 }}
+          APP_KEY_PASS: ${{ secrets.APP_KEY_PASS }}
         run: |
           set -o pipefail
+          # a private signing key in the repo's Actions secrets wins; without it the old key in the repo is used
+          if [ -n "$APP_KEY_B64" ]; then echo "$APP_KEY_B64" | base64 -d > "$RUNNER_TEMP/app-key.p12"; export APP_KEY_FILE="$RUNNER_TEMP/app-key.p12"; fi
           gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee ../build-android.log
       - run: cp android/app/build/outputs/apk/release/app-release.apk MTS-Study.apk
       - uses: actions/upload-artifact@v4

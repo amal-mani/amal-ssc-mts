@@ -12,11 +12,13 @@ android {
     signingConfigs {
         app {
             // Fixed key so each new version installs over the old one.
-            storeFile file('mts-study.p12')
+            // APP_KEY_FILE and APP_KEY_PASS come from the repo's Actions secrets once a private key is set;
+            // until then the old key in the repo is used, so nothing changes for the installed app.
+            storeFile file(System.getenv('APP_KEY_FILE') ?: 'mts-study.p12')
             storeType 'pkcs12'
-            storePassword 'mtsstudy'
+            storePassword System.getenv('APP_KEY_FILE') ? System.getenv('APP_KEY_PASS') : 'mtsstudy'
             keyAlias 'mts'
-            keyPassword 'mtsstudy'
+            keyPassword System.getenv('APP_KEY_FILE') ? System.getenv('APP_KEY_PASS') : 'mtsstudy'
         }
     }
     buildTypes {
