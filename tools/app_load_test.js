@@ -29,6 +29,7 @@ try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.query
  if(dkey==='2026-12-16'){R.chain=[unlocked(findL('GA5')),(st.course.GA4=true,unlocked(findL('GA5')))];delete st.course.GA4}}
 const aid=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&TOP.lessons[l.id]&&TOP.lessons[l.id].story&&unlocked(l))[0]||{}).id;
 if(aid){auPlay([aid]);const k=LS.list.findIndex(x=>x.mark===aid);R.auList=LS.list.length;R.auBefore=!!st.course[aid];LS.i=k;lsBar();R.auPassed=k>0&&!R.auBefore&&!!st.course[aid]&&!!st.heard[aid];R.auId=aid;lsCmd('stop')}
+try{R.dayFn=typeof dayCheck==='function'&&dayNow()===dkey;const SP=Storage.prototype,so=SP.setItem;SP.setItem=function(k,v){if(k==='amalMts')throw new Error('full');return so.call(this,k,v)};save();SP.setItem=so;R.saveWarn=!!document.getElementById('saveWarn')}catch(e){R.saveErr=String(e)}
 }catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
 `+html.slice(end);
 function run(day,seed){return new Promise(res=>{const errs=[];const vc=new VirtualConsole();
@@ -59,6 +60,8 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
   if(day==='2026-12-15'&&(!R.auFirstOpen||(R.auDayLocked||[]).length))P.push(day+': restart day: classes Locked on a fresh start: '+(R.auDayLocked||[]).join(','));
   if(R.chain&&!(R.chain[0]===false&&R.chain[1]===true))P.push(day+': pass-to-unlock chain broken inside the new plan: '+JSON.stringify(R.chain));
+  if(!R.dayFn)P.push(day+': new-day check is missing or reads the wrong date');
+  if(!R.saveWarn)P.push(day+': a failed save showed no warning'+(R.saveErr?': '+R.saveErr:''));
   if(R.sm&&!(R.studyOn&&R.studyOff))P.push(day+': test-in-progress mark for holding pop-ups was not set and cleared');
   if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not passed');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));

@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-16-new-day-storage",
+   "date": "16 Dec 2026",
+   "title": "📅 Today always shows today, and your progress always has room to save",
+   "text": "Update the app to get this. If the app stays open overnight, it now moves to the new day by itself the next time you look at it, but never in the middle of a test or a question. The app's saved copy of the classes and news no longer fills the phone's small store for progress, and if a save ever fails you see a red message instead of losing progress quietly. The daily mocks for 11 and 12 December are in too."
+  },
+  {
    "id": "2026-12-16-call-pause",
    "date": "16 Dec 2026",
    "title": "📞 Class pauses for a phone call, and no quiz pop-ups while you study",

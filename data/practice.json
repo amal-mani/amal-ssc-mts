@@ -1626,6 +1626,818 @@
    ]
   },
   {
+   "date": "2026-12-12",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Time and work",
+     "q": "A can do a piece of work in 20 days and B can do it in 30 days. They work together for 6 days and then A leaves. In how many more days will B finish the remaining work?",
+     "o": [
+      "12 days",
+      "18 days",
+      "10 days",
+      "15 days"
+     ],
+     "a": 3,
+     "e": "One day's work of A + B = 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12. In 6 days they finish 6 × 1/12 = 1/2 of the work. Remaining work = 1/2. B does 1/30 per day, so B needs (1/2) ÷ (1/30) = 15 days.",
+     "ml": "A + B ഒരു ദിവസം 1/12 work. 6 ദിവസം കൊണ്ട് 1/2 work തീരും. ബാക്കി 1/2, B ഒറ്റയ്ക്ക്: 1/2 × 30 = 15 days.",
+     "w": [
+      "12 days is the time A and B take together for the whole work.",
+      "18 days would leave more than half the work for B; only half is left.",
+      "10 days is what A alone would need for the remaining half; but A has left.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Simple interest",
+     "q": "On what principal will the simple interest be ₹1,440 in 3 years at 8% per annum?",
+     "o": [
+      "₹6,000",
+      "₹5,760",
+      "₹4,800",
+      "₹7,200"
+     ],
+     "a": 0,
+     "e": "P = (SI × 100) ÷ (R × T) = (1,440 × 100) ÷ (8 × 3) = 1,44,000 ÷ 24 = ₹6,000. Check: 6,000 × 8 × 3 ÷ 100 = ₹1,440.",
+     "ml": "Principal = SI × 100 ÷ (Rate × Time) = 1,440 × 100 ÷ 24 = ₹6,000.",
+     "w": [
+      "",
+      "On ₹5,760 the SI would be only ₹1,382.40.",
+      "On ₹4,800 the SI would be only ₹1,152.",
+      "On ₹7,200 the SI would be ₹1,728, more than ₹1,440."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and distance",
+     "q": "A man travels from town A to town B at 40 km/h and comes back by the same road at 60 km/h. What is his average speed for the whole journey?",
+     "o": [
+      "50 km/h",
+      "52 km/h",
+      "48 km/h",
+      "45 km/h"
+     ],
+     "a": 2,
+     "e": "When the same distance is covered at two speeds, average speed = 2xy ÷ (x + y) = (2 × 40 × 60) ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h. Check with 120 km each way: 3 h + 2 h = 5 h for 240 km, so 240 ÷ 5 = 48 km/h.",
+     "ml": "ഒരേ distance രണ്ട് speed-ൽ പോയാൽ average speed = 2xy ÷ (x + y) = 2 × 40 × 60 ÷ 100 = 48 km/h. സാധാരണ average (50) എടുക്കരുത്.",
+     "w": [
+      "50 km/h is the simple average of 40 and 60; he spends more time at the slower speed.",
+      "52 km/h is too high; the slower trip takes longer, so the answer is below 50.",
+      "",
+      "45 km/h is too low; check with 120 km each way: 240 km in 5 hours."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Number system",
+     "q": "What is the unit digit of 7 raised to the power 35 (7³⁵)?",
+     "o": [
+      "7",
+      "3",
+      "9",
+      "1"
+     ],
+     "a": 1,
+     "e": "Unit digits of powers of 7 repeat in a cycle of 4: 7¹ → 7, 7² → 9, 7³ → 3, 7⁴ → 1. Divide 35 by 4: remainder 3. So the unit digit of 7³⁵ is the same as that of 7³, which is 3.",
+     "ml": "7-ന്റെ powers-ൽ unit digit 7, 9, 3, 1 എന്ന് 4-ന്റെ cycle. 35 ÷ 4 remainder 3. അതുകൊണ്ട് 7³ പോലെ = 3.",
+     "w": [
+      "7 is the unit digit when the remainder is 1.",
+      "",
+      "9 is the unit digit when the remainder is 2.",
+      "1 is the unit digit when the power is a multiple of 4."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Mensuration",
+     "q": "A rectangular field is 45 m long and 32 m wide. What is the cost of fencing it all around at ₹12 per metre?",
+     "o": [
+      "₹1,540",
+      "₹17,280",
+      "₹924",
+      "₹1,848"
+     ],
+     "a": 3,
+     "e": "Fencing goes round the field, so use the perimeter. Perimeter = 2 × (45 + 32) = 2 × 77 = 154 m. Cost = 154 × 12 = ₹1,848.",
+     "ml": "Fencing-ന് perimeter വേണം: 2 × (45 + 32) = 154 m. Cost = 154 × 12 = ₹1,848.",
+     "w": [
+      "This is 154 × 10; the rate is ₹12 per metre.",
+      "This uses the area (1,440 sq m) instead of the perimeter.",
+      "This is 77 × 12; the sum of length and breadth must be doubled.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "In a certain code, ROSE is written as 57 (R = 18, O = 15, S = 19, E = 5). Using the same rule, how will LILY be written?",
+     "o": [
+      "56",
+      "59",
+      "58",
+      "57"
+     ],
+     "a": 2,
+     "e": "Each letter is replaced by its position in the alphabet and the values are added. ROSE = 18 + 15 + 19 + 5 = 57. LILY = L(12) + I(9) + L(12) + Y(25) = 58.",
+     "ml": "Letter-ന്റെ alphabet position കൂട്ടണം. L = 12, I = 9, L = 12, Y = 25. 12 + 9 + 12 + 25 = 58.",
+     "w": [
+      "56 is an addition slip; 12 + 9 + 12 + 25 = 58.",
+      "59 is an addition slip; check Y = 25.",
+      "",
+      "57 is the code of ROSE, not LILY."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Blood relation",
+     "q": "A is the mother of B. B is the sister of C. D is the son of C. How is A related to D?",
+     "o": [
+      "Grandmother",
+      "Mother",
+      "Aunt",
+      "Sister"
+     ],
+     "a": 0,
+     "e": "B and C are sister and sibling, so A, the mother of B, is also the mother of C. D is the son of C. The mother of one's parent is one's grandmother. So A is D's grandmother.",
+     "ml": "A = B-യുടെയും C-യുടെയും അമ്മ. D = C-യുടെ മകൻ. അച്ഛന്റെയോ അമ്മയുടെയോ അമ്മ = Grandmother.",
+     "w": [
+      "",
+      "A is the mother of C, not of D.",
+      "B, not A, could be D's aunt.",
+      "A is two generations above D, so not a sister."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "One morning, soon after sunrise, Ravi was standing facing a pole. The shadow of the pole fell exactly to his right. Which direction was he facing?",
+     "o": [
+      "North",
+      "South",
+      "East",
+      "West"
+     ],
+     "a": 1,
+     "e": "In the morning the sun is in the east, so shadows fall towards the west. The shadow is on Ravi's right, so his right hand points west. A person whose right side is west is facing south.",
+     "ml": "രാവിലെ സൂര്യൻ east-ൽ, shadow west-ലേക്ക് വീഴും. Shadow വലതുവശത്ത് = വലത് west. വലത് west ആണെങ്കിൽ മുഖം South-ലേക്ക്.",
+     "w": [
+      "Facing north, his right side would be east, but the morning shadow falls to the west.",
+      "",
+      "Facing east, he would face the sun and the shadow would fall behind him.",
+      "Facing west, the shadow would fall in front of him."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series",
+     "q": "Find the next number in the series: 7, 12, 22, 42, 82, ?",
+     "o": [
+      "160",
+      "122",
+      "164",
+      "162"
+     ],
+     "a": 3,
+     "e": "The differences double each time: +5, +10, +20, +40, so the next is +80. 82 + 80 = 162. (Also, each term × 2 − 2 gives the next: 82 × 2 − 2 = 162.)",
+     "ml": "വ്യത്യാസങ്ങൾ 5, 10, 20, 40 എന്ന് double ആകുന്നു. അടുത്തത് +80: 82 + 80 = 162. (× 2 − 2 എന്നും കാണാം.)",
+     "w": [
+      "160 is a slip; 82 + 80 = 162.",
+      "122 adds 40 again; the difference must double to 80.",
+      "164 is 82 × 2; you must also subtract 2.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Analogy",
+     "q": "5 : 125 :: 7 : ?",
+     "o": [
+      "343",
+      "49",
+      "210",
+      "294"
+     ],
+     "a": 0,
+     "e": "125 is the cube of 5 (5 × 5 × 5). In the same way, the cube of 7 is 7 × 7 × 7 = 343.",
+     "ml": "125 = 5-ന്റെ cube. അതുപോലെ 7-ന്റെ cube = 7 × 7 × 7 = 343.",
+     "w": [
+      "",
+      "49 is the square of 7; the pair uses the cube.",
+      "210 is 7 × 30; it does not follow the pattern.",
+      "294 is 7² × 6; it does not follow the pattern."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Choose the word closest in meaning to ABANDON.",
+     "o": [
+      "Keep",
+      "Desert",
+      "Protect",
+      "Gather"
+     ],
+     "a": 1,
+     "e": "Abandon means to leave someone or something completely and not come back. Desert (as a verb) has the same meaning.",
+     "ml": "Abandon = ഉപേക്ഷിച്ചു പോകുക. Desert (verb) = അതേ അർത്ഥം.",
+     "w": [
+      "Keep is nearly the opposite of abandon.",
+      "",
+      "Protect means to keep safe, not to leave.",
+      "Gather means to bring together."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "The two brothers look so ___ that people often mix them up.",
+     "o": [
+      "like",
+      "likely",
+      "liking",
+      "alike"
+     ],
+     "a": 3,
+     "e": "'Alike' means similar to each other and is used after verbs like look or be: They look alike. 'Like' needs an object after it (They look like each other).",
+     "ml": "'Look alike' = ഒരുപോലെ കാണുക. 'Like' ഉപയോഗിച്ചാൽ ശേഷം object വേണം (look like their father).",
+     "w": [
+      "'Like' needs an object after it, such as 'look like each other'.",
+      "'Likely' means probable; it does not fit here.",
+      "'Liking' means fondness; it is a noun.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idioms",
+     "q": "Choose the correct meaning of the idiom: To smell a rat",
+     "o": [
+      "To be afraid of small animals",
+      "To feel very hungry",
+      "To suspect that something is wrong",
+      "To clean a dirty place"
+     ],
+     "a": 2,
+     "e": "To smell a rat means to suspect that something is wrong or that someone is being dishonest. Example: When the seller refused to give a bill, I smelt a rat.",
+     "ml": "എന്തോ കള്ളത്തരം/പ്രശ്നം ഉണ്ടെന്ന് സംശയിക്കുക.",
+     "w": [
+      "The idiom is not about animals; it means to suspect a trick.",
+      "It has nothing to do with hunger.",
+      "",
+      "It has nothing to do with cleaning."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the part with an error: The captain, along with the players, (A) / are going (B) / to Delhi tomorrow. (C) / No error (D)",
+     "o": [
+      "The captain, along with the players,",
+      "are going",
+      "to Delhi tomorrow.",
+      "No error"
+     ],
+     "a": 1,
+     "e": "When two nouns are joined by 'along with', 'as well as' or 'together with', the verb agrees with the first noun. The subject is 'The captain' (singular), so: The captain, along with the players, is going to Delhi tomorrow.",
+     "ml": "'Along with', 'as well as' വന്നാൽ verb ആദ്യത്തെ noun-നോട് ചേരണം. 'The captain' singular, അതുകൊണ്ട് 'is going'.",
+     "w": [
+      "Part A is correct; the change is needed in the verb.",
+      "",
+      "'to Delhi tomorrow' is correct.",
+      "There is an error in part B."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One word substitution",
+     "q": "Words written on a tombstone in memory of the person buried there are called:",
+     "o": [
+      "Epitaph",
+      "Epigram",
+      "Elegy",
+      "Obituary"
+     ],
+     "a": 0,
+     "e": "An epitaph is a short piece of writing on a tombstone in memory of the person buried there.",
+     "ml": "ശവകുടീരത്തിലെ കല്ലിൽ എഴുതിയ ഓർമ്മക്കുറിപ്പ് = Epitaph.",
+     "w": [
+      "",
+      "An epigram is a short, witty saying.",
+      "An elegy is a sad poem written for a dead person.",
+      "An obituary is a notice of a death in a newspaper."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Kerala history",
+     "q": "Which ruler of Travancore issued the Temple Entry Proclamation in 1936?",
+     "o": [
+      "Marthanda Varma",
+      "Swathi Thirunal",
+      "Sree Chithira Thirunal",
+      "Ayilyam Thirunal"
+     ],
+     "a": 2,
+     "e": "Sree Chithira Thirunal Balarama Varma, the last ruler of Travancore, issued the Temple Entry Proclamation on 12 November 1936. It opened government-controlled temples to all Hindus, whatever their caste.",
+     "ml": "1936 November 12-ന് Sree Chithira Thirunal Balarama Varma Temple Entry Proclamation (ക്ഷേത്രപ്രവേശന വിളംബരം) ഇറക്കി.",
+     "w": [
+      "Marthanda Varma (ruled 1729–1758) built the Travancore kingdom; he lived long before 1936.",
+      "Swathi Thirunal (ruled 1829–1846) is known for music; he lived long before 1936.",
+      "",
+      "Ayilyam Thirunal ruled in the 1860s–1870s, long before 1936."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "Under which Article of the Indian Constitution can the President of India be impeached?",
+     "o": [
+      "Article 61",
+      "Article 52",
+      "Article 72",
+      "Article 356"
+     ],
+     "a": 0,
+     "e": "Article 61 lays down the procedure for impeaching the President for 'violation of the Constitution'. The charge needs a two-thirds majority of the total membership in each House of Parliament.",
+     "ml": "President-നെ impeach ചെയ്യുന്ന നടപടി Article 61-ൽ. ഓരോ House-ലും two-thirds majority വേണം.",
+     "w": [
+      "",
+      "Article 52 says there shall be a President of India.",
+      "Article 72 gives the President the power to pardon.",
+      "Article 356 is about President's Rule in a state."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "The Hirakud Dam is built across which river?",
+     "o": [
+      "Godavari",
+      "Krishna",
+      "Narmada",
+      "Mahanadi"
+     ],
+     "a": 3,
+     "e": "The Hirakud Dam, near Sambalpur in Odisha, is built across the Mahanadi. It is one of the longest earthen dams in the world.",
+     "ml": "Odisha-യിലെ Hirakud Dam, Mahanadi നദിയിൽ.",
+     "w": [
+      "The Godavari has dams like Polavaram, not Hirakud.",
+      "The Krishna has the Nagarjuna Sagar Dam.",
+      "The Narmada has the Sardar Sarovar Dam.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Physics",
+     "q": "Which law of motion states that for every action there is an equal and opposite reaction?",
+     "o": [
+      "Newton's first law",
+      "Newton's third law",
+      "Newton's second law",
+      "Law of gravitation"
+     ],
+     "a": 1,
+     "e": "Newton's third law of motion: to every action there is an equal and opposite reaction. Example: a rocket moves up because hot gases are pushed down.",
+     "ml": "Newton-ന്റെ third law: ഓരോ action-നും തുല്യവും എതിരുമായ reaction ഉണ്ട്. ഉദാ: rocket.",
+     "w": [
+      "The first law is the law of inertia.",
+      "",
+      "The second law says force = mass × acceleration.",
+      "The law of gravitation is about attraction between masses."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Kerala geography",
+     "q": "Which is the smallest district of Kerala by area?",
+     "o": [
+      "Wayanad",
+      "Pathanamthitta",
+      "Alappuzha",
+      "Kasaragod"
+     ],
+     "a": 2,
+     "e": "Alappuzha, about 1,415 sq km, is the smallest district of Kerala by area.",
+     "ml": "Area-യിൽ Kerala-യിലെ ഏറ്റവും ചെറിയ district = Alappuzha (ഏകദേശം 1,415 sq km).",
+     "w": [
+      "Wayanad is larger, about 2,130 sq km.",
+      "Pathanamthitta is larger, over 2,600 sq km.",
+      "",
+      "Kasaragod is larger, about 1,990 sq km."
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Simple interest",
+     "q": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+     "o": [
+      "8%",
+      "12.5%",
+      "10%",
+      "16%"
+     ],
+     "a": 1,
+     "e": "If the sum doubles, interest = principal (P). SI = P × R × T / 100, so P = P × R × 8 / 100. R = 100/8 = 12.5%.",
+     "ml": "Sum double ആകുമ്പോൾ interest = principal. R = 100 / 8 = 12.5%.",
+     "w": [
+      "8 is the number of years, not the rate.",
+      "",
+      "10% would take 10 years to double the sum.",
+      "16% would double the sum in 6.25 years."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "A shopkeeper gives two successive discounts of 25% and 20% on an article. What is the single equivalent discount?",
+     "o": [
+      "45%",
+      "35%",
+      "42%",
+      "40%"
+     ],
+     "a": 3,
+     "e": "Take marked price 100. After 25% off: 75. After 20% off 75: 75 − 15 = 60. Total discount = 100 − 60 = 40%. (Shortcut: 25 + 20 − 25×20/100 = 40%.)",
+     "ml": "Marked price 100 എടുക്കുക: 25% കുറച്ചാൽ 75, പിന്നെ 20% കുറച്ചാൽ 60. Discount = 40%. Successive discount നേരിട്ട് കൂട്ടരുത്.",
+     "w": [
+      "45% is 25 + 20 added directly; successive discounts cannot be added.",
+      "Calculation slip.",
+      "Calculation slip.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "The ratio of the present ages of Anu and Binu is 2 : 3. After 5 years, the ratio will be 3 : 4. What is Anu's present age?",
+     "o": [
+      "10 years",
+      "15 years",
+      "12 years",
+      "8 years"
+     ],
+     "a": 0,
+     "e": "Let ages be 2x and 3x. (2x + 5)/(3x + 5) = 3/4 → 8x + 20 = 9x + 15 → x = 5. Anu = 2 × 5 = 10 years. Check: after 5 years 15 : 20 = 3 : 4.",
+     "ml": "Ages 2x, 3x. (2x+5)/(3x+5) = 3/4 എന്ന് എടുത്താൽ x = 5. Anu = 10 years.",
+     "w": [
+      "",
+      "15 years is Binu's present age.",
+      "With 12, Binu is 18; after 5 years 17 : 23 is not 3 : 4.",
+      "With 8, Binu is 12; after 5 years 13 : 17 is not 3 : 4."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and distance",
+     "q": "A train 180 m long, running at 54 km/h, crosses a platform in 20 seconds. What is the length of the platform?",
+     "o": [
+      "150 m",
+      "300 m",
+      "120 m",
+      "100 m"
+     ],
+     "a": 2,
+     "e": "Speed = 54 × 5/18 = 15 m/s. Distance in 20 s = 15 × 20 = 300 m. This is train + platform, so platform = 300 − 180 = 120 m.",
+     "ml": "54 km/h = 15 m/s (× 5/18). 20 seconds-ൽ 300 m. ഇത് train + platform length. Platform = 300 − 180 = 120 m.",
+     "w": [
+      "Calculation slip.",
+      "300 m is the train and platform together; subtract the train's 180 m.",
+      "",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Average",
+     "q": "The average of 6 numbers is 24. If one number, 39, is removed, what is the average of the remaining 5 numbers?",
+     "o": [
+      "22",
+      "21",
+      "20",
+      "23"
+     ],
+     "a": 1,
+     "e": "Total of 6 numbers = 6 × 24 = 144. After removing 39: 144 − 39 = 105. New average = 105/5 = 21.",
+     "ml": "Total = 6 × 24 = 144. 39 കുറച്ചാൽ 105. 105/5 = 21.",
+     "w": [
+      "Calculation slip.",
+      "",
+      "Calculation slip.",
+      "Calculation slip."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series",
+     "q": "What comes next in the series: 4, 9, 25, 49, 121, ?",
+     "o": [
+      "144",
+      "196",
+      "156",
+      "169"
+     ],
+     "a": 3,
+     "e": "These are squares of prime numbers: 2², 3², 5², 7², 11². The next prime is 13, so 13² = 169.",
+     "ml": "Prime numbers-ന്റെ squares: 2², 3², 5², 7², 11². അടുത്ത prime 13, 13² = 169.",
+     "w": [
+      "144 = 12², but 12 is not a prime number.",
+      "196 = 14², but 14 is not a prime number.",
+      "156 is not a perfect square.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If COW is coded as DPX, how is HEN coded in the same way?",
+     "o": [
+      "IFO",
+      "GDM",
+      "IFN",
+      "JFO"
+     ],
+     "a": 0,
+     "e": "Each letter moves one step forward: C→D, O→P, W→X. So H→I, E→F, N→O = IFO.",
+     "ml": "ഓരോ letter-ഉം ഒരു step മുന്നോട്ട് (+1). H→I, E→F, N→O = IFO.",
+     "w": [
+      "",
+      "Each letter is moved one step backward; the code moves forward.",
+      "The last letter N was not changed.",
+      "H was moved two steps (H→J); it should move one."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd letter group: BDF, HJL, RTW, MOQ",
+     "o": [
+      "BDF",
+      "HJL",
+      "RTW",
+      "MOQ"
+     ],
+     "a": 2,
+     "e": "In BDF, HJL and MOQ each letter is 2 steps after the one before (B+2=D, D+2=F). In RTW, R+2 = T but T+3 = W. So RTW is the odd one (RTV would fit).",
+     "ml": "BDF, HJL, MOQ എന്നിവയിൽ ഓരോ letter-ഉം +2. RTW-ൽ T കഴിഞ്ഞ് +3 (W). അതുകൊണ്ട് RTW odd one.",
+     "w": [
+      "BDF follows the +2, +2 pattern.",
+      "HJL follows the +2, +2 pattern.",
+      "",
+      "MOQ follows the +2, +2 pattern."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Anil is facing north. He turns 90° clockwise and then 180° anticlockwise. Which direction is he facing now?",
+     "o": [
+      "East",
+      "West",
+      "South",
+      "North"
+     ],
+     "a": 1,
+     "e": "Facing north, 90° clockwise brings him to east. From east, 180° anticlockwise (east → north → west) brings him to west.",
+     "ml": "North-ൽ നിന്ന് 90° clockwise = East. East-ൽ നിന്ന് 180° anticlockwise = West.",
+     "w": [
+      "East is where he faces after the first turn only.",
+      "",
+      "South would be 90° clockwise from east, not 180° anticlockwise.",
+      "North would need a 90° anticlockwise turn from east."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Blood relation",
+     "q": "X is the sister of Y. Y is the son of Z. Z is the daughter of W. How is X related to W?",
+     "o": [
+      "Daughter",
+      "Niece",
+      "Sister",
+      "Granddaughter"
+     ],
+     "a": 3,
+     "e": "Y is Z's son and X is Y's sister, so X is Z's daughter. Z is W's daughter. So X is the daughter's daughter of W, that is, W's granddaughter.",
+     "ml": "X, Z-ന്റെ മകൾ. Z, W-ന്റെ മകൾ. അപ്പോൾ X, W-ന്റെ മകളുടെ മകൾ = granddaughter.",
+     "w": [
+      "Z is W's daughter; X is one generation below Z.",
+      "A niece is the daughter of one's brother or sister.",
+      "X and W are two generations apart, not siblings.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Select the most appropriate synonym of the given word: OBSTINATE",
+     "o": [
+      "Obedient",
+      "Gentle",
+      "Stubborn",
+      "Cheerful"
+     ],
+     "a": 2,
+     "e": "Obstinate means refusing to change one's opinion or behaviour. Stubborn has the same meaning.",
+     "ml": "Obstinate = പിടിവാശിയുള്ള. Stubborn എന്നതും അതുതന്നെ.",
+     "w": [
+      "Obedient is nearly the opposite.",
+      "Gentle means kind and soft, not stubborn.",
+      "",
+      "Cheerful means happy; it is not related."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Select the most appropriate antonym of the given word: AFFLUENT",
+     "o": [
+      "Poor",
+      "Wealthy",
+      "Generous",
+      "Proud"
+     ],
+     "a": 0,
+     "e": "Affluent means rich or wealthy. Its opposite is poor.",
+     "ml": "Affluent = സമ്പന്നമായ (rich). Opposite: Poor = ദരിദ്രമായ.",
+     "w": [
+      "",
+      "Wealthy is a synonym, not an antonym.",
+      "Generous means giving freely; it is not the opposite.",
+      "Proud is not related to being rich or poor."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the part with an error: This old bridge (A) / is not safe and (B) / need to be repaired soon. (C) / No error (D)",
+     "o": [
+      "This old bridge",
+      "is not safe and",
+      "need to be repaired soon.",
+      "No error"
+     ],
+     "a": 2,
+     "e": "The subject 'This old bridge' is singular, so both verbs must be singular: 'is' and 'needs'. Correct: This old bridge is not safe and needs to be repaired soon.",
+     "ml": "Subject 'This old bridge' singular ആണ്. അതുകൊണ്ട് 'need' അല്ല, 'needs' വേണം.",
+     "w": [
+      "'This old bridge' is correct.",
+      "'is not safe and' is correct.",
+      "",
+      "There is an error in part C."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "Choose the correct word: The heavy rain prevented us ___ going out.",
+     "o": [
+      "to",
+      "from",
+      "for",
+      "of"
+     ],
+     "a": 1,
+     "e": "The verb 'prevent' takes the preposition 'from' before a gerund: prevent someone from doing something.",
+     "ml": "'Prevent' കഴിഞ്ഞ് 'from' + -ing വരും: prevented us from going.",
+     "w": [
+      "'Prevent to' is wrong; use 'from' before the -ing word.",
+      "",
+      "'For' does not go with 'prevent'.",
+      "'Of' does not go with 'prevent'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idioms",
+     "q": "What does the idiom 'to turn a deaf ear' mean?",
+     "o": [
+      "To become hard of hearing",
+      "To speak very loudly",
+      "To listen very carefully",
+      "To ignore or refuse to listen to something"
+     ],
+     "a": 3,
+     "e": "'To turn a deaf ear' means to deliberately ignore a request or advice. Example: He turned a deaf ear to his doctor's advice.",
+     "ml": "മനഃപൂർവം കേട്ടില്ലെന്നു നടിക്കുക, അവഗണിക്കുക.",
+     "w": [
+      "It is not about actually losing one's hearing.",
+      "It is not about speaking loudly.",
+      "It means the opposite of listening carefully.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Polity",
+     "q": "Who administers the oath of office to the President of India?",
+     "o": [
+      "The Chief Justice of India",
+      "The Vice-President",
+      "The Prime Minister",
+      "The Speaker of the Lok Sabha"
+     ],
+     "a": 0,
+     "e": "Under Article 60, the President takes the oath before the Chief Justice of India (or, in their absence, the senior-most judge of the Supreme Court).",
+     "ml": "Article 60 പ്രകാരം President-ന് oath ചൊല്ലിക്കൊടുക്കുന്നത് Chief Justice of India.",
+     "w": [
+      "",
+      "The Vice-President is sworn in by the President, and does not administer the President's oath.",
+      "The Prime Minister takes the oath before the President.",
+      "The Speaker does not administer the President's oath."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Kerala",
+     "q": "Kuttanad, known for farming below sea level, lies mostly in which district of Kerala?",
+     "o": [
+      "Kollam",
+      "Ernakulam",
+      "Thrissur",
+      "Alappuzha"
+     ],
+     "a": 3,
+     "e": "Kuttanad, the 'Rice Bowl of Kerala', lies mostly in Alappuzha district (with parts in Kottayam and Pathanamthitta). Farmers grow rice there below sea level.",
+     "ml": "Kuttanad ('Rice Bowl of Kerala') കൂടുതലും Alappuzha ജില്ലയിൽ. കടൽനിരപ്പിനു താഴെ നെൽകൃഷി.",
+     "w": [
+      "Kollam is south of Kuttanad.",
+      "Ernakulam is north of Kuttanad.",
+      "Thrissur has Kole wetlands, not Kuttanad.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Biology",
+     "q": "Which part of the human brain controls balance and posture of the body?",
+     "o": [
+      "Cerebrum",
+      "Cerebellum",
+      "Medulla oblongata",
+      "Hypothalamus"
+     ],
+     "a": 1,
+     "e": "The cerebellum coordinates muscle movements and maintains balance and posture.",
+     "ml": "Cerebellum ആണ് ശരീരത്തിന്റെ balance-ഉം posture-ഉം നിയന്ത്രിക്കുന്നത്.",
+     "w": [
+      "The cerebrum controls thinking, memory and voluntary actions.",
+      "",
+      "The medulla oblongata controls involuntary actions like breathing and heartbeat.",
+      "The hypothalamus controls body temperature, hunger and thirst."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Which Sikh Guru founded the Khalsa in 1699?",
+     "o": [
+      "Guru Nanak Dev",
+      "Guru Arjan Dev",
+      "Guru Gobind Singh",
+      "Guru Tegh Bahadur"
+     ],
+     "a": 2,
+     "e": "Guru Gobind Singh, the tenth Sikh Guru, founded the Khalsa at Anandpur Sahib on Baisakhi day in 1699.",
+     "ml": "പത്താമത്തെ Sikh Guru ആയ Guru Gobind Singh 1699-ൽ Anandpur Sahib-ൽ Khalsa സ്ഥാപിച്ചു.",
+     "w": [
+      "Guru Nanak Dev was the first Guru and founder of Sikhism.",
+      "Guru Arjan Dev compiled the Adi Granth.",
+      "",
+      "Guru Tegh Bahadur was the ninth Guru, executed in 1675."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Geography",
+     "q": "Majuli, one of the largest river islands in the world, is in which state?",
+     "o": [
+      "Assam",
+      "West Bengal",
+      "Bihar",
+      "Arunachal Pradesh"
+     ],
+     "a": 0,
+     "e": "Majuli is a river island in the Brahmaputra in Assam. It became India's first island district in 2016.",
+     "ml": "Majuli, Brahmaputra നദിയിലെ ദ്വീപ്, Assam-ൽ. 2016-ൽ ഇന്ത്യയിലെ ആദ്യ island district ആയി.",
+     "w": [
+      "",
+      "West Bengal has the Sundarbans delta, not Majuli.",
+      "Bihar has no such island on the Brahmaputra.",
+      "The Brahmaputra enters Assam from Arunachal, but Majuli is in Assam."
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "title": "Daily mock",
    "q": [

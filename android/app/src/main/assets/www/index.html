@@ -584,14 +584,22 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
 
 /* phone app: daily data comes from GitHub; last copy is kept for offline use */
 const GH_RAW='https://raw.githubusercontent.com/amal-mani/amal-ssc-mts/main/data/';
+/* the last copy of each data file is kept in the Cache API, not in localStorage, so progress always has room to save */
+const DC='mts-data-v1';
+const cOpen=()=>{try{return window.caches?caches.open(DC):Promise.reject(0)}catch(e){return Promise.reject(0)}};
+const cacheGet=n=>cOpen().then(c=>c.match('/d/'+n)).then(r=>r?r.json():null).catch(()=>null);
+const cachePut=(n,t)=>cOpen().then(c=>c.put('/d/'+n,new Response(t,{headers:{'Content-Type':'application/json'}}))).then(()=>true).catch(()=>false);
+const lsData=n=>{try{const t=localStorage.getItem('data:'+n);return t?JSON.parse(t):null}catch(e){return null}};
 function getData(name){
-const saved=()=>{try{const t=localStorage.getItem('data:'+name);return t?JSON.parse(t):null}catch(e){return null}};
+const saved=()=>cacheGet(name).then(o=>o||lsData(name));
 const local=()=>fetch(name).then(r=>r.json());
 const wrap=o=>({json:()=>Promise.resolve(o)});
 if(name==='mocks.json')return local().then(wrap);
-return fetch(GH_RAW+name+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(o=>{try{localStorage.setItem('data:'+name,JSON.stringify(o))}catch(e){}return wrap(o)})
-.catch(()=>{const s=saved();return s?wrap(s):local().then(wrap)});
+return fetch(GH_RAW+name+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const o=JSON.parse(t);cachePut(name,t).then(ok=>{try{if(ok)localStorage.removeItem('data:'+name);else localStorage.setItem('data:'+name,t)}catch(e){}});return wrap(o)})
+.catch(()=>saved().then(s=>s?wrap(s):local().then(wrap)));
 }
+/* move old copies out of localStorage */
+try{const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('data:')===0)ks.push(k)}ks.forEach(k=>{const t=localStorage.getItem(k);if(t)cachePut(k.slice(5),t).then(ok=>{if(ok)try{localStorage.removeItem(k)}catch(e){}})})}catch(e){}
 const Q=[
 {id:'q1',s:'Quant',q:'What is 20% of 450?',o:['80','90','95','100'],a:1,e:'450 × 20 ÷ 100 = 90. Shortcut: 10% of 450 is 45, so 20% is 45 × 2 = 90.'},
 {id:'q2',s:'Quant',q:'A number is increased by 25% and becomes 150. What was the number?',o:['112','120','125','130'],a:1,e:'New = Old × 1.25. So Old = 150 ÷ 1.25 = 120.'},
@@ -712,11 +720,20 @@ const WEEK=[
 const SECS=['Quant','Reasoning','English','GA','CA'];
 const $=id=>document.getElementById(id);
 const today=new Date();const dkey=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+/* a new day while the app stays open: reload so Today shows today, but never in the middle of a test or question */
+const dayNow=()=>{const t=new Date();return new Date(t.getTime()-t.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+const dayCheck=()=>{if(dayNow()===dkey)return;for(const id of ['simBox','focusBox']){const b=document.getElementById(id);if(b&&!b.hidden)return}if(window._qOn)return;try{if(window.speechSynthesis&&speechSynthesis.speaking)return}catch(e){}location.reload()};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(dayCheck,500)});
+setInterval(()=>{if(!document.hidden)dayCheck()},5*60000);
 let st={stats:{},mistakes:[],done:{},pomo:{},fs:18};
 try{const raw=localStorage.getItem('amalMts');if(raw)st=Object.assign(st,JSON.parse(raw));}catch(e){}
 SECS.forEach(s=>{if(!st.stats[s])st.stats[s]={a:0,c:0}});
 let MOCKS=[];if(!st.myMocks)st.myMocks=[];
-const save=()=>{st._t=Date.now();try{markKeys()}catch(e){}try{localStorage.setItem('amalMts',JSON.stringify(st))}catch(e){}try{syncSoon()}catch(e){}};
+const freeLS=()=>{const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('data:')===0)ks.push(k)}ks.forEach(k=>localStorage.removeItem(k))};
+let saveWarned=false;
+const saveFail=()=>{if(saveWarned)return;saveWarned=true;try{const b=document.createElement('div');b.id='saveWarn';b.setAttribute('role','alert');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;background:#b91c1c;color:#fff;padding:12px 14px;border-radius:10px;font-size:15px;line-height:1.4';b.textContent='Your progress could not be saved on this phone because its storage for the app is full. Tell Claude so it can be fixed. Tap to close.';b.onclick=()=>b.remove();document.body.appendChild(b)}catch(e){}};
+const lsSave=()=>{const t=JSON.stringify(st);try{localStorage.setItem('amalMts',t)}catch(e){try{freeLS();localStorage.setItem('amalMts',t)}catch(e2){saveFail()}}};
+const save=()=>{st._t=Date.now();try{markKeys()}catch(e){}lsSave();try{syncSoon()}catch(e){}};
 const setFs=()=>document.documentElement.style.setProperty('--fs',st.fs+'px');setFs();
 $('bigger').onclick=()=>{st.fs=Math.min(26,st.fs+2);setFs();save()};
 $('smaller').onclick=()=>{st.fs=Math.max(14,st.fs-2);setFs();save()};
@@ -910,7 +927,7 @@ function answer(i){
   $('next').onclick=()=>{qi++;drawQ()};$('next').focus();
   $('sayE').onclick=()=>speak('The answer is '+q.o[q.a]+'. '+q.e);
 }
-function studyMark(on){try{if(window.AndroidApp&&AndroidApp.setStudying)AndroidApp.setStudying(on?Date.now()+15*60000:0)}catch(e){}}
+function studyMark(on){window._qOn=!!on;try{if(window.AndroidApp&&AndroidApp.setStudying)AndroidApp.setStudying(on?Date.now()+15*60000:0)}catch(e){}}
 function drawEnd(){studyMark(0);
   if(qctx){const pct=Math.round(score.c/set.length*100);
     if(qctx.lesson){const l=findL(qctx.lesson);const best=Math.max(pct,st.lq[l.id]||0);st.lq[l.id]=best;let msg;
@@ -3160,7 +3177,7 @@ let syBusy=false,syTimer=null,syMsg='';
 const mockOpen=()=>{const b=$('simBox');return b&&!b.hidden};
 async function syncNow(manual){if(!SY.tok||!SY.id||syBusy)return;if(mockOpen()&&!manual)return;syBusy=true;syMsg='Syncing…';drawSync();
   try{const remote=await syPull(),before=JSON.stringify(forCloud(st)),m=mergeSt(st,remote),after=JSON.stringify(forCloud(m));
-    if(after!==before&&!mockOpen()){st=m;syH=null;markKeys();try{localStorage.setItem('amalMts',JSON.stringify(st))}catch(e){}try{refreshAll();drawCurTab();drawSmart()}catch(e){}}
+    if(after!==before&&!mockOpen()){st=m;syH=null;markKeys();lsSave();try{refreshAll();drawCurTab();drawSmart()}catch(e){}}
     if(!remote||JSON.stringify(forCloud(mergeSt(remote,{})))!==after)await syPush(mockOpen()?st:m);
     SY.last=Date.now();SY.err='';syS();syMsg=''}catch(e){SY.err=String(e.message||e);syS();syMsg=''}
   syBusy=false;drawSync()}
