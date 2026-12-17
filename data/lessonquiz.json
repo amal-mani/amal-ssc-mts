@@ -9244,6 +9244,1016 @@
      "Starting north gives west at the end."
     ]
    }
+  ],
+  "English10": [
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Fill in the blank: The fresh bread smells ___ .",
+    "o": [
+     "wonderfully",
+     "wonderful",
+     "wonder",
+     "wonderingly"
+    ],
+    "a": 1,
+    "e": "smells is a linking verb here (the bread does nothing), so it takes the adjective wonderful.",
+    "ml": "smell ഇവിടെ ലിങ്കിംഗ് വെർബ്, അഡ്ജക്ടീവ് wonderful.",
+    "w": [
+     "An adverb cannot follow smell when it only describes the subject.",
+     "",
+     "wonder is a noun or verb, not a describing word.",
+     "wonderingly is an adverb meaning in a wondering way; it does not fit."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Find the error: (A) When he saw the broken fence, (B) the old farmer looked (C) very angrily. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "looked means seemed here, a linking verb, so use the adjective: looked very angry.",
+    "ml": "look = തോന്നി, ലിങ്കിംഗ്; very angry.",
+    "w": [
+     "Part A is fine.",
+     "Part B is fine.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Fill in the blank: The goalkeeper played ___ in the final and saved two penalties.",
+    "o": [
+     "well",
+     "good",
+     "goodly",
+     "more good"
+    ],
+    "a": 0,
+    "e": "played is an action; how did he play? The adverb is well.",
+    "ml": "പ്രവൃത്തി എങ്ങനെ, well; good അഡ്ജക്ടീവ്.",
+    "w": [
+     "",
+     "good is an adjective; it cannot describe the action played.",
+     "goodly is an old adjective meaning large; it does not fit.",
+     "more good is not used; the comparative of good is better."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Find the error: (A) The tailor measured (B) the cloth careful (C) before cutting it. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 1,
+    "e": "careful describes how he measured, an action, so use the adverb carefully.",
+    "ml": "എങ്ങനെ അളന്നു, carefully.",
+    "w": [
+     "Part A is fine.",
+     "",
+     "Part C is fine.",
+     "There is an error in part B."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Fill in the blank: The cool breeze kept the room ___ all afternoon.",
+    "o": [
+     "pleasure",
+     "pleasantly",
+     "more pleasantly",
+     "pleasant"
+    ],
+    "a": 3,
+    "e": "After keep + object, the word describes the object (the room), so use the adjective pleasant.",
+    "ml": "keep + object + അഡ്ജക്ടീവ്, room pleasant.",
+    "w": [
+     "pleasure is a noun.",
+     "pleasantly would describe the action, but the word describes the room.",
+     "more pleasantly is an adverb form and has no comparison here.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Fill in the blank: The lights were so dim that we could ___ see the road.",
+    "o": [
+     "hard",
+     "harder",
+     "hardly",
+     "hardest"
+    ],
+    "a": 2,
+    "e": "The meaning is almost not, which is hardly.",
+    "ml": "hardly = ഏറെക്കുറെ ഇല്ല.",
+    "w": [
+     "hard means with effort; could hard see is wrong.",
+     "harder is a comparative and needs than.",
+     "",
+     "hardest is a superlative and does not fit."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Find the error: (A) The new shopkeeper (B) greeted every customer (C) friendly. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "friendly is an adjective with no adverb form; say in a friendly way.",
+    "ml": "friendly അഡ്ജക്ടീവ്, in a friendly way.",
+    "w": [
+     "Part A is fine.",
+     "Part B is fine.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Fill in the blank: I am ___ sorry for the delay in sending the parcel.",
+    "o": [
+     "really",
+     "real",
+     "reality",
+     "realistic"
+    ],
+    "a": 0,
+    "e": "sorry is an adjective; a word before an adjective that tells how much is an adverb: really.",
+    "ml": "അഡ്ജക്ടീവിന് മുമ്പ് അഡ്വെർബ്, really sorry.",
+    "w": [
+     "",
+     "real is an adjective; real sorry is wrong in exam English.",
+     "reality is a noun.",
+     "realistic means practical and does not fit."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Find the error: (A) The tracker dog (B) sniffed the abandoned bag (C) carefully. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 3,
+    "e": "sniffed is an action done by the dog, so the adverb carefully is correct; the sentence has no error.",
+    "ml": "sniff പ്രവൃത്തി, carefully ശരി; തെറ്റില്ല.",
+    "w": [
+     "Part A is fine.",
+     "Part B is fine.",
+     "carefully is correct after an action verb.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Adjective or adverb",
+    "q": "Fill in the blank: Ramesh has not visited the gym ___ ; he says he is too busy with work.",
+    "o": [
+     "late",
+     "lately",
+     "later",
+     "latest"
+    ],
+    "a": 1,
+    "e": "The meaning is recently, which is lately, used with the present perfect.",
+    "ml": "lately = ഈയിടെ.",
+    "w": [
+     "late means not on time.",
+     "",
+     "later means after some time and does not fit has not visited.",
+     "latest is an adjective meaning newest."
+    ]
+   }
+  ],
+  "GA11": [
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "Which philosophy is associated with Adi Shankaracharya?",
+    "o": [
+     "Dvaita",
+     "Vishishtadvaita",
+     "Advaita",
+     "Shuddhadvaita"
+    ],
+    "a": 2,
+    "e": "Shankaracharya of Kalady taught Advaita: Brahman alone is real.",
+    "ml": "ശങ്കരാചാര്യർ, അദ്വൈതം.",
+    "w": [
+     "Dvaita was taught by Madhvacharya.",
+     "Vishishtadvaita was taught by Ramanuja.",
+     "",
+     "Shuddhadvaita was taught by Vallabhacharya."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "The Virashaiva (Lingayat) movement of Karnataka was started by:",
+    "o": [
+     "Basavanna",
+     "Namdev",
+     "Nimbarka",
+     "Chaitanya"
+    ],
+    "a": 0,
+    "e": "Basavanna, a minister of the Kalachuri king Bijjala in the 12th century, led it; his vachanas are in Kannada.",
+    "ml": "ബസവണ്ണ, വീരശൈവം, കന്നട വചനങ്ങൾ.",
+    "w": [
+     "",
+     "Namdev was a Varkari saint of Maharashtra.",
+     "Nimbarka taught Dvaitadvaita.",
+     "Chaitanya was a Krishna devotee of Bengal."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "In which language did Tulsidas write the Ramcharitmanas?",
+    "o": [
+     "Braj Bhasha",
+     "Awadhi",
+     "Marathi",
+     "Sanskrit"
+    ],
+    "a": 1,
+    "e": "Tulsidas wrote the Ramcharitmanas in Awadhi during the time of Akbar.",
+    "ml": "തുളസീദാസ്, അവധി.",
+    "w": [
+     "Braj Bhasha is the language of the Sursagar of Surdas.",
+     "",
+     "Marathi is the language of Tukaram and Jnaneshwar.",
+     "The Valmiki Ramayana is in Sanskrit, not the Ramcharitmanas."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "Namghars and sattras are associated with which saint?",
+    "o": [
+     "Chaitanya Mahaprabhu",
+     "Ramananda",
+     "Jnaneshwar",
+     "Shankaradeva"
+    ],
+    "a": 3,
+    "e": "Shankaradeva of Assam preached Ekasarana Dharma; namghars are prayer halls and sattras are monasteries.",
+    "ml": "ശങ്കരദേവൻ, അസം, നാംഘർ, സത്രം.",
+    "w": [
+     "Chaitanya is linked with sankirtan in Bengal.",
+     "Ramananda preached Rama bhakti in the north.",
+     "Jnaneshwar wrote the Dnyaneshwari in Marathi.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "The dargah of Khwaja Moinuddin Chishti, known as Gharib Nawaz, is at:",
+    "o": [
+     "Delhi",
+     "Fatehpur Sikri",
+     "Ajmer",
+     "Multan"
+    ],
+    "a": 2,
+    "e": "Moinuddin Chishti settled at Ajmer and began the Chishti silsila in India.",
+    "ml": "മുഈനുദ്ദീൻ ചിശ്തി, അജ്മീർ.",
+    "w": [
+     "Delhi has the dargahs of Nizamuddin Auliya and Bakhtiyar Kaki.",
+     "Fatehpur Sikri has the tomb of Salim Chishti.",
+     "",
+     "Multan was the centre of the Suhrawardi Bahauddin Zakariya."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "Which Sikh Guru founded the Khalsa in 1699?",
+    "o": [
+     "Guru Hargobind",
+     "Guru Gobind Singh",
+     "Guru Tegh Bahadur",
+     "Guru Arjan Dev"
+    ],
+    "a": 1,
+    "e": "Guru Gobind Singh founded the Khalsa on Baisakhi 1699 at Anandpur Sahib.",
+    "ml": "ഗുരു ഗോവിന്ദ് സിംഗ്, ഖാൽസ, 1699.",
+    "w": [
+     "Guru Hargobind built the Akal Takht.",
+     "",
+     "Guru Tegh Bahadur was executed in 1675.",
+     "Guru Arjan Dev compiled the Adi Granth in 1604."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "Chhatrapati Shivaji was born in 1630 at which fort?",
+    "o": [
+     "Raigad",
+     "Torna",
+     "Purandar",
+     "Shivneri"
+    ],
+    "a": 3,
+    "e": "Shivaji was born at Shivneri near Junnar in Pune district.",
+    "ml": "ശിവജി, ശിവനേരി, 1630.",
+    "w": [
+     "Raigad was his capital and the place of his coronation.",
+     "Torna was the first fort he captured, in 1646.",
+     "Purandar gave its name to the 1665 treaty with Jai Singh.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "In the Ashtapradhan of Shivaji, the Sumant was in charge of:",
+    "o": [
+     "Finance",
+     "Foreign affairs",
+     "Justice",
+     "Religious affairs"
+    ],
+    "a": 1,
+    "e": "The Sumant (Dabir) handled foreign affairs.",
+    "ml": "സുമന്ത്, വിദേശകാര്യം.",
+    "w": [
+     "Finance was the work of the Amatya.",
+     "",
+     "Justice was the work of the Nyayadhish.",
+     "Religious affairs were the work of the Panditrao."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "The Marathas were defeated in the Third Battle of Panipat (1761) by:",
+    "o": [
+     "Ahmad Shah Abdali",
+     "Nadir Shah",
+     "Aurangzeb",
+     "Nizam-ul-Mulk"
+    ],
+    "a": 0,
+    "e": "Ahmad Shah Abdali defeated the Maratha army under Sadashivrao Bhau on 14 January 1761.",
+    "ml": "മൂന്നാം പാനിപ്പത്ത്, അബ്ദാലി.",
+    "w": [
+     "",
+     "Nadir Shah invaded in 1739 (Battle of Karnal).",
+     "Aurangzeb died in 1707, long before 1761.",
+     "Baji Rao I defeated the Nizam at Palkhed in 1728."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Religious movements and Marathas",
+    "q": "The First Anglo-Maratha War came to an end with the:",
+    "o": [
+     "Treaty of Bassein",
+     "Treaty of Purandar (1665)",
+     "Treaty of Salbai",
+     "Treaty of Surat"
+    ],
+    "a": 2,
+    "e": "The Treaty of Salbai, 1782, ended the First Anglo-Maratha War; Warren Hastings was Governor-General.",
+    "ml": "ഒന്നാം യുദ്ധം, സാൽബായി, 1782.",
+    "w": [
+     "The Treaty of Bassein (1802) led to the Second war.",
+     "The 1665 Purandar treaty was between Shivaji and Jai Singh.",
+     "",
+     "The Treaty of Surat (1775) began the First war."
+    ]
+   }
+  ],
+  "CA5": [
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "After the RBI policy of 5 December 2025, the repo rate stood at:",
+    "o": [
+     "5.50%",
+     "5.25%",
+     "5.00%",
+     "6.00%"
+    ],
+    "a": 1,
+    "e": "The MPC cut the repo rate by 25 basis points to 5.25% on 5 December 2025.",
+    "ml": "റിപ്പോ 5.25%, 25 ബേസിസ് പോയിന്റ് കുറവ്.",
+    "w": [
+     "5.50% was the rate before the cut; it is now the MSF and Bank Rate.",
+     "",
+     "5.00% is the new SDF rate, not the repo rate.",
+     "The repo rate was not raised."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "The visit of Vladimir Putin to India on 4-5 December 2025 was for which India-Russia Annual Summit?",
+    "o": [
+     "21st",
+     "22nd",
+     "25th",
+     "23rd"
+    ],
+    "a": 3,
+    "e": "It was the 23rd India-Russia Annual Summit, held in New Delhi.",
+    "ml": "23-ാമത് വാർഷിക ഉച്ചകോടി; 25 വർഷം പങ്കാളിത്തത്തിന്.",
+    "w": [
+     "Not the 2025 summit number.",
+     "Not the 2025 summit number.",
+     "25 is the anniversary of the Strategic Partnership declaration, not the summit number.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "The VB-G RAM G Bill passed in the Winter Session 2025 replaces MGNREGA and guarantees how many days of rural work?",
+    "o": [
+     "100 days",
+     "150 days",
+     "125 days",
+     "120 days"
+    ],
+    "a": 2,
+    "e": "VB-G RAM G (Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin)) promises 125 days.",
+    "ml": "125 ദിവസം; പഴയ എം ജി എൻ ആർ ഇ ജി എ 2005.",
+    "w": [
+     "100 days was the MGNREGA guarantee.",
+     "Not the number in the new law.",
+     "",
+     "Not the number in the new law."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "Deepavali was added to the UNESCO Intangible Cultural Heritage list on 10 December 2025 at a session held at:",
+    "o": [
+     "Red Fort, New Delhi",
+     "UNESCO headquarters, Paris",
+     "Bharat Mandapam, New Delhi",
+     "Gateway of India, Mumbai"
+    ],
+    "a": 0,
+    "e": "The 20th session of the Intergovernmental Committee met at the Red Fort, New Delhi, 8-13 December 2025.",
+    "ml": "ചെങ്കോട്ട, 20-ാം സമ്മേളനം; ദീപാവലി 16-ാമത്തെ ഘടകം.",
+    "w": [
+     "",
+     "The 2025 session was hosted by India, not held in Paris.",
+     "Not the venue of this session.",
+     "Not the venue of this session."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "Where did the Indian Navy hold its Navy Day 2025 Operational Demonstration on 3 December 2025?",
+    "o": [
+     "Marina beach, Chennai",
+     "Shangumugham beach, Thiruvananthapuram",
+     "RK beach, Visakhapatnam",
+     "Kovalam beach, Kerala"
+    ],
+    "a": 1,
+    "e": "President Droupadi Murmu witnessed it at Shangumugham beach, Thiruvananthapuram.",
+    "ml": "ശംഖുമുഖം, തിരുവനന്തപുരം; മുഖ്യാതിഥി മുർമു.",
+    "w": [
+     "Not the 2025 venue.",
+     "",
+     "Not the 2025 venue.",
+     "Kovalam is in Thiruvananthapuram district, but the demo was at Shangumugham."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "Who became the first BJP mayor in Kerala in December 2025?",
+    "o": [
+     "K Surendran",
+     "V V Rajesh",
+     "Rajeev Chandrasekhar",
+     "V Muraleedharan"
+    ],
+    "a": 1,
+    "e": "V V Rajesh became mayor of Thiruvananthapuram on 26 December 2025 with 51 votes.",
+    "ml": "വി വി രാജേഷ്, തിരുവനന്തപുരം, ഡിസംബർ 26.",
+    "w": [
+     "He was not elected mayor.",
+     "",
+     "He was not elected mayor.",
+     "He was not elected mayor."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "The Great Honor Nishan, conferred on PM Narendra Modi in December 2025, is the highest award of:",
+    "o": [
+     "Oman",
+     "Jordan",
+     "Kenya",
+     "Ethiopia"
+    ],
+    "a": 3,
+    "e": "Ethiopian PM Abiy Ahmed conferred it in Addis Ababa during the 16-17 December visit.",
+    "ml": "എത്യോപ്യ; സമ്മാനിച്ചത് അബി അഹമ്മദ്.",
+    "w": [
+     "With Oman India signed a CEPA on 18 December, not this award.",
+     "Not the country of this award.",
+     "Not part of this tour.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "Under the India-New Zealand FTA concluded on 22 December 2025, New Zealand committed to facilitate investment in India of:",
+    "o": [
+     "USD 20 billion over 15 years",
+     "USD 100 billion by 2030",
+     "USD 10 billion over 10 years",
+     "USD 50 billion over 20 years"
+    ],
+    "a": 0,
+    "e": "New Zealand will facilitate USD 20 billion of investment into India over the next fifteen years.",
+    "ml": "20 ബില്യൺ ഡോളർ, 15 വർഷം.",
+    "w": [
+     "",
+     "USD 100 billion by 2030 is the India-Russia trade target.",
+     "Wrong amount and period.",
+     "Wrong amount and period."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "LVM3-M6, launched on 24 December 2025, carried which satellite?",
+    "o": [
+     "EOS-N1",
+     "GSAT-7R",
+     "BlueBird Block-2",
+     "NISAR"
+    ],
+    "a": 2,
+    "e": "It carried BlueBird Block-2 (6,100 kg) of AST SpaceMobile, USA, the heaviest payload launched by LVM3 from India.",
+    "ml": "ബ്ലൂബേർഡ് ബ്ലോക്ക് 2, 6100 കിലോ.",
+    "w": [
+     "EOS-N1 was on PSLV-C62 in January 2026, which failed.",
+     "Not the LVM3-M6 payload.",
+     "",
+     "Not the LVM3-M6 payload."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "December 2025",
+    "q": "In the Squash World Cup final at Chennai on 14 December 2025, India beat:",
+    "o": [
+     "Egypt 3-1",
+     "Japan 2-1",
+     "Hong Kong 3-0",
+     "Malaysia 3-0"
+    ],
+    "a": 2,
+    "e": "India beat top seed Hong Kong 3-0 to win its first Squash World Cup.",
+    "ml": "ഹോങ്കോങ്ങിനെ 3-0, ഇന്ത്യയുടെ ആദ്യ കിരീടം.",
+    "w": [
+     "Not the finalist.",
+     "Not the finalist.",
+     "",
+     "Not the finalist."
+    ]
+   }
+  ],
+  "Quant16": [
+   {
+    "s": "Quant",
+    "t": "Profit and loss",
+    "q": "A shopkeeper buys a jacket for ₹560 and sells it for ₹644. What is his profit percent?",
+    "o": [
+     "12%",
+     "15%",
+     "13%",
+     "18%"
+    ],
+    "a": 1,
+    "e": "Profit = 644 − 560 = ₹84; 84/560 × 100 = 15%.",
+    "ml": "ലാഭം 84, വാങ്ങിയ വില 560 കൊണ്ട് ഹരിക്കുക: 15%.",
+    "w": [
+     "12% is not 84/560; 12% of 560 is only ₹67.20.",
+     "",
+     "About 13% comes from dividing 84 by the SP 644, not by the CP.",
+     "18% of 560 is ₹100.80, not ₹84."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Profit and loss",
+    "q": "An article is sold for ₹1,173 at a profit of 15%. What is its cost price?",
+    "o": [
+     "₹997",
+     "₹1,050",
+     "₹1,158",
+     "₹1,020"
+    ],
+    "a": 3,
+    "e": "CP = 1,173 × 100/115 = ₹1,020; check: 1,020 + 15% (153) = 1,173.",
+    "ml": "1173 × 100/115 = 1020; വിറ്റ വിലയിൽ നിന്ന് 15% കുറയ്ക്കരുത്.",
+    "w": [
+     "That takes 15% away from the SP; the 15% is on the CP.",
+     "₹1,050 + 15% is ₹1,207.50, not ₹1,173.",
+     "That just subtracts 15 rupees.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Overhead expenses",
+    "q": "A man buys an old scooter for ₹4,500, spends ₹500 on repairs and sells it for ₹5,400. What is his gain percent?",
+    "o": [
+     "8%",
+     "20%",
+     "10%",
+     "7.4%"
+    ],
+    "a": 0,
+    "e": "CP = 4,500 + 500 = ₹5,000; gain = ₹400; 400/5,000 × 100 = 8%.",
+    "ml": "റിപ്പയർ കൂട്ടി വാങ്ങിയ വില 5000, ലാഭം 400: 8%.",
+    "w": [
+     "",
+     "That forgets the ₹500 repair (900/4,500).",
+     "10% of ₹5,000 would be ₹500, but the gain is ₹400.",
+     "That divides 400 by the SP 5,400."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Rate of articles",
+    "q": "Oranges are bought at 9 for ₹72 and sold at 8 for ₹72. What is the gain percent?",
+    "o": [
+     "11 1/9%",
+     "1%",
+     "12.5%",
+     "9%"
+    ],
+    "a": 2,
+    "e": "CP of one = ₹8, SP of one = ₹9; gain ₹1 on ₹8 = 12.5%.",
+    "ml": "ഒന്നിന് 8 വാങ്ങി 9 ന് വിറ്റു: 1/8 = 12.5%.",
+    "w": [
+     "That divides the ₹1 gain by the SP ₹9.",
+     "1 is the gain in rupees on one orange, not a percent.",
+     "",
+     "9 is the selling price of one orange."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "CP of x = SP of y",
+    "q": "The cost price of 33 pens is equal to the selling price of 30 pens. What is the profit or loss percent?",
+    "o": [
+     "9 1/11% profit",
+     "10% loss",
+     "10% profit",
+     "3% profit"
+    ],
+    "a": 2,
+    "e": "(x − y)/y × 100 = (33 − 30)/30 × 100 = 10% profit.",
+    "ml": "33 − 30 = 3, വിറ്റ എണ്ണം 30 കൊണ്ട് ഹരിക്കുക: 10% ലാഭം.",
+    "w": [
+     "That divides 3 by 33; divide by 30, the number sold.",
+     "x is bigger than y, so it is a profit, not a loss.",
+     "",
+     "3 is the difference in pens, not the percent."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Profit on SP",
+    "q": "A trader makes a profit of 30% on the selling price. What is his profit as a percent of the cost price?",
+    "o": [
+     "23 1/13%",
+     "30%",
+     "60%",
+     "42 6/7%"
+    ],
+    "a": 3,
+    "e": "SP 100, profit 30, CP 70; 30/70 × 100 = 42 6/7%.",
+    "ml": "SP 100, CP 70, ലാഭം 30: 30/70 = 42 6/7%.",
+    "w": [
+     "That is 30/130, which turns profit on CP into profit on SP.",
+     "30% is on the SP; on the CP it is higher.",
+     "That just doubles the 30%.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Change in selling price",
+    "q": "A bicycle is sold at a loss of 6%. Had it been sold for ₹540 more, there would have been a gain of 12%. What is its cost price?",
+    "o": [
+     "₹3,000",
+     "₹4,500",
+     "₹9,000",
+     "₹2,700"
+    ],
+    "a": 0,
+    "e": "6% loss to 12% gain is 18% of CP = ₹540 → CP = ₹3,000.",
+    "ml": "6 + 12 = 18% = 540, വാങ്ങിയ വില 3000.",
+    "w": [
+     "",
+     "That uses 12% only (540/0.12).",
+     "That uses 6% only (540/0.06).",
+     "That treats ₹540 as 20% of the CP."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Same SP, gain and loss",
+    "q": "Two mobile phones are sold for ₹12,000 each. One is sold at a gain of 25% and the other at a loss of 25%. What is the overall result?",
+    "o": [
+     "No profit, no loss",
+     "6.25% profit",
+     "6.25% loss",
+     "2.5% loss"
+    ],
+    "a": 2,
+    "e": "Same SP, x% up and x% down → loss of x²/100 = 625/100 = 6.25% (CPs ₹9,600 and ₹16,000; SP ₹24,000 on CP ₹25,600).",
+    "ml": "ഒരേ വിറ്റ വില: 25 × 25 / 100 = 6.25% നഷ്ടം.",
+    "w": [
+     "The selling prices are equal, not the cost prices, so they do not cancel.",
+     "It is always a loss, never a profit.",
+     "",
+     "That is x/10, not x²/100."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Ratio of CP and SP",
+    "q": "The ratio of the cost price to the selling price of an article is 8 : 7. What is the profit or loss percent?",
+    "o": [
+     "14 2/7% loss",
+     "12.5% loss",
+     "12.5% profit",
+     "14 2/7% profit"
+    ],
+    "a": 1,
+    "e": "CP 8, SP 7 → loss 1 on 8 = 12.5%.",
+    "ml": "വാങ്ങിയ വില 8, വിറ്റ വില 7: നഷ്ടം 1/8 = 12.5%.",
+    "w": [
+     "That divides the loss by the SP 7.",
+     "",
+     "SP is less than CP, so it is a loss.",
+     "That reads the ratio the wrong way round."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Marked price and discount",
+    "q": "The marked price of a sofa cover is ₹1,800. It is sold at a discount of 15%. If its cost price is ₹1,200, what is the profit percent?",
+    "o": [
+     "50%",
+     "21.57%",
+     "35%",
+     "27.5%"
+    ],
+    "a": 3,
+    "e": "SP = 1,800 × 85/100 = ₹1,530; profit = ₹330; 330/1,200 × 100 = 27.5%.",
+    "ml": "കിഴിവ് MP യിൽ: SP 1530, ലാഭം 330, CP യിൽ 27.5%.",
+    "w": [
+     "That compares MP and CP and ignores the discount.",
+     "That divides the profit by the SP 1,530.",
+     "That subtracts 15 from 50; percents on different bases cannot be subtracted.",
+     ""
+    ]
+   }
+  ],
+  "English11": [
+   {
+    "s": "English",
+    "t": "Adjective: degrees",
+    "q": "Find the error: (A) Of all the players in the team, (B) Arjun is (C) the most fastest runner. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "fastest is already superlative; most fastest is a double superlative. Say the fastest runner.",
+    "ml": "fastest തന്നെ സൂപ്പർലേറ്റീവ്, most വേണ്ട.",
+    "w": [
+     "Part A is correct.",
+     "Part B is correct.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "than any other",
+    "q": "Fill in the blank: Mumbai is bigger than any ______ city in Maharashtra.",
+    "o": [
+     "other",
+     "others",
+     "of the",
+     "more"
+    ],
+    "a": 0,
+    "e": "Mumbai is itself a city of Maharashtra, so compare it with any other city (singular).",
+    "ml": "സ്വന്തം കൂട്ടത്തോട് താരതമ്യം: any other + ഏകവചനം.",
+    "w": [
+     "",
+     "others is a pronoun and cannot stand before city.",
+     "any of the city is wrong; it would need cities and still miss other.",
+     "more does not fit after any."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "few / a few",
+    "q": "Fill in the blank: Only ______ villagers came to the meeting, but they made useful suggestions.",
+    "o": [
+     "few",
+     "a few",
+     "little",
+     "a little"
+    ],
+    "a": 1,
+    "e": "villagers is countable and the sense is positive (some came): only a few.",
+    "ml": "എണ്ണാവുന്നത്, പോസിറ്റീവ് അർത്ഥം: a few.",
+    "w": [
+     "few alone means hardly any; with only and a positive sense, a few is used.",
+     "",
+     "little is for uncountable nouns.",
+     "a little is for uncountable nouns."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Hardly ... when",
+    "q": "Fill in the blank: Hardly had the guests sat down ______ the lights went out.",
+    "o": [
+     "than",
+     "then",
+     "that",
+     "when"
+    ],
+    "a": 3,
+    "e": "Hardly (and Scarcely) is followed by when.",
+    "ml": "Hardly ക്ക് when.",
+    "w": [
+     "than goes with No sooner.",
+     "then is not used to complete Hardly.",
+     "that does not complete Hardly.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Linking verb + adjective",
+    "q": "Choose the correct word: The fresh coffee smells ______.",
+    "o": [
+     "wonderfully",
+     "wonderful",
+     "wonder",
+     "wonderingly"
+    ],
+    "a": 1,
+    "e": "smells is a linking verb here (it tells the quality of the coffee), so an adjective follows: smells wonderful.",
+    "ml": "smell ലിങ്കിംഗ് വെർബ്, അതിന് ശേഷം അഡ്ജക്ടീവ്.",
+    "w": [
+     "An adverb cannot follow a linking verb.",
+     "",
+     "wonder is a noun or verb, not a describing word here.",
+     "wonderingly is an adverb and changes the meaning."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "good / well",
+    "q": "Find the error: (A) Anil has done (B) his project work (C) very good this time. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 2,
+    "e": "done is an action verb and needs an adverb: very well, not very good.",
+    "ml": "വെർബിനെ വിവരിക്കാൻ well, good അല്ല.",
+    "w": [
+     "Part A is correct.",
+     "Part B is correct.",
+     "",
+     "There is an error in part C."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "so / such",
+    "q": "Improve the underlined part: It was so a lovely evening that we walked to the river.",
+    "o": [
+     "so lovely evening",
+     "such lovely an evening",
+     "such a lovely evening",
+     "No improvement"
+    ],
+    "a": 2,
+    "e": "such a + adjective + noun (or so lovely an evening); so a lovely evening is wrong.",
+    "ml": "such a + അഡ്ജക്ടീവ് + നൗൺ.",
+    "w": [
+     "The article a is missing.",
+     "The article must come right after such.",
+     "",
+     "so a lovely evening is not correct English."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "ago",
+    "q": "Find the error: (A) The new bridge was opened (B) two months ago (C) by the minister. (D) No error",
+    "o": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "a": 3,
+    "e": "ago is correctly used with the simple past was opened; the sentence has no error.",
+    "ml": "ago കൂടെ സിമ്പിൾ പാസ്റ്റ്, തെറ്റില്ല.",
+    "w": [
+     "was opened is the correct simple past with ago.",
+     "two months ago is correct.",
+     "by the minister is correct.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Inversion",
+    "q": "Improve the underlined part: Never I had seen such a crowd at the junction.",
+    "o": [
+     "Never had I seen",
+     "Never I have seen",
+     "Never seen I had",
+     "No improvement"
+    ],
+    "a": 0,
+    "e": "A negative adverb at the start needs inversion: Never had I seen.",
+    "ml": "Never ആദ്യം വന്നാൽ had സബ്ജക്ടിന് മുമ്പ്.",
+    "w": [
+     "",
+     "The order is still not inverted and the tense changes.",
+     "This word order is not English.",
+     "The sentence needs inversion."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Order of adjectives",
+    "q": "Choose the correct order: She bought ______.",
+    "o": [
+     "a red beautiful silk saree",
+     "a beautiful red silk saree",
+     "a silk beautiful red saree",
+     "a beautiful silk red saree"
+    ],
+    "a": 1,
+    "e": "Opinion (beautiful), colour (red), material (silk), then the noun.",
+    "ml": "ഓപ്പിനിയൻ, കളർ, മെറ്റീരിയൽ: beautiful red silk.",
+    "w": [
+     "Opinion must come before colour.",
+     "",
+     "Material comes last, just before the noun.",
+     "Colour comes before material."
+    ]
+   }
   ]
  }
 }
