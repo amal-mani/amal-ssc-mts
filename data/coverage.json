@@ -6790,7 +6790,11 @@
    ],
    [
     "revision",
-    "അവസാനം ഒരു റിവിഷൻ"
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "station frame",
+    "പരാതിക്കാരൻ: സഹകരണ ബാങ്ക് സെക്രട്ടറി കെ വി വർഗീസ്"
    ]
   ],
   "Quant13": [
@@ -6804,7 +6808,7 @@
    ],
    [
     "coins 5:6:8 ₹210",
-    "നാണയങ്ങളുടെ എണ്ണം അഞ്ച് ഇസ് ടു ആറ് ഇസ് ടു എട്ട്. ആകെ തുക ഇരുന്നൂറ്റി പത്ത് രൂപ"
+    "in the number ratio 5 to 6 to 8, and the total value is 210 rupees"
    ],
    [
     "25 paise not in use",
@@ -6812,27 +6816,27 @@
    ],
    [
     "value ratio 5:3:2",
-    "വിലയുടെ റേഷ്യോ അഞ്ച് ഇസ് ടു മൂന്ന് ഇസ് ടു രണ്ട്"
+    "So the value ratio is 5 to 3 to 2"
    ],
    [
     "one part 21",
-    "ഒരു ഭാഗം ഇരുപത്തിയൊന്ന്"
+    "so one part is 21 rupees"
    ],
    [
     "coins 105 126 168",
-    "നൂറ്റി അഞ്ചും നൂറ്റി ഇരുപത്തിയാറും നൂറ്റി അറുപത്തിയെട്ടും"
+    "105 one-rupee coins, 126 fifty-paise coins and 168 twenty-five-paise coins"
    ],
    [
     "value 1:2:3, 170 coins",
-    "ആകെ നാണയം നൂറ്റി എഴുപത്"
+    "the total number of coins is 170"
    ],
    [
     "number ratio 1:4:12",
-    "എണ്ണത്തിന്റെ റേഷ്യോ ഒന്ന് ഇസ് ടു നാല് ഇസ് ടു പന്ത്രണ്ട്"
+    "So the number ratio is 1 to 4 to 12"
    ],
    [
     "10 40 120",
-    "ഒരു രൂപ നാണയം പത്ത്, അമ്പത് പൈസ നാൽപ്പത്, ഇരുപത്തിയഞ്ച് പൈസ നൂറ്റി ഇരുപത്"
+    "10 one-rupee coins, 40 fifty-paise coins and 120 twenty-five-paise coins"
    ],
    [
     "multiply / divide rule",
@@ -6840,143 +6844,143 @@
    ],
    [
     "equal numbers ₹140",
-    "ഒരു സെറ്റ്, ഒരു രൂപ എഴുപത്തിയഞ്ച് പൈസ"
+    "one set is worth 1 rupee 75 paise"
    ],
    [
     "80 each",
-    "ഓരോ തരവും എൺപത് നാണയം"
+    "So there are 80 coins of each kind"
    ],
    [
     "notes 3:4:5 ₹5,500",
-    "ആകെ അയ്യായിരത്തി അഞ്ഞൂറ് രൂപ"
+    "number ratio 3 to 4 to 5, and the total is 5500 rupees"
    ],
    [
     "notes 30 40 50",
-    "നൂറിന്റെ നോട്ട് മുപ്പത്, അമ്പതിന്റേത് നാൽപ്പത്, പത്തിന്റേത് അമ്പത്"
+    "30 hundred-rupee notes, 40 fifty-rupee notes and 50 ten-rupee notes"
    ],
    [
     "increase in ratio 4:5",
-    "പുതിയ വില സമം പഴയത് ഗുണം അഞ്ച് ബൈ നാല്"
+    "the new value equals old value times 5 by 4"
    ],
    [
     "25 percent",
-    "ഇരുപത്തിയഞ്ച് ശതമാനം കൂടി"
+    "a 25 percent increase"
    ],
    [
     "2400 to 2800",
-    "രണ്ടായിരത്തി എണ്ണൂറ്"
+    "2400 times 7 by 6 is 2800"
    ],
    [
     "decrease 5:4 = 20%",
-    "ഇരുപത് ശതമാനം കുറവ്"
+    "a 20 percent decrease"
    ],
    [
     "price-consumption",
-    "ഉപയോഗം അഞ്ച് ഇസ് ടു നാല് എന്ന റേഷ്യോയിൽ കുറയ്ക്കണം"
+    "consumption must be reduced in the ratio 5 to 4"
    ],
    [
     "percent to ratio",
-    "പത്ത് ശതമാനം കൂടി എന്നാൽ പത്ത് ഇസ് ടു പതിനൊന്ന്"
+    "a 10 percent increase means 10 to 11"
    ],
    [
     "fares 3:1 passengers 1:50",
-    "യാത്രക്കാരുടെ എണ്ണം ഒന്ന് ഇസ് ടു അമ്പത്"
+    "the passengers are in the ratio 1 to 50"
    ],
    [
     "money 3:50",
-    "മൂന്ന് ഇസ് ടു അമ്പത്. ആകെ അമ്പത്തിമൂന്ന് ഭാഗം"
+    "that is 3 to 50, total 53 parts"
    ],
    [
     "first class ₹75",
-    "എഴുപത്തിയഞ്ച് രൂപ"
+    "First class brought 75 rupees"
    ],
    [
     "pens 5:4",
-    "പതിനഞ്ച് ഇസ് ടു പന്ത്രണ്ട്, അതായത് അഞ്ച് ഇസ് ടു നാല്"
+    "that is 15 to 12, which is 5 to 4"
    ],
    [
     "direct x = ky",
-    "എക്സ് സമം കെ ഗുണം വൈ"
+    "x equals k times y"
    ],
    [
     "rice ₹1000",
-    "ആയിരം രൂപ"
+    "so 25 kg cost 1000 rupees"
    ],
    [
     "x=30",
-    "എക്സ് സമം മൂന്ന് ഗുണം പത്ത്, മുപ്പത്"
+    "x equals 3 times 10, which is 30"
    ],
    [
     "x ∝ y² → 50",
-    "എക്സ് സമം രണ്ട് ഗുണം ഇരുപത്തിയഞ്ച്, അമ്പത്"
+    "x equals 2 times 25, which is 50"
    ],
    [
     "transitive",
-    "എക്സ് ഇസഡിനും നേർ അനുപാതത്തിൽ"
+    "then x varies directly as z"
    ],
    [
     "inverse product fixed",
-    "ഗുണനഫലം സ്ഥിരം, എക്സ് ഗുണം വൈ സമം കെ"
+    "the product is fixed: x times y equals k"
    ],
    [
     "12 men 15 days → 9",
-    "നൂറ്റി എൺപതിനെ ഇരുപത് കൊണ്ട് ഹരിച്ചാൽ ഒൻപത് ദിവസം"
+    "180 divided by 20 is 9 days"
    ],
    [
     "speed time inverse",
-    "സമയങ്ങളുടെ റേഷ്യോ മൂന്ന് ഇസ് ടു രണ്ട്"
+    "the times are in the ratio 3 to 2"
    ],
    [
     "x=4 at y=12",
-    "വൈ പന്ത്രണ്ട് ആകുമ്പോൾ എക്സ് നാല്"
+    "when y is 12, x is 4"
    ],
    [
     "inverse square → 1",
-    "മുപ്പത്തിയാറ് ബൈ മുപ്പത്തിയാറ്, ഒന്ന്"
+    "x equals 36 divided by 36, which is 1"
    ],
    [
     "provisions 300/30",
-    "മുന്നൂറ് പേർക്ക് മുപ്പത് ദിവസത്തേക്കുള്ള അരി"
+    "food for 300 people for 30 days"
    ],
    [
     "6000 person-days",
-    "ആറായിരം ആൾ ദിവസം"
+    "which is 6000 person-days"
    ],
    [
     "15 days",
-    "ആറായിരത്തെ നാനൂറ് കൊണ്ട് ഹരിച്ചാൽ പതിനഞ്ച് ദിവസം"
+    "6000 divided by 400 is 15 days"
    ],
    [
     "100 leave → 30",
-    "ആറായിരം ബൈ ഇരുനൂറ്, മുപ്പത് ദിവസം"
+    "6000 divided by 200 is 30 days"
    ],
    [
     "fixed+variable data",
-    "ഇരുപത്തിയഞ്ച് പേരുള്ളപ്പോൾ മാസച്ചെലവ് മൂവായിരത്തി അഞ്ഞൂറ്"
+    "For 25 people the cost is 3500 rupees"
    ],
    [
     "₹100 per head, fixed 1000",
-    "സ്ഥിരം ഭാഗം ആയിരം"
+    "the fixed part is 1000 rupees"
    ],
    [
     "₹11,000",
-    "പതിനൊന്നായിരം"
+    "which is 11000 rupees"
    ],
    [
     "joint x=kyz",
-    "എക്സ് സമം കെ ഗുണം വൈ ഗുണം ഇസഡ്"
+    "x equals k times y times z"
    ],
    [
     "joint → 40",
-    "എക്സ് സമം നാല് ഗുണം പത്ത്, നാൽപ്പത്"
+    "x equals 4 times 10, which is 40"
    ],
    [
     "x=ky/z → 5",
-    "രണ്ട് ഗുണം മുപ്പത് ബൈ പന്ത്രണ്ട്, അഞ്ച്"
+    "x equals 2 times 30 divided by 12, which is 5"
    ],
    [
     "MDH → 10 days",
-    "തൊള്ളായിരത്തി അറുപത് ബൈ തൊണ്ണൂറ്റിയാറ്, പത്ത് ദിവസം"
+    "960 divided by 96 is 10 days"
    ],
    [
     "practice",
@@ -6988,13 +6992,57 @@
    ],
    [
     "revision",
-    "ഇന്നത്തെ റിവിഷൻ"
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "story: Sajan leaves the station",
+    "സ്റ്റാർട്ട് ചെയ്യാതെ, അത് തള്ളിക്കൊണ്ട്"
+   ],
+   [
+    "story: Raghavan released, case re-examined",
+    "കേസ് വീണ്ടും പരിശോധിക്കും. ജില്ല വിട്ട് പോകരുത്"
+   ],
+   [
+    "story: Kunjappan confesses at the bank",
+    "കുറ്റക്കാരൻ ഞാനാ"
+   ],
+   [
+    "story: Mariya kept savings too",
+    "അതുകൊണ്ട് ഞാനും എന്റെ വക ഈ കുപ്പിയിൽ ഇട്ടു"
+   ],
+   [
+    "story: Babu member collection",
+    "രാഘവന്റെ ചികിത്സയ്ക്ക്"
+   ],
+   [
+    "trap: 12000 for fixed cost",
+    "12000 is the trap option"
+   ],
+   [
+    "trap: 4 to 5 is not 20 percent",
+    "Percent is always on the old value, so it is 25 percent"
+   ],
+   [
+    "practice: coins 3 to 5 total 33 rupees",
+    "so there are 36 fifty-paise coins and 60 twenty-five-paise coins"
+   ],
+   [
+    "practice: food 500 people 27 days",
+    "12000 divided by 600 is 20 days"
+   ],
+   [
+    "story: gate pass and lorry of Varghese",
+    "ആ ലോറി രജിസ്റ്റർ ചെയ്തിരിക്കുന്നത് കെ വി വർഗീസിന്റെ പേരിലാ"
+   ],
+   [
+    "story: Varghese demands the file",
+    "ആ ഫയൽ ഇങ്ങ് താ"
    ]
   ],
   "English9": [
    [
     "intro",
-    "ഇന്നത്തെ ക്ലാസ്: അഡ്വെർബ്"
+    "ബ്ലാക്ക്ബോർഡിൽ വലുതായി എഴുതി: അഡ്വെർബ്"
    ],
    [
     "modifies verb",
@@ -7226,7 +7274,7 @@
    ],
    [
     "as ... as",
-    "Rahul ran as fast as Vinu"
+    "Sajan ran as fast as Binu"
    ],
    [
     "fairly",
@@ -7258,153 +7306,161 @@
    ],
    [
     "revision",
-    "ഇന്നത്തെ റിവിഷൻ"
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "why adverb not adjective after verb",
+    "She sings well, sings എന്ന വെർബിനെ മാറ്റാൻ അഡ്വെർബ് വേണം"
+   ],
+   [
+    "worse not more badly",
+    "Sajan ran worse than Binu"
    ]
   ],
   "Quant14": [
    [
     "intro",
-    "ഇന്നത്തെ ക്ലാസ്: അനുപാതവും സമാനുപാതവും, അഞ്ചാം ഭാഗം, മിശ്രിതങ്ങൾ"
+    "അനുപാതവും സമാനുപാതവും, അഞ്ചാം ഭാഗം, മിശ്രിതങ്ങൾ"
    ],
    [
     "40 L 3:2",
-    "നാൽപ്പത് ലിറ്റർ മിശ്രിതം, പാലും വെള്ളവും മൂന്ന് ഇസ് ടു രണ്ട്"
+    "40 litres of milk and water in the ratio 3 to 2"
    ],
    [
     "milk unchanged",
-    "വെള്ളം ചേർക്കുമ്പോൾ പാൽ മാറില്ല"
+    "When we add water, the milk does not change"
    ],
    [
     "add 8 L water",
-    "എട്ട് ലിറ്റർ ചേർക്കുക"
+    "so add 8 litres of water"
    ],
    [
     "add 8 L milk",
-    "എട്ട് ലിറ്റർ പാൽ ചേർക്കണം"
+    "so add 8 litres of milk"
    ],
    [
     "equalise totals",
-    "ആദ്യം രണ്ടിന്റെയും ആകെ തുല്യമാക്കണം"
+    "First make the totals equal"
    ],
    [
     "11:5",
-    "പതിനൊന്ന് ഇസ് ടു അഞ്ച്"
+    "The new ratio is 11 to 5"
    ],
    [
     "27:13",
-    "ഇരുപത്തിയേഴ് ഇസ് ടു പതിമൂന്ന്"
+    "Double both to remove the half: 27 to 13"
    ],
    [
     "rice 30 45 mean 40",
-    "കിലോയ്ക്ക് നാൽപ്പത് രൂപയുടെ മിശ്രിതം"
+    "a mixture worth 40 rupees per kg"
    ],
    [
     "cross",
-    "അമ്മു ഒരു കുരിശ് വരച്ചു"
+    "ഉണ്ണി ഒരു കുരിശ് വരച്ചു"
    ],
    [
     "1:2",
-    "അഞ്ച് ഇസ് ടു പത്ത്, ഒന്ന് ഇസ് ടു രണ്ട്"
+    "Cheaper to dearer is 5 to 10, that is 1 to 2"
    ],
    [
     "20 kg 40 kg",
-    "ഇരുപത് കിലോ വില കുറഞ്ഞ അരി എടുത്താൽ നാൽപ്പത് കിലോ"
+    "if we take 20 kg of the cheaper rice, we take 40 kg of the dearer rice"
    ],
    [
     "formula",
-    "കൂടിയതിൽ നിന്ന് ശരാശരി, ഇസ് ടു, ശരാശരിയിൽ നിന്ന് കുറഞ്ഞത്"
+    "dearer minus mean, to, mean minus cheaper"
    ],
    [
     "mean between",
-    "ശരാശരി എപ്പോഴും രണ്ടിനും ഇടയിൽ"
+    "The mean price always lies between the two prices"
    ],
    [
     "20% 50% → 30%",
-    "ഇരുപത് ഇസ് ടു പത്ത്, രണ്ട് ഇസ് ടു ഒന്ന്"
+    "So 20 to 10, that is 2 to 1"
    ],
    [
     "boys girls 3:2",
-    "ആൺ ഇസ് ടു പെൺ മൂന്ന് ഇസ് ടു രണ്ട്"
+    "Boys to girls is 3 to 2"
    ],
    [
     "opposite side",
-    "ഓരോ ഭാഗവും എതിർവശത്തുനിന്ന് കിട്ടുന്നു"
+    "Each share comes from the opposite side"
    ],
    [
     "tea 200 250 sold 264",
-    "ഇരുനൂറ്റി അറുപത്തിനാല് രൂപയ്ക്ക് വിറ്റ് ഇരുപത് ശതമാനം ലാഭം"
+    "sold at 264 rupees per kg at 20 percent profit"
    ],
    [
     "CP 220 in middle",
-    "ഇരുനൂറ്റി അറുപത്തിനാലിനെ ഒന്ന് ദശാംശം രണ്ട് കൊണ്ട് ഹരിച്ചാൽ ഇരുനൂറ്റി ഇരുപത്"
+    "264 divided by 1.2 is 220"
    ],
    [
     "tea 3:2",
-    "മുപ്പത് ഇസ് ടു ഇരുപത്, മൂന്ന് ഇസ് ടു രണ്ട്"
+    "30 to 20, that is 3 to 2"
    ],
    [
     "water costs 0",
-    "വെള്ളത്തിന്റെ വില പൂജ്യം"
+    "the price of water is zero"
    ],
    [
     "CP 50",
-    "അറുപത് ബൈ ഒന്ന് ദശാംശം രണ്ട്, അമ്പത്"
+    "60 divided by 1.2, that is 50"
    ],
    [
     "milk:water 5:1",
-    "അമ്പത് ഇസ് ടു പത്ത്, അഞ്ച് ഇസ് ടു ഒന്ന്"
+    "Milk to water is 50 to 10, that is 5 to 1"
    ],
    [
     "profit = water/milk",
-    "ലാഭ ശതമാനം സമം വെള്ളം ബൈ പാൽ ഗുണം നൂറ്"
+    "The profit percent equals water divided by milk times 100"
    ],
    [
     "replacement setup",
-    "അതിൽ നിന്ന് നാല് ലിറ്റർ എടുത്ത് പകരം നാല് ലിറ്റർ വെള്ളം ഒഴിച്ചു"
+    "Take out 4 litres and pour in 4 litres of water"
    ],
    [
     "formula C(1-x/C)^n",
-    "ഒന്ന് മൈനസ് എടുത്തത് ബൈ ആകെ, അതിന്റെ എൻ പവർ"
+    "1 minus taken out by total, to the power n"
    ],
    [
     "32.4 L",
-    "മുപ്പത്തിരണ്ട് ദശാംശം നാല് ലിറ്റർ പാൽ"
+    "which is 32.4 litres of milk"
    ],
    [
     "81:19",
-    "എൺപത്തിയൊന്ന് ഇസ് ടു പത്തൊമ്പത്"
+    "that is 81 to 19"
    ],
    [
     "three times 29.16",
-    "ഇരുപത്തിയൊൻപത് ദശാംശം ഒന്ന് ആറ്"
+    "milk left is 40 times 0.729, which is 29.16 litres"
    ],
    [
     "reverse 80 L → 20 L",
-    "എൺപതിന്റെ നാലിലൊന്ന് ഇരുപത് ലിറ്റർ"
+    "One fourth of 80 is 20 litres"
    ],
    [
     "syrup 3:5",
-    "വെള്ളം മൂന്ന് ഭാഗം, സിറപ്പ് അഞ്ച് ഭാഗം"
+    "a vessel has water 3 parts and syrup 5 parts"
    ],
    [
     "4:1",
-    "നാല് ഇസ് ടു ഒന്ന്"
+    "One half to 1 by 8 is 4 to 1"
    ],
    [
     "draw off 1/5",
-    "എടുത്തുമാറ്റേണ്ടത് അഞ്ചിലൊന്ന്"
+    "The part to draw off is one fifth"
    ],
    [
     "interest 12000 720",
-    "ഒരു വർഷത്തെ ആകെ പലിശ എഴുന്നൂറ്റി ഇരുപത് രൂപ"
+    "The total interest for one year is 720 rupees"
    ],
    [
     "8000 and 4000",
-    "അഞ്ച് ശതമാനത്തിൽ എണ്ണായിരം, എട്ടിൽ നാലായിരം"
+    "So 8000 at 5 percent and 4000 at 8 percent"
    ],
    [
     "5:2 and 7:6 → 7:9",
-    "ഉത്തരം ഏഴ് ഇസ് ടു ഒൻപത്"
+    "So the answer is 7 to 9"
    ],
    [
     "practice",
@@ -7416,21 +7472,49 @@
    ],
    [
     "replacement trap",
-    "രണ്ടാം തവണ എടുക്കുന്നതിൽ വെള്ളവും ഉണ്ട്"
+    "the second time, what you take out also has water in it"
    ],
    [
     "revision",
-    "ഇന്നത്തെ റിവിഷൻ"
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "first rule: what does not change",
+    "ആദ്യം എന്താണ് മാറാത്തത് എന്ന് നോക്കുക"
+   ],
+   [
+    "alligation for any average",
+    "ഏത് ശരാശരിയും കുരിശിൽ ഇടാം"
+   ],
+   [
+    "practice: 30 L 7:3 to 7:5 add 6 L",
+    "Water is 9 now, so add 6 litres"
+   ],
+   [
+    "practice: sugar 32 40 mean 35 is 5:3",
+    "The ratio is 5 to 3"
+   ],
+   [
+    "practice: 25 percent gain gives milk:water 4:1",
+    "so milk to water is 4 to 1"
+   ],
+   [
+    "story: Varghese called for questioning",
+    "കെ വി വർഗീസിനെ ചോദ്യം ചെയ്യാൻ വിളിപ്പിച്ചിട്ടുണ്ട്"
+   ],
+   [
+    "story: Raghavan collapses",
+    "ആരെങ്കിലും ഒരു ജീപ്പ് വിളിക്ക്"
    ]
   ],
   "Extra2": [
    [
     "intro list",
-    "ഇന്ന് പഠിക്കുന്നത്: വാക്കുകളിലെ ഓഡ് വൺ"
+    "ഈ റൗണ്ടിൽ വരുന്നത്: വാക്കുകളിലെ ഓഡ് വൺ"
    ],
    [
     "story: quiz",
-    "ക്വിസ് മാസ്റ്റർ ത്രേസ്യ ടീച്ചർ"
+    "ക്വിസ് മാസ്റ്റർ ലീല ടീച്ചർ"
    ],
    [
     "4 steps",
@@ -7498,83 +7582,83 @@
    ],
    [
     "33",
-    "മുപ്പത്തിമൂന്ന് മൂന്ന് ഗുണം പതിനൊന്ന്"
+    "33 is 3 times 11"
    ],
    [
     "51",
-    "അമ്പത്തിയൊന്ന് മൂന്ന് ഗുണം പതിനേഴ്"
+    "51 is 3 times 17"
    ],
    [
     "91",
-    "തൊണ്ണൂറ്റിയൊന്ന് ഏഴ് ഗുണം പതിമൂന്ന്"
+    "91 is 7 times 13"
    ],
    [
     "1 and 2",
-    "ഒന്ന് പ്രൈം അല്ല, രണ്ട് മാത്രമാണ് ഇരട്ട പ്രൈം"
+    "1 is not a prime, and 2 is the only even prime"
    ],
    [
     "2,3,5,9",
-    "പ്രൈം എന്ന നിയമം കൂടുതൽ കൃത്യം, ഉത്തരം ഒൻപത്"
+    "the prime rule is more exact, so the answer is 9"
    ],
    [
     "200 not square",
-    "ഇരുന്നൂറ് പൂർണ്ണ വർഗ്ഗം അല്ല"
+    "200 is not a perfect square"
    ],
    [
     "196 not cube",
-    "നൂറ്റി തൊണ്ണൂറ്റിയാറ് പതിനാലിന്റെ വർഗ്ഗം, ഘനം അല്ല"
+    "196 is the square of 14, not a cube"
    ],
    [
     "test of 11",
-    "ഒന്നിടവിട്ട അക്കങ്ങളുടെ തുകകളുടെ വ്യത്യാസം"
+    "the difference between the sum of alternate digits"
    ],
    [
     "221",
-    "ഇരുന്നൂറ്റി ഇരുപത്തിയൊന്ന് പതിമൂന്ന് ഗുണം പതിനേഴ്"
+    "221 is 13 times 17"
    ],
    [
     "digit sum 560",
-    "അഞ്ഞൂറ്റി അറുപതിന്റേത് പതിനൊന്ന്"
+    "the digit sum of 560 is 11"
    ],
    [
     "n³+1",
-    "ആദ്യ സംഖ്യയുടെ ഘനം കൂട്ടം ഒന്ന്"
+    "the cube of the first number plus 1"
    ],
    [
     "n(n+1)",
-    "ആറ് ഗുണം ഏഴ് നാൽപ്പത്തിരണ്ട്"
+    "6 times 7 is 42"
    ],
    [
     "n,n²,n³",
-    "സംഖ്യ, അതിന്റെ വർഗ്ഗം, അതിന്റെ ഘനം"
+    "the number, its square, its cube"
    ],
    [
     "EJOTY",
-    "ഇ ജെ ഒ ടി വൈ, എജോട്ടി"
+    "E J O T Y, EJOTY"
    ],
    [
     "opposite 27",
-    "സ്ഥാനങ്ങൾ കൂട്ടിയാൽ എപ്പോഴും ഇരുപത്തിയേഴ്"
+    "positions of an opposite pair always add up to 27"
    ],
    [
     "JP",
-    "ജെ പി ഓഡ്"
+    "So JP is the odd one"
    ],
    [
     "PRU",
-    "പി ആർ യു ഓഡ്"
+    "So PRU is the odd one"
    ],
    [
     "vowel",
-    "എം എൻ ഒ യിൽ ഒ എന്ന സ്വരം ഉണ്ട്"
+    "MNO has the vowel O"
    ],
    [
     "P15",
-    "പി പതിനഞ്ച് ഓഡ്"
+    "So P15 is the odd one"
    ],
    [
     "H62",
-    "എച്ച് അറുപത്തിരണ്ട് ഓഡ്"
+    "So H62 is the odd one"
    ],
    [
     "Neem",
@@ -7582,11 +7666,39 @@
    ],
    [
     "traps",
-    "പരീക്ഷയിലെ ട്രാപ്പുകൾ ഒന്നുകൂടി"
+    "പരീക്ഷയിലെ കെണികൾ"
    ],
    [
     "30 sec",
     "മുപ്പത് സെക്കൻഡിൽ കൂടുതൽ എടുക്കരുത്"
+   ],
+   [
+    "Kerala rivers 44 and 41",
+    "കേരളത്തിൽ നാൽപ്പത്തിനാല് നദികൾ"
+   ],
+   [
+    "practice wolf",
+    "ചെന്നായ നായയുടെ കുടുംബം"
+   ],
+   [
+    "practice Sun star",
+    "സൂര്യൻ, കാരണം അത് നക്ഷത്രം"
+   ],
+   [
+    "practice square plus 1",
+    "so 7 and 48 is the odd pair"
+   ],
+   [
+    "practice TX",
+    "So TX is the odd one"
+   ],
+   [
+    "practice 167",
+    "The odd one is 167"
+   ],
+   [
+    "57 and 87 not prime",
+    "57 is 3 times 19, and 87 is 3 times 29"
    ]
   ]
  },
