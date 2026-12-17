@@ -8436,6 +8436,814 @@
      "Paris is the capital of France."
     ]
    }
+  ],
+  "Reasoning9": [
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "Find the value: 96 ÷ 12 × 3 + 15 − 4 × 2",
+    "o": [
+     "39",
+     "70",
+     "31",
+     "47"
+    ],
+    "a": 2,
+    "e": "96 ÷ 12 = 8, × 3 = 24; 4 × 2 = 8; 24 + 15 − 8 = 31.",
+    "ml": "ഹരണം, ഗുണനം ആദ്യം, ഇടത്ത് നിന്ന്: 24 + 15 − 8 = 31.",
+    "w": [
+     "That leaves out the − 4 × 2 part: 24 + 15 = 39.",
+     "That works strictly left to right with no BODMAS: (8 × 3 + 15 − 4) × 2 = 70.",
+     "",
+     "That adds 4 × 2 instead of subtracting it: 24 + 15 + 8 = 47."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and balance the equation: 45 * 5 * 3 * 8 = 19",
+    "o": [
+     "÷, ×, −",
+     "×, ÷, −",
+     "−, +, ×",
+     "÷, +, ×"
+    ],
+    "a": 0,
+    "e": "45 ÷ 5 × 3 − 8 = 9 × 3 − 8 = 27 − 8 = 19.",
+    "ml": "45 ÷ 5 = 9, × 3 = 27, − 8 = 19.",
+    "w": [
+     "",
+     "45 × 5 ÷ 3 − 8 = 75 − 8 = 67.",
+     "45 − 5 + 3 × 8 = 40 + 24 = 64.",
+     "45 ÷ 5 + 3 × 8 = 9 + 24 = 33."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and balance the equation: 10 * 2 * 3 * 4 * 11",
+    "o": [
+     "×, ÷, +, =",
+     "÷, ×, −, =",
+     "+, ×, =, −",
+     "−, +, =, ×"
+    ],
+    "a": 1,
+    "e": "10 ÷ 2 × 3 − 4 = 15 − 4 = 11.",
+    "ml": "= ഉള്ളിൽ വന്നാൽ രണ്ട് വശവും വേറെ: 15 − 4 = 11.",
+    "w": [
+     "10 × 2 ÷ 3 is not a whole number (20 ÷ 3), so it cannot give 11.",
+     "",
+     "Left side 10 + 2 × 3 = 16, right side 4 − 11 = −7.",
+     "Left side 10 − 2 + 3 = 11, right side 4 × 11 = 44."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "Which two signs should be interchanged to make the equation correct? 27 + 3 × 5 − 4 ÷ 2 = 20",
+    "o": [
+     "+ and −",
+     "× and ÷",
+     "+ and ÷",
+     "− and ×"
+    ],
+    "a": 3,
+    "e": "Swap − and ×: 27 + 3 − 5 × 4 ÷ 2 = 30 − 10 = 20.",
+    "ml": "− ഉം × ഉം മാറ്റി: 30 − 10 = 20.",
+    "w": [
+     "27 − 3 × 5 + 4 ÷ 2 = 27 − 15 + 2 = 14.",
+     "27 + 3 ÷ 5 − 4 × 2 gives a fraction (3 ÷ 5), not 20.",
+     "27 ÷ 3 × 5 − 4 + 2 = 45 − 4 + 2 = 43.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "Which two numbers should be interchanged to make the equation correct? 36 ÷ 3 × 5 + 7 − 9 = 24",
+    "o": [
+     "5 and 7",
+     "36 and 9",
+     "3 and 9",
+     "5 and 3"
+    ],
+    "a": 2,
+    "e": "Swap 3 and 9: 36 ÷ 9 × 5 + 7 − 3 = 20 + 7 − 3 = 24.",
+    "ml": "3 ഉം 9 ഉം മാറ്റി: 4 × 5 + 7 − 3 = 24.",
+    "w": [
+     "36 ÷ 3 × 7 + 5 − 9 = 84 + 5 − 9 = 80.",
+     "9 ÷ 3 × 5 + 7 − 36 = 15 + 7 − 36 = −14.",
+     "",
+     "36 ÷ 5 is not exact; 36 ÷ 5 × 3 + 7 − 9 = 19.6."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If × means +, + means ÷, − means × and ÷ means −, which equation is correct?",
+    "o": [
+     "20 + 5 × 6 − 2 ÷ 3 = 19",
+     "9 − 4 ÷ 6 + 3 × 1 = 25",
+     "30 + 6 ÷ 2 − 4 × 7 = 10",
+     "16 + 4 − 3 × 5 ÷ 2 = 15"
+    ],
+    "a": 3,
+    "e": "Rewrite: 16 ÷ 4 × 3 + 5 − 2 = 12 + 5 − 2 = 15.",
+    "ml": "മുഴുവൻ മാറ്റിയെഴുതി: 16 ÷ 4 × 3 + 5 − 2 = 15.",
+    "w": [
+     "20 ÷ 5 + 6 × 2 − 3 = 4 + 12 − 3 = 13, not 19.",
+     "9 × 4 − 6 ÷ 3 + 1 = 36 − 2 + 1 = 35, not 25.",
+     "30 ÷ 6 − 2 × 4 + 7 = 5 − 8 + 7 = 4, not 10.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If a @ b = 2a + b and a # b = a × b − b, find (3 @ 4) # 2.",
+    "o": [
+     "18",
+     "20",
+     "12",
+     "22"
+    ],
+    "a": 0,
+    "e": "Bracket first: 3 @ 4 = 6 + 4 = 10; then 10 # 2 = 20 − 2 = 18.",
+    "ml": "ബ്രാക്കറ്റ് ആദ്യം: 3 @ 4 = 10, 10 # 2 = 18.",
+    "w": [
+     "",
+     "That forgets to subtract b: 10 × 2 = 20.",
+     "That works 4 # 2 = 6 first and then 3 @ 6 = 12, ignoring the brackets.",
+     "That uses @ again in the second step: 2 × 10 + 2 = 22."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If 5 + 2 = 29 and 6 + 1 = 37, then 7 + 2 = ?",
+    "o": [
+     "45",
+     "53",
+     "81",
+     "14"
+    ],
+    "a": 1,
+    "e": "Rule a² + b²: 25 + 4 = 29, 36 + 1 = 37, so 49 + 4 = 53.",
+    "ml": "വർഗ്ഗങ്ങളുടെ തുക: 49 + 4 = 53.",
+    "w": [
+     "That subtracts the squares: 49 − 4 = 45, which fails on 5 + 2.",
+     "",
+     "That squares the sum: (7 + 2)² = 81, which fails on 5 + 2 (49).",
+     "That only multiplies: 7 × 2 = 14."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If 3 × 8 = 2411 and 4 × 6 = 2410, then 7 × 5 = ?",
+    "o": [
+     "1235",
+     "352",
+     "3512",
+     "3511"
+    ],
+    "a": 2,
+    "e": "Product, then sum, side by side: 24 and 11, 24 and 10, so 35 and 12 = 3512.",
+    "ml": "ഗുണനഫലം, പിന്നെ തുക: 35, 12 → 3512.",
+    "w": [
+     "That writes the sum before the product.",
+     "That writes the difference 2 instead of the sum 12.",
+     "",
+     "That copies 11 from the first line instead of adding 7 and 5."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mathematical operations",
+    "q": "If 2 + 7 = 23 and 4 + 6 = 34, then 3 + 9 = ?",
+    "o": [
+     "39",
+     "27",
+     "90",
+     "12"
+    ],
+    "a": 0,
+    "e": "Rule a × b + a + b: 14 + 9 = 23, 24 + 10 = 34, so 27 + 12 = 39.",
+    "ml": "ഗുണനഫലം + തുക: 27 + 12 = 39.",
+    "w": [
+     "",
+     "That is only the product 3 × 9.",
+     "That is 3² + 9², a rule that fails on both given lines.",
+     "That is only the sum 3 + 9."
+    ]
+   }
+  ],
+  "Quant15": [
+   {
+    "s": "Quant",
+    "t": "Partnership",
+    "q": "A, B and C invest ₹16,000, ₹24,000 and ₹40,000 in a business for one year. The profit is ₹14,000. What is C's share?",
+    "o": [
+     "₹5,600",
+     "₹7,000",
+     "₹4,200",
+     "₹2,800"
+    ],
+    "a": 1,
+    "e": "Capitals 16 : 24 : 40 = 2 : 3 : 5; 10 parts; one part ₹1,400; C = 5 × 1,400 = ₹7,000.",
+    "ml": "2 : 3 : 5, ഒരു ഭാഗം 1400, C = 7000.",
+    "w": [
+     "That is 4 parts, not C's 5 parts.",
+     "",
+     "That is B's share.",
+     "That is A's share."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Partnership",
+    "q": "A starts a business with ₹45,000. B joins after 4 months with ₹54,000. Out of a year-end profit of ₹27,000, what is B's share?",
+    "o": [
+     "₹15,000",
+     "₹13,500",
+     "₹12,000",
+     "₹10,800"
+    ],
+    "a": 2,
+    "e": "A: 45,000 × 12 = 5,40,000; B: 54,000 × 8 = 4,32,000; 5 : 4; B = 4/9 × 27,000 = ₹12,000.",
+    "ml": "B 8 മാസം മാത്രം; 5 : 4, B = 12000.",
+    "w": [
+     "That is A's share.",
+     "That splits the profit equally.",
+     "",
+     "That is 2/5 of the profit; B gets 4/9, not 2/5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Partnership",
+    "q": "A starts with ₹30,000 and withdraws ₹10,000 after 4 months. B invests ₹35,000 for the whole year. Out of a profit of ₹15,000, how much does A get?",
+    "o": [
+     "₹9,000",
+     "₹7,500",
+     "₹5,000",
+     "₹6,000"
+    ],
+    "a": 3,
+    "e": "A: 30,000 × 4 + 20,000 × 8 = 2,80,000; B: 35,000 × 12 = 4,20,000; 2 : 3; A = 2/5 × 15,000 = ₹6,000.",
+    "ml": "കഷണം കഷണമായി കൂട്ടുക: 2 : 3, A = 6000.",
+    "w": [
+     "That is B's share.",
+     "That splits the profit equally.",
+     "That is 1/3 of the profit; the ratio is 2 : 3, so A gets 2/5.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Partnership",
+    "q": "A invests ₹18,000 for the whole year. B invests ₹24,000 and joins some months later. Their profits at the end of the year are equal. After how many months did B join?",
+    "o": [
+     "9 months",
+     "3 months",
+     "4 months",
+     "6 months"
+    ],
+    "a": 1,
+    "e": "18,000 × 12 = 2,16,000 = 24,000 × t → t = 9 months in the business, so B joined after 12 − 9 = 3 months.",
+    "ml": "B 9 മാസം ഉണ്ടായിരുന്നു; ചേർന്നത് 3 മാസം കഴിഞ്ഞ്.",
+    "w": [
+     "9 months is how long B stayed, not when B joined.",
+     "",
+     "4 months gives 24,000 × 8 = 1,92,000, not equal.",
+     "6 months gives 24,000 × 6 = 1,44,000, not equal."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Partnership",
+    "q": "The profits of A, B and C are in the ratio 2 : 3 : 5 and their capitals were invested for 4, 5 and 6 months respectively. Find the ratio of their capitals.",
+    "o": [
+     "8 : 15 : 30",
+     "2 : 3 : 5",
+     "15 : 18 : 25",
+     "10 : 12 : 15"
+    ],
+    "a": 2,
+    "e": "Capital ∝ profit ÷ time: 2/4 : 3/5 : 5/6; × 60 → 30 : 36 : 50 = 15 : 18 : 25.",
+    "ml": "മുടക്ക് = ലാഭം ÷ സമയം; 15 : 18 : 25.",
+    "w": [
+     "That multiplies profit by time instead of dividing.",
+     "That is the profit ratio itself.",
+     "",
+     "That does not give 2 : 3 : 5 when multiplied by the months."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Working partner",
+    "q": "A and B invest ₹30,000 and ₹50,000. A, the working partner, first gets 12.5% of the profit for managing; the rest is shared in the ratio of capitals. If the profit is ₹16,000, how much does A get in all?",
+    "o": [
+     "₹7,250",
+     "₹6,000",
+     "₹5,250",
+     "₹8,750"
+    ],
+    "a": 0,
+    "e": "12.5% of 16,000 = 2,000; rest 14,000 in 3 : 5 → A 5,250; A total = 2,000 + 5,250 = ₹7,250.",
+    "ml": "ആദ്യം 2000, ബാക്കി 3 : 5 → 5250; ആകെ 7250.",
+    "w": [
+     "",
+     "That shares the full ₹16,000 in 3 : 5 and ignores the 12.5%.",
+     "That forgets to add the ₹2,000 back.",
+     "That is B's share."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Partnership (loss)",
+    "q": "A, B and C invest in the ratio 4 : 5 : 6 for 6, 4 and 3 months respectively. The business makes a loss of ₹9,300. What is B's share of the loss?",
+    "o": [
+     "₹3,100",
+     "₹3,600",
+     "₹2,700",
+     "₹3,000"
+    ],
+    "a": 3,
+    "e": "4 × 6 : 5 × 4 : 6 × 3 = 24 : 20 : 18 = 12 : 10 : 9; 31 parts; one part 300; B = 10 × 300 = ₹3,000.",
+    "ml": "നഷ്ടവും ലാഭം പോലെ: 12 : 10 : 9, B = 3000.",
+    "w": [
+     "That splits the loss equally.",
+     "That is A's share.",
+     "That is C's share.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Division in a ratio",
+    "q": "₹8,400 is divided among A, B and C so that A gets three fourths of what B and C together get. How much does A get?",
+    "o": [
+     "₹6,300",
+     "₹3,600",
+     "₹4,800",
+     "₹2,100"
+    ],
+    "a": 1,
+    "e": "A : (B + C) = 3 : 4, so A = 3/7 of 8,400 = ₹3,600.",
+    "ml": "3/(3+4) = 3/7; 8400 × 3/7 = 3600.",
+    "w": [
+     "That takes 3/4 of the whole amount.",
+     "",
+     "That is B and C together.",
+     "That takes 1/4 of the whole."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Division in a ratio",
+    "q": "₹4,100 is divided among A, B and C so that 1/3 of A's share = 2/5 of B's share = 3/4 of C's share. What is C's share?",
+    "o": [
+     "₹1,800",
+     "₹1,500",
+     "₹600",
+     "₹800"
+    ],
+    "a": 3,
+    "e": "Flip each fraction: A : B : C = 3 : 5/2 : 4/3 = 18 : 15 : 8; 41 parts; one part 100; C = ₹800.",
+    "ml": "ഭിന്നം തിരിച്ചിടുക: 18 : 15 : 8, C = 800.",
+    "w": [
+     "That is A's share.",
+     "That is B's share.",
+     "That is the equal value (3/4 of C's share), not C's share.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Division in a ratio",
+    "q": "₹4,500 is divided among A, B and C so that if ₹50, ₹100 and ₹150 are taken from their shares, the rest are in the ratio 3 : 4 : 5. What is B's share?",
+    "o": [
+     "₹1,400",
+     "₹1,500",
+     "₹1,600",
+     "₹1,300"
+    ],
+    "a": 1,
+    "e": "4,500 − 300 = 4,200; in 3 : 4 : 5 one part is 350; B = 1,400 + 100 = ₹1,500.",
+    "ml": "ആദ്യം 300 മാറ്റി, പങ്കിട്ട്, 100 തിരിച്ച് കൂട്ടുക: 1500.",
+    "w": [
+     "That forgets to add the ₹100 back.",
+     "",
+     "That adds ₹200 instead of ₹100.",
+     "That subtracts ₹100 instead of adding it back."
+    ]
+   }
+  ],
+  "GA10": [
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "The Vijayanagara empire was founded in 1336 by:",
+    "o": [
+     "Saluva Narasimha",
+     "Harihara I and Bukka Raya",
+     "Alauddin Hasan Bahman Shah",
+     "Vira Narasimha"
+    ],
+    "a": 1,
+    "e": "Harihara I and Bukka Raya, sons of Sangama, founded it with the blessing of Vidyaranya.",
+    "ml": "ഹരിഹരനും ബുക്കയും, 1336, സംഗമ വംശം.",
+    "w": [
+     "Saluva Narasimha began the Saluva dynasty in 1485.",
+     "",
+     "He founded the Bahmani kingdom in 1347.",
+     "Vira Narasimha began the Tuluva dynasty in 1505."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "What was the first capital of the Bahmani kingdom?",
+    "o": [
+     "Bidar",
+     "Daulatabad",
+     "Gulbarga",
+     "Bijapur"
+    ],
+    "a": 2,
+    "e": "Hasan Gangu made Gulbarga (Ahsanabad) the capital; Bidar came later under Ahmad Shah Wali.",
+    "ml": "ആദ്യം ഗുൽബർഗ, പിന്നെ ബീദർ.",
+    "w": [
+     "Bidar became the capital later, about 1425.",
+     "Daulatabad was the capital of Muhammad bin Tughlaq.",
+     "",
+     "Bijapur was the Adil Shahi capital after the break-up."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "In the Battle of Raichur (1520), Krishnadevaraya defeated:",
+    "o": [
+     "Ismail Adil Shah",
+     "Aliya Rama Raya",
+     "Mahmud Gawan",
+     "Quli Qutb Shah"
+    ],
+    "a": 0,
+    "e": "Krishnadevaraya beat Ismail Adil Shah of Bijapur and took Raichur.",
+    "ml": "റായ്ചൂർ 1520, ഇസ്മായിൽ ആദിൽ ഷാ.",
+    "w": [
+     "",
+     "Rama Raya was on the Vijayanagara side and died at Talikota in 1565.",
+     "Mahmud Gawan was the Bahmani wazir, executed in 1481.",
+     "Quli Qutb Shah founded the Golconda sultanate."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "Which of these sultanates did NOT join the alliance at the Battle of Talikota (1565)?",
+    "o": [
+     "Bijapur",
+     "Golconda",
+     "Ahmednagar",
+     "Berar"
+    ],
+    "a": 3,
+    "e": "Bijapur, Ahmednagar, Golconda and Bidar fought together; Berar stayed out.",
+    "ml": "തളിക്കോട്ട: നാല് പേർ, ബെരാർ ഇല്ല.",
+    "w": [
+     "Bijapur was part of the alliance.",
+     "Golconda was part of the alliance.",
+     "Ahmednagar was part of the alliance.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "The Persian ambassador Abdur Razzaq visited Vijayanagara in 1443 during the reign of:",
+    "o": [
+     "Krishnadevaraya",
+     "Devaraya II",
+     "Devaraya I",
+     "Achyuta Deva Raya"
+    ],
+    "a": 1,
+    "e": "Abdur Razzaq, sent by Shah Rukh, came in the time of Devaraya II.",
+    "ml": "അബ്ദുർ റസാഖ്, ദേവരായർ രണ്ടാമൻ.",
+    "w": [
+     "Paes and Barbosa wrote about Krishnadevaraya.",
+     "",
+     "Nicolo de Conti came under Devaraya I.",
+     "Fernao Nuniz wrote about Achyuta Deva Raya."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "The Russian merchant Afanasy Nikitin (1469-1472) travelled in which kingdom?",
+    "o": [
+     "Vijayanagara",
+     "The Mughal empire",
+     "The Bahmani kingdom",
+     "The Delhi Sultanate"
+    ],
+    "a": 2,
+    "e": "Nikitin stayed in the Bahmani kingdom under Muhammad Shah III.",
+    "ml": "നികിതിൻ, റഷ്യ, ബാഹ്മനി.",
+    "w": [
+     "Conti, Razzaq, Paes, Barbosa and Nuniz wrote of Vijayanagara.",
+     "The Mughal empire began only in 1526.",
+     "",
+     "Ibn Battuta is the traveller of the Delhi Sultanate."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "Krishnadevaraya wrote Amuktamalyada in which language?",
+    "o": [
+     "Sanskrit",
+     "Kannada",
+     "Tamil",
+     "Telugu"
+    ],
+    "a": 3,
+    "e": "Amuktamalyada is in Telugu; his Jambavati Kalyanam is in Sanskrit.",
+    "ml": "ആമുക്തമാല്യദ തെലുങ്ക്.",
+    "w": [
+     "His Sanskrit work is Jambavati Kalyanam.",
+     "It is not a Kannada work.",
+     "It tells the story of Andal but is written in Telugu.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "Gol Gumbaz, famous for its whispering gallery, is located at:",
+    "o": [
+     "Bijapur",
+     "Hyderabad",
+     "Bidar",
+     "Hampi"
+    ],
+    "a": 0,
+    "e": "Gol Gumbaz is the tomb of Muhammad Adil Shah at Bijapur.",
+    "ml": "ഗോൽ ഗുംബസ് ബിജാപൂർ.",
+    "w": [
+     "",
+     "Hyderabad has the Charminar.",
+     "Bidar has the madrasa of Mahmud Gawan.",
+     "Hampi has the Vijayanagara ruins."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "In the Vijayanagara empire, the Ayagar system referred to:",
+    "o": [
+     "Land given to nayakas",
+     "Twelve village functionaries",
+     "The gold coin",
+     "The royal festival platform"
+    ],
+    "a": 1,
+    "e": "Ayagars were the twelve village functionaries, paid in land.",
+    "ml": "ആയഗാർ, 12 ഗ്രാമ ഉദ്യോഗസ്ഥർ.",
+    "w": [
+     "Land given to nayakas was called amaram.",
+     "",
+     "The gold coin was the varaha (pagoda).",
+     "That is the Mahanavami Dibba."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Vijayanagara and Bahmani",
+    "q": "The Charminar at Hyderabad was built in 1591 by:",
+    "o": [
+     "Yusuf Adil Shah",
+     "Ibrahim Adil Shah II",
+     "Muhammad Quli Qutb Shah",
+     "Ahmad Shah Wali"
+    ],
+    "a": 2,
+    "e": "Muhammad Quli Qutb Shah of Golconda built it and founded Hyderabad.",
+    "ml": "ചാർമിനാർ, മുഹമ്മദ് ഖുലി ഖുതുബ് ഷാ.",
+    "w": [
+     "Yusuf Adil Shah founded the Bijapur sultanate.",
+     "Ibrahim Adil Shah II wrote Kitab-i-Nauras.",
+     "",
+     "Ahmad Shah Wali moved the Bahmani capital to Bidar."
+    ]
+   }
+  ],
+  "Reasoning10": [
+   {
+    "s": "Reasoning",
+    "t": "Direction: turning",
+    "q": "Meera is facing north-east. She turns 90° anticlockwise. Which direction is she facing now?",
+    "o": [
+     "South-east",
+     "North",
+     "North-west",
+     "East"
+    ],
+    "a": 2,
+    "e": "North-east is 45°; 45 − 90 = −45, which is 315°, north-west.",
+    "ml": "NE 45, anticlockwise 90 കുറച്ചാൽ 315, north-west.",
+    "w": [
+     "South-east is 90° clockwise, not anticlockwise.",
+     "North is only 45° anticlockwise.",
+     "",
+     "East is 45° clockwise."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: distance",
+    "q": "Arun walks 16 km south, turns left and walks 12 km. How far is he from the starting point?",
+    "o": [
+     "28 km",
+     "20 km",
+     "4 km",
+     "14 km"
+    ],
+    "a": 1,
+    "e": "Facing south, left is east: 16 S and 12 E; √(256 + 144) = √400 = 20 km.",
+    "ml": "16, 12 → 3-4-5 ന്റെ 4 മടങ്ങ്, 20 km.",
+    "w": [
+     "28 km is the total distance walked.",
+     "",
+     "4 km is only the difference 16 − 12.",
+     "14 km is just the average."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: final position",
+    "q": "Sita walks 4 km east, turns left and walks 6 km, turns left and walks 4 km, then turns right and walks 3 km. Where is she from the start?",
+    "o": [
+     "9 km north",
+     "9 km south",
+     "3 km north",
+     "8 km north-west"
+    ],
+    "a": 0,
+    "e": "East 4 and west 4 cancel; north 6 + 3 = 9, so 9 km north.",
+    "ml": "East-west cancel, north 6 + 3 = 9 km north.",
+    "w": [
+     "",
+     "After a left from east she goes north, not south.",
+     "3 km is only the last walk.",
+     "East and west cancel, so there is no west part."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: turning",
+    "q": "Ravi is facing south. He turns right, then right again, then left. Which direction is he facing now?",
+    "o": [
+     "East",
+     "North",
+     "South",
+     "West"
+    ],
+    "a": 3,
+    "e": "Facing south, right is west; right again is north; left from north is west.",
+    "ml": "South → west → north → west. Net +90.",
+    "w": [
+     "East would need a net turn of −90.",
+     "North is where he faced after two turns, before the last left.",
+     "South would need a net turn of 0.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: degrees",
+    "q": "A man is facing west. He turns 135° clockwise. Which direction is he facing now?",
+    "o": [
+     "South-west",
+     "North-east",
+     "South-east",
+     "North-west"
+    ],
+    "a": 1,
+    "e": "West is 270°; 270 + 135 = 405 = 45°, north-east.",
+    "ml": "270 + 135 = 405 → 45, north-east.",
+    "w": [
+     "South-west is 45° anticlockwise from west.",
+     "",
+     "South-east is 135° anticlockwise from west.",
+     "North-west is only 45° clockwise from west."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: two persons",
+    "q": "P is 10 km south of Q. R is 24 km east of Q. How far and in which direction is P from R?",
+    "o": [
+     "26 km north-west",
+     "34 km south-west",
+     "26 km south-west",
+     "14 km south"
+    ],
+    "a": 2,
+    "e": "From R to P: 24 km west and 10 km south; √(576 + 100) = √676 = 26 km, south-west.",
+    "ml": "R ൽ നിന്ന് P ലേക്ക് 24 W, 10 S → 26 km south-west.",
+    "w": [
+     "North-west is wrong: P is south of Q, so it is to the south.",
+     "34 km just adds 24 and 10.",
+     "",
+     "14 km is 24 − 10, not the straight distance."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: opposite",
+    "q": "Town A is south-east of town B. In which direction is town B from town A?",
+    "o": [
+     "North-west",
+     "South-east",
+     "North-east",
+     "South-west"
+    ],
+    "a": 0,
+    "e": "The direction from the other end is the opposite: south-east becomes north-west.",
+    "ml": "എതിർദിശ: south-east → north-west.",
+    "w": [
+     "",
+     "That is A from B, the given fact, not B from A.",
+     "North-east is opposite of south-west, not of south-east.",
+     "South-west is opposite of north-east."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: shortest distance",
+    "q": "Leela walks 6 km north, then 8 km west, then 6 km south. What is the shortest distance between her start and end points?",
+    "o": [
+     "20 km",
+     "10 km",
+     "14 km",
+     "8 km"
+    ],
+    "a": 3,
+    "e": "North 6 and south 6 cancel; only 8 km west remains, so 8 km.",
+    "ml": "North-south cancel, 8 km west മാത്രം.",
+    "w": [
+     "20 km is the total distance walked.",
+     "10 km uses 6 and 8 as if she did not come back south.",
+     "14 km adds 6 and 8.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: shortest distance",
+    "q": "Joseph walks 6 km west and then 6 km south. How far is he from the start?",
+    "o": [
+     "12 km",
+     "6 km",
+     "6√2 km",
+     "36 km"
+    ],
+    "a": 2,
+    "e": "√(6² + 6²) = √72 = 6√2 ≈ 8.49 km, south-west.",
+    "ml": "√(36 + 36) = √72 = 6√2, south-west.",
+    "w": [
+     "12 km is the total walked.",
+     "6 km is only one side.",
+     "",
+     "36 km is 6 squared, not a distance."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: starting direction",
+    "q": "After turning left, then left again, then right, a man is facing north. Which direction was he facing at the start?",
+    "o": [
+     "West",
+     "East",
+     "South",
+     "North"
+    ],
+    "a": 1,
+    "e": "Net turn is −90 (left, left, right); go back 90° clockwise from north: east. Check: east, left north, left west, right north.",
+    "ml": "Net −90; north ൽ നിന്ന് clockwise 90 തിരികെ → east.",
+    "w": [
+     "Starting west gives east at the end.",
+     "",
+     "Starting south gives west at the end.",
+     "Starting north gives west at the end."
+    ]
+   }
   ]
  }
 }

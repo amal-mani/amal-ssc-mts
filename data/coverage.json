@@ -7700,6 +7700,1666 @@
     "57 and 87 not prime",
     "57 is 3 times 19, and 87 is 3 times 29"
    ]
+  ],
+  "Reasoning9": [
+   [
+    "BODMAS order reminder",
+    "brackets, then of, then division and multiplication"
+   ],
+   [
+    "D and M one level, left to right",
+    "division and multiplication as one level"
+   ],
+   [
+    "A and S one level, left to right",
+    "addition and subtraction as one level"
+   ],
+   [
+    "BODMAS example 45 / 9 x 4 - 6 + 3 = 17",
+    "45 divided by 9 times 4 minus 6 plus 3"
+   ],
+   [
+    "division chain left to right 64 / 8 / 2 = 4",
+    "64 divided by 8 is 8, and 8 divided by 2 is 4"
+   ],
+   [
+    "wrong order gives 16",
+    "gives 64 divided by 4, which is 16. Wrong."
+   ],
+   [
+    "Chinnu order mistake 30 - 10 + 5",
+    "Chinnu wrote 30 minus 10 plus 5 and added first"
+   ],
+   [
+    "correct left to right answer 25",
+    "30 minus 10 is 20, then 20 plus 5 is 25"
+   ],
+   [
+    "star question type named",
+    "select the correct combination of mathematical signs"
+   ],
+   [
+    "method: put each option in order then BODMAS",
+    "Put each option in, in the same order, then apply BODMAS"
+   ],
+   [
+    "four shortcuts listed (Malayalam)",
+    "ഉത്തരത്തിന്റെ വലിപ്പം, അവസാന അക്കം, ഒറ്റയോ ഇരട്ടയോ"
+   ],
+   [
+    "S1 question 15 * 3 * 6 * 2 = 32",
+    "15 star 3 star 6 star 2 equals 32"
+   ],
+   [
+    "S1 close answer 31 rejected",
+    "Close, but 31 is not 32. Rejected."
+   ],
+   [
+    "S1 decimal 7.5 rejected",
+    "45 divided by 6 is 7.5, not a whole number"
+   ],
+   [
+    "S1 answer divide, times, plus",
+    "Answer: option c, divide, times, plus"
+   ],
+   [
+    "stop at first working option",
+    "Once one option works, stop."
+   ],
+   [
+    "Annie sister introduced",
+    "ആനി സിസ്റ്റർ കയറി വന്നത്"
+   ],
+   [
+    "size shortcut question 7 * 8 * 5 * 6 = 55",
+    "7 star 8 star 5 star 6 equals 55"
+   ],
+   [
+    "big answer needs times early",
+    "A big answer needs times early"
+   ],
+   [
+    "subtracting a product goes negative",
+    "subtract a product, so they go negative"
+   ],
+   [
+    "size answer times, plus, minus",
+    "Answer: option d, times, plus, minus"
+   ],
+   [
+    "last digit question 23 * 7 * 4 * 3 = 162",
+    "23 star 7 star 4 star 3 equals 162"
+   ],
+   [
+    "last digit method",
+    "Look only at last digits"
+   ],
+   [
+    "23 x 7 ends in 1",
+    "23 times 7 ends in 1, because 3 times 7 is 21"
+   ],
+   [
+    "last digit 0 vs 2 rejected",
+    "leaves a last digit of 0, but 162 ends in 2"
+   ],
+   [
+    "last digit answer verified fully",
+    "23 times 7 is 161, plus 4 is 165, minus 3 is 162"
+   ],
+   [
+    "parity question 12 * 8 * 6 * 3 = 99",
+    "12 star 8 star 6 star 3 equals 99"
+   ],
+   [
+    "even numbers stay even",
+    "even numbers added, subtracted or multiplied"
+   ],
+   [
+    "odd answer needs odd number added or subtracted",
+    "the odd number 3 is added or subtracted at the end"
+   ],
+   [
+    "parity rejects without calculation",
+    "Rejected without any calculation"
+   ],
+   [
+    "parity answer 12 x 8 + 6 - 3",
+    "12 times 8 is 96, plus 6 is 102, minus 3 is 99"
+   ],
+   [
+    "divisibility rule: divide only where exact",
+    "A divide sign can stand only where the division is exact"
+   ],
+   [
+    "divisibility question 56 * 7 * 3 * 4 = 20",
+    "56 star 7 star 3 star 4 equals 20"
+   ],
+   [
+    "digit sum test for 3 (392)",
+    "its digit sum 14 is not a multiple of 3"
+   ],
+   [
+    "divisibility answer 56 / 7 x 3 - 4",
+    "56 divided by 7 is 8, times 3 is 24, minus 4 is 20"
+   ],
+   [
+    "equals sign among the stars",
+    "the equals sign itself is one of the stars"
+   ],
+   [
+    "work out each side separately",
+    "work out each side separately"
+   ],
+   [
+    "equals-star example 7 x 6 - 2 = 8 x 5",
+    "left side 7 times 6 minus 2 is 40"
+   ],
+   [
+    "stars on both sides question",
+    "12 star 4 star 5 equals 9 star 2 star 3"
+   ],
+   [
+    "both sides answer 15 = 15",
+    "right side 9 plus 2 times 3 is 9 plus 6, which is 15"
+   ],
+   [
+    "Chinnu notes on star shortcuts",
+    "ചിന്നു നോട്ടുബുക്കിൽ കുറിച്ചു"
+   ],
+   [
+    "Dubai message whisper",
+    "ദുബായിൽ നിന്ന് ആരായിരിക്കും, ഉണ്ണിയേട്ടാ?"
+   ],
+   [
+    "interchange two signs question type",
+    "which two signs should be interchanged to make"
+   ],
+   [
+    "interchange method: both signs, left side only",
+    "Swap both signs everywhere on the left side"
+   ],
+   [
+    "I1 question 18 / 6 + 4 x 2 - 5 = 9",
+    "18 divided by 6 plus 4 times 2 minus 5 equals 9"
+   ],
+   [
+    "I1 wrong option shown and rejected (gives 0)",
+    "That is 3 minus 8 plus 5, which is 0, not 9"
+   ],
+   [
+    "I1 answer plus and times",
+    "Answer: option b, plus and times"
+   ],
+   [
+    "I2 question 20 + 4 x 3 - 6 / 2 = 15",
+    "20 plus 4 times 3 minus 6 divided by 2 equals 15"
+   ],
+   [
+    "I2 answer minus and times",
+    "Answer: option d, minus and times"
+   ],
+   [
+    "I3 question 16 x 4 - 2 + 10 / 5 = 52",
+    "16 times 4 minus 2 plus 10 divided by 5 equals 52"
+   ],
+   [
+    "I3 answer times and divide",
+    "Answer: option c, times and divide"
+   ],
+   [
+    "never swap on the right side",
+    "never on the right side"
+   ],
+   [
+    "Kunjappan swaps only one sign (trap)",
+    "ഒരിടത്തെ ചിഹ്നം മാത്രം മാറ്റി കണക്ക് തുടങ്ങി"
+   ],
+   [
+    "interchange two numbers question type",
+    "which two numbers should be interchanged to make"
+   ],
+   [
+    "swap whole numbers, not digits",
+    "Swap whole numbers only, never the digits inside a number"
+   ],
+   [
+    "N1 answer 6 and 15",
+    "15 divided by 3 times 4 minus 6 plus 9"
+   ],
+   [
+    "N2 question 8 + 12 / 2 x 5 - 3 = 26",
+    "8 plus 12 divided by 2 times 5 minus 3 equals 26"
+   ],
+   [
+    "N2 answer 2 and 3",
+    "Answer: option c, 2 and 3"
+   ],
+   [
+    "Shantha reads, quiet look with Raghavan",
+    "ശാന്ത രാഘവനെ നോക്കി, രാഘവൻ ശാന്തയെയും"
+   ],
+   [
+    "substitution which-correct question",
+    "if plus means divide, divide means times"
+   ],
+   [
+    "substitution method: rewrite first, one at a time",
+    "Rewrite each option in the true signs first"
+   ],
+   [
+    "substitution answer 36 / 4 x 3 - 5 + 2 = 24",
+    "9 times 3 is 27, minus 5 is 22, plus 2 is 24"
+   ],
+   [
+    "defined operations idea",
+    "the question makes up its own symbols"
+   ],
+   [
+    "a at b = a squared + b squared",
+    "Define a at b as a squared plus b squared"
+   ],
+   [
+    "a hash b = average",
+    "a hash b as a plus b, divided by 2"
+   ],
+   [
+    "a dollar b = ab - a",
+    "a dollar b as a times b, minus a"
+   ],
+   [
+    "4 at 3 = 25",
+    "4 at 3 is 16 plus 9, which is 25"
+   ],
+   [
+    "order matters: 3 dollar 7 = 18",
+    "3 dollar 7 is 21 minus 3, which is 18, not 14"
+   ],
+   [
+    "brackets first in defined operations",
+    "Brackets first, so the inner operation is done first"
+   ],
+   [
+    "nested 3 at (2 hash 4) = 18",
+    "Then 3 at 3 is 9 plus 9, which is 18"
+   ],
+   [
+    "nested (6 dollar 2) hash 10 = 8",
+    "Then 6 hash 10 is 16 divided by 2, which is 8"
+   ],
+   [
+    "a triangle b = 2a - 3b, 5 triangle (4 triangle 2) = 4",
+    "Then 5 triangle 2 is 10 minus 6, which is 4"
+   ],
+   [
+    "pattern equations named (Kuttan operations)",
+    "കുട്ടൻ ഓപ്പറേഷൻസ്"
+   ],
+   [
+    "pattern method: guess, confirm, apply",
+    "Guess the rule from the first line"
+   ],
+   [
+    "a squared + b squared pattern, 3 + 5 = 34",
+    "Apply it: 9 plus 25 is 34"
+   ],
+   [
+    "product then sum side by side",
+    "written side by side: 2410"
+   ],
+   [
+    "8 x 5 = 4013",
+    "So 8 times 5 equals 40 and 13 side by side: 4013"
+   ],
+   [
+    "product, difference, sum (1528 style)",
+    "the product, the difference, then the sum"
+   ],
+   [
+    "9 x 5 = 45414",
+    "4 and 14 side by side: 45414"
+   ],
+   [
+    "(a + b) x (a - b) pattern",
+    "Rule: the sum times the difference"
+   ],
+   [
+    "a x b + a + b pattern",
+    "Rule: a times b, plus a, plus b"
+   ],
+   [
+    "7 + 2 = 23 by ab + a + b",
+    "So 7 plus 2 equals 14 plus 9, which is 23"
+   ],
+   [
+    "obvious rule fails on line two (Kuttan wrong)",
+    "he never checked the second line"
+   ],
+   [
+    "correct rule gives 26",
+    "5 squared plus 1 squared is 25 plus 1, which is 26"
+   ],
+   [
+    "one line is only a guess",
+    "A rule that fits only one line is only a guess"
+   ],
+   [
+    "practice Q1 BODMAS = 22",
+    "so 36 minus 20 plus 6 is 22"
+   ],
+   [
+    "practice Q2 stars times minus minus",
+    "Answer: times, minus, minus"
+   ],
+   [
+    "practice Q3 interchange times and divide",
+    "which is 35 plus 4, 39. Answer: times and divide"
+   ],
+   [
+    "practice Q4 letter signs = 31",
+    "63 A 9 C 4 B 8 D 5"
+   ],
+   [
+    "practice Q5 a circle b = 29",
+    "Then 6 circle 7 is 36 minus 7, which is 29"
+   ],
+   [
+    "practice Q6 product then sum 2712",
+    "Product then sum: 27 and 12, so 2712"
+   ],
+   [
+    "practice Q7 number swap 4 and 6",
+    "Answer: 4 and 6"
+   ],
+   [
+    "practice Q8 nested hash = 7",
+    "10 hash 4 is 14 divided by 2, which is 7"
+   ],
+   [
+    "practice Q9 divide only where exact",
+    "Divide only where it is exact"
+   ],
+   [
+    "practice Q10 sum times difference = 32",
+    "so 16 times 2 is 32"
+   ],
+   [
+    "traps",
+    "പരീക്ഷയിലെ കെണികൾ"
+   ],
+   [
+    "one-breath recap",
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "one line guesses, two lines prove",
+    "One line guesses, two lines prove"
+   ],
+   [
+    "shock: anticipatory bail and counter complaint",
+    "ഹൈക്കോടതി മുൻകൂർ ജാമ്യം കൊടുത്തു"
+   ],
+   [
+    "shock: George line",
+    "ഉച്ചയ്ക്ക് രണ്ട് മണിക്ക് നിന്റെ കട തുറന്ന് വെക്കണം"
+   ]
+  ],
+  "Quant15": [
+   [
+    "chapter name",
+    "അധ്യായം ഇരുപത്തിയൊമ്പത്: പങ്കാളിത്ത കരാർ"
+   ],
+   [
+    "story: cyber cell officer Sreejith",
+    "കോട്ടയം സൈബർ സെൽ. ശ്രീജിത്ത്"
+   ],
+   [
+    "story: full copy of computer and phone",
+    "കമ്പ്യൂട്ടറിന്റെയും ഫോണിന്റെയും പൂർണ്ണമായ പകർപ്പ്"
+   ],
+   [
+    "story: the partnership deed",
+    "മുകളിൽ വലിയ അക്ഷരത്തിൽ: പങ്കാളിത്ത കരാർ"
+   ],
+   [
+    "story: Pappachan did not wink (plant)",
+    "ഇളയപ്പൻ ഇന്ന് കണ്ണിറുക്കിയില്ല"
+   ],
+   [
+    "simple partnership rule",
+    "the profit is shared in the ratio of their capitals"
+   ],
+   [
+    "12000 : 8000 = 3 : 2",
+    "12000 to 8000, divide by 4000: 3 to 2"
+   ],
+   [
+    "shares 4500 and 3000",
+    "Kunjappan gets 4500 and Raghavan gets 3000"
+   ],
+   [
+    "three partners 3 : 5 : 7",
+    "Divide by 5000: 3 to 5 to 7"
+   ],
+   [
+    "shares 1800, 3000, 4200",
+    "Shares 1800, 3000 and 4200 rupees"
+   ],
+   [
+    "capital-months",
+    "These are the capital-months"
+   ],
+   [
+    "compound partnership named",
+    "This is compound partnership"
+   ],
+   [
+    "joined after 4 months = 8 months",
+    "his money worked 12 minus 4, that is 8 months"
+   ],
+   [
+    "40000 x 12 = 60000 x 8",
+    "Raghavan: 60000 times 8 is 480000"
+   ],
+   [
+    "equal shares 18000",
+    "shared equally, 18000 each"
+   ],
+   [
+    "capital changed: piece by piece",
+    "find the capital-months piece by piece and add them"
+   ],
+   [
+    "Kunjappan 510000",
+    "40000 times 9 is 360000, total 510000"
+   ],
+   [
+    "Raghavan 480000",
+    "50000 times 6 is 300000, total 480000"
+   ],
+   [
+    "17 : 16",
+    "divide by 30000: 17 to 16"
+   ],
+   [
+    "34000 and 32000",
+    "Kunjappan gets 34000 and Raghavan gets 32000 rupees"
+   ],
+   [
+    "leaves after 8 months",
+    "B puts in 30000 rupees but leaves after 8 months"
+   ],
+   [
+    "joins after 9 months = 3 months",
+    "so his money stayed only 3 months"
+   ],
+   [
+    "2 : 2 : 1",
+    "Divide by 120000: 2 to 2 to 1"
+   ],
+   [
+    "10400, 10400, 5200",
+    "A gets 10400, B gets 10400 and C gets 5200 rupees"
+   ],
+   [
+    "rule: left/joined after m months",
+    "joined after m months, 12 minus m months"
+   ],
+   [
+    "profit ratio = capital-months ratio",
+    "Profit ratio equals capital-months ratio"
+   ],
+   [
+    "missing capital 30000",
+    "Cross-multiply: 72x equals 2160000, so x is 30000 rupees"
+   ],
+   [
+    "equal profits, equal capital-months",
+    "so their capital-months are equal"
+   ],
+   [
+    "B in for 10 months",
+    "420000 divided by 42000 is 10"
+   ],
+   [
+    "joined after 2 months, not 10",
+    "The answer is 2 months, not 10"
+   ],
+   [
+    "capital proportional to profit / time",
+    "capital goes with profit divided by time"
+   ],
+   [
+    "capitals 12 : 10 : 9",
+    "Multiply all by 6: 12 to 10 to 9"
+   ],
+   [
+    "check 24 : 30 : 36",
+    "24 to 30 to 36 is 4 to 5 to 6"
+   ],
+   [
+    "time proportional to profit / capital",
+    "Time goes with profit divided by capital"
+   ],
+   [
+    "times 4 : 2 : 1",
+    "Multiply by 4: 4 to 2 to 1"
+   ],
+   [
+    "check 20 : 12 : 8",
+    "20 to 12 to 8 is 5 to 3 to 2"
+   ],
+   [
+    "working partner defined",
+    "A working partner runs the business"
+   ],
+   [
+    "sleeping partner defined",
+    "A sleeping partner only puts in money"
+   ],
+   [
+    "salary out first",
+    "First take out the salary or the percentage"
+   ],
+   [
+    "10 percent first: 5000",
+    "10 percent of 50000 is 5000, for Raghavan first"
+   ],
+   [
+    "working partner total 20000",
+    "Raghavan gets 15000 plus 5000, that is 20000 rupees"
+   ],
+   [
+    "monthly salary 18000",
+    "Salary for 12 months is 18000"
+   ],
+   [
+    "rest 32000 shared 2 : 3",
+    "The rest is 32000, shared 2 to 3: 12800 and 19200"
+   ],
+   [
+    "A total 30800",
+    "A gets 12800 plus 18000, that is 30800 rupees"
+   ],
+   [
+    "interest on capital first",
+    "When interest on capital is given, it also comes out first"
+   ],
+   [
+    "interest 5000 and 3000",
+    "Interest: A 5000 and B 3000, total 8000"
+   ],
+   [
+    "totals 17500 and 10500",
+    "B gets 3000 plus 7500, that is 10500"
+   ],
+   [
+    "loss shared like profit",
+    "Loss is shared in exactly the same ratio as profit"
+   ],
+   [
+    "loss ratio 5 : 3",
+    "40000 times 9 is 360000. Divide by 120000: 5 to 3"
+   ],
+   [
+    "loss 15000 and 9000",
+    "Kunjappan bears 15000 rupees and Raghavan bears 9000 rupees"
+   ],
+   [
+    "story: loan was business money",
+    "വായ്പയുടെ പണം കച്ചവടത്തിന്റെ കണക്കിൽ വരവ് വെച്ചിട്ടുണ്ട്"
+   ],
+   [
+    "story: driver signature unreadable",
+    "ഡ്രൈവറുടെ ഒപ്പ് ഒരു കുത്തിവര മാത്രം"
+   ],
+   [
+    "story: village collection",
+    "രാഘവന്റെ ചികിത്സയ്ക്ക് നാട്ടുകാരുടെ പിരിവ്"
+   ],
+   [
+    "two thirds of the others",
+    "gets two thirds of what the medicines and the prize"
+   ],
+   [
+    "hospital 2/5 of 45000 = 18000",
+    "The hospital gets 2 by 5 of 45000, that is 18000 rupees"
+   ],
+   [
+    "rule p/(p+q)",
+    "A gets p by p plus q of the total"
+   ],
+   [
+    "not 2/3",
+    "Here 2 by 5, not 2 by 3"
+   ],
+   [
+    "more than: take away the extra first",
+    "Take away the extra first"
+   ],
+   [
+    "prize 10000, medicines 17000",
+    "The prize gets 10000 and the medicines get 17000 rupees"
+   ],
+   [
+    "equal fractions: common value k",
+    "Call the common value k"
+   ],
+   [
+    "flip each fraction",
+    "Just turn each fraction upside down"
+   ],
+   [
+    "15 : 8 : 12",
+    "Multiply by 6: 15 to 8 to 12"
+   ],
+   [
+    "3000, 1600, 2400",
+    "A gets 3000, B gets 1600 and C gets 2400 rupees"
+   ],
+   [
+    "check all 1200",
+    "Check: all three give 1200"
+   ],
+   [
+    "fixed amounts out first",
+    "Take the fixed amounts out first: 6600 minus 600 is 6000"
+   ],
+   [
+    "give back: 1300, 2000, 3300",
+    "A gets 1300, B gets 2000 and C gets 3300 rupees"
+   ],
+   [
+    "amounts added version",
+    "add them to the total first, share, then take them back"
+   ],
+   [
+    "story: workout pages",
+    "വലിയ അക്ഷരത്തിൽ: വർക്കൗട്ട്"
+   ],
+   [
+    "W1 simplify 3 : 5 : 8",
+    "Divide by 25: 3 to 5 to 8"
+   ],
+   [
+    "W2 compare: 8 : 11 greater",
+    "So 8 to 11 is greater"
+   ],
+   [
+    "W3 compound ratio 5 : 8",
+    "360 to 576, divide by 72: 5 to 8"
+   ],
+   [
+    "W4 fourth proportional 49",
+    "14 times 21 by 6, that is 49"
+   ],
+   [
+    "W4 third proportional 50",
+    "that is 400 by 8, which is 50"
+   ],
+   [
+    "W4 mean proportional 30",
+    "the square root of 900, that is 30"
+   ],
+   [
+    "W5 numbers 30 and 48",
+    "The numbers are 30 and 48"
+   ],
+   [
+    "W6 incomes 21000 and 15000",
+    "Incomes 21000 and 15000 rupees"
+   ],
+   [
+    "W6 expenses 18000 and 12000",
+    "Expenses 18000 and 12000 rupees"
+   ],
+   [
+    "W7 age difference never changes",
+    "The difference never changes"
+   ],
+   [
+    "W7 ages 20 and 28",
+    "A is 20 and B is 28"
+   ],
+   [
+    "W8 values 4 : 3 : 2",
+    "multiply: 4 to 3 to 2, total 9 parts"
+   ],
+   [
+    "W8 coins 80, 120, 160",
+    "120 coins of 1 rupee, 160 coins of 50 paise"
+   ],
+   [
+    "W9 old salary 18000, 20 percent",
+    "that is 18000, a rise of 1 by 5, that is 20 percent"
+   ],
+   [
+    "W9 fall 12.5 percent",
+    "falls by 1 by 8, that is 12.5 percent"
+   ],
+   [
+    "W10 inverse: product fixed",
+    "The product is fixed: 8 times 15 is 120"
+   ],
+   [
+    "W11 9 : 12 : 14, C 980",
+    "C gets 980 rupees"
+   ],
+   [
+    "W12 add 16 litres",
+    "Add 16 litres of water"
+   ],
+   [
+    "W13 cost price 100 in middle",
+    "110 divided by 1.1 is 100"
+   ],
+   [
+    "W13 ratio 1 : 2",
+    "Cheaper to dearer is 8 to 16, that is 1 to 2"
+   ],
+   [
+    "W14 withdraw half: 3 : 5",
+    "36 to 60 is 3 to 5"
+   ],
+   [
+    "W14 shares 4800 and 8000",
+    "A gets 4800 and B gets 8000 rupees"
+   ],
+   [
+    "story: recording genuine",
+    "റെക്കോർഡിംഗ് യഥാർത്ഥമാണ്"
+   ],
+   [
+    "story: counter complaint fails",
+    "വർഗീസിന്റെ എതിർപരാതി നിൽക്കില്ല"
+   ],
+   [
+    "practice",
+    "ചോദ്യ പരിശീലനം"
+   ],
+   [
+    "rapid: 6000x5 = 5000x6",
+    "Both 30000, equal shares"
+   ],
+   [
+    "rapid: joined after 5 months = 7",
+    "Sajan said 7, and he was right"
+   ],
+   [
+    "rapid: half of others = 1/3",
+    "A gets 1 by 3, that is 3000"
+   ],
+   [
+    "rapid: times 3 : 2",
+    "9 by 3 to 8 by 4, that is 3 to 2"
+   ],
+   [
+    "traps",
+    "പരീക്ഷയിലെ കെണികൾ"
+   ],
+   [
+    "trap: multiply by months",
+    "Always multiply by the months"
+   ],
+   [
+    "trap: salary first",
+    "Do not share the full profit and then add the salary"
+   ],
+   [
+    "trap: 2/5 not 2/3",
+    "A gets 2 by 5 of the total, not 2 by 3"
+   ],
+   [
+    "revision",
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "recap summary",
+    "capital times time, and the first slice to the worker"
+   ],
+   [
+    "story: second video",
+    "രണ്ടാമത്തേത് ഒരിക്കലും അയച്ചിട്ടില്ല"
+   ],
+   [
+    "story: shock line",
+    "ആ രാത്രി ലോറി ഓടിച്ചത് വർഗീസ് അല്ല, ഉണ്ണീ"
+   ],
+   [
+    "story: Pappachan frozen, wink gone",
+    "മരവിച്ച ഒരു മുഖം മാത്രം"
+   ],
+   [
+    "story: driver was nineteen",
+    "അവന് അന്ന് പത്തൊമ്പത് വയസ്സ്. പാപ്പച്ചൻ"
+   ]
+  ],
+  "GA10": [
+   [
+    "Vijayanagara founded 1336",
+    "ഒന്ന് വിജയനഗരം, ആയിരത്തി മുന്നൂറ്റി മുപ്പത്തിയാറിൽ"
+   ],
+   [
+    "Bahmani founded 1347",
+    "മറ്റേത് ബാഹ്മനി, ആയിരത്തി മുന്നൂറ്റി നാൽപ്പത്തിയേഴിൽ"
+   ],
+   [
+    "founders Harihara I and Bukka Raya",
+    "വിജയനഗരം സ്ഥാപിച്ചത് ഹരിഹരൻ ഒന്നാമനും ബുക്ക രായനും"
+   ],
+   [
+    "sons of Sangama",
+    "സംഗമൻ എന്നയാളുടെ മക്കൾ"
+   ],
+   [
+    "blessing of Vidyaranya",
+    "അനുഗ്രഹം നൽകിയ ഗുരു വിദ്യാരണ്യൻ"
+   ],
+   [
+    "south bank of Tungabhadra",
+    "തുംഗഭദ്രയുടെ തെക്കേ കരയിൽ തലസ്ഥാനം"
+   ],
+   [
+    "ruins at Hampi, Karnataka",
+    "ഇന്ന് കർണാടകയിലെ ഹംപിയിൽ"
+   ],
+   [
+    "Hampi UNESCO 1986",
+    "ഹംപിയിലെ സ്മാരകങ്ങൾ യുനെസ്കോ ലോക പൈതൃക പട്ടികയിൽ"
+   ],
+   [
+    "trap: Hampi Bazaar is a market street",
+    "ഹംപി ബസാർ വിരൂപാക്ഷ ക്ഷേത്രത്തിന് മുന്നിലെ പഴയ ചന്തത്തെരുവാ"
+   ],
+   [
+    "four dynasties",
+    "വിജയനഗരം ഭരിച്ചത് നാല് വംശങ്ങൾ"
+   ],
+   [
+    "Sangama 1336-1485",
+    "നാനൂറ്റി എൺപത്തിയഞ്ച് വരെ. രണ്ട്, സാളുവ"
+   ],
+   [
+    "Saluva 1485-1505",
+    "അഞ്ഞൂറ്റിയഞ്ച് വരെ. മൂന്ന്, തുളുവ"
+   ],
+   [
+    "Tuluva 1505-1570",
+    "അഞ്ഞൂറ്റി എഴുപത് വരെ. നാല്, അരവീട്"
+   ],
+   [
+    "Aravidu from 1570",
+    "അരവീട് വംശം, ആയിരത്തി അഞ്ഞൂറ്റി എഴുപത് മുതൽ"
+   ],
+   [
+    "Devaraya I dam on Tungabhadra",
+    "ദേവരായർ ഒന്നാമൻ തുംഗഭദ്രയ്ക്ക് കുറുകെ അണ കെട്ടി"
+   ],
+   [
+    "Nicolo de Conti about 1420",
+    "ഇറ്റലിക്കാരനായ സഞ്ചാരി നിക്കോളോ ഡി കോണ്ടി"
+   ],
+   [
+    "Devaraya II 1424-1446",
+    "ദേവരായർ രണ്ടാമൻ, ആയിരത്തി നാനൂറ്റി ഇരുപത്തിനാല് മുതൽ"
+   ],
+   [
+    "Devaraya II took Muslims into army",
+    "മുസ്ലിം പടയാളികളെ സൈന്യത്തിൽ ചേർത്തു"
+   ],
+   [
+    "Gajabetekara elephant hunter",
+    "പദവി ഗജബേട്ടെകാര, അതായത് ആനവേട്ടക്കാരൻ"
+   ],
+   [
+    "Abdur Razzaq 1443 Persian",
+    "നാൽപ്പത്തിമൂന്നിൽ പേർഷ്യക്കാരനായ അബ്ദുർ റസാഖ് വന്നു"
+   ],
+   [
+    "Saluva Narasimha 1485",
+    "സാളുവ നരസിംഹൻ അധികാരം പിടിച്ചു"
+   ],
+   [
+    "Vira Narasimha Tuluva 1505",
+    "വീര നരസിംഹൻ തുളുവ വംശം സ്ഥാപിച്ചു"
+   ],
+   [
+    "Krishnadevaraya 1509-1529 Tuluva",
+    "തുളുവ വംശത്തിലെ കൃഷ്ണദേവരായർ, ആയിരത്തി അഞ്ഞൂറ്റിയൊൻപത് മുതൽ"
+   ],
+   [
+    "Battle of Raichur 1520",
+    "ആയിരത്തി അഞ്ഞൂറ്റി ഇരുപതിൽ റായ്ചൂർ യുദ്ധം"
+   ],
+   [
+    "defeated Ismail Adil Shah",
+    "ബിജാപൂരിലെ ഇസ്മായിൽ ആദിൽ ഷായെ തോൽപ്പിച്ചു"
+   ],
+   [
+    "friendly with Portuguese, Albuquerque",
+    "പോർച്ചുഗീസ് ഗവർണർ അൽബുക്കർക്കുമായി ബന്ധം"
+   ],
+   [
+    "titles Andhra Bhoja, Abhinava Bhoja",
+    "ആന്ധ്ര ഭോജൻ, അഭിനവ ഭോജൻ"
+   ],
+   [
+    "trap: Raichur vs Talikota",
+    "ജയവും തോൽവിയും തമ്മിൽ നാൽപ്പത്തിയഞ്ച് വർഷം"
+   ],
+   [
+    "Amuktamalyada in Telugu",
+    "തെലുങ്കിൽ ആമുക്തമാല്യദ എഴുതി"
+   ],
+   [
+    "Jambavati Kalyanam Sanskrit",
+    "സംസ്കൃതത്തിൽ ജാംബവതി കല്യാണം"
+   ],
+   [
+    "Ashtadiggajas",
+    "അവരെ വിളിച്ചത് അഷ്ടദിഗ്ഗജങ്ങൾ"
+   ],
+   [
+    "Allasani Peddana Manucharitam",
+    "അല്ലസാനി പെദ്ദന, മനുചരിതം എഴുതി"
+   ],
+   [
+    "Andhra Kavita Pitamaha",
+    "ആന്ധ്ര കവിതാ പിതാമഹൻ എന്ന് പേര്"
+   ],
+   [
+    "Nandi Thimmana Parijatapaharanam",
+    "നന്ദി തിമ്മന, പാരിജാതാപഹരണം എഴുതി"
+   ],
+   [
+    "Tenali Ramakrishna",
+    "പിന്നെ തെന്നാലി രാമകൃഷ്ണ"
+   ],
+   [
+    "Hazara Rama temple built",
+    "ഹസാര രാമ ക്ഷേത്രം പണിതു"
+   ],
+   [
+    "Vittala additions",
+    "വിഠല ക്ഷേത്രത്തിൽ പുതിയ പണികൾ ചേർത്തു"
+   ],
+   [
+    "Virupaksha gopuram",
+    "വിരൂപാക്ഷ ക്ഷേത്രത്തിന് ഗോപുരം"
+   ],
+   [
+    "Nagalapura after mother",
+    "അമ്മയുടെ പേരിൽ നാഗലാപുരം"
+   ],
+   [
+    "Paes and Barbosa",
+    "ഡൊമിംഗോ പയസ്, ദുവാർട്ടെ ബാർബോസ"
+   ],
+   [
+    "Achyuta Deva Raya 1529-1542",
+    "അഞ്ഞൂറ്റി നാൽപ്പത്തിരണ്ട് വരെ. ഈ കാലത്തെക്കുറിച്ച്"
+   ],
+   [
+    "Fernao Nuniz horse trader",
+    "പോർച്ചുഗീസ് കുതിരക്കച്ചവടക്കാരൻ ഫെർണാവോ നൂനിസ്"
+   ],
+   [
+    "Sadasiva Raya, power with Rama Raya",
+    "യഥാർത്ഥ അധികാരം അളിയ രാമരായരുടെ കയ്യിൽ"
+   ],
+   [
+    "Rama Raya son-in-law of Krishnadevaraya",
+    "കൃഷ്ണദേവരായരുടെ മരുമകൻ"
+   ],
+   [
+    "Talikota 23 January 1565",
+    "ജനുവരി ഇരുപത്തിമൂന്നിന് തളിക്കോട്ട യുദ്ധം"
+   ],
+   [
+    "Rakshasa-Tangadi, Banihatti",
+    "രാക്ഷസ തങ്കടി യുദ്ധം എന്നും ബനിഹട്ടി യുദ്ധം"
+   ],
+   [
+    "four sultanates joined",
+    "ബിജാപൂർ, അഹമ്മദ്നഗർ, ഗോൽക്കൊണ്ട, ബീദർ, നാല് സുൽത്താനേറ്റുകൾ"
+   ],
+   [
+    "Berar did not join",
+    "ബെരാർ ചേർന്നില്ല"
+   ],
+   [
+    "Rama Raya killed, city sacked",
+    "രാമരായർ കൊല്ലപ്പെട്ടു, നഗരം കൊള്ളയടിച്ച്"
+   ],
+   [
+    "Aravidu by Tirumala",
+    "തിരുമല അരവീട് വംശം സ്ഥാപിച്ചു"
+   ],
+   [
+    "capital Penukonda then Chandragiri",
+    "തലസ്ഥാനം പെനുകൊണ്ടയിലേക്ക്, പിന്നീട് ചന്ദ്രഗിരിയിലേക്ക്"
+   ],
+   [
+    "trap: Talikota vs Tellicherry",
+    "ടെല്ലിച്ചേരി കണ്ണൂരിലെ തലശ്ശേരി, ചിന്നൂ"
+   ],
+   [
+    "nayaka / nayankara system",
+    "നായക സമ്പ്രദായം, നായങ്കര എന്നും പേര്"
+   ],
+   [
+    "amaram land",
+    "ആ ഭൂമിക്ക് പേര് അമരം"
+   ],
+   [
+    "provinces rajya or mandalam",
+    "പ്രവിശ്യയ്ക്ക് പേര് രാജ്യം അല്ലെങ്കിൽ മണ്ഡലം"
+   ],
+   [
+    "then nadu then villages",
+    "അതിന് താഴെ നാട്, ഏറ്റവും താഴെ ഗ്രാമങ്ങൾ"
+   ],
+   [
+    "Ayagar twelve officials",
+    "ആയഗാർ സമ്പ്രദായം, പന്ത്രണ്ട് ഗ്രാമ ഉദ്യോഗസ്ഥർ"
+   ],
+   [
+    "varaha gold coin, pagoda",
+    "സ്വർണ്ണ നാണയം വരാഹൻ, യൂറോപ്യന്മാർ അതിനെ പഗോഡ"
+   ],
+   [
+    "kalyana mandapas",
+    "തൂണുകൾ നിറഞ്ഞ കല്യാണ മണ്ഡപങ്ങൾ"
+   ],
+   [
+    "Vittala stone chariot",
+    "കല്ലിൽ കൊത്തിയ രഥം, കൽരഥം"
+   ],
+   [
+    "chariot on fifty rupee note",
+    "പുതിയ അമ്പത് രൂപ നോട്ടിന്റെ പുറകിൽ"
+   ],
+   [
+    "musical pillars",
+    "തട്ടിയാൽ സ്വരം കേൾക്കുന്ന സംഗീതത്തൂണുകൾ"
+   ],
+   [
+    "Virupaksha temple Shiva",
+    "ശിവന് സമർപ്പിച്ച വിരൂപാക്ഷ ക്ഷേത്രം"
+   ],
+   [
+    "Hazara Rama Ramayana panels",
+    "രാമായണ കഥ മുഴുവൻ ശില്പങ്ങളായി"
+   ],
+   [
+    "Lotus Mahal",
+    "താമരയുടെ ആകൃതിയിലുള്ള കമാനങ്ങളോടെ ലോട്ടസ് മഹൽ"
+   ],
+   [
+    "Mahanavami Dibba",
+    "മഹാനവമി ഉത്സവം കണ്ടിരുന്ന വലിയ കൽത്തറ, മഹാനവമി ദിബ്ബ"
+   ],
+   [
+    "Bahmani revolt against MbT",
+    "മുഹമ്മദ് ബിൻ തുഗ്ലക്കിനെതിരെ ഡെക്കാനിലെ പ്രഭുക്കന്മാർ കലാപം"
+   ],
+   [
+    "Alauddin Hasan Bahman Shah",
+    "നേതാവ് അലാവുദ്ദീൻ ഹസൻ ബഹ്മൻ ഷാ"
+   ],
+   [
+    "Hasan Gangu, Zafar Khan",
+    "ഹസൻ ഗംഗു എന്നും സഫർ ഖാൻ എന്നും പേര്"
+   ],
+   [
+    "first capital Gulbarga Ahsanabad",
+    "ആദ്യത്തെ തലസ്ഥാനം ഗുൽബർഗ, അതിന് അഹ്സനാബാദ്"
+   ],
+   [
+    "Ahmad Shah Wali to Bidar about 1425",
+    "അഹമ്മദ് ഷാ വലി തലസ്ഥാനം ബീദറിലേക്ക് മാറ്റി"
+   ],
+   [
+    "Bidar renamed Muhammadabad",
+    "ബീദറിന് മുഹമ്മദാബാദ് എന്ന് പേരിട്ടു"
+   ],
+   [
+    "Firoz Shah Bahmani observatory",
+    "ദൗലത്താബാദിനടുത്ത് ഒരു വാനനിരീക്ഷണ കേന്ദ്രം"
+   ],
+   [
+    "Raichur Doab Krishna Tungabhadra",
+    "കൃഷ്ണ നദിക്കും തുംഗഭദ്ര നദിക്കും ഇടയിലുള്ള"
+   ],
+   [
+    "trap: Gulbarga first then Bidar",
+    "ആദ്യം ഗുൽബർഗ, പിന്നെ ബീദർ"
+   ],
+   [
+    "Gawan wazir of Muhammad Shah III",
+    "സുൽത്താൻ മുഹമ്മദ് ഷാ മൂന്നാമന്റെ വസീർ"
+   ],
+   [
+    "eight tarafs",
+    "എട്ട് തരഫുകളായി"
+   ],
+   [
+    "madrasa at Bidar 1472",
+    "എഴുപത്തിരണ്ടിൽ ബീദറിൽ ഒരു വലിയ മദ്രസ"
+   ],
+   [
+    "Gawan executed 1481",
+    "എൺപത്തിയൊന്നിൽ ഗവാനെ വധിച്ചു"
+   ],
+   [
+    "Afanasy Nikitin 1469-1472",
+    "അറുപത്തിയൊൻപത് മുതൽ എഴുപത്തിരണ്ട് വരെ, റഷ്യയിലെ"
+   ],
+   [
+    "Journey Beyond Three Seas",
+    "മൂന്ന് കടലുകൾക്കപ്പുറത്തേക്കുള്ള യാത്ര"
+   ],
+   [
+    "Bahmani split into five",
+    "രാജ്യം അഞ്ചായി പിളർന്നു"
+   ],
+   [
+    "Bijapur Adil Shahi Yusuf Adil Shah",
+    "ബിജാപൂർ, ആദിൽ ഷാഹി വംശം, സ്ഥാപകൻ യൂസുഫ് ആദിൽ ഷാ"
+   ],
+   [
+    "Ahmednagar Nizam Shahi Malik Ahmad",
+    "അഹമ്മദ്നഗർ, നിസാം ഷാഹി വംശം, സ്ഥാപകൻ മാലിക് അഹമ്മദ്"
+   ],
+   [
+    "Berar Imad Shahi Fathullah",
+    "ബെരാർ, ഇമാദ് ഷാഹി വംശം, സ്ഥാപകൻ ഫത്തുള്ള ഇമാദ് ഉൽ മുൽക്ക്"
+   ],
+   [
+    "Golconda Qutb Shahi Quli Qutb Shah",
+    "ഗോൽക്കൊണ്ട, ഖുതുബ് ഷാഹി വംശം, സ്ഥാപകൻ ഖുലി ഖുതുബ് ഷാ"
+   ],
+   [
+    "Bidar Barid Shahi Amir Ali Barid",
+    "ബീദർ, ബരീദ് ഷാഹി വംശം, സ്ഥാപകൻ അമീർ അലി ബരീദ്"
+   ],
+   [
+    "Gol Gumbaz tomb of Muhammad Adil Shah",
+    "ബിജാപൂരിലെ ഗോൽ ഗുംബസ്, മുഹമ്മദ് ആദിൽ ഷായുടെ ശവകുടീരം"
+   ],
+   [
+    "Gol Gumbaz whispering gallery",
+    "മന്ത്രണ ഗാലറി, വിസ്പറിംഗ് ഗാലറി"
+   ],
+   [
+    "Kitab-i-Nauras Ibrahim Adil Shah II",
+    "ഇബ്രാഹിം ആദിൽ ഷാ രണ്ടാമൻ സംഗീതത്തെക്കുറിച്ച് കിതാബ് ഇ നൗറസ്"
+   ],
+   [
+    "Charminar 1591 Muhammad Quli Qutb Shah",
+    "ഗോൽക്കൊണ്ടയിലെ മുഹമ്മദ് ഖുലി ഖുതുബ് ഷാ പണിതു"
+   ],
+   [
+    "Muhammad Quli founded Hyderabad",
+    "ഹൈദരാബാദ് നഗരം സ്ഥാപിച്ചതും അദ്ദേഹം തന്നെ"
+   ],
+   [
+    "Chand Bibi against Akbar",
+    "ചാന്ദ് ബീബി അക്ബറിന്റെ സൈന്യത്തിനെതിരെ"
+   ],
+   [
+    "Ahmednagar ended 1636 under Shah Jahan",
+    "മുപ്പത്തിയാറിൽ നിസാം ഷാഹി രാജ്യം അവസാനിച്ചു"
+   ],
+   [
+    "Bijapur 1686 Golconda 1687 Aurangzeb",
+    "എൺപത്തിയാറിൽ ബിജാപൂരും എൺപത്തിയേഴിൽ ഗോൽക്കൊണ്ടയും"
+   ],
+   [
+    "trap: Gol Gumbaz vs Charminar",
+    "ഗോൽ ഗുംബസ് ബിജാപൂർ, ആദിൽ ഷാഹി. ചാർമിനാർ ഹൈദരാബാദ്"
+   ],
+   [
+    "traveller table: Nikitin Bahmani",
+    "മുഹമ്മദ് ഷാ മൂന്നാമന്റെ കാലത്ത്, ബാഹ്മനി"
+   ],
+   [
+    "traveller table: Paes",
+    "ഡൊമിംഗോ പയസ്, പോർച്ചുഗൽ, കൃഷ്ണദേവരായർ"
+   ],
+   [
+    "traveller table: Nuniz",
+    "കുതിരക്കച്ചവടക്കാരൻ, അച്യുത ദേവരായർ"
+   ],
+   [
+    "link: Ibn Battuta under MbT",
+    "ഇബ്ൻ ബത്തൂത്തയെ ഇവരുടെ കൂടെ"
+   ],
+   [
+    "traps scene",
+    "പരീക്ഷയിലെ കെണികൾ"
+   ],
+   [
+    "trap: Razzaq vs Nikitin",
+    "അഫനാസി നികിതിൻ റഷ്യ, ബാഹ്മനി"
+   ],
+   [
+    "trap: Paes vs Nuniz",
+    "പയസ് കൃഷ്ണദേവരായരുടെ കാലം, നൂനിസ് അച്യുത ദേവരായരുടെ കാലം"
+   ],
+   [
+    "trap: dam Devaraya I vs Gajabetekara Devaraya II",
+    "അണ കെട്ടിയത് ദേവരായർ ഒന്നാമൻ, ഗജബേട്ടെകാര ദേവരായർ രണ്ടാമൻ"
+   ],
+   [
+    "trap: four not five at Talikota",
+    "നാല് സുൽത്താനേറ്റുകൾ, അഞ്ചല്ല, ബെരാർ ഇല്ല"
+   ],
+   [
+    "shock: Joji Varghese",
+    "ജോജി വർഗീസ്. സാജന്റെ ചേട്ടൻ. ടിവി ക്വിസ് ചാമ്പ്യൻ."
+   ]
+  ],
+  "Reasoning10": [
+   [
+    "chapter opening",
+    "അധ്യായം മുപ്പത്തിയൊന്ന്: വഴി തെറ്റിയ രാത്രി"
+   ],
+   [
+    "story: Chinnu heard, Pappachan runs",
+    "ഒരു കുറ്റവാളിയെപ്പോലെ ഇറങ്ങി ഇരുട്ടിലേക്ക് ഓടി"
+   ],
+   [
+    "story: van goes north",
+    "വടക്കോട്ടുള്ള റോഡിന്റെ വളവിൽ മാഞ്ഞുപോയി"
+   ],
+   [
+    "story: Chinnu on the quiz promise",
+    "ലേലത്തിൽ വെക്കുന്ന വാഴക്കുലയോ"
+   ],
+   [
+    "story: Kunjappan stays home",
+    "ഈ രാത്രി റബ്ബർ തോട്ടത്തിൽ അലയാൻ ഞാൻ വിടില്ല"
+   ],
+   [
+    "story: Kuttan scout compass",
+    "കഴുത്തിൽ ചരടിൽ തൂങ്ങുന്ന ഒരു ചെറിയ കോമ്പസും"
+   ],
+   [
+    "story: SI George sets out",
+    "ഈ രാത്രി ഒറ്റയ്ക്ക് അലയുന്നത് എനിക്ക് ഇഷ്ടമല്ല"
+   ],
+   [
+    "story: Pappachan first call",
+    "ഞാൻ കടയിൽ നിന്ന് വടക്കോട്ട് അഞ്ച് കിലോമീറ്റർ ഓടിച്ചു"
+   ],
+   [
+    "story: George quiz lover",
+    "ദിശയുടെ ചോദ്യം എനിക്ക് പണ്ടേ ഇഷ്ടമാ"
+   ],
+   [
+    "intro list",
+    "ദിശാബോധം, ഡയറക്ഷൻ സെൻസ്, ഒന്നാം ഭാഗം"
+   ],
+   [
+    "directions in Malayalam",
+    "മുകളിൽ വടക്ക്. താഴെ തെക്ക്. വലത്ത് കിഴക്ക്. ഇടത്ത് പടിഞ്ഞാറ്"
+   ],
+   [
+    "four main directions",
+    "four main directions: north, east, south and west"
+   ],
+   [
+    "corner: north-east",
+    "North-east lies between north and east"
+   ],
+   [
+    "corner: south-west",
+    "South-west lies between south and west"
+   ],
+   [
+    "map rule",
+    "north is always up, south is down, east is to the right"
+   ],
+   [
+    "mnemonic NESW",
+    "നെവർ ഈറ്റ് സോഗി വാഫിൾസ്"
+   ],
+   [
+    "north or south named first",
+    "എപ്പോഴും വടക്ക് അല്ലെങ്കിൽ തെക്ക് ആദ്യം പറയും"
+   ],
+   [
+    "angle 90 between main",
+    "like north and east, the angle is 90 degrees"
+   ],
+   [
+    "angle 45 main to corner",
+    "like north and north-east, the angle is 45 degrees"
+   ],
+   [
+    "angle 180 opposite",
+    "like north and south, the angle is 180 degrees"
+   ],
+   [
+    "clockwise degree table",
+    "north-east is 45 degrees, east is 90, south-east is 135"
+   ],
+   [
+    "clockwise degree table 2",
+    "south-west is 225, west is 270, north-west is 315"
+   ],
+   [
+    "right/left depends on facing",
+    "നോക്കി നിൽക്കുന്നു എന്നതിനെ ആശ്രയിച്ചിരിക്കും"
+   ],
+   [
+    "right turn clockwise",
+    "A right turn is always a clockwise turn of 90 degrees"
+   ],
+   [
+    "left turn anticlockwise",
+    "A left turn is always an anticlockwise turn of 90 degrees"
+   ],
+   [
+    "facing north",
+    "Facing north, your right is east and your left is west"
+   ],
+   [
+    "facing east",
+    "Facing east, your right is south and your left is north"
+   ],
+   [
+    "facing south",
+    "Facing south, your right is west and your left is east"
+   ],
+   [
+    "facing west",
+    "Facing west, your right is north and your left is south"
+   ],
+   [
+    "about turn",
+    "An about turn is a turn of 180 degrees"
+   ],
+   [
+    "degrees turns from north",
+    "135 degrees clockwise, south-east"
+   ],
+   [
+    "anticlockwise from north 45",
+    "45 degrees anticlockwise gives north-west"
+   ],
+   [
+    "anticlockwise = 360 minus x clockwise",
+    "the same as a turn of 360 minus x degrees clockwise"
+   ],
+   [
+    "net turn method (Malayalam)",
+    "ഓരോ വലതിനും പ്ലസ് തൊണ്ണൂറ്"
+   ],
+   [
+    "solved: west R R L",
+    "From west, 90 degrees clockwise is north"
+   ],
+   [
+    "solved: east L L R L",
+    "that is minus 180. A turn of 180 from east gives west"
+   ],
+   [
+    "solved: SW 135 clockwise",
+    "Add 135 and you get 360, which is north"
+   ],
+   [
+    "solved: NE 270 anticlockwise",
+    "Add 90 and you get 135, which is south-east"
+   ],
+   [
+    "note: right clockwise etc",
+    "വലത് എന്നാൽ ക്ലോക്കിന്റെ ദിശ, ഇടത് എന്നാൽ എതിർദിശ"
+   ],
+   [
+    "two totals method",
+    "Keep two totals: north-south and east-west"
+   ],
+   [
+    "sign convention",
+    "North is plus, south is minus, east is plus, west is minus"
+   ],
+   [
+    "drive leg 2 east",
+    "He was facing north, so his right is east"
+   ],
+   [
+    "drive leg 3 south",
+    "north-south total is 5 minus 9, that is minus 4"
+   ],
+   [
+    "van position",
+    "the van stopped 3 km east and 4 km south"
+   ],
+   [
+    "shortest distance idea (Malayalam)",
+    "നേർരേഖ ഒരു മട്ടത്രികോണത്തിന്റെ കർണം. പൈതഗോറസ്"
+   ],
+   [
+    "Pythagoras rule",
+    "square root of north-south squared plus east-west squared"
+   ],
+   [
+    "van shortest 5 km",
+    "the square root of 25 is 5"
+   ],
+   [
+    "drove 17 vs 5",
+    "though Pappachan drove 17 km"
+   ],
+   [
+    "triplets list",
+    "5, 12, 13. 8, 15, 17. 7, 24, 25. 9, 12, 15"
+   ],
+   [
+    "non-triplet 3 root 2",
+    "The square root of 18 is 3 root 2, about 4.24 km"
+   ],
+   [
+    "equal parts exactly NE",
+    "lies exactly on the 45 degree line"
+   ],
+   [
+    "end point direction",
+    "it is south-east of the textile shop"
+   ],
+   [
+    "one part only main direction",
+    "the answer is a main direction, like 4 km north"
+   ],
+   [
+    "unequal mix still corner",
+    "any mix of south and east is answered as south-east"
+   ],
+   [
+    "start from end is opposite",
+    "The reverse is always the opposite"
+   ],
+   [
+    "opposite corners",
+    "north-east and south-west are opposite"
+   ],
+   [
+    "story: Chinnu holds Unni arm",
+    "ഓരോ ചാട്ടത്തിലും ചിന്നു ഉണ്ണിയുടെ കൈയിൽ മുറുക്കി പിടിച്ചു"
+   ],
+   [
+    "story: van found facing south",
+    "ഓമ്നി വാൻ, തെക്കോട്ട് മുഖം തിരിച്ച്"
+   ],
+   [
+    "story: second message",
+    "ഞാൻ ഇടത്തോട്ട് തിരിഞ്ഞ് മൂന്ന് കിലോമീറ്റർ നടന്നു"
+   ],
+   [
+    "Kuttan mistake (Malayalam)",
+    "പേജിൽ ഇടത്, പടിഞ്ഞാറ്!"
+   ],
+   [
+    "page left is west only facing north",
+    "പേജിലെ ഇടത് പടിഞ്ഞാറാകുന്നത് വടക്കോട്ട് നോക്കുമ്പോൾ മാത്രം"
+   ],
+   [
+    "facing south left is east",
+    "Facing south, a left turn is east, not west"
+   ],
+   [
+    "left turn anticlockwise from south",
+    "go anticlockwise 90 degrees and you reach east"
+   ],
+   [
+    "walk leg 1",
+    "east-west total is 3 plus 3, that is 6 km east"
+   ],
+   [
+    "walk leg 2",
+    "north-south total is 4 plus 2, that is 6 km south"
+   ],
+   [
+    "walk leg 3",
+    "east-west total is 6 plus 2, that is 8 km east"
+   ],
+   [
+    "final position",
+    "Pappachan is now 8 km east and 6 km south of the shop"
+   ],
+   [
+    "net turn whole journey",
+    "right, right, left, right, left. That is plus 90 in all"
+   ],
+   [
+    "final shortest 10 km",
+    "the square root of 100 is 10 km, the triplet 6, 8, 10"
+   ],
+   [
+    "final direction",
+    "Direction: south-east of the textile shop"
+   ],
+   [
+    "shop is north-west",
+    "so the textile shop is north-west of him"
+   ],
+   [
+    "total 24 km",
+    "5 plus 3 plus 9 plus 3 plus 2 plus 2, that is 24 km"
+   ],
+   [
+    "from van root 29",
+    "the square root of 29 is about 5.39 km"
+   ],
+   [
+    "story: the old godown",
+    "അത് നമ്മുടെ പഴയ ഗോഡൗൺ ആണ്, ഉണ്ണീ"
+   ],
+   [
+    "George Q degrees",
+    "45 plus 180 minus 90 is 135"
+   ],
+   [
+    "A from B means stand at B (Malayalam)",
+    "ആരിൽ നിന്നാണോ, അവിടെ നിൽക്കുക"
+   ],
+   [
+    "Chinnu reversed direction",
+    "ദൂരം ശരി, ദിശ തെറ്റി"
+   ],
+   [
+    "church from school 15 NW",
+    "the church is 15 km north-west of the school"
+   ],
+   [
+    "school from church SE",
+    "The school is south-east of the church"
+   ],
+   [
+    "C from A 25 SE",
+    "C is 25 km south-east of A, and A is north-west of C"
+   ],
+   [
+    "A wrt B rule",
+    "A with respect to B means stand at B and look at A"
+   ],
+   [
+    "note jotting",
+    "കിഴക്ക് പടിഞ്ഞാറ് മറ്റൊരു കണക്ക്"
+   ],
+   [
+    "practice 1",
+    "Facing west, left is south. Answer: south"
+   ],
+   [
+    "practice 2",
+    "315 plus 90 is 405, which is 45, north-east"
+   ],
+   [
+    "practice 3",
+    "Answer: 17 km south-west"
+   ],
+   [
+    "practice 4",
+    "Answer: 4 km north of the start"
+   ],
+   [
+    "practice 5",
+    "Answer: 8 km east of the start, facing east"
+   ],
+   [
+    "practice 6",
+    "Answer: 15 km south-east, facing north"
+   ],
+   [
+    "practice 7 total vs shortest",
+    "the shortest distance is 13 km, from the triplet 5, 12, 13"
+   ],
+   [
+    "practice 8",
+    "180 minus 225 is minus 45, which is 315, north-west"
+   ],
+   [
+    "practice 9",
+    "A is 13 km north-east of C"
+   ],
+   [
+    "practice 10 reverse",
+    "Go back 90 degrees from south, anticlockwise: east"
+   ],
+   [
+    "traps",
+    "പരീക്ഷയിലെ കെണികൾ"
+   ],
+   [
+    "trap: total vs shortest",
+    "നടന്ന ആകെ ദൂരവും ഏറ്റവും കുറഞ്ഞ ദൂരവും"
+   ],
+   [
+    "trap: cancel opposite moves",
+    "ഏഴ് വടക്കും ഏഴ് തെക്കും ചേർന്നാൽ പൂജ്യം"
+   ],
+   [
+    "recap",
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "story: godown name",
+    "രാഘവൻ ആൻഡ് കുഞ്ഞപ്പൻ, ഹോൾസെയിൽ"
+   ],
+   [
+    "story: Pappachan safe",
+    "ജീവനോടെ, സുരക്ഷിതനായി"
+   ],
+   [
+    "shock: Sajan line",
+    "ഈ ഗോഡൗണിൽ ഇനിയും ഒരു രേഖ ബാക്കിയുണ്ട്"
+   ],
+   [
+    "shock: kerosene flame",
+    "ഒരു തീനാളം ആകാശത്തേക്ക് ചാടി ഉയർന്നു"
+   ]
   ]
  },
  "pending": []
