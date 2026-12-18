@@ -10254,6 +10254,1016 @@
      "Colour comes before material."
     ]
    }
+  ],
+  "Quant17": [
+   {
+    "s": "Quant",
+    "t": "Discount",
+    "q": "The marked price of a jacket is ₹1,800. A discount of 12% is given. What is the selling price?",
+    "o": [
+     "₹1,620",
+     "₹1,584",
+     "₹1,566",
+     "₹1,600"
+    ],
+    "a": 1,
+    "e": "SP = 1,800 × 88/100 = ₹1,584 (discount ₹216).",
+    "ml": "1800 ന്റെ 12% = 216; 1800 − 216 = 1584.",
+    "w": [
+     "That is a 10% discount, not 12%.",
+     "",
+     "That is a 13% discount.",
+     "That only takes off ₹200, which is about 11.1%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Discount",
+    "q": "After a discount of 15%, a cooker is sold for ₹1,955. What is its marked price?",
+    "o": [
+     "₹2,248.25",
+     "₹2,250",
+     "₹2,300",
+     "₹2,350"
+    ],
+    "a": 2,
+    "e": "MP = 1,955 × 100/85 = ₹2,300; check: 2,300 − 345 = 1,955.",
+    "ml": "1955 × 100/85 = 2300; വിറ്റ വിലയോട് 15% കൂട്ടരുത്.",
+    "w": [
+     "That adds 15% to the SP; the 15% was cut from the MP.",
+     "15% off ₹2,250 is ₹1,912.50, not ₹1,955.",
+     "",
+     "15% off ₹2,350 is ₹1,997.50, not ₹1,955."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Successive discounts",
+    "q": "Successive discounts of 30% and 20% are equal to a single discount of:",
+    "o": [
+     "50%",
+     "46%",
+     "40%",
+     "44%"
+    ],
+    "a": 3,
+    "e": "30 + 20 − (30 × 20)/100 = 50 − 6 = 44%.",
+    "ml": "30 + 20 − 6 = 44%. രണ്ട് കിഴിവ് നേരിട്ട് കൂട്ടരുത്.",
+    "w": [
+     "50% just adds the two; the second discount is on the reduced price.",
+     "46% would be 10%, 20% and 25% together, not these two.",
+     "40% is the result for 25% and 20%.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Successive discounts",
+    "q": "Three successive discounts of 10% each are given on an article. The single equivalent discount is:",
+    "o": [
+     "27.1%",
+     "30%",
+     "28%",
+     "27%"
+    ],
+    "a": 0,
+    "e": "0.9 × 0.9 × 0.9 = 0.729, so the customer pays 72.9%; discount = 27.1%.",
+    "ml": "0.9 × 0.9 × 0.9 = 0.729; 100 − 72.9 = 27.1%.",
+    "w": [
+     "",
+     "30% simply adds the three discounts.",
+     "28% is for 20% and 10%, not three 10% discounts.",
+     "27% drops the decimal; the exact value is 27.1%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Comparing offers",
+    "q": "On a marked price of ₹4,000, how much more does a customer save with a single discount of 35% than with successive discounts of 20% and 15%?",
+    "o": [
+     "₹200",
+     "₹120",
+     "₹60",
+     "Nothing, both are equal"
+    ],
+    "a": 1,
+    "e": "Single 35%: SP ₹2,600. 20% then 15%: 4,000 → 3,200 → 2,720. Difference = ₹120 (3% of MP).",
+    "ml": "20, 15 = 32%; 35% നേക്കാൾ 3% കുറവ്; 4000 ന്റെ 3% = 120.",
+    "w": [
+     "That treats 20 + 15 as 30%.",
+     "",
+     "That is only 1.5% of ₹4,000.",
+     "20% and 15% together are 32%, not 35%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mark-up and discount",
+    "q": "A shopkeeper marks his goods 25% above the cost price and allows a discount of 12%. His profit percent is:",
+    "o": [
+     "13%",
+     "12%",
+     "10%",
+     "9%"
+    ],
+    "a": 2,
+    "e": "25 − 12 − (25 × 12)/100 = 13 − 3 = 10%. Check: CP 100 → MP 125 → SP 110.",
+    "ml": "25 − 12 − 3 = 10%. CP 100, MP 125, SP 110.",
+    "w": [
+     "13% forgets to subtract 25 × 12/100.",
+     "12% is the discount, not the profit.",
+     "",
+     "9% is not 110 − 100 on 100."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mark-up and discount",
+    "q": "An article is marked 50% above its cost price and sold at a discount of 40%. What is the result?",
+    "o": [
+     "10% profit",
+     "No profit, no loss",
+     "20% loss",
+     "10% loss"
+    ],
+    "a": 3,
+    "e": "50 − 40 − (50 × 40)/100 = 10 − 20 = −10, a loss of 10%. CP 100 → MP 150 → SP 90.",
+    "ml": "50 − 40 − 20 = −10; 10% നഷ്ടം. CP 100, MP 150, SP 90.",
+    "w": [
+     "50 − 40 = 10 forgets the product term.",
+     "The discount is on the bigger MP, so they do not cancel.",
+     "A 20% loss would mean SP 80, but SP is 90.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mark-up for target profit",
+    "q": "A trader wants a profit of 19% after giving a discount of 15%. By what percent above the cost price should he mark his goods?",
+    "o": [
+     "34%",
+     "40%",
+     "36%",
+     "38%"
+    ],
+    "a": 1,
+    "e": "MP/CP = 119/85 = 1.4, so mark 40% above CP. Check: CP 100 → MP 140 → 15% off → 119.",
+    "ml": "MP/CP = 119/85 = 7/5 = 1.4; 40% മുകളിൽ.",
+    "w": [
+     "34% just adds 19 and 15.",
+     "",
+     "15% off 136 is 115.60, a profit of 15.6% only.",
+     "15% off 138 is 117.30, a profit of 17.3% only."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Buy x get y free",
+    "q": "A shop offers buy 5, get 3 free. What is the effective discount percent?",
+    "o": [
+     "60%",
+     "40%",
+     "37.5%",
+     "30%"
+    ],
+    "a": 2,
+    "e": "Free/total = 3/(5 + 3) = 3/8 = 37.5%.",
+    "ml": "3/(5+3) = 3/8 = 37.5%. എടുക്കുന്ന മൊത്തം എണ്ണം കൊണ്ട് ഹരിക്കുക.",
+    "w": [
+     "60% divides by the 5 paid for, not the 8 taken.",
+     "40% does not come from 3 out of 8.",
+     "",
+     "30% would be buy 7 get 3 free."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Discount and profit",
+    "q": "An article marked at ₹2,000 is sold at a discount of 10%, and the seller still gains 20%. What is its cost price?",
+    "o": [
+     "₹1,500",
+     "₹1,440",
+     "₹1,600",
+     "₹1,560"
+    ],
+    "a": 0,
+    "e": "SP = 2,000 × 90/100 = ₹1,800; CP = 1,800 × 100/120 = ₹1,500.",
+    "ml": "SP 1800; CP = 1800 × 100/120 = 1500.",
+    "w": [
+     "",
+     "That takes 20% off the SP; the 20% profit is on the CP.",
+     "₹1,600 with a 20% profit gives SP ₹1,920, not ₹1,800.",
+     "₹1,560 with a 20% profit gives SP ₹1,872, not ₹1,800."
+    ]
+   }
+  ],
+  "Reasoning11": [
+   {
+    "s": "Reasoning",
+    "t": "Direction: shadow and turn",
+    "q": "One evening, Deepa is walking and her shadow falls exactly to her left. She then turns right. Which direction is she facing now?",
+    "o": [
+     "South",
+     "North",
+     "East",
+     "West"
+    ],
+    "a": 3,
+    "e": "Evening shadow is east; east on her left means she faces south; a right turn from south gives west.",
+    "ml": "വൈകുന്നേരം നിഴൽ east; ഇടത്ത് east എങ്കിൽ south; south ൽ നിന്ന് right = west.",
+    "w": [
+     "South is where she faced before the turn.",
+     "North would need the shadow behind her before the turn.",
+     "East is the direction of her shadow, not her facing.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: facing each other",
+    "q": "One morning, Ravi and Sunil stand facing each other. The shadow of Ravi falls exactly to the left of Sunil. Which direction is Ravi facing?",
+    "o": [
+     "North",
+     "South",
+     "East",
+     "West"
+    ],
+    "a": 1,
+    "e": "Morning shadow is west; west on the left of Sunil means Sunil faces north; Ravi faces the opposite way, south.",
+    "ml": "രാവിലെ നിഴൽ west; Sunil ന്റെ ഇടത്ത് west → Sunil north; Ravi എതിർ → south.",
+    "w": [
+     "North is the facing of Sunil, not Ravi.",
+     "",
+     "If Ravi faced east, Sunil would face west and the shadow would fall in front of Sunil.",
+     "West is the direction of the shadow."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: coded",
+    "q": "P # Q means P is north of Q, P @ Q means P is east of Q, P * Q means P is south of Q, and P $ Q means P is west of Q. If A @ B and B * C, where is C with respect to A?",
+    "o": [
+     "South-east",
+     "North-east",
+     "North-west",
+     "South-west"
+    ],
+    "a": 2,
+    "e": "A is east of B, so B is west of A; B is south of C, so C is north of B. From A: go west, then north, so C is north-west of A.",
+    "ml": "A east of B → B, A യുടെ west; C, B യുടെ north → A ൽ നിന്ന് north-west.",
+    "w": [
+     "South-east is where A is from C (reversed).",
+     "North-east would need B to be east of A.",
+     "",
+     "South-west would need C to be south of B."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: coded with distance",
+    "q": "M # N means M is 10 m north of N, and N $ O means N is 24 m west of O. How far and in which direction is M from O?",
+    "o": [
+     "26 m north-west",
+     "34 m north-west",
+     "26 m north-east",
+     "14 m south-west"
+    ],
+    "a": 0,
+    "e": "From O: N is 24 m west, M is 10 m north of N; √(24² + 10²) = √676 = 26 m, north-west.",
+    "ml": "24 west, 10 north → √(576 + 100) = 26, north-west.",
+    "w": [
+     "",
+     "34 m adds the two legs instead of using Pythagoras.",
+     "North-east puts N on the wrong side of O.",
+     "14 m subtracts the legs, and M is north of N, not south."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: clock",
+    "q": "A clock is placed so that at 3:00 the minute hand points south. In which direction will the hour hand point at 9:00?",
+    "o": [
+     "West",
+     "North",
+     "East",
+     "South"
+    ],
+    "a": 2,
+    "e": "At 3:00 the minute hand is on 12, so 12 points south (dial turned 180°); 9 normally points west, turned 180° it points east.",
+    "ml": "12 → south, dial 180° തിരിഞ്ഞു; 9 സാധാരണ west → east.",
+    "w": [
+     "West is where 9 points on a normal clock.",
+     "North is where 6 points on this clock.",
+     "",
+     "South is where the 12 points."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: clock",
+    "q": "If at 6:30 the minute hand points north-west, in which direction will the hour hand point at 3:00?",
+    "o": [
+     "North-east",
+     "South-west",
+     "South-east",
+     "North-west"
+    ],
+    "a": 1,
+    "e": "At 6:30 the minute hand is on 6, so 6 points north-west; 3 is 90° anticlockwise from 6, and 90° anticlockwise from north-west is south-west.",
+    "ml": "6 → north-west; 3, 6 ൽ നിന്ന് 90° anticlockwise → south-west.",
+    "w": [
+     "North-east is where the 9 points on this clock.",
+     "",
+     "South-east is where the 12 points on this clock.",
+     "North-west is where the 6 points."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: rotation",
+    "q": "If north-west becomes north-east, north-east becomes south-east, and so on, what will south become?",
+    "o": [
+     "East",
+     "North",
+     "South-west",
+     "West"
+    ],
+    "a": 3,
+    "e": "North-west (315) to north-east (45) is 90° clockwise; south (180) + 90 = 270, west.",
+    "ml": "90° clockwise; south 180 + 90 = 270 → west.",
+    "w": [
+     "East is the result of turning anticlockwise.",
+     "North is a 180° turn.",
+     "South-west is only a 45° turn.",
+     ""
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: rotation",
+    "q": "If south becomes east, east becomes north, and so on, what will north-west become?",
+    "o": [
+     "North-east",
+     "South-west",
+     "South-east",
+     "North"
+    ],
+    "a": 1,
+    "e": "South (180) to east (90) is 90° anticlockwise; north-west (315) − 90 = 225, south-west.",
+    "ml": "90° anticlockwise; 315 − 90 = 225 → south-west.",
+    "w": [
+     "North-east is the result of turning clockwise.",
+     "",
+     "South-east is a 180° turn.",
+     "North is only a 45° turn."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: circle",
+    "q": "Some people sit in a circle facing the centre. The person on the immediate right of any one of them is the next person in which direction around the circle?",
+    "o": [
+     "Clockwise",
+     "Opposite side",
+     "Anticlockwise",
+     "Cannot be determined"
+    ],
+    "a": 2,
+    "e": "Facing the centre, the right neighbour is the next one anticlockwise; facing outward it would be clockwise.",
+    "ml": "നടുവിലേക്ക് നോക്കുമ്പോൾ right = anticlockwise.",
+    "w": [
+     "Clockwise is the right neighbour only when facing outward.",
+     "An immediate neighbour is next to you, not opposite.",
+     "",
+     "It can be determined from the facing."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: shadow and distance",
+    "q": "One evening, Hari walked 9 m straight towards his own shadow, then turned left and walked 40 m. How far and in which direction is he from his starting point?",
+    "o": [
+     "41 m north-west",
+     "49 m north-east",
+     "31 m north-east",
+     "41 m north-east"
+    ],
+    "a": 3,
+    "e": "Evening shadow is east, so he walked 9 m east; facing east, left is north, 40 m. √(81 + 1600) = √1681 = 41 m, north-east.",
+    "ml": "east 9, north 40 → √1681 = 41, north-east.",
+    "w": [
+     "North-west would mean he walked west first.",
+     "49 m adds the two legs.",
+     "31 m subtracts the legs.",
+     ""
+    ]
+   }
+  ],
+  "Quant18": [
+   {
+    "s": "Quant",
+    "t": "Dishonest dealer",
+    "q": "A shopkeeper claims to sell sugar at cost price but uses a weight of 875 g for 1 kg. What is his gain percent?",
+    "o": [
+     "12.5%",
+     "14 2/7%",
+     "11 1/9%",
+     "15%"
+    ],
+    "a": 1,
+    "e": "Gain = 125 g on 875 g; 125/875 × 100 = 100/7 = 14 2/7%.",
+    "ml": "125-നെ 875 (കള്ളത്തൂക്കം) കൊണ്ട് ഹരിക്കുക: 14 2/7%.",
+    "w": [
+     "12.5% divides 125 by 1000; divide by the false weight 875.",
+     "",
+     "11 1/9% is the answer for a 900 g weight.",
+     "15% is not 125/875."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "False weight with profit",
+    "q": "A trader sells his goods at 15% profit and also uses a weight of 920 g for 1 kg. What is his overall gain percent?",
+    "o": [
+     "23%",
+     "8.7%",
+     "25%",
+     "24.2%"
+    ],
+    "a": 2,
+    "e": "Overall factor = 115/100 × 1000/920 = 1150/920 = 5/4, so the gain is 25%.",
+    "ml": "115/100 × 1000/920 = 5/4 → 25%. കൂട്ടരുത്, ഗുണിക്കണം.",
+    "w": [
+     "23% adds 15 and 8; the two factors must be multiplied.",
+     "8.7% is only the weight gain (80/920), without the 15% profit.",
+     "",
+     "24.2% uses 1.15 × 1.08, taking the weight gain as 8% instead of 80/920."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Cheating in buying and selling",
+    "q": "A dealer cheats by 12% while buying and by 15% while selling. What is his total gain percent?",
+    "o": [
+     "28.8%",
+     "27%",
+     "13.5%",
+     "29.6%"
+    ],
+    "a": 0,
+    "e": "Gain = 112 × 115/100 − 100 = 128.8 − 100 = 28.8%.",
+    "ml": "(100 + 12)(100 + 15)/100 − 100 = 28.8%.",
+    "w": [
+     "",
+     "27% simply adds 12 and 15.",
+     "13.5% is the average of 12 and 15.",
+     "29.6% is not 112 × 115/100 − 100."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "False weight with loss",
+    "q": "A shopkeeper says he sells at a loss of 8%, but he uses a weight of 800 g for 1 kg. What is his real result?",
+    "o": [
+     "12% profit",
+     "8% loss",
+     "17% profit",
+     "15% profit"
+    ],
+    "a": 3,
+    "e": "Factor = 92/100 × 1000/800 = 92/80 = 1.15, so a profit of 15%.",
+    "ml": "92/100 × 5/4 = 1.15 → 15% ലാഭം.",
+    "w": [
+     "12% treats the weight gain as 20% and subtracts 8.",
+     "8% loss is only what he says; the false weight changes it.",
+     "17% is not 0.92 × 1.25 − 1.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Water in milk",
+    "q": "A milkman mixes water with milk and sells the mixture at the cost price of milk, gaining 12.5%. How much water is there in 36 litres of the mixture?",
+    "o": [
+     "4.5 litres",
+     "4 litres",
+     "3.6 litres",
+     "5 litres"
+    ],
+    "a": 1,
+    "e": "Water : milk = 12.5 : 100 = 1 : 8, so water is 1/9 of the mixture: 36/9 = 4 litres.",
+    "ml": "വെള്ളം : പാൽ = 1 : 8; 36-ന്റെ 1/9 = 4 ലിറ്റർ.",
+    "w": [
+     "4.5 L is 12.5% of the whole mixture; the 12.5% is water on milk.",
+     "",
+     "3.6 L is 10% of 36.",
+     "5 L does not give a 1 : 8 ratio."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mixture ratio",
+    "q": "Milk costs ₹40 a litre. A milkman sells a mixture of milk and water at ₹42 a litre and makes a profit of 40%. What is the ratio of milk to water?",
+    "o": [
+     "2 : 1",
+     "4 : 1",
+     "3 : 1",
+     "21 : 20"
+    ],
+    "a": 2,
+    "e": "CP of 1 litre of mixture = 42 × 100/140 = ₹30; milk = 30/40 = 3/4, water 1/4, so 3 : 1.",
+    "ml": "മിശ്രിതത്തിന്റെ വാങ്ങിയ വില 42 × 100/140 = 30; 30/40 = 3/4 പാൽ → 3 : 1.",
+    "w": [
+     "2 : 1 would make the mixture cost ₹26.67 a litre.",
+     "4 : 1 would make the mixture cost ₹32 a litre.",
+     "",
+     "21 : 20 just compares the prices 42 and 40."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Two items, same cost",
+    "q": "Two cycles are bought for ₹3,600 each. One is sold at a gain of 25% and the other at a loss of 15%. What is the overall result?",
+    "o": [
+     "10% gain",
+     "5% gain",
+     "No profit no loss",
+     "2.5% gain"
+    ],
+    "a": 1,
+    "e": "Same CP, so the overall % is the average: (25 − 15)/2 = 5% gain (SPs 4,500 + 3,060 = 7,560 on 7,200).",
+    "ml": "ഒരേ വാങ്ങിയ വില → ശരാശരി: (25 − 15)/2 = 5% ലാഭം.",
+    "w": [
+     "10% is 25 − 15 without halving.",
+     "",
+     "The gain and the loss are different percents, so they do not cancel.",
+     "2.5% halves it twice."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Two items, same selling price",
+    "q": "Two watches are sold for ₹2,700 each, one at a profit of 50% and the other at a loss of 10%. What is the overall profit or loss percent?",
+    "o": [
+     "20% profit",
+     "25% profit",
+     "15% profit",
+     "12.5% profit"
+    ],
+    "a": 3,
+    "e": "CPs = 2,700 × 100/150 = 1,800 and 2,700 × 100/90 = 3,000; total CP 4,800, SP 5,400; gain 600/4,800 = 12.5%.",
+    "ml": "വാങ്ങിയ വിലകൾ 1800, 3000; ആകെ 4800, വിറ്റത് 5400 → 12.5% ലാഭം.",
+    "w": [
+     "20% averages 50 and −10, which works only for the same CP.",
+     "25% is not 600/4,800.",
+     "15% is not 600/4,800.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Mark-up, discount and false weight",
+    "q": "A shopkeeper marks his goods 30% above cost price, allows a discount of 10%, and uses a weight of 900 g for 1 kg. What is his gain percent?",
+    "o": [
+     "17%",
+     "30%",
+     "27%",
+     "20%"
+    ],
+    "a": 1,
+    "e": "Factor = 130/100 × 90/100 × 1000/900 = 1.17 × 10/9 = 1.3, so the gain is 30%.",
+    "ml": "1.3 × 0.9 × 10/9 = 1.3 → 30%. കള്ളത്തൂക്കം കിഴിവിനെ ഇല്ലാതാക്കുന്നു.",
+    "w": [
+     "17% leaves out the false weight.",
+     "",
+     "27% adds 10 to 17 instead of multiplying by 10/9.",
+     "20% subtracts the discount from the mark-up only."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Finding the false weight",
+    "q": "A shopkeeper sells at 17% above cost price and wants an overall gain of 30% by using a false weight. What weight should he use for 1 kg?",
+    "o": [
+     "870 g",
+     "850 g",
+     "900 g",
+     "1000 g"
+    ],
+    "a": 2,
+    "e": "1000/w × 117/100 = 130/100 → w = 1000 × 117/130 = 900 g.",
+    "ml": "w = 1000 × 117/130 = 900 ഗ്രാം.",
+    "w": [
+     "870 g is 1000 − 130, not 1000 × 117/130.",
+     "850 g gives about 37.6% gain.",
+     "",
+     "1000 g gives only the 17% from the price."
+    ]
+   }
+  ],
+  "GA12": [
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "Fort Manuel, the first European fort in India (1503), was built by the Portuguese at:",
+    "o": [
+     "Goa",
+     "Calicut",
+     "Cochin",
+     "Cannanore"
+    ],
+    "a": 2,
+    "e": "Fort Manuel was built at Cochin in 1503 with the friendship of the Raja of Cochin.",
+    "ml": "ഫോർട്ട് മാനുവൽ, കൊച്ചി, 1503.",
+    "w": [
+     "Goa was taken only in 1510 by Albuquerque.",
+     "At Calicut the Portuguese clashed with the Zamorin and the Arab traders.",
+     "",
+     "St Angelo fort at Kannur was built later, by Almeida."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "The Blue Water Policy of the Portuguese is linked with:",
+    "o": [
+     "Francisco de Almeida",
+     "Afonso de Albuquerque",
+     "Vasco da Gama",
+     "Nino da Cunha"
+    ],
+    "a": 0,
+    "e": "Almeida, the first viceroy (1505), wanted control of the sea rather than land.",
+    "ml": "നീലജല നയം, അൽമേഡ.",
+    "w": [
+     "",
+     "Albuquerque captured Goa in 1510.",
+     "Vasco da Gama opened the sea route in 1498.",
+     "Nino da Cunha moved the capital to Goa in 1530."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "Which battle of 1759 ended Dutch power in India?",
+    "o": [
+     "Battle of Colachel",
+     "Battle of Swally",
+     "Battle of Wandiwash",
+     "Battle of Bedara"
+    ],
+    "a": 3,
+    "e": "At Bedara (1759) the English defeated the Dutch in Bengal.",
+    "ml": "ബിദേര, 1759, ഡച്ച് ശക്തി തീർന്നു.",
+    "w": [
+     "Colachel (1741) was Travancore against the Dutch.",
+     "Swally (1612) was the English against the Portuguese.",
+     "Wandiwash (1760) was the English against the French.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "Bombay came to the English in 1661 as dowry when Charles II married:",
+    "o": [
+     "Mary of Modena",
+     "Catherine of Braganza",
+     "Anne of Denmark",
+     "Henrietta Maria"
+    ],
+    "a": 1,
+    "e": "Catherine of Braganza, a Portuguese princess, brought Bombay; it was leased to the Company in 1668.",
+    "ml": "ബോംബെ, കാതറിൻ ഓഫ് ബ്രഗൻസയുടെ സ്ത്രീധനം.",
+    "w": [
+     "Mary of Modena was the wife of James II.",
+     "",
+     "Anne of Denmark was the wife of James I.",
+     "Henrietta Maria was the wife of Charles I."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "The 1717 farman that let the English trade duty-free in Bengal was issued by:",
+    "o": [
+     "Aurangzeb",
+     "Jahangir",
+     "Farrukhsiyar",
+     "Shah Alam II"
+    ],
+    "a": 2,
+    "e": "Farrukhsiyar granted it for 3000 rupees a year; it is called the Magna Carta of the Company.",
+    "ml": "ഫറൂഖ്സിയാർ, 1717, ദസ്തക്.",
+    "w": [
+     "Aurangzeb died in 1707.",
+     "Jahangir allowed the Surat factory in 1613.",
+     "",
+     "Shah Alam II gave the Diwani in 1765."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "By the Treaty of Allahabad (1765) the East India Company received:",
+    "o": [
+     "The Diwani of Bengal, Bihar and Orissa",
+     "The Nizamat of Bengal",
+     "Malabar",
+     "Permission to build Fort William"
+    ],
+    "a": 0,
+    "e": "Shah Alam II gave the Company the right to collect revenue (Diwani) of Bengal, Bihar and Orissa.",
+    "ml": "അലഹബാദ് ഉടമ്പടി, ദിവാനി.",
+    "w": [
+     "",
+     "The Nizamat (police and justice) stayed with the Nawab in the dual government.",
+     "Malabar came from Tipu in 1792.",
+     "Fort William at Calcutta was built decades earlier, after Job Charnock settled there in 1690."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "The Second Anglo-Mysore War ended with the Treaty of:",
+    "o": [
+     "Madras",
+     "Seringapatam",
+     "Mangalore",
+     "Salbai"
+    ],
+    "a": 2,
+    "e": "The Treaty of Mangalore (1784) ended the war that Tipu continued after Hyder Ali died in 1782.",
+    "ml": "രണ്ടാം മൈസൂർ യുദ്ധം, മംഗലാപുരം.",
+    "w": [
+     "Madras (1769) ended the First war.",
+     "Seringapatam (1792) ended the Third war.",
+     "",
+     "Salbai (1782) ended the First Anglo-Maratha war."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "The Kundara Proclamation of 1809 against the British was issued by:",
+    "o": [
+     "Pazhassi Raja",
+     "Velu Thampi Dalawa",
+     "Marthanda Varma",
+     "Paliath Achan"
+    ],
+    "a": 1,
+    "e": "Velu Thampi, Dalawa of Travancore, called the people to arms at Kundara near Kollam.",
+    "ml": "കുണ്ടറ വിളംബരം, വേലുത്തമ്പി.",
+    "w": [
+     "Pazhassi Raja fought in Wayanad and died in 1805.",
+     "",
+     "Marthanda Varma defeated the Dutch at Colachel in 1741.",
+     "Paliath Achan of Cochin joined Velu Thampi but did not issue it."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "Which of these was annexed in 1856 on the ground of misgovernment, and NOT under the Doctrine of Lapse?",
+    "o": [
+     "Satara",
+     "Jhansi",
+     "Nagpur",
+     "Awadh"
+    ],
+    "a": 3,
+    "e": "Dalhousie annexed Awadh in 1856 saying it was misgoverned; Nawab Wajid Ali Shah was removed.",
+    "ml": "അവധ്, ദുർഭരണം, 1856.",
+    "w": [
+     "Satara (1848) was the first state taken by lapse.",
+     "Jhansi was taken by lapse in 1854.",
+     "Nagpur was taken by lapse in 1854.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Europeans and British expansion",
+    "q": "The Supreme Court at Calcutta (1774) was set up under the:",
+    "o": [
+     "Pitt India Act, 1784",
+     "Regulating Act, 1773",
+     "Charter Act, 1813",
+     "Charter Act, 1833"
+    ],
+    "a": 1,
+    "e": "The Regulating Act 1773 created the Supreme Court; Elijah Impey was the first Chief Justice.",
+    "ml": "റെഗുലേറ്റിംഗ് ആക്ട്, സുപ്രീം കോടതി.",
+    "w": [
+     "The 1784 Act set up the Board of Control.",
+     "",
+     "The 1813 Act ended the Company trade monopoly in India.",
+     "The 1833 Act made Bentinck the first Governor-General of India."
+    ]
+   }
+  ],
+  "Extra3": [
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "Under PM-KISAN, how much is each instalment paid to an eligible farmer family?",
+    "o": [
+     "Rs 2,000",
+     "Rs 3,000",
+     "Rs 6,000",
+     "Rs 1,500"
+    ],
+    "a": 0,
+    "e": "PM-KISAN gives Rs 6,000 a year in three equal instalments of Rs 2,000.",
+    "ml": "വർഷം 6000, മൂന്ന് ഗഡു, ഓരോന്നും 2000.",
+    "w": [
+     "",
+     "Three instalments of 3,000 would be 9,000, not 6,000.",
+     "6,000 is the yearly total, not one instalment.",
+     "Four instalments of 1,500 is not the pattern; there are three."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "Which age group can join the Atal Pension Yojana?",
+    "o": [
+     "18 to 50 years",
+     "18 to 70 years",
+     "18 to 40 years",
+     "21 to 60 years"
+    ],
+    "a": 2,
+    "e": "APY is open to citizens aged 18 to 40 who are not income tax payers; pension of Rs 1,000 to 5,000 starts at 60.",
+    "ml": "അടൽ പെൻഷൻ: 18 മുതൽ 40 വരെ, 60 കഴിഞ്ഞ് പെൻഷൻ.",
+    "w": [
+     "18 to 50 is the PMJJBY age group.",
+     "18 to 70 is the PMSBY age group.",
+     "",
+     "Not the APY entry age."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "Under Ayushman Bharat PM-JAY, the health cover given to an eligible family is:",
+    "o": [
+     "Rs 2 lakh per person per year",
+     "Rs 5 lakh per family per year",
+     "Rs 10 lakh per family for life",
+     "Rs 1 lakh per family per year"
+    ],
+    "a": 1,
+    "e": "PM-JAY gives cover of up to Rs 5 lakh per family per year for secondary and tertiary hospitalisation.",
+    "ml": "കുടുംബത്തിന് വർഷം 5 ലക്ഷം.",
+    "w": [
+     "Rs 2 lakh is the cover of PMJJBY and PMSBY, not PM-JAY.",
+     "",
+     "The cover is yearly, and the amount is wrong.",
+     "The amount is too low."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "Under the PM MUDRA Yojana, a loan above Rs 50,000 and up to Rs 5 lakh falls in which category?",
+    "o": [
+     "Shishu",
+     "Tarun",
+     "TarunPlus",
+     "Kishor"
+    ],
+    "a": 3,
+    "e": "Kishor covers loans above Rs 50,000 up to Rs 5 lakh.",
+    "ml": "കിഷോർ: 50,000 മുതൽ 5 ലക്ഷം വരെ.",
+    "w": [
+     "Shishu is only up to Rs 50,000.",
+     "Tarun is above Rs 5 lakh up to Rs 10 lakh.",
+     "TarunPlus is above Rs 10 lakh up to Rs 20 lakh.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "The VB-G RAM G Act, 2025 guarantees how many days of wage employment a year to a rural household?",
+    "o": [
+     "100 days",
+     "150 days",
+     "125 days",
+     "90 days"
+    ],
+    "a": 2,
+    "e": "It guarantees 125 days of wage employment per rural household in a financial year, up from 100 under MGNREGA.",
+    "ml": "125 ദിവസം; പഴയ നിയമത്തിൽ 100.",
+    "w": [
+     "100 days was the MGNREGA guarantee it replaced.",
+     "Not the number in the Act.",
+     "",
+     "Not the number in the Act."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "Bank loans under the Stand-Up India scheme range from:",
+    "o": [
+     "Rs 10 lakh to Rs 1 crore",
+     "Rs 50,000 to Rs 10 lakh",
+     "Rs 1 lakh to Rs 20 lakh",
+     "Rs 1 crore to Rs 5 crore"
+    ],
+    "a": 0,
+    "e": "Stand-Up India gives bank loans of Rs 10 lakh to Rs 1 crore to SC/ST and women entrepreneurs for a greenfield enterprise.",
+    "ml": "സ്റ്റാൻഡ് അപ്പ്: 10 ലക്ഷം മുതൽ 1 കോടി.",
+    "w": [
+     "",
+     "This is roughly the MUDRA Kishor and Tarun range.",
+     "Not the Stand-Up India range.",
+     "Far above the scheme limit."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "What is the maximum amount that can be deposited in a Sukanya Samriddhi account in one financial year?",
+    "o": [
+     "Rs 1 lakh",
+     "Rs 2 lakh",
+     "Rs 50,000",
+     "Rs 1.5 lakh"
+    ],
+    "a": 3,
+    "e": "The deposit is at least Rs 250 and at most Rs 1,50,000 in a financial year.",
+    "ml": "കുറഞ്ഞത് 250, പരമാവധി 1.5 ലക്ഷം.",
+    "w": [
+     "Below the real limit.",
+     "Above the real limit.",
+     "Below the real limit.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "Under PM Vishwakarma, a trainee gets a stipend of how much per day?",
+    "o": [
+     "Rs 300",
+     "Rs 500",
+     "Rs 1,000",
+     "Rs 250"
+    ],
+    "a": 1,
+    "e": "Trainees get Rs 500 a day; the scheme also gives a toolkit incentive of up to Rs 15,000.",
+    "ml": "ദിവസം 500 രൂപ; ടൂൾകിറ്റ് 15,000.",
+    "w": [
+     "Not the stipend amount.",
+     "",
+     "Not the stipend amount.",
+     "Not the stipend amount."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "In the three-tier structure of Kudumbashree, the basic unit at the bottom is the:",
+    "o": [
+     "Community Development Society",
+     "Area Development Society",
+     "Neighbourhood Group",
+     "Self Help Federation"
+    ],
+    "a": 2,
+    "e": "The base is the Neighbourhood Group of 10 to 20 women; ADS is at ward level and CDS at local body level.",
+    "ml": "അയൽക്കൂട്ടം (10-20 സ്ത്രീകൾ) ആണ് അടിത്തട്ട്.",
+    "w": [
+     "CDS is the top tier at the local body level.",
+     "ADS is the middle tier at ward level.",
+     "",
+     "Not a Kudumbashree tier."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Government schemes",
+    "q": "Pradhan Mantri Ujjwala Yojana is run by which ministry?",
+    "o": [
+     "Ministry of Rural Development",
+     "Ministry of Petroleum and Natural Gas",
+     "Ministry of Consumer Affairs",
+     "Ministry of New and Renewable Energy"
+    ],
+    "a": 1,
+    "e": "PMUY, launched at Ballia on 1 May 2016, is run by the Ministry of Petroleum and Natural Gas.",
+    "ml": "പെട്രോളിയം പ്രകൃതിവാതക മന്ത്രാലയം; 2016, ബല്ലിയ.",
+    "w": [
+     "Rural Development runs PMAY-G and VB-G RAM G.",
+     "",
+     "Consumer Affairs, Food and PD runs PMGKAY.",
+     "MNRE runs PM Surya Ghar."
+    ]
+   }
   ]
  }
 }
