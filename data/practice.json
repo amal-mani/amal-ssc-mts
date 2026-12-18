@@ -1,6 +1,1224 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-19",
  "days": [
+  {
+   "date": "2026-12-19",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Ratio and proportion",
+     "q": "What is the mean proportional between 9 and 16?",
+     "o": [
+      "12.5",
+      "25",
+      "12",
+      "7"
+     ],
+     "a": 2,
+     "e": "Mean proportional between a and b = √(a × b) = √(9 × 16) = √144 = 12. Check: 9 : 12 = 12 : 16 (both equal 3 : 4).",
+     "ml": "Mean proportional = √(a × b) = √(9 × 16) = √144 = 12. 9 : 12 = 12 : 16 = 3 : 4.",
+     "w": [
+      "12.5 is the average (arithmetic mean), not the mean proportional.",
+      "25 is the sum of 9 and 16.",
+      "",
+      "7 is the difference of 16 and 9."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed and trains",
+     "q": "Two trains 120 m and 130 m long run on parallel tracks in opposite directions at 50 km/h and 40 km/h. How long will they take to cross each other completely?",
+     "o": [
+      "10 seconds",
+      "90 seconds",
+      "25 seconds",
+      "5 seconds"
+     ],
+     "a": 0,
+     "e": "In opposite directions, relative speed = 50 + 40 = 90 km/h = 90 × 5/18 = 25 m/s. Distance = 120 + 130 = 250 m. Time = 250 ÷ 25 = 10 seconds.",
+     "ml": "Opposite directions-ൽ relative speed = 50 + 40 = 90 km/h = 25 m/s. Distance = 120 + 130 = 250 m. Time = 250 ÷ 25 = 10 seconds.",
+     "w": [
+      "",
+      "90 seconds is for the same direction (relative speed 10 km/h).",
+      "25 is the speed in m/s, not the time.",
+      "5 seconds would need a relative speed of 50 m/s."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Boats and streams",
+     "q": "A boat goes 24 km downstream in 2 hours and comes back 24 km upstream in 3 hours. What is the speed of the stream?",
+     "o": [
+      "10 km/h",
+      "4 km/h",
+      "5 km/h",
+      "2 km/h"
+     ],
+     "a": 3,
+     "e": "Downstream speed = 24 ÷ 2 = 12 km/h. Upstream speed = 24 ÷ 3 = 8 km/h. Speed of stream = (12 − 8) ÷ 2 = 2 km/h. (Speed of boat in still water = (12 + 8) ÷ 2 = 10 km/h.)",
+     "ml": "Downstream 12 km/h, upstream 8 km/h. Stream speed = (12 − 8) ÷ 2 = 2 km/h. Boat speed = (12 + 8) ÷ 2 = 10 km/h.",
+     "w": [
+      "10 km/h is the boat's speed in still water.",
+      "4 km/h forgets to divide (12 − 8) by 2.",
+      "With a 5 km/h stream the boat would be 7 km/h, and upstream speed only 2 km/h, not 8.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Partnership",
+     "q": "A invests ₹20,000 for 12 months and B invests ₹30,000 for 6 months in a business. Out of a total profit of ₹14,000, what is A's share?",
+     "o": [
+      "₹5,600",
+      "₹8,000",
+      "₹6,000",
+      "₹7,000"
+     ],
+     "a": 1,
+     "e": "Profit is shared in the ratio of (capital × time). A = 20000 × 12 = 2,40,000. B = 30000 × 6 = 1,80,000. Ratio = 4 : 3. A's share = 14000 × 4/7 = ₹8,000.",
+     "ml": "Profit ratio = capital × time. A = 20000 × 12, B = 30000 × 6. Ratio 4 : 3. A-യുടെ share = 14000 × 4/7 = 8,000.",
+     "w": [
+      "₹5,600 uses only the capital ratio 2 : 3 and ignores time.",
+      "",
+      "₹6,000 is B's share, not A's.",
+      "₹7,000 is an equal split; the ratio is 4 : 3."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Square roots",
+     "q": "What is the value of √1764?",
+     "o": [
+      "44",
+      "38",
+      "42",
+      "46"
+     ],
+     "a": 2,
+     "e": "1764 ends in 4, so the root ends in 2 or 8. 40² = 1600 and 45² = 2025, so the root is between 40 and 45: it is 42. Check: 42 × 42 = 1764.",
+     "ml": "1764 അവസാനിക്കുന്നത് 4-ൽ, root 2 or 8-ൽ അവസാനിക്കും. 40² = 1600, 45² = 2025. അപ്പോൾ 42. 42 × 42 = 1764.",
+     "w": [
+      "44² = 1936.",
+      "38² = 1444.",
+      "",
+      "46² = 2116."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Mathematical operations",
+     "q": "If '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−', find the value of: 8 + 4 − 12 × 6 ÷ 3",
+     "o": [
+      "31",
+      "36",
+      "37",
+      "29"
+     ],
+     "a": 0,
+     "e": "Replace the signs: 8 × 4 + 12 ÷ 6 − 3. Use BODMAS: 32 + 2 − 3 = 31.",
+     "ml": "Signs മാറ്റിയാൽ: 8 × 4 + 12 ÷ 6 − 3. BODMAS: 32 + 2 − 3 = 31.",
+     "w": [
+      "",
+      "36 does 6 − 3 first; division must come before subtraction.",
+      "37 adds the 3 instead of subtracting it.",
+      "29 drops the + 2 (12 ÷ 6)."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Word formation",
+     "q": "Which word CANNOT be formed using the letters of the word 'EDUCATION' (each letter used only once)?",
+     "o": [
+      "CAUTION",
+      "NOTICE",
+      "COTTON",
+      "ACTION"
+     ],
+     "a": 2,
+     "e": "EDUCATION has the letters E, D, U, C, A, T, I, O, N, each only once. COTTON needs two T's and two O's, so it cannot be formed. CAUTION, NOTICE and ACTION can all be formed.",
+     "ml": "EDUCATION-ൽ E, D, U, C, A, T, I, O, N ഓരോന്നും ഒരു തവണ മാത്രം. COTTON-ന് രണ്ട് T-യും രണ്ട് O-യും വേണം. അതുകൊണ്ട് സാധ്യമല്ല.",
+     "w": [
+      "CAUTION uses C, A, U, T, I, O, N, all in EDUCATION.",
+      "NOTICE uses N, O, T, I, C, E, all in EDUCATION.",
+      "",
+      "ACTION uses A, C, T, I, O, N, all in EDUCATION."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Logical sequence of words",
+     "q": "Arrange in a meaningful order: 1. Seed 2. Fruit 3. Flower 4. Plant",
+     "o": [
+      "1, 3, 4, 2",
+      "1, 4, 3, 2",
+      "4, 1, 3, 2",
+      "1, 4, 2, 3"
+     ],
+     "a": 1,
+     "e": "A seed grows into a plant, the plant bears flowers, and flowers turn into fruit. Order: Seed (1), Plant (4), Flower (3), Fruit (2) = 1, 4, 3, 2.",
+     "ml": "Seed → Plant → Flower → Fruit. അതായത് 1, 4, 3, 2.",
+     "w": [
+      "A flower cannot come before the plant grows.",
+      "",
+      "A plant comes from a seed, so the seed comes first.",
+      "Fruit forms from the flower, so the flower comes before fruit."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number counting",
+     "q": "In the series 5 3 8 5 3 5 2 3 5 3 1 5 5 3, how many times is 5 immediately followed by 3?",
+     "o": [
+      "3",
+      "5",
+      "2",
+      "4"
+     ],
+     "a": 3,
+     "e": "Look at each 5 and check the next number: 5-3 (1st and 2nd), 5-3 (4th and 5th), 5-2 (no), 5-3 (9th and 10th), 5-5 (no), 5-3 (13th and 14th). So 4 times.",
+     "ml": "ഓരോ 5-നും ശേഷം വരുന്നത് നോക്കുക: 5-3, 5-3, 5-2, 5-3, 5-5, 5-3. 5-ന് ശേഷം 3 വരുന്നത് 4 തവണ.",
+     "w": [
+      "One pair is missed; count again from the start.",
+      "There are 6 fives, but only 4 of them are followed by 3.",
+      "Two pairs are missed.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Arithmetical reasoning",
+     "q": "A farmer has some hens and some cows. Together they have 48 heads and 140 feet. How many cows are there?",
+     "o": [
+      "26",
+      "22",
+      "24",
+      "20"
+     ],
+     "a": 1,
+     "e": "Let cows = c and hens = h. h + c = 48 and 2h + 4c = 140. If all 48 were hens: 96 feet. Extra feet = 140 − 96 = 44. Each cow adds 2 extra feet, so cows = 44 ÷ 2 = 22 (hens = 26). Check: 26 × 2 + 22 × 4 = 52 + 88 = 140.",
+     "ml": "എല്ലാം hens ആണെങ്കിൽ 96 feet. Extra 140 − 96 = 44. ഓരോ cow-ഉം 2 extra feet. Cows = 44 ÷ 2 = 22, hens 26.",
+     "w": [
+      "26 is the number of hens, not cows.",
+      "",
+      "24 cows and 24 hens give 144 feet.",
+      "20 cows and 28 hens give 136 feet."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Phrasal verbs",
+     "q": "Choose the meaning of the phrasal verb in: 'The meeting has been put off till Monday.'",
+     "o": [
+      "Cancelled",
+      "Started",
+      "Postponed",
+      "Extended"
+     ],
+     "a": 2,
+     "e": "'Put off' means to postpone, that is, to move to a later time. 'Till Monday' shows the meeting will still happen, later.",
+     "ml": "'Put off' = postpone (പിന്നത്തേക്ക് മാറ്റുക). 'Till Monday' എന്നത് meeting പിന്നീട് നടക്കും എന്ന് കാണിക്കുന്നു.",
+     "w": [
+      "A cancelled meeting would not happen at all; 'till Monday' shows it will happen later.",
+      "'Put off' does not mean start.",
+      "",
+      "'Extended' means made longer, not moved later."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Question tags",
+     "q": "Choose the correct question tag: She can swim, ___?",
+     "o": [
+      "can't she",
+      "can she",
+      "doesn't she",
+      "isn't she"
+     ],
+     "a": 0,
+     "e": "A positive sentence takes a negative tag with the same helping verb. The helping verb is 'can', so the tag is 'can't she?'.",
+     "ml": "Positive sentence-ന് negative tag; അതേ helping verb ('can'). അതുകൊണ്ട് 'can't she?'.",
+     "w": [
+      "",
+      "A positive sentence needs a negative tag.",
+      "The helping verb is 'can', not 'does'.",
+      "The helping verb is 'can', not 'is'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Degrees of comparison",
+     "q": "Fill in the blank: Mount Everest is higher than any ___ peak in the world.",
+     "o": [
+      "the",
+      "all",
+      "every",
+      "other"
+     ],
+     "a": 3,
+     "e": "When comparing one thing with the rest of its own group using 'than any', we must add 'other'; Everest is itself a peak. So: higher than any other peak.",
+     "ml": "ഒരേ group-ലെ ബാക്കിയുള്ളവയുമായി compare ചെയ്യുമ്പോൾ 'than any other' വേണം. Everest-ഉം ഒരു peak ആണല്ലോ.",
+     "w": [
+      "'Any the peak' is not correct English.",
+      "'Any all peak' is not correct English.",
+      "'Any every peak' is not correct English.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Modals",
+     "q": "Fill in the blank: You ___ not shout in the library; it disturbs others.",
+     "o": [
+      "should",
+      "would",
+      "could",
+      "might"
+     ],
+     "a": 0,
+     "e": "'Should not' gives advice about the right thing to do. The reason 'it disturbs others' shows it is advice, so 'should' fits.",
+     "ml": "'Should not' = ചെയ്യരുത് എന്ന ഉപദേശം. 'It disturbs others' എന്ന കാരണം ഉപദേശം ആണ് എന്ന് കാണിക്കുന്നു.",
+     "w": [
+      "",
+      "'Would not' speaks of willingness or a condition, not advice.",
+      "'Could not' speaks of ability; you are able to shout.",
+      "'Might not' speaks of possibility, not advice."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Parts of speech",
+     "q": "Identify the part of speech of 'quickly' in: 'She finished her work quickly.'",
+     "o": [
+      "Adjective",
+      "Noun",
+      "Verb",
+      "Adverb"
+     ],
+     "a": 3,
+     "e": "'Quickly' tells how she finished, so it describes the verb 'finished'. A word that describes a verb is an adverb. Many adverbs end in '-ly'.",
+     "ml": "'Quickly' verb 'finished'-നെ വിശേഷിപ്പിക്കുന്നു (എങ്ങനെ?). Verb-നെ വിശേഷിപ്പിക്കുന്നത് adverb.",
+     "w": [
+      "An adjective describes a noun; 'quick' is the adjective form.",
+      "It is not the name of a person, place or thing.",
+      "The verb in the sentence is 'finished'.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Biology",
+     "q": "Which blood group is known as the universal donor?",
+     "o": [
+      "AB",
+      "O",
+      "A",
+      "B"
+     ],
+     "a": 1,
+     "e": "Blood group O (especially O negative) is called the universal donor because its red cells have no A or B antigens. AB (especially AB positive) is the universal recipient.",
+     "ml": "O blood group (especially O negative) universal donor; red cells-ൽ A, B antigens ഇല്ല. AB universal recipient.",
+     "w": [
+      "AB is the universal recipient, not donor.",
+      "",
+      "Group A blood has A antigens and cannot be given to B or O.",
+      "Group B blood has B antigens and cannot be given to A or O."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Art and culture",
+     "q": "Bharatanatyam is a classical dance form that originated in which state?",
+     "o": [
+      "Kerala",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Odisha"
+     ],
+     "a": 2,
+     "e": "Bharatanatyam is the classical dance of Tamil Nadu. Kerala has Kathakali and Mohiniyattam, Andhra Pradesh has Kuchipudi, and Odisha has Odissi.",
+     "ml": "Bharatanatyam Tamil Nadu-ന്റെ classical dance. Kerala: Kathakali, Mohiniyattam. Andhra: Kuchipudi. Odisha: Odissi.",
+     "w": [
+      "Kerala's classical dances are Kathakali and Mohiniyattam.",
+      "Andhra Pradesh's classical dance is Kuchipudi.",
+      "",
+      "Odisha's classical dance is Odissi."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Space",
+     "q": "On which date did Chandrayaan-3's lander Vikram land near the Moon's south pole?",
+     "o": [
+      "14 July 2023",
+      "22 July 2019",
+      "15 August 2023",
+      "23 August 2023"
+     ],
+     "a": 3,
+     "e": "Chandrayaan-3 was launched on 14 July 2023 from Sriharikota, and its lander Vikram soft-landed near the lunar south pole on 23 August 2023. India now marks 23 August as National Space Day.",
+     "ml": "Chandrayaan-3 launch 2023 July 14. Vikram lander 2023 August 23-ന് Moon-ന്റെ south pole-ന് അടുത്ത് land ചെയ്തു. 23 August National Space Day.",
+     "w": [
+      "14 July 2023 is the launch date, not the landing date.",
+      "22 July 2019 is the launch date of Chandrayaan-2.",
+      "15 August 2023 is Independence Day; the landing came 8 days later.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Environment",
+     "q": "Which gas layer in the upper atmosphere protects the Earth from harmful ultraviolet (UV) rays of the Sun?",
+     "o": [
+      "Ozone",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Methane"
+     ],
+     "a": 0,
+     "e": "The ozone layer (O₃), mainly in the stratosphere, absorbs most of the Sun's harmful UV rays. It is damaged by CFCs; the Montreal Protocol (1987) protects it.",
+     "ml": "Stratosphere-ലെ ozone layer (O₃) UV rays തടയുന്നു. CFCs ഇതിനെ നശിപ്പിക്കും; Montreal Protocol (1987) ഇതിനെ സംരക്ഷിക്കാൻ.",
+     "w": [
+      "",
+      "Carbon dioxide traps heat (greenhouse gas); it does not block UV rays.",
+      "Nitrogen is the most common gas in air but does not form a UV shield.",
+      "Methane is a greenhouse gas; it does not block UV rays."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Important days",
+     "q": "World Environment Day is observed every year on:",
+     "o": [
+      "22 April",
+      "5 June",
+      "21 March",
+      "16 September"
+     ],
+     "a": 1,
+     "e": "World Environment Day is observed on 5 June every year, led by the United Nations Environment Programme (UNEP). It was first held in 1973.",
+     "ml": "World Environment Day എല്ലാ വർഷവും June 5. UNEP നയിക്കുന്നു; ആദ്യം 1973-ൽ.",
+     "w": [
+      "22 April is Earth Day.",
+      "",
+      "21 March is the International Day of Forests.",
+      "16 September is World Ozone Day."
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "In an election between two candidates, the winner got 58% of the valid votes and won by 1,120 votes. How many valid votes were cast?",
+     "o": [
+      "5,600",
+      "7,000",
+      "8,000",
+      "6,500"
+     ],
+     "a": 1,
+     "e": "Loser got 100 − 58 = 42%. Winning margin = 58 − 42 = 16% of valid votes = 1,120. So valid votes = 1120 × 100 ÷ 16 = 7,000. Check: 58% = 4,060, 42% = 2,940, difference 1,120.",
+     "ml": "Loser-ന് 42%. Margin = 58 − 42 = 16%. 16% = 1120, അപ്പോൾ 100% = 1120 × 100 ÷ 16 = 7,000.",
+     "w": [
+      "5,600 treats the margin as 20%; it is 58 − 42 = 16%.",
+      "",
+      "With 8,000 votes the margin would be 1,280.",
+      "With 6,500 votes the margin would be 1,040."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Average",
+     "q": "A batsman's average for 10 innings is 32 runs. How many runs must he score in the 11th innings to raise his average to 34?",
+     "o": [
+      "34",
+      "36",
+      "44",
+      "54"
+     ],
+     "a": 3,
+     "e": "Runs in 10 innings = 10 × 32 = 320. Runs needed in 11 innings = 11 × 34 = 374. Runs in the 11th innings = 374 − 320 = 54.",
+     "ml": "10 innings total = 320. 11 innings-ൽ average 34 ആകാൻ total 374 വേണം. 374 − 320 = 54 runs.",
+     "w": [
+      "Scoring 34 keeps the average near 32.2, not 34.",
+      "Scoring 36 gives a total of 356, an average of about 32.4.",
+      "44 gives a total of 364, average about 33.1.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Compound interest",
+     "q": "What is the difference between the compound interest and the simple interest on ₹8,000 for 2 years at 10% per annum?",
+     "o": [
+      "₹80",
+      "₹160",
+      "₹800",
+      "₹40"
+     ],
+     "a": 0,
+     "e": "For 2 years, CI − SI = P × (R/100)² = 8000 × (10/100)² = 8000 × 0.01 = ₹80. Check: SI = ₹1,600; amount at CI = 8000 × 1.1 × 1.1 = ₹9,680, so CI = ₹1,680; difference = ₹80.",
+     "ml": "2 years-ന്: CI − SI = P × (R/100)² = 8000 × 0.01 = 80. SI = 1600, CI = 1680, difference 80.",
+     "w": [
+      "",
+      "₹160 is double the correct difference.",
+      "₹800 is one year's simple interest, not the difference.",
+      "₹40 is half the correct difference."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "A shopkeeper sells a fan for ₹1,530 after giving a 15% discount. What is the marked price of the fan?",
+     "o": [
+      "₹1,759.50",
+      "₹1,700",
+      "₹1,800",
+      "₹1,850"
+     ],
+     "a": 2,
+     "e": "SP = 85% of marked price. So MP = 1530 × 100 ÷ 85 = ₹1,800. Check: 15% of 1800 = 270, and 1800 − 270 = 1530.",
+     "ml": "Discount 15% ആയതുകൊണ്ട് SP = MP-ന്റെ 85%. MP = 1530 × 100 ÷ 85 = 1,800.",
+     "w": [
+      "This adds 15% to ₹1,530; the discount is on the marked price, not on SP.",
+      "15% off ₹1,700 gives ₹1,445, not ₹1,530.",
+      "",
+      "15% off ₹1,850 gives ₹1,572.50."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Simplification",
+     "q": "Simplify: 48 ÷ 6 × 3 + 15 − 4 × 2",
+     "o": [
+      "70",
+      "31",
+      "9.67",
+      "39"
+     ],
+     "a": 1,
+     "e": "Use BODMAS: division and multiplication first, from left to right. 48 ÷ 6 = 8, 8 × 3 = 24, 4 × 2 = 8. Then 24 + 15 − 8 = 31.",
+     "ml": "BODMAS: ആദ്യം ÷, × (left to right): 48 ÷ 6 = 8, 8 × 3 = 24, 4 × 2 = 8. പിന്നെ 24 + 15 − 8 = 31.",
+     "w": [
+      "70 comes from working strictly left to right without BODMAS.",
+      "",
+      "9.67 comes from doing 6 × 3 before 48 ÷ 6; ÷ and × go left to right.",
+      "39 forgets to subtract 4 × 2 = 8."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Syllogism",
+     "q": "Statements: All pens are books. No book is a chair. Conclusions: I. No pen is a chair. II. Some books are pens. Which conclusion(s) follow?",
+     "o": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+     ],
+     "a": 2,
+     "e": "All pens are inside 'books', and books have nothing in common with chairs, so no pen is a chair: I follows. 'All pens are books' also means some books are pens: II follows. So both follow.",
+     "ml": "Pens എല്ലാം books-നുള്ളിൽ; books-ഉം chairs-ഉം തമ്മിൽ ബന്ധമില്ല. അതുകൊണ്ട് I ശരി. 'All pens are books' ആണെങ്കിൽ 'some books are pens' ശരി. രണ്ടും follow.",
+     "w": [
+      "II also follows, by turning round 'All pens are books'.",
+      "I also follows, since pens are inside books and no book is a chair.",
+      "",
+      "Both conclusions are definitely true from the statements."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Alphabet test",
+     "q": "Which letter is 7th to the left of the 18th letter from the left end of the English alphabet?",
+     "o": [
+      "Y",
+      "L",
+      "J",
+      "K"
+     ],
+     "a": 3,
+     "e": "The 18th letter from the left is R. 7th to the left of R means position 18 − 7 = 11, which is K.",
+     "ml": "Left-ൽ നിന്ന് 18-ാമത്തെ letter R. അതിന്റെ 7-ാം left = 18 − 7 = 11-ാമത്തെ letter = K.",
+     "w": [
+      "Y is the 25th letter; that counts 7 to the right (18 + 7).",
+      "L is the 12th letter; one place off.",
+      "J is the 10th letter; one place off.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Mirror image",
+     "q": "Which of these words will look exactly the same when seen in a mirror placed to its right?",
+     "o": [
+      "NOON",
+      "TOOT",
+      "DEED",
+      "KEEP"
+     ],
+     "a": 1,
+     "e": "In a side mirror a word is reversed and each letter is flipped. It looks the same only if it reads the same backwards and every letter is symmetric left to right. T and O are symmetric and TOOT reads the same backwards, so it looks the same.",
+     "ml": "Side mirror-ൽ word തിരിയും, ഓരോ letter-ഉം flip ആകും. TOOT backwards-ഉം TOOT, T-ഉം O-ഉം symmetric. അതുകൊണ്ട് മാറ്റമില്ല.",
+     "w": [
+      "NOON reads the same backwards, but the letter N flips in a mirror.",
+      "",
+      "D and E are not symmetric left to right, so they flip.",
+      "KEEP is not the same backwards, and K, E, P flip."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Order and ranking",
+     "q": "Among five friends, A is taller than B but shorter than C. D is taller than C. E is the shortest of all. Who is the tallest?",
+     "o": [
+      "A",
+      "C",
+      "D",
+      "B"
+     ],
+     "a": 2,
+     "e": "From the clues: C > A > B, and D > C. E is the shortest. So the order is D > C > A > B > E. D is the tallest.",
+     "ml": "C > A > B, D > C, E ഏറ്റവും ചെറുത്. Order: D > C > A > B > E. D ഏറ്റവും ഉയരം.",
+     "w": [
+      "A is shorter than C.",
+      "C is shorter than D.",
+      "",
+      "B is shorter than A."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Seating arrangement",
+     "q": "Five people P, Q, R, S and T sit in a row facing north. R is in the middle. P is at the left end. Q sits between P and R. T is not at the right end. Who is at the right end?",
+     "o": [
+      "T",
+      "S",
+      "Q",
+      "R"
+     ],
+     "a": 1,
+     "e": "Positions 1 to 5 from the left: P is 1st, R is 3rd (middle), Q is between them, so 2nd. Places 4 and 5 are for S and T. T is not at the right end, so T is 4th and S is 5th. S is at the right end.",
+     "ml": "Left-ൽ നിന്ന്: P 1, Q 2, R 3. 4, 5 S-നും T-ക്കും. T right end അല്ല, അപ്പോൾ T 4, S 5. Right end-ൽ S.",
+     "w": [
+      "The question says T is not at the right end.",
+      "",
+      "Q is 2nd, between P and R.",
+      "R is in the middle (3rd)."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Articles",
+     "q": "Fill in the blank with the correct article: He is ___ honest man.",
+     "o": [
+      "a",
+      "the",
+      "an",
+      "no article"
+     ],
+     "a": 2,
+     "e": "'Honest' begins with a silent h, so it starts with a vowel sound (on-est). Before a vowel sound we use 'an': an honest man.",
+     "ml": "'Honest'-ൽ h silent ആണ്, vowel sound-ൽ തുടങ്ങുന്നു. അതുകൊണ്ട് 'an honest man'.",
+     "w": [
+      "'A' is used before a consonant sound; 'honest' starts with a vowel sound.",
+      "'The' is for a particular person already known; here it is any honest man.",
+      "",
+      "A singular countable noun like 'man' needs an article here."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Tenses",
+     "q": "Fill in the blank: By the time we reached the station, the train ___.",
+     "o": [
+      "had left",
+      "has left",
+      "leaves",
+      "will leave"
+     ],
+     "a": 0,
+     "e": "Two past actions: the train left first, then we reached. The earlier past action takes the past perfect: 'had left'.",
+     "ml": "രണ്ട് past actions: train ആദ്യം പോയി, പിന്നെ നമ്മൾ എത്തി. ആദ്യം നടന്നതിന് past perfect: had left.",
+     "w": [
+      "",
+      "Present perfect 'has left' does not go with a past-tense clause like 'we reached'.",
+      "Simple present does not fit a sentence about a past event.",
+      "Future tense does not fit a sentence about a past event."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Sentence improvement",
+     "q": "Improve the underlined part: 'If I was a bird, I would fly to you.' (underlined: If I was a bird)",
+     "o": [
+      "If I am a bird",
+      "If I will be a bird",
+      "No improvement",
+      "If I were a bird"
+     ],
+     "a": 3,
+     "e": "For an imaginary or impossible condition we use the subjunctive 'were' for all subjects: If I were a bird, I would fly to you.",
+     "ml": "നടക്കാത്ത / imaginary condition-ൽ എല്ലാ subject-നും 'were' ആണ്: If I were a bird.",
+     "w": [
+      "'If I am' is for a real, possible condition; it does not go with 'would fly'.",
+      "'Will' is not used in the if-clause.",
+      "'Was' is wrong in an imaginary condition; 'were' is correct.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Cloze test",
+     "q": "Fill in the blank: Regular exercise keeps the body fit and the mind fresh. Doctors say that even a 30-minute walk every day can ___ the risk of heart disease.",
+     "o": [
+      "increase",
+      "reduce",
+      "enlarge",
+      "welcome"
+     ],
+     "a": 1,
+     "e": "The passage praises exercise, so a walk must lower the risk of heart disease. 'Reduce' means to make smaller, which fits.",
+     "ml": "Passage exercise-ന്റെ ഗുണം പറയുന്നു. അതുകൊണ്ട് risk കുറയ്ക്കും: 'reduce' (കുറയ്ക്കുക).",
+     "w": [
+      "'Increase' is the opposite of the passage's meaning.",
+      "",
+      "'Enlarge' is used for size, and the meaning is opposite.",
+      "You do not 'welcome' a risk; the meaning does not fit."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Conjunctions",
+     "q": "Choose the correct conjunction: He worked very hard, ___ he failed the exam.",
+     "o": [
+      "so",
+      "because",
+      "but",
+      "or"
+     ],
+     "a": 2,
+     "e": "The two parts contrast (hard work, yet failure), so we need a contrast word: 'but'.",
+     "ml": "രണ്ട് ഭാഗവും വിപരീതം (hard work, എന്നിട്ടും fail). Contrast കാണിക്കാൻ 'but'.",
+     "w": [
+      "'So' shows result; failing is not the result of hard work.",
+      "'Because' shows a reason; hard work is not why he failed.",
+      "",
+      "'Or' gives a choice, which makes no sense here."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Chemistry",
+     "q": "What is the chemical formula of common salt?",
+     "o": [
+      "NaCl",
+      "KCl",
+      "NaHCO₃",
+      "CaCO₃"
+     ],
+     "a": 0,
+     "e": "Common salt is sodium chloride, NaCl. KCl is potassium chloride, NaHCO₃ is baking soda (sodium bicarbonate) and CaCO₃ is calcium carbonate (limestone, chalk).",
+     "ml": "Common salt = sodium chloride (NaCl). NaHCO₃ baking soda, CaCO₃ limestone/chalk, KCl potassium chloride.",
+     "w": [
+      "",
+      "KCl is potassium chloride.",
+      "NaHCO₃ is baking soda.",
+      "CaCO₃ is calcium carbonate (limestone)."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Sports",
+     "q": "The Durand Cup is associated with which sport?",
+     "o": [
+      "Cricket",
+      "Hockey",
+      "Badminton",
+      "Football"
+     ],
+     "a": 3,
+     "e": "The Durand Cup is a football tournament. Started in 1888, it is one of the oldest football tournaments in the world and the oldest in Asia.",
+     "ml": "Durand Cup ഒരു football tournament ആണ്. 1888-ൽ തുടങ്ങി, Asia-യിലെ ഏറ്റവും പഴയ football tournament.",
+     "w": [
+      "Famous cricket trophies include the Ranji Trophy, not the Durand Cup.",
+      "Famous hockey trophies include the Beighton Cup, not the Durand Cup.",
+      "Badminton has the Thomas Cup and Uber Cup.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Books and authors",
+     "q": "Who wrote the book 'The Discovery of India'?",
+     "o": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Rabindranath Tagore",
+      "B. R. Ambedkar"
+     ],
+     "a": 0,
+     "e": "'The Discovery of India' was written by Jawaharlal Nehru during his imprisonment at Ahmednagar Fort (1942–1946). It was published in 1946.",
+     "ml": "'The Discovery of India' എഴുതിയത് Jawaharlal Nehru. Ahmednagar Fort jail-ൽ കിടന്നപ്പോൾ എഴുതി, 1946-ൽ publish ചെയ്തു.",
+     "w": [
+      "",
+      "Gandhiji's autobiography is 'The Story of My Experiments with Truth'.",
+      "Tagore wrote 'Gitanjali'.",
+      "Ambedkar wrote 'Annihilation of Caste'."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Modern history",
+     "q": "The Jallianwala Bagh massacre at Amritsar took place in which year?",
+     "o": [
+      "1905",
+      "1942",
+      "1920",
+      "1919"
+     ],
+     "a": 3,
+     "e": "The Jallianwala Bagh massacre happened on 13 April 1919 at Amritsar, when troops under General Dyer fired on a peaceful crowd. It followed protests against the Rowlatt Act.",
+     "ml": "Jallianwala Bagh massacre: 1919 April 13, Amritsar. General Dyer-ന്റെ നേതൃത്വത്തിൽ വെടിവെപ്പ്. Rowlatt Act-നെതിരെയുള്ള protest കാലത്ത്.",
+     "w": [
+      "1905 is the year of the Partition of Bengal.",
+      "1942 is the year of the Quit India Movement.",
+      "1920 is the year the Non-Cooperation Movement began.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "World geography",
+     "q": "Which is the largest ocean in the world?",
+     "o": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+     ],
+     "a": 0,
+     "e": "The Pacific Ocean is the largest and deepest ocean. The Mariana Trench, the deepest point on Earth, is in the Pacific.",
+     "ml": "ഏറ്റവും വലുതും ആഴമുള്ളതുമായ ocean Pacific. Mariana Trench ഇതിലാണ്.",
+     "w": [
+      "",
+      "The Atlantic is the second largest.",
+      "The Indian Ocean is the third largest.",
+      "The Arctic is the smallest ocean."
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Number system",
+     "q": "What is the smallest number that must be added to 2,375 to make it exactly divisible by 9?",
+     "o": [
+      "2",
+      "1",
+      "4",
+      "8"
+     ],
+     "a": 1,
+     "e": "A number is divisible by 9 when the sum of its digits is divisible by 9. Digit sum of 2375 = 2 + 3 + 7 + 5 = 17. The next multiple of 9 is 18, so add 18 − 17 = 1. Check: 2376 ÷ 9 = 264.",
+     "ml": "Divisibility by 9: digits-ന്റെ sum 9 കൊണ്ട് divide ആകണം. 2+3+7+5 = 17. അടുത്ത multiple 18, അതുകൊണ്ട് 1 കൂട്ടണം (2376 ÷ 9 = 264).",
+     "w": [
+      "2377 has digit sum 19, which is not a multiple of 9.",
+      "",
+      "2379 has digit sum 21: divisible by 3, but not by 9.",
+      "2383 has digit sum 16, not a multiple of 9."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "LCM and HCF",
+     "q": "Three bells ring at intervals of 8, 12 and 18 minutes. If they ring together at 9:00 AM, when will they next ring together?",
+     "o": [
+      "9:38 AM",
+      "11:24 AM",
+      "10:12 AM",
+      "9:24 AM"
+     ],
+     "a": 2,
+     "e": "They ring together again after the LCM of 8, 12 and 18. 8 = 2³, 12 = 2² × 3, 18 = 2 × 3². LCM = 2³ × 3² = 72 minutes = 1 hour 12 minutes. 9:00 AM + 1 h 12 min = 10:12 AM.",
+     "ml": "Bells ഒരുമിച്ച് അടിക്കുന്നത് LCM കഴിഞ്ഞ്. LCM(8, 12, 18) = 72 minutes = 1 hour 12 minutes. 9:00 + 1:12 = 10:12 AM.",
+     "w": [
+      "That just adds 8 + 12 + 18 = 38 minutes; we need the LCM, not the sum.",
+      "That is 144 minutes later, the second time they meet, not the next time.",
+      "",
+      "24 minutes is the LCM of 8 and 12 only; the 18-minute bell does not ring then."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Mixture and alligation",
+     "q": "In what ratio must rice costing ₹32 per kg be mixed with rice costing ₹47 per kg so that the mixture costs ₹41 per kg?",
+     "o": [
+      "3 : 2",
+      "2 : 3",
+      "1 : 2",
+      "9 : 6"
+     ],
+     "a": 1,
+     "e": "Use alligation. Cheaper : dearer = (47 − 41) : (41 − 32) = 6 : 9 = 2 : 3. Check: (2 × 32 + 3 × 47) ÷ 5 = (64 + 141) ÷ 5 = 205 ÷ 5 = ₹41.",
+     "ml": "Alligation rule: cheaper : dearer = (47 − 41) : (41 − 32) = 6 : 9 = 2 : 3. Check ചെയ്യാം: (64 + 141) ÷ 5 = 41.",
+     "w": [
+      "This is the ratio turned upside down; 3 : 2 gives (96 + 94) ÷ 5 = ₹38 per kg.",
+      "",
+      "1 : 2 gives (32 + 94) ÷ 3 = ₹42 per kg, not ₹41.",
+      "9 : 6 = 3 : 2, the reversed ratio; it gives ₹38 per kg."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Pipes and cisterns",
+     "q": "Pipe A can fill a tank in 12 hours and pipe B can empty the full tank in 18 hours. If both pipes are opened together on an empty tank, in how many hours will the tank be full?",
+     "o": [
+      "36 hours",
+      "7.2 hours",
+      "30 hours",
+      "6 hours"
+     ],
+     "a": 0,
+     "e": "Take tank capacity = 36 units (LCM of 12 and 18). A fills 3 units/hour, B empties 2 units/hour. Net filling = 3 − 2 = 1 unit/hour. Time = 36 ÷ 1 = 36 hours.",
+     "ml": "Tank = 36 units. A ഓരോ hour-ലും 3 units നിറയ്ക്കും, B 2 units കളയും. Net 1 unit/hour. 36 ÷ 1 = 36 hours.",
+     "w": [
+      "",
+      "7.2 hours would be the answer if both pipes were filling (3 + 2 = 5 units/hour).",
+      "30 hours does not fit: in 30 hours only 30 of the 36 units are filled.",
+      "6 is just 18 − 12; time does not work by subtracting hours."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Problems on ages",
+     "q": "The sum of the present ages of a father and his son is 50 years. Five years ago, the father was 7 times as old as the son. What is the son's present age?",
+     "o": [
+      "8 years",
+      "12 years",
+      "15 years",
+      "10 years"
+     ],
+     "a": 3,
+     "e": "Let the son's age be x, so the father is 50 − x. Five years ago: father = 45 − x, son = x − 5. So 45 − x = 7(x − 5) → 45 − x = 7x − 35 → 80 = 8x → x = 10. Check: now 10 and 40; five years ago 5 and 35, and 35 = 7 × 5.",
+     "ml": "Son = x, father = 50 − x. 5 years മുമ്പ്: 45 − x = 7(x − 5). 80 = 8x, x = 10. Son 10, father 40 (5 years മുമ്പ് 5, 35).",
+     "w": [
+      "With 8: five years ago 3 and 37, and 37 is not 7 × 3.",
+      "With 12: five years ago 7 and 33, and 33 is not 7 × 7.",
+      "With 15: five years ago 10 and 30, only 3 times.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Classification",
+     "q": "Three of the following four are alike in a certain way and one is different. Pick the one that is different: Wheat, Rice, Barley, Mustard",
+     "o": [
+      "Wheat",
+      "Rice",
+      "Mustard",
+      "Barley"
+     ],
+     "a": 2,
+     "e": "Wheat, rice and barley are cereal (food grain) crops. Mustard is an oilseed crop. So mustard is the odd one.",
+     "ml": "Wheat, rice, barley ഇവ cereal (ധാന്യം) crops. Mustard (കടുക്) oilseed ആണ്. അതുകൊണ്ട് mustard വ്യത്യസ്തം.",
+     "w": [
+      "Wheat is a cereal like rice and barley.",
+      "Rice is a cereal like wheat and barley.",
+      "",
+      "Barley is a cereal like wheat and rice."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Calendar",
+     "q": "15 August 2026 is a Saturday. What day of the week will 15 August 2027 be?",
+     "o": [
+      "Sunday",
+      "Monday",
+      "Friday",
+      "Saturday"
+     ],
+     "a": 0,
+     "e": "From 15 August 2026 to 15 August 2027 is 365 days, because February 2027 has only 28 days (2027 is not a leap year). 365 days = 52 weeks + 1 odd day. So the day moves forward by 1: Saturday + 1 = Sunday.",
+     "ml": "15 Aug 2026 മുതൽ 15 Aug 2027 വരെ 365 days (2027 leap year അല്ല). 365 = 52 weeks + 1 odd day. Saturday + 1 = Sunday.",
+     "w": [
+      "",
+      "Monday would need 2 odd days, which happens only if a 29 February falls in between.",
+      "The day moves forward, not backward.",
+      "A year of 365 days is not an exact number of weeks; 1 day is left over."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Clock",
+     "q": "What is the angle between the hour hand and the minute hand of a clock at 3:40?",
+     "o": [
+      "120°",
+      "140°",
+      "130°",
+      "150°"
+     ],
+     "a": 2,
+     "e": "Angle = |30H − 5.5M| = |30 × 3 − 5.5 × 40| = |90 − 220| = 130°. (The minute hand is at 240°; the hour hand is at 90° + 40 × 0.5° = 110°; 240 − 110 = 130°.)",
+     "ml": "Formula: angle = |30H − 5.5M| = |90 − 220| = 130°. Minute hand 240°-ൽ, hour hand 110°-ൽ; difference 130°.",
+     "w": [
+      "120° is the angle at 4:00, not at 3:40.",
+      "140° puts the hour hand at 100°; at 3:40 it is at 110°.",
+      "",
+      "150° treats the hour hand as fixed on 3; it moves 20° in 40 minutes."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Venn diagram",
+     "q": "In a group of 60 students, 35 like tea, 30 like coffee and 10 like both. How many students like neither tea nor coffee?",
+     "o": [
+      "15",
+      "5",
+      "10",
+      "0"
+     ],
+     "a": 1,
+     "e": "Students who like at least one = 35 + 30 − 10 = 55. Students who like neither = 60 − 55 = 5.",
+     "ml": "Tea or coffee ഇഷ്ടമുള്ളവർ = 35 + 30 − 10 = 55. ഒന്നും ഇഷ്ടമില്ലാത്തവർ = 60 − 55 = 5.",
+     "w": [
+      "15 subtracts the 'both' group twice.",
+      "",
+      "10 is the number who like both, not neither.",
+      "0 adds 35 + 30 = 65 without removing the 10 counted twice."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Missing number",
+     "q": "Find the missing number. Row 1: 3, 5, 14. Row 2: 4, 6, 23. Row 3: 7, 2, ?",
+     "o": [
+      "15",
+      "9",
+      "12",
+      "13"
+     ],
+     "a": 3,
+     "e": "Rule: third number = (first × second) − 1. Row 1: 3 × 5 − 1 = 14. Row 2: 4 × 6 − 1 = 23. Row 3: 7 × 2 − 1 = 13.",
+     "ml": "Rule: (first × second) − 1. 3 × 5 − 1 = 14, 4 × 6 − 1 = 23, 7 × 2 − 1 = 13.",
+     "w": [
+      "15 would be 7 × 2 + 1; the rule subtracts 1.",
+      "9 is 7 + 2; adding does not fit rows 1 and 2.",
+      "12 does not follow any rule that fits rows 1 and 2.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Preposition",
+     "q": "Choose the correct preposition: She is very fond ___ classical music.",
+     "o": [
+      "in",
+      "for",
+      "of",
+      "with"
+     ],
+     "a": 2,
+     "e": "The adjective 'fond' always takes the preposition 'of': fond of something. So: She is very fond of classical music.",
+     "ml": "'Fond' കഴിഞ്ഞ് എപ്പോഴും 'of' വരും: fond of music. (ഇഷ്ടമുള്ളത്.)",
+     "w": [
+      "'Fond in' is not used in English.",
+      "'Fond for' is a common mistake; the correct form is 'fond of'.",
+      "",
+      "'Fond with' is not used in English."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Spelling",
+     "q": "Which spelling of the word meaning 'a place to live or stay' is correct?",
+     "o": [
+      "Accomodation",
+      "Acommodation",
+      "Acomodation",
+      "Accommodation"
+     ],
+     "a": 3,
+     "e": "The correct spelling is ACCOMMODATION, with double C and double M: ac-com-mo-da-tion.",
+     "ml": "ശരിയായ spelling ACCOMMODATION: രണ്ട് C, രണ്ട് M.",
+     "w": [
+      "Missing one M; it needs double M.",
+      "Missing one C; it needs double C.",
+      "Missing one C and one M.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Homonyms",
+     "q": "Choose the correct word: The ___ of the school called a meeting of all the teachers.",
+     "o": [
+      "principle",
+      "principal",
+      "principled",
+      "principally"
+     ],
+     "a": 1,
+     "e": "'Principal' (noun) means the head of a school or college. 'Principle' means a rule or belief. Here we need the head of the school, so 'principal'.",
+     "ml": "'Principal' = school-ന്റെ head. 'Principle' = തത്വം (rule). ഇവിടെ head ആണ് വേണ്ടത്, അതുകൊണ്ട് principal.",
+     "w": [
+      "'Principle' means a rule or belief; a rule cannot call a meeting.",
+      "",
+      "'Principled' is an adjective meaning 'having good values'; a noun is needed.",
+      "'Principally' is an adverb meaning 'mainly'; a noun is needed."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Active and passive voice",
+     "q": "Change into passive voice: Open the window.",
+     "o": [
+      "The window is opened.",
+      "The window was opened.",
+      "Let the window be opened.",
+      "Let the window opened."
+     ],
+     "a": 2,
+     "e": "For an imperative (command) sentence, the passive uses 'Let + object + be + past participle'. So 'Open the window' becomes 'Let the window be opened.'",
+     "ml": "Command sentence-ന്റെ passive: Let + object + be + V3. 'Open the window' → 'Let the window be opened.'",
+     "w": [
+      "This is a statement in present tense, not a command.",
+      "This is a statement in past tense, not a command.",
+      "",
+      "'Be' is missing; it must be 'Let the window be opened.'"
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Narration",
+     "q": "Change into indirect speech: He said to me, \"Where do you live?\"",
+     "o": [
+      "He asked me where did I live.",
+      "He asked me where I lived.",
+      "He said to me where I live.",
+      "He asked me where do I live."
+     ],
+     "a": 1,
+     "e": "For a question, 'said to' becomes 'asked'. The question turns into a statement (subject before verb, no 'do'), 'you' becomes 'I', and present tense changes to past: He asked me where I lived.",
+     "ml": "Question ആയതുകൊണ്ട് 'said to' → 'asked'. Question form മാറി statement order വരും, 'you' → 'I', 'live' → 'lived'. He asked me where I lived.",
+     "w": [
+      "Indirect questions do not keep 'did' or the question order.",
+      "",
+      "'Said to' must change to 'asked', and the tense must move back.",
+      "Indirect questions do not keep 'do', and the tense must move back."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Physics",
+     "q": "What is the SI unit of electric current?",
+     "o": [
+      "Volt",
+      "Ohm",
+      "Watt",
+      "Ampere"
+     ],
+     "a": 3,
+     "e": "The SI unit of electric current is the ampere (A), named after André-Marie Ampère. It is one of the seven SI base units.",
+     "ml": "Electric current-ന്റെ SI unit ampere (A) ആണ്. Volt potential difference-ന്റെ, ohm resistance-ന്റെ, watt power-ന്റെ unit.",
+     "w": [
+      "Volt is the unit of potential difference (voltage).",
+      "Ohm is the unit of resistance.",
+      "Watt is the unit of power.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Computer",
+     "q": "In a computer, what does CPU stand for?",
+     "o": [
+      "Central Processing Unit",
+      "Control Program Unit",
+      "Central Power Unit",
+      "Computer Processing Utility"
+     ],
+     "a": 0,
+     "e": "CPU stands for Central Processing Unit. It is the 'brain' of the computer that carries out instructions. It has the ALU (Arithmetic Logic Unit) and the CU (Control Unit).",
+     "ml": "CPU = Central Processing Unit, computer-ന്റെ 'brain'. ഇതിൽ ALU, Control Unit എന്നിവ ഉണ്ട്.",
+     "w": [
+      "",
+      "No such expansion; 'P' stands for Processing.",
+      "No such expansion; the CPU processes data, it does not supply power.",
+      "No such expansion; it is Central Processing Unit."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Kerala",
+     "q": "The Vaikom Satyagraha (1924–25) in Kerala was mainly for:",
+     "o": [
+      "Right of all castes to use the roads around the Vaikom temple",
+      "Lower land tax for farmers",
+      "Right of women to vote",
+      "Ending the salt tax"
+     ],
+     "a": 0,
+     "e": "The Vaikom Satyagraha (1924–25) in Travancore demanded that people of all castes be allowed to use the public roads around the Vaikom Mahadeva Temple. Leaders included T. K. Madhavan, K. Kelappan and K. P. Kesava Menon; Gandhiji visited and Periyar E. V. Ramasamy took part.",
+     "ml": "Vaikom Satyagraha (1924–25): Vaikom temple-ന്റെ ചുറ്റുമുള്ള വഴികളിലൂടെ എല്ലാ ജാതിക്കാർക്കും നടക്കാനുള്ള അവകാശത്തിനായി. T. K. Madhavan, K. Kelappan തുടങ്ങിയവർ നയിച്ചു.",
+     "w": [
+      "",
+      "It was not a farmers' tax movement.",
+      "It was not about women's voting rights.",
+      "The salt tax protest was the Salt Satyagraha of 1930, not Vaikom."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Economy",
+     "q": "The Goods and Services Tax (GST) came into force in India on:",
+     "o": [
+      "1 April 2016",
+      "1 July 2017",
+      "1 January 2018",
+      "15 August 2017"
+     ],
+     "a": 1,
+     "e": "GST came into force across India on 1 July 2017. It was made possible by the 101st Constitutional Amendment Act, 2016. GST is an indirect tax that replaced many central and state taxes.",
+     "ml": "GST 2017 July 1-ന് നിലവിൽ വന്നു. 101st Constitutional Amendment Act, 2016 വഴി. ഇത് ഒരു indirect tax ആണ്.",
+     "w": [
+      "GST was not in force in 2016; only the amendment was passed that year.",
+      "",
+      "GST had already started six months before this date.",
+      "GST started on 1 July 2017, not on Independence Day."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Constitution",
+     "q": "How many Fundamental Duties are there in the Indian Constitution at present?",
+     "o": [
+      "10",
+      "12",
+      "11",
+      "6"
+     ],
+     "a": 2,
+     "e": "There are 11 Fundamental Duties in Article 51A (Part IV-A). Ten were added by the 42nd Amendment (1976) on the Swaran Singh Committee's advice; the 11th (education of children aged 6–14) was added by the 86th Amendment (2002).",
+     "ml": "Article 51A-യിൽ 11 Fundamental Duties. 42nd Amendment (1976) 10 എണ്ണം ചേർത്തു; 86th Amendment (2002) 11-ാമത്തേത് ചേർത്തു.",
+     "w": [
+      "10 was the number in 1976; the 86th Amendment added one more.",
+      "There are 11, not 12.",
+      "",
+      "6 is the number of Fundamental Rights, not Duties."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "title": "Daily mock",
