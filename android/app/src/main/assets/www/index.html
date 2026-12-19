@@ -919,7 +919,7 @@ function answer(i){
   const btns=$('quiz').querySelectorAll('.opt');
   btns.forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('right');else if(k===i)b.classList.add('wrong')});
   if(i===-1){score.sk++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);mkWrong(q.id)}
-  else{st.stats[q.s].a++;if(ok){score.c++;st.stats[q.s].c++;mkRight(q.id)}else{score.w++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);mkWrong(q.id)}}
+  else{st.stats[q.s]=st.stats[q.s]||{a:0,c:0};st.stats[q.s].a++;if(ok){score.c++;st.stats[q.s].c++;mkRight(q.id)}else{score.w++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);mkWrong(q.id)}}
   save();
   const head=i===-1?'Skipped. Here is how to solve it:':ok?'Correct! Well done.':'Not this time. Here is how to solve it:';
   $('after').innerHTML=`<div class="note explain"><b>${head}</b>Answer: <span class="mark">${'ABCD'[q.a]}. ${ot(q,q.a)}</span><br>${esc(q.e)}</div>`;
@@ -2417,6 +2417,13 @@ getData('pyq.json').then(r=>r.json()).then(d=>{PYQP=(d&&d.papers)||{};
   try{drawAudio()}catch(e){}try{drawPX()}catch(e){}}).catch(()=>{});
 getData('indiamap.json').then(r=>r.json()).then(d=>{if(d&&d.states&&Array.isArray(d.places)){IMAP=d;try{drawPX()}catch(e){}}}).catch(()=>{});
 {const _dq=drawQ;drawQ=function(){const r=_dq.apply(this,arguments);try{const q=set[qi];if(q&&q.src){const t=document.querySelector('#quiz .qtop');if(t)t.insertAdjacentHTML('afterend',`<p class="small" style="margin:6px 0 0;color:#1d4ed8">📝 Real past question: ${esc(q.src)}${q.short?' (shortened)':''}</p>`)}}catch(e){}return r}}
+/* a daily mock or evening test that is closed half way opens again at the same question (same day only) */
+{const qrKey=c=>c?(c.dm?'dm:'+c.dm:c.evening?'ev:'+c.evening:null):null;
+ const _sqR=startQuiz;startQuiz=function(list,keep,ctx){const k=qrKey(ctx),r=st.qRun;
+  if(k&&r&&r.k===k&&r.d===dkey&&Array.isArray(r.ids)&&r.qi>0&&r.qi<r.ids.length){const L=r.ids.map(id=>Q.find(q=>q.id===id));
+   if(L.every(Boolean)){qctx=ctx;set=L;qi=r.qi;score=Object.assign({c:0,w:0,sk:0},r.score||{});drawQ();return}}
+  const out=_sqR.apply(this,arguments);try{if(k&&set.length){st.qRun={k,d:dkey,ids:set.map(q=>q.id),qi:0,score:{c:0,w:0,sk:0}};save()}}catch(e){}return out};
+ const _dqR=drawQ;drawQ=function(){try{const r=st.qRun;if(r&&qctx&&qrKey(qctx)===r.k){if(qi>=set.length)st.qRun=null;else{r.qi=qi;r.score=Object.assign({},score)}save()}}catch(e){}return _dqR.apply(this,arguments)}}
 const MK={park:['National parks','national park'],dam:['Dams','dam'],river:['Rivers','river'],lake:['Lakes','lake'],capital:['Capitals','capital']};
 function mapAsk(p){return p.k==='river'?`Where does it rise? <b>${esc(p.n)}</b> (river)`:p.k==='capital'?`Whose capital is it? <b>${esc(p.n)}</b>`:`Where is it? <b>${esc(p.n)}</b> (${MK[p.k][1]})`}
 function mapNext(){const P=IMAP.places.filter(p=>mapKind==='all'||p.k===mapKind);const F=P.filter(p=>!mapLast.includes(p.n));const L=F.length?F:P;mapQ=L[Math.floor(Math.random()*L.length)];mapLast=[mapQ.n].concat(mapLast).slice(0,15);mapAns=null}
