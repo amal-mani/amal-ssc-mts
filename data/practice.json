@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "days": [
+  {
+   "date": "2026-12-21",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Speed with stoppages",
+     "q": "Without stoppages, a bus runs at 60 km/h. Including stoppages, its average speed is 45 km/h. For how many minutes does the bus stop per hour?",
+     "o": [
+      "12 minutes",
+      "15 minutes",
+      "20 minutes",
+      "25 minutes"
+     ],
+     "a": 1,
+     "e": "Distance lost per hour because of stoppages = 60 − 45 = 15 km. Time the bus would take to run 15 km at its real speed = 15/60 hour = 15 minutes. Formula: stoppage time per hour = (difference of speeds ÷ speed without stoppages) × 60 = (15/60) × 60 = 15 minutes.",
+     "ml": "Stoppage കാരണം ഓരോ hour-ലും നഷ്ടമാകുന്ന distance = 60 − 45 = 15 km. ഈ 15 km, 60 km/h speed-ൽ ഓടാൻ വേണ്ട time = 15/60 hour = 15 minutes. Formula: (speed difference ÷ speed without stoppage) × 60.",
+     "w": [
+      "12 minutes does not fit: in 12 minutes at 60 km/h the bus would lose only 12 km, not 15 km.",
+      "",
+      "20 minutes would cut 20 km per hour, giving 40 km/h, not 45 km/h.",
+      "25 minutes divides the lost 15 km by 45 instead of 60 and rounds wrongly; the correct working uses the speed without stoppages (60)."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Cost price from successive discounts",
+     "q": "A shopkeeper marks an article at ₹2,000 and gives two successive discounts of 10% and 15%. He still makes a profit of 2%. What is the cost price of the article?",
+     "o": [
+      "₹1,530",
+      "₹1,560",
+      "₹1,450",
+      "₹1,500"
+     ],
+     "a": 3,
+     "e": "SP after successive discounts = 2,000 × 90/100 × 85/100 = 2,000 × 0.9 × 0.85 = ₹1,530. Profit 2% means SP = CP × 102/100. So CP = 1,530 × 100/102 = ₹1,500. Check: 1,500 + 2% of 1,500 = 1,500 + 30 = 1,530.",
+     "ml": "Successive discounts-ന് ശേഷം SP = 2,000 × 0.9 × 0.85 = ₹1,530. 2% profit ഉള്ളതുകൊണ്ട് SP = CP × 102/100. അപ്പോൾ CP = 1,530 × 100/102 = ₹1,500. Check: 1,500-ന്റെ 2% = 30, 1,500 + 30 = 1,530.",
+     "w": [
+      "₹1,530 is the selling price after both discounts; the 2% profit has not been removed.",
+      "₹1,560 adds about 2% to the selling price instead of dividing the selling price by 1.02.",
+      "₹1,450 is too low: 2% profit on ₹1,450 gives a selling price of only ₹1,479.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Volume of cylinder",
+     "q": "A cylindrical water tank has a radius of 7 cm and a height of 20 cm. What is its volume? (Take π = 22/7)",
+     "o": [
+      "3,080 cm³",
+      "880 cm³",
+      "1,540 cm³",
+      "12,320 cm³"
+     ],
+     "a": 0,
+     "e": "Volume of a cylinder = πr²h = 22/7 × 7 × 7 × 20 = 22 × 7 × 20 = 3,080 cm³.",
+     "ml": "Cylinder-ന്റെ volume = πr²h. 22/7 × 7 × 7 × 20 = 22 × 7 × 20 = 3,080 cm³. (2πrh = 880 cm² എന്നത് curved surface area ആണ്, volume അല്ല.)",
+     "w": [
+      "",
+      "880 is the curved surface area (2πrh = 880 cm²), not the volume.",
+      "1,540 cm³ is only half of πr²h; nothing in the question halves the volume.",
+      "12,320 cm³ uses 14 cm (the diameter) as the radius."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "HCF word problem",
+     "q": "Three ropes of lengths 84 m, 126 m and 210 m are to be cut into pieces of equal length, with no rope left over. If each piece is as long as possible, how many pieces will there be in all?",
+     "o": [
+      "42",
+      "5",
+      "10",
+      "20"
+     ],
+     "a": 2,
+     "e": "The longest equal piece = HCF of 84, 126 and 210. 84 = 2² × 3 × 7, 126 = 2 × 3² × 7, 210 = 2 × 3 × 5 × 7. HCF = 2 × 3 × 7 = 42 m. Pieces = 84/42 + 126/42 + 210/42 = 2 + 3 + 5 = 10.",
+     "ml": "ഏറ്റവും നീളമുള്ള equal piece = 84, 126, 210-ന്റെ HCF = 42 m. Pieces എണ്ണം = 84/42 + 126/42 + 210/42 = 2 + 3 + 5 = 10.",
+     "w": [
+      "42 is the length of each piece in metres (the HCF), not the number of pieces.",
+      "5 counts only the pieces from the first two ropes (2 + 3); the 210 m rope gives 5 more.",
+      "",
+      "20 uses 21 m pieces; 21 is a common factor but not the highest one."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Unitary method",
+     "q": "15 workers earn ₹18,000 in 8 days. At the same daily rate, how much will 10 workers earn in 6 days?",
+     "o": [
+      "₹12,000",
+      "₹13,500",
+      "₹16,000",
+      "₹9,000"
+     ],
+     "a": 3,
+     "e": "One worker's wage for one day = 18,000 ÷ (15 × 8) = 18,000 ÷ 120 = ₹150. For 10 workers in 6 days = 10 × 6 × 150 = ₹9,000.",
+     "ml": "Unitary method: 1 worker-ന് 1 day-ന്റെ wage = 18,000 ÷ (15 × 8) = ₹150. 10 workers × 6 days × 150 = ₹9,000.",
+     "w": [
+      "₹12,000 changes only the number of workers (18,000 × 10/15) and forgets the days.",
+      "₹13,500 changes only the days (18,000 × 6/8) and forgets the workers.",
+      "₹16,000 turns the days ratio upside down (× 8/6 instead of × 6/8).",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction and distance",
+     "q": "Arun walks 4 km towards the north. He turns right and walks 8 km, then turns left and walks 2 km. How far is he from the starting point and in which direction?",
+     "o": [
+      "14 km, North-East",
+      "10 km, South-East",
+      "10 km, North-East",
+      "14 km, North"
+     ],
+     "a": 2,
+     "e": "Facing north, a right turn faces east; facing east, a left turn faces north again. Net movement: 4 + 2 = 6 km north and 8 km east. Distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km. He is to the north and east of the start, so North-East.",
+     "ml": "North-ലേക്ക് നടന്ന് right തിരിഞ്ഞാൽ east, പിന്നെ left തിരിഞ്ഞാൽ വീണ്ടും north. Net: 4 + 2 = 6 km north, 8 km east. Distance = √(6² + 8²) = √100 = 10 km, direction North-East.",
+     "w": [
+      "14 km adds 6 + 8; the shortest distance is the hypotenuse, √(6² + 8²) = 10 km.",
+      "The distance is right, but Arun has moved 6 km north of the start, so the direction is North-East, not South-East.",
+      "",
+      "14 km is the total distance walked (4 + 8 + 2), and he is also 8 km to the east, so not due north."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Letter-number series",
+     "q": "Find the next term: A1, D4, G9, J16, ?",
+     "o": [
+      "M25",
+      "L25",
+      "M24",
+      "N25"
+     ],
+     "a": 0,
+     "e": "Letters: A(1) → D(4) → G(7) → J(10) → M(13), each +3. Numbers: 1, 4, 9, 16, 25 are the squares 1², 2², 3², 4², 5². Next term = M25.",
+     "ml": "Letters ഓരോന്നും +3: A → D → G → J → M. Numbers squares ആണ്: 1², 2², 3², 4², 5² = 25. ഉത്തരം M25.",
+     "w": [
+      "",
+      "L comes from a +2 gap; every letter moves +3 (J → M).",
+      "24 does not fit: the numbers are squares 1², 2², 3², 4², so next is 5² = 25.",
+      "N comes from a +4 gap; the letter gap is always +3."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Cause and effect",
+     "q": "Statement I: The prices of vegetables in the city have gone up sharply this week. Statement II: Heavy rains destroyed vegetable crops in the nearby villages last week. Which option is correct?",
+     "o": [
+      "Statement I is the cause and Statement II is its effect",
+      "Statement II is the cause and Statement I is its effect",
+      "Both statements are independent causes",
+      "Both statements are effects of some common cause"
+     ],
+     "a": 1,
+     "e": "Heavy rain destroyed crops last week (Statement II). This cut the supply of vegetables reaching the city, so prices rose this week (Statement I). The earlier event (II) is the cause and the later one (I) is the effect.",
+     "ml": "കഴിഞ്ഞ ആഴ്ച മഴ കൃഷി നശിപ്പിച്ചു (Statement II) → city-യിലേക്ക് പച്ചക്കറി supply കുറഞ്ഞു → ഈ ആഴ്ച വില കൂടി (Statement I). അതുകൊണ്ട് II cause, I effect.",
+     "w": [
+      "High prices in the city cannot destroy crops; the order of cause and effect is reversed.",
+      "",
+      "The two are linked: crop loss reduces supply, which pushes prices up.",
+      "Rain is itself stated in Statement II; Statement I follows from it, so they are not two effects of a third cause."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Ranking from both ends",
+     "q": "In a row of students, Ravi is 12th from the left end and Mohan is 18th from the right end. When they interchange their positions, Ravi becomes 22nd from the left end. How many students are in the row?",
+     "o": [
+      "38",
+      "40",
+      "41",
+      "39"
+     ],
+     "a": 3,
+     "e": "After the interchange, Ravi stands in Mohan's old place, which is 18th from the right. That same place is now 22nd from the left. Total = position from left + position from right − 1 = 22 + 18 − 1 = 39.",
+     "ml": "Interchange കഴിഞ്ഞ് Ravi, Mohan-ന്റെ പഴയ സ്ഥാനത്താണ്: right-ൽ നിന്ന് 18th, left-ൽ നിന്ന് 22nd. Total = 22 + 18 − 1 = 39.",
+     "w": [
+      "38 subtracts 2 instead of 1; only Ravi's own place is counted twice.",
+      "40 adds 22 + 18 but forgets to subtract 1 for Ravi, who is counted from both ends.",
+      "41 adds 1 instead of subtracting it.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Digit arrangement",
+     "q": "If the digits of the number 3856297 are arranged in ascending order, how many digits will remain in the same position?",
+     "o": [
+      "1",
+      "3",
+      "2",
+      "0"
+     ],
+     "a": 2,
+     "e": "Original: 3 8 5 6 2 9 7. Ascending: 2 3 5 6 7 8 9. Compare place by place: 3/2, 8/3, 5/5 ✓, 6/6 ✓, 2/7, 9/8, 7/9. Two digits (5 and 6) stay in the same position.",
+     "ml": "Number: 3 8 5 6 2 9 7. Ascending order: 2 3 5 6 7 8 9. ഓരോ place-ഉം compare ചെയ്താൽ 5-ഉം 6-ഉം മാത്രം അതേ സ്ഥാനത്ത്. ഉത്തരം 2.",
+     "w": [
+      "Only one is too few: both 5 (3rd place) and 6 (4th place) stay where they are.",
+      "3 is too many: apart from 5 and 6, every digit moves.",
+      "",
+      "0 is wrong: 5 and 6 keep their places."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonym in context",
+     "q": "Choose the word OPPOSITE in meaning to the word in capitals: The notice was so AMBIGUOUS that people understood it in different ways.",
+     "o": [
+      "Explicit",
+      "Unclear",
+      "Brief",
+      "Formal"
+     ],
+     "a": 0,
+     "e": "Ambiguous means having more than one possible meaning, not clear. Its opposite is explicit: stated clearly, leaving no doubt. The sentence context (people understood it differently) confirms the meaning of 'ambiguous'.",
+     "ml": "Ambiguous = ഒന്നിൽ കൂടുതൽ അർത്ഥം വരാവുന്ന, വ്യക്തമല്ലാത്ത. Opposite = Explicit (വ്യക്തമായി പറഞ്ഞത്). Unclear എന്നത് synonym ആണ്.",
+     "w": [
+      "",
+      "Unclear is a synonym of ambiguous, not its opposite.",
+      "Brief is about length; a short notice can still be ambiguous.",
+      "Formal is about style or tone, not about how clear the meaning is."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Spelling error",
+     "q": "Find the misspelt word in the sentence: The commitee will announce its decision tomorrow.",
+     "o": [
+      "announce",
+      "commitee",
+      "decision",
+      "tomorrow"
+     ],
+     "a": 1,
+     "e": "The correct spelling is 'committee': double m, double t and double e (c-o-m-m-i-t-t-e-e). 'Commitee' misses one t.",
+     "ml": "ശരിയായ spelling 'committee' ആണ്: double m, double t, double e. 'Commitee'-യിൽ ഒരു t കുറവാണ്.",
+     "w": [
+      "Announce is spelt correctly.",
+      "",
+      "Decision is spelt correctly.",
+      "Tomorrow is spelt correctly (one m, double r)."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Sentence rearrangement",
+     "q": "Arrange the parts to form a meaningful sentence: P: was delayed by two hours  Q: the train to Chennai  R: because of  S: heavy fog on the tracks",
+     "o": [
+      "SPQR",
+      "PQSR",
+      "QPRS",
+      "RQPS"
+     ],
+     "a": 2,
+     "e": "Subject first: 'The train to Chennai' (Q), then the verb: 'was delayed by two hours' (P), then the reason: 'because of' (R) 'heavy fog on the tracks' (S). Sentence: The train to Chennai was delayed by two hours because of heavy fog on the tracks.",
+     "ml": "ആദ്യം subject (Q: The train to Chennai), പിന്നെ verb (P: was delayed by two hours), പിന്നെ കാരണം (R: because of + S: heavy fog on the tracks). Order = QPRS.",
+     "w": [
+      "SPQR starts with 'heavy fog on the tracks was delayed', which makes the fog the thing that was delayed.",
+      "PQSR begins with the verb 'was delayed' with no subject, and ends with a dangling 'because of'.",
+      "",
+      "RQPS reads 'because of the train to Chennai was delayed...', which is broken grammar."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Prepositional phrase",
+     "q": "Fill in the blank: ___ the heavy rain, the match was not cancelled.",
+     "o": [
+      "Because of",
+      "Instead of",
+      "In case of",
+      "In spite of"
+     ],
+     "a": 3,
+     "e": "The two parts contrast: heavy rain, yet the match went on. 'In spite of' (= despite) shows such a contrast. 'In spite of the heavy rain, the match was not cancelled.'",
+     "ml": "മഴ ഉണ്ടായിട്ടും match cancel ചെയ്തില്ല: ഇത് contrast ആണ്. Contrast കാണിക്കാൻ 'In spite of' (= despite, ഉണ്ടായിട്ടും) ഉപയോഗിക്കുന്നു.",
+     "w": [
+      "Because of gives a reason; rain would be a reason to cancel, not to go ahead.",
+      "Instead of means 'in place of', which does not fit the meaning.",
+      "In case of means 'if something happens'; the rain had already happened.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idiom meaning",
+     "q": "Choose the correct meaning of the idiom: To burn the midnight oil",
+     "o": [
+      "To work or study late into the night",
+      "To waste money on useless things",
+      "To start a quarrel",
+      "To lose one's temper"
+     ],
+     "a": 0,
+     "e": "'To burn the midnight oil' comes from the days of oil lamps: a person who kept the lamp burning at midnight was working or studying late. Example: Before the exam, Anu burnt the midnight oil.",
+     "ml": "'Burn the midnight oil' = രാത്രി വൈകിയും പഠിക്കുകയോ ജോലി ചെയ്യുകയോ ചെയ്യുക. പഴയ കാലത്ത് എണ്ണ വിളക്ക് അർധരാത്രി വരെ കത്തിച്ച് പഠിച്ചതിൽ നിന്നാണ് ഈ idiom.",
+     "w": [
+      "",
+      "Wasting money is 'to spend like water' or 'to squander', not this idiom.",
+      "Starting a quarrel is 'to pick a fight', not this idiom.",
+      "Losing one's temper is 'to fly off the handle', not this idiom."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Constitution articles",
+     "q": "Which Article of the Indian Constitution makes free and compulsory education a Fundamental Right for children aged 6 to 14 years?",
+     "o": [
+      "Article 45",
+      "Article 21A",
+      "Article 19",
+      "Article 24"
+     ],
+     "a": 1,
+     "e": "Article 21A was added by the 86th Constitutional Amendment Act, 2002. It makes free and compulsory education for all children aged 6 to 14 a Fundamental Right. The Right of Children to Free and Compulsory Education (RTE) Act, 2009 put it into effect from 1 April 2010.",
+     "ml": "Article 21A: 6 മുതൽ 14 വയസ്സ് വരെയുള്ള കുട്ടികൾക്ക് free and compulsory education ഒരു Fundamental Right. 86th Amendment (2002) വഴി ചേർത്തു; RTE Act 2009, 2010 ഏപ്രിൽ 1 മുതൽ നടപ്പായി.",
+     "w": [
+      "Article 45 is a Directive Principle; after 2002 it asks the State to provide early childhood care and education for children below 6.",
+      "",
+      "Article 19 guarantees freedoms such as speech and expression, not education.",
+      "Article 24 prohibits employing children below 14 in factories, mines and hazardous work."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "National parks",
+     "q": "Kaziranga National Park, famous for the one-horned rhinoceros, is in which state?",
+     "o": [
+      "West Bengal",
+      "Arunachal Pradesh",
+      "Meghalaya",
+      "Assam"
+     ],
+     "a": 3,
+     "e": "Kaziranga National Park is in Assam, on the banks of the Brahmaputra. It has the largest population of the Indian one-horned rhinoceros in the world and is a UNESCO World Heritage Site (1985).",
+     "ml": "Kaziranga National Park, Assam-ൽ Brahmaputra നദിയുടെ തീരത്താണ്. ലോകത്തിൽ ഏറ്റവും കൂടുതൽ one-horned rhinoceros (കാണ്ടാമൃഗം) ഇവിടെയാണ്. 1985-ൽ UNESCO World Heritage Site ആയി.",
+     "w": [
+      "West Bengal has Jaldapara, which also has rhinos, but Kaziranga is not there.",
+      "Arunachal Pradesh has Namdapha National Park, not Kaziranga.",
+      "Meghalaya has Nokrek and Balphakram National Parks, not Kaziranga.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Delhi Sultanate",
+     "q": "Which ruler of the Delhi Sultanate introduced market control reforms that fixed the prices of grain and other goods?",
+     "o": [
+      "Muhammad bin Tughlaq",
+      "Balban",
+      "Alauddin Khalji",
+      "Iltutmish"
+     ],
+     "a": 2,
+     "e": "Alauddin Khalji (ruled 1296–1316) fixed the prices of grain, cloth, horses and other goods, set up separate markets in Delhi, and appointed an officer, the Shahna-i-Mandi, to check that traders kept to the fixed prices. The aim was to keep a large army paid on a low salary.",
+     "ml": "Alauddin Khalji (1296–1316) ധാന്യം, തുണി, കുതിര തുടങ്ങിയവയുടെ വില fix ചെയ്തു. Market നോക്കാൻ Shahna-i-Mandi എന്ന officer-നെ വെച്ചു. വലിയ army-യെ കുറഞ്ഞ ശമ്പളത്തിൽ നിലനിർത്താനായിരുന്നു ഇത്.",
+     "w": [
+      "Muhammad bin Tughlaq is known for token currency and moving the capital to Daulatabad.",
+      "Balban is known for his strict theory of kingship and court customs such as sijda and paibos.",
+      "",
+      "Iltutmish is known for the iqta system and the silver tanka and copper jital coins."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Vitamins and deficiency diseases",
+     "q": "Deficiency of which vitamin causes scurvy, with bleeding gums as a common sign?",
+     "o": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin B1"
+     ],
+     "a": 1,
+     "e": "Scurvy is caused by lack of Vitamin C (ascorbic acid). Signs include bleeding and swollen gums and slow healing of wounds. Citrus fruits such as orange, lemon and amla are rich sources of Vitamin C.",
+     "ml": "Vitamin C (ascorbic acid) കുറഞ്ഞാൽ scurvy വരും: മോണയിൽ നിന്ന് രക്തം വരുക, മുറിവ് ഉണങ്ങാൻ താമസം. ഓറഞ്ച്, നാരങ്ങ, നെല്ലിക്ക എന്നിവയിൽ Vitamin C ധാരാളം.",
+     "w": [
+      "Lack of Vitamin A causes night blindness.",
+      "",
+      "Lack of Vitamin D causes rickets in children.",
+      "Lack of Vitamin B1 (thiamine) causes beriberi."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Indian space missions",
+     "q": "Which is India's first space mission dedicated to studying the Sun?",
+     "o": [
+      "Aditya-L1",
+      "Mangalyaan",
+      "Chandrayaan-3",
+      "Gaganyaan"
+     ],
+     "a": 0,
+     "e": "Aditya-L1 was launched by ISRO on 2 September 2023 on a PSLV rocket from Sriharikota. On 6 January 2024 it reached a halo orbit around Lagrange point 1 (L1), about 1.5 million km from Earth, from where it watches the Sun without being blocked by the Earth.",
+     "ml": "Aditya-L1 ആണ് Sun-നെ പഠിക്കാനുള്ള ഇന്ത്യയുടെ ആദ്യ mission. 2023 സെപ്റ്റംബർ 2-ന് PSLV-ൽ launch ചെയ്തു; 2024 ജനുവരി 6-ന് ഭൂമിയിൽ നിന്ന് ഏകദേശം 15 ലക്ഷം km അകലെ L1 point-ൽ എത്തി.",
+     "w": [
+      "",
+      "Mangalyaan (Mars Orbiter Mission, 2013) was India's first mission to Mars.",
+      "Chandrayaan-3 (2023) was a Moon mission that landed near the lunar south pole.",
+      "Gaganyaan is India's human spaceflight programme, not a solar mission."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "title": "Daily mock",
