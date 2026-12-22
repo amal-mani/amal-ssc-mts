@@ -1503,7 +1503,12 @@ function fmClose(){try{clearInterval(fmTick);if(fm)st.fmRun=fm;save();keepOn(fal
 {const _fdC=fmDraw;fmDraw=function(){const r=_fdC.apply(this,arguments);try{const t=document.querySelector('#simBox .simTop');if(t&&!$('smClose')){const c=document.createElement('button');c.id='smClose';c.type='button';c.className='btn ghost';c.style.cssText='padding:4px 12px;margin-left:auto';c.textContent='✕ Close';c.title='Close the mock. Your answers are kept.';c.onclick=()=>{
    let a=$('smCloseAsk');if(a){a.remove();return}a=document.createElement('div');a.id='smCloseAsk';a.className='note';a.style.cssText='margin:10px 16px;border-left:4px solid #a16207';
    a.innerHTML='<b>Close the mock?</b> Your answers are saved. The timer keeps running, like in the real exam. To come back, open the <b>Full mock</b> tab and tap <b>Continue mock</b>.<div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px"><button class="btn" type="button" id="smCloseYes">Close</button><button class="btn ghost" type="button" id="smCloseNo">Keep going</button></div>';
-   t.insertAdjacentElement('afterend',a);$('smCloseYes').onclick=fmClose;$('smCloseNo').onclick=()=>a.remove()};t.appendChild(c)}}catch(e){}return r}}
+   t.insertAdjacentElement('afterend',a);$('smCloseYes').onclick=fmClose;$('smCloseNo').onclick=()=>a.remove()};t.appendChild(c)}
+   if(t&&!$('smFin')){const f=document.createElement('button');f.id='smFin';f.type='button';f.className='btn';f.style.cssText='padding:4px 12px;margin-left:8px';f.textContent='🏁 Finish mock';f.onclick=()=>{
+    let a=$('smFinAsk');if(a){a.remove();return}const last=fm.si+1>=fm.sessions.length;a=document.createElement('div');a.id='smFinAsk';a.className='note';a.style.cssText='margin:10px 16px;border-left:4px solid #15803d';
+    a.innerHTML=`<b>Finish the mock now and see your result?</b> ${last?'Questions you left blank count as not answered.':'Session 2 has not been taken: it will count as all blank (0 marks).'}<div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px"><button class="btn" type="button" id="smFinYes">Finish and see result</button><button class="btn ghost" type="button" id="smFinNo">Keep going</button></div>`;
+    t.insertAdjacentElement('afterend',a);$('smFinYes').onclick=()=>{try{clearInterval(fmTick);fm.used[fm.sessions[fm.si]]=Math.round((Date.now()-(fm.sessStart||Date.now()))/60000)}catch(e){}fmFinish()};$('smFinNo').onclick=()=>a.remove()};t.appendChild(f)}
+  }catch(e){}return r}}
 function fmSubmitSession(timeUp){clearInterval(fmTick);fm.used[fm.sessions[fm.si]]=Math.round((Date.now()-fm.sessStart)/60000);
   if(fm.si+1<fm.sessions.length){fm.si++;fm.end=null;fm.gapAt=Date.now();st.fmRun=fm;save();fmSession();try{s2Note(timeUp)}catch(e){}}else fmFinish()}
 function s2Note(timeUp){const b=$('simBox');if(!b)return;const n=document.createElement('div');n.className='note';n.style.cssText='margin:10px 16px;border-left:4px solid #b91c1c';n.innerHTML=`<b>${timeUp===true?'Time up for Session 1. ':'Session 1 submitted. '}Session 2 has started.</b> General Awareness + English: <b>−1 for every wrong answer</b>, so answer only when you can cut out at least two options.`;const t=b.querySelector('.simTop');if(t)t.insertAdjacentElement('afterend',n);else b.prepend(n)}
@@ -1519,10 +1524,17 @@ function fmFinish(){const r={id:'fm'+Date.now(),date:dkey,kind:fm.kind,title:fm.
   {const S=ssSplit(r);st.myMocks.push(fm.kind==='full'?{date:dkey,name:fm.title,type:'Full mock',score:S.s2,max:150,s1:S.s1,detail:`Session 2 (rank): ${S.s2}/150 · Session 1: ${S.s1}/120 ${S.s1>=S1PASS?'✓ pass':'✗ below pass'}`,attempt:'first',source:'App',fid:r.id}:{date:dkey,name:fm.title,type:fm.kind==='s1'?'Session 1 test':'Sectional',subject:fm.parts[0].s,score:r.score,max:r.max,attempt:'first',source:'App'})}
   st.fmRun=null;fm=null;save();keepOn(false);const b=$('simBox');if(b)b.hidden=true;
   location.hash='exam';const nb=document.querySelector('nav button[data-tab=exam]');if(nb)nb.click();drawExam(true);try{drawMocks()}catch(e){}refreshAll()}
+/* pass or not, in one line at the top of a full mock's result */
+function ssVerdict(S){const T=+st.target2||0;let c,t;
+  if(S.s1<S1PASS){c='#b91c1c';t=`❌ Not passed: Session 1 is ${S.s1} / 120, below the pass mark of ${S1PASS}.`}
+  else if(T&&S.s2>=T){c='#15803d';t=`✅ Passed: Session 1 cleared (${S.s1} / 120) and Session 2 reached your target (${S.s2} / 150, target ${T}).`}
+  else if(T){c='#a16207';t=`⚠️ Session 1 passed (${S.s1} / 120), but Session 2 is ${S.s2} / 150, below your target of ${T}: ${T-S.s2} more marks needed.`}
+  else{c='#15803d';t=`✅ Session 1 passed (${S.s1} / 120). Session 2 (${S.s2} / 150) decides your rank. Set a Session 2 target on the Full mock page to see pass or not for it too.`}
+  return `<p style="font-size:1.1rem;font-weight:700;color:${c};margin:6px 0 12px">${t}</p>`}
 function ssSplit(r){const P=r&&r.parts||[],a=P.filter(p=>p.sess===1),b=P.filter(p=>p.sess===2);return{s1:a.reduce((x,p)=>x+p.score,0),m1:a.reduce((x,p)=>x+p.max,0),s2:b.reduce((x,p)=>x+p.score,0),m2:b.reduce((x,p)=>x+p.max,0)}}
 const S1PASS=24;
 function ssHTML(r){const S=ssSplit(r);if(!S.m1||!S.m2)return `<p class="result">${r.score} / ${r.max}</p>`;const ok=S.s1>=S1PASS;
-  return `<div class="ssWrap"><div class="ssBig" style="--c:#a16207"><span class="k">Session 2 · decides your rank</span><b>${S.s2} <small>/ 150</small></b><span class="small">GA + English</span></div><div class="ssBig" style="--c:${ok?'#15803d':'#b91c1c'}"><span class="k">Session 1 · only has to pass</span><b>${S.s1} <small>/ 120</small></b><span class="small">${ok?'✓ Passed (need '+S1PASS+')':'✗ Below the pass mark ('+S1PASS+')'}</span></div></div>`}
+  return ssVerdict(S)+`<div class="ssWrap"><div class="ssBig" style="--c:#a16207"><span class="k">Session 2 · decides your rank</span><b>${S.s2} <small>/ 150</small></b><span class="small">GA + English</span></div><div class="ssBig" style="--c:${ok?'#15803d':'#b91c1c'}"><span class="k">Session 1 · only has to pass</span><b>${S.s1} <small>/ 120</small></b><span class="small">${ok?'✓ Passed (need '+S1PASS+')':'✗ Below the pass mark ('+S1PASS+')'}</span></div></div>`}
 function guessAdvice(r){const g=r.guess,t=[];
   if(r.blank1)t.push(`You left <b>${r.blank1}</b> question${r.blank1===1?'':'s'} blank in Session 1. There is no negative marking there, so that is up to <b>${r.blank1*3} free marks</b> lost. Always answer every Session 1 question.`);
   if(r.neg)t.push(`Wrong answers in Session 2 cost you <b>−${r.neg}</b> marks.`);
