@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "days": [
+  {
+   "date": "2026-12-22",
+   "title": "Daily mock",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Percentage of a percentage",
+     "q": "What is 20% of 35% of 4,000?",
+     "o": [
+      "280",
+      "1,400",
+      "2,200",
+      "800"
+     ],
+     "a": 0,
+     "e": "First find 35% of 4,000 = 4,000 × 35/100 = 1,400. Then 20% of 1,400 = 1,400 × 20/100 = 280. Shortcut: 4,000 × 0.20 × 0.35 = 4,000 × 0.07 = 280.",
+     "ml": "ആദ്യം 4,000-ന്റെ 35% = 1,400. പിന്നെ 1,400-ന്റെ 20% = 280. Shortcut: 4,000 × 0.20 × 0.35 = 4,000 × 0.07 = 280. Percentage of a percentage-ൽ രണ്ട് percentage-ഉം multiply ചെയ്താൽ മതി.",
+     "w": [
+      "",
+      "1,400 is only 35% of 4,000; the question then asks for 20% of that.",
+      "2,200 is 55% of 4,000; it adds 20% and 35% instead of multiplying them.",
+      "800 is only 20% of 4,000; the 35% step is left out."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio of salaries",
+     "q": "The salaries of A and B are in the ratio 3 : 5. If each of them gets an increment of ₹4,000, the ratio becomes 5 : 7. What is A's present salary?",
+     "o": [
+      "₹4,000",
+      "₹10,000",
+      "₹6,000",
+      "₹12,000"
+     ],
+     "a": 2,
+     "e": "Let the salaries be 3x and 5x. After the increment: (3x + 4,000)/(5x + 4,000) = 5/7. Cross-multiply: 21x + 28,000 = 25x + 20,000, so 4x = 8,000 and x = 2,000. A's salary = 3 × 2,000 = ₹6,000 (B = ₹10,000). Check: 10,000 : 14,000 = 5 : 7.",
+     "ml": "Salaries 3x, 5x എന്ന് എടുക്കുക. Increment-ന് ശേഷം (3x + 4,000) : (5x + 4,000) = 5 : 7. Cross-multiply: 21x + 28,000 = 25x + 20,000 → 4x = 8,000 → x = 2,000. A-യുടെ salary = 3 × 2,000 = ₹6,000. Check: 10,000 : 14,000 = 5 : 7.",
+     "w": [
+      "₹4,000 is only the increment amount, not A's salary.",
+      "₹10,000 is B's present salary (5 × 2,000), not A's.",
+      "",
+      "If A were ₹12,000, B would be ₹20,000; after the increment 16,000 : 24,000 = 2 : 3, not 5 : 7."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Area of path around a rectangle",
+     "q": "A rectangular garden is 30 m long and 20 m wide. A path 2.5 m wide runs all around it on the outside. What is the area of the path?",
+     "o": [
+      "250 m²",
+      "275 m²",
+      "875 m²",
+      "225 m²"
+     ],
+     "a": 1,
+     "e": "Outer length = 30 + 2 × 2.5 = 35 m; outer width = 20 + 2 × 2.5 = 25 m. Outer area = 35 × 25 = 875 m². Garden area = 30 × 20 = 600 m². Area of path = 875 − 600 = 275 m². Formula check: 2w(l + b + 2w) = 2 × 2.5 × (30 + 20 + 5) = 5 × 55 = 275 m².",
+     "ml": "Path പുറത്ത് ആയതുകൊണ്ട് ഓരോ side-ലും 2.5 m കൂടും: outer length = 35 m, outer width = 25 m. Outer area = 875 m², garden area = 600 m². Path area = 875 − 600 = 275 m².",
+     "w": [
+      "250 m² is 2 × 2.5 × (30 + 20); it leaves out the four corner squares (4 × 2.5 × 2.5 = 25 m²).",
+      "",
+      "875 m² is the whole outer area; the garden area (600 m²) has not been subtracted.",
+      "225 m² treats the path as lying inside the garden (600 − 25 × 15 = 225), but the path is outside."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Train crossing a pole and a platform",
+     "q": "A train crosses a pole in 12 seconds and a platform 300 m long in 27 seconds. What is the length of the train?",
+     "o": [
+      "200 m",
+      "300 m",
+      "180 m",
+      "240 m"
+     ],
+     "a": 3,
+     "e": "Let the train's length be L metres. Speed = L/12 (crossing a pole covers only its own length). Crossing the platform covers L + 300 in 27 s, so speed = (L + 300)/27. Equate: 27L = 12L + 3,600, so 15L = 3,600 and L = 240 m. Speed = 240/12 = 20 m/s = 72 km/h.",
+     "ml": "Pole cross ചെയ്യുമ്പോൾ train സ്വന്തം length (L) മാത്രം ഓടും; platform cross ചെയ്യുമ്പോൾ L + 300. Speed ഒന്നുതന്നെ: L/12 = (L + 300)/27 → 15L = 3,600 → L = 240 m. Extra 15 seconds-ൽ 300 m ഓടി, അതായത് speed 20 m/s.",
+     "w": [
+      "200 m gives speed 200/12 m/s; then the platform would take 500 ÷ 16.67 = 30 s, not 27 s.",
+      "300 m is the platform's length, not the train's.",
+      "180 m gives speed 15 m/s; the platform would then take 480/15 = 32 s, not 27 s.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage change in area",
+     "q": "The length of a rectangle is increased by 20% and its breadth is decreased by 10%. What is the percentage change in its area?",
+     "o": [
+      "Increases by 8%",
+      "Increases by 10%",
+      "Increases by 2%",
+      "Decreases by 8%"
+     ],
+     "a": 0,
+     "e": "New area = 1.20 × 0.90 = 1.08 times the old area, so the area increases by 8%. Formula: a + b + ab/100 = 20 + (−10) + (20 × −10)/100 = 10 − 2 = 8% increase.",
+     "ml": "New area = 1.20 × 0.90 = 1.08 times old area → 8% increase. Formula: a + b + ab/100 = 20 − 10 − 2 = 8%. Percentage-കൾ വെറുതെ കൂട്ടരുത്.",
+     "w": [
+      "",
+      "10% simply adds 20 and −10; it forgets the ab/100 term (−2).",
+      "2% only takes the ab/100 term and forgets a + b.",
+      "The area does not decrease: 1.2 × 0.9 = 1.08 is more than 1."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number analogy (two pairs)",
+     "q": "If 4 : 17 and 6 : 37 follow the same rule, then 7 : ?",
+     "o": [
+      "49",
+      "50",
+      "43",
+      "56"
+     ],
+     "a": 1,
+     "e": "Rule: second number = (first number)² + 1. 4² + 1 = 17, 6² + 1 = 37. So 7² + 1 = 49 + 1 = 50.",
+     "ml": "Rule: number-ന്റെ square + 1. 4² + 1 = 17, 6² + 1 = 37. അതുപോലെ 7² + 1 = 50.",
+     "w": [
+      "49 is only 7²; the rule adds 1 to the square.",
+      "",
+      "43 is 6² + 7, which does not fit 4 : 17 (4² + 4 = 20).",
+      "56 is 7 × 8; for 4 this rule would give 20, not 17."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd pair (cubes)",
+     "q": "Find the odd pair.",
+     "o": [
+      "3 : 27",
+      "4 : 64",
+      "6 : 206",
+      "5 : 125"
+     ],
+     "a": 2,
+     "e": "In each correct pair the second number is the cube of the first: 3³ = 27, 4³ = 64, 5³ = 125. But 6³ = 216, not 206, so 6 : 206 is the odd pair.",
+     "ml": "ഓരോ pair-ലും second number = first number-ന്റെ cube: 3³ = 27, 4³ = 64, 5³ = 125. പക്ഷേ 6³ = 216, 206 അല്ല. അതുകൊണ്ട് 6 : 206 ആണ് odd pair.",
+     "w": [
+      "3³ = 27, so this pair follows the cube rule.",
+      "4³ = 64, so this pair follows the cube rule.",
+      "",
+      "5³ = 125, so this pair follows the cube rule."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Word arrangement in dictionary order",
+     "q": "Arrange the words in dictionary order: 1. Plaster  2. Planet  3. Plastic  4. Planner  5. Plate",
+     "o": [
+      "2, 4, 3, 1, 5",
+      "4, 2, 1, 3, 5",
+      "2, 4, 1, 5, 3",
+      "2, 4, 1, 3, 5"
+     ],
+     "a": 3,
+     "e": "Planet and Planner share 'Plan'; the 5th letter is 'e' in Planet and 'n' in Planner, so Planet (2) comes first, then Planner (4). Plaster and Plastic share 'Plast'; 'e' comes before 'i', so Plaster (1) then Plastic (3). Plate has 't' as its 4th letter, which comes after 's' (Plas-) and 'n' (Plan-), so Plate (5) is last. Order: 2, 4, 1, 3, 5.",
+     "ml": "എല്ലാം 'Pla' കൊണ്ട് തുടങ്ങുന്നു; നാലാമത്തെ letter നോക്കുക: n (Planet, Planner), s (Plaster, Plastic), t (Plate). Planet-ൽ 'e', Planner-ൽ 'n' → Planet ആദ്യം. Plaster-ൽ 'e', Plastic-ൽ 'i' → Plaster ആദ്യം. ശരിയായ order: 2, 4, 1, 3, 5.",
+     "w": [
+      "Puts Plastic before Plaster, but in 'Plast-e' and 'Plast-i', 'e' comes before 'i'.",
+      "Puts Planner before Planet, but at the 5th letter 'e' (Planet) comes before 'n' (Planner).",
+      "Puts Plate before Plastic, but 's' (Plas-) comes before 't' (Plat-).",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coded equations (pattern)",
+     "q": "If 5 # 3 = 34 and 6 # 2 = 40, then what is 7 # 4?",
+     "o": [
+      "65",
+      "56",
+      "33",
+      "74"
+     ],
+     "a": 0,
+     "e": "Pattern: a # b = a² + b². 5² + 3² = 25 + 9 = 34; 6² + 2² = 36 + 4 = 40. So 7 # 4 = 49 + 16 = 65.",
+     "ml": "Pattern: a # b = a² + b². 25 + 9 = 34, 36 + 4 = 40. അതുകൊണ്ട് 7 # 4 = 49 + 16 = 65.",
+     "w": [
+      "",
+      "56 is 7 × 8 or 7² + 7; it does not fit 5 # 3 = 34.",
+      "33 is 7² − 4²; the pattern adds the squares, it does not subtract them.",
+      "74 is 7² + 5²; the second number is 4, so add 4² = 16, not 25."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Age-based blood relation",
+     "q": "Meena's father is 30 years older than Meena. Meena's mother is 4 years younger than her father. If Meena is 12 years old now, how old was her mother when Meena was born?",
+     "o": [
+      "30 years",
+      "26 years",
+      "38 years",
+      "22 years"
+     ],
+     "a": 1,
+     "e": "Father's age now = 12 + 30 = 42 years. Mother's age now = 42 − 4 = 38 years. When Meena was born (12 years ago), her mother was 38 − 12 = 26 years old. Quick way: mother is 30 − 4 = 26 years older than Meena.",
+     "ml": "Father-ന്റെ ഇപ്പോഴത്തെ age = 12 + 30 = 42. Mother = 42 − 4 = 38. Meena ജനിച്ചപ്പോൾ (12 years മുമ്പ്) mother-ന്റെ age = 38 − 12 = 26. Shortcut: mother Meena-യെക്കാൾ 30 − 4 = 26 years മൂത്തത്.",
+     "w": [
+      "30 years is the father's age when Meena was born, not the mother's.",
+      "",
+      "38 years is the mother's age now, not when Meena was born.",
+      "22 years subtracts the 4 years twice (30 − 4 − 4)."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonym (single word)",
+     "q": "Choose the synonym of the word: ABUNDANT",
+     "o": [
+      "Scarce",
+      "Tiny",
+      "Plentiful",
+      "Empty"
+     ],
+     "a": 2,
+     "e": "Abundant means existing in large quantities, more than enough. Plentiful has the same meaning. Example: Kerala gets abundant (plentiful) rain in the monsoon.",
+     "ml": "Abundant = ധാരാളം, ആവശ്യത്തിലധികം. Plentiful-നും അതേ അർത്ഥം. ഉദാ: Monsoon-ൽ കേരളത്തിൽ abundant rain കിട്ടുന്നു.",
+     "w": [
+      "Scarce means not enough; it is the opposite (antonym) of abundant.",
+      "Tiny means very small in size, not large in quantity.",
+      "",
+      "Empty means containing nothing; it is close to the opposite of abundant."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Passive voice with a modal",
+     "q": "Change into passive voice: You must finish the work today.",
+     "o": [
+      "The work must have been finished by you today.",
+      "The work must be finish by you today.",
+      "The work should be finished by you today.",
+      "The work must be finished by you today."
+     ],
+     "a": 3,
+     "e": "With a modal, the passive form is: object + modal + be + past participle (V3) + by + subject. So 'must finish' becomes 'must be finished': The work must be finished by you today.",
+     "ml": "Modal ഉള്ള sentence-ന്റെ passive: object + modal + be + V3 + by + subject. 'must finish' → 'must be finished'. ശരിയായത്: The work must be finished by you today.",
+     "w": [
+      "'must have been finished' is the perfect form and refers to the past; the original sentence is about today.",
+      "'must be finish' uses the base verb; the passive needs the past participle 'finished'.",
+      "'should' changes the modal; in voice change the modal 'must' stays the same.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Conditional sentence",
+     "q": "Fill in the blank: If it rains tomorrow, we ______ the match.",
+     "o": [
+      "will cancel",
+      "would cancel",
+      "cancelled",
+      "would have cancelled"
+     ],
+     "a": 0,
+     "e": "This is a first conditional (a real possibility in the future): If + simple present, will + base verb. 'If it rains tomorrow, we will cancel the match.'",
+     "ml": "ഇത് first conditional ആണ് (future-ൽ സംഭവിക്കാവുന്നത്): If + simple present, will + base verb. 'If it rains tomorrow, we will cancel the match.'",
+     "w": [
+      "",
+      "'would cancel' belongs to the second conditional, which needs 'If it rained' (simple past).",
+      "'cancelled' is simple past; it does not match 'tomorrow' and 'If it rains'.",
+      "'would have cancelled' is the third conditional, used with 'If it had rained' for the past."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One word for a group (collective noun)",
+     "q": "Choose the correct collective noun: A ______ of ships.",
+     "o": [
+      "flock",
+      "fleet",
+      "herd",
+      "pack"
+     ],
+     "a": 1,
+     "e": "A group of ships is called a fleet. A flock is used for birds or sheep, a herd for cattle or elephants, and a pack for wolves or dogs.",
+     "ml": "Ships-ന്റെ group = fleet. Flock = birds/sheep, herd = cattle/elephants, pack = wolves/dogs.",
+     "w": [
+      "Flock is used for birds or sheep, not ships.",
+      "",
+      "Herd is used for cattle or elephants, not ships.",
+      "Pack is used for wolves or dogs, not ships."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Correct sentence",
+     "q": "Choose the grammatically correct sentence.",
+     "o": [
+      "Neither of the boys have done the homework.",
+      "One of my friend is a doctor.",
+      "Each of the students has a book.",
+      "The news are very good today."
+     ],
+     "a": 2,
+     "e": "'Each of + plural noun' takes a singular verb, so 'Each of the students has a book' is correct. 'Neither of' also takes a singular verb (has). 'One of' needs a plural noun (friends). 'News' is uncountable and singular (is).",
+     "ml": "'Each of + plural noun' കൂടെ singular verb വരും: 'Each of the students has a book' ശരി. 'Neither of' → has; 'One of my friends'; 'News' singular ആണ് → 'The news is'.",
+     "w": [
+      "'Neither of' takes a singular verb: it should be 'Neither of the boys has done the homework.'",
+      "After 'one of' the noun must be plural: 'One of my friends is a doctor.'",
+      "",
+      "'News' is singular: it should be 'The news is very good today.'"
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Rivers and dams",
+     "q": "The Bhakra Nangal Dam is built across which river?",
+     "o": [
+      "Beas",
+      "Ravi",
+      "Chenab",
+      "Sutlej"
+     ],
+     "a": 3,
+     "e": "The Bhakra Nangal Dam is built across the Sutlej river, on the border area of Himachal Pradesh and Punjab. Its reservoir is called Gobind Sagar.",
+     "ml": "Bhakra Nangal Dam Sutlej നദിക്ക് കുറുകെയാണ് (Himachal Pradesh–Punjab). ഇതിന്റെ reservoir-ന്റെ പേര് Gobind Sagar.",
+     "w": [
+      "The Pong Dam, not Bhakra Nangal, is on the Beas.",
+      "The Ranjit Sagar (Thein) Dam is on the Ravi, not Bhakra Nangal.",
+      "Dams like Salal and Baglihar are on the Chenab; Bhakra Nangal is not.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Governor-General and Viceroy",
+     "q": "Who was the first Viceroy of India?",
+     "o": [
+      "Lord Canning",
+      "Lord Dalhousie",
+      "Lord Curzon",
+      "Lord Mountbatten"
+     ],
+     "a": 0,
+     "e": "After the Revolt of 1857, the Government of India Act 1858 transferred power from the East India Company to the British Crown. Lord Canning, then Governor-General, became the first Viceroy of India in 1858.",
+     "ml": "1857-ലെ revolt-ന് ശേഷം Government of India Act 1858 പ്രകാരം ഭരണം British Crown-ന് കീഴിലായി. അന്നത്തെ Governor-General Lord Canning ഇന്ത്യയുടെ first Viceroy ആയി (1858).",
+     "w": [
+      "",
+      "Lord Dalhousie was Governor-General (1848–1856) before the title Viceroy began; he is known for the Doctrine of Lapse.",
+      "Lord Curzon was Viceroy from 1899 to 1905 and is known for the Partition of Bengal (1905).",
+      "Lord Mountbatten was the last Viceroy of British India (1947)."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Fundamental Rights",
+     "q": "Which Article of the Indian Constitution abolishes untouchability?",
+     "o": [
+      "Article 14",
+      "Article 17",
+      "Article 19",
+      "Article 21"
+     ],
+     "a": 1,
+     "e": "Article 17 abolishes untouchability and forbids its practice in any form; enforcing any disability arising from untouchability is an offence punishable by law. It is part of the Right to Equality (Articles 14–18).",
+     "ml": "Article 17 untouchability നിർത്തലാക്കുന്നു; ഏത് രൂപത്തിലും അത് ആചരിക്കുന്നത് ശിക്ഷാർഹമായ കുറ്റമാണ്. ഇത് Right to Equality (Articles 14–18)-ന്റെ ഭാഗമാണ്.",
+     "w": [
+      "Article 14 gives equality before the law and equal protection of the laws.",
+      "",
+      "Article 19 protects six freedoms, such as freedom of speech and expression.",
+      "Article 21 protects life and personal liberty."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Light and optics (mirrors)",
+     "q": "Which type of mirror do dentists use to see a large image of the teeth?",
+     "o": [
+      "Plane mirror",
+      "Convex mirror",
+      "Concave mirror",
+      "Cylindrical mirror"
+     ],
+     "a": 2,
+     "e": "A concave mirror gives an enlarged, upright image when the object is placed between its pole and focus. So dentists use concave mirrors to see bigger images of teeth. Concave mirrors are also used in shaving mirrors and torch reflectors.",
+     "ml": "Object pole-നും focus-നും ഇടയിൽ വെച്ചാൽ concave mirror വലുതും നേരെയുള്ളതുമായ image തരും. അതുകൊണ്ട് dentists concave mirror ഉപയോഗിക്കുന്നു. Shaving mirror, torch reflector എന്നിവയിലും concave mirror ആണ്.",
+     "w": [
+      "A plane mirror gives an image of the same size, not an enlarged one.",
+      "A convex mirror always gives a smaller image; it is used as a vehicle rear-view mirror.",
+      "",
+      "A cylindrical mirror is not the standard dental mirror; it distorts the image along one direction."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Indian festivals",
+     "q": "Bihu is the main festival of which state?",
+     "o": [
+      "West Bengal",
+      "Odisha",
+      "Manipur",
+      "Assam"
+     ],
+     "a": 3,
+     "e": "Bihu is the chief festival of Assam. It is celebrated three times a year: Bohag (Rongali) Bihu in April, Kati (Kongali) Bihu in October and Magh (Bhogali) Bihu in January. The Bihu dance is performed during Rongali Bihu.",
+     "ml": "Bihu Assam-ന്റെ പ്രധാന festival ആണ്. വർഷത്തിൽ മൂന്ന് Bihu: Rongali (Bohag) – April, Kongali (Kati) – October, Bhogali (Magh) – January. Rongali Bihu സമയത്താണ് Bihu dance.",
+     "w": [
+      "West Bengal's best-known festival is Durga Puja.",
+      "Odisha is known for Rath Yatra at Puri.",
+      "Manipur is known for festivals like Yaoshang and Lai Haraoba.",
+      ""
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "title": "Daily mock",
