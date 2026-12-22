@@ -1469,7 +1469,7 @@ function buildMock(kind,subj){const parts=kind==='full'?FULL:kind==='s1'?FULL.sl
   const sessions=[...new Set(P.map(p=>p.sess))],per=st.set.extra?60:45,mins=kind==='full'||kind==='s1'?per:Math.round(P[0].qs.length*(per/(P[0].sess===1?40:50)));
   return{kind,title:kind==='full'?'App full mock '+(st.fmHist.filter(r=>r.kind==='full').length+1):kind==='s1'?'Session 1 test '+(st.fmHist.filter(r=>r.kind==='s1').length+1):SL(subj)+' sectional mock',parts:P,sessions,si:0,mins,ans:{},mark:{},guess:{},vis:{},cur:{p:P.findIndex(p=>p.sess===sessions[0]),i:0},end:null,start:Date.now(),used:{}}}
 function fmStart(kind,subj){if(st.fmRun){fmResume();return}fm=buildMock(kind,subj);if(fm.parts.some(p=>!p.qs.length)){alert('Questions are still loading. Try again in a moment.');fm=null;return}st.fmRun=fm;fmSession();}
-function fmSession(){fm.end=Date.now()+fm.mins*60000;fm.sessStart=Date.now();fm.cur={p:fm.parts.findIndex(p=>p.sess===fm.sessions[fm.si]),i:0};save();fmOpen()}
+function fmSession(){st.fmRun=fm;fm.end=Date.now()+fm.mins*60000;fm.sessStart=Date.now();fm.cur={p:fm.parts.findIndex(p=>p.sess===fm.sessions[fm.si]),i:0};save();fmOpen()}
 function fmOpen(){let b=$('simBox');if(!b){b=document.createElement('div');b.id='simBox';document.body.appendChild(b)}b.hidden=false;keepOn(true);clearInterval(fmTick);fmTick=setInterval(fmTimer,1000);fmDraw()}
 const qk=(p,i)=>p+'-'+i;
 function fmResume(){fm=st.fmRun;if(!fm)return;if(!fm.end)fmGap('resume');else fmOpen()}
@@ -1495,8 +1495,8 @@ function fmDraw(){const b=$('simBox'),sess=fm.sessions[fm.si],ps=fm.parts.map((p
   $('smSub').onclick=()=>{const un=ps.reduce((a,x)=>a+x.p.qs.filter((_,j)=>fm.ans[qk(x.i,j)]==null).length,0);
    pxBox(`<h2>Submit ${fm.kind==='full'?'session '+sess:'test'}?</h2><p>${un} question${un===1?'':'s'} not answered.${!neg&&un?' <b>Session 1 has no negative marking: answer every question before you submit.</b>':''}</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" id="sbNo">Go back</button><button class="btn" id="sbYes">Submit</button></div>`);$('sbNo').onclick=pxClose;$('sbYes').onclick=()=>{pxClose();fmSubmitSession(false)}}}
 function fmSubmitSession(timeUp){clearInterval(fmTick);fm.used[fm.sessions[fm.si]]=Math.round((Date.now()-fm.sessStart)/60000);
-  if(fm.si+1<fm.sessions.length){fm.si++;fm.end=null;save();fmGap(timeUp)}else fmFinish()}
-function fmGap(timeUp){keepOn(false);let b=$('simBox');if(!b){b=document.createElement('div');b.id='simBox';document.body.appendChild(b)}b.hidden=false;b.innerHTML=`<div class="fwrap"><h2>${timeUp===true?'Time up for Session 1.':'Session 1 submitted.'}</h2><p>Session 2 (General Awareness + English) comes next. It has <b>−1 for every wrong answer</b>, so answer only when you can cut out at least two options.</p><button class="btn" id="s2Go">Start Session 2</button></div>`;$('s2Go').onclick=fmSession}
+  if(fm.si+1<fm.sessions.length){fm.si++;fm.end=null;fm.gapAt=Date.now();st.fmRun=fm;save();fmGap(timeUp)}else fmFinish()}
+function fmGap(timeUp){keepOn(false);let b=$('simBox');if(!b){b=document.createElement('div');b.id='simBox';document.body.appendChild(b)}b.hidden=false;b.innerHTML=`<div class="fwrap"><h2>${timeUp===true?'Time up for Session 1.':'Session 1 submitted.'}</h2><p>Session 2 (General Awareness + English) comes next. It has <b>−1 for every wrong answer</b>, so answer only when you can cut out at least two options.</p><p class="small">Session 1 is saved on this phone. If you need a break or the app closes, open the <b>Full mock</b> tab later and tap <b>Continue mock</b> (within 24 hours).</p><button class="btn" id="s2Go">Start Session 2</button></div>`;$('s2Go').onclick=fmSession}
 function fmFinish(){const r={id:'fm'+Date.now(),date:dkey,kind:fm.kind,title:fm.title,max:0,score:0,parts:[],guess:{n:0,c:0,w:0,net:0},blank1:0,neg:0,minutes:Object.values(fm.used).reduce((a,x)=>a+x,0)};
   fm.parts.forEach((P,pi)=>{const x={s:P.s,sess:P.sess,c:0,w:0,sk:0,score:0,max:P.qs.length*3};P.qs.forEach((q,j)=>{const k=qk(pi,j),a=fm.ans[k];
     if(a==null){x.sk++;if(P.sess===1)r.blank1++;rec(q,false,true)}else{const ok=a===q.a;if(ok){x.c++;x.score+=3}else{x.w++;if(P.sess===2){x.score-=1;r.neg++}}rec(q,ok,false);
@@ -3015,7 +3015,7 @@ drawPlusToday();drawSmart();
 function wakeRoute(){if(location.hash==='#wake'){const nb=document.querySelector('nav button[data-tab=myday]');if(nb)nb.click();if(!st.rtWake[dkey])setTimeout(wakeCheck,300)}}
 function drawCurTab(){const h=location.hash.slice(1);if(h==='exam')drawExam();else if(h==='myday')drawMyDay()}
 window.addEventListener('hashchange',()=>{wakeRoute();drawCurTab()});wakeRoute();
-if(st.fmRun){fm=st.fmRun;if(Date.now()>fm.end+6*3600e3){st.fmRun=null;fm=null;save()}}
+if(st.fmRun){fm=st.fmRun;/* between sessions end is empty: keep the mock for 24 hours after Session 1 so Session 2 can still be taken */const gone=fm.end?Date.now()>fm.end+6*3600e3:Date.now()>(fm.gapAt||fm.start||0)+24*3600e3;if(gone){st.fmRun=null;fm=null;save()}}
 if(st.focusRun&&st.focusRun.left>0)fLen=st.focusRun.len||25;
 drawCurTab();
 window.__mts={any:(a)=>any(a),startQuiz:(a,b,c)=>startQuiz(a,b,c),score:()=>({...score,n:set.length}),buildMock,bpSet:s=>bpSet(s),fixAfter,fixAuto,fixStart,GEN,fresh,smartSet,weakTopics,bank:()=>BANK,mockBlock,dmBlock,streak,dayStatus,targetMin};
