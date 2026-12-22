@@ -1472,7 +1472,7 @@ function fmStart(kind,subj){if(st.fmRun){fmResume();return}fm=buildMock(kind,sub
 function fmSession(){st.fmRun=fm;fm.end=Date.now()+fm.mins*60000;fm.sessStart=Date.now();fm.cur={p:fm.parts.findIndex(p=>p.sess===fm.sessions[fm.si]),i:0};save();fmOpen()}
 function fmOpen(){let b=$('simBox');if(!b){b=document.createElement('div');b.id='simBox';document.body.appendChild(b)}b.hidden=false;keepOn(true);clearInterval(fmTick);fmTick=setInterval(fmTimer,1000);fmDraw()}
 const qk=(p,i)=>p+'-'+i;
-function fmResume(){fm=st.fmRun;if(!fm)return;if(!fm.end)fmGap('resume');else fmOpen()}
+function fmResume(){fm=st.fmRun;if(!fm)return;if(!fm.end){fmSession();try{s2Note('resume')}catch(e){}}else fmOpen()}
 function fmTimer(){if(!fm||!fm.end)return;const left=Math.max(0,Math.round((fm.end-Date.now())/1000));const el=$('simTime');if(el){el.textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');el.classList.toggle('low',left<300)}if(left<=0)fmSubmitSession(true)}
 function fmDraw(){const b=$('simBox'),sess=fm.sessions[fm.si],ps=fm.parts.map((p,i)=>({p,i})).filter(x=>x.p.sess===sess),{p:pi,i:qi2}=fm.cur,P=fm.parts[pi],q=P.qs[qi2],k=qk(pi,qi2);fm.vis[k]=1;
   const neg=sess===2;
@@ -1493,9 +1493,14 @@ function fmDraw(){const b=$('simBox'),sess=fm.sessions[fm.si],ps=fm.parts.map((p
   $('smNext').onclick=nxt;$('smMark').onclick=()=>{fm.mark[k]=!fm.mark[k];nxt()};$('smClr').onclick=()=>{delete fm.ans[k];delete fm.guess[k];save();fmDraw()};
   $('smGuess').onchange=e=>{fm.guess[k]=e.target.checked;save()};$('smSay').onclick=()=>speak(q.q+'. '+q.o.map((o,j)=>'ABCD'[j]+': '+o).join('. '));
   $('smSub').onclick=()=>{const un=ps.reduce((a,x)=>a+x.p.qs.filter((_,j)=>fm.ans[qk(x.i,j)]==null).length,0);
-   pxBox(`<h2>Submit ${fm.kind==='full'?'session '+sess:'test'}?</h2><p>${un} question${un===1?'':'s'} not answered.${!neg&&un?' <b>Session 1 has no negative marking: answer every question before you submit.</b>':''}</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" id="sbNo">Go back</button><button class="btn" id="sbYes">Submit</button></div>`);$('sbNo').onclick=pxClose;$('sbYes').onclick=()=>{pxClose();fmSubmitSession(false)}}}
+   /* ask inside the mock screen itself (a pop-up could sit behind it), then go straight on */
+   if(!un){fmSubmitSession(false);return}
+   let a=$('smAsk');if(!a){a=document.createElement('div');a.id='smAsk';a.className='note';a.style.cssText='margin-top:10px;border-left:4px solid #b91c1c';$('smSub').insertAdjacentElement('afterend',a)}
+   a.innerHTML=`<b>${un} question${un===1?'':'s'} not answered.</b>${!neg?' Session 1 has no negative marking: answering every question is better.':''}<div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px"><button class="btn" id="sbYes">Submit${fm.kind==='full'&&fm.si+1<fm.sessions.length?' and start Session 2':''}</button><button class="btn ghost" id="sbNo">Go back</button></div>`;
+   $('sbYes').onclick=()=>fmSubmitSession(false);$('sbNo').onclick=()=>a.remove()}}
 function fmSubmitSession(timeUp){clearInterval(fmTick);fm.used[fm.sessions[fm.si]]=Math.round((Date.now()-fm.sessStart)/60000);
-  if(fm.si+1<fm.sessions.length){fm.si++;fm.end=null;fm.gapAt=Date.now();st.fmRun=fm;save();fmGap(timeUp)}else fmFinish()}
+  if(fm.si+1<fm.sessions.length){fm.si++;fm.end=null;fm.gapAt=Date.now();st.fmRun=fm;save();fmSession();try{s2Note(timeUp)}catch(e){}}else fmFinish()}
+function s2Note(timeUp){const b=$('simBox');if(!b)return;const n=document.createElement('div');n.className='note';n.style.cssText='margin:10px 16px;border-left:4px solid #b91c1c';n.innerHTML=`<b>${timeUp===true?'Time up for Session 1. ':'Session 1 submitted. '}Session 2 has started.</b> General Awareness + English: <b>−1 for every wrong answer</b>, so answer only when you can cut out at least two options.`;const t=b.querySelector('.simTop');if(t)t.insertAdjacentElement('afterend',n);else b.prepend(n)}
 function fmGap(timeUp){keepOn(false);let b=$('simBox');if(!b){b=document.createElement('div');b.id='simBox';document.body.appendChild(b)}b.hidden=false;b.innerHTML=`<div class="fwrap"><h2>${timeUp===true?'Time up for Session 1.':'Session 1 submitted.'}</h2><p>Session 2 (General Awareness + English) comes next. It has <b>−1 for every wrong answer</b>, so answer only when you can cut out at least two options.</p><p class="small">Session 1 is saved on this phone. If you need a break or the app closes, open the <b>Full mock</b> tab later and tap <b>Continue mock</b> (within 24 hours).</p><button class="btn" id="s2Go">Start Session 2</button></div>`;$('s2Go').onclick=fmSession}
 function fmFinish(){const r={id:'fm'+Date.now(),date:dkey,kind:fm.kind,title:fm.title,max:0,score:0,parts:[],guess:{n:0,c:0,w:0,net:0},blank1:0,neg:0,minutes:Object.values(fm.used).reduce((a,x)=>a+x,0)};
   fm.parts.forEach((P,pi)=>{const x={s:P.s,sess:P.sess,c:0,w:0,sk:0,score:0,max:P.qs.length*3};P.qs.forEach((q,j)=>{const k=qk(pi,j),a=fm.ans[k];
