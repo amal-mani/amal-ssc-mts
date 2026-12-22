@@ -489,7 +489,7 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
 <section id="practice" hidden>
   <div class="panel" style="margin-bottom:20px;border-top:4px solid #a16207"><h2>Today's mock</h2><p class="small" id="dmInfo" style="margin-top:-6px">Loading…</p><button class="btn" id="dmBtn" disabled>Start today's mock</button></div>
   <div id="smart"></div>
-  <div id="pxBox"></div>
+  <div id="pyqMap"></div>
   <h2>Practice questions</h2>
   <div class="chips" id="secs"></div>
   <div class="panel qcard" id="quiz"></div>
@@ -2450,7 +2450,7 @@ getData('indiamap.json').then(r=>r.json()).then(d=>{if(d&&d.states&&Array.isArra
 const MK={park:['National parks','national park'],dam:['Dams','dam'],river:['Rivers','river'],lake:['Lakes','lake'],capital:['Capitals','capital']};
 function mapAsk(p){return p.k==='river'?`Where does it rise? <b>${esc(p.n)}</b> (river)`:p.k==='capital'?`Whose capital is it? <b>${esc(p.n)}</b>`:`Where is it? <b>${esc(p.n)}</b> (${MK[p.k][1]})`}
 function mapNext(){const P=IMAP.places.filter(p=>mapKind==='all'||p.k===mapKind);const F=P.filter(p=>!mapLast.includes(p.n));const L=F.length?F:P;mapQ=L[Math.floor(Math.random()*L.length)];mapLast=[mapQ.n].concat(mapLast).slice(0,15);mapAns=null}
-function drawPX(){const el=$('pxBox');if(!el)return;let h='';
+function drawPX(){const el=$('pyqMap');if(!el)return;let h='';
   if(PYQ.length){const np=Object.keys(PYQP).length;const sub=['GA','English','Quant','Reasoning'].map(s=>[s,PYQ.filter(q=>q.s===s).length]).filter(x=>x[1]);
     h+=`<div class="panel" style="margin-bottom:20px;border-top:4px solid #1d4ed8"><h2>Past MTS questions</h2><p class="small" style="margin-top:-6px">${PYQ.length} real questions from ${np} papers of SSC MTS ${[...new Set(Object.values(PYQP).map(p=>String(p.date||'').slice(0,4)).filter(Boolean))].sort().join(' and ')}. Each class that has some also shows a 📝 button in Audio Schedule.</p><div class="chips" style="margin:0">${sub.map(([s,n])=>`<button class="chip" data-pxs="${s}">${esc(SL(s))} (${n})</button>`).join('')}<button class="chip" data-pxs="all">10 mixed</button></div></div>`}
   if(IMAP){const P=IMAP.places,cnt=k=>P.filter(p=>p.k===k).length,S=IMAP.states;

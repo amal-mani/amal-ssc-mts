@@ -18,10 +18,10 @@ R.planText=document.getElementById('plan').textContent.length;
 let abad=0;for(auWk=0;auWk<SCHED.length;auWk+=7){try{drawAudio()}catch(e){abad++;R.auErr=String(e)}}R.auWeekErrors=abad;auWk=null;drawAudio();
 R.auRows=document.querySelectorAll('#auDays li').length;
 R.evBtns=document.querySelectorAll('#auDays [data-ev]').length;R.newsRows=document.querySelectorAll('#auDays [data-au^="news:"]').length;{const nb=document.querySelector('#auDays [data-au^="news:"]');if(nb){nb.click();R.newsPlay=LS.list.length}}{const eb=document.querySelector('#auDays [data-ev]');if(eb){R.sm=[];window.AndroidApp={setStudying:v=>R.sm.push(v)};eb.click();R.evQuiz=!!document.querySelector('#quiz .qtop');R.evN=set.length;R.studyOn=R.sm.length>0&&R.sm[R.sm.length-1]>Date.now();qi=set.length;drawQ();R.studyOff=R.sm[R.sm.length-1]===0;delete window.AndroidApp}}
-try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.querySelectorAll('#pxBox [data-mst]').length;
- const t=document.querySelector('#pxBox [data-mst]');if(t){t.click();R.mapAnswered=!!document.querySelector('#pxBox [data-mnext]')}
- const lr=document.querySelector('#pxBox [data-mmode=learn]');if(lr){lr.click();const k=document.querySelector('#pxBox [data-mst=KL]');if(k){k.click();R.mapLearnKL=(document.querySelector('#pxBox h3')||{}).textContent||''}}
- const px=document.querySelector('#pxBox [data-pxs=GA]');if(px){px.click();R.pyqQuiz=!!document.querySelector('#quiz .qtop')&&/Real past question/.test(document.getElementById('quiz').textContent)}
+try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.querySelectorAll('#pyqMap [data-mst]').length;
+ const t=document.querySelector('#pyqMap [data-mst]');if(t){t.click();R.mapAnswered=!!document.querySelector('#pyqMap [data-mnext]')}
+ const lr=document.querySelector('#pyqMap [data-mmode=learn]');if(lr){lr.click();const k=document.querySelector('#pyqMap [data-mst=KL]');if(k){k.click();R.mapLearnKL=(document.querySelector('#pyqMap h3')||{}).textContent||''}}
+ const px=document.querySelector('#pyqMap [data-pxs=GA]');if(px){px.click();R.pyqQuiz=!!document.querySelector('#quiz .qtop')&&/Real past question/.test(document.getElementById('quiz').textContent)}
  R.pyqBtns=document.querySelectorAll('#auDays [data-pyq]').length;
 }catch(e){R.pxErr=String(e)}
 // on a plan day, the day's first class must be open (not Locked) even for a fresh start: R.auFirst = id of first class + whether it can play
@@ -29,6 +29,7 @@ try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.query
  if(dkey==='2026-12-16'){R.chain=[unlocked(findL('GA5')),(st.course.GA4=true,unlocked(findL('GA5')))];delete st.course.GA4}}
 const aid=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&TOP.lessons[l.id]&&TOP.lessons[l.id].story&&unlocked(l))[0]||{}).id;
 if(aid){auPlay([aid]);const k=LS.list.findIndex(x=>x.mark===aid);R.auList=LS.list.length;R.auBefore=!!st.course[aid];LS.i=k;lsBar();R.auPassed=k>0&&!R.auBefore&&!!st.course[aid]&&!!st.heard[aid];R.auId=aid;lsCmd('stop')}
+try{pxBox('<p>check</p>');const pb=document.getElementById('pxBox');R.popOk=!!pb&&!pb.closest('section[hidden]')&&!pb.closest('[hidden]');pxClose()}catch(e){R.popOk=false}
 try{R.dayFn=typeof dayCheck==='function'&&dayNow()===dkey;const SP=Storage.prototype,so=SP.setItem;SP.setItem=function(k,v){if(k==='amalMts')throw new Error('full');return so.call(this,k,v)};save();SP.setItem=so;R.saveWarn=!!document.getElementById('saveWarn')}catch(e){R.saveErr=String(e)}
 }catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
 `+html.slice(end);
@@ -60,6 +61,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
   if(day==='2026-12-15'&&(!R.auFirstOpen||(R.auDayLocked||[]).length))P.push(day+': restart day: classes Locked on a fresh start: '+(R.auDayLocked||[]).join(','));
   if(R.chain&&!(R.chain[0]===false&&R.chain[1]===true))P.push(day+': pass-to-unlock chain broken inside the new plan: '+JSON.stringify(R.chain));
+  if(!R.popOk)P.push(day+': pop-up box sits inside a hidden page, so it cannot be seen');
   if(!R.dayFn)P.push(day+': new-day check is missing or reads the wrong date');
   if(!R.saveWarn)P.push(day+': a failed save showed no warning'+(R.saveErr?': '+R.saveErr:''));
   if(R.sm&&!(R.studyOn&&R.studyOff))P.push(day+': test-in-progress mark for holding pop-ups was not set and cleared');
