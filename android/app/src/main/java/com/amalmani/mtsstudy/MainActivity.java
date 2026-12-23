@@ -101,6 +101,15 @@ public class MainActivity extends Activity {
     @Override
     protected void onStop() {
         super.onStop();
+        // a downloaded update installs now, while the app is off the screen, unless a class is playing
+        try {
+            final java.io.File f = Updater.readyFile;
+            if (f != null && f.exists() && Updater.silentOk(this) && !ListenService.isPlaying()) {
+                Updater.readyFile = null;
+                final android.content.Context ctx = getApplicationContext();
+                new Thread(() -> { try { Updater.install(ctx, f); } catch (Exception e) { } }).start();
+            }
+        } catch (Exception e) { }
         try {
             if (Build.VERSION.SDK_INT >= 27) { setShowWhenLocked(false); setTurnScreenOn(false); }
             else getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED | android.view.WindowManager.LayoutParams.FLAG_TURN_SCREEN_ON);
@@ -184,6 +193,15 @@ public class MainActivity extends Activity {
         public void setStudyBreak(int min) { StudyBreak.set(MainActivity.this, Math.max(0, Math.min(min, 180))); }
         @JavascriptInterface
         public void audioSync() { AudioPack.sync(MainActivity.this); }
+        /** natural voice of the audio classes: download these classes (comma list of ids) */
+        @JavascriptInterface
+        public void wantClasses(String ids) { ClassAudio.want(MainActivity.this, ids); }
+        /** that class's natural-voice parts with paths (JSON), or "" until all its files are here */
+        @JavascriptInterface
+        public String classParts(String id) { return ClassAudio.parts(MainActivity.this, id); }
+        /** "ready/asked" classes */
+        @JavascriptInterface
+        public String classStatus() { return ClassAudio.status; }
         /** "have/total" files of today's natural-voice pack, so the Listen screen can say it is still downloading. */
         @JavascriptInterface
         public String audioStatus() { return AudioPack.status; }
@@ -191,6 +209,13 @@ public class MainActivity extends Activity {
         public int version() {
             try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return 0; }
         }
+        /** auto-update (Amal, 23 Dec 2026): download the new version now; it installs by itself when he leaves the app and nothing plays */
+        @JavascriptInterface
+        public void updateLater(String url) { Updater.later(MainActivity.this, url); }
+        @JavascriptInterface
+        public boolean silentOk() { return Updater.silentOk(MainActivity.this); }
+        @JavascriptInterface
+        public boolean updateReady() { return Updater.readyFile != null; }
         @JavascriptInterface
         public void update(String url) {
             Updater.run(MainActivity.this, url, (pct, msg) -> runOnUiThread(() -> {

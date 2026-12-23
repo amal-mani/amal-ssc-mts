@@ -20,50 +20,89 @@ import java.net.URL;
 public class Updater extends BroadcastReceiver {
     interface Progress { void on(int pct, String msg); }
 
+    /** a downloaded update waiting to be installed when the app leaves the screen (auto-update) */
+    static volatile File readyFile = null;
+    private static volatile boolean busy = false;
+
+    /** true when Android lets this app update itself with no tap: Android 12+ and the app itself installed the last version */
+    static boolean silentOk(Context c) {
+        try {
+            if (Build.VERSION.SDK_INT < 31) return false;
+            String by = c.getPackageManager().getInstallSourceInfo(c.getPackageName()).getInstallingPackageName();
+            return c.getPackageName().equals(by);
+        } catch (Exception e) { return false; }
+    }
+
+    /** auto-update: download now in the background; MainActivity installs it when the app goes off the screen */
+    static void later(Activity a, String url) {
+        if (busy || readyFile != null) return;
+        busy = true;
+        new Thread(() -> {
+            try { readyFile = fetch(a, url, null); } catch (Exception e) { readyFile = null; } finally { busy = false; }
+        }).start();
+    }
+
+    private static File fetch(Context a, String url, Progress p) throws Exception {
+        if (!url.startsWith("https://github.com/amal-mani/amal-ssc-mts/releases/")) throw new Exception("bad link");
+        File f = new File(a.getCacheDir(), "update.apk");
+        HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+        c.setInstanceFollowRedirects(true);
+        c.setConnectTimeout(20000);
+        c.setReadTimeout(30000);
+        int code = c.getResponseCode();
+        for (int hop = 0; code >= 300 && code < 400 && hop < 4; hop++) {
+            String loc = c.getHeaderField("Location");
+            c.disconnect();
+            c = (HttpURLConnection) new URL(loc).openConnection();
+            c.setConnectTimeout(20000);
+            c.setReadTimeout(30000);
+            code = c.getResponseCode();
+        }
+        if (code != 200) throw new Exception("download error " + code);
+        long total = c.getContentLength(), got = 0;
+        int last = -1;
+        File tmp = new File(a.getCacheDir(), "update.apk.part");
+        try (InputStream in = c.getInputStream(); OutputStream out = new FileOutputStream(tmp)) {
+            byte[] b = new byte[65536];
+            int n;
+            while ((n = in.read(b)) > 0) {
+                out.write(b, 0, n);
+                got += n;
+                int pct = total > 0 ? (int) (got * 100 / total) : 0;
+                if (p != null && pct != last) { last = pct; p.on(pct, ""); }
+            }
+        }
+        if (total > 0 && tmp.length() != total) throw new Exception("download cut");
+        tmp.renameTo(f);
+        return f;
+    }
+
+    /** hand the apk to Android; with no tap when Android allows it (see silentOk) */
+    static void install(Context a, File f) throws Exception {
+        PackageInstaller pi = a.getPackageManager().getPackageInstaller();
+        PackageInstaller.SessionParams sp = new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
+        if (Build.VERSION.SDK_INT >= 31) sp.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED);
+        int id = pi.createSession(sp);
+        try (PackageInstaller.Session s = pi.openSession(id)) {
+            try (OutputStream out = s.openWrite("mts", 0, f.length()); InputStream in = new FileInputStream(f)) {
+                byte[] b = new byte[65536];
+                int n;
+                while ((n = in.read(b)) > 0) out.write(b, 0, n);
+                s.fsync(out);
+            }
+            int flags = PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= 31 ? PendingIntent.FLAG_MUTABLE : 0);
+            PendingIntent done = PendingIntent.getBroadcast(a, id, new Intent(a, Updater.class).setAction("com.amalmani.mtsstudy.INSTALLED"), flags);
+            s.commit(done.getIntentSender());
+        }
+    }
+
     static void run(Activity a, String url, Progress p) {
         new Thread(() -> {
             try {
-                if (!url.startsWith("https://github.com/amal-mani/amal-ssc-mts/releases/")) throw new Exception("bad link");
-                File f = new File(a.getCacheDir(), "update.apk");
-                HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
-                c.setInstanceFollowRedirects(true);
-                c.setConnectTimeout(20000);
-                c.setReadTimeout(30000);
-                int code = c.getResponseCode();
-                if (code >= 300 && code < 400) { // follow GitHub's redirect to the download server
-                    String loc = c.getHeaderField("Location");
-                    c.disconnect();
-                    c = (HttpURLConnection) new URL(loc).openConnection();
-                    code = c.getResponseCode();
-                }
-                if (code != 200) throw new Exception("download error " + code);
-                long total = c.getContentLength(), got = 0;
-                int last = -1;
-                try (InputStream in = c.getInputStream(); OutputStream out = new FileOutputStream(f)) {
-                    byte[] b = new byte[65536];
-                    int n;
-                    while ((n = in.read(b)) > 0) {
-                        out.write(b, 0, n);
-                        got += n;
-                        int pct = total > 0 ? (int) (got * 100 / total) : 0;
-                        if (pct != last) { last = pct; p.on(pct, ""); }
-                    }
-                }
+                if (readyFile != null && readyFile.exists()) { p.on(100, "installing"); install(a, readyFile); readyFile = null; return; }
+                File f0 = fetch(a, url, p);
                 p.on(100, "installing");
-                PackageInstaller pi = a.getPackageManager().getPackageInstaller();
-                PackageInstaller.SessionParams sp = new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
-                int id = pi.createSession(sp);
-                try (PackageInstaller.Session s = pi.openSession(id)) {
-                    try (OutputStream out = s.openWrite("mts", 0, f.length()); InputStream in = new FileInputStream(f)) {
-                        byte[] b = new byte[65536];
-                        int n;
-                        while ((n = in.read(b)) > 0) out.write(b, 0, n);
-                        s.fsync(out);
-                    }
-                    int flags = PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= 31 ? PendingIntent.FLAG_MUTABLE : 0);
-                    PendingIntent done = PendingIntent.getBroadcast(a, id, new Intent(a, Updater.class).setAction("com.amalmani.mtsstudy.INSTALLED"), flags);
-                    s.commit(done.getIntentSender());
-                }
+                install(a, f0);
             } catch (Exception e) {
                 p.on(-1, e.getMessage() == null ? "error" : e.getMessage());
             }

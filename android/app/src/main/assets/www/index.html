@@ -1628,6 +1628,29 @@ function lsArt(){try{for(let k=Math.min(LS.i,LS.list.length-1);k>=0;k--){const i
 /* audio stopping with the screen off: Android's battery saver can pause the app; one tap lets it play on */
 {const _da2=drawAudio;drawAudio=function(){const r=_da2.apply(this,arguments);try{const box=$('auDays');if(box&&window.AndroidApp&&AndroidApp.bgOk&&!AndroidApp.bgOk()&&!$('bgTip')){box.insertAdjacentHTML('beforebegin',`<div id="bgTip" class="note" style="border-left:4px solid #b45309;margin-bottom:10px"><b>Audio stops when the phone is in your pocket?</b> Android's battery saver is pausing the app. Tap the button and choose <b>Allow</b>, so classes keep playing with the screen off.<div style="margin-top:8px"><button class="btn" id="bgGo">Allow background play</button></div></div>`);$('bgGo').onclick=()=>{try{AndroidApp.askBg()}catch(e){}setTimeout(()=>{try{if(AndroidApp.bgOk()){const t=$('bgTip');if(t)t.remove()}}catch(e){}},4000)}}}catch(e){}return r}}
 
+/* ---------- Natural voice for every audio class (Amal, 23 Dec 2026: free voice, but natural) ----------
+   GitHub reads each class story with the free Microsoft Malayalam voice ('class-audio' release). The phone downloads
+   the next 10 classes he has not heard yet; a class whose files are here plays with that voice, not the phone's robot voice. */
+function auNextIds(){const out=[];try{for(const d of SCHED){for(const it of d.items){const l=it.l;if(!l||l.t==='Mock'||!TOP.lessons[l.id]||!TOP.lessons[l.id].story||st.heard[l.id])continue;if(!out.includes(l.id))out.push(l.id);if(out.length>=10)return out}}}catch(e){}return out}
+let _wantKey='',_wantAt=0;
+function auWant(){try{if(!(window.AndroidApp&&AndroidApp.wantClasses))return;const ids=auNextIds().join(',');if(!ids)return;if(ids===_wantKey&&Date.now()-_wantAt<20*60000)return;_wantKey=ids;_wantAt=Date.now();AndroidApp.wantClasses(ids)}catch(e){}}
+{const _aiN=auItems;auItems=function(l,P){const L=_aiN.apply(this,arguments);try{if(L.length&&!L.some(x=>x.files)&&window.AndroidApp&&AndroidApp.classParts){const fp=AndroidApp.classParts(l.id);if(fp){const n=TOP.lessons[l.id];const first=Object.assign(lsItem(TNAME[l.t]+': '+l.title,String(n.story||'').replace(/\s+/g,' ')),{files:fp,art:L[0].art,artU:L[0].artU});return [first,L[L.length-1]]}}}catch(e){}return L}}
+{const _daN=drawAudio;drawAudio=function(){const r=_daN.apply(this,arguments);try{auWant();if(window.AndroidApp&&AndroidApp.classStatus){const box=$('auDays');let el=$('nvStat');const sx=String(AndroidApp.classStatus()||'');if(box&&sx){const [a,b]=sx.split('/').map(Number);const txt=b?(a>=b?`🎙 Natural voice ready for your next ${b} classes.`:`🎙 Natural voice: ${a} of your next ${b} classes downloaded. The rest come over the internet in the background; until then a class uses the phone voice.`):'';if(txt){if(!el){box.insertAdjacentHTML('beforebegin','<p class="small" id="nvStat" style="margin:0 0 10px"></p>');el=$('nvStat')}el.textContent=txt}}}}catch(e){}return r}}
+setInterval(()=>{try{if(location.hash==='#audio'||!($('audio')||{}).hidden){const el=$('nvStat');if(el&&window.AndroidApp&&AndroidApp.classStatus)drawAudio()}}catch(e){}},60000);
+
+/* ---------- Auto-update (Amal, 23 Dec 2026): the app updates itself on the computer and the phone ----------
+   Computer: when a new version is out and nothing is going on (no mock, no test, no audio), it installs silently and reopens.
+   Phone (Android 12+): it downloads in the background and installs when he leaves the app and no class is playing.
+   Android asks him once ("Update" tap) the first time; after the app has installed itself once, no tap is needed. */
+function appBusy(){try{return !!(st.fmRun||(typeof LS!=='undefined'&&LS&&LS.playing)||(typeof qctx!=='undefined'&&qctx&&set&&qi<set.length&&$('quiz')&&$('quiz').querySelector('.qtop')))}catch(e){return true}}
+let _autoTried=0;
+function autoUpd(){try{if(!UPD||!UPD.url||Date.now()-_autoTried<30*60000)return;
+  if(window.AndroidApp&&AndroidApp.updateLater){if(AndroidApp.silentOk&&AndroidApp.silentOk()){_autoTried=Date.now();AndroidApp.updateLater(UPD.url);const el=$('updBar');if(el&&!el.dataset.busy){const sp=el.querySelector('span');if(sp)sp.innerHTML=`<b>v1.${UPD.n} is downloading by itself.</b> It installs the next time you leave the app (not while a class plays). Your progress stays.`}}else{const el=$('updBar');if(el&&!el.querySelector('#updOnce'))el.insertAdjacentHTML('beforeend','<span id="updOnce" class="small" style="width:100%">Tap Update now once, then Update on the next screen. After this one, new versions install by themselves.</span>')}return}
+  if(window.mtsDesktop&&mtsDesktop.update&&!appBusy()){_autoTried=Date.now();updNow()}}catch(e){}}
+{const _du=drawUpd;drawUpd=function(){const r=_du.apply(this,arguments);try{autoUpd()}catch(e){}return r}}
+setInterval(()=>{try{checkUpd(false)}catch(e){}},60*60000);
+setInterval(()=>{try{autoUpd()}catch(e){}},5*60000);
+
 /* daily mock and weekly test come in exam order: Session 1 (Maths, Reasoning) then Session 2 (GA, English), as in the MTS 2025 paper */
 const EXAM_ORD=s=>({Quant:0,Reasoning:1,GA:2,CA:2,English:3})[s]??4;
 {const _sqO=startQuiz;startQuiz=function(list,keep,ctx){try{if(ctx&&(ctx.dm||ctx.weekly)&&Array.isArray(list))list=list.map((q,i)=>[q,i]).sort((x,y)=>EXAM_ORD(x[0].s)-EXAM_ORD(y[0].s)||x[1]-y[1]).map(x=>x[0])}catch(e){}return _sqO.call(this,list,keep,ctx)}}

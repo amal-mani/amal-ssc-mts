@@ -111,7 +111,7 @@ class AudioPack {
         }).start();
     }
 
-    private static byte[] get(String url) throws Exception {
+    static byte[] get(String url) throws Exception {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         c.setConnectTimeout(20000);
         c.setReadTimeout(30000);
@@ -137,5 +137,5 @@ class AudioPack {
         }
     }
 
-    private static String read(InputStream in) throws Exception { return new String(readBytes(in), "UTF-8"); }
+    static String read(InputStream in) throws Exception { return new String(readBytes(in), "UTF-8"); }
 }

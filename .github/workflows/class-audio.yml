@@ -1,0 +1,36 @@
+name: Natural voice for the audio classes
+# Reads every class story with the free Microsoft Malayalam voice (same as Bus mode) and keeps the mp3 files in
+# the 'class-audio' release. Only new or changed classes are made; the phone downloads the next class days.
+on:
+  push:
+    branches: [main]
+    paths: ['data/topics.json', 'tools/make_class_audio.py', '.github/workflows/class-audio.yml']
+  schedule:
+    - cron: '0 13 * * *'   # 6:30 PM in India, after the day's new classes are written
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: class-audio, cancel-in-progress: false }
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install --upgrade edge-tts && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Files already made
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release view class-audio >/dev/null 2>&1 || gh release create class-audio --title "Class audio (natural voice)" --notes "Natural-voice mp3 files of the audio classes. The phone app downloads them. Not an app version." --latest=false --prerelease
+          gh release view class-audio --json assets --jq '.assets[].name' > have.txt || true
+          wc -l have.txt
+      - run: python tools/make_class_audio.py have.txt
+      - name: Upload new files, then the list, then remove files no class uses
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          ls classaudio/*.mp3 >/dev/null 2>&1 && find classaudio -name '*.mp3' -print0 | xargs -0 -n 40 gh release upload class-audio --clobber
+          gh release upload class-audio classaudio/classes.json --clobber
+          python3 -c "import json;print('\n'.join(p['file'] for c in json.load(open('classaudio/classes.json'))['classes'].values() for p in c['parts']))" > need.txt
+          gh release view class-audio --json assets --jq '.assets[].name' | grep '\.mp3$' | { grep -vxF -f need.txt || true; } | while read f; do gh release delete-asset class-audio "$f" --yes; done
