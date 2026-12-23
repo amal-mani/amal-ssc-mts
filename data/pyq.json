@@ -73,6 +73,14 @@
    "date": "2023-09-01",
    "slot": "4–6 PM",
    "src": "https://static.pw.live/5eb393ee95fab7468a79d189/GLOBAL_CMS_BLOGS/e5d92c75-14cd-47b7-9ad6-45eaa6fc2364.pdf"
+  },
+  "m260219a": {
+   "exam": "SSC MTS & Havaldar 2025",
+   "date": "2026-02-19",
+   "slot": "9–11 AM",
+   "src": "",
+   "own": 1,
+   "note": "From a candidate response sheet you uploaded; answers worked out by Claude (no official key was on the sheet)."
   }
  },
  "qs": [
@@ -5889,6 +5897,1669 @@
    ],
    "a": 1,
    "e": "Lahore Resolution, March 1940."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 1",
+   "l": [
+    "Quant3",
+    "Quant0"
+   ],
+   "s": "Quant",
+   "q": "40 × 94 − 61 + 78 − 30 = ?",
+   "o": [
+    "3707",
+    "3687",
+    "3747",
+    "3727"
+   ],
+   "a": 2,
+   "e": "40 × 94 = 3760. Then 3760 − 61 = 3699, 3699 + 78 = 3777, 3777 − 30 = 3747.",
+   "ml": "ആദ്യം multiplication: 40 × 94 = 3760; പിന്നെ ഇടത്തുനിന്ന് −61 +78 −30 ചെയ്താൽ 3747."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 2",
+   "l": [
+    "Quant22",
+    "Quant23"
+   ],
+   "s": "Quant",
+   "q": "A sum is divided into three parts such that the second part is 2,000 more than the first, and the third part is 5,000 more than the first. The first part is invested at 5% p.a. simple interest for 3 years, the second at 7% p.a. for 4 years, and the third at 9% p.a. for 5 years. If the total simple interest received from the three parts after their respective periods is 4,746, find the three parts.",
+   "o": [
+    "2,200, 4,200, 7,200",
+    "2,500, 4,500, 7,500",
+    "2,000, 4,000, 7,000",
+    "2,400, 4,400, 7,400"
+   ],
+   "a": 0,
+   "e": "Let first part = x. SI = x × 5% × 3 + (x + 2000) × 7% × 4 + (x + 5000) × 9% × 5 = 0.15x + 0.28x + 560 + 0.45x + 2250 = 0.88x + 2810 = 4746. So 0.88x = 1936, x = 2200. Parts: 2200, 4200, 7200.",
+   "ml": "First part x എടുത്താൽ total SI = 0.88x + 2810 = 4746, അപ്പോൾ x = 2200; parts 2200, 4200, 7200."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 3",
+   "l": [
+    "Quant3",
+    "Quant1"
+   ],
+   "s": "Quant",
+   "q": "(5 + 2/3) − (3 + 1/6) = ?",
+   "o": [
+    "1 1/2",
+    "3 1/2",
+    "2 1/2",
+    "4/5"
+   ],
+   "a": 2,
+   "e": "Whole parts: 5 − 3 = 2. Fraction parts: 2/3 − 1/6 = 4/6 − 1/6 = 3/6 = 1/2. Answer = 2 1/2.",
+   "ml": "Whole numbers 5 − 3 = 2, fractions 2/3 − 1/6 = 1/2 (LCM 6); ആകെ 2 1/2."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 4",
+   "l": [
+    "Quant3",
+    "Quant2"
+   ],
+   "s": "Quant",
+   "q": "((0.6)^4 − (0.1)^4) / ((0.6)^2 − (0.1)^2) = ?",
+   "o": [
+    "0.35",
+    "0.37",
+    "0.30",
+    "0.34"
+   ],
+   "a": 1,
+   "e": "a^4 − b^4 = (a^2 − b^2)(a^2 + b^2). So the value = a^2 + b^2 = (0.6)^2 + (0.1)^2 = 0.36 + 0.01 = 0.37.",
+   "ml": "a^4 − b^4 = (a^2 − b^2)(a^2 + b^2) എന്ന formula കൊണ്ട് cancel ചെയ്താൽ 0.36 + 0.01 = 0.37."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 5",
+   "l": [
+    "Quant3",
+    "Quant1"
+   ],
+   "s": "Quant",
+   "q": "If x = √144 × √81 + √169, then what is the value of 2x?",
+   "o": [
+    "240",
+    "242",
+    "248",
+    "352"
+   ],
+   "a": 1,
+   "e": "√144 = 12, √81 = 9, √169 = 13. x = 12 × 9 + 13 = 108 + 13 = 121. 2x = 242.",
+   "ml": "Square roots 12, 9, 13; x = 12 × 9 + 13 = 121, അപ്പോൾ 2x = 242."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 6",
+   "l": [
+    "Quant40",
+    "Quant38"
+   ],
+   "s": "Quant",
+   "q": "Which least number should be subtracted from 6812 to make it divisible by 9?",
+   "o": [
+    "7",
+    "8",
+    "3",
+    "0"
+   ],
+   "a": 1,
+   "e": "Divisibility rule of 9: digit sum 6 + 8 + 1 + 2 = 17. 17 ÷ 9 leaves remainder 8. Subtract 8: 6804 (digit sum 18) is divisible by 9.",
+   "ml": "Digit sum 17, 9 കൊണ്ട് divide ചെയ്താൽ remainder 8; അതുകൊണ്ട് 8 കുറച്ചാൽ 6804, 9 കൊണ്ട് divisible."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 7",
+   "l": [
+    "Quant3",
+    "Quant2"
+   ],
+   "s": "Quant",
+   "q": "60 × (35^2 + 25^2 − 1000) = ?",
+   "o": [
+    "50000",
+    "36000",
+    "54000",
+    "51000"
+   ],
+   "a": 3,
+   "e": "35^2 = 1225, 25^2 = 625. 1225 + 625 − 1000 = 850. 60 × 850 = 51000.",
+   "ml": "Bracket ആദ്യം: 1225 + 625 − 1000 = 850; 60 × 850 = 51000."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 8",
+   "l": [
+    "Quant41"
+   ],
+   "s": "Quant",
+   "q": "The area of a rectangle is 12 square cm. The diagonal of the rectangle is 5 cm. What is the perimeter (in cm) of the rectangle?",
+   "o": [
+    "16",
+    "14",
+    "19",
+    "13"
+   ],
+   "a": 1,
+   "e": "l × b = 12 and l^2 + b^2 = 5^2 = 25. (l + b)^2 = l^2 + b^2 + 2lb = 25 + 24 = 49, so l + b = 7. Perimeter = 2(l + b) = 14 cm (sides 4 and 3).",
+   "ml": "l × b = 12, l^2 + b^2 = 25; (l + b)^2 = 49, l + b = 7, perimeter = 2 × 7 = 14 cm."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 9",
+   "l": [
+    "Quant41"
+   ],
+   "s": "Quant",
+   "q": "The area of a rhombus is 90 square cm. One of the diagonal is 10 cm. What is the length (in cm) of the other diagonal?",
+   "o": [
+    "24",
+    "18",
+    "14",
+    "17"
+   ],
+   "a": 1,
+   "e": "Area of rhombus = (d1 × d2)/2. 90 = (10 × d2)/2, so d2 = 180/10 = 18 cm.",
+   "ml": "Rhombus area = (d1 × d2)/2; 90 = 10 × d2 / 2, അപ്പോൾ d2 = 18 cm."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 10",
+   "l": [
+    "Quant28",
+    "Quant37"
+   ],
+   "s": "Quant",
+   "q": "The average of 3 consecutive even natural numbers is 20. Next 5 consecutive even natural numbers to these 3 even natural numbers are also included. What is the sum of newly added numbers?",
+   "o": [
+    "126",
+    "140",
+    "146",
+    "167"
+   ],
+   "a": 1,
+   "e": "Average 20 means the numbers are 18, 20, 22. The next 5 even numbers are 24, 26, 28, 30, 32. Their sum = 5 × average 28 = 140.",
+   "ml": "Average 20 ആയതുകൊണ്ട് numbers 18, 20, 22; അടുത്ത 5 even numbers 24 മുതൽ 32 വരെ, sum = 5 × 28 = 140."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 11",
+   "l": [
+    "Quant39",
+    "Quant10"
+   ],
+   "s": "Quant",
+   "q": "Two numbers are in the ratio of 5 : 9. If the Highest Common Factor of the numbers is 7, then the sum of the numbers will be _____.",
+   "o": [
+    "70",
+    "98",
+    "100",
+    "112"
+   ],
+   "a": 1,
+   "e": "Numbers are 5 × HCF and 9 × HCF = 35 and 63 (5 and 9 are co-prime). Sum = 35 + 63 = 98 (= 14 × 7).",
+   "ml": "Ratio 5 : 9, HCF 7 ആയതുകൊണ്ട് numbers 35, 63; sum = 98."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 12",
+   "l": [
+    "Quant41",
+    "Quant39"
+   ],
+   "s": "Quant",
+   "q": "A rectangular floor is completely tiled by 9 square tiles. Length of each tile is 180 cm. What can be the dimensions of the rectangular floor?",
+   "o": [
+    "180 × 1620",
+    "360 × 1250",
+    "450 × 720",
+    "300 × 900"
+   ],
+   "a": 0,
+   "e": "Each side of the floor must be a whole number of tiles (a multiple of 180 cm), and the floor area must be 9 × 180 × 180 = 291600 sq cm. Only 180 × 1620 works (1 tile × 9 tiles; 1620 = 9 × 180). The others are not multiples of 180 and their areas are not 291600.",
+   "ml": "Floor-ന്റെ ഓരോ side-ഉം 180-ന്റെ multiple ആകണം, area 9 × 180 × 180; അതിന് ചേരുന്നത് 180 × 1620 മാത്രം (1 × 9 tiles)."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 13",
+   "l": [
+    "Quant4"
+   ],
+   "s": "Quant",
+   "q": "20 out of total 2400 parts of earth is iron. What is the percentage of iron in earth?",
+   "o": [
+    "3/4 percent",
+    "5/6 percent",
+    "3/7 percent",
+    "2/5 percent"
+   ],
+   "a": 1,
+   "e": "Percentage = (20/2400) × 100 = 2000/2400 = 5/6 percent.",
+   "ml": "Percentage = 20/2400 × 100 = 5/6 percent."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 14",
+   "l": [
+    "Quant16",
+    "Quant10"
+   ],
+   "s": "Quant",
+   "q": "Ratio of the cost price of an article to the selling price of the article is 4 : 3. Loss is Rs. 182. What is the cost price of the article?",
+   "o": [
+    "Rs. 700",
+    "Rs. 728",
+    "Rs. 720",
+    "Rs. 810"
+   ],
+   "a": 1,
+   "e": "Let CP = 4x and SP = 3x. Loss = CP − SP = x = 182. CP = 4 × 182 = Rs. 728.",
+   "ml": "CP : SP = 4 : 3, loss = 1 part = 182; CP = 4 parts = 728 രൂപ."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 15",
+   "l": [
+    "Quant16",
+    "Quant17"
+   ],
+   "s": "Quant",
+   "q": "Total cost price of 300 articles is Rs. 150. Total selling price of 8 articles is Rs. 5. What is the profit percentage? (Cost price of all the articles is same. Selling price of all the articles is same.)",
+   "o": [
+    "25 percent",
+    "30 percent",
+    "20 percent",
+    "10 percent"
+   ],
+   "a": 0,
+   "e": "CP of 1 article = 150/300 = Rs. 0.50. SP of 1 article = 5/8 = Rs. 0.625. Profit = 0.125. Profit percentage = 0.125/0.50 × 100 = 25 percent.",
+   "ml": "ഒരു article-ന്റെ CP 0.50, SP 0.625; profit 0.125, profit percentage = 0.125/0.5 × 100 = 25%."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 16",
+   "l": [
+    "Quant5",
+    "Quant6"
+   ],
+   "s": "Quant",
+   "q": "The income of a person is Rs. 80000 and his expenditure is Rs. 45000. His income is increased by 15 percent and expenditure is increased by 20 percent. What will be the value of his new savings?",
+   "o": [
+    "Rs. 35000",
+    "Rs. 38000",
+    "Rs. 42000",
+    "Rs. 45000"
+   ],
+   "a": 1,
+   "e": "New income = 80000 × 115% = 92000. New expenditure = 45000 × 120% = 54000. New savings = 92000 − 54000 = Rs. 38000.",
+   "ml": "Income 15% കൂടി 92000, expenditure 20% കൂടി 54000; savings = 92000 − 54000 = 38000."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 17",
+   "l": [
+    "Quant34",
+    "Quant35"
+   ],
+   "s": "Quant",
+   "q": "S alone can complete 7/8 part of a work in 21 days. R is 2 times as efficient as S. In how many days will R alone complete the same total work?",
+   "o": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "a": 2,
+   "e": "S does 7/8 of the work in 21 days, so the whole work takes 21 × 8/7 = 24 days. R is 2 times as efficient, so R takes 24/2 = 12 days.",
+   "ml": "S മുഴുവൻ work 21 × 8/7 = 24 days; R-ന് efficiency 2 മടങ്ങ്, അപ്പോൾ 24/2 = 12 days."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 18",
+   "l": [
+    "Quant35",
+    "Quant34"
+   ],
+   "s": "Quant",
+   "q": "M and R together can do a work in 18 days. R and P together can do the same work in 24 days. P and M together can do the same work in 36 days. In how many days can P alone do the same work?",
+   "o": [
+    "136",
+    "144",
+    "72",
+    "108"
+   ],
+   "a": 1,
+   "e": "Take total work = LCM(18, 24, 36) = 72 units. M + R = 4, R + P = 3, P + M = 2 units per day. Adding: 2(M + R + P) = 9, so M + R + P = 4.5. P = 4.5 − (M + R) = 4.5 − 4 = 0.5 unit per day. P alone = 72/0.5 = 144 days.",
+   "ml": "Total work 72 units: M+R 4, R+P 3, P+M 2; മൂന്നുപേരും ചേർന്ന് 4.5, P = 4.5 − 4 = 0.5 unit/day, 72/0.5 = 144 days."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 19",
+   "l": [
+    "Quant31"
+   ],
+   "s": "Quant",
+   "q": "A train is travelling at the speed of 36 km/hr. How much time (in seconds) will the train take to cover a distance of 0.7 km?",
+   "o": [
+    "90",
+    "70",
+    "80",
+    "100"
+   ],
+   "a": 1,
+   "e": "36 km/hr = 36 × 5/18 = 10 m/s. Distance = 0.7 km = 700 m. Time = 700/10 = 70 seconds.",
+   "ml": "36 km/hr × 5/18 = 10 m/s; 700 m ÷ 10 = 70 seconds."
+  },
+  {
+   "p": "m260219a",
+   "n": "Quant 20",
+   "l": [
+    "Quant31",
+    "Quant32"
+   ],
+   "s": "Quant",
+   "q": "A car travels at a speed of 100 km/hr and covers a particular distance in 2 hour 30 minutes. How much time (in hours) another car travelling at the speed of 50 km/hr will take to cover the same distance?",
+   "o": [
+    "6",
+    "5",
+    "4",
+    "3"
+   ],
+   "a": 1,
+   "e": "Distance = 100 × 2.5 = 250 km. Time at 50 km/hr = 250/50 = 5 hours. (Speed halves, so time doubles: 2.5 × 2 = 5.)",
+   "ml": "Distance = 100 × 2.5 = 250 km; 50 km/hr-ൽ 250/50 = 5 hours (speed പകുതി, time ഇരട്ടി)."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 1",
+   "l": [
+    "Reasoning2"
+   ],
+   "s": "Reasoning",
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.\n48, 146, 440, ?, 3968, 11906, 35720",
+   "o": [
+    "1322",
+    "1325",
+    "1318",
+    "1320"
+   ],
+   "a": 0,
+   "e": "Rule: each term x 3 + 2. 48x3+2=146, 146x3+2=440, 440x3+2=1322, 1322x3+2=3968, 3968x3+2=11906, 11906x3+2=35720. Answer 1322.",
+   "ml": "ഓരോ term-നെയും 3 കൊണ്ട് ഗുണിച്ച് 2 കൂട്ടുന്നു: 440 x 3 + 2 = 1322."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 2",
+   "l": [
+    "Reasoning3"
+   ],
+   "s": "Reasoning",
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.\n?, E, I, N, T, A, I, R",
+   "o": [
+    "E",
+    "Y",
+    "A",
+    "B"
+   ],
+   "a": 3,
+   "e": "Gaps grow by one: E(5)->I(9) +4, I->N +5, N->T +6, T->A +7 (20+7=27, wraps to 1), A->I +8, I->R +9. So the first gap is +3: ? + 3 = E(5), so ? = B(2).",
+   "ml": "അക്ഷരങ്ങൾ തമ്മിലുള്ള ഗ്യാപ് +4, +5, +6, +7, +8, +9 ആയി കൂടുന്നു; അതിനാൽ ആദ്യത്തേത് +3: B + 3 = E."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 3",
+   "l": [
+    "Reasoning0"
+   ],
+   "s": "Reasoning",
+   "q": "Select the option that is related to the fifth letter cluster in the same way as the second letter cluster is related to the first letter cluster and fourth letter cluster is related to third letter cluster.\nHX : JB :: BV : DZ :: NU : ?",
+   "o": [
+    "PW",
+    "NB",
+    "PY",
+    "QY"
+   ],
+   "a": 2,
+   "e": "First letter +2, second letter +4: H+2=J, X+4=B (wraps); B+2=D, V+4=Z. So N+2=P, U+4=Y: PY.",
+   "ml": "ആദ്യ അക്ഷരം +2, രണ്ടാമത്തെ അക്ഷരം +4: N+2 = P, U+4 = Y, അതായത് PY."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 4",
+   "l": [
+    "Reasoning3"
+   ],
+   "s": "Reasoning",
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.\nMJ, KD, IX, GR, EL, CF, ?, YT",
+   "o": [
+    "AC",
+    "XZ",
+    "AZ",
+    "BY"
+   ],
+   "a": 2,
+   "e": "First letters go -2: M, K, I, G, E, C, A, Y. Second letters go -6: J, D, X, R, L, F, Z, T (F(6)-6 wraps to Z). So ? = AZ.",
+   "ml": "ആദ്യ അക്ഷരം ഓരോ തവണയും 2 പിന്നോട്ട്, രണ്ടാമത്തേത് 6 പിന്നോട്ട്: C-2 = A, F-6 = Z, അതായത് AZ."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 5",
+   "l": [
+    "Reasoning1"
+   ],
+   "s": "Reasoning",
+   "q": "In the following question, set of letter clusters are given. The letter clusters of each set are related to the letter clusters of the same set by some Logic/Rule/Relation. From the given alternatives, select a group of letter clusters which follows the same Logic/Rule/Relation.\n(GM, EJ, CG)\n(MS, KP, IM)",
+   "o": [
+    "(YG, UD, TB)",
+    "(FN, DK, BH)",
+    "(JT, GT, EO)",
+    "(PH, KC, KC)"
+   ],
+   "a": 1,
+   "e": "In each set the first letter goes -2 and the second letter goes -3: G->E->C and M->J->G; M->K->I and S->P->M. Only (FN, DK, BH) fits: F->D->B (-2), N->K->H (-3).",
+   "ml": "ഓരോ സെറ്റിലും ആദ്യ അക്ഷരം -2, രണ്ടാമത്തെ അക്ഷരം -3 ആയി കുറയുന്നു; (FN, DK, BH) മാത്രമാണ് ഇത് പാലിക്കുന്നത്."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 6",
+   "l": [
+    "Reasoning26"
+   ],
+   "s": "Reasoning",
+   "q": "What will be the product of the number of Mondays and Saturdays in the month of August in the year 2012?",
+   "o": [
+    "25",
+    "20",
+    "16",
+    "24"
+   ],
+   "a": 2,
+   "e": "1 August 2012 was a Wednesday. August has 31 days = 4 weeks + 3 days, so only Wednesday, Thursday and Friday come 5 times. Mondays = 4, Saturdays = 4. Product = 4 x 4 = 16.",
+   "ml": "2012 ഓഗസ്റ്റ് 1 ബുധനാഴ്ച; 31 ദിവസത്തിൽ ബുധൻ, വ്യാഴം, വെള്ളി മാത്രം 5 തവണ; തിങ്കൾ 4, ശനി 4, product 4 x 4 = 16."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 7",
+   "l": [
+    "Reasoning27"
+   ],
+   "s": "Reasoning",
+   "q": "A person was born on 14 February 2003. What day of the week will be on his 19th birthday?",
+   "o": [
+    "Saturday",
+    "Sunday",
+    "Monday",
+    "Thursday"
+   ],
+   "a": 2,
+   "e": "19th birthday = 14 February 2022. 14 Feb 2003 was a Friday. From 2003 to 2022 there are 19 years with 5 leap days (2004, 2008, 2012, 2016, 2020), so odd days = 19 + 5 = 24 = 3 weeks + 3 days. Friday + 3 = Monday.",
+   "ml": "19-ാം പിറന്നാൾ 14 ഫെബ്രുവരി 2022; 19 വർഷം + 5 leap year = 24 odd days = 3; വെള്ളി + 3 = തിങ്കൾ."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 8",
+   "l": [
+    "Reasoning23"
+   ],
+   "s": "Reasoning",
+   "q": "5 persons P, Q, R, S and T are sitting in a row facing north (not necessarily in the same order). P and R are sitting at the extreme ends of the row. S is sitting to the immediate right of R. Q is sitting second to the left of P. Who is sitting to the immediate right of Q?",
+   "o": [
+    "S",
+    "T",
+    "P",
+    "R"
+   ],
+   "a": 1,
+   "e": "S is to the immediate right of R, so R is at the left end and P at the right end. Order from left: R, S, Q, T, P (Q is second to the left of P). Immediate right of Q is T.",
+   "ml": "ഇടത്തുനിന്ന് ക്രമം R, S, Q, T, P; Q-ന്റെ തൊട്ടു വലതുവശത്ത് T."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 9",
+   "l": [
+    "Reasoning24",
+    "Reasoning21"
+   ],
+   "s": "Reasoning",
+   "q": "7 girls A, B, C, D, E, F and G are sitting in a row facing north (not necessarily in the same order). D sits fifth to the right of A. D does not sit at any of the extreme ends of the row. F sits exactly in the middle of row. Two girls sit between F and B. G is third to the left of E. Who is sitting at sixth position from the left end of the row?",
+   "o": [
+    "B",
+    "D",
+    "E",
+    "C"
+   ],
+   "a": 1,
+   "e": "F is 4th. D is fifth to the right of A and not at an end, so A = 1st, D = 6th. Two girls between F and B: B is 1st or 7th; 1st is A, so B = 7th. G is third to the left of E: E = 5th, G = 2nd, C = 3rd. Order: A, G, C, F, E, D, B. 6th from left = D.",
+   "ml": "ക്രമം A, G, C, F, E, D, B; ഇടത്തുനിന്ന് ആറാമത് D."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 10",
+   "l": [
+    "Reasoning1"
+   ],
+   "s": "Reasoning",
+   "q": "Select the option that is related to the fourth letter-number cluster in the same way as the first letter-number cluster is related to the second letter-number cluster and fifth letter-number cluster is related to sixth letter-number cluster.\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)\nRF18 : QD36 :: ? : MH48 :: KF72 : JD144",
+   "o": [
+    "OJ24",
+    "NK20",
+    "NJ24",
+    "OK20"
+   ],
+   "a": 2,
+   "e": "Rule (first to second): first letter -1, second letter -2, number x 2. RF18 -> QD36, KF72 -> JD144. Going back from MH48: M+1 = N, H+2 = J, 48 / 2 = 24. Answer NJ24.",
+   "ml": "ആദ്യ അക്ഷരം -1, രണ്ടാമത്തേത് -2, നമ്പർ x 2; അതിനാൽ MH48-ൽ നിന്ന് പിന്നോട്ട്: N, J, 48/2 = 24, NJ24."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 11",
+   "l": [
+    "Reasoning1"
+   ],
+   "s": "Reasoning",
+   "q": "Select the option that is related to the first letter-number cluster in the same way as the fourth letter-number cluster is related to the third letter-number cluster and sixth letter-number cluster is related to fifth letter-number cluster.\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)\nIM70 : ? :: BJ80 : FD200 :: JK90 : NE225",
+   "o": [
+    "MG175",
+    "GM165",
+    "GG165",
+    "MM175"
+   ],
+   "a": 0,
+   "e": "Rule: first letter +4, second letter -6, number x 2.5. BJ80 -> FD200 (B+4=F, J-6=D, 80x2.5=200); JK90 -> NE225. So IM70 -> I+4 = M, M-6 = G, 70 x 2.5 = 175: MG175.",
+   "ml": "ആദ്യ അക്ഷരം +4, രണ്ടാമത്തേത് -6, നമ്പർ x 2.5: IM70 -> MG175."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 12",
+   "l": [
+    "Reasoning0"
+   ],
+   "s": "Reasoning",
+   "q": "Select the option that is related to the fourth number in the same way as the first number is related to the second number and fifth number is related to sixth number.\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)\n261 : 205 :: ? : 7467 :: 9011 : 8955",
+   "o": [
+    "7523",
+    "7516",
+    "7528",
+    "7526"
+   ],
+   "a": 0,
+   "e": "First number - 56 = second number: 261 - 56 = 205, 9011 - 56 = 8955. So ? = 7467 + 56 = 7523.",
+   "ml": "ആദ്യ നമ്പറിൽ നിന്ന് 56 കുറച്ചാൽ രണ്ടാമത്തേത്; അതിനാൽ ? = 7467 + 56 = 7523."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 13",
+   "l": [
+    "Reasoning0"
+   ],
+   "s": "Reasoning",
+   "q": "Select the option that is related to the sixth number in the same way as the first number is related to the second number and third number is related to fourth number.\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)\n187 : 567 :: 198 : 600 :: ? : 2580",
+   "o": [
+    "848",
+    "858",
+    "864",
+    "865"
+   ],
+   "a": 1,
+   "e": "Rule: first x 3 + 6 = second. 187 x 3 + 6 = 567, 198 x 3 + 6 = 600. So ? x 3 + 6 = 2580, ? = 2574 / 3 = 858.",
+   "ml": "Rule: x 3 + 6; ? x 3 + 6 = 2580, അതിനാൽ ? = 858."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 14",
+   "l": [
+    "Reasoning4"
+   ],
+   "s": "Reasoning",
+   "q": "In a certain code language, 'PANT' is coded as '102' and 'TAPE' is coded as '84'. How will 'EAST' be coded in that code language?",
+   "o": [
+    "92",
+    "84",
+    "80",
+    "90"
+   ],
+   "a": 3,
+   "e": "Code = 2 x (sum of letter positions). PANT: 16+1+14+20 = 51, x 2 = 102. TAPE: 20+1+16+5 = 42, x 2 = 84. EAST: 5+1+19+20 = 45, x 2 = 90.",
+   "ml": "അക്ഷരങ്ങളുടെ position values കൂട്ടി 2 കൊണ്ട് ഗുണിക്കുന്നു: EAST = 45 x 2 = 90."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 15",
+   "l": [
+    "Reasoning5"
+   ],
+   "s": "Reasoning",
+   "q": "In a certain code language, 'wallet used to keep money' is coded as 'pn ta pq rs ln', 'money buys goods' is coded as 'ta pd dm', and 'goods has high price' is coded as 'dm pm tm zm'. How will 'money goods' be coded in that code language?",
+   "o": [
+    "ta tm",
+    "dm pm",
+    "dm rs",
+    "ta dm"
+   ],
+   "a": 3,
+   "e": "'money' is common to sentences 1 and 2, and 'ta' is the common code, so money = ta. 'goods' is common to sentences 2 and 3, common code 'dm', so goods = dm. 'money goods' = ta dm.",
+   "ml": "money = ta (1, 2 വാക്യങ്ങളിൽ പൊതുവായത്), goods = dm (2, 3-ൽ പൊതുവായത്); അതിനാൽ 'ta dm'."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 16",
+   "l": [
+    "Reasoning3"
+   ],
+   "s": "Reasoning",
+   "q": "A series is given with one term wrong. Select that wrong term from the given alternatives.\nPQ707, MM587, LI469, JE350, HA231, FW112",
+   "o": [
+    "JE350",
+    "MM587",
+    "FW112",
+    "PQ707"
+   ],
+   "a": 1,
+   "e": "Numbers fall by 119: 707, 588, 469, 350, 231, 112. First letters fall by 2: P, N, L, J, H, F. Second letters fall by 4: Q, M, I, E, A, W. The correct second term is NM588, so MM587 is wrong.",
+   "ml": "നമ്പറുകൾ 119 വീതം കുറയണം, ആദ്യ അക്ഷരം 2 വീതം; ശരിയായ term NM588 ആയതിനാൽ MM587 തെറ്റ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 17",
+   "l": [
+    "Reasoning3"
+   ],
+   "s": "Reasoning",
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.\nYEW10, ?, WAQ22.5, VYN33.75, UWK50.625",
+   "o": [
+    "XBS15",
+    "CMU14",
+    "XCT15",
+    "TYD16"
+   ],
+   "a": 2,
+   "e": "First letters -1 (Y, X, W, V, U), second letters -2 (E, C, A, Y, W), third letters -3 (W, T, Q, N, K), numbers x 1.5 (10, 15, 22.5, 33.75, 50.625). So ? = XCT15.",
+   "ml": "ആദ്യ അക്ഷരം -1, രണ്ടാമത്തേത് -2, മൂന്നാമത്തേത് -3, നമ്പർ x 1.5; അതിനാൽ XCT15."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 18",
+   "l": [
+    "Reasoning29",
+    "Reasoning30"
+   ],
+   "s": "Reasoning",
+   "q": "At what time (approximately) (in PM) for the first time after 2:00 PM minute hand and hour hand of the clock will make an angle of 30 degrees?",
+   "o": [
+    "2:00",
+    "2:05",
+    "2:09",
+    "2:02"
+   ],
+   "a": 1,
+   "e": "At 2:00 the angle is 60 degrees. The minute hand gains 5.5 degrees per minute, so angle = 60 - 5.5m. 60 - 5.5m = 30 gives m = 30 / 5.5 = 5.45 minutes, about 2:05.",
+   "ml": "2:00-ന് angle 60 ഡിഗ്രി; ഓരോ മിനിറ്റിലും 5.5 ഡിഗ്രി കുറയും; 30 / 5.5 = 5.45 മിനിറ്റ്, ഏകദേശം 2:05."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 19",
+   "l": [
+    "Extra14"
+   ],
+   "s": "Reasoning",
+   "q": "Sum of the ages of 3 children born at interval of 5 years is 30 years. What is the age of the youngest child?",
+   "o": [
+    "5 years",
+    "7 years",
+    "3 years",
+    "9 years"
+   ],
+   "a": 0,
+   "e": "Let the youngest be x. Ages x, x + 5, x + 10. Sum 3x + 15 = 30, so x = 5 years.",
+   "ml": "ഏറ്റവും ചെറിയ കുട്ടി x: x + (x+5) + (x+10) = 30, അതിനാൽ x = 5 വയസ്സ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "Reasoning 20",
+   "l": [
+    "Extra14"
+   ],
+   "s": "Reasoning",
+   "q": "Father's age 3 years ago from present was 5 times of the age of his son 6 years ago from present. Son's age after 7 years from present is 20 years. What is the ratio of present ages of father and son?",
+   "o": [
+    "13 : 10",
+    "38 : 13",
+    "28 : 11",
+    "37 : 10"
+   ],
+   "a": 1,
+   "e": "Son now = 20 - 7 = 13. Son 6 years ago = 7. Father 3 years ago = 5 x 7 = 35, so father now = 38. Ratio = 38 : 13.",
+   "ml": "മകൻ ഇപ്പോൾ 13; 6 വർഷം മുമ്പ് 7; അച്ഛൻ 3 വർഷം മുമ്പ് 35, ഇപ്പോൾ 38; ratio 38 : 13."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 1",
+   "l": [
+    "GA6"
+   ],
+   "s": "GA",
+   "q": "One prashasti, written in _____ and found in Gwalior, Madhya Pradesh, describes the exploits of Nagabhata, a Pratihara king.",
+   "o": [
+    "Sanskrit",
+    "Prakrit",
+    "Khrosthi",
+    "Brahmi"
+   ],
+   "a": 0,
+   "e": "The Gwalior prashasti of the Gurjara-Pratihara king Mihira Bhoja, which praises Nagabhata, is written in Sanskrit (NCERT Class 7). Prashastis were usually composed in Sanskrit by learned Brahmins.",
+   "ml": "ഗ്വാളിയോറിൽ നിന്ന് കിട്ടിയ, നാഗഭടനെ പുകഴ്ത്തുന്ന പ്രതിഹാര പ്രശസ്തി എഴുതിയിരിക്കുന്നത് സംസ്കൃതത്തിലാണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 2",
+   "l": [
+    "GA62"
+   ],
+   "s": "GA",
+   "q": "Andrew Yule & Co. Ltd., became a public sector enterprise in _____.",
+   "o": [
+    "1979",
+    "1989",
+    "1991",
+    "1959"
+   ],
+   "a": 0,
+   "e": "Andrew Yule & Co. Ltd. (Kolkata, founded 1863) became a Central Public Sector Enterprise in 1979, after the Government of India acquired its shares. It now works under the Ministry of Heavy Industries.",
+   "ml": "ആൻഡ്രൂ യൂൾ & കോ. ലിമിറ്റഡ് കേന്ദ്ര സർക്കാർ ഓഹരികൾ ഏറ്റെടുത്തതോടെ 1979-ൽ പൊതുമേഖലാ സ്ഥാപനമായി."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 3",
+   "l": [
+    "GA62"
+   ],
+   "s": "GA",
+   "q": "The below description is related to which of the following personalities?\n\"He was the architect of Indian Planning and born in Calcutta.\"",
+   "o": [
+    "K. Kamraj",
+    "Prasanta Chandra Mahalanobis",
+    "R. C. Bose",
+    "K. R. Nair"
+   ],
+   "a": 1,
+   "e": "P. C. Mahalanobis, born in Calcutta (1893), drafted the Second Five Year Plan (Mahalanobis model) and founded the Indian Statistical Institute; he is called the architect of Indian planning.",
+   "ml": "കൽക്കട്ടയിൽ ജനിച്ച പി.സി. മഹലനോബിസ് ആണ് ഇന്ത്യൻ ആസൂത്രണത്തിന്റെ ശില്പി; രണ്ടാം പഞ്ചവത്സര പദ്ധതി അദ്ദേഹത്തിന്റെ മാതൃകയാണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 4",
+   "l": [
+    "GA69",
+    "GA11"
+   ],
+   "s": "GA",
+   "q": "Jayadeva of Bengal is famous for composing which of the following works?",
+   "o": [
+    "Mahabhashya",
+    "Kirtan-Ghosha",
+    "Surya Siddhanta",
+    "Gita Govinda"
+   ],
+   "a": 3,
+   "e": "Jayadeva, 12th-century poet in the court of Lakshmana Sena of Bengal, wrote the Sanskrit Gita Govinda about Radha and Krishna. Mahabhashya is by Patanjali, Kirtan-Ghosha by Sankardeva, Surya Siddhanta is an astronomy text.",
+   "ml": "ബംഗാളിലെ ജയദേവൻ എഴുതിയ പ്രസിദ്ധ കൃതി ഗീതഗോവിന്ദം ആണ് (രാധാ-കൃഷ്ണ പ്രണയം); മഹാഭാഷ്യം പതഞ്ജലിയുടെയും കീർത്തനഘോഷ ശങ്കരദേവന്റെയും ആണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 5",
+   "l": [
+    "GA1"
+   ],
+   "s": "GA",
+   "q": "In which state is the 'Khetri mines' located, from where the Harappans obtained copper?",
+   "o": [
+    "Assam",
+    "Punjab",
+    "Rajasthan",
+    "Maharashtra"
+   ],
+   "a": 2,
+   "e": "Harappans got copper from the Khetri region (Jhunjhunu district) of Rajasthan. Khetri Copper Complex still runs there.",
+   "ml": "ഹാരപ്പക്കാർ ചെമ്പ് കൊണ്ടുവന്നിരുന്ന ഖേത്രി ഖനികൾ രാജസ്ഥാനിലെ ജുൻജുനു ജില്ലയിലാണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 6",
+   "l": [
+    "GA38",
+    "GA34"
+   ],
+   "s": "GA",
+   "q": "What can happen if tooth decay is left untreated in humans?",
+   "o": [
+    "Teeth will become whiter",
+    "Microorganisms may invade the pulp, causing inflammation and infection",
+    "No conclusive studies have been done on the effect of tooth decay",
+    "Plaque will dissolve on its own"
+   ],
+   "a": 1,
+   "e": "Bacteria in plaque make acids that dissolve enamel and dentine. If not treated, the decay reaches the pulp, and microorganisms cause inflammation and infection (toothache, abscess).",
+   "ml": "ദന്തക്ഷയം ചികിത്സിച്ചില്ലെങ്കിൽ ബാക്ടീരിയ പല്ലിന്റെ പൾപ്പിലേക്ക് കടന്ന് വീക്കവും അണുബാധയും ഉണ്ടാക്കും."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 7",
+   "l": [
+    "GA0"
+   ],
+   "s": "GA",
+   "q": "Which of the following is NOT a main feature of the Neolithic period?",
+   "o": [
+    "Use of pottery",
+    "Use of bronze tools",
+    "Domestication of animals",
+    "Beginning of agricultural activities"
+   ],
+   "a": 1,
+   "e": "Neolithic (New Stone Age) people used polished stone tools, pottery, domesticated animals and began farming. Bronze tools belong to the later Chalcolithic/Bronze Age (e.g. Harappan).",
+   "ml": "നവീന ശിലായുഗത്തിൽ മിനുക്കിയ കല്ലായുധങ്ങൾ, മൺപാത്രം, കൃഷി, മൃഗങ്ങളെ ഇണക്കൽ ഉണ്ടായിരുന്നു; വെങ്കല ആയുധങ്ങൾ പിന്നീടുള്ള വെങ്കലയുഗത്തിലാണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 8",
+   "l": [
+    "GA36"
+   ],
+   "s": "GA",
+   "q": "Which mineral is essential for thyroid gland to produce thyroxin hormone in humans?",
+   "o": [
+    "Calcium",
+    "Iodine",
+    "Manganese",
+    "Iron"
+   ],
+   "a": 1,
+   "e": "Thyroxine (T4) contains iodine. Lack of iodine causes goitre; that is why iodised salt is used.",
+   "ml": "തൈറോക്സിൻ ഉണ്ടാക്കാൻ തൈറോയ്ഡ് ഗ്രന്ഥിക്ക് അയഡിൻ വേണം; കുറഞ്ഞാൽ ഗോയിറ്റർ (തൊണ്ടമുഴ) വരും."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 9",
+   "l": [
+    "GA71",
+    "GA72"
+   ],
+   "s": "GA",
+   "q": "'Phulaich Festival' is celebrated in which Indian state/UT?",
+   "o": [
+    "Assam",
+    "Puducherry",
+    "Rajasthan",
+    "Himachal Pradesh"
+   ],
+   "a": 3,
+   "e": "Phulaich (Ukhayang), the festival of flowers, is celebrated in Kinnaur district of Himachal Pradesh in September; people gather flowers from the hills to remember the dead.",
+   "ml": "പൂക്കളുടെ ഉത്സവമായ ഫുലൈച്ച് (ഉഖയാങ്) ഹിമാചൽ പ്രദേശിലെ കിന്നൗർ ജില്ലയിൽ സെപ്റ്റംബറിൽ ആഘോഷിക്കുന്നു."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 10",
+   "l": [
+    "GA40"
+   ],
+   "s": "GA",
+   "q": "For force to come into play at least _____ objects must interact.",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 0,
+   "e": "A force is a push or pull that comes from the interaction of objects, so at least two objects must interact (NCERT Class 8).",
+   "ml": "ബലം ഉണ്ടാകാൻ കുറഞ്ഞത് രണ്ട് വസ്തുക്കൾ തമ്മിൽ പ്രതിപ്രവർത്തിക്കണം."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 11",
+   "l": [
+    "GA71",
+    "GA77"
+   ],
+   "s": "GA",
+   "q": "'Neuleu' songs are performed with music in which Indian state?",
+   "o": [
+    "Assam",
+    "Nagaland",
+    "Karnataka",
+    "Uttarakhand"
+   ],
+   "a": 1,
+   "e": "Neuleu is a folk song form of Nagaland, sung with music to tell the legendary deeds of a hero; Heliamleu is a related dance-song form there.",
+   "ml": "വീരന്മാരുടെ കഥ പറയുന്ന 'ന്യൂലെയു' നാടൻ പാട്ടുകൾ നാഗാലാൻഡിലേതാണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 12",
+   "l": [
+    "GA14"
+   ],
+   "s": "GA",
+   "q": "Khalsa College was founded by the leaders of which of the following movement?",
+   "o": [
+    "Sanyasi Movement",
+    "Singh Sabha Movement",
+    "Shuddhi Movement",
+    "Swadeshi Movement"
+   ],
+   "a": 1,
+   "e": "The Singh Sabha Movement (begun at Amritsar, 1873) worked for Sikh reform and education; its leaders founded Khalsa College, Amritsar in 1892.",
+   "ml": "സിഖ് പരിഷ്കരണ പ്രസ്ഥാനമായ സിംഗ് സഭയുടെ നേതാക്കളാണ് 1892-ൽ അമൃത്സറിൽ ഖൽസ കോളേജ് സ്ഥാപിച്ചത്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 13",
+   "l": [
+    "GA17"
+   ],
+   "s": "GA",
+   "q": "In March 1946, the British government sent a _____ Cabinet Mission to India to examine the demand for Pakistan.",
+   "o": [
+    "two-member",
+    "three-member",
+    "eight-member",
+    "eleven-member"
+   ],
+   "a": 1,
+   "e": "The Cabinet Mission (1946) had three members: Lord Pethick-Lawrence, Sir Stafford Cripps and A. V. Alexander.",
+   "ml": "1946-ലെ ക്യാബിനറ്റ് മിഷനിൽ മൂന്ന് അംഗങ്ങൾ: പെത്തിക് ലോറൻസ്, സ്റ്റാഫോർഡ് ക്രിപ്സ്, എ.വി. അലക്സാണ്ടർ."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 14",
+   "l": [
+    "Extra24"
+   ],
+   "s": "GA",
+   "q": "'HTT-40', developed by HAL is a _____.",
+   "o": [
+    "Trainer aircraft",
+    "Cargo helicopter",
+    "Light attack aircraft",
+    "Passenger aircraft"
+   ],
+   "a": 0,
+   "e": "HTT-40 (Hindustan Turbo Trainer-40) is a basic trainer aircraft built by HAL for training IAF pilots.",
+   "ml": "HAL നിർമ്മിച്ച HTT-40 (ഹിന്ദുസ്ഥാൻ ടർബോ ട്രെയിനർ) പൈലറ്റുമാരെ പരിശീലിപ്പിക്കാനുള്ള ട്രെയിനർ വിമാനമാണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 15",
+   "l": [
+    "Extra24"
+   ],
+   "s": "GA",
+   "q": "India has successfully developed and certified _____, a new explosive that is 2.01 times more lethal than standard Trinitrotoluene (TNT).",
+   "o": [
+    "RDX",
+    "HMX",
+    "SEBEX 2",
+    "JPT"
+   ],
+   "a": 2,
+   "e": "SEBEX 2, made by Economic Explosives Ltd (Solar Industries, Nagpur) and certified by the Indian Navy in 2024, is about 2.01 times as powerful as TNT.",
+   "ml": "TNT-യേക്കാൾ 2.01 മടങ്ങ് ശക്തിയുള്ള SEBEX 2 സ്ഫോടകവസ്തു ഇന്ത്യ വികസിപ്പിച്ചു; ഇന്ത്യൻ നാവികസേന അംഗീകരിച്ചു (2024)."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 16",
+   "l": [
+    "GA66"
+   ],
+   "s": "GA",
+   "q": "Which of the following is the non-debt creating capital receipt?\nI. Recovery of loans\nII. Proceeds from the sale of public sector unit",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 2,
+   "e": "Non-debt capital receipts are capital receipts that create no liability: recovery of loans and disinvestment (sale of PSU shares). Borrowings are debt-creating.",
+   "ml": "ലോൺ തിരിച്ചുപിടിക്കലും പൊതുമേഖലാ ഓഹരി വിൽപ്പനയും (disinvestment) കടം ഉണ്ടാക്കാത്ത capital receipts ആണ്; അതിനാൽ രണ്ടും ശരി."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 17",
+   "l": [
+    "GA59"
+   ],
+   "s": "GA",
+   "q": "The Black soil is very ideal for growing _____.",
+   "o": [
+    "Apple",
+    "Kiwi",
+    "Cotton",
+    "Saffron"
+   ],
+   "a": 2,
+   "e": "Black (regur) soil of the Deccan holds moisture and is rich in lime and magnesia, so it is best for cotton; it is called black cotton soil.",
+   "ml": "കറുത്ത മണ്ണ് (റിഗർ) ഈർപ്പം പിടിച്ചുനിർത്തുന്നതിനാൽ പരുത്തിക്ക് ഏറ്റവും നല്ലതാണ്; 'ബ്ലാക്ക് കോട്ടൺ സോയിൽ' എന്നും പേരുണ്ട്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 18",
+   "l": [
+    "GA63"
+   ],
+   "s": "GA",
+   "q": "In the context of Indian economy, the Balance of Payments typically covers _____ year/years for recording the transactions.",
+   "o": [
+    "one",
+    "two",
+    "five",
+    "six"
+   ],
+   "a": 0,
+   "e": "The Balance of Payments is a record of all economic transactions between residents of a country and the rest of the world during a given period, usually one year (financial year).",
+   "ml": "ഒരു രാജ്യവും ലോകവും തമ്മിലുള്ള ഇടപാടുകൾ Balance of Payments-ൽ സാധാരണ ഒരു വർഷത്തേക്കാണ് രേഖപ്പെടുത്തുന്നത്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 19",
+   "l": [
+    "GA53"
+   ],
+   "s": "GA",
+   "q": "Which of the following is correct regarding Shale Oil and Gas?\nI. Shale gas & oil is defined as natural gas & oil from shale formations.\nII. Older shale wells were primarily horizontal.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 0,
+   "e": "Statement I is correct. Statement II is wrong: older shale wells were vertical; modern shale wells are mainly horizontal (with hydraulic fracturing).",
+   "ml": "ഷെയ്ൽ പാറകളിൽ നിന്നുള്ള പ്രകൃതിവാതകവും എണ്ണയുമാണ് ഷെയ്ൽ ഗ്യാസ്/ഓയിൽ (I ശരി); പഴയ കിണറുകൾ കുത്തനെ (vertical) ആയിരുന്നു, അതിനാൽ II തെറ്റ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 20",
+   "l": [
+    "GA68",
+    "GA69"
+   ],
+   "s": "GA",
+   "q": "Who is the author of the book 'Angry River'?",
+   "o": [
+    "Shashi Tharoor",
+    "R. K. Narayan",
+    "V.S. Naipaul",
+    "Ruskin Bond"
+   ],
+   "a": 3,
+   "e": "'Angry River' is a children's novella by Ruskin Bond about a girl, Sita, caught in a river flood.",
+   "ml": "'ആംഗ്രി റിവർ' എഴുതിയത് റസ്കിൻ ബോണ്ട് ആണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 21",
+   "l": [
+    "Extra3"
+   ],
+   "s": "GA",
+   "q": "The Digital India programme was launched in _____.",
+   "o": [
+    "2015",
+    "2018",
+    "2019",
+    "2021"
+   ],
+   "a": 0,
+   "e": "Digital India was launched by PM Narendra Modi on 1 July 2015 to make India a digitally empowered society.",
+   "ml": "ഡിജിറ്റൽ ഇന്ത്യ പദ്ധതി 2015 ജൂലൈ 1-ന് ആരംഭിച്ചു."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 22",
+   "l": [
+    "Extra19"
+   ],
+   "s": "GA",
+   "q": "The National Green Hydrogen Mission in India aims to achieve a targeted production capacity of 5 million tonnes per annum green hydrogen by _____.",
+   "o": [
+    "2027",
+    "2030",
+    "2035",
+    "2047"
+   ],
+   "a": 1,
+   "e": "The National Green Hydrogen Mission (approved January 2023) targets at least 5 MMT per annum of green hydrogen production capacity by 2030.",
+   "ml": "ദേശീയ ഹരിത ഹൈഡ്രജൻ മിഷന്റെ ലക്ഷ്യം 2030-ഓടെ വർഷം 5 ദശലക്ഷം ടൺ ഗ്രീൻ ഹൈഡ്രജൻ ഉൽപ്പാദനം."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 23",
+   "l": [
+    "GA9"
+   ],
+   "s": "GA",
+   "q": "Which Mughal emperor built Akbar's Mausoleum at Sikandra?",
+   "o": [
+    "Jahangir",
+    "Humayun",
+    "Shahjahan",
+    "Aurangzeb"
+   ],
+   "a": 0,
+   "e": "Akbar's tomb at Sikandra (Agra) was planned by Akbar but built and completed by his son Jahangir (1605-1613).",
+   "ml": "സിക്കന്ദ്രയിലെ അക്ബറിന്റെ ശവകുടീരം പണിതു പൂർത്തിയാക്കിയത് മകൻ ജഹാംഗീർ ആണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 24",
+   "l": [
+    "GA60",
+    "GA39"
+   ],
+   "s": "GA",
+   "q": "Which of the following is a biotic stress for crops?",
+   "o": [
+    "Drought",
+    "Salinity",
+    "Cold",
+    "Insects"
+   ],
+   "a": 3,
+   "e": "Biotic stress comes from living organisms such as insects, pests, fungi, bacteria and weeds. Drought, salinity and cold are abiotic (non-living) stresses.",
+   "ml": "ജീവനുള്ളവ (കീടങ്ങൾ, രോഗാണുക്കൾ) ഉണ്ടാക്കുന്ന സമ്മർദ്ദം biotic stress ആണ്; വരൾച്ച, ഉപ്പ്, തണുപ്പ് abiotic ആണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "GA 25",
+   "l": [
+    "GA77",
+    "GA76"
+   ],
+   "s": "GA",
+   "q": "Which of the following is a Ghan Vadya?",
+   "o": [
+    "Das-kathi",
+    "Naal",
+    "Jantar",
+    "Magudi"
+   ],
+   "a": 0,
+   "e": "Ghan vadya are solid instruments struck against each other (idiophones). Das-kathi (wooden clappers of Odisha) is a ghan vadya. Naal is a drum (avanaddha), Jantar is a string instrument (tata), Magudi is a wind instrument (sushira).",
+   "ml": "കൂട്ടിമുട്ടിച്ച് ശബ്ദമുണ്ടാക്കുന്ന ഘന വാദ്യമാണ് ദസ്-കാഠി (ഒഡീഷ); നാൽ തുകൽവാദ്യം, ജന്തർ തന്ത്രിവാദ്യം, മകുടി സുഷിരവാദ്യം."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 1",
+   "l": [
+    "English40",
+    "English41"
+   ],
+   "s": "English",
+   "q": "Which of the following idioms given in the alternatives has the meaning?\n\nThe informal education one receives by learning from one's experiences, both good and bad, rather than from a formal educational institution.",
+   "o": [
+    "Walk of life",
+    "A lease of life",
+    "The university of life",
+    "Elixir of life"
+   ],
+   "a": 2,
+   "e": "'The university of life' = learning from real-life experiences, good and bad, not from a school or college. 'Walk of life' = a person's job or social position; 'a (new) lease of life' = a new chance to be active; 'elixir of life' = a magic drink that gives long life.",
+   "ml": "'The university of life' എന്നാൽ സ്കൂളിൽ നിന്നല്ല, ജീവിതാനുഭവങ്ങളിൽ നിന്ന് പഠിക്കുന്നത്."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 2",
+   "l": [
+    "English42",
+    "English43"
+   ],
+   "s": "English",
+   "q": "Which of the following idioms given in the alternatives has the meaning?\n\nEagerly, with great enthusiasm, or ready to enjoy oneself.",
+   "o": [
+    "Bear the bell",
+    "Passing bells",
+    "With bells on",
+    "Sound as a bell"
+   ],
+   "a": 2,
+   "e": "'With bells on' = eagerly, with great enthusiasm (e.g. 'I'll be there with bells on'). 'Bear the bell' = be the leader / win first place; 'passing bell' = bell rung at a death; 'sound as a bell' = in perfect health or condition.",
+   "ml": "'With bells on' എന്നാൽ വളരെ ഉത്സാഹത്തോടെ, സന്തോഷത്തോടെ എന്തെങ്കിലും ചെയ്യാൻ തയ്യാറായി."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 3",
+   "l": [
+    "English40",
+    "English41"
+   ],
+   "s": "English",
+   "q": "From the alternatives given below, select the correct meaning of the idiom.\n\nBe up to the minute.",
+   "o": [
+    "At the last possible instant or opportunity",
+    "To wait or pause",
+    "To be as current as is possible",
+    "At a very rapid pace"
+   ],
+   "a": 2,
+   "e": "'Up to the minute' = completely modern, having the latest information (most current). 'At the last minute' would be 'at the last possible instant'.",
+   "ml": "'Up to the minute' എന്നാൽ ഏറ്റവും പുതിയ വിവരം ഉള്ള, ഏറ്റവും current ആയ."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 4",
+   "l": [
+    "English52",
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "Choose the correctly spelt word from the given options.",
+   "o": [
+    "Compitetor",
+    "Compititor",
+    "Competttitor",
+    "Competitor"
+   ],
+   "a": 3,
+   "e": "Correct spelling: c-o-m-p-e-t-i-t-o-r (from 'compete'). Keep 'compet' from compete, then add '-itor'.",
+   "ml": "'Compete' എന്ന വാക്കിൽ നിന്നാണ് - അതുകൊണ്ട് Competitor (compet + itor) ആണ് ശരി."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 5",
+   "l": [
+    "English52",
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "Select the option with the correct spelling that can replace the underlined word in the given sentence. If the spelling in the given sentence is already correct, choose Option \"No replacement required\".\n\nHis bumptous (underlined) behaviour at the party annoyed everyone and made him few friends.",
+   "o": [
+    "bumptious",
+    "bumptios",
+    "bumptius",
+    "No replacement required"
+   ],
+   "a": 0,
+   "e": "Correct spelling is 'bumptious' (b-u-m-p-t-i-o-u-s), meaning arrogant and too self-confident. 'bumptous' misses the 'i'.",
+   "ml": "ശരിയായ spelling 'bumptious' - അഹങ്കാരത്തോടെ സ്വയം വലിയ ആളെന്ന് കാണിക്കുന്ന സ്വഭാവം."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 6",
+   "l": [
+    "English48",
+    "English49"
+   ],
+   "s": "English",
+   "q": "Match the word with its closest synonym.\n\nWord: Cautious",
+   "o": [
+    "Reckless",
+    "Careful",
+    "Quick",
+    "Confident"
+   ],
+   "a": 1,
+   "e": "Cautious = careful, avoiding risks. Reckless is its opposite (antonym).",
+   "ml": "Cautious എന്നാൽ ശ്രദ്ധയോടെ (Careful); Reckless അതിന്റെ opposite ആണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 7",
+   "l": [
+    "English48",
+    "English49"
+   ],
+   "s": "English",
+   "q": "Choose the word that is the most appropriate synonym of the word \"grin\".",
+   "o": [
+    "Cry",
+    "Shout",
+    "Smile",
+    "Yawn"
+   ],
+   "a": 2,
+   "e": "Grin = a broad smile showing the teeth. So the synonym is Smile.",
+   "ml": "Grin എന്നാൽ പല്ല് കാണിച്ച് വലിയ ചിരി - Smile."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 8",
+   "l": [
+    "English52",
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "There are four underlined words in the sentence given below. One of them is misspelt. Choose the option with the misspelt word.\n\nThe witness gave a credible statement, free from ambiguities, and consistant with established precedents.\n(Underlined: credible, ambiguities, consistant, precedents)",
+   "o": [
+    "credible",
+    "ambiguities",
+    "consistant",
+    "precedents"
+   ],
+   "a": 2,
+   "e": "The correct spelling is 'consistent' (ends in -ent, not -ant). The other three words are spelt correctly.",
+   "ml": "ശരിയായ spelling 'consistent' (-ent) ആണ്; 'consistant' തെറ്റ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 9",
+   "l": [
+    "English52",
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "Choose the misspelt word from the given options.",
+   "o": [
+    "Occurrence",
+    "Apparent",
+    "Privilage",
+    "Parallel"
+   ],
+   "a": 2,
+   "e": "The correct spelling is 'privilege' (p-r-i-v-i-l-e-g-e). 'Privilage' is wrong. Occurrence (double c, double r), Apparent and Parallel are correct.",
+   "ml": "ശരിയായ spelling 'Privilege' ആണ് - 'Privilage' തെറ്റായി എഴുതിയതാണ്."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 10",
+   "l": [
+    "English50",
+    "Extra4"
+   ],
+   "s": "English",
+   "q": "Choose the word that is most opposite in meaning to \"amusing\".",
+   "o": [
+    "Humorous",
+    "Boring",
+    "Entertaining",
+    "Witty"
+   ],
+   "a": 1,
+   "e": "Amusing = funny, entertaining. Humorous, Entertaining and Witty are synonyms. The opposite (antonym) is Boring.",
+   "ml": "Amusing എന്നാൽ രസകരം; അതിന്റെ opposite Boring (മടുപ്പിക്കുന്ന)."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 11",
+   "l": [
+    "English50",
+    "Extra4"
+   ],
+   "s": "English",
+   "q": "Choose the word that is the antonym of Forbidden.",
+   "o": [
+    "Prohibited",
+    "Allowed",
+    "Restricted",
+    "Barred"
+   ],
+   "a": 1,
+   "e": "Forbidden = not allowed. Prohibited, Restricted and Barred are synonyms. The antonym is Allowed.",
+   "ml": "Forbidden എന്നാൽ അനുവാദമില്ലാത്തത്; opposite Allowed (അനുവദിച്ചത്)."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 12",
+   "l": [
+    "English52",
+    "Extra12"
+   ],
+   "s": "English",
+   "q": "Which sentence is correct?",
+   "o": [
+    "He wrote a long later to his friend.",
+    "He wrote a long litter to his friend.",
+    "He wrote a long latter to his friend.",
+    "He wrote a long letter to his friend."
+   ],
+   "a": 3,
+   "e": "Letter = a written message, which is what one writes to a friend. Later = afterwards; litter = rubbish; latter = the second of two.",
+   "ml": "സുഹൃത്തിന് എഴുതുന്നത് letter (കത്ത്); later, litter, latter എന്നിവ വേറെ അർത്ഥമുള്ള വാക്കുകൾ."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 13",
+   "l": [
+    "English44",
+    "English45"
+   ],
+   "s": "English",
+   "q": "Choose the most suitable one-word substitution for the following.\n\nA person who spends too much.",
+   "o": [
+    "Miser",
+    "Spendthrift",
+    "Generous",
+    "Philanthropist"
+   ],
+   "a": 1,
+   "e": "Spendthrift = a person who spends money too much / wastefully. Miser = one who hates spending; philanthropist = one who gives money to help others.",
+   "ml": "പണം അമിതമായി ചെലവാക്കുന്ന ആൾ - Spendthrift; പിശുക്കൻ - Miser."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 14",
+   "l": [
+    "English46",
+    "English47"
+   ],
+   "s": "English",
+   "q": "Choose the most suitable one-word substitution for the following.\n\nThe use of too many words to say something simple.",
+   "o": [
+    "Rhetoric",
+    "Circumlocution",
+    "Hyperbole",
+    "Eloquence"
+   ],
+   "a": 1,
+   "e": "Circumlocution = using many words where a few would do (talking around the point). Hyperbole = exaggeration; rhetoric = persuasive speech; eloquence = fluent, powerful speaking.",
+   "ml": "ലളിതമായ കാര്യം പറയാൻ ഒരുപാട് വാക്കുകൾ ഉപയോഗിക്കുന്നത് - Circumlocution."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 15",
+   "l": [
+    "English19",
+    "English21"
+   ],
+   "s": "English",
+   "q": "Select the correct alternative to fill in the blank with the correct preposition in the following sentence.\n\nMy neighbour is envious ______ me for my new car.",
+   "o": [
+    "for",
+    "on",
+    "of",
+    "to"
+   ],
+   "a": 2,
+   "e": "'Envious' takes the preposition 'of': envious of somebody (for something). So: envious of me for my new car.",
+   "ml": "'Envious' കഴിഞ്ഞ് 'of' വരും - envious of someone."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 16",
+   "l": [
+    "English20",
+    "English21"
+   ],
+   "s": "English",
+   "q": "Select the correct alternative to fill in the blank with the correct preposition in the following sentence.\n\nThe rules of the land were foreign ______ the new immigrants.",
+   "o": [
+    "for",
+    "of",
+    "over",
+    "to"
+   ],
+   "a": 3,
+   "e": "'Foreign to' = strange or unfamiliar to someone. So: foreign to the new immigrants.",
+   "ml": "'Foreign to someone' എന്നാൽ ആ ആൾക്ക് അപരിചിതം - അതിനാൽ 'to'."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 17",
+   "l": [
+    "English36",
+    "English40"
+   ],
+   "s": "English",
+   "q": "A part of the following sentence is underlined. Choose the option that can replace the underlined part to improve the sentence. In case Options A, B and C are not found suitable, choose Option D: \"No Improvement Required.\"\n\nThe speaker warned that the economy would hang on a thin thread (underlined) if corruption continued unchecked.",
+   "o": [
+    "hang by a thin thread",
+    "hang upon a thin thread",
+    "hang with a thin thread",
+    "No improvement required"
+   ],
+   "a": 0,
+   "e": "The idiom is 'hang by a thread' = be in a very risky, uncertain state. The correct preposition is 'by', so 'hang by a thin thread'.",
+   "ml": "Idiom 'hang by a thread' ആണ് - preposition 'by'; അപകടകരമായ അവസ്ഥയിൽ."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 18",
+   "l": [
+    "English55"
+   ],
+   "s": "English",
+   "q": "Given below are six sentences taken from a paragraph. The first and the last sentences are numbered S1 and S2 and are placed in the first and last positions respectively and are fixed in their positions. The other four sentences between the first and last sentences are jumbled up and are numbered A, B, C, and D. Rearrange the jumbled sentences in a logical sequence keeping the unity and coherence of the paragraph intact. Choose the correct alternative that best describes the sequence.\n\nS1. My real life is the one nobody talks about anymore, except Father Paul LeBoeuf, another old buck.\nA. But I can't get him on a horse anymore.\nB. His face is ruddy, and he jokes about being a whiskey priest, though he's not.\nC. He has a decade on me: he's sixty-four, a big man, bald on top with grey at the sides; when he had hair, it was black.\nD. He gets outdoors as much as he can, goes for a long walk every morning, and hunts and fishes with me.\nS2. Ten years ago I could badger him into a trail ride; I had to give him a western saddle, and he'd hold the pummel and bounce through the woods with me, and be sore for days.",
+   "o": [
+    "ADBC",
+    "CBDA",
+    "CBAD",
+    "DABC"
+   ],
+   "a": 1,
+   "e": "S1 introduces Father Paul. C describes him (age, size, hair), B continues his appearance (ruddy face, jokes). D tells what he does outdoors with the narrator, A contrasts: 'But I can't get him on a horse anymore', which leads to S2 about trail rides ten years ago. Order: C B D A.",
+   "ml": "C-യിൽ Father Paul-നെ പരിചയപ്പെടുത്തുന്നു, B മുഖം, D outdoor ശീലങ്ങൾ, A 'But... horse' - അത് S2-ലെ horse ride-ലേക്ക് നയിക്കുന്നു: CBDA."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 19",
+   "l": [
+    "English55"
+   ],
+   "s": "English",
+   "q": "Given below are six sentences taken from a paragraph. The first and the last sentences are numbered S1 and S2 and are placed in the first and last positions respectively and are fixed in their positions. The other four sentences between the first and last sentences are jumbled up and are numbered A, B, C, and D. Rearrange the jumbled sentences in a logical sequence keeping the unity and coherence of the paragraph intact. Choose the correct alternative that best describes the sequence.\n\nS1. The word pronounced by the eccentric veteran seemed to have a magical effect on the rest of the company present.\nA. Probably they had expected to profit by my intoxication; but finding that my new friend was benevolently bent on preventing me from getting dead drunk, had now abandoned all hope of thriving pleasantly on my winnings.\nB. When the old soldier returned and sat down again opposite to me at the table, we had the room to ourselves.\nC. Whatever their motive might be, at any rate they went away in a body.\nD. With one accord they all rose to depart.\nS2. I could see the croupier, in a sort of vestibule which opened out of it, eating his supper in solitude.",
+   "o": [
+    "ACBD",
+    "DACB",
+    "CBAD",
+    "BADC"
+   ],
+   "a": 1,
+   "e": "The 'magical effect' of S1 is D: they all rose to depart. A gives the probable reason, C ('Whatever their motive might be') closes it: they went away. B: when the soldier returned, the room was empty, and S2 continues describing the room. Order: D A C B.",
+   "ml": "S1-ലെ magical effect = D (എല്ലാവരും എഴുന്നേറ്റു), A കാരണം, C 'Whatever their motive' - പോയി, B മുറി ഒഴിഞ്ഞു: DACB."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 20",
+   "l": [
+    "English36",
+    "English43"
+   ],
+   "s": "English",
+   "q": "A part of the following sentence is underlined. Choose the option that can replace the underlined part to improve the sentence. If you feel Options A, B, or C do not improve the sentence, then choose Option D: \"No improvement required.\"\n\nThe cunning minister is a master at the art of running with the hounds and hunting with the hare (underlined).",
+   "o": [
+    "dancing with the hare and hunting with the hounds",
+    "dining with the hare and running with the hounds",
+    "running with the hare and hunting with the hounds",
+    "No improvement required"
+   ],
+   "a": 2,
+   "e": "The idiom is 'run with the hare and hunt with the hounds' = try to support both sides in a conflict. The sentence swaps hare and hounds, so option C corrects it.",
+   "ml": "Idiom 'run with the hare and hunt with the hounds' - രണ്ട് പക്ഷത്തെയും ഒരേസമയം പിന്തുണയ്ക്കുക."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 21",
+   "l": [
+    "English53"
+   ],
+   "s": "English",
+   "q": "Read the following passage carefully and answer the questions based on the passage:\n\nLeadership studies are an emergent discipline, and the concept of leadership will continue to change. Leadership lore is defined as an influence relationship among leaders and followers who want real change and outcomes that reflect their shared purpose. Leadership involves influence. It occurs among people who intentionally seek significant change, and the changes reflect a shared purpose among leaders and their followers.\nInfluence means that the relationship among people is not passive; however, it is also part of this definition that influence is multidirectional. It does not use orders or threats to make somebody do something. The basic cultural values in America make it easiest to think of leadership as something a leader does to a follower. However, leadership has an effect in both directions. In most organizations, superiors influence subordinates, but subordinates also influence superiors. The people involved in the relationship want real and important changes- leadership involves creating change, not maintaining what normally happens.\n\nAccording to the passage, leadership primarily involves:",
+   "o": [
+    "Influencing others toward meaningful change",
+    "Maintaining the status quo",
+    "Issuing commands for compliance",
+    "Enforcing authority through hierarchy"
+   ],
+   "a": 0,
+   "e": "The passage says 'Leadership involves influence' among people who 'intentionally seek significant change', and 'leadership involves creating change, not maintaining what normally happens'. It does not use orders or threats.",
+   "ml": "Passage പ്രകാരം leadership = മറ്റുള്ളവരെ influence ചെയ്ത് അർത്ഥവത്തായ മാറ്റം കൊണ്ടുവരുന്നത്."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 22",
+   "l": [
+    "English53"
+   ],
+   "s": "English",
+   "q": "Read the following passage carefully and answer the questions based on the passage:\n\nLeadership studies are an emergent discipline, and the concept of leadership will continue to change. Leadership lore is defined as an influence relationship among leaders and followers who want real change and outcomes that reflect their shared purpose. Leadership involves influence. It occurs among people who intentionally seek significant change, and the changes reflect a shared purpose among leaders and their followers.\nInfluence means that the relationship among people is not passive; however, it is also part of this definition that influence is multidirectional. It does not use orders or threats to make somebody do something. The basic cultural values in America make it easiest to think of leadership as something a leader does to a follower. However, leadership has an effect in both directions. In most organizations, superiors influence subordinates, but subordinates also influence superiors. The people involved in the relationship want real and important changes- leadership involves creating change, not maintaining what normally happens.\n\nLeadership, according to the passage, does not involve:",
+   "o": [
+    "Shared purpose",
+    "Passive relationships",
+    "Significant change",
+    "Mutual influence"
+   ],
+   "a": 1,
+   "e": "The passage says 'the relationship among people is not passive'. Shared purpose, significant change and influence in both directions are all part of leadership.",
+   "ml": "Passage-ൽ 'relationship is not passive' എന്ന് പറയുന്നു - അതിനാൽ Passive relationships ഉൾപ്പെടില്ല."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 23",
+   "l": [
+    "English53"
+   ],
+   "s": "English",
+   "q": "Read the following passage carefully and answer the questions based on the passage:\n\nLeadership studies are an emergent discipline, and the concept of leadership will continue to change. Leadership lore is defined as an influence relationship among leaders and followers who want real change and outcomes that reflect their shared purpose. Leadership involves influence. It occurs among people who intentionally seek significant change, and the changes reflect a shared purpose among leaders and their followers.\nInfluence means that the relationship among people is not passive; however, it is also part of this definition that influence is multidirectional. It does not use orders or threats to make somebody do something. The basic cultural values in America make it easiest to think of leadership as something a leader does to a follower. However, leadership has an effect in both directions. In most organizations, superiors influence subordinates, but subordinates also influence superiors. The people involved in the relationship want real and important changes- leadership involves creating change, not maintaining what normally happens.\n\nBased on the passage, which of the following best describes leadership?",
+   "o": [
+    "Leaders tell people what to do and expect them to follow without asking questions.",
+    "People compete to be in charge and control what happens at work.",
+    "Leaders and followers work together to make changes on purpose.",
+    "A passive situation where roles stay the same, and results happen naturally without any intentional effort."
+   ],
+   "a": 2,
+   "e": "Leadership is 'an influence relationship among leaders and followers who want real change', who 'intentionally seek significant change' with a shared purpose: leaders and followers working together to make changes on purpose.",
+   "ml": "Leaders-ഉം followers-ഉം ഒരുമിച്ച് ബോധപൂർവ്വം മാറ്റം കൊണ്ടുവരുന്നതാണ് leadership."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 24",
+   "l": [
+    "English53"
+   ],
+   "s": "English",
+   "q": "Read the following passage carefully and answer the questions based on the passage:\n\nLeadership studies are an emergent discipline, and the concept of leadership will continue to change. Leadership lore is defined as an influence relationship among leaders and followers who want real change and outcomes that reflect their shared purpose. Leadership involves influence. It occurs among people who intentionally seek significant change, and the changes reflect a shared purpose among leaders and their followers.\nInfluence means that the relationship among people is not passive; however, it is also part of this definition that influence is multidirectional. It does not use orders or threats to make somebody do something. The basic cultural values in America make it easiest to think of leadership as something a leader does to a follower. However, leadership has an effect in both directions. In most organizations, superiors influence subordinates, but subordinates also influence superiors. The people involved in the relationship want real and important changes- leadership involves creating change, not maintaining what normally happens.\n\nWhen the passage describes influence as \"multidirectional,\" it means that:",
+   "o": [
+    "Influence depends entirely on the personality of the leader rather than the responses of followers.",
+    "Influence moves in many directions but ultimately favors the authority of the leader in formal settings.",
+    "Influence is unpredictable and tends to weaken organizational stability over time.",
+    "Influence is shared among people so that both leaders and followers affect each other's choices and actions."
+   ],
+   "a": 3,
+   "e": "The passage explains: 'leadership has an effect in both directions... superiors influence subordinates, but subordinates also influence superiors'. So influence is shared and mutual.",
+   "ml": "Multidirectional = superiors subordinates-നെയും, subordinates superiors-നെയും influence ചെയ്യുന്നു - പരസ്പരം."
+  },
+  {
+   "p": "m260219a",
+   "n": "English 25",
+   "l": [
+    "English53"
+   ],
+   "s": "English",
+   "q": "Read the following passage carefully and answer the questions based on the passage:\n\nLeadership studies are an emergent discipline, and the concept of leadership will continue to change. Leadership lore is defined as an influence relationship among leaders and followers who want real change and outcomes that reflect their shared purpose. Leadership involves influence. It occurs among people who intentionally seek significant change, and the changes reflect a shared purpose among leaders and their followers.\nInfluence means that the relationship among people is not passive; however, it is also part of this definition that influence is multidirectional. It does not use orders or threats to make somebody do something. The basic cultural values in America make it easiest to think of leadership as something a leader does to a follower. However, leadership has an effect in both directions. In most organizations, superiors influence subordinates, but subordinates also influence superiors. The people involved in the relationship want real and important changes- leadership involves creating change, not maintaining what normally happens.\n\nThe passage explains how leadership is different from routine management for several reasons:",
+   "o": [
+    "Leadership demands intentional, meaningful change rather than merely maintaining what typically happens.",
+    "Leadership mainly depends on making people follow rules through orders and tight control.",
+    "Leadership does not focus on change but instead reinforces the patterns already in place in the organization.",
+    "Leadership is about keeping things stable and making sure current practices continue smoothly."
+   ],
+   "a": 0,
+   "e": "The last line says 'leadership involves creating change, not maintaining what normally happens', and people 'intentionally seek significant change'. Routine management maintains; leadership changes.",
+   "ml": "Leadership = ബോധപൂർവ്വമായ, അർത്ഥവത്തായ മാറ്റം; നിലവിലുള്ളത് നിലനിർത്തുന്നതല്ല."
   }
  ]
 }

@@ -74,7 +74,7 @@ if pq:
         if k in seenq: E.append(f'{w}: duplicate')
         seenq.add(k)
     for k, v in papers.items():
-        if not (v.get('date') and v.get('slot') and str(v.get('src', '')).startswith('https://')): E.append(f'pyq paper {k}: needs date, slot and source link')
+        if not (v.get('date') and v.get('slot') and (str(v.get('src', '')).startswith('https://') or v.get('own'))): E.append(f'pyq paper {k}: needs date, slot and source link')
 im = load('indiamap.json')
 if im:
     S = im.get('states', {}); cells = set()
