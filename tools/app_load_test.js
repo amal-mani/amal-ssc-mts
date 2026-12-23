@@ -34,7 +34,7 @@ try{R.dayFn=typeof dayCheck==='function'&&dayNow()===dkey;const SP=Storage.proto
 }catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
 `+html.slice(end);
 function run(day,seed){return new Promise(res=>{const errs=[];const vc=new VirtualConsole();
- vc.on('jsdomError',e=>errs.push((e.detail&&e.detail.stack||e.message).split('\n').slice(0,2).join(' | ')));
+ vc.on('jsdomError',e=>{const m=(e.detail&&e.detail.stack||e.message).split('\n').slice(0,2).join(' | ');if(/Not implemented: HTMLCanvasElement/.test(m))return;/* the test browser has no canvas; phones do */errs.push(m)});
  const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://appassets.androidplatform.net/assets/www/index.html',virtualConsole:vc,pretendToBeVisual:true,
   beforeParse(w){const T=new Date(day+'T19:00:00+05:30').getTime(),RD=w.Date;
    w.Date=class extends RD{constructor(...a){if(!a.length)super(T);else super(...a)}static now(){return T}};

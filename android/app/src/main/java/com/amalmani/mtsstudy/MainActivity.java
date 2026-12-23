@@ -107,6 +107,24 @@ public class MainActivity extends Activity {
         } catch (Exception e) { }
     }
 
+    /** Audio stopping in the pocket (Amal, 23 Dec 2026): ask Android once to let the app run with the screen off.
+     *  The phone shows its own "Allow app to always run in background?" box. Asked again only after 2 days, or when he taps the button. */
+    void askBackground(boolean force) {
+        runOnUiThread(() -> {
+            try {
+                if (Build.VERSION.SDK_INT < 23) return;
+                android.os.PowerManager pm = (android.os.PowerManager) getSystemService(POWER_SERVICE);
+                if (pm == null || pm.isIgnoringBatteryOptimizations(getPackageName())) return;
+                android.content.SharedPreferences p = getSharedPreferences("mts_bg", MODE_PRIVATE);
+                long last = p.getLong("asked", 0), now = System.currentTimeMillis();
+                if (!force && now - last < 2L * 24 * 60 * 60 * 1000) return;
+                p.edit().putLong("asked", now).apply();
+                Intent it = new Intent(android.provider.Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:" + getPackageName()));
+                try { startActivity(it); } catch (Exception e) { startActivity(new Intent(android.provider.Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)); }
+            } catch (Exception e) { }
+        });
+    }
+
     class Speaker {
         @JavascriptInterface
         public void speak(String text) {
@@ -117,6 +135,7 @@ public class MainActivity extends Activity {
     class AppBridge {
         @JavascriptInterface
         public void listen(String json, String name, int start, float rate) {
+            askBackground(false);
             Intent it = new Intent(MainActivity.this, ListenService.class).setAction(ListenService.A_PLAY)
                     .putExtra("list", json).putExtra("name", name).putExtra("start", start).putExtra("rate", rate);
             try { if (Build.VERSION.SDK_INT >= 26) startForegroundService(it); else startService(it); } catch (Exception e) { }
@@ -126,6 +145,27 @@ public class MainActivity extends Activity {
             if (ListenService.self == null && !ListenService.A_STOP.equals(cmd)) return;
             try { startService(new Intent(MainActivity.this, ListenService.class).setAction(cmd).putExtra("rate", rate)); } catch (Exception e) { }
         }
+        /** topic picture for the lock screen and notification: a small PNG made by the page (base64), saved as files/art/<key>.png */
+        @JavascriptInterface
+        public boolean putArt(String key, String b64) {
+            try {
+                if (key == null || !key.matches("[A-Za-z0-9_-]{1,60}") || b64 == null || b64.length() > 400000) return false;
+                java.io.File d = new java.io.File(getFilesDir(), "art"); if (!d.exists()) d.mkdirs();
+                java.io.File f = new java.io.File(d, key + ".png");
+                byte[] b = android.util.Base64.decode(b64, android.util.Base64.DEFAULT);
+                java.io.FileOutputStream o = new java.io.FileOutputStream(f); o.write(b); o.close();
+                return true;
+            } catch (Exception e) { return false; }
+        }
+        @JavascriptInterface
+        public boolean hasArt(String key) { try { return key != null && key.matches("[A-Za-z0-9_-]{1,60}") && new java.io.File(new java.io.File(getFilesDir(), "art"), key + ".png").exists(); } catch (Exception e) { return false; } }
+        /** true when Android lets the app play on with the screen off (battery optimisation is off for it) */
+        @JavascriptInterface
+        public boolean bgOk() {
+            try { if (Build.VERSION.SDK_INT < 23) return true; android.os.PowerManager pm = (android.os.PowerManager) getSystemService(POWER_SERVICE); return pm == null || pm.isIgnoringBatteryOptimizations(getPackageName()); } catch (Exception e) { return true; }
+        }
+        @JavascriptInterface
+        public void askBg() { askBackground(true); }
         @JavascriptInterface
         public String audioPack() { return AudioPack.ready(MainActivity.this); }
         /** Audio Schedule: ids of the classes that were played to the end (see ListenService.markHeard) */

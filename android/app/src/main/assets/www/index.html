@@ -1575,6 +1575,59 @@ function boostPanel(){const ms=monMonths(),sd=st.schDone[dkey],n=schQs().length;
 document.addEventListener('click',e=>{const b=e.target.closest('#schGo,[data-monm]');if(!b||b.disabled)return;e.preventDefault();if(b.id==='schGo')startSchemes();else startMonMock(b.dataset.monm)});
 {const _deB=drawExam;drawExam=function(){const r=_deB.apply(this,arguments);try{const el=$('examBody');if(el&&!$('boostBox')){const pb=$('paperBox');if(pb)pb.insertAdjacentHTML('afterend',boostPanel());else el.insertAdjacentHTML('beforeend',boostPanel())}}catch(e){}return r}}
 
+/* ---------- Topic pictures for audio classes and the news (Amal, 23 Dec 2026): shown in the player, in the Audio Schedule,
+   and on the phone's lock screen / notification. Drawn by the app itself: subject colour, a big symbol, the topic name. ---------- */
+const ART_RULES={
+ GA:[[/buddh/i,'☸️','Buddha'],[/jain|mahavir/i,'🙏','Jainism'],[/harappa|indus/i,'🏺','Harappa'],[/vedic/i,'📜','Vedic age'],[/gupta/i,'🏛️','Guptas'],[/maurya|ashok/i,'🦁','Mauryas'],
+  [/mughal|akbar|babur|humayun|shah jahan|aurangzeb/i,'🕌','Mughals'],[/sultanate|khilji|tughlaq|lodi/i,'🏰','Delhi Sultanate'],[/arab|turk|ghazni|ghori|invasion/i,'🐎','Invasions'],
+  [/maratha|shivaji/i,'🚩','Marathas'],[/chola|pallava|chalukya|vijayanagar|bahmani|rashtrakuta|south indian/i,'🛕','South India'],[/1857|revolt/i,'⚔️','Revolt of 1857'],
+  [/gandhi|freedom|national movement|\bINC\b|congress|swadeshi|non-cooperation|quit india|independence|partition|revolutionar|19[0-4]\d/i,'✊','Freedom struggle'],
+  [/governor.general|viceroy|british|european|east india/i,'⛵','British rule'],[/ancient|history|medieval|period|empire|dynasty/i,'📜','History'],
+  [/election/i,'🗳️','Elections'],[/constitution|\barticles?\b|parliament|president|fundamental|rights|polity|judiciary|court|amendment|panchayat|governor|lok sabha|rajya sabha|preamble/i,'⚖️','Polity'],
+  [/river|dam|lake/i,'🏞️','Rivers'],[/mountain|himalaya|hill|peak/i,'🏔️','Mountains'],[/soil|crop|agri|farm/i,'🌾','Agriculture'],[/national park|wildlife|forest|tiger|environment|ecolog/i,'🌳','Environment'],
+  [/solar|planet|space|isro|satellite/i,'🚀','Space'],[/geograph|\bstates?\b|capital|ocean|earth|climate|map/i,'🌍','Geography'],
+  [/light|optic|mirror|lens/i,'💡','Light'],[/force|motion|newton|physics|electric|sound|magnet|energy|heat/i,'⚛️','Physics'],
+  [/chemi|acid|metal|element|compound|reaction/i,'🧪','Chemistry'],[/bio|cell|human|disease|vitamin|blood|body|plant|animal|nutrition|health/i,'🧬','Biology'],
+  [/econom|bank|rbi|budget|gst|tax|money|inflation|five.year/i,'🏦','Economy'],[/scheme|yojana|mission|abhiyan/i,'📋','Schemes'],
+  [/dance|music|festival|\barts?\b|culture|instrument|painting|folk/i,'🎭','Culture'],[/sport|\bcup\b|olympic|cricket|hockey|football|games|trophy/i,'🏆','Sports'],
+  [/book|author/i,'📚','Books'],[/award|prize|honour/i,'🏅','Awards'],[/computer|internet|software|hardware|ms office|excel/i,'💻','Computer']],
+ Quant:[[/percent/i,'%','Percentage'],[/profit|loss|discount|marked/i,'💰','Profit & loss'],[/interest/i,'🏦','Interest'],[/ratio|proportion|partnership/i,'a:b','Ratio'],
+  [/average/i,'x̄','Average'],[/time and work|\bwork\b|pipe|cistern/i,'⏱️','Time & work'],[/speed|train|distance|boat|stream/i,'🚆','Speed & trains'],
+  [/mensuration|area|volume|perimeter|circle|triangle|geometry|lines|angles/i,'📐','Geometry'],[/hcf|lcm/i,'LCM','HCF & LCM'],[/square|cube|root/i,'x²','Squares & roots'],
+  [/simplif|bodmas|fraction|decimal/i,'÷×','Simplification'],[/number system|divisib|number/i,'123','Numbers'],[/\bages?\b/i,'🎂','Ages'],[/data interpretation|chart|graph|table/i,'📊','Data'],[/algebra/i,'x+y','Algebra'],[/trigonometr/i,'📐','Trigonometry']],
+ Reasoning:[[/series/i,'1 2 ?','Series'],[/analog/i,'A:B','Analogy'],[/coding|decoding/i,'🔐','Coding'],[/blood|relation|family/i,'👪','Blood relation'],[/direction/i,'🧭','Direction'],
+  [/clock/i,'⏰','Clock'],[/calendar/i,'📅','Calendar'],[/dictionary|word order/i,'🔤','Dictionary order'],[/seating|arrangement|ranking|order/i,'🪑','Seating'],[/venn/i,'⭕','Venn diagram'],[/syllogism/i,'⭕','Syllogism'],[/count|figure/i,'🔺','Counting figures'],[/odd one|classification/i,'🔍','Odd one out'],
+  [/mathematical operation|operation/i,'+−×÷','Maths operations'],[/missing number/i,'?','Missing number'],[/mirror|water image/i,'b|d','Mirror image'],[/paper|cutting|folding/i,'✂️','Paper cutting'],[/dice|cube/i,'🎲','Dice'],[/\bages?\b/i,'🎂','Ages'],[/alphabet|letter/i,'ABC','Alphabet']],
+ English:[[/idiom|phrase/i,'💬','Idioms'],[/spell/i,'ABC','Spelling'],[/voice|narration|speech/i,'🗣️','Voice & speech'],[/synonym|antonym|vocab|one word/i,'📖','Words'],
+  [/passage|comprehension|cloze/i,'📄','Reading'],[/noun|pronoun/i,'N','Nouns & pronouns'],[/adjective|adverb/i,'Adj','Adjectives & adverbs'],[/verb|tense/i,'V','Verbs'],[/\barticles?\b/i,'a an the','Articles'],[/preposition/i,'in on at','Prepositions'],
+  [/error|sentence|clause|agreement|conjunction|grammar/i,'✍️','Grammar']]};
+const ART_DEF={Quant:['➗','Maths'],Reasoning:['🧩','Reasoning'],English:['Aa','English'],GA:['🌏','General awareness'],CA:['📰','Current affairs'],Extra:['⭐','Exam extras'],Mock:['📝','Mock test']};
+function artSpec(l){const ttl=String(l&&l.title||''),t=l&&l.t||'GA';let hit=null;
+  let m=null;if(t==='Extra'){const g=ttl.match(/^(Quant|Reasoning|English|GA)\s*:/i);m=g?{quant:'Quant',reasoning:'Reasoning',english:'English',ga:'GA'}[g[1].toLowerCase()]:null}
+  const order=t==='Extra'?(m?ART_RULES[m]:ART_RULES.GA.concat(ART_RULES.Quant,ART_RULES.Reasoning,ART_RULES.English)):(ART_RULES[t]||[]);
+  for(const r of order){if(r[0].test(ttl.replace(/^(Quant|Reasoning|English|GA)\s*:/i,''))){hit=r;break}}
+  const d=ART_DEF[t]||ART_DEF.GA,sym=hit?hit[1]:d[0],lab=hit?hit[2]:(t==='CA'?ttl.slice(0,20)||d[1]:d[1]);return{sym,lab,sub:TNAME[t]||t,col:COL[t]||'#6d28d9',key:'v1-'+String(l&&l.id||t).replace(/[^A-Za-z0-9_-]/g,'')}}
+const ART_URL={};
+function artDraw(a){if(ART_URL[a.key])return ART_URL[a.key];try{const c=document.createElement('canvas');c.width=c.height=320;const x=c.getContext('2d');if(!x)return '';
+  const g=x.createLinearGradient(0,0,320,320);g.addColorStop(0,a.col);g.addColorStop(1,'#111827');x.fillStyle=g;x.fillRect(0,0,320,320);
+  x.fillStyle='rgba(255,255,255,.12)';x.beginPath();x.arc(160,140,98,0,Math.PI*2);x.fill();
+  x.textAlign='center';x.textBaseline='middle';const emo=/\p{Extended_Pictographic}/u.test(a.sym);x.fillStyle='#fff';
+  x.font=(emo?'120px':(a.sym.length>3?'64px':a.sym.length>2?'84px':'110px'))+' "Noto Color Emoji","Segoe UI Emoji","Apple Color Emoji",sans-serif';if(!emo)x.font='bold '+x.font;x.fillText(a.sym,160,142);
+  x.font='bold 30px sans-serif';x.fillText(a.lab.length>20?a.lab.slice(0,19)+'…':a.lab,160,268);x.font='18px sans-serif';x.fillStyle='rgba(255,255,255,.8)';x.fillText(a.sub,160,298);
+  return ART_URL[a.key]=c.toDataURL('image/png')}catch(e){return ''}}
+function artNative(a){try{if(window.AndroidApp&&AndroidApp.putArt&&!(AndroidApp.hasArt&&AndroidApp.hasArt(a.key))){const u=artDraw(a);if(u)AndroidApp.putArt(a.key,u.split(',')[1])}}catch(e){}}
+const NEWS_ART={id:'news',t:'CA',title:'Newspaper'};
+{const _ai=auItems;auItems=function(l,P){const L=_ai.apply(this,arguments);if(L.length){const a=artSpec(l);L[0].art=a.key;L[0].artU=1;ART_SPEC[a.key]=a}return L}}
+const ART_SPEC={};
+{const _ni=newsItems;newsItems=function(date,P){const L=_ni.apply(this,arguments);if(L.length){const a=artSpec(NEWS_ART);a.lab='Today\'s newspaper';L[0].art=a.key;ART_SPEC[a.key]=a}return L}}
+{const _lp=lsPlay;lsPlay=function(p,start){try{(p.list||[]).forEach(it=>{if(it.art&&ART_SPEC[it.art])artNative(ART_SPEC[it.art])})}catch(e){}return _lp.apply(this,arguments)}}
+function lsArt(){try{for(let k=Math.min(LS.i,LS.list.length-1);k>=0;k--){const it=LS.list[k];if(it&&it.art&&ART_SPEC[it.art])return ART_SPEC[it.art]}}catch(e){}return null}
+{const _lb=lsBar;lsBar=function(){const r=_lb.apply(this,arguments);try{const b=$('lsBar'),a=lsArt();if(b&&a&&!b.hidden){const u=artDraw(a);if(u)b.insertAdjacentHTML('afterbegin',`<img src="${u}" alt="${esc(a.lab)}" style="width:52px;height:52px;border-radius:10px;flex:none;margin-right:8px;object-fit:cover">`)}}catch(e){}return r}}
+{const _da=drawAudio;drawAudio=function(){const r=_da.apply(this,arguments);try{document.querySelectorAll('#auDays [data-au]').forEach(b=>{const li=b.closest('li');if(!li||li.querySelector('.auArt'))return;const id=b.dataset.au;
+   const a=String(id).startsWith('news:')?Object.assign(artSpec(NEWS_ART),{lab:'Today\'s newspaper'}):artSpec(findL(id));const u=artDraw(a);const w=li.querySelector('.what');if(u&&w)w.insertAdjacentHTML('afterbegin',`<img class="auArt" src="${u}" alt="" style="width:44px;height:44px;border-radius:8px;float:left;margin:2px 10px 4px 0">`)})}catch(e){}return r}}
+/* audio stopping with the screen off: Android's battery saver can pause the app; one tap lets it play on */
+{const _da2=drawAudio;drawAudio=function(){const r=_da2.apply(this,arguments);try{const box=$('auDays');if(box&&window.AndroidApp&&AndroidApp.bgOk&&!AndroidApp.bgOk()&&!$('bgTip')){box.insertAdjacentHTML('beforebegin',`<div id="bgTip" class="note" style="border-left:4px solid #b45309;margin-bottom:10px"><b>Audio stops when the phone is in your pocket?</b> Android's battery saver is pausing the app. Tap the button and choose <b>Allow</b>, so classes keep playing with the screen off.<div style="margin-top:8px"><button class="btn" id="bgGo">Allow background play</button></div></div>`);$('bgGo').onclick=()=>{try{AndroidApp.askBg()}catch(e){}setTimeout(()=>{try{if(AndroidApp.bgOk()){const t=$('bgTip');if(t)t.remove()}}catch(e){}},4000)}}}catch(e){}return r}}
+
 /* daily mock and weekly test come in exam order: Session 1 (Maths, Reasoning) then Session 2 (GA, English), as in the MTS 2025 paper */
 const EXAM_ORD=s=>({Quant:0,Reasoning:1,GA:2,CA:2,English:3})[s]??4;
 {const _sqO=startQuiz;startQuiz=function(list,keep,ctx){try{if(ctx&&(ctx.dm||ctx.weekly)&&Array.isArray(list))list=list.map((q,i)=>[q,i]).sort((x,y)=>EXAM_ORD(x[0].s)-EXAM_ORD(y[0].s)||x[1]-y[1]).map(x=>x[0])}catch(e){}return _sqO.call(this,list,keep,ctx)}}
@@ -2494,7 +2547,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-px=listen]
    Played to the end (its last part "ഈ ക്ലാസ് കഴിഞ്ഞു") = heard: the class is passed, so the same class in My schedule is ticked. ============ */
 st.heard=st.heard||{};let auWk=null;
 const auEnd=id=>Object.assign(lsItem('','ഈ ക്ലാസ് കഴിഞ്ഞു. ഇത് പാസായി.'),{mark:id});
-function auPassed(id){if(!id||!findL(id))return false;let ch=false;
+function auPassed(id){if(id&&String(id).startsWith('news:')){const d=String(id).slice(5);st.heardNews=st.heardNews||{};if(st.heardNews[d])return false;st.heardNews[d]=dkey;save();try{drawAudio()}catch(e){}return true}
+  if(!id||!findL(id))return false;let ch=false;
   if(!st.heard[id]){st.heard[id]=dkey;ch=true}
   if(!st.course[id]){st.course[id]=true;(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey);ch=true}
   if(ch){save();try{refreshAll()}catch(e){}try{drawAudio()}catch(e){}}return ch}
@@ -2564,10 +2618,12 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-pyq],[data
 function caEp(date){const d=CA&&Array.isArray(CA.days)?CA.days.find(x=>x.date===date):null;return d&&Array.isArray(d.episode)&&d.episode.some(x=>String(x).trim())?d.episode.map(String).filter(x=>x.trim()):null}
 function newsItems(date,P){const ep=caEp(date);if(!ep)return[];
   const pi=P&&P.date===date&&P.items?P.items.find(x=>x.kind==='castory'):null;
-  if(pi)return[Object.assign(lsItem('📰 ഇന്നത്തെ പത്രം',pi.parts.map(p=>p.text).join(' ')),{files:JSON.stringify(pi.parts.map(p=>({path:p.path,pause:p.pause})))})];
-  return[lsItem('📰 ഇന്നത്തെ പത്രം','')].concat(ep.flatMap(auChunks).map(x=>lsItem('',x)))}
+  const end=Object.assign(lsItem('','ഇന്നത്തെ പത്രം കേട്ടു കഴിഞ്ഞു.'),{mark:'news:'+date});
+  if(pi)return[Object.assign(lsItem('📰 ഇന്നത്തെ പത്രം',pi.parts.map(p=>p.text).join(' ')),{files:JSON.stringify(pi.parts.map(p=>({path:p.path,pause:p.pause})))}),end];
+  return[lsItem('📰 ഇന്നത്തെ പത്രം','')].concat(ep.flatMap(auChunks).map(x=>lsItem('',x)),[end])}
 function newsRow(day){const ep=caEp(day.date);if(!ep)return '';const m=Math.max(1,Math.round(ep.join(' ').length/13.5/60));
-  return `<li style="--c:#b45309"><span class="t">News</span><span class="what">📰 Today's newspaper: the serial goes on<span class="how">${m} min · today's current affairs, before the first class</span></span><button class="btn" style="padding:8px 14px" data-au="news:${day.date}">▶ Play</button></li>`}
+  const h=(st.heardNews||{})[day.date];
+  return `<li style="--c:#b45309"><span class="t">News</span><span class="what">📰 Today's newspaper: the serial goes on<span class="how">${m} min · today's current affairs, before the first class${h?` · <b>Heard ${esc(fmtDate(h))} ✓</b>`:' · plays to the end = heard'}</span></span><button class="btn${h?' ghost':''}" style="padding:8px 14px" data-au="news:${day.date}">${h?'▶ Again':'▶ Play'}</button></li>`}
 function auPlay(ids){const P=auPack();const nw=ids.filter(x=>String(x).startsWith('news:')).flatMap(x=>newsItems(String(x).slice(5),P));const ls=ids.map(findL).filter(l=>l&&unlocked(l));
   const L=nw.concat(ls.flatMap(l=>auItems(l,P)));if(!L.length)return;lsPlay({name:'🎧 Audio Schedule',list:L},0)}
 function auRow(l,date){const n=TOP.lessons[l.id],has=!!(n&&n.story),h=st.heard[l.id],d=!!st.course[l.id];

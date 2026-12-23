@@ -13,6 +13,9 @@ import android.media.AudioFocusRequest;
 import android.media.AudioManager;
 import android.media.MediaPlayer;
 import android.media.PlaybackParams;
+import android.media.MediaMetadata;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 import android.media.session.MediaSession;
 import android.media.session.PlaybackState;
 import android.view.KeyEvent;
@@ -179,13 +182,26 @@ public class ListenService extends Service {
 
     static final String PREF = "mts_listen";
 
+    /** topic picture of a class (made by the app page, saved by AppBridge.putArt as files/art/<key>.png) */
+    private String artKey = ""; private Bitmap artBmp = null;
+    private Bitmap artBitmap(String key) {
+        if (key == null || key.isEmpty() || !key.matches("[A-Za-z0-9_-]{1,60}")) return null;
+        if (key.equals(artKey)) return artBmp;
+        try {
+            java.io.File f = new java.io.File(new java.io.File(getFilesDir(), "art"), key + ".png");
+            Bitmap b = f.exists() ? BitmapFactory.decodeFile(f.getPath()) : null;
+            if (b != null) { artKey = key; artBmp = b; }
+            return b;
+        } catch (Exception e) { return null; }
+    }
+
     private boolean loadList(String json) {
         try {
             JSONArray arr = new JSONArray(json);
             items.clear();
             for (int i = 0; i < arr.length(); i++) {
                 JSONObject o = arr.getJSONObject(i);
-                items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000)), o.optString("files"), o.optString("mark")});
+                items.add(new String[]{o.optString("title"), o.optString("text"), o.optString("en"), o.optString("ans"), String.valueOf(o.optInt("gap", 6000)), o.optString("files"), o.optString("mark"), o.optString("art")});
             }
             return !items.isEmpty();
         } catch (Exception e) { return false; }
@@ -375,6 +391,15 @@ public class ListenService extends Service {
             nm.createNotificationChannel(ch);
         }
         String now = items.isEmpty() ? "Finished" : items.get(idx)[0];
+        // the class or news this part belongs to: its title and its topic picture (the nearest item at or before this one that has them)
+        String art = "";
+        if (!items.isEmpty()) for (int k = Math.min(idx, items.size() - 1); k >= 0; k--) {
+            String[] c = items.get(k);
+            if (now.isEmpty() && !c[0].isEmpty()) now = c[0];
+            if (art.isEmpty() && c.length > 7 && c[7] != null && !c[7].isEmpty()) art = c[7];
+            if (!now.isEmpty() && !art.isEmpty()) break;
+        }
+        Bitmap cover = artBitmap(art);
         Notification.Builder nb = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(this, CH) : new Notification.Builder(this);
         PendingIntent open = PendingIntent.getActivity(this, 1, new Intent(this, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         nb.setSmallIcon(android.R.drawable.ic_lock_silent_mode_off).setContentTitle("🎧 " + title)
@@ -384,11 +409,17 @@ public class ListenService extends Service {
           .addAction(new Notification.Action.Builder(playing ? android.R.drawable.ic_media_pause : android.R.drawable.ic_media_play, playing ? "Pause" : "Play", act(A_TOGGLE, 12)).build())
           .addAction(new Notification.Action.Builder(android.R.drawable.ic_media_next, "Next", act(A_NEXT, 13)).build())
           .addAction(new Notification.Action.Builder(android.R.drawable.ic_menu_close_clear_cancel, "Stop", act(A_STOP, 14)).build())
+          .setLargeIcon(cover)
           .setStyle(ms != null ? new Notification.MediaStyle().setMediaSession(ms.getSessionToken()).setShowActionsInCompactView(0, 1, 2) : new Notification.MediaStyle().setShowActionsInCompactView(0, 1, 2));
         if (ms != null) try {
             ms.setPlaybackState(new PlaybackState.Builder()
                 .setActions(PlaybackState.ACTION_PLAY | PlaybackState.ACTION_PAUSE | PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SKIP_TO_NEXT | PlaybackState.ACTION_SKIP_TO_PREVIOUS | PlaybackState.ACTION_STOP)
                 .setState(playing ? PlaybackState.STATE_PLAYING : PlaybackState.STATE_PAUSED, idx, rate).build());
+        } catch (Exception e) { }
+        if (ms != null) try {
+            MediaMetadata.Builder mb = new MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE, now).putString(MediaMetadata.METADATA_KEY_ARTIST, title).putString(MediaMetadata.METADATA_KEY_ALBUM, "MTS Study Room");
+            if (cover != null) { mb.putBitmap(MediaMetadata.METADATA_KEY_ART, cover); mb.putBitmap(MediaMetadata.METADATA_KEY_ALBUM_ART, cover); }
+            ms.setMetadata(mb.build());
         } catch (Exception e) { }
         Notification n = nb.build();
         try {
