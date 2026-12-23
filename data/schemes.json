@@ -1,0 +1,2075 @@
+{
+ "updated": "2026-12-23",
+ "qs": [
+  {
+   "id": "sch-pmkisan-1",
+   "scheme": "PM-KISAN",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme was launched in which year?",
+   "o": [
+    "2016",
+    "2018",
+    "2020",
+    "2019"
+   ],
+   "a": 3,
+   "e": "PM-KISAN was launched in February 2019. Eligible landholding farmer families get Rs 6,000 a year in three equal instalments by Direct Benefit Transfer (DBT). The Cabinet approved its continuation from 2026-27 to 2030-31 with an outlay of Rs 3.15 lakh crore.",
+   "ml": "ഉത്തരം: 2019 — PM-KISAN 2019 ഫെബ്രുവരിയിൽ ആരംഭിച്ചു; കർഷക കുടുംബങ്ങൾക്ക് വർഷം ₹6,000.",
+   "w": [
+    "2016 is the launch year of PM Fasal Bima Yojana, not PM-KISAN.",
+    "2018 is the launch year of Ayushman Bharat PM-JAY, not PM-KISAN.",
+    "2020 is the launch year of PM SVANidhi and SVAMITVA, not PM-KISAN.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292437&amp=&reg=48&amp=&lang=1"
+  },
+  {
+   "id": "sch-pmkisan-2",
+   "scheme": "PM-KISAN",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PM-KISAN, eligible landholding farmer families receive ______.",
+   "o": [
+    "Rs 6,000 per year in two equal instalments",
+    "Rs 4,000 per year in two equal instalments",
+    "Rs 12,000 per year in four equal instalments",
+    "Rs 6,000 per year in three equal instalments"
+   ],
+   "a": 3,
+   "e": "Under PM-KISAN (launched February 2019), eligible landholding farmer families get Rs 6,000 per year, paid directly into their bank accounts through DBT in three equal instalments.",
+   "ml": "ഉത്തരം: വർഷം ₹6,000, മൂന്ന് തുല്യ ഗഡുക്കളായി (DBT വഴി ബാങ്ക് അക്കൗണ്ടിലേക്ക്).",
+   "w": [
+    "The Rs 6,000 is paid in three instalments of Rs 2,000, not two.",
+    "The yearly amount is Rs 6,000, not Rs 4,000.",
+    "The yearly amount is Rs 6,000 in three instalments, not Rs 12,000.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292437&amp=&reg=48&amp=&lang=1"
+  },
+  {
+   "id": "sch-pmayg-1",
+   "scheme": "PMAY-Gramin",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Pradhan Mantri Awas Yojana-Gramin (PMAY-G) was launched on 20 November 2016 at ______.",
+   "o": [
+    "Agra, Uttar Pradesh",
+    "Ballia, Uttar Pradesh",
+    "Ranchi, Jharkhand",
+    "Jhunjhunu, Rajasthan"
+   ],
+   "a": 0,
+   "e": "PMAY-G was launched by PM Narendra Modi on 20 November 2016 in Agra, Uttar Pradesh. It is run by the Ministry of Rural Development and aims to give pucca houses with basic amenities to all eligible houseless rural households. 20 November is celebrated as Awaas Diwas.",
+   "ml": "ഉത്തരം: ആഗ്ര (ഉത്തർപ്രദേശ്) — PMAY-G 2016 നവംബർ 20-ന് ആഗ്രയിൽ ആരംഭിച്ചു.",
+   "w": [
+    "",
+    "Ballia is where PM Ujjwala Yojana was launched (1 May 2016).",
+    "Ranchi is where Ayushman Bharat PM-JAY was launched (23 September 2018).",
+    "Jhunjhunu is where POSHAN Abhiyaan was launched (8 March 2018)."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2075171"
+  },
+  {
+   "id": "sch-pmayg-2",
+   "scheme": "PMAY-Gramin",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding PMAY-Gramin?\nI. It is implemented by the Ministry of Rural Development.\nII. The assistance is Rs 1.20 lakh per house in plain areas and Rs 1.30 lakh in North-Eastern and Hill States.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 2,
+   "e": "PMAY-G (launched 20 November 2016, Agra) is implemented by the Ministry of Rural Development. Unit assistance is Rs 1.20 lakh in plain areas and Rs 1.30 lakh in North-Eastern and Hill States. It was extended to build 2 crore more houses in FY 2024-29 (outlay Rs 3,06,137 crore).",
+   "ml": "ഉത്തരം: രണ്ടും ശരി — ഗ്രാമവികസന മന്ത്രാലയം; സമതലത്തിൽ ₹1.20 ലക്ഷം, വടക്കുകിഴക്ക്/മലയോരത്ത് ₹1.30 ലക്ഷം.",
+   "w": [
+    "Statement II is also correct, so 'Only I' is incomplete.",
+    "Statement I is also correct: PMAY-G is under the Ministry of Rural Development.",
+    "",
+    "Both statements are correct, so 'Neither' is wrong."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2075171"
+  },
+  {
+   "id": "sch-pmayu-1",
+   "scheme": "PMAY-Urban 2.0",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "PMAY-Urban 2.0, approved by the Union Cabinet in August 2024, will provide assistance to how many urban poor and middle-class families in 5 years?",
+   "o": [
+    "2 crore",
+    "3 crore",
+    "50 lakh",
+    "1 crore"
+   ],
+   "a": 3,
+   "e": "The Cabinet approved PMAY-Urban 2.0 on 9 August 2024. It will help 1 crore urban poor and middle-class families construct, purchase or rent a house in 5 years, with Government assistance of Rs 2.30 lakh crore. It is run by the Ministry of Housing and Urban Affairs (MoHUA).",
+   "ml": "ഉത്തരം: 1 കോടി കുടുംബങ്ങൾ — PMAY-U 2.0 (2024 ആഗസ്റ്റ്), 5 വർഷം, ₹2.30 ലക്ഷം കോടി സഹായം.",
+   "w": [
+    "2 crore additional houses is the PMAY-Gramin target for FY 2024-29, not PMAY-U 2.0.",
+    "3 crore is not the PMAY-U 2.0 target.",
+    "The target is 1 crore families, not 50 lakh.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2043924&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pmayu-2",
+   "scheme": "PMAY-Urban 2.0",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PMAY-Urban 2.0, the vertical 'ARH' stands for ______.",
+   "o": [
+    "Affordable Rental Housing",
+    "Assisted Rural Housing",
+    "Affordable Retail Homes",
+    "Annual Rent Help"
+   ],
+   "a": 0,
+   "e": "PMAY-U 2.0 has four verticals: Beneficiary-Led Construction (BLC), Affordable Housing in Partnership (AHP), Affordable Rental Housing (ARH) and Interest Subsidy Scheme (ISS). It is run by MoHUA.",
+   "ml": "ഉത്തരം: Affordable Rental Housing — PMAY-U 2.0-ലെ നാല് വെർട്ടിക്കലുകൾ: BLC, AHP, ARH, ISS.",
+   "w": [
+    "",
+    "PMAY-U is an urban scheme; ARH is Affordable Rental Housing.",
+    "There is no 'Affordable Retail Homes' vertical; ARH is Affordable Rental Housing.",
+    "ARH means Affordable Rental Housing, not 'Annual Rent Help'."
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2043924&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pmjdy-1",
+   "scheme": "PM Jan Dhan Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched on ______.",
+   "o": [
+    "28 August 2014",
+    "2 October 2014",
+    "25 September 2014",
+    "1 July 2015"
+   ],
+   "a": 0,
+   "e": "PMJDY, the National Mission for Financial Inclusion, was launched by PM Narendra Modi on 28 August 2014 (Ministry of Finance). It gives one basic bank account to every unbanked adult, with no minimum balance.",
+   "ml": "ഉത്തരം: 2014 ആഗസ്റ്റ് 28 — ജൻധൻ യോജന: സാമ്പത്തിക ഉൾപ്പെടുത്തലിനുള്ള ദേശീയ മിഷൻ.",
+   "w": [
+    "",
+    "2 October 2014 is the launch date of Swachh Bharat Mission.",
+    "25 September 2014 is the launch date of Make in India.",
+    "1 July 2015 is the launch date of Digital India."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049231&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pmjdy-2",
+   "scheme": "PM Jan Dhan Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PMJDY, the free RuPay debit card comes with an accident insurance cover of ______.",
+   "o": [
+    "Rs 2 lakh",
+    "Rs 1 lakh",
+    "Rs 5 lakh",
+    "Rs 10,000"
+   ],
+   "a": 0,
+   "e": "PMJDY (28 August 2014, Ministry of Finance) accounts need no minimum balance. Account holders get a free RuPay debit card with an accident insurance cover of Rs 2 lakh, and an overdraft facility of up to Rs 10,000.",
+   "ml": "ഉത്തരം: ₹2 ലക്ഷം — RuPay കാർഡിനൊപ്പം അപകട ഇൻഷുറൻസ്; ഓവർഡ്രാഫ്റ്റ് ₹10,000 വരെ.",
+   "w": [
+    "",
+    "The RuPay card accident cover under PMJDY is Rs 2 lakh, not Rs 1 lakh.",
+    "Rs 5 lakh is the PM-JAY health cover per family, not the PMJDY accident cover.",
+    "Rs 10,000 is the PMJDY overdraft limit, not the accident cover."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049231&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pmuy-1",
+   "scheme": "PM Ujjwala Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Pradhan Mantri Ujjwala Yojana was launched on 1 May 2016 at ______.",
+   "o": [
+    "Agra, Uttar Pradesh",
+    "Ballia, Uttar Pradesh",
+    "Suratgarh, Rajasthan",
+    "Kolkata, West Bengal"
+   ],
+   "a": 1,
+   "e": "PM Ujjwala Yojana was launched by PM Narendra Modi on 1 May 2016 at Ballia, Uttar Pradesh. It gives LPG connections to women of poor households. The first target was 5 crore connections in three years.",
+   "ml": "ഉത്തരം: ബല്ലിയ (ഉത്തർപ്രദേശ്) — ഉജ്ജ്വല യോജന 2016 മെയ് 1-ന് ആരംഭിച്ചു.",
+   "w": [
+    "Agra is where PMAY-Gramin was launched (20 November 2016).",
+    "",
+    "Suratgarh is where the Soil Health Card scheme was launched (19 February 2015).",
+    "Kolkata is where PMJJBY, PMSBY and APY were launched (9 May 2015)."
+   ],
+   "src": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=142608&reg=3&lang=2"
+  },
+  {
+   "id": "sch-pmuy-2",
+   "scheme": "PM Ujjwala Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is the slogan of Pradhan Mantri Ujjwala Yojana?",
+   "o": [
+    "Swasth Dharaa, Khet Haraa",
+    "Ude Desh ka Aam Nagrik",
+    "Har Ghar Jal",
+    "Swachh Indhan, Behtar Jeevan"
+   ],
+   "a": 3,
+   "e": "PMUY's slogan is 'Swachh Indhan, Behtar Jeevan' (clean fuel, better life). It is a flagship scheme of the Ministry of Petroleum and Natural Gas (MoPNG), launched on 1 May 2016 at Ballia, to give clean cooking fuel (LPG) to poor households.",
+   "ml": "ഉത്തരം: 'സ്വച്ഛ് ഇന്ധൻ, ബേഹ്തർ ജീവൻ' — പെട്രോളിയം & പ്രകൃതിവാതക മന്ത്രാലയത്തിന്റെ പദ്ധതി.",
+   "w": [
+    "This is the slogan of the Soil Health Card scheme.",
+    "This is the expansion of UDAN, the regional air connectivity scheme.",
+    "Har Ghar Jal is linked to Jal Jeevan Mission (tap water to every household).",
+    ""
+   ],
+   "src": "https://www.pmuy.gov.in/about.html"
+  },
+  {
+   "id": "sch-pmjay-1",
+   "scheme": "Ayushman Bharat PM-JAY",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY) was launched on 23 September 2018 at ______.",
+   "o": [
+    "Ballia, Uttar Pradesh",
+    "Ranchi, Jharkhand",
+    "Agra, Uttar Pradesh",
+    "Kolkata, West Bengal"
+   ],
+   "a": 1,
+   "e": "PM-JAY was launched by PM Narendra Modi at Ranchi, Jharkhand on 23 September 2018. It gives health cover of Rs 5 lakh per family per year.",
+   "ml": "ഉത്തരം: റാഞ്ചി (ജാർഖണ്ഡ്) — PM-JAY 2018 സെപ്റ്റംബർ 23-ന്; കുടുംബത്തിന് വർഷം ₹5 ലക്ഷം.",
+   "w": [
+    "Ballia is where PM Ujjwala Yojana was launched.",
+    "",
+    "Agra is where PMAY-Gramin was launched.",
+    "Kolkata is where the Jan Suraksha schemes (PMJJBY, PMSBY, APY) were launched."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1546989&reg=3&lang=2"
+  },
+  {
+   "id": "sch-pmjay-2",
+   "scheme": "Ayushman Bharat PM-JAY",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding Ayushman Bharat PM-JAY?\nI. It provides a cover of Rs 5 lakh per family per year for secondary and tertiary care hospitalisation.\nII. It subsumed the Rashtriya Swasthya Bima Yojana (RSBY).",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 2,
+   "e": "PM-JAY, run by the National Health Authority (NHA), gives Rs 5 lakh per family per year for secondary and tertiary care hospitalisation, cashless at the point of service. It was earlier called the National Health Protection Scheme and subsumed RSBY (2008). NHA calls it the largest health assurance scheme in the world.",
+   "ml": "ഉത്തരം: രണ്ടും ശരി — ₹5 ലക്ഷം കവർ; RSBY-യെ PM-JAY-യിൽ ലയിപ്പിച്ചു.",
+   "w": [
+    "Statement II is also correct: PM-JAY subsumed RSBY (launched 2008).",
+    "Statement I is also correct: the cover is Rs 5 lakh per family per year.",
+    "",
+    "Both statements are correct."
+   ],
+   "src": "https://nha.gov.in/PM-JAY"
+  },
+  {
+   "id": "sch-sbm-1",
+   "scheme": "Swachh Bharat Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Swachh Bharat Mission was launched on ______.",
+   "o": [
+    "28 August 2014",
+    "1 April 2020",
+    "15 August 2019",
+    "2 October 2014"
+   ],
+   "a": 3,
+   "e": "Swachh Bharat Mission (Grameen) was launched on 2 October 2014 with the goal of making rural India Open Defecation Free (ODF) by 2 October 2019. Phase II began on 1 April 2020 with focus on ODF Plus (sustaining ODF and waste management).",
+   "ml": "ഉത്തരം: 2014 ഒക്ടോബർ 2 — ലക്ഷ്യം 2019 ഒക്ടോബർ 2-ഓടെ ODF (വെളിയിട വിസർജ്ജന മുക്തം).",
+   "w": [
+    "28 August 2014 is the launch date of PM Jan Dhan Yojana.",
+    "1 April 2020 is when Phase II of SBM (Grameen) began, not the original launch.",
+    "15 August 2019 is the launch date of Jal Jeevan Mission.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2114291"
+  },
+  {
+   "id": "sch-sbm-2",
+   "scheme": "Swachh Bharat Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Swachh Bharat Mission (Grameen) is implemented by which ministry?",
+   "o": [
+    "Ministry of Jal Shakti",
+    "Ministry of Housing and Urban Affairs",
+    "Ministry of Rural Development",
+    "Ministry of Health and Family Welfare"
+   ],
+   "a": 0,
+   "e": "SBM-G is under the Ministry of Jal Shakti (Department of Drinking Water and Sanitation). Launched 2 October 2014, it made all villages declare ODF by 2 October 2019; Phase II (from 1 April 2020) aims at ODF Plus Model villages by 2025-26.",
+   "ml": "ഉത്തരം: ജൽ ശക്തി മന്ത്രാലയം — SBM ഗ്രാമീൺ; SBM അർബൻ ഭവന-നഗരകാര്യ മന്ത്രാലയത്തിന് കീഴിൽ.",
+   "w": [
+    "",
+    "MoHUA runs Swachh Bharat Mission (Urban), not the Grameen part.",
+    "MoRD runs PMAY-G and NRLM; SBM-G is under the Ministry of Jal Shakti.",
+    "SBM-G is a sanitation programme under the Ministry of Jal Shakti, not Health."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2114291"
+  },
+  {
+   "id": "sch-sbmu-1",
+   "scheme": "Swachh Bharat Mission (Urban) 2.0",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "SBM-Urban 2.0, launched on 1 October 2021, aims that all cities achieve at least ______ Garbage Free certification.",
+   "o": [
+    "5-star",
+    "7-star",
+    "3-star",
+    "1-star"
+   ],
+   "a": 2,
+   "e": "PM Narendra Modi launched SBM-Urban 2.0 and AMRUT 2.0 on 1 October 2021 (MoHUA). SBM-U 2.0 aims to make all cities at least '3-star Garbage Free', with an outlay of Rs 1,41,600 crore.",
+   "ml": "ഉത്തരം: 3-സ്റ്റാർ — SBM-U 2.0 (2021 ഒക്ടോബർ 1): എല്ലാ നഗരങ്ങളും കുറഞ്ഞത് 3-സ്റ്റാർ മാലിന്യമുക്തം.",
+   "w": [
+    "The SBM-U 2.0 target is at least 3-star, not 5-star.",
+    "7-star is the highest rating, but the stated target for all cities is at least 3-star.",
+    "",
+    "The target is at least 3-star, not 1-star."
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1760039&reg=3&lang=2"
+  },
+  {
+   "id": "sch-jjm-1",
+   "scheme": "Jal Jeevan Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Jal Jeevan Mission was launched in which year?",
+   "o": [
+    "2019",
+    "2014",
+    "2015",
+    "2021"
+   ],
+   "a": 0,
+   "e": "Jal Jeevan Mission was launched by PM Narendra Modi on 15 August 2019 under the Ministry of Jal Shakti. Its aim is a Functional Household Tap Connection (FHTC) for every rural household. At launch only 3.23 crore (about 17%) rural households had tap water.",
+   "ml": "ഉത്തരം: 2019 — ജൽ ജീവൻ മിഷൻ 2019 ആഗസ്റ്റ് 15-ന്; എല്ലാ ഗ്രാമീണ വീട്ടിലും ടാപ്പ് കണക്ഷൻ.",
+   "w": [
+    "",
+    "2014 is the launch year of Swachh Bharat Mission and PMJDY.",
+    "2015 is the launch year of AMRUT, Smart Cities Mission and Digital India.",
+    "2021 is when AMRUT 2.0 and SBM-U 2.0 were launched."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2098651"
+  },
+  {
+   "id": "sch-jjm-2",
+   "scheme": "Jal Jeevan Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under Jal Jeevan Mission, water supply schemes must meet a minimum service level of ______.",
+   "o": [
+    "40 litres per capita per day",
+    "55 litres per capita per day",
+    "70 litres per capita per day",
+    "135 litres per capita per day"
+   ],
+   "a": 1,
+   "e": "Jal Jeevan Mission (15 August 2019, Ministry of Jal Shakti) gives each rural household a Functional Household Tap Connection at a minimum service level of 55 litres per capita per day (lpcd).",
+   "ml": "ഉത്തരം: 55 ലിറ്റർ/ആൾ/ദിവസം (lpcd) — ജൽ ജീവൻ മിഷന്റെ കുറഞ്ഞ സേവന നിലവാരം.",
+   "w": [
+    "The JJM minimum service level is 55 lpcd, not 40.",
+    "",
+    "The JJM minimum service level is 55 lpcd, not 70.",
+    "135 lpcd is not the JJM rural standard; JJM uses 55 lpcd."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2098651"
+  },
+  {
+   "id": "sch-mgnrega-1",
+   "scheme": "MGNREGA",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) was enacted in which year?",
+   "o": [
+    "2004",
+    "2009",
+    "2013",
+    "2005"
+   ],
+   "a": 3,
+   "e": "MGNREGA, 2005 guaranteed at least 100 days of wage employment in a financial year to every rural household whose adult members volunteer to do unskilled manual work. It is under the Ministry of Rural Development. (It was later repealed by the VB-G RAM G Act, 2025 from 1 July 2026.)",
+   "ml": "ഉത്തരം: 2005 — തൊഴിലുറപ്പ് നിയമം; ഓരോ ഗ്രാമീണ കുടുംബത്തിനും വർഷം കുറഞ്ഞത് 100 ദിവസം ജോലി.",
+   "w": [
+    "The Act is the MGNREGA, 2005, not 2004.",
+    "2009 is not the year of the Act; it is MGNREGA, 2005.",
+    "2013 is the year of the National Food Security Act, not MGNREGA.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080090"
+  },
+  {
+   "id": "sch-vbgramg-1",
+   "scheme": "VB-G RAM G Act",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which Act, rolled out nationwide from 1 July 2026, repealed the MGNREGA, 2005?",
+   "o": [
+    "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+    "National Food Security Act, 2013",
+    "Code on Wages, 2019",
+    "Right to Information Act, 2005"
+   ],
+   "a": 0,
+   "e": "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) [VB-G RAM G] Act, 2025 is rolled out nationwide from 1 July 2026 (notified 11 May 2026). MGNREGA, 2005 stands repealed from the same date. Ministry: Rural Development.",
+   "ml": "ഉത്തരം: VB-G RAM G നിയമം 2025 — 2026 ജൂലൈ 1 മുതൽ; MGNREGA 2005 റദ്ദായി.",
+   "w": [
+    "",
+    "NFSA 2013 is about subsidised foodgrains, not rural employment.",
+    "The Code on Wages deals with wages; it did not repeal MGNREGA.",
+    "The RTI Act is about access to information, not rural employment."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&reg=48&lang=2"
+  },
+  {
+   "id": "sch-vbgramg-2",
+   "scheme": "VB-G RAM G Act",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The VB-G RAM G Act, 2025 gives a statutory guarantee of how many days of wage employment to a rural household in every financial year?",
+   "o": [
+    "100 days",
+    "150 days",
+    "125 days",
+    "120 days"
+   ],
+   "a": 2,
+   "e": "The VB-G RAM G Act, 2025 (Ministry of Rural Development) replaced MGNREGA from 1 July 2026 and gives a statutory guarantee of 125 days of wage employment in every financial year, up from 100 days under MGNREGA.",
+   "ml": "ഉത്തരം: 125 ദിവസം — VB-G RAM G നിയമം; പഴയ MGNREGA-യിൽ 100 ദിവസം ആയിരുന്നു.",
+   "w": [
+    "100 days was the guarantee under the old MGNREGA, 2005.",
+    "The new Act guarantees 125 days, not 150.",
+    "",
+    "The new Act guarantees 125 days, not 120."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&reg=48&lang=2"
+  },
+  {
+   "id": "sch-mudra-1",
+   "scheme": "PM MUDRA Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "In Pradhan Mantri MUDRA Yojana, MUDRA stands for ______.",
+   "o": [
+    "Micro Units Development and Regulatory Authority",
+    "Micro Units Development and Refinance Agency",
+    "Medium Units Development and Rural Assistance",
+    "Micro Utility Development and Rural Agency"
+   ],
+   "a": 1,
+   "e": "MUDRA = Micro Units Development and Refinance Agency Ltd. It was set up by the Government of India, first as a wholly owned subsidiary of SIDBI. It is a refinancing institution that supports banks, MFIs and NBFCs lending to micro enterprises ('funding the unfunded'). PMMY was launched on 8 April 2015.",
+   "ml": "ഉത്തരം: Micro Units Development and Refinance Agency — SIDBI-യുടെ സബ്സിഡിയറിയായി രൂപീകരിച്ചു.",
+   "w": [
+    "MUDRA is a refinance agency, not a regulatory authority.",
+    "",
+    "MUDRA serves micro units; 'R' is Refinance, not Rural Assistance.",
+    "The correct words are Micro Units Development and Refinance Agency."
+   ],
+   "src": "https://www.mudra.org.in/AboutUs/Genesis"
+  },
+  {
+   "id": "sch-mudra-2",
+   "scheme": "PM MUDRA Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PM MUDRA Yojana, loans above Rs 10 lakh and up to Rs 20 lakh come under which category?",
+   "o": [
+    "Shishu",
+    "Kishor",
+    "Tarun",
+    "Tarun Plus"
+   ],
+   "a": 3,
+   "e": "PMMY (launched 8 April 2015, Ministry of Finance) gives collateral-free loans up to Rs 20 lakh. Categories: Shishu (up to Rs 50,000), Kishor (Rs 50,000 to Rs 5 lakh), Tarun (Rs 5 lakh to Rs 10 lakh) and Tarun Plus (Rs 10 lakh to Rs 20 lakh).",
+   "ml": "ഉത്തരം: തരുൺ പ്ലസ് — ₹10 ലക്ഷം മുതൽ ₹20 ലക്ഷം വരെ; ശിശു ₹50,000 വരെ.",
+   "w": [
+    "Shishu covers loans up to Rs 50,000.",
+    "Kishor covers loans above Rs 50,000 and up to Rs 5 lakh.",
+    "Tarun covers loans above Rs 5 lakh and up to Rs 10 lakh.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249915&reg=3&lang=1"
+  },
+  {
+   "id": "sch-standup-1",
+   "scheme": "Stand-Up India",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Stand-Up India facilitates bank loans of ______ to SC/ST and women entrepreneurs.",
+   "o": [
+    "Up to Rs 50,000",
+    "Rs 1 lakh to Rs 10 lakh",
+    "Rs 1 crore to Rs 5 crore",
+    "Rs 10 lakh to Rs 1 crore"
+   ],
+   "a": 3,
+   "e": "Stand-Up India (launched 5 April 2016, Ministry of Finance) promotes entrepreneurship among women and SC/ST people. Banks give loans between Rs 10 lakh and Rs 1 crore for greenfield projects, with at least one SC/ST borrower and one woman borrower per bank branch.",
+   "ml": "ഉത്തരം: ₹10 ലക്ഷം മുതൽ ₹1 കോടി വരെ — SC/ST, വനിതാ സംരംഭകർക്ക്.",
+   "w": [
+    "Up to Rs 50,000 is the Shishu category of PM MUDRA Yojana.",
+    "Stand-Up India loans start at Rs 10 lakh and go up to Rs 1 crore.",
+    "The upper limit under Stand-Up India is Rs 1 crore.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1709415&reg=3&lang=2"
+  },
+  {
+   "id": "sch-standup-2",
+   "scheme": "Stand-Up India",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding the Stand-Up India scheme?\nI. It was launched on 5 April 2015.\nII. Loans under the scheme are available only for greenfield projects.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 1,
+   "e": "Stand-Up India was launched on 5 April 2016 (not 2015). Loans are only for greenfield (new) projects, between Rs 10 lakh and Rs 1 crore, for women and SC/ST entrepreneurs.",
+   "ml": "ഉത്തരം: II മാത്രം — സ്റ്റാൻഡ്-അപ്പ് ഇന്ത്യ 2016 ഏപ്രിൽ 5-നാണ്; ഗ്രീൻഫീൽഡ് പദ്ധതികൾക്ക് മാത്രം.",
+   "w": [
+    "Statement I is wrong: Stand-Up India was launched on 5 April 2016, not 2015.",
+    "",
+    "Statement I is wrong (launch year is 2016), so 'Both' is wrong.",
+    "Statement II is correct, so 'Neither' is wrong."
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1709415&reg=3&lang=2"
+  },
+  {
+   "id": "sch-startup-1",
+   "scheme": "Startup India",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Startup India initiative was launched on ______.",
+   "o": [
+    "25 September 2014",
+    "16 January 2016",
+    "1 July 2015",
+    "5 April 2016"
+   ],
+   "a": 1,
+   "e": "Startup India was launched on 16 January 2016. Startups are recognised by DPIIT. DPIIT-recognised startups grew from about 502 in 2016 to 1,57,706 as of 31 December 2024.",
+   "ml": "ഉത്തരം: 2016 ജനുവരി 16 — സ്റ്റാർട്ടപ്പ് ഇന്ത്യ; അംഗീകാരം നൽകുന്നത് DPIIT.",
+   "w": [
+    "25 September 2014 is the launch date of Make in India.",
+    "",
+    "1 July 2015 is the launch date of Digital India.",
+    "5 April 2016 is the launch date of Stand-Up India."
+   ],
+   "src": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149106&reg=3&lang=2"
+  },
+  {
+   "id": "sch-startup-2",
+   "scheme": "Startup India",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Fund of Funds for Startups (FFS), launched in June 2016 with a corpus of Rs 10,000 crore, is managed by ______.",
+   "o": [
+    "NABARD",
+    "Reserve Bank of India",
+    "SIDBI",
+    "SEBI"
+   ],
+   "a": 2,
+   "e": "Under Startup India (16 January 2016), the Fund of Funds for Startups was launched in June 2016 with a corpus of Rs 10,000 crore and is managed by SIDBI (Small Industries Development Bank of India).",
+   "ml": "ഉത്തരം: SIDBI — ₹10,000 കോടി Fund of Funds for Startups (2016 ജൂൺ).",
+   "w": [
+    "NABARD is for agriculture and rural development; FFS is managed by SIDBI.",
+    "RBI is the central bank; it does not manage FFS.",
+    "",
+    "SEBI is the market regulator; FFS is managed by SIDBI."
+   ],
+   "src": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149106&reg=3&lang=2"
+  },
+  {
+   "id": "sch-digitalindia-1",
+   "scheme": "Digital India",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Digital India programme was launched on ______.",
+   "o": [
+    "25 June 2015",
+    "1 July 2015",
+    "28 August 2014",
+    "16 January 2016"
+   ],
+   "a": 1,
+   "e": "Digital India was launched on 1 July 2015 with the vision of transforming India into a digitally empowered society and knowledge economy. It is led by the Ministry of Electronics and Information Technology (MeitY).",
+   "ml": "ഉത്തരം: 2015 ജൂലൈ 1 — ഡിജിറ്റൽ ശാക്തീകരിച്ച സമൂഹവും വിജ്ഞാന സമ്പദ്‌വ്യവസ്ഥയും ലക്ഷ്യം.",
+   "w": [
+    "25 June 2015 is the launch date of AMRUT and Smart Cities Mission.",
+    "",
+    "28 August 2014 is the launch date of PM Jan Dhan Yojana.",
+    "16 January 2016 is the launch date of Startup India."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278453&amp=&lang=1&amp=&reg=48"
+  },
+  {
+   "id": "sch-pmkvy-1",
+   "scheme": "PMKVY (Skill India)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY) is implemented by which ministry?",
+   "o": [
+    "Ministry of Labour and Employment",
+    "Ministry of Skill Development and Entrepreneurship",
+    "Ministry of Education",
+    "Ministry of Micro, Small and Medium Enterprises"
+   ],
+   "a": 1,
+   "e": "PMKVY is the flagship scheme of the Ministry of Skill Development and Entrepreneurship (MSDE), implemented since 2015 for industry-relevant skill training of youth through Short Term Training (STT) and Recognition of Prior Learning (RPL). PMKVY 4.0 runs from FY 2022-23.",
+   "ml": "ഉത്തരം: നൈപുണ്യ വികസന-സംരംഭകത്വ മന്ത്രാലയം (MSDE) — 2015 മുതൽ.",
+   "w": [
+    "PMKVY is the flagship scheme of MSDE, not the Labour Ministry.",
+    "",
+    "Skill training under PMKVY is run by MSDE, not the Education Ministry.",
+    "MSME runs PM Vishwakarma; PMKVY is under MSDE."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2038384&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pmkvy-2",
+   "scheme": "PMKVY (Skill India)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding PMKVY?\nI. It has been implemented since 2015.\nII. Its 'RPL' component stands for Rural Placement Linkage.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 0,
+   "e": "PMKVY (MSDE) has been implemented since 2015. Its components are Short Term Training (STT) and Recognition of Prior Learning (RPL), which assesses and certifies people who already have skills.",
+   "ml": "ഉത്തരം: I മാത്രം — PMKVY 2015 മുതൽ; RPL = Recognition of Prior Learning.",
+   "w": [
+    "",
+    "Statement II is wrong: RPL stands for Recognition of Prior Learning.",
+    "Statement II is wrong, so 'Both' is wrong.",
+    "Statement I is correct: PMKVY has run since 2015."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2038384&reg=48&lang=2"
+  },
+  {
+   "id": "sch-svanidhi-1",
+   "scheme": "PM SVANidhi",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "In 'PM SVANidhi', the term SVANidhi stands for ______.",
+   "o": [
+    "Street Vendor's AtmaNirbhar Nidhi",
+    "Self-employed Vendors' Assistance Nidhi",
+    "Small Village Artisans' Nidhi",
+    "Swachh Vyapar Nidhi"
+   ],
+   "a": 0,
+   "e": "PM SVANidhi (Prime Minister Street Vendor's AtmaNirbhar Nidhi) has been run by the Ministry of Housing and Urban Affairs since 1 June 2020. It gives collateral-free working capital loans to street vendors.",
+   "ml": "ഉത്തരം: Street Vendor's AtmaNirbhar Nidhi — തെരുവുകച്ചവടക്കാർക്ക്, 2020 ജൂൺ 1 മുതൽ (MoHUA).",
+   "w": [
+    "",
+    "The correct expansion is Street Vendor's AtmaNirbhar Nidhi.",
+    "Artisans are covered by PM Vishwakarma; SVANidhi is for street vendors.",
+    "There is no such expansion; SVANidhi = Street Vendor's AtmaNirbhar Nidhi."
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1811883&reg=48&lang=2"
+  },
+  {
+   "id": "sch-svanidhi-2",
+   "scheme": "PM SVANidhi",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PM SVANidhi, the first working capital loan to a street vendor is up to ______.",
+   "o": [
+    "Rs 20,000",
+    "Rs 50,000",
+    "Rs 10,000",
+    "Rs 1 lakh"
+   ],
+   "a": 2,
+   "e": "PM SVANidhi (MoHUA, since 1 June 2020): first loan up to Rs 10,000 for one year, then Rs 20,000 and Rs 50,000 in the second and third tranches. Timely repayment gets 7% interest subsidy, and digital transactions earn cashback up to Rs 1,200 a year.",
+   "ml": "ഉത്തരം: ₹10,000 — പിന്നെ ₹20,000, ₹50,000; 7% പലിശ സബ്സിഡി.",
+   "w": [
+    "Rs 20,000 is the second tranche, after repaying the first loan.",
+    "Rs 50,000 is the third tranche.",
+    "",
+    "Rs 1 lakh is not a PM SVANidhi tranche; the first loan is up to Rs 10,000."
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1811883&reg=48&lang=2"
+  },
+  {
+   "id": "sch-vishwakarma-1",
+   "scheme": "PM Vishwakarma",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "PM Vishwakarma, launched on 17 September 2023, covers how many traditional trades?",
+   "o": [
+    "18",
+    "12",
+    "14",
+    "27"
+   ],
+   "a": 0,
+   "e": "PM Vishwakarma was launched on 17 September 2023 (Ministry of MSME). This Central Sector Scheme covers 18 traditional trades of artisans and craftspeople, with an outlay of Rs 13,000 crore for FY 2023-24 to FY 2027-28.",
+   "ml": "ഉത്തരം: 18 പരമ്പരാഗത തൊഴിലുകൾ — PM വിശ്വകർമ്മ 2023 സെപ്റ്റംബർ 17-ന് (MSME).",
+   "w": [
+    "",
+    "The scheme covers 18 trades, not 12.",
+    "14 is the number of PLI sectors, not PM Vishwakarma trades.",
+    "27 is the number of sectors under Make in India 2.0."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310717&reg=48&lang=2"
+  },
+  {
+   "id": "sch-vishwakarma-2",
+   "scheme": "PM Vishwakarma",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PM Vishwakarma, collateral-free loans up to Rs 3 lakh are given at a concessional interest rate of ______.",
+   "o": [
+    "7%",
+    "4%",
+    "8%",
+    "5%"
+   ],
+   "a": 3,
+   "e": "PM Vishwakarma gives collateral-free loans up to Rs 3 lakh in two tranches (Rs 1 lakh, then Rs 2 lakh) at a fixed 5% interest; the Government bears 8% interest subvention. It also gives a toolkit incentive up to Rs 15,000, a training stipend of Rs 500 per day, and a PM Vishwakarma Certificate and ID card.",
+   "ml": "ഉത്തരം: 5% പലിശ — ₹3 ലക്ഷം വരെ ജാമ്യമില്ലാ വായ്പ, രണ്ട് ഗഡുക്കളായി.",
+   "w": [
+    "7% is the interest subsidy under PM SVANidhi, not the PM Vishwakarma rate.",
+    "The fixed concessional rate is 5%, not 4%.",
+    "8% is the interest subvention borne by the Government, not the rate paid by the artisan.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310717&reg=48&lang=2"
+  },
+  {
+   "id": "sch-ssy-1",
+   "scheme": "Sukanya Samriddhi Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Sukanya Samriddhi Yojana was launched on 22 January 2015 under which campaign?",
+   "o": [
+    "Mission Shakti",
+    "POSHAN Abhiyaan",
+    "Beti Bachao, Beti Padhao",
+    "Jan Dhan Yojana"
+   ],
+   "a": 2,
+   "e": "SSY was launched on 22 January 2015 under the Beti Bachao, Beti Padhao campaign. It is a small savings scheme for the girl child; deposits qualify for tax benefit under Section 80C of the Income Tax Act.",
+   "ml": "ഉത്തരം: ബേട്ടി ബചാവോ ബേട്ടി പഠാവോ — സുകന്യ സമൃദ്ധി 2015 ജനുവരി 22-ന്.",
+   "w": [
+    "Mission Shakti is the umbrella women's scheme effective from 2022; SSY began in 2015 under BBBP.",
+    "POSHAN Abhiyaan (2018) is about nutrition, not savings for the girl child.",
+    "",
+    "PMJDY is about bank accounts for all; SSY was launched under BBBP."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2216748&amp=&reg=3&amp=&lang=1"
+  },
+  {
+   "id": "sch-ssy-2",
+   "scheme": "Sukanya Samriddhi Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding Sukanya Samriddhi Yojana?\nI. An account can be opened for a girl child any time from birth until she attains the age of 10 years.\nII. The account matures on completion of 15 years from the date of opening.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 0,
+   "e": "An SSY account can be opened from the girl's birth until she turns 10. Minimum deposit Rs 250 and maximum Rs 1,50,000 per year. Deposits are made for up to 15 years, and the account matures after 21 years from opening. The interest rate was 8.2% as of January 2026 (revised from time to time).",
+   "ml": "ഉത്തരം: I മാത്രം — 10 വയസ്സ് വരെ അക്കൗണ്ട് തുടങ്ങാം; കാലാവധി 21 വർഷം (നിക്ഷേപം 15 വർഷം).",
+   "w": [
+    "",
+    "Statement II is wrong: the account matures after 21 years; deposits are made for 15 years.",
+    "Statement II is wrong, so 'Both' is wrong.",
+    "Statement I is correct."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2216748&amp=&reg=3&amp=&lang=1"
+  },
+  {
+   "id": "sch-apy-1",
+   "scheme": "Atal Pension Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Atal Pension Yojana (APY) is administered by ______.",
+   "o": [
+    "Pension Fund Regulatory and Development Authority (PFRDA)",
+    "Life Insurance Corporation of India (LIC)",
+    "Employees' Provident Fund Organisation (EPFO)",
+    "Insurance Regulatory and Development Authority of India (IRDAI)"
+   ],
+   "a": 0,
+   "e": "APY was launched on 9 May 2015 and is administered by PFRDA. It is open to bank account holders aged 18 to 40 who are not income tax payers, and gives a guaranteed minimum monthly pension of Rs 1,000 to Rs 5,000 after age 60.",
+   "ml": "ഉത്തരം: PFRDA — അടൽ പെൻഷൻ യോജന; 60 വയസ്സിന് ശേഷം ₹1,000–₹5,000 പെൻഷൻ.",
+   "w": [
+    "",
+    "LIC is an insurer; APY is administered by PFRDA.",
+    "EPFO runs provident fund schemes; APY is under PFRDA.",
+    "IRDAI regulates insurance; APY is a pension scheme under PFRDA."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&reg=3&lang=1"
+  },
+  {
+   "id": "sch-pmjjby-1",
+   "scheme": "PMJJBY",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "What is the annual premium under Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",
+   "o": [
+    "Rs 20",
+    "Rs 330",
+    "Rs 436",
+    "Rs 1,000"
+   ],
+   "a": 2,
+   "e": "PMJJBY (launched 9 May 2015) is a life insurance scheme for account holders aged 18 to 50. It pays Rs 2 lakh on death due to any cause, for an annual premium of Rs 436 per member.",
+   "ml": "ഉത്തരം: ₹436 — PMJJBY; ഏതു കാരണത്താലുള്ള മരണത്തിനും ₹2 ലക്ഷം (18–50 വയസ്സ്).",
+   "w": [
+    "Rs 20 is the annual premium of PMSBY (accident cover).",
+    "Rs 330 is not the current PMJJBY premium; it is Rs 436.",
+    "",
+    "Rs 1,000 is the lowest APY pension amount, not the PMJJBY premium."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&reg=3&lang=1"
+  },
+  {
+   "id": "sch-pmsby-1",
+   "scheme": "PMSBY",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "What is the annual premium under Pradhan Mantri Suraksha Bima Yojana (PMSBY)?",
+   "o": [
+    "Rs 12",
+    "Rs 436",
+    "Rs 20",
+    "Rs 250"
+   ],
+   "a": 2,
+   "e": "PMSBY (launched 9 May 2015) gives accidental death and disability cover up to Rs 2 lakh to persons aged 18 to 70, for a premium of Rs 20 per annum per member.",
+   "ml": "ഉത്തരം: ₹20 — PMSBY അപകട ഇൻഷുറൻസ്; ₹2 ലക്ഷം വരെ (18–70 വയസ്സ്).",
+   "w": [
+    "Rs 12 is not the current PMSBY premium; it is Rs 20.",
+    "Rs 436 is the annual premium of PMJJBY (life cover).",
+    "",
+    "Rs 250 is the minimum yearly deposit in Sukanya Samriddhi Yojana."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&reg=3&lang=1"
+  },
+  {
+   "id": "sch-bbbp-1",
+   "scheme": "Beti Bachao Beti Padhao",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Beti Bachao, Beti Padhao (BBBP) campaign was launched on ______.",
+   "o": [
+    "22 January 2015",
+    "8 March 2018",
+    "2 October 2014",
+    "24 April 2020"
+   ],
+   "a": 0,
+   "e": "BBBP was launched on 22 January 2015 to raise awareness and improve welfare services for girls, targeting districts with low child sex ratio (which fell from 927 in 2001 to 918 in 2011). Sukanya Samriddhi Yojana was launched the same day under it.",
+   "ml": "ഉത്തരം: 2015 ജനുവരി 22 — ബാല ലിംഗാനുപാതം 2001-ൽ 927, 2011-ൽ 918.",
+   "w": [
+    "",
+    "8 March 2018 is the launch date of POSHAN Abhiyaan.",
+    "2 October 2014 is the launch date of Swachh Bharat Mission.",
+    "24 April 2020 is the launch date of SVAMITVA."
+   ],
+   "src": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153206&ModuleId=3&reg=3&lang=1"
+  },
+  {
+   "id": "sch-bbbp-2",
+   "scheme": "Beti Bachao Beti Padhao",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding Beti Bachao, Beti Padhao?\nI. It was launched in 2017.\nII. It is administered jointly by the Ministries of Women and Child Development, Health and Family Welfare, and Human Resource Development.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 1,
+   "e": "BBBP was launched on 22 January 2015 (not 2017). It is run jointly by the Ministries of Women and Child Development, Health and Family Welfare, and Human Resource Development (now Education). It is now part of the Sambal sub-scheme of Mission Shakti.",
+   "ml": "ഉത്തരം: II മാത്രം — BBBP 2015-ൽ; വനിതാ-ശിശു, ആരോഗ്യ, മാനവവിഭവശേഷി മന്ത്രാലയങ്ങൾ ചേർന്ന്.",
+   "w": [
+    "Statement I is wrong: BBBP was launched in 2015.",
+    "",
+    "Statement I is wrong, so 'Both' is wrong.",
+    "Statement II is correct, so 'Neither' is wrong."
+   ],
+   "src": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153206&ModuleId=3&reg=3&lang=1"
+  },
+  {
+   "id": "sch-poshan-1",
+   "scheme": "POSHAN Abhiyaan",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "POSHAN Abhiyaan was launched on 8 March 2018 at ______.",
+   "o": [
+    "Jhunjhunu, Rajasthan",
+    "Suratgarh, Rajasthan",
+    "Panipat, Haryana",
+    "Ranchi, Jharkhand"
+   ],
+   "a": 0,
+   "e": "POSHAN Abhiyaan was launched by the PM on 8 March 2018 in Jhunjhunu district, Rajasthan. It is run by the Ministry of Women and Child Development to improve the nutrition of adolescent girls, pregnant women, lactating mothers and children aged 0-6.",
+   "ml": "ഉത്തരം: ജുൻജുനു (രാജസ്ഥാൻ) — പോഷൺ അഭിയാൻ 2018 മാർച്ച് 8-ന്.",
+   "w": [
+    "",
+    "Suratgarh is where the Soil Health Card scheme was launched.",
+    "Panipat is not the POSHAN Abhiyaan launch place.",
+    "Ranchi is where PM-JAY was launched."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2109222&reg=3&lang=2"
+  },
+  {
+   "id": "sch-poshan-2",
+   "scheme": "POSHAN Abhiyaan",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "POSHAN Abhiyaan is implemented by which ministry?",
+   "o": [
+    "Ministry of Health and Family Welfare",
+    "Ministry of Consumer Affairs, Food and Public Distribution",
+    "Ministry of Agriculture and Farmers Welfare",
+    "Ministry of Women and Child Development"
+   ],
+   "a": 3,
+   "e": "POSHAN Abhiyaan (8 March 2018, Jhunjhunu) is under the Ministry of Women and Child Development. It now runs as Mission Saksham Anganwadi and Poshan 2.0, and uses the Poshan Tracker app for real-time data.",
+   "ml": "ഉത്തരം: വനിതാ-ശിശു വികസന മന്ത്രാലയം — മിഷൻ സക്ഷം അങ്കണവാടി & പോഷൺ 2.0.",
+   "w": [
+    "POSHAN Abhiyaan is run by MWCD through Anganwadis, not the Health Ministry.",
+    "That ministry runs PMGKAY/PDS, not POSHAN Abhiyaan.",
+    "Agriculture Ministry runs PM-KISAN and PMFBY, not POSHAN.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2109222&reg=3&lang=2"
+  },
+  {
+   "id": "sch-pmgkay-1",
+   "scheme": "PM Garib Kalyan Anna Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "In November 2023, the Union Cabinet decided to give free foodgrains under PMGKAY to about 81.35 crore beneficiaries for five years with effect from ______.",
+   "o": [
+    "1 April 2023",
+    "1 January 2024",
+    "1 July 2024",
+    "15 August 2023"
+   ],
+   "a": 1,
+   "e": "On 29 November 2023 the Cabinet decided that the Centre will provide free foodgrains to about 81.35 crore beneficiaries under PMGKAY for five years from 1 January 2024, at an estimated cost of Rs 11.80 lakh crore.",
+   "ml": "ഉത്തരം: 2024 ജനുവരി 1 — 81.35 കോടി പേർക്ക് 5 വർഷം സൗജന്യ ഭക്ഷ്യധാന്യം.",
+   "w": [
+    "The five-year period starts on 1 January 2024, not 1 April 2023.",
+    "",
+    "The five-year period starts on 1 January 2024.",
+    "The five-year period starts on 1 January 2024."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980686&reg=48&lang=2"
+  },
+  {
+   "id": "sch-amrut-1",
+   "scheme": "AMRUT",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "AMRUT, launched on 25 June 2015, stands for ______.",
+   "o": [
+    "Atal Mission for Rejuvenation and Urban Transformation",
+    "Atal Mission for Rural and Urban Transport",
+    "Abhiyan for Modern Rural and Urban Townships",
+    "Atal Mission for Renewable Urban Technology"
+   ],
+   "a": 0,
+   "e": "AMRUT = Atal Mission for Rejuvenation and Urban Transformation. It was launched on 25 June 2015 in 500 selected cities by the Ministry of Housing and Urban Affairs, focusing on basic infrastructure like water supply and sewerage. AMRUT 2.0 was launched on 1 October 2021.",
+   "ml": "ഉത്തരം: Atal Mission for Rejuvenation and Urban Transformation — 2015 ജൂൺ 25, 500 നഗരങ്ങൾ.",
+   "w": [
+    "",
+    "The 'R' is Rejuvenation, and the mission is urban, not transport.",
+    "AMRUT is an Atal Mission for urban infrastructure, not this.",
+    "The correct words are Rejuvenation and Urban Transformation."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115832&reg=48&lang=2"
+  },
+  {
+   "id": "sch-amrut-2",
+   "scheme": "AMRUT",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "AMRUT was launched on 25 June 2015 in how many selected cities?",
+   "o": [
+    "100",
+    "169",
+    "500",
+    "4,700"
+   ],
+   "a": 2,
+   "e": "AMRUT was launched on 25 June 2015 in 500 selected cities (MoHUA) for basic urban infrastructure such as water supply and sewerage/septage management. AMRUT 2.0 (1 October 2021) aims to make about 4,700 towns water secure.",
+   "ml": "ഉത്തരം: 500 നഗരങ്ങൾ — AMRUT; സ്മാർട്ട് സിറ്റീസ് മിഷനിൽ 100 നഗരങ്ങൾ.",
+   "w": [
+    "100 is the number of cities under the Smart Cities Mission.",
+    "169 is the number of cities in Segment A of PM-eBus Sewa.",
+    "",
+    "About 4,700 towns are targeted by AMRUT 2.0 to be 'water secure', not the 2015 AMRUT."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115832&reg=48&lang=2"
+  },
+  {
+   "id": "sch-smartcities-1",
+   "scheme": "Smart Cities Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Smart Cities Mission, launched on 25 June 2015, covers how many selected cities?",
+   "o": [
+    "100",
+    "500",
+    "75",
+    "181"
+   ],
+   "a": 0,
+   "e": "The Smart Cities Mission was launched by PM Narendra Modi on 25 June 2015 to improve the quality of life in 100 selected cities (Ministry of Housing and Urban Affairs). Projects are carried out through a Special Purpose Vehicle (SPV), and all 100 cities have operational Integrated Command and Control Centres (ICCCs).",
+   "ml": "ഉത്തരം: 100 നഗരങ്ങൾ — സ്മാർട്ട് സിറ്റീസ് മിഷൻ 2015 ജൂൺ 25.",
+   "w": [
+    "",
+    "500 cities were selected under AMRUT, not the Smart Cities Mission.",
+    "The Smart Cities Mission covers 100 cities, not 75.",
+    "181 cities are under Segment B (GUMI) of PM-eBus Sewa."
+   ],
+   "src": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=151908&ModuleId=3&reg=3&lang=2"
+  },
+  {
+   "id": "sch-smartcities-2",
+   "scheme": "Smart Cities Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding the Smart Cities Mission?\nI. It was launched in 2019.\nII. It covers 500 cities.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 3,
+   "e": "The Smart Cities Mission was launched on 25 June 2015 (same day as AMRUT) and covers 100 cities. 500 cities is AMRUT. Projects are run through SPVs, and every smart city has an ICCC.",
+   "ml": "ഉത്തരം: രണ്ടും തെറ്റ് — 2015-ൽ ആരംഭിച്ചു, 100 നഗരങ്ങൾ (500 = AMRUT).",
+   "w": [
+    "Statement I is wrong: the mission was launched on 25 June 2015.",
+    "Statement II is wrong: it covers 100 cities (500 is AMRUT).",
+    "Both statements are wrong.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=151908&ModuleId=3&reg=3&lang=2"
+  },
+  {
+   "id": "sch-udan-1",
+   "scheme": "UDAN",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "UDAN, the regional connectivity scheme, stands for ______.",
+   "o": [
+    "Ude Desh ka Aam Nagrik",
+    "Ujjwal Desh Air Network",
+    "Unified Domestic Aviation Network",
+    "Udyam Desh Aviation Nidhi"
+   ],
+   "a": 0,
+   "e": "UDAN (Ude Desh ka Aam Nagrik) is the Regional Connectivity Scheme of the Ministry of Civil Aviation, launched on 21 October 2016, to improve air connectivity from unserved and underserved airports. The first UDAN flight was Shimla-Delhi on 27 April 2017.",
+   "ml": "ഉത്തരം: ഉഡേ ദേശ് കാ ആം നാഗരിക് — 2016 ഒക്ടോബർ 21; സിവിൽ ഏവിയേഷൻ മന്ത്രാലയം.",
+   "w": [
+    "",
+    "UDAN is not 'Ujjwal Desh Air Network'; it is Ude Desh ka Aam Nagrik.",
+    "This is not the expansion; UDAN = Ude Desh ka Aam Nagrik.",
+    "There is no such expansion."
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2066445&reg=48&lang=2"
+  },
+  {
+   "id": "sch-saubhagya-1",
+   "scheme": "Saubhagya",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The full name of the 'Saubhagya' scheme is ______.",
+   "o": [
+    "Pradhan Mantri Surya Ghar Muft Bijli Yojana",
+    "Deendayal Upadhyaya Gram Jyoti Yojana",
+    "Pradhan Mantri Har Ghar Jal Yojana",
+    "Pradhan Mantri Sahaj Bijli Har Ghar Yojana"
+   ],
+   "a": 3,
+   "e": "Saubhagya = Pradhan Mantri Sahaj Bijli Har Ghar Yojana. It was announced by PM Narendra Modi on 25 September 2017 (Ministry of Power) for universal household electrification. 2.82 crore households were electrified (as of 31 March 2021).",
+   "ml": "ഉത്തരം: പ്രധാനമന്ത്രി സഹജ് ബിജ്‌ലി ഹർ ഘർ യോജന — എല്ലാ വീട്ടിലും വൈദ്യുതി (2017).",
+   "w": [
+    "This is the 2024 rooftop solar scheme, not Saubhagya.",
+    "This is a different rural electricity scheme, not Saubhagya.",
+    "Har Ghar Jal relates to Jal Jeevan Mission (drinking water).",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757927&reg=48&lang=2"
+  },
+  {
+   "id": "sch-namamigange-1",
+   "scheme": "Namami Gange",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Namami Gange Programme is implemented by the National Mission for Clean Ganga (NMCG) under which ministry?",
+   "o": [
+    "Ministry of Environment, Forest and Climate Change",
+    "Ministry of Culture",
+    "Ministry of Jal Shakti",
+    "Ministry of Housing and Urban Affairs"
+   ],
+   "a": 2,
+   "e": "Namami Gange was approved as a 'Flagship Programme' in June 2014 and is implemented by NMCG under the Ministry of Jal Shakti. Its twin aims are pollution abatement and conservation/rejuvenation of the Ganga. Outlay: Rs 20,000 crore up to March 2021, extended to March 2026 with Rs 22,500 crore.",
+   "ml": "ഉത്തരം: ജൽ ശക്തി മന്ത്രാലയം — NMCG വഴി; ഗംഗ മലിനീകരണ നിയന്ത്രണവും പുനരുജ്ജീവനവും.",
+   "w": [
+    "Namami Gange is now under the Ministry of Jal Shakti.",
+    "The Ministry of Culture runs Har Ghar Tiranga, not Namami Gange.",
+    "",
+    "MoHUA runs AMRUT and SBM-U, not Namami Gange."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2109078&reg=48&lang=2"
+  },
+  {
+   "id": "sch-namamigange-2",
+   "scheme": "Namami Gange",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Namami Gange was approved as a 'Flagship Programme' by the Union Government in which year?",
+   "o": [
+    "2016",
+    "2014",
+    "2019",
+    "2021"
+   ],
+   "a": 1,
+   "e": "Namami Gange was approved as a Flagship Programme in June 2014 and launched in 2014-15, with Rs 20,000 crore for five years up to March 2021. It was extended to March 2026 with Rs 22,500 crore. Ministry: Jal Shakti; agency: NMCG.",
+   "ml": "ഉത്തരം: 2014 (ജൂൺ) — നമാമി ഗംഗേ, ആദ്യ വിഹിതം ₹20,000 കോടി.",
+   "w": [
+    "It was approved in June 2014, not 2016.",
+    "",
+    "2019 is the launch year of Jal Jeevan Mission.",
+    "2021 was the end of the first five-year outlay (March 2021), not the approval year."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2109078&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pmfby-1",
+   "scheme": "PM Fasal Bima Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PM Fasal Bima Yojana, the maximum premium payable by a farmer for Rabi food and oilseed crops is ______.",
+   "o": [
+    "1.5%",
+    "2%",
+    "5%",
+    "3%"
+   ],
+   "a": 0,
+   "e": "PMFBY was launched in 2016 (Ministry of Agriculture and Farmers Welfare). Maximum farmer premium: 2% for Kharif food and oilseed crops, 1.5% for Rabi food and oilseed crops, and 5% for annual commercial/horticultural crops. The rest is paid by the Government.",
+   "ml": "ഉത്തരം: 1.5% (റാബി) — ഖരീഫ് 2%, വാണിജ്യ/ഹോർട്ടികൾച്ചർ 5%.",
+   "w": [
+    "",
+    "2% is the farmer premium for Kharif food and oilseed crops.",
+    "5% is the farmer premium for annual commercial or horticultural crops.",
+    "3% is not a PMFBY premium slab."
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2104175&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pmfby-2",
+   "scheme": "PM Fasal Bima Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Pradhan Mantri Fasal Bima Yojana was launched in which year?",
+   "o": [
+    "2015",
+    "2019",
+    "2016",
+    "2014"
+   ],
+   "a": 2,
+   "e": "PMFBY was launched in 2016 by PM Narendra Modi; 18 February 2025 marked its nine-year anniversary. It is the crop insurance scheme of the Ministry of Agriculture and Farmers Welfare.",
+   "ml": "ഉത്തരം: 2016 — പ്രധാനമന്ത്രി ഫസൽ ബീമ യോജന (വിള ഇൻഷുറൻസ്).",
+   "w": [
+    "2015 is when the Soil Health Card scheme was launched.",
+    "2019 is when PM-KISAN was launched.",
+    "",
+    "2014 is when PMJDY and Swachh Bharat were launched."
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2104175&reg=48&lang=2"
+  },
+  {
+   "id": "sch-soilhealth-1",
+   "scheme": "Soil Health Card",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Soil Health Card scheme was launched on 19 February 2015 at ______.",
+   "o": [
+    "Jhunjhunu, Rajasthan",
+    "Suratgarh, Rajasthan",
+    "Sehore, Madhya Pradesh",
+    "Agra, Uttar Pradesh"
+   ],
+   "a": 1,
+   "e": "PM Narendra Modi launched the nationwide Soil Health Card scheme from Suratgarh, Rajasthan on 19 February 2015. Slogan: 'Swasth Dharaa, Khet Haraa'. The plan was to issue 14 crore cards in three years.",
+   "ml": "ഉത്തരം: സൂറത്ത്ഗഢ് (രാജസ്ഥാൻ) — 2015 ഫെബ്രുവരി 19.",
+   "w": [
+    "Jhunjhunu is where POSHAN Abhiyaan was launched in 2018.",
+    "",
+    "Sehore is not the Soil Health Card launch place.",
+    "Agra is where PMAY-Gramin was launched."
+   ],
+   "src": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=115589&reg=48&lang=2"
+  },
+  {
+   "id": "sch-soilhealth-2",
+   "scheme": "Soil Health Card",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which slogan is associated with the Soil Health Card scheme?",
+   "o": [
+    "Swachh Indhan, Behtar Jeevan",
+    "Jai Jawan, Jai Kisan",
+    "Har Khet Ko Pani",
+    "Swasth Dharaa, Khet Haraa"
+   ],
+   "a": 3,
+   "e": "The Soil Health Card scheme (19 February 2015, Suratgarh) carries the slogan 'Swasth Dharaa, Khet Haraa' (Healthy Earth, Green Farm). It aims to raise productivity by focusing on soil health.",
+   "ml": "ഉത്തരം: 'സ്വസ്ഥ് ധരാ, ഖേത് ഹരാ' — ആരോഗ്യമുള്ള മണ്ണ്, പച്ചയായ വയൽ.",
+   "w": [
+    "This is the slogan of PM Ujjwala Yojana.",
+    "This is an old national slogan, not the Soil Health Card slogan.",
+    "This is not the Soil Health Card slogan; that is 'Swasth Dharaa, Khet Haraa'.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=115589&reg=48&lang=2"
+  },
+  {
+   "id": "sch-enam-1",
+   "scheme": "e-NAM",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The National Agriculture Market (e-NAM), a pan-India electronic trading portal, was launched on ______.",
+   "o": [
+    "19 February 2015",
+    "14 April 2016",
+    "1 July 2015",
+    "16 January 2016"
+   ],
+   "a": 1,
+   "e": "e-NAM (National Agriculture Market), a pan-India electronic trading portal for agricultural commodities, was launched by PM Narendra Modi on 14 April 2016. 1,389 mandis of 23 States and 4 UTs have been integrated (as reported in 2024).",
+   "ml": "ഉത്തരം: 2016 ഏപ്രിൽ 14 — e-NAM, കാർഷിക ഉൽപ്പന്നങ്ങൾക്ക് ഓൺലൈൻ വ്യാപാര പോർട്ടൽ.",
+   "w": [
+    "19 February 2015 is the Soil Health Card launch date.",
+    "",
+    "1 July 2015 is the Digital India launch date.",
+    "16 January 2016 is the Startup India launch date."
+   ],
+   "src": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=149061&reg=3&lang=2"
+  },
+  {
+   "id": "sch-suryaghar-1",
+   "scheme": "PM Surya Ghar Muft Bijli Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under PM Surya Ghar: Muft Bijli Yojana, households get free electricity of up to ______.",
+   "o": [
+    "100 units per month",
+    "300 units per month",
+    "200 units per month",
+    "500 units per month"
+   ],
+   "a": 1,
+   "e": "PM Surya Ghar: Muft Bijli Yojana (launched 13 February 2024; Cabinet approval February 2024; outlay Rs 75,021 crore) installs rooftop solar in 1 crore households, giving up to 300 units of free electricity a month. Subsidy: Rs 30,000 for 1 kW, Rs 60,000 for 2 kW and Rs 78,000 for 3 kW or more. Ministry: New and Renewable Energy.",
+   "ml": "ഉത്തരം: മാസം 300 യൂണിറ്റ് വരെ സൗജന്യം — 1 കോടി വീടുകളിൽ റൂഫ്ടോപ്പ് സോളാർ.",
+   "w": [
+    "The scheme gives up to 300 units a month, not 100.",
+    "",
+    "The scheme gives up to 300 units a month, not 200.",
+    "The scheme gives up to 300 units a month, not 500."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010133&reg=48&lang=2"
+  },
+  {
+   "id": "sch-suryaghar-2",
+   "scheme": "PM Surya Ghar Muft Bijli Yojana",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "PM Surya Ghar: Muft Bijli Yojana is implemented by which ministry?",
+   "o": [
+    "Ministry of Power",
+    "Ministry of Petroleum and Natural Gas",
+    "Ministry of New and Renewable Energy",
+    "Ministry of Housing and Urban Affairs"
+   ],
+   "a": 2,
+   "e": "PM Surya Ghar is run by the Ministry of New and Renewable Energy (MNRE). Outlay Rs 75,021 crore; target 1 crore households; a Model Solar Village is to be developed in each district.",
+   "ml": "ഉത്തരം: നവ-പുനരുപയോഗ ഊർജ്ജ മന്ത്രാലയം (MNRE) — ഓരോ ജില്ലയിലും മോഡൽ സോളാർ വില്ലേജ്.",
+   "w": [
+    "The Ministry of Power ran Saubhagya; rooftop solar under PM Surya Ghar is under MNRE.",
+    "MoPNG runs PM Ujjwala Yojana (LPG), not PM Surya Ghar.",
+    "",
+    "MoHUA runs PMAY-U and Smart Cities, not PM Surya Ghar."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010133&reg=48&lang=2"
+  },
+  {
+   "id": "sch-lakhpatididi-1",
+   "scheme": "Lakhpati Didi",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "A 'Lakhpati Didi' is a Self-Help Group member whose annual income is ______.",
+   "o": [
+    "Rs 50,000 or more",
+    "Rs 1 lakh or more",
+    "Rs 1 lakh per month",
+    "Rs 10 lakh or more"
+   ],
+   "a": 1,
+   "e": "Lakhpati Didis are SHG members with an annual income of Rs 1 lakh or more. It is under the Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM) of the Ministry of Rural Development. More than 1 crore SHG members had reached this level (as of August 2024).",
+   "ml": "ഉത്തരം: വർഷം ₹1 ലക്ഷം അല്ലെങ്കിൽ കൂടുതൽ വരുമാനം — DAY-NRLM-നു കീഴിൽ SHG അംഗങ്ങൾ.",
+   "w": [
+    "The Lakhpati Didi benchmark is an annual income of at least Rs 1 lakh.",
+    "",
+    "The benchmark is Rs 1 lakh per year, not per month.",
+    "The benchmark is Rs 1 lakh a year, not Rs 10 lakh."
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2040878"
+  },
+  {
+   "id": "sch-lakhpatididi-2",
+   "scheme": "Lakhpati Didi",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Lakhpati Didi initiative is implemented under which mission?",
+   "o": [
+    "Mission Shakti",
+    "Skill India Mission",
+    "POSHAN Abhiyaan",
+    "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)"
+   ],
+   "a": 3,
+   "e": "Lakhpati Didi is not a standalone scheme: it works under DAY-NRLM of the Ministry of Rural Development, helping SHG members earn at least Rs 1 lakh a year.",
+   "ml": "ഉത്തരം: DAY-NRLM — ഗ്രാമവികസന മന്ത്രാലയം; SHG അംഗങ്ങൾക്ക് വർഷം ₹1 ലക്ഷം വരുമാനം.",
+   "w": [
+    "Mission Shakti (MWCD) is for women's safety and empowerment; Lakhpati Didi is under DAY-NRLM.",
+    "Skill India is under MSDE; Lakhpati Didi is under DAY-NRLM (MoRD).",
+    "POSHAN Abhiyaan is about nutrition, not SHG incomes.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2040878"
+  },
+  {
+   "id": "sch-greenhydrogen-1",
+   "scheme": "National Green Hydrogen Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The National Green Hydrogen Mission targets green hydrogen production capacity of ______ per annum by 2030.",
+   "o": [
+    "1 MMT",
+    "5 million metric tonnes (MMT)",
+    "10 MMT",
+    "50 MMT"
+   ],
+   "a": 1,
+   "e": "The Union Cabinet approved the National Green Hydrogen Mission on 4 January 2023 with an outlay of Rs 19,744 crore (Ministry of New and Renewable Energy). It targets production of 5 MMT of green hydrogen per annum by 2030.",
+   "ml": "ഉത്തരം: 5 MMT — 2030-ഓടെ വർഷം 50 ലക്ഷം ടൺ ഗ്രീൻ ഹൈഡ്രജൻ (2023 ജനുവരി 4, ₹19,744 കോടി).",
+   "w": [
+    "The target is 5 MMT per annum, not 1 MMT.",
+    "",
+    "The target is 5 MMT per annum, not 10 MMT.",
+    "About 50 MMT per annum is the CO2 emission cut expected, not the production target."
+   ],
+   "src": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2039091&reg=3&lang=2"
+  },
+  {
+   "id": "sch-greenhydrogen-2",
+   "scheme": "National Green Hydrogen Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under the National Green Hydrogen Mission, 'SIGHT' stands for ______.",
+   "o": [
+    "Scheme for Indigenous Green Hydrogen Technology",
+    "Strategic Interventions for Green Hydrogen Transition",
+    "Solar Integrated Green Hydrogen Targets",
+    "State Incentives for Green Hydrogen Trade"
+   ],
+   "a": 1,
+   "e": "SIGHT (Strategic Interventions for Green Hydrogen Transition) is a component of the National Green Hydrogen Mission (MNRE). It gives incentives for manufacturing electrolysers and producing green hydrogen.",
+   "ml": "ഉത്തരം: Strategic Interventions for Green Hydrogen Transition — ഇലക്ട്രോലൈസർ നിർമ്മാണത്തിനും ഉത്പാദനത്തിനും ഇൻസെന്റീവ്.",
+   "w": [
+    "The correct expansion is Strategic Interventions for Green Hydrogen Transition.",
+    "",
+    "SIGHT is not about solar targets; it is Strategic Interventions for Green Hydrogen Transition.",
+    "SIGHT is a central programme: Strategic Interventions for Green Hydrogen Transition."
+   ],
+   "src": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2039091&reg=3&lang=2"
+  },
+  {
+   "id": "sch-semiconductor-1",
+   "scheme": "India Semiconductor Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "In December 2021, the Cabinet approved the programme for semiconductors and display manufacturing (under which the India Semiconductor Mission was set up) with an outlay of ______.",
+   "o": [
+    "Rs 19,744 crore",
+    "Rs 6,003.65 crore",
+    "Rs 1.97 lakh crore",
+    "Rs 76,000 crore"
+   ],
+   "a": 3,
+   "e": "On 15 December 2021 the Cabinet approved the Programme for Development of Semiconductors and Display Manufacturing Ecosystem with an outlay of Rs 76,000 crore. A specialised, independent India Semiconductor Mission (ISM) is the nodal agency. Fabs get fiscal support of up to 50% of project cost.",
+   "ml": "ഉത്തരം: ₹76,000 കോടി — 2021 ഡിസംബർ; ഇന്ത്യ സെമികണ്ടക്ടർ മിഷൻ നോഡൽ ഏജൻസി.",
+   "w": [
+    "Rs 19,744 crore is the outlay of the National Green Hydrogen Mission.",
+    "Rs 6,003.65 crore is the outlay of the National Quantum Mission.",
+    "Rs 1.97 lakh crore is the total outlay of the PLI schemes for 14 sectors.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1781723"
+  },
+  {
+   "id": "sch-semiconductor-2",
+   "scheme": "India Semiconductor Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding the semiconductor programme approved in December 2021?\nI. A specialised and independent India Semiconductor Mission (ISM) is the nodal agency for the schemes.\nII. Semiconductor and display fabs get fiscal support of up to 50% of project cost.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 2,
+   "e": "The Rs 76,000 crore programme (approved December 2021) set up an independent India Semiconductor Mission (ISM) as nodal agency. Semiconductor and display fabs get fiscal support of up to 50% of project cost on pari-passu basis.",
+   "ml": "ഉത്തരം: രണ്ടും ശരി — ISM നോഡൽ ഏജൻസി; ഫാബുകൾക്ക് പദ്ധതിച്ചെലവിന്റെ 50% വരെ സഹായം.",
+   "w": [
+    "Statement II is also correct: fabs get up to 50% fiscal support.",
+    "Statement I is also correct: ISM is the nodal agency.",
+    "",
+    "Both statements are correct."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1781723"
+  },
+  {
+   "id": "sch-quantum-1",
+   "scheme": "National Quantum Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The National Quantum Mission, approved by the Union Cabinet on 19 April 2023, has a budget of ______.",
+   "o": [
+    "Rs 76,000 crore",
+    "Rs 19,744 crore",
+    "Rs 10,000 crore",
+    "Rs 6,003.65 crore"
+   ],
+   "a": 3,
+   "e": "The National Quantum Mission was approved by the Cabinet on 19 April 2023 with Rs 6,003.65 crore for 2023-24 to 2030-31. It aims at intermediate-scale quantum computers with 50-1000 physical qubits in 8 years.",
+   "ml": "ഉത്തരം: ₹6,003.65 കോടി — ദേശീയ ക്വാണ്ടം മിഷൻ, 2023-24 മുതൽ 2030-31 വരെ.",
+   "w": [
+    "Rs 76,000 crore is the semiconductor programme outlay.",
+    "Rs 19,744 crore is the National Green Hydrogen Mission outlay.",
+    "Rs 10,000 crore is the corpus of the Fund of Funds for Startups.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2111953&reg=48&lang=2"
+  },
+  {
+   "id": "sch-pminternship-1",
+   "scheme": "PM Internship Scheme",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The PM Internship Scheme, launched on 3 October 2024, is implemented by which ministry?",
+   "o": [
+    "Ministry of Skill Development and Entrepreneurship",
+    "Ministry of Labour and Employment",
+    "Ministry of Corporate Affairs",
+    "Ministry of Education"
+   ],
+   "a": 2,
+   "e": "The Prime Minister's Internship Scheme was launched on 3 October 2024 by the Ministry of Corporate Affairs. It aims to give one crore young Indians 12-month paid internships in the top companies.",
+   "ml": "ഉത്തരം: കോർപ്പറേറ്റ് കാര്യ മന്ത്രാലയം — 2024 ഒക്ടോബർ 3; 12 മാസ ഇന്റേൺഷിപ്പ്.",
+   "w": [
+    "MSDE runs PMKVY; the PM Internship Scheme is under the Ministry of Corporate Affairs.",
+    "The scheme is under the Ministry of Corporate Affairs.",
+    "",
+    "The scheme is under the Ministry of Corporate Affairs."
+   ],
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2113760&reg=3&lang=2"
+  },
+  {
+   "id": "sch-pminternship-2",
+   "scheme": "PM Internship Scheme",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under the PM Internship Scheme, interns receive a monthly stipend of ______.",
+   "o": [
+    "Rs 4,500",
+    "Rs 6,000",
+    "Rs 10,000",
+    "Rs 5,000"
+   ],
+   "a": 3,
+   "e": "The PM Internship Scheme (announced in Budget 2024-25) is for youth aged 21 to 24. Interns get Rs 5,000 a month (Rs 500 from the company and Rs 4,500 from the Government by DBT) and a one-time grant of Rs 6,000. They are covered under PMJJBY and PMSBY. Top 500 companies were identified by CSR spending.",
+   "ml": "ഉത്തരം: മാസം ₹5,000 — കമ്പനി ₹500 + സർക്കാർ ₹4,500; ഒറ്റത്തവണ ₹6,000.",
+   "w": [
+    "Rs 4,500 is the Government's share; the total monthly stipend is Rs 5,000.",
+    "Rs 6,000 is the one-time grant after joining, not the monthly stipend.",
+    "The monthly stipend is Rs 5,000, not Rs 10,000.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=153275&ModuleId=3&reg=3&lang=1"
+  },
+  {
+   "id": "sch-pli-1",
+   "scheme": "Production Linked Incentive (PLI)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Production Linked Incentive (PLI) schemes have been announced for how many key sectors?",
+   "o": [
+    "18",
+    "27",
+    "14",
+    "10"
+   ],
+   "a": 2,
+   "e": "PLI schemes for 14 key sectors have an outlay of Rs 1.97 lakh crore (over US$26 billion) to boost India's manufacturing and exports. Sectors include mobile manufacturing, auto components, pharma, specialty steel, solar PV modules, ACC batteries and drones.",
+   "ml": "ഉത്തരം: 14 മേഖലകൾ — PLI, ₹1.97 ലക്ഷം കോടി; ഉൽപ്പാദനവും കയറ്റുമതിയും കൂട്ടാൻ.",
+   "w": [
+    "18 is the number of trades under PM Vishwakarma.",
+    "27 is the number of sectors under Make in India 2.0.",
+    "",
+    "PLI covers 14 key sectors, not 10."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945155"
+  },
+  {
+   "id": "sch-agnipath-1",
+   "scheme": "Agnipath",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Youth selected under the Agnipath scheme for the Armed Forces are known as ______.",
+   "o": [
+    "Agnishakti",
+    "Yuva Sainik",
+    "Agniveers",
+    "Rakshaks"
+   ],
+   "a": 2,
+   "e": "The Union Cabinet approved the Agnipath scheme on 14 June 2022. Selected youth, called Agniveers, serve for four years; age 17.5 to 21 years. Up to 25% of each batch may join the regular cadre. On exit they get a Seva Nidhi package of about Rs 11.71 lakh; life insurance cover is Rs 48 lakh.",
+   "ml": "ഉത്തരം: അഗ്നിവീർ — അഗ്നിപഥ് 2022 ജൂൺ 14; സേവനം 4 വർഷം.",
+   "w": [
+    "Recruits are called Agniveers, not Agnishakti.",
+    "The official name is Agniveers.",
+    "",
+    "The official name is Agniveers."
+   ],
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1834227"
+  },
+  {
+   "id": "sch-agnipath-2",
+   "scheme": "Agnipath",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding the Agnipath scheme?\nI. The eligible age range is 17.5 to 21 years.\nII. Up to 50% of each batch of Agniveers will be enrolled in the regular cadre.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 0,
+   "e": "Agnipath (approved 14 June 2022): age 17.5 to 21 years, four-year service. Up to 25% of each batch will be enrolled in the regular cadre. Seva Nidhi about Rs 11.71 lakh; life cover Rs 48 lakh.",
+   "ml": "ഉത്തരം: I മാത്രം — പ്രായം 17.5–21; സ്ഥിരം സേനയിലേക്ക് 25% വരെ മാത്രം.",
+   "w": [
+    "",
+    "Statement II is wrong: up to 25% (not 50%) join the regular cadre.",
+    "Statement II is wrong, so 'Both' is wrong.",
+    "Statement I is correct."
+   ],
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1834227"
+  },
+  {
+   "id": "sch-missionshakti-1",
+   "scheme": "Mission Shakti",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Mission Shakti of the Ministry of Women and Child Development has two sub-schemes: 'Sambal' and ______.",
+   "o": [
+    "Sakhi",
+    "Saksham",
+    "Swadhar",
+    "Samarthya"
+   ],
+   "a": 3,
+   "e": "Mission Shakti (MWCD; norms effective 1 April 2022, for 2021-22 to 2025-26) is an umbrella scheme for women's safety, security and empowerment. 'Sambal' covers safety and security (One Stop Centre, Women Helpline, BBBP, Nari Adalat). 'Samarthya' covers empowerment (Ujjwala, Swadhar Greh, Working Women Hostel, creche, PMMVY, gap funding).",
+   "ml": "ഉത്തരം: സാമർഥ്യ — സംബൽ (സുരക്ഷ), സാമർഥ്യ (ശാക്തീകരണം).",
+   "w": [
+    "Sakhi is not a sub-scheme of Mission Shakti; the two sub-schemes are Sambal and Samarthya.",
+    "Saksham Anganwadi is part of Mission Poshan 2.0, not Mission Shakti.",
+    "Swadhar Greh is a component inside Samarthya, not a sub-scheme.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1841498&reg=48&lang=2"
+  },
+  {
+   "id": "sch-missionshakti-2",
+   "scheme": "Mission Shakti",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is correct regarding Mission Shakti?\nI. The 'Sambal' sub-scheme deals with the economic empowerment of women.\nII. Nari Adalat is a component of the 'Sambal' sub-scheme.",
+   "o": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "a": 1,
+   "e": "Under Mission Shakti, Sambal is for safety and security (OSC, Women Helpline, BBBP and the new Nari Adalat for alternative dispute resolution). Samarthya is for empowerment (Ujjwala, Swadhar Greh, Working Women Hostel, creche, PMMVY).",
+   "ml": "ഉത്തരം: II മാത്രം — സംബൽ സുരക്ഷയ്ക്ക്; നാരി അദാലത്ത് സംബലിന്റെ ഭാഗം.",
+   "w": [
+    "Statement I is wrong: Sambal is for safety and security; empowerment is Samarthya.",
+    "",
+    "Statement I is wrong, so 'Both' is wrong.",
+    "Statement II is correct: Nari Adalat is a new component under Sambal."
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1841498&reg=48&lang=2"
+  },
+  {
+   "id": "sch-ebus-1",
+   "scheme": "PM-eBus Sewa",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "PM-eBus Sewa, approved by the Cabinet in August 2023, aims to augment city bus operations with how many e-buses?",
+   "o": [
+    "5,000",
+    "20,000",
+    "10,000",
+    "1,000"
+   ],
+   "a": 2,
+   "e": "The Cabinet approved PM-eBus Sewa on 16 August 2023 (Ministry of Housing and Urban Affairs) to run 10,000 e-buses on PPP model. Estimated cost Rs 57,613 crore, with central support of Rs 20,000 crore; bus operations supported for 10 years in cities of 3 lakh+ population.",
+   "ml": "ഉത്തരം: 10,000 ഇ-ബസുകൾ — PPP മോഡൽ; 10 വർഷം പ്രവർത്തന സഹായം.",
+   "w": [
+    "The scheme provides for 10,000 e-buses, not 5,000.",
+    "Rs 20,000 crore is the central support; the number of buses is 10,000.",
+    "",
+    "The scheme provides for 10,000 e-buses."
+   ],
+   "src": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1949430"
+  },
+  {
+   "id": "sch-abdm-1",
+   "scheme": "Ayushman Bharat Digital Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Ayushman Bharat Digital Mission (ABDM) was launched on ______.",
+   "o": [
+    "23 September 2018",
+    "27 September 2021",
+    "1 October 2021",
+    "13 October 2021"
+   ],
+   "a": 1,
+   "e": "ABDM was launched on 27 September 2021 (Ministry of Health and Family Welfare) to build India's digital health ecosystem. Over 67 crore ABHA accounts had been created (as of September 2024).",
+   "ml": "ഉത്തരം: 2021 സെപ്റ്റംബർ 27 — ആയുഷ്മാൻ ഭാരത് ഡിജിറ്റൽ മിഷൻ.",
+   "w": [
+    "23 September 2018 is when PM-JAY was launched.",
+    "",
+    "1 October 2021 is when SBM-U 2.0 and AMRUT 2.0 were launched.",
+    "13 October 2021 is when PM Gati Shakti was launched."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2059537"
+  },
+  {
+   "id": "sch-abdm-2",
+   "scheme": "Ayushman Bharat Digital Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Under the Ayushman Bharat Digital Mission, 'ABHA' stands for ______.",
+   "o": [
+    "Ayushman Bharat Hospital Authority",
+    "Ayushman Bharat Health Account",
+    "All Bharat Health Assurance",
+    "Aadhaar Based Health Application"
+   ],
+   "a": 1,
+   "e": "ABHA = Ayushman Bharat Health Account, the digital health ID under ABDM (launched 27 September 2021, MoHFW). Over 67 crore ABHAs had been created by September 2024.",
+   "ml": "ഉത്തരം: Ayushman Bharat Health Account — ഡിജിറ്റൽ ആരോഗ്യ ID.",
+   "w": [
+    "ABHA is a health account for each person, not a hospital authority.",
+    "",
+    "ABHA = Ayushman Bharat Health Account.",
+    "ABHA = Ayushman Bharat Health Account."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2059537"
+  },
+  {
+   "id": "sch-svamitva-1",
+   "scheme": "SVAMITVA",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "SVAMITVA scheme stands for ______.",
+   "o": [
+    "Survey of Villages and Mapping with Improvised Technology in Village Areas",
+    "Scheme for Village Asset Mapping and Integrated Title Verification Act",
+    "Survey of Villages And Modern Infrastructure for Town and Village Areas",
+    "Satellite Village Mapping for Integrated Town and Village Administration"
+   ],
+   "a": 0,
+   "e": "SVAMITVA = Survey of Villages and Mapping with Improvised Technology in Village Areas. It was launched on 24 April 2020 (National Panchayati Raj Day) by the Ministry of Panchayati Raj. Drones map rural property boundaries and owners get property cards. Survey of India implements it.",
+   "ml": "ഉത്തരം: Survey of Villages and Mapping with Improvised Technology in Village Areas — ഡ്രോൺ സർവേ, പ്രോപ്പർട്ടി കാർഡ്.",
+   "w": [
+    "",
+    "This is not the expansion of SVAMITVA.",
+    "This is not the expansion of SVAMITVA.",
+    "SVAMITVA uses drones, and this is not its expansion."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2123886&reg=3&lang=2"
+  },
+  {
+   "id": "sch-svamitva-2",
+   "scheme": "SVAMITVA",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The SVAMITVA scheme was launched on National Panchayati Raj Day, ______.",
+   "o": [
+    "24 April 2020",
+    "2 October 2019",
+    "24 April 2015",
+    "15 August 2020"
+   ],
+   "a": 0,
+   "e": "SVAMITVA was launched by the Prime Minister on 24 April 2020, National Panchayati Raj Day. Ministry of Panchayati Raj; drones are used to map village properties and give property cards (legal ownership papers).",
+   "ml": "ഉത്തരം: 2020 ഏപ്രിൽ 24 — ദേശീയ പഞ്ചായത്തീരാജ് ദിനം; പഞ്ചായത്തീരാജ് മന്ത്രാലയം.",
+   "w": [
+    "",
+    "2 October is Gandhi Jayanti, not National Panchayati Raj Day.",
+    "SVAMITVA was launched in 2020, not 2015.",
+    "SVAMITVA was launched on 24 April 2020."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2123886&reg=3&lang=2"
+  },
+  {
+   "id": "sch-gatishakti-1",
+   "scheme": "PM Gati Shakti",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The PM Gati Shakti National Master Plan was launched on ______.",
+   "o": [
+    "27 September 2021",
+    "13 October 2021",
+    "1 July 2015",
+    "15 December 2021"
+   ],
+   "a": 1,
+   "e": "PM Narendra Modi launched the PM Gati Shakti National Master Plan on 13 October 2021 for multimodal connectivity infrastructure to economic zones. Network Planning Groups (NPGs) assess projects; the Logistics Division of DPIIT holds NPG meetings.",
+   "ml": "ഉത്തരം: 2021 ഒക്ടോബർ 13 — പിഎം ഗതിശക്തി നാഷണൽ മാസ്റ്റർ പ്ലാൻ.",
+   "w": [
+    "27 September 2021 is when ABDM was launched.",
+    "",
+    "1 July 2015 is when Digital India was launched.",
+    "December 2021 is when the semiconductor programme was approved."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1988824&reg=48&lang=2"
+  },
+  {
+   "id": "sch-gatishakti-2",
+   "scheme": "PM Gati Shakti",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Which of the following is NOT one of the 'seven engines' of PM Gati Shakti?",
+   "o": [
+    "Railways",
+    "Waterways",
+    "Power transmission lines",
+    "Mass Transport"
+   ],
+   "a": 2,
+   "e": "As stated in the Union Budget 2022-23, PM Gati Shakti is driven by seven engines: Roads, Railways, Airports, Ports, Mass Transport, Waterways and Logistics Infrastructure. Power transmission is not one of them.",
+   "ml": "ഉത്തരം: പവർ ട്രാൻസ്മിഷൻ — ഏഴ് എൻജിനുകൾ: റോഡ്, റെയിൽ, വിമാനത്താവളം, തുറമുഖം, മാസ് ട്രാൻസ്പോർട്ട്, ജലപാത, ലോജിസ്റ്റിക്സ്.",
+   "w": [
+    "Railways is one of the seven engines.",
+    "Waterways is one of the seven engines.",
+    "",
+    "Mass Transport is one of the seven engines."
+   ],
+   "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1794123"
+  },
+  {
+   "id": "sch-makeinindia-1",
+   "scheme": "Make in India",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Make in India initiative was launched on ______.",
+   "o": [
+    "28 August 2014",
+    "25 September 2014",
+    "2 October 2014",
+    "16 January 2016"
+   ],
+   "a": 1,
+   "e": "Make in India was launched on 25 September 2014 by PM Narendra Modi to make India a global hub for design and manufacturing. The 'Make in India 2.0' phase covers 27 sectors.",
+   "ml": "ഉത്തരം: 2014 സെപ്റ്റംബർ 25 — ഇന്ത്യയെ ആഗോള ഡിസൈൻ-നിർമ്മാണ കേന്ദ്രമാക്കാൻ.",
+   "w": [
+    "28 August 2014 is when PMJDY was launched.",
+    "",
+    "2 October 2014 is when Swachh Bharat Mission was launched.",
+    "16 January 2016 is when Startup India was launched."
+   ],
+   "src": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=152123&utm=&reg=3&lang=1"
+  },
+  {
+   "id": "sch-aim-1",
+   "scheme": "Atal Innovation Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The Atal Innovation Mission (AIM) was launched in 2016 by ______.",
+   "o": [
+    "NITI Aayog",
+    "Department of Science and Technology",
+    "Ministry of Education",
+    "DPIIT"
+   ],
+   "a": 0,
+   "e": "AIM was launched in 2016 by NITI Aayog as the flagship initiative to promote innovation and entrepreneurship. It runs Atal Tinkering Labs (for students of grades 6-12) and Atal Incubation Centres.",
+   "ml": "ഉത്തരം: നീതി ആയോഗ് — അടൽ ഇന്നൊവേഷൻ മിഷൻ 2016.",
+   "w": [
+    "",
+    "AIM was launched by NITI Aayog, not DST.",
+    "AIM was launched by NITI Aayog.",
+    "DPIIT recognises startups under Startup India; AIM is NITI Aayog's."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2199237&reg=3&lang=1"
+  },
+  {
+   "id": "sch-aim-2",
+   "scheme": "Atal Innovation Mission",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Atal Tinkering Labs under the Atal Innovation Mission are meant for students of which grades?",
+   "o": [
+    "Grades 1 to 5",
+    "Grades 9 to 12 only",
+    "College students only",
+    "Grades 6 to 12"
+   ],
+   "a": 3,
+   "e": "Atal Tinkering Labs (ATLs), under NITI Aayog's Atal Innovation Mission (2016), foster curiosity and innovation among students of grades 6 to 12. Atal Incubation Centres support startups at universities and institutions.",
+   "ml": "ഉത്തരം: 6 മുതൽ 12 വരെ ക്ലാസുകൾ — അടൽ ടിങ്കറിംഗ് ലാബ്.",
+   "w": [
+    "ATLs are for grades 6 to 12.",
+    "ATLs cover grades 6 to 12, not only 9 to 12.",
+    "ATLs are school labs for grades 6 to 12; colleges have Atal Incubation Centres.",
+    ""
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2199237&reg=3&lang=1"
+  },
+  {
+   "id": "sch-harghartiranga-1",
+   "scheme": "Har Ghar Tiranga",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The 'Har Ghar Tiranga' campaign was started in 2022 under the aegis of ______.",
+   "o": [
+    "Azadi Ka Amrit Mahotsav",
+    "Swachh Bharat Mission",
+    "Ek Bharat Shreshtha Bharat",
+    "Fit India Movement"
+   ],
+   "a": 0,
+   "e": "PM Narendra Modi launched Har Ghar Tiranga in 2022 under Azadi Ka Amrit Mahotsav to mark 75 years of independence, asking people to hoist the national flag at home. The Ministry of Culture is the nodal ministry. The third edition was held 9-15 August 2024.",
+   "ml": "ഉത്തരം: ആസാദി കാ അമൃത് മഹോത്സവ് — 2022; നോഡൽ മന്ത്രാലയം: സാംസ്കാരിക മന്ത്രാലയം.",
+   "w": [
+    "",
+    "Har Ghar Tiranga is a flag campaign under Azadi Ka Amrit Mahotsav.",
+    "It started under Azadi Ka Amrit Mahotsav.",
+    "It started under Azadi Ka Amrit Mahotsav."
+   ],
+   "src": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId+=+2&NoteId=153316&reg=3&lang=2"
+  },
+  {
+   "id": "sch-lifemission-1",
+   "scheme": "LIFE Mission (Kerala)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "In Kerala's housing scheme 'LIFE Mission', LIFE stands for ______.",
+   "o": [
+    "Low Income Family Empowerment",
+    "Livelihood Infrastructure for Everyone",
+    "Livelihood, Inclusion and Financial Empowerment",
+    "Local Initiative for Family Estates"
+   ],
+   "a": 2,
+   "e": "LIFE = Livelihood, Inclusion and Financial Empowerment. It is Kerala's comprehensive housing scheme under the Local Self Government Department, giving safe and dignified homes to landless and homeless families.",
+   "ml": "ഉത്തരം: Livelihood, Inclusion and Financial Empowerment — ലൈഫ് മിഷൻ, സമ്പൂർണ്ണ പാർപ്പിട സുരക്ഷാ പദ്ധതി.",
+   "w": [
+    "The correct expansion is Livelihood, Inclusion and Financial Empowerment.",
+    "The correct expansion is Livelihood, Inclusion and Financial Empowerment.",
+    "",
+    "The correct expansion is Livelihood, Inclusion and Financial Empowerment."
+   ],
+   "src": "https://lifemission.kerala.gov.in/index.php/en"
+  },
+  {
+   "id": "sch-lifemission-2",
+   "scheme": "LIFE Mission (Kerala)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Kerala's LIFE Mission mainly aims to ______.",
+   "o": [
+    "provide free internet to poor families",
+    "give health cover of Rs 5 lakh per family",
+    "give free LPG connections to poor women",
+    "provide safe and dignified homes to landless and homeless families"
+   ],
+   "a": 3,
+   "e": "LIFE Mission (Livelihood, Inclusion and Financial Empowerment) is Kerala's housing scheme for safe and dignified homes for all eligible landless and homeless families. Phases: completing unfinished houses, houses for homeless people with land, and rehabilitation of landless homeless people.",
+   "ml": "ഉത്തരം: ഭൂരഹിത-ഭവനരഹിതർക്ക് സുരക്ഷിതവും അന്തസ്സുള്ളതുമായ വീട് — ലൈഫ് മിഷൻ.",
+   "w": [
+    "Free internet for poor families is the K-FON promise.",
+    "That is the Karunya Arogya Suraksha Padhathi (KASP).",
+    "That is the central PM Ujjwala Yojana.",
+    ""
+   ],
+   "src": "https://lsgkerala.gov.in/en/schemes/life"
+  },
+  {
+   "id": "sch-kasp-1",
+   "scheme": "Karunya Arogya Suraksha Padhathi (Kerala)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Karunya Arogya Suraksha Padhathi (KASP) of Kerala provides a health cover of ______.",
+   "o": [
+    "Rs 2 lakh per family per year",
+    "Rs 5 lakh per family per year",
+    "Rs 1 lakh per person per year",
+    "Rs 10 lakh per family per year"
+   ],
+   "a": 1,
+   "e": "KASP, combined with Ayushman Bharat PM-JAY, gives Kerala's poor and vulnerable families (over 42 lakh families) a cover of Rs 5 lakh per family per year for secondary and tertiary care hospitalisation, cashless at empanelled hospitals.",
+   "ml": "ഉത്തരം: കുടുംബത്തിന് വർഷം ₹5 ലക്ഷം — കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി (KASP).",
+   "w": [
+    "KASP cover is Rs 5 lakh per family per year.",
+    "",
+    "KASP cover is Rs 5 lakh per family per year.",
+    "KASP cover is Rs 5 lakh per family per year."
+   ],
+   "src": "https://sha.kerala.gov.in/karunya-arogya-suraksha-padhathi/"
+  },
+  {
+   "id": "sch-kasp-2",
+   "scheme": "Karunya Arogya Suraksha Padhathi (Kerala)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "In Kerala, KASP is implemented directly by the State Government in trust mode through ______.",
+   "o": [
+    "Kudumbashree",
+    "Kerala State Electricity Board",
+    "National Health Authority",
+    "State Health Agency (SHA)"
+   ],
+   "a": 3,
+   "e": "Kerala signed an agreement with NHA on 31 October 2018. From 1 July 2020, KASP is implemented directly by the Government of Kerala in trust mode through the State Health Agency (SHA).",
+   "ml": "ഉത്തരം: സ്റ്റേറ്റ് ഹെൽത്ത് ഏജൻസി (SHA) — 2020 ജൂലൈ 1 മുതൽ ട്രസ്റ്റ് മോഡിൽ.",
+   "w": [
+    "Kudumbashree is the state poverty-eradication mission; KASP is run by the State Health Agency.",
+    "KSEB is a power utility; it is a partner in K-FON, not KASP.",
+    "NHA runs PM-JAY nationally; in Kerala, KASP is implemented by the State Health Agency.",
+    ""
+   ],
+   "src": "https://sha.kerala.gov.in/karunya-arogya-suraksha-padhathi/"
+  },
+  {
+   "id": "sch-kfon-1",
+   "scheme": "K-FON (Kerala)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "K-FON, Kerala's project that treats internet as a basic right, stands for ______.",
+   "o": [
+    "Kerala Free Online Network",
+    "Kerala Fast Optical Net",
+    "Kerala Fibre Optic Network",
+    "Kerala Fibre Operators' Network"
+   ],
+   "a": 2,
+   "e": "K-FON = Kerala Fibre Optic Network Ltd. Kerala declared 'Internet as a basic right'. The 2017 state budget announced free internet connections to 20 lakh economically backward families.",
+   "ml": "ഉത്തരം: കേരള ഫൈബർ ഒപ്റ്റിക് നെറ്റ്‌വർക്ക് — ഇന്റർനെറ്റ് അടിസ്ഥാന അവകാശം.",
+   "w": [
+    "The correct expansion is Kerala Fibre Optic Network.",
+    "The correct expansion is Kerala Fibre Optic Network.",
+    "",
+    "The correct expansion is Kerala Fibre Optic Network."
+   ],
+   "src": "https://kfon.kerala.gov.in/en/about-kfon/"
+  },
+  {
+   "id": "sch-kfon-2",
+   "scheme": "K-FON (Kerala)",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "The K-FON project is a joint venture of Kerala State Electricity Board Ltd (KSEBL) and ______.",
+   "o": [
+    "BSNL",
+    "Technopark",
+    "Kerala Startup Mission",
+    "Kerala State IT Infrastructure Ltd (KSITIL)"
+   ],
+   "a": 3,
+   "e": "The Kerala Government made KSITIL and KSEBL equal partners in the joint venture for K-FON (Kerala Fibre Optic Network), which aims to reduce the digital divide and give free internet to economically backward families.",
+   "ml": "ഉത്തരം: KSITIL — K-FON: KSEBL-ഉം KSITIL-ഉം തുല്യ പങ്കാളികൾ.",
+   "w": [
+    "BSNL is a central PSU; K-FON's partners are KSEBL and KSITIL.",
+    "Technopark is an IT park; K-FON's partners are KSEBL and KSITIL.",
+    "KSUM supports startups; K-FON's partners are KSEBL and KSITIL.",
+    ""
+   ],
+   "src": "https://kfon.kerala.gov.in/en/about-kfon/"
+  },
+  {
+   "id": "sch-saubhagya-2",
+   "scheme": "Saubhagya",
+   "s": "GA",
+   "t": "Schemes",
+   "q": "Saubhagya, aimed at universal household electrification, was announced by the Prime Minister in which year?",
+   "o": [
+    "2014",
+    "2019",
+    "2017",
+    "2024"
+   ],
+   "a": 2,
+   "e": "Saubhagya (Pradhan Mantri Sahaj Bijli Har Ghar Yojana) was announced by PM Narendra Modi on 25 September 2017. Ministry of Power. Goal: universal household electrification.",
+   "ml": "ഉത്തരം: 2017 (സെപ്റ്റംബർ 25) — സൗഭാഗ്യ; ഊർജ്ജ മന്ത്രാലയം.",
+   "w": [
+    "2014 is the year of PMJDY and Swachh Bharat.",
+    "2019 is the year of Jal Jeevan Mission and PM-KISAN.",
+    "",
+    "2024 is the year of PM Surya Ghar: Muft Bijli Yojana."
+   ],
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1757927&reg=48&lang=2"
+  }
+ ]
+}

@@ -173,9 +173,15 @@
   "Reasoning: 6 analogy and 5 series questions; also 2 calendar, 2 seating, 2 coding, 1 clock and 2 age sums. No picture questions in this shift.",
   "GA: history was the biggest part (7 of 25); current affairs only 4. Culture (festivals, folk songs, instruments) and biology 3 each.",
   "English: no active/passive or direct/indirect this time. Spelling (4), idioms (3), one-word substitution, synonyms, antonyms, prepositions, para jumbles and a 5-question reading passage.",
-  "15-minute timer for each section: your CHSL 2026 Tier-I admit card has it. SSC has not yet put out the MTS 2026 notice, so for MTS it is not confirmed; the app keeps it on by default so you practise at that speed (switch on the Full mock page)."
+  "15-minute timer for each section: your CHSL 2026 Tier-I admit card has it. SSC has not yet put out the MTS 2026 notice, so for MTS it is not confirmed; the app keeps it on by default so you practise at that speed (switch on the Full mock page).",
+  "SSC changes the pattern from shift to shift. Each full mock now uses the next GA and English mix in turn; the mix is shown at the top of the mock."
  ],
  "log": [
+  {
+   "date": "2026-12-23",
+   "exam": "SSC CHSL Tier-I, 23 Dec 2026 (Amal's own report)",
+   "what": "Amal says GA was mostly current affairs and schemes, with no history or polity. SSC keeps no fixed pattern, so full mocks now rotate the GA mix (MTS-paper style, balanced, current-affairs heavy, static-GK heavy) and the English mix (paper style, grammar heavy, reading and vocabulary heavy)."
+  },
   {
    "date": "2026-12-23",
    "exam": "SSC MTS & Havaldar 2025 (19 Feb 2026, Shift 1, real paper you uploaded)",
@@ -1676,5 +1682,328 @@
     "https://testbook.com/blog/ssc-mts-analysis-19th-september-2017"
    ]
   }
- }
+ },
+ "GA_mix": [
+  {
+   "name": "like the MTS 19 Feb 2026 paper (history heavy)",
+   "topics": [
+    [
+     "History",
+     7
+    ],
+    [
+     "Current affairs",
+     4
+    ],
+    [
+     "Biology",
+     3
+    ],
+    [
+     "Culture",
+     3
+    ],
+    [
+     "Economy",
+     3
+    ],
+    [
+     "Geography",
+     2
+    ],
+    [
+     "Static GK",
+     2
+    ],
+    [
+     "Physics",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "balanced",
+   "topics": [
+    [
+     "Current affairs",
+     5
+    ],
+    [
+     "Schemes",
+     2
+    ],
+    [
+     "Static GK",
+     3
+    ],
+    [
+     "Polity",
+     3
+    ],
+    [
+     "History",
+     4
+    ],
+    [
+     "Geography",
+     3
+    ],
+    [
+     "Economy",
+     1
+    ],
+    [
+     "Physics",
+     1
+    ],
+    [
+     "Chemistry",
+     1
+    ],
+    [
+     "Biology",
+     1
+    ],
+    [
+     "Culture",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "current affairs and schemes heavy (like CHSL 23 Dec 2026)",
+   "topics": [
+    [
+     "Current affairs",
+     10
+    ],
+    [
+     "Schemes",
+     4
+    ],
+    [
+     "Sports",
+     2
+    ],
+    [
+     "Static GK",
+     2
+    ],
+    [
+     "Economy",
+     2
+    ],
+    [
+     "Polity",
+     1
+    ],
+    [
+     "History",
+     1
+    ],
+    [
+     "Geography",
+     1
+    ],
+    [
+     "Biology",
+     1
+    ],
+    [
+     "Culture",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "static GK, polity and history heavy",
+   "topics": [
+    [
+     "Current affairs",
+     2
+    ],
+    [
+     "Schemes",
+     1
+    ],
+    [
+     "Static GK",
+     4
+    ],
+    [
+     "Polity",
+     4
+    ],
+    [
+     "History",
+     5
+    ],
+    [
+     "Geography",
+     3
+    ],
+    [
+     "Culture",
+     2
+    ],
+    [
+     "Physics",
+     1
+    ],
+    [
+     "Chemistry",
+     1
+    ],
+    [
+     "Biology",
+     2
+    ]
+   ]
+  }
+ ],
+ "English_mix": [
+  {
+   "name": "like the MTS 19 Feb 2026 paper (vocabulary, spelling, passage)",
+   "topics": [
+    [
+     "Reading comprehension",
+     5
+    ],
+    [
+     "Spelling",
+     4
+    ],
+    [
+     "Idioms",
+     3
+    ],
+    [
+     "Synonyms",
+     2
+    ],
+    [
+     "Antonyms",
+     2
+    ],
+    [
+     "One word substitution",
+     2
+    ],
+    [
+     "Fill in the blanks",
+     2
+    ],
+    [
+     "Sentence improvement",
+     2
+    ],
+    [
+     "Para jumble",
+     2
+    ],
+    [
+     "Error spotting",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "grammar heavy (errors, voice, narration, cloze)",
+   "topics": [
+    [
+     "Error spotting",
+     4
+    ],
+    [
+     "Sentence improvement",
+     3
+    ],
+    [
+     "Fill in the blanks",
+     3
+    ],
+    [
+     "Voice and narration",
+     4
+    ],
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Synonyms",
+     1
+    ],
+    [
+     "Antonyms",
+     1
+    ],
+    [
+     "Idioms",
+     1
+    ],
+    [
+     "One word substitution",
+     1
+    ],
+    [
+     "Spelling",
+     1
+    ],
+    [
+     "Para jumble",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "reading and vocabulary heavy",
+   "topics": [
+    [
+     "Reading comprehension",
+     5
+    ],
+    [
+     "Cloze test",
+     5
+    ],
+    [
+     "Synonyms",
+     2
+    ],
+    [
+     "Antonyms",
+     2
+    ],
+    [
+     "Idioms",
+     2
+    ],
+    [
+     "One word substitution",
+     2
+    ],
+    [
+     "Spelling",
+     2
+    ],
+    [
+     "Fill in the blanks",
+     2
+    ],
+    [
+     "Error spotting",
+     1
+    ],
+    [
+     "Sentence improvement",
+     1
+    ],
+    [
+     "Para jumble",
+     1
+    ]
+   ]
+  }
+ ]
 }

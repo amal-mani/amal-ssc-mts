@@ -1528,6 +1528,53 @@ function secAdvance(timeUp,early){const ps=secParts(),k=ps.findIndex(x=>x.i===fm
    if(!last){const sb=$('smSub');if(sb){sb.textContent='Next section ▶';sb.onclick=()=>{let a=$('smAsk');if(!a){a=document.createElement('div');a.id='smAsk';a.className='note';a.style.cssText='margin-top:10px;border-left:4px solid #1d4ed8';sb.insertAdjacentElement('afterend',a)}
      const un=P.qs.filter((_,j)=>fm.ans[qk(fm.cur.p,j)]==null).length;a.innerHTML=`<b>Go to ${esc(PNAME[ps[k+1].p.s])} now?</b> ${un?un+' question'+(un===1?'':'s')+' here not answered. ':''}You cannot come back to this section.<div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px"><button class="btn" id="secYes">Next section</button><button class="btn ghost" id="secNo">Stay</button></div>`;$('secYes').onclick=()=>secAdvance(false,true);$('secNo').onclick=()=>a.remove()}}}
    fmTimer()}catch(e){}return r}}
+/* ---------- No repeats (Amal, 23 Dec 2026): a question already shown should not come back in mocks and tests ----------
+   Every question shown is remembered by its text. Mocks, sectional mocks, practice and boosters pick questions never shown first,
+   then the ones shown longest ago. Class questions stay in class tests, evening tests and weekly tests only. Duplicate texts across files count once.
+   Only "My mistakes" brings back a question on purpose. */
+st.shown=st.shown||{};
+function hKey(q){const t=sKey(q);let h=5381;for(let i=0;i<t.length;i++)h=((h*33)^t.charCodeAt(i))>>>0;return h.toString(36)}
+function markShown(q){try{if(!q||!q.q)return;st.shown=st.shown||{};st.shown[hKey(q)]=dkey;if((q.t==='Reading comprehension'||q.t==='Cloze test')&&/-\d+$/.test(String(q.id||''))){st.seen=st.seen||{};const k0=String(q.id).replace(/-\d+$/,'-0');st.seen[k0]=Math.max(st.seen[k0]||0,1)}}catch(e){}}
+let _dupN=-1,_dup=new Set();function dupSet(){if(_dupN===Q.length)return _dup;const seen=new Set();_dup=new Set();Q.forEach(q=>{if(q.lesson)return;const k=sKey(q);if(seen.has(k))_dup.add(q.id);else seen.add(k)});_dupN=Q.length;return _dup}
+function shownAt(q){return (st.shown||{})[hKey(q)]||''}
+{const _sN=seenN;seenN=function(q){return _sN(q)+(shownAt(q)?1:0)}}
+function freshFirst(list){const d=dupSet(),u=new Set();return list.filter(q=>!d.has(q.id)&&!u.has(sKey(q))&&u.add(sKey(q))).map(q=>[q,Math.random()]).sort((x,y)=>(shownAt(x[0])||'0').localeCompare(shownAt(y[0])||'0')||seenN(x[0])-seenN(y[0])||x[1]-y[1]).map(x=>x[0])}
+{const _tm=topicMatch;topicMatch=function(q,s,t){if(q.lesson||dupSet().has(q.id))return false;if(s==='GA'&&t==='Schemes')return q.t==='Schemes'||(q.s==='CA'&&/Yojana|Scheme|Mission|Abhiyan/.test(q.q));
+  if(s==='GA'&&q.s==='GA'){const A={'Static GK':['Static GK','Computer','Awards','Awards and honours','Books and authors'],History:['History','Medieval history'],Culture:['Culture','Art and dance','Art and culture'],Science:['Science','Physics','Chemistry','Biology']}[t];if(A)return A.includes(topicOf(q))}
+  if(s==='English'&&t==='Para jumble')return q.s==='English'&&/^Para jumbles?$/.test(engSub(q));return _tm(q,s,t)}}
+{const _bpP=bpPick;bpPick=function(s,t,n){const r=_bpP(s,t,Math.min(n*3,n+12));const g=r.some(q=>q.gen);return g?r.slice(0,n):freshFirst(r).slice(0,n)}}
+{const _pf=poolFor;poolFor=function(s,topic){const all=_pf(s,topic),nl=all.filter(q=>!q.lesson);return freshFirst(nl.length?nl:all)}}
+{const _dq=drawQ;drawQ=function(){const r=_dq.apply(this,arguments);try{if(set&&set[qi])markShown(set[qi])}catch(e){}return r}}
+{const _fd=fmDraw;fmDraw=function(){const r=_fd.apply(this,arguments);try{if(fm&&fm.parts[fm.cur.p])markShown(fm.parts[fm.cur.p].qs[fm.cur.i])}catch(e){}return r}}
+{const _wq=weeklyQs;weeklyQs=function(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)return[];const cur=[],prev=[];SCHED.slice(0,i).forEach((d,k)=>d.items.forEach(it=>{if(it.l&&LQ[it.l.id])(k>=i-6?cur:prev).push(...Q.filter(q=>q.lesson===it.l.id))}));
+  return freshFirst(cur).slice(0,15).concat(freshFirst(prev).slice(0,10))}}
+{const _eq=evQs;evQs=function(day){return freshFirst(_eq(day))}}
+
+/* ---------- GA and English mix that changes from mock to mock (Amal, 23 Dec 2026): SSC keeps no fixed pattern ---------- */
+function mixList(s){const m=PAT&&PAT[s+'_mix'];return Array.isArray(m)?m.filter(v=>v&&Array.isArray(v.topics)&&v.topics.reduce((t,x)=>t+(+x[1]),0)===BP_N[s]):[]}
+{const _bm=buildMock;buildMock=function(kind,subj){const keep={},names=[];st.mixN=st.mixN||{};
+  const use=kind==='full'?['GA','English']:(kind==='sect'&&(subj==='GA'||subj==='English'))?[subj]:[];
+  use.forEach(s=>{const L=mixList(s);if(!L.length)return;const v=L[(st.mixN[s]||0)%L.length];keep[s]=BLUEPRINT[s];BLUEPRINT[s]=v.topics.map(x=>[x[0],+x[1]]);names.push((s==='GA'?'GA':'English')+': '+v.name)});
+  let r;try{r=_bm.apply(this,arguments)}finally{Object.keys(keep).forEach(s=>BLUEPRINT[s]=keep[s])}
+  if(names.length&&r){use.forEach(s=>{if(mixList(s).length)st.mixN[s]=(st.mixN[s]||0)+1});r.mix=names.join(' · ');save()}return r}}
+{const _fdm=fmDraw;fmDraw=function(){const r=_fdm.apply(this,arguments);try{if(fm&&fm.mix&&!fm.paper&&!fm.mon){const t=$('simBox').querySelector('.simTop');if(t&&!t.querySelector('#mixLbl'))t.insertAdjacentHTML('beforeend',`<div id="mixLbl" class="small" style="width:100%;margin-top:4px">This mock's mix: ${esc(fm.mix)}</div>`)}}catch(e){}return r}}
+
+/* ---------- Government schemes: 5 new questions a day; monthly current affairs revision mock ---------- */
+getData('schemes.json').then(r=>r.json()).then(d=>{const have=new Set(Q.map(q=>q.id));(d.qs||[]).forEach(q=>{if(!have.has(q.id)&&Array.isArray(q.o)&&q.o.length===4)Q.push({id:q.id,s:'GA',t:'Schemes',q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||''),ml:q.ml?String(q.ml):undefined,w:Array.isArray(q.w)&&q.w.length===4?q.w.map(x=>x?String(x):null):undefined})});_dupN=-1;try{if(location.hash==='#exam')drawCurTab()}catch(e){}}).catch(()=>{});
+st.schDone=st.schDone||{};
+function schQs(){return freshFirst(Q.filter(q=>q.t==='Schemes'||(q.s==='CA'&&!q.lesson&&/Yojana|Scheme|Mission|Abhiyan/.test(q.q))))}
+function startSchemes(){const qs=schQs().slice(0,5);if(!qs.length){alert('Scheme questions are still loading. Try again in a moment.');return}goPractice();startQuiz(qs.map(shufO),true,{sch:dkey})}
+{const _de=drawEnd;drawEnd=function(){try{if(qctx&&qctx.sch){st.schDone[qctx.sch]=score.c+'/'+set.length;save()}}catch(e){}return _de.apply(this,arguments)}}
+function monMonths(){const c={};Q.forEach(q=>{if(q.s==='CA'&&!q.lesson&&q.day){const m=String(q.day).slice(0,7);c[m]=(c[m]||0)+1}});return Object.keys(c).filter(m=>c[m]>=20).sort().reverse().slice(0,4).map(m=>({m,n:c[m]}))}
+const MNAME=m=>{const [y,mm]=m.split('-');return ['January','February','March','April','May','June','July','August','September','October','November','December'][+mm-1]+' '+y};
+function startMonMock(m){if(st.fmRun){fmResume();return}const qs=freshFirst(Q.filter(q=>q.s==='CA'&&!q.lesson&&String(q.day||'').startsWith(m))).slice(0,25);if(qs.length<20){alert('Not enough questions for that month yet.');return}
+  fm=buildMock('sect','CA');fm.parts[0].qs=qs.map(q=>{const x=shufO(q);return{id:x.id,s:'CA',t:'Current affairs',q:x.q,o:x.o,a:x.a,e:x.e,ml:x.ml,w:x.w||undefined}});fm.title=MNAME(m)+' current affairs revision mock';fm.mon=m;st.fmRun=fm;fmSession()}
+function boostPanel(){const ms=monMonths(),sd=st.schDone[dkey],n=schQs().length;return `<div class="panel" id="boostBox" style="margin-top:18px;border-top:4px solid #a16207"><h2>Daily boosters</h2>
+ <ul class="plan"><li style="--c:#a16207"><span class="t">Every day</span><span class="what">Government schemes: 5 questions<span class="how">MTS 2025 style: launch year, ministry, aim, benefit. New questions first.${sd?` Today: <b>${esc(sd)}</b>`:''}</span></span><button class="btn" style="padding:8px 14px" id="schGo" ${n?'':'disabled'}>${sd?'Again':'Start'}</button></li>
+ ${ms.map(x=>`<li style="--c:#be185d"><span class="t">Monthly</span><span class="what">${esc(MNAME(x.m))} current affairs revision mock<span class="how">25 questions from that month's news, 15-minute timer, −1 per wrong answer. ${x.n} questions to draw from.</span></span><button class="btn ghost" style="padding:8px 14px" data-monm="${esc(x.m)}">Start</button></li>`).join('')}</ul></div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('#schGo,[data-monm]');if(!b||b.disabled)return;e.preventDefault();if(b.id==='schGo')startSchemes();else startMonMock(b.dataset.monm)});
+{const _deB=drawExam;drawExam=function(){const r=_deB.apply(this,arguments);try{const el=$('examBody');if(el&&!$('boostBox')){const pb=$('paperBox');if(pb)pb.insertAdjacentHTML('afterend',boostPanel());else el.insertAdjacentHTML('beforeend',boostPanel())}}catch(e){}return r}}
+
 /* daily mock and weekly test come in exam order: Session 1 (Maths, Reasoning) then Session 2 (GA, English), as in the MTS 2025 paper */
 const EXAM_ORD=s=>({Quant:0,Reasoning:1,GA:2,CA:2,English:3})[s]??4;
 {const _sqO=startQuiz;startQuiz=function(list,keep,ctx){try{if(ctx&&(ctx.dm||ctx.weekly)&&Array.isArray(list))list=list.map((q,i)=>[q,i]).sort((x,y)=>EXAM_ORD(x[0].s)-EXAM_ORD(y[0].s)||x[1]-y[1]).map(x=>x[0])}catch(e){}return _sqO.call(this,list,keep,ctx)}}
