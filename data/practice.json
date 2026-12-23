@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "days": [
+  {
+   "date": "2026-12-23",
+   "title": "Daily mock (MTS 2025 style)",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Simplification (BODMAS)",
+     "q": "72 × 46 − 315 + 128 − 64 = ?",
+     "o": [
+      "3189",
+      "2805",
+      "3061",
+      "3691"
+     ],
+     "a": 2,
+     "e": "First do the multiplication: 72 × 46 = 3312. Then work left to right: 3312 − 315 = 2997; 2997 + 128 = 3125; 3125 − 64 = 3061.",
+     "ml": "BODMAS പ്രകാരം ആദ്യം multiplication: 72 × 46 = 3312. പിന്നെ ഇടത്തുനിന്ന് വലത്തോട്ട്: 3312 − 315 = 2997, + 128 = 3125, − 64 = 3061.",
+     "w": [
+      "3189 adds 64 at the end (3125 + 64) instead of subtracting it.",
+      "2805 subtracts 128 (3312 − 315 − 128 − 64) instead of adding it.",
+      "",
+      "3691 adds 315 (3312 + 315 + 128 − 64) instead of subtracting it."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Rectangle: area and diagonal to perimeter",
+     "q": "The area of a rectangular field is 240 m² and its diagonal is 26 m. What is the perimeter of the field?",
+     "o": [
+      "68 m",
+      "34 m",
+      "52 m",
+      "72 m"
+     ],
+     "a": 0,
+     "e": "Let the length be l and the breadth be b. Then lb = 240 and l² + b² = 26² = 676. (l + b)² = l² + b² + 2lb = 676 + 480 = 1156, so l + b = 34. Perimeter = 2(l + b) = 2 × 34 = 68 m. (The sides are 24 m and 10 m: 24 × 10 = 240 and 24² + 10² = 676.)",
+     "ml": "lb = 240, l² + b² = 26² = 676. (l + b)² = 676 + 2 × 240 = 1156 → l + b = 34. Perimeter = 2(l + b) = 68 m. Sides 24 m, 10 m ആണ്.",
+     "w": [
+      "",
+      "34 m is only l + b; the perimeter is 2(l + b).",
+      "52 m is just 2 × 26, twice the diagonal; the diagonal is not a side.",
+      "If the perimeter were 72 m, l + b = 36 and l² + b² = 1296 − 480 = 816, so the diagonal would be about 28.6 m, not 26 m."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio of cost price to selling price",
+     "q": "Ratio of the cost price of an article to the selling price of the article is 7 : 9. Profit is Rs. 248. What is the selling price of the article?",
+     "o": [
+      "Rs. 868",
+      "Rs. 2,232",
+      "Rs. 1,736",
+      "Rs. 1,116"
+     ],
+     "a": 3,
+     "e": "Let CP = 7x and SP = 9x. Profit = SP − CP = 2x = 248, so x = 124. SP = 9 × 124 = Rs. 1,116 (CP = 7 × 124 = Rs. 868). Check: 1,116 − 868 = 248.",
+     "ml": "CP = 7x, SP = 9x എടുക്കുക. Profit = 2x = 248 → x = 124. SP = 9 × 124 = Rs. 1,116. CP = Rs. 868. Check: 1,116 − 868 = 248.",
+     "w": [
+      "Rs. 868 is the cost price (7 × 124), not the selling price.",
+      "Rs. 2,232 is 9 × 248; it takes the profit as one part, but the profit is 9 − 7 = 2 parts.",
+      "Rs. 1,736 is 7 × 248; it takes the profit as one part and also uses the cost price's 7 parts instead of the selling price's 9 parts.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Time and work (efficiency)",
+     "q": "P alone can complete 3/5 part of a work in 18 days. Q is 1.5 times as efficient as P. In how many days can P and Q together complete the whole work?",
+     "o": [
+      "18",
+      "12",
+      "10",
+      "20"
+     ],
+     "a": 1,
+     "e": "P does 3/5 of the work in 18 days, so P alone needs 18 × 5/3 = 30 days for the whole work. Q is 1.5 times as efficient, so Q needs 30 ÷ 1.5 = 20 days. Together in one day: 1/30 + 1/20 = 2/60 + 3/60 = 5/60 = 1/12. So they finish the work in 12 days.",
+     "ml": "P 3/5 part 18 days-ൽ → full work 18 × 5/3 = 30 days. Q 1.5 times efficient → 30 ÷ 1.5 = 20 days. ഒരു ദിവസം ഒരുമിച്ച്: 1/30 + 1/20 = 1/12 → 12 days.",
+     "w": [
+      "18 days is the time P takes for only 3/5 of the work, working alone.",
+      "",
+      "10 days would be the answer if Q were 2 times as efficient as P (Q = 15 days); Q is only 1.5 times as efficient.",
+      "20 days is the time Q takes alone; working together they need less time."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Average of consecutive even numbers",
+     "q": "The average of five consecutive even numbers is 46. What is the product of the smallest and the largest of these numbers?",
+     "o": [
+      "2,112",
+      "2,016",
+      "2,100",
+      "2,200"
+     ],
+     "a": 2,
+     "e": "For an odd count of consecutive even numbers, the average is the middle number, so the numbers are 42, 44, 46, 48, 50. Smallest × largest = 42 × 50 = 2,100.",
+     "ml": "Consecutive even numbers-ന്റെ average = നടുവിലെ number = 46. Numbers: 42, 44, 46, 48, 50. Smallest × largest = 42 × 50 = 2,100.",
+     "w": [
+      "2,112 is 44 × 48, the second and fourth numbers, not the smallest and largest.",
+      "2,016 is 42 × 48; the largest of the five numbers is 50, not 48.",
+      "",
+      "2,200 is 44 × 50; the smallest of the five numbers is 42, not 44."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Letter-number series",
+     "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. BDX12, EGU16, HJR20, ?, NPL28",
+     "o": [
+      "KMP24",
+      "KNO24",
+      "LMO24",
+      "KMO24"
+     ],
+     "a": 3,
+     "e": "First letter: B, E, H, K, N (+3 each time). Second letter: D, G, J, M, P (+3). Third letter: X, U, R, O, L (−3). Number: 12, 16, 20, 24, 28 (+4). So the missing term is KMO24.",
+     "ml": "First letter +3 (B, E, H, K, N), second letter +3 (D, G, J, M, P), third letter −3 (X, U, R, O, L), number +4 (12, 16, 20, 24, 28). Missing term = KMO24.",
+     "w": [
+      "The third letter should be O (R − 3), not P.",
+      "The second letter should be M (J + 3), not N.",
+      "The first letter should be K (H + 3), not L.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Letter-number cluster analogy",
+     "q": "Select the option that is related to the fourth letter-number cluster in the same way as the first letter-number cluster is related to the second letter-number cluster. GM15 : JP21 :: ? : WR37",
+     "o": [
+      "TO31",
+      "TP31",
+      "UO31",
+      "TO43"
+     ],
+     "a": 0,
+     "e": "GM15 → JP21: G + 3 = J, M + 3 = P, 15 + 6 = 21. The option must become WR37 by the same rule. Going back from WR37: W − 3 = T, R − 3 = O, 37 − 6 = 31. So the answer is TO31. Check: T + 3 = W, O + 3 = R, 31 + 6 = 37.",
+     "ml": "GM15 → JP21: ഓരോ letter-ഉം +3, number +6. അതുകൊണ്ട് ? → WR37. പിന്നോട്ട്: W − 3 = T, R − 3 = O, 37 − 6 = 31 → TO31.",
+     "w": [
+      "",
+      "TP31: P + 3 = S, not R, so it does not become WR37.",
+      "UO31: U + 3 = X, not W, so it does not become WR37.",
+      "TO43 adds 6 to 37; the number in the option must be 6 less than 37, i.e. 31."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Calendar (counting days in a month)",
+     "q": "1 March 2028 is a Wednesday. What is the product of the number of Wednesdays and the number of Saturdays in March 2028?",
+     "o": [
+      "25",
+      "20",
+      "16",
+      "15"
+     ],
+     "a": 1,
+     "e": "March has 31 days = 4 weeks + 3 extra days. The 3 extra days are the first three days of the month: Wednesday, Thursday and Friday, so these occur 5 times. Saturday occurs only 4 times. Product = 5 × 4 = 20.",
+     "ml": "March-ന് 31 days = 4 weeks + 3 extra days. ആദ്യത്തെ 3 days (Wednesday, Thursday, Friday) 5 തവണ വരും. Saturday 4 തവണ മാത്രം. Product = 5 × 4 = 20.",
+     "w": [
+      "25 takes both days as 5 times; Saturday is not one of the 3 extra days, so it comes only 4 times.",
+      "",
+      "16 takes both days as 4 times; Wednesday, the first day of the month, comes 5 times.",
+      "15 takes Saturdays as 3, but every day of the week comes at least 4 times in a 31-day month."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding by letter positions",
+     "q": "In a certain code language, 'MILK' is coded as '135' and 'RICE' is coded as '105'. How will 'SALT' be coded in that language?",
+     "o": [
+      "104",
+      "208",
+      "156",
+      "52"
+     ],
+     "a": 2,
+     "e": "Rule: code = 3 × (sum of the alphabet positions of the letters). MILK: 13 + 9 + 12 + 11 = 45, and 45 × 3 = 135. RICE: 18 + 9 + 3 + 5 = 35, and 35 × 3 = 105. SALT: 19 + 1 + 12 + 20 = 52, and 52 × 3 = 156.",
+     "ml": "Rule: letters-ന്റെ position-കളുടെ sum × 3. MILK = 45 × 3 = 135, RICE = 35 × 3 = 105. SALT = 19 + 1 + 12 + 20 = 52 → 52 × 3 = 156.",
+     "w": [
+      "104 is 52 × 2; the rule multiplies the sum by 3, not 2 (MILK would be 90, not 135).",
+      "208 is 52 × 4; the rule multiplies by 3 (MILK would be 180, not 135).",
+      "",
+      "52 is only the sum of the positions; it has not been multiplied by 3."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Ages of children born at intervals",
+     "q": "The sum of the ages of 4 children born at intervals of 3 years each is 50 years. What is the age of the youngest child?",
+     "o": [
+      "11 years",
+      "17 years",
+      "12.5 years",
+      "8 years"
+     ],
+     "a": 3,
+     "e": "Let the youngest child's age be x. The ages are x, x + 3, x + 6, x + 9. Sum = 4x + 18 = 50, so 4x = 32 and x = 8 years. Ages: 8, 11, 14, 17 (8 + 11 + 14 + 17 = 50).",
+     "ml": "Youngest = x. Ages: x, x + 3, x + 6, x + 9. 4x + 18 = 50 → 4x = 32 → x = 8 years. Check: 8 + 11 + 14 + 17 = 50.",
+     "w": [
+      "11 years is the age of the second child (8 + 3), not the youngest.",
+      "17 years is the age of the eldest child (8 + 9).",
+      "12.5 years is the average age (50 ÷ 4); the youngest is below the average.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Ashokan inscriptions (ancient history)",
+     "q": "Most of the inscriptions of Emperor Ashoka were written in the Prakrit language and in the _____ script.",
+     "o": [
+      "Brahmi",
+      "Devanagari",
+      "Sharada",
+      "Gurmukhi"
+     ],
+     "a": 0,
+     "e": "Most Ashokan inscriptions are in Prakrit and in the Brahmi script. In the north-west some were written in the Kharosthi script, and in present-day Afghanistan in Greek and Aramaic. The Brahmi script was deciphered by James Prinsep in 1837.",
+     "ml": "Ashoka-യുടെ മിക്ക ശാസനങ്ങളും Prakrit ഭാഷയിൽ, Brahmi script-ൽ ആണ്. North-west-ൽ Kharosthi, Afghanistan-ൽ Greek, Aramaic. Brahmi script വായിച്ചെടുത്തത് James Prinsep (1837).",
+     "w": [
+      "",
+      "Devanagari developed many centuries after Ashoka.",
+      "Sharada is a much later script of the Kashmir region.",
+      "Gurmukhi was standardised by Guru Angad Dev in the 16th century, long after Ashoka."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Social reform movements (modern history)",
+     "q": "The Satyashodhak Samaj was founded in 1873 by _____.",
+     "o": [
+      "Gopal Krishna Gokhale",
+      "Jyotirao Phule",
+      "B.R. Ambedkar",
+      "Sree Narayana Guru"
+     ],
+     "a": 1,
+     "e": "Jyotirao (Jyotiba) Phule founded the Satyashodhak Samaj ('Society of Truth Seekers') in Maharashtra in 1873 to fight caste discrimination and work for the rights of the lower castes and women. He also wrote the book 'Gulamgiri' (1873).",
+     "ml": "1873-ൽ Maharashtra-ൽ Jyotirao Phule ആണ് Satyashodhak Samaj സ്ഥാപിച്ചത് – ജാതി വിവേചനത്തിനെതിരെ. 'Gulamgiri' എന്ന പുസ്തകവും അദ്ദേഹം എഴുതി.",
+     "w": [
+      "Gopal Krishna Gokhale founded the Servants of India Society (1905).",
+      "",
+      "B.R. Ambedkar founded the Bahishkrit Hitakarini Sabha (1924).",
+      "Sree Narayana Guru is linked with the SNDP Yogam (1903) in Kerala."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Festivals of states (culture)",
+     "q": "The Hornbill Festival, held every year from 1 to 10 December, is celebrated in which state?",
+     "o": [
+      "Mizoram",
+      "Meghalaya",
+      "Nagaland",
+      "Arunachal Pradesh"
+     ],
+     "a": 2,
+     "e": "The Hornbill Festival is Nagaland's 'festival of festivals'. It is held every year from 1 to 10 December at the Naga Heritage Village, Kisama, near Kohima, and shows the culture of all the Naga tribes. It is named after the hornbill bird.",
+     "ml": "Hornbill Festival Nagaland-ന്റേതാണ് – എല്ലാ വർഷവും December 1–10, Kohima-ക്ക് അടുത്ത് Kisama-ലെ Naga Heritage Village-ൽ.",
+     "w": [
+      "Mizoram's well-known festival is Chapchar Kut.",
+      "Meghalaya is known for festivals like Wangala (Garo) and Shad Suk Mynsiem (Khasi).",
+      "",
+      "Arunachal Pradesh is known for festivals like Losar and Solung."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Tropic of Cancer (geography statements)",
+     "q": "Which of the following is correct regarding the Tropic of Cancer? I. It passes through eight states of India. II. It passes through the state of Kerala.",
+     "o": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+     ],
+     "a": 0,
+     "e": "The Tropic of Cancer (23½° N) passes through eight Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. So statement I is correct. Kerala lies far to the south (about 8° N to 13° N), so statement II is wrong.",
+     "ml": "Tropic of Cancer (23½° N) 8 states-ലൂടെ കടന്നുപോകുന്നു: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. Kerala വളരെ തെക്കാണ് (ഏകദേശം 8°–13° N). അതുകൊണ്ട് Only I.",
+     "w": [
+      "",
+      "Statement II is wrong: Kerala lies far south of the Tropic of Cancer.",
+      "Only statement I is correct; Kerala is not on the Tropic of Cancer.",
+      "Statement I is correct: the Tropic of Cancer does pass through eight states."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Government scheme (PM-Surya Ghar)",
+     "q": "PM-Surya Ghar: Muft Bijli Yojana, approved by the Union Cabinet in February 2024, aims to provide free electricity of up to _____ units every month to one crore households through rooftop solar.",
+     "o": [
+      "200",
+      "250",
+      "400",
+      "300"
+     ],
+     "a": 3,
+     "e": "The Union Cabinet approved PM-Surya Ghar: Muft Bijli Yojana on 29 February 2024 with an outlay of Rs. 75,021 crore. It aims to install rooftop solar in one crore households and give them up to 300 units of free electricity every month. The subsidy is Rs. 30,000 for a 1 kW system, Rs. 60,000 for 2 kW and Rs. 78,000 for 3 kW or more (source: PIB press release, 29 Feb 2024).",
+     "ml": "PM-Surya Ghar: Muft Bijli Yojana (Cabinet approval 29 February 2024, outlay Rs. 75,021 crore): ഒരു crore വീടുകളിൽ rooftop solar, മാസം 300 units വരെ free electricity.",
+     "w": [
+      "The scheme's figure is up to 300 units a month, not 200.",
+      "The scheme's figure is up to 300 units a month, not 250.",
+      "The scheme's figure is up to 300 units a month, not 400.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Spelling (misspelt word)",
+     "q": "Choose the misspelt word.",
+     "o": [
+      "Occurrence",
+      "Concience",
+      "Embarrass",
+      "Millennium"
+     ],
+     "a": 1,
+     "e": "The correct spelling is 'Conscience' (con-SCI-ence), meaning the inner sense of right and wrong. 'Occurrence' (double c, double r), 'Embarrass' (double r, double s) and 'Millennium' (double l, double n) are all spelt correctly.",
+     "ml": "ശരിയായ spelling 'Conscience' ആണ് (sc വേണം). Occurrence, Embarrass, Millennium – ഇവ ശരിയാണ്.",
+     "w": [
+      "'Occurrence' is spelt correctly (double c, double r, -ence).",
+      "",
+      "'Embarrass' is spelt correctly (double r, double s).",
+      "'Millennium' is spelt correctly (double l, double n)."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Idiom for a given meaning",
+     "q": "Which of the following idioms given in the alternatives has the meaning? To reveal a secret carelessly or by mistake",
+     "o": [
+      "Beat about the bush",
+      "Break the ice",
+      "Bite the bullet",
+      "Let the cat out of the bag"
+     ],
+     "a": 3,
+     "e": "'Let the cat out of the bag' means to reveal a secret carelessly or by mistake. Example: We planned a surprise party, but my brother let the cat out of the bag.",
+     "ml": "'Let the cat out of the bag' = അറിയാതെ രഹസ്യം പുറത്തുപറയുക. ഉദാ: Surprise party-യുടെ കാര്യം അനിയൻ അറിയാതെ പറഞ്ഞുപോയി.",
+     "w": [
+      "'Beat about the bush' means to avoid coming to the main point.",
+      "'Break the ice' means to start a conversation in an uneasy or new situation.",
+      "'Bite the bullet' means to face a painful or difficult situation bravely.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "One-word substitution",
+     "q": "Choose the most suitable one-word substitution for the following. A person who does not believe in the existence of God",
+     "o": [
+      "Theist",
+      "Agnostic",
+      "Atheist",
+      "Pessimist"
+     ],
+     "a": 2,
+     "e": "An atheist is a person who does not believe in the existence of God.",
+     "ml": "Atheist = ദൈവം ഉണ്ടെന്ന് വിശ്വസിക്കാത്ത ആൾ. Theist = ദൈവവിശ്വാസി, Agnostic = ദൈവം ഉണ്ടോ എന്ന് അറിയാൻ കഴിയില്ല എന്ന് കരുതുന്ന ആൾ.",
+     "w": [
+      "A theist is a person who believes in God; it is the opposite.",
+      "An agnostic believes that we cannot know whether God exists; an agnostic does not firmly deny it.",
+      "",
+      "A pessimist is a person who always expects the worst; it has nothing to do with belief in God."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Preposition (fill in the blank)",
+     "q": "Select the correct alternative to fill in the blank with the correct preposition in the following sentence. The old man was accused ______ stealing his neighbour's goat.",
+     "o": [
+      "for",
+      "of",
+      "with",
+      "about"
+     ],
+     "a": 1,
+     "e": "The verb 'accuse' always takes the preposition 'of': accuse someone of something. So: The old man was accused of stealing his neighbour's goat. (Compare: 'charged with' a crime.)",
+     "ml": "'Accuse' കൂടെ എപ്പോഴും 'of' വരും: accused of stealing. ('charged with' എന്നതുമായി confuse ചെയ്യരുത്.)",
+     "w": [
+      "'Accused for' is wrong; 'for' goes with words like 'blame for' or 'punished for'.",
+      "",
+      "'With' goes with 'charged with', not with 'accused'.",
+      "'Accused about' is not correct English."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Sentence improvement",
+     "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select 'No improvement'. She has been living in this town since five years. (underlined: since five years)",
+     "o": [
+      "for five years",
+      "from five years",
+      "before five years",
+      "No improvement"
+     ],
+     "a": 0,
+     "e": "'Since' is used with a point of time (since 2020, since Monday). 'For' is used with a period of time (for five years, for two hours). 'Five years' is a period, so the correct sentence is: She has been living in this town for five years.",
+     "ml": "'Since' ഒരു point of time-ന് (since 2020, since Monday). 'For' ഒരു period of time-ന് (for five years). അതുകൊണ്ട്: She has been living in this town for five years.",
+     "w": [
+      "",
+      "'From' needs an end point or a starting point of time (from 2020); it is not used with a period in the present perfect continuous.",
+      "'Before five years' is not correct English; it would be 'five years ago', which does not suit 'has been living'.",
+      "'Since' cannot be used with a period of time like 'five years', so the sentence needs to be improved."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "title": "Daily mock",

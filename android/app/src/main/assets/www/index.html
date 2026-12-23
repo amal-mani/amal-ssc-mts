@@ -1513,7 +1513,7 @@ function fmClose(){try{clearInterval(fmTick);if(fm)st.fmRun=fm;save();keepOn(fal
 const SEC_MIN=15;
 function secOn(){return st.set.secTimer!==false}
 function secParts(){return fm.parts.map((p,i)=>({p,i})).filter(x=>x.p.sess===fm.sessions[fm.si])}
-{const _fsS=fmSession;fmSession=function(){try{if(fm){fm.secOn=false;fm.secEnd=null}}catch(e){}const r=_fsS.apply(this,arguments);try{if(fm&&(fm.kind==='full'||fm.kind==='s1')&&secOn()){const ps=secParts();fm.secOn=true;fm.cur={p:ps[0].i,i:0};fm.secEnd=Date.now()+SEC_MIN*60000;fm.end=Date.now()+ps.length*SEC_MIN*60000;save();fmDraw()}else if(fm)fm.secOn=false}catch(e){}return r}}
+{const _fsS=fmSession;fmSession=function(){try{if(fm){fm.secOn=false;fm.secEnd=null}}catch(e){}const r=_fsS.apply(this,arguments);try{if(fm&&secOn()){const ps=secParts();fm.secOn=true;fm.cur={p:ps[0].i,i:0};fm.secEnd=Date.now()+SEC_MIN*60000;fm.end=Date.now()+ps.length*SEC_MIN*60000;save();fmDraw()}else if(fm)fm.secOn=false}catch(e){}return r}}
 function secAdvance(timeUp,early){const ps=secParts(),k=ps.findIndex(x=>x.i===fm.cur.p);
   if(k+1<ps.length){fm.cur={p:ps[k+1].i,i:0};fm.secEnd=early?Date.now()+SEC_MIN*60000:fm.secEnd+SEC_MIN*60000;fm.end=fm.secEnd+(ps.length-k-2)*SEC_MIN*60000;save();fmDraw();
     try{const b=$('simBox'),n=document.createElement('div');n.className='note';n.style.cssText='margin:10px 16px;border-left:4px solid #1d4ed8';n.innerHTML=`<b>${timeUp?'Time up for '+esc(PNAME[ps[k].p.s])+'.':'Section submitted.'}</b> Now: <b>${esc(PNAME[ps[k+1].p.s])}</b>, ${SEC_MIN} minutes. You cannot go back to the earlier section.`;const t=b.querySelector('.simTop');if(t)t.insertAdjacentElement('afterend',n)}catch(e){}}
@@ -1528,7 +1528,10 @@ function secAdvance(timeUp,early){const ps=secParts(),k=ps.findIndex(x=>x.i===fm
    if(!last){const sb=$('smSub');if(sb){sb.textContent='Next section ▶';sb.onclick=()=>{let a=$('smAsk');if(!a){a=document.createElement('div');a.id='smAsk';a.className='note';a.style.cssText='margin-top:10px;border-left:4px solid #1d4ed8';sb.insertAdjacentElement('afterend',a)}
      const un=P.qs.filter((_,j)=>fm.ans[qk(fm.cur.p,j)]==null).length;a.innerHTML=`<b>Go to ${esc(PNAME[ps[k+1].p.s])} now?</b> ${un?un+' question'+(un===1?'':'s')+' here not answered. ':''}You cannot come back to this section.<div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px"><button class="btn" id="secYes">Next section</button><button class="btn ghost" id="secNo">Stay</button></div>`;$('secYes').onclick=()=>secAdvance(false,true);$('secNo').onclick=()=>a.remove()}}}
    fmTimer()}catch(e){}return r}}
-function secToggle(){return `<label class="small" id="secTgl" style="display:block;margin:8px 0"><input type="checkbox" id="secChk" ${secOn()?'checked':''}> 15-minute timer for each section (CHSL 2026 rule): each subject gets its own ${SEC_MIN} minutes, then the next one opens and you cannot go back.</label>`}
+/* daily mock and weekly test come in exam order: Session 1 (Maths, Reasoning) then Session 2 (GA, English), as in the MTS 2025 paper */
+const EXAM_ORD=s=>({Quant:0,Reasoning:1,GA:2,CA:2,English:3})[s]??4;
+{const _sqO=startQuiz;startQuiz=function(list,keep,ctx){try{if(ctx&&(ctx.dm||ctx.weekly)&&Array.isArray(list))list=list.map((q,i)=>[q,i]).sort((x,y)=>EXAM_ORD(x[0].s)-EXAM_ORD(y[0].s)||x[1]-y[1]).map(x=>x[0])}catch(e){}return _sqO.call(this,list,keep,ctx)}}
+function secToggle(){return `<label class="small" id="secTgl" style="display:block;margin:8px 0"><input type="checkbox" id="secChk" ${secOn()?'checked':''}> 15-minute timer for each section (SSC 2026 rule, on by default): each subject gets its own ${SEC_MIN} minutes, then the next one opens and you cannot go back.</label>`}
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='secChk'){st.set.secTimer=e.target.checked;save()}});
 {const _deS=drawExam;drawExam=function(){const r=_deS.apply(this,arguments);try{const el=$('examBody');if(el&&!$('secTgl')){const f=el.querySelector('[data-px=fm]');if(f)f.insertAdjacentHTML('beforebegin',secToggle())}}catch(e){}return r}}
 /* a real past paper with the full 20/20/25/25 questions can be taken as a full mock */
