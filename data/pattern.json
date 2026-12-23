@@ -17,32 +17,20 @@
  ],
  "Quant": [
   [
+   "Simplification",
+   5
+  ],
+  [
+   "Mensuration",
+   3
+  ],
+  [
    "Percentage",
    2
   ],
   [
    "Profit and loss",
    2
-  ],
-  [
-   "Discount",
-   1
-  ],
-  [
-   "Simple interest",
-   1
-  ],
-  [
-   "Compound interest",
-   1
-  ],
-  [
-   "Ratio",
-   1
-  ],
-  [
-   "Average",
-   1
   ],
   [
    "Time and work",
@@ -53,19 +41,15 @@
    2
   ],
   [
-   "Mensuration",
-   2
-  ],
-  [
-   "Number system",
+   "Simple interest",
    1
   ],
   [
-   "Simplification",
-   2
+   "Average",
+   1
   ],
   [
-   "Data interpretation",
+   "Number system",
    1
   ],
   [
@@ -76,137 +60,127 @@
  "Reasoning": [
   [
    "Analogy",
-   3
-  ],
-  [
-   "Paper folding",
-   1
+   6
   ],
   [
    "Number series",
-   2
+   4
   ],
   [
    "Letter series",
    1
   ],
   [
+   "Calendar",
+   2
+  ],
+  [
+   "Ranking",
+   2
+  ],
+  [
    "Coding-decoding",
-   3
-  ],
-  [
-   "Mirror image",
    2
   ],
   [
-   "Odd one out",
-   3
-  ],
-  [
-   "Maths operations",
-   2
-  ],
-  [
-   "Direction",
-   1
-  ],
-  [
-   "Blood relation",
+   "Clock",
    1
   ],
   [
    "Missing number",
-   1
+   2
   ]
  ],
  "GA": [
   [
+   "History",
+   7
+  ],
+  [
    "Current affairs",
-   9
+   4
   ],
   [
-   "Sports",
-   2
-  ],
-  [
-   "Culture",
-   2
-  ],
-  [
-   "Polity",
+   "Biology",
    3
   ],
   [
-   "History",
-   2
+   "Culture",
+   3
+  ],
+  [
+   "Economy",
+   3
   ],
   [
    "Geography",
    2
   ],
   [
-   "Economy",
-   1
-  ],
-  [
    "Static GK",
-   1
+   2
   ],
   [
    "Physics",
-   1
-  ],
-  [
-   "Chemistry",
-   1
-  ],
-  [
-   "Biology",
    1
   ]
  ],
  "English": [
   [
-   "Voice and narration",
-   8
-  ],
-  [
-   "Cloze test",
+   "Reading comprehension",
    5
   ],
   [
-   "Reading comprehension",
+   "Spelling",
    4
   ],
   [
-   "Fill in the blanks",
+   "Idioms",
    3
   ],
   [
-   "Error spotting",
+   "Synonyms",
    2
   ],
   [
-   "Synonyms",
-   1
-  ],
-  [
    "Antonyms",
-   1
+   2
   ],
   [
-   "Idioms",
+   "One word substitution",
+   2
+  ],
+  [
+   "Fill in the blanks",
+   2
+  ],
+  [
+   "Sentence improvement",
+   2
+  ],
+  [
+   "Para jumble",
+   2
+  ],
+  [
+   "Error spotting",
    1
   ]
  ],
  "notes": [
-  "Current affairs is the biggest part of GK (about 8–12 questions), from events 6–18 months before the exam, plus the Union Budget.",
-  "English: active–passive and direct–indirect speech gave many questions; few synonyms or antonyms.",
-  "Reasoning was the easiest section and Maths was long to calculate: aim for all 40 in Session 1 (no negative marks).",
-  "GK was the hardest: a good score is 14–17 of 25. Do not guess blindly there (−1).",
-  "Reasoning also had picture questions (mirror images, paper folding, hidden figures). The app cannot show pictures, so practise those in the Falcon course or Testbook."
+  "19 Feb 2026 real paper (MTS 2025): 90 questions, Session 1 = 20 Maths + 20 Reasoning (no negative), Session 2 = 25 GA + 25 English (−1 per wrong answer).",
+  "Maths: 5 of 20 were simplification (BODMAS, fractions, squares and roots): quick marks, practise speed.",
+  "Reasoning: 6 analogy and 5 series questions; also 2 calendar, 2 seating, 2 coding, 1 clock and 2 age sums. No picture questions in this shift.",
+  "GA: history was the biggest part (7 of 25); current affairs only 4. Culture (festivals, folk songs, instruments) and biology 3 each.",
+  "English: no active/passive or direct/indirect this time. Spelling (4), idioms (3), one-word substitution, synonyms, antonyms, prepositions, para jumbles and a 5-question reading passage.",
+  "CHSL 2026 Tier-I (your admit card): 60 minutes with a 15-minute timer for each of the 4 subjects. The app's full mock now uses a 15-minute section timer too."
  ],
  "log": [
+  {
+   "date": "2026-12-23",
+   "exam": "SSC MTS & Havaldar 2025 (19 Feb 2026, Shift 1, real paper you uploaded)",
+   "what": "Full mocks now follow this paper: Maths heavy on simplification and mensuration; Reasoning mostly analogy and series, plus calendar, seating, coding, clock and age sums; GA mostly history with only 4 current affairs; English had no voice/narration, but spelling, idioms, one-word substitution, para jumbles and a 5-question passage."
+  },
   {
    "date": "2026-11-30",
    "exam": "SSC MTS 2024 (30 Sep – 14 Nov 2024)",
