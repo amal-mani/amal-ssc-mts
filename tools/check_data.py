@@ -122,6 +122,19 @@ if ex:
                     if k not in ('b', 'd', 'l', 'm', 'a', 'sld', 'id', 'mi'): E.append(f'{w} {pp[0]}: bad need.pwd code {k}')
                 if not str(nd.get('src', '')).startswith('https://'): E.append(f'{w} {pp[0]}: need.src must be the https page it came from')
 
+en = load('english.json')
+if en:
+    ids = set()
+    for q in en.get('qs', []):
+        chk(q, 'english.json', need_tml=True)
+        if q.get('lv') not in ('text', 'ssc', 'series'): E.append(f'english.json: level must be text, ssc or series: {q.get("id")}')
+        if q.get('id') in ids: E.append(f'english.json: repeated id {q.get("id")}')
+        ids.add(q.get('id'))
+    for c in en.get('cards', []):
+        if not (c.get('id') and c.get('w') and c.get('m') and c.get('kind') in ('word', 'idiom', 'ows', 'spell') and c.get('lv') in ('text', 'ssc', 'series')): E.append(f'english.json: bad card {c.get("id")}')
+        if c.get('id') in ids: E.append(f'english.json: repeated id {c.get("id")}')
+        ids.add(c.get('id'))
+
 if E:
     print('PROBLEMS:', len(E)); [print(' -', e) for e in E[:60]]; sys.exit(1)
 print('OK')

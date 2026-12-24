@@ -1,0 +1,5029 @@
+{
+ "updated": "2026-12-24",
+ "cards": [
+  {
+   "id": "ec-brave",
+   "kind": "word",
+   "lv": "text",
+   "w": "Brave",
+   "m": "showing courage; not afraid of danger",
+   "ml": "ധൈര്യമുള്ള",
+   "syn": "Courageous",
+   "ant": "Cowardly",
+   "ex": "The brave soldier saved the child from the fire."
+  },
+  {
+   "id": "ec-ancient",
+   "kind": "word",
+   "lv": "text",
+   "w": "Ancient",
+   "m": "very old; belonging to the distant past",
+   "ml": "പുരാതനമായ",
+   "syn": "Old",
+   "ant": "Modern",
+   "ex": "We visited an ancient temple in Hampi."
+  },
+  {
+   "id": "ec-abundant",
+   "kind": "word",
+   "lv": "text",
+   "w": "Abundant",
+   "m": "existing in large quantities",
+   "ml": "ധാരാളമായ",
+   "syn": "Plentiful",
+   "ant": "Scarce",
+   "ex": "Kerala gets abundant rainfall every year."
+  },
+  {
+   "id": "ec-rapid",
+   "kind": "word",
+   "lv": "text",
+   "w": "Rapid",
+   "m": "happening very quickly",
+   "ml": "വേഗതയേറിയ",
+   "syn": "Swift",
+   "ant": "Slow",
+   "ex": "The town has seen rapid growth in recent years."
+  },
+  {
+   "id": "ec-humble",
+   "kind": "word",
+   "lv": "text",
+   "w": "Humble",
+   "m": "not proud; modest about oneself",
+   "ml": "വിനയമുള്ള",
+   "syn": "Modest",
+   "ant": "Arrogant",
+   "ex": "Even after winning the prize, she remained humble."
+  },
+  {
+   "id": "ec-generous",
+   "kind": "word",
+   "lv": "text",
+   "w": "Generous",
+   "m": "willing to give money, help or time freely",
+   "ml": "ഉദാരമനസ്കനായ",
+   "syn": "Charitable",
+   "ant": "Stingy",
+   "ex": "The generous shopkeeper gave food to the poor."
+  },
+  {
+   "id": "ec-victory",
+   "kind": "word",
+   "lv": "text",
+   "w": "Victory",
+   "m": "success in a battle, game or contest",
+   "ml": "വിജയം",
+   "syn": "Triumph",
+   "ant": "Defeat",
+   "ex": "The team celebrated its victory in the final."
+  },
+  {
+   "id": "ec-expand",
+   "kind": "word",
+   "lv": "text",
+   "w": "Expand",
+   "m": "to become or make larger",
+   "ml": "വികസിക്കുക",
+   "syn": "Enlarge",
+   "ant": "Shrink",
+   "ex": "The company plans to expand its business to Kochi."
+  },
+  {
+   "id": "ec-accept",
+   "kind": "word",
+   "lv": "text",
+   "w": "Accept",
+   "m": "to agree to take something that is offered",
+   "ml": "സ്വീകരിക്കുക",
+   "syn": "Receive",
+   "ant": "Reject",
+   "ex": "Please accept this small gift."
+  },
+  {
+   "id": "ec-fragile",
+   "kind": "word",
+   "lv": "text",
+   "w": "Fragile",
+   "m": "easily broken or damaged",
+   "ml": "എളുപ്പം പൊട്ടുന്ന",
+   "syn": "Delicate",
+   "ant": "Sturdy",
+   "ex": "Handle the glass vase carefully; it is fragile."
+  },
+  {
+   "id": "ec-permanent",
+   "kind": "word",
+   "lv": "text",
+   "w": "Permanent",
+   "m": "lasting for a very long time or for ever",
+   "ml": "സ്ഥിരമായ",
+   "syn": "Lasting",
+   "ant": "Temporary",
+   "ex": "He finally got a permanent job in the bank."
+  },
+  {
+   "id": "ec-obey",
+   "kind": "word",
+   "lv": "text",
+   "w": "Obey",
+   "m": "to do what you are told to do",
+   "ml": "അനുസരിക്കുക",
+   "syn": "Follow",
+   "ant": "Defy",
+   "ex": "Every driver must obey the traffic rules."
+  },
+  {
+   "id": "ec-wealthy",
+   "kind": "word",
+   "lv": "text",
+   "w": "Wealthy",
+   "m": "having a lot of money",
+   "ml": "സമ്പന്നനായ",
+   "syn": "Affluent",
+   "ant": "Poor",
+   "ex": "A wealthy merchant built this school."
+  },
+  {
+   "id": "ec-courteous",
+   "kind": "word",
+   "lv": "text",
+   "w": "Courteous",
+   "m": "polite and respectful",
+   "ml": "മര്യാദയുള്ള",
+   "syn": "Polite",
+   "ant": "Rude",
+   "ex": "The bank staff were courteous to every customer."
+  },
+  {
+   "id": "ec-diligent",
+   "kind": "word",
+   "lv": "text",
+   "w": "Diligent",
+   "m": "hard-working and careful",
+   "ml": "കഠിനാധ്വാനിയായ",
+   "syn": "Industrious",
+   "ant": "Lazy",
+   "ex": "A diligent student revises every day."
+  },
+  {
+   "id": "ec-famous",
+   "kind": "word",
+   "lv": "text",
+   "w": "Famous",
+   "m": "known to very many people",
+   "ml": "പ്രശസ്തമായ",
+   "syn": "Renowned",
+   "ant": "Unknown",
+   "ex": "Alappuzha is famous for its backwaters."
+  },
+  {
+   "id": "ec-increase",
+   "kind": "word",
+   "lv": "text",
+   "w": "Increase",
+   "m": "to become larger in number or amount",
+   "ml": "വർധിക്കുക",
+   "syn": "Rise",
+   "ant": "Decrease",
+   "ex": "Prices increase during the festival season."
+  },
+  {
+   "id": "ec-honest",
+   "kind": "word",
+   "lv": "text",
+   "w": "Honest",
+   "m": "always telling the truth; not cheating",
+   "ml": "സത്യസന്ധമായ",
+   "syn": "Sincere",
+   "ant": "Deceitful",
+   "ex": "The honest boy returned the lost purse."
+  },
+  {
+   "id": "ec-cruel",
+   "kind": "word",
+   "lv": "text",
+   "w": "Cruel",
+   "m": "causing pain to others without pity",
+   "ml": "ക്രൂരമായ",
+   "syn": "Brutal",
+   "ant": "Kind",
+   "ex": "It is cruel to beat animals."
+  },
+  {
+   "id": "ec-danger",
+   "kind": "word",
+   "lv": "text",
+   "w": "Danger",
+   "m": "the possibility of harm or injury",
+   "ml": "അപകടം",
+   "syn": "Peril",
+   "ant": "Safety",
+   "ex": "The sign warned of danger ahead."
+  },
+  {
+   "id": "ec-begin",
+   "kind": "word",
+   "lv": "text",
+   "w": "Begin",
+   "m": "to start doing something",
+   "ml": "ആരംഭിക്കുക",
+   "syn": "Commence",
+   "ant": "End",
+   "ex": "The exam will begin at ten o'clock."
+  },
+  {
+   "id": "ec-arrive",
+   "kind": "word",
+   "lv": "text",
+   "w": "Arrive",
+   "m": "to reach a place",
+   "ml": "എത്തിച്ചേരുക",
+   "syn": "Reach",
+   "ant": "Depart",
+   "ex": "The train will arrive at Kottayam at noon."
+  },
+  {
+   "id": "ec-vacant",
+   "kind": "word",
+   "lv": "text",
+   "w": "Vacant",
+   "m": "empty; not being used",
+   "ml": "ഒഴിഞ്ഞ",
+   "syn": "Empty",
+   "ant": "Occupied",
+   "ex": "There are many vacant posts in the department."
+  },
+  {
+   "id": "ec-praise",
+   "kind": "word",
+   "lv": "text",
+   "w": "Praise",
+   "m": "to say good things about someone",
+   "ml": "പ്രശംസിക്കുക",
+   "syn": "Commend",
+   "ant": "Criticise",
+   "ex": "The teacher praised her neat handwriting."
+  },
+  {
+   "id": "ec-gloomy",
+   "kind": "word",
+   "lv": "text",
+   "w": "Gloomy",
+   "m": "dark, or sad and without hope",
+   "ml": "മ്ലാനമായ",
+   "syn": "Dismal",
+   "ant": "Cheerful",
+   "ex": "It was a gloomy, rainy afternoon."
+  },
+  {
+   "id": "ec-ordinary",
+   "kind": "word",
+   "lv": "text",
+   "w": "Ordinary",
+   "m": "normal; not special",
+   "ml": "സാധാരണമായ",
+   "syn": "Common",
+   "ant": "Unusual",
+   "ex": "It was an ordinary day at the office."
+  },
+  {
+   "id": "ec-hostile",
+   "kind": "word",
+   "lv": "text",
+   "w": "Hostile",
+   "m": "unfriendly and ready to fight",
+   "ml": "ശത്രുതാപരമായ",
+   "syn": "Unfriendly",
+   "ant": "Friendly",
+   "ex": "The new neighbours were hostile at first."
+  },
+  {
+   "id": "ec-ascend",
+   "kind": "word",
+   "lv": "text",
+   "w": "Ascend",
+   "m": "to go up or climb",
+   "ml": "കയറുക",
+   "syn": "Climb",
+   "ant": "Descend",
+   "ex": "The climbers began to ascend the hill at dawn."
+  },
+  {
+   "id": "ec-fertile",
+   "kind": "word",
+   "lv": "text",
+   "w": "Fertile",
+   "m": "able to produce good crops",
+   "ml": "ഫലഭൂയിഷ്ഠമായ",
+   "syn": "Productive",
+   "ant": "Barren",
+   "ex": "The river banks have fertile soil."
+  },
+  {
+   "id": "ec-inferior",
+   "kind": "word",
+   "lv": "text",
+   "w": "Inferior",
+   "m": "lower in quality or rank",
+   "ml": "താഴ്ന്ന നിലവാരമുള്ള",
+   "syn": "Lesser",
+   "ant": "Superior",
+   "ex": "Do not buy goods of inferior quality."
+  },
+  {
+   "id": "ec-break-the-ice",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Break the ice",
+   "m": "to start a conversation in an awkward or silent situation",
+   "ml": "മൗനം ഭേദിച്ച് സംസാരം തുടങ്ങുക",
+   "ex": "He told a joke to break the ice at the meeting."
+  },
+  {
+   "id": "ec-a-piece-of-cake",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "A piece of cake",
+   "m": "something very easy to do",
+   "ml": "വളരെ എളുപ്പമുള്ള കാര്യം",
+   "ex": "The first question was a piece of cake for her."
+  },
+  {
+   "id": "ec-once-in-a-blue-moon",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Once in a blue moon",
+   "m": "very rarely",
+   "ml": "വല്ലപ്പോഴും മാത്രം",
+   "ex": "My uncle visits us once in a blue moon."
+  },
+  {
+   "id": "ec-bite-the-dust",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Bite the dust",
+   "m": "to be defeated or to fail",
+   "ml": "തോറ്റുപോകുക / പരാജയപ്പെടുക",
+   "ex": "Many small shops bit the dust after the mall opened."
+  },
+  {
+   "id": "ec-hit-the-nail-on-the-head",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Hit the nail on the head",
+   "m": "to say exactly the right thing",
+   "ml": "കാര്യം കൃത്യമായി പറയുക",
+   "ex": "You hit the nail on the head when you said time was the problem."
+  },
+  {
+   "id": "ec-burn-the-midnight-oil",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Burn the midnight oil",
+   "m": "to work or study late into the night",
+   "ml": "രാത്രി ഉറക്കമൊഴിച്ച് പഠിക്കുക / ജോലി ചെയ്യുക",
+   "ex": "Before the exam, he burnt the midnight oil."
+  },
+  {
+   "id": "ec-under-the-weather",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Under the weather",
+   "m": "feeling slightly ill",
+   "ml": "അൽപം സുഖമില്ലാതിരിക്കുക",
+   "ex": "I am feeling a bit under the weather today."
+  },
+  {
+   "id": "ec-spill-the-beans",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Spill the beans",
+   "m": "to tell a secret",
+   "ml": "രഹസ്യം പുറത്തുപറയുക",
+   "ex": "Don't spill the beans about the surprise party."
+  },
+  {
+   "id": "ec-call-it-a-day",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Call it a day",
+   "m": "to stop working for the day",
+   "ml": "അന്നത്തെ ജോലി നിർത്തുക",
+   "ex": "We have worked enough; let's call it a day."
+  },
+  {
+   "id": "ec-in-hot-water",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "In hot water",
+   "m": "in trouble",
+   "ml": "കുഴപ്പത്തിൽ പെട്ട്",
+   "ex": "He was in hot water for coming late again."
+  },
+  {
+   "id": "ec-apple-of-ones-eye",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Apple of one's eye",
+   "m": "a person who is loved very much",
+   "ml": "കണ്ണിലുണ്ണി",
+   "ex": "The little girl is the apple of her grandfather's eye."
+  },
+  {
+   "id": "ec-cry-over-spilt-milk",
+   "kind": "idiom",
+   "lv": "text",
+   "w": "Cry over spilt milk",
+   "m": "to feel sad about something that cannot be changed",
+   "ml": "കഴിഞ്ഞുപോയതിനെ ഓർത്ത് വിഷമിക്കുക",
+   "ex": "The exam is over; there is no use crying over spilt milk."
+  },
+  {
+   "id": "ec-atheist",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Atheist",
+   "m": "a person who does not believe in God",
+   "ml": "നിരീശ്വരവാദി",
+   "ex": "As an atheist, he does not visit places of worship."
+  },
+  {
+   "id": "ec-orphan",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Orphan",
+   "m": "a child whose parents are dead",
+   "ml": "അനാഥക്കുട്ടി",
+   "ex": "The orphan was raised by a kind family."
+  },
+  {
+   "id": "ec-biography",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Biography",
+   "m": "the story of a person's life written by someone else",
+   "ml": "ജീവചരിത്രം",
+   "ex": "I am reading a biography of Mahatma Gandhi."
+  },
+  {
+   "id": "ec-autobiography",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Autobiography",
+   "m": "the story of a person's life written by that person",
+   "ml": "ആത്മകഥ",
+   "ex": "'Wings of Fire' is the autobiography of Dr. A. P. J. Abdul Kalam."
+  },
+  {
+   "id": "ec-vegetarian",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Vegetarian",
+   "m": "a person who does not eat meat or fish",
+   "ml": "സസ്യഭുക്ക്",
+   "ex": "My friend is a vegetarian, so we ordered vegetable biryani."
+  },
+  {
+   "id": "ec-illiterate",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Illiterate",
+   "m": "a person who cannot read or write",
+   "ml": "നിരക്ഷരൻ",
+   "ex": "The scheme teaches illiterate adults to read."
+  },
+  {
+   "id": "ec-annual",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Annual",
+   "m": "happening once every year",
+   "ml": "വാർഷികമായ",
+   "ex": "The school's annual day is in January."
+  },
+  {
+   "id": "ec-bilingual",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Bilingual",
+   "m": "able to speak two languages well",
+   "ml": "രണ്ട് ഭാഷകൾ നന്നായി സംസാരിക്കാൻ കഴിയുന്ന",
+   "ex": "Most people in Kerala are bilingual in Malayalam and English."
+  },
+  {
+   "id": "ec-unanimous",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Unanimous",
+   "m": "agreed by everyone",
+   "ml": "ഏകകണ്ഠമായ",
+   "ex": "The decision of the committee was unanimous."
+  },
+  {
+   "id": "ec-pedestrian",
+   "kind": "ows",
+   "lv": "text",
+   "w": "Pedestrian",
+   "m": "a person who is walking, not travelling in a vehicle",
+   "ml": "കാൽനടയാത്രക്കാരൻ",
+   "ex": "Pedestrians should use the zebra crossing."
+  },
+  {
+   "id": "ec-necessary",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Necessary",
+   "m": "needed; essential",
+   "ml": "ആവശ്യമായ",
+   "wrong": [
+    "Neccessary",
+    "Necesary"
+   ]
+  },
+  {
+   "id": "ec-beautiful",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Beautiful",
+   "m": "very pleasing to look at",
+   "ml": "മനോഹരമായ",
+   "wrong": [
+    "Beautifull",
+    "Beatiful"
+   ]
+  },
+  {
+   "id": "ec-separate",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Separate",
+   "m": "apart; not joined",
+   "ml": "വേറിട്ട / വേർതിരിക്കുക",
+   "wrong": [
+    "Seperate",
+    "Separete"
+   ]
+  },
+  {
+   "id": "ec-receive",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Receive",
+   "m": "to get something that is given or sent",
+   "ml": "സ്വീകരിക്കുക / ലഭിക്കുക",
+   "wrong": [
+    "Recieve",
+    "Receve"
+   ]
+  },
+  {
+   "id": "ec-government",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Government",
+   "m": "the group of people who rule a country or state",
+   "ml": "സർക്കാർ",
+   "wrong": [
+    "Goverment",
+    "Governmant"
+   ]
+  },
+  {
+   "id": "ec-believe",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Believe",
+   "m": "to think that something is true",
+   "ml": "വിശ്വസിക്കുക",
+   "wrong": [
+    "Beleive",
+    "Belive"
+   ]
+  },
+  {
+   "id": "ec-library",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Library",
+   "m": "a place where books are kept for reading or borrowing",
+   "ml": "ഗ്രന്ഥശാല",
+   "wrong": [
+    "Libary",
+    "Liberary"
+   ]
+  },
+  {
+   "id": "ec-tomorrow",
+   "kind": "spell",
+   "lv": "text",
+   "w": "Tomorrow",
+   "m": "the day after today",
+   "ml": "നാളെ",
+   "wrong": [
+    "Tommorow",
+    "Tomorow"
+   ]
+  },
+  {
+   "id": "ec-candid",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Candid",
+   "m": "truthful and straightforward",
+   "ml": "തുറന്നുപറയുന്ന",
+   "syn": "Frank",
+   "ant": "Evasive",
+   "ex": "She gave a candid answer about her mistakes."
+  },
+  {
+   "id": "ec-benevolent",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Benevolent",
+   "m": "kind and wishing to do good to others",
+   "ml": "ദയാലുവായ",
+   "syn": "Kind",
+   "ant": "Malevolent",
+   "ex": "The benevolent king built hospitals for the poor."
+  },
+  {
+   "id": "ec-obstinate",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Obstinate",
+   "m": "refusing to change one's opinion; stubborn",
+   "ml": "പിടിവാശിയുള്ള",
+   "syn": "Stubborn",
+   "ant": "Flexible",
+   "ex": "The obstinate child refused to eat anything."
+  },
+  {
+   "id": "ec-feeble",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Feeble",
+   "m": "very weak",
+   "ml": "ദുർബലമായ",
+   "syn": "Weak",
+   "ant": "Robust",
+   "ex": "The old man spoke in a feeble voice."
+  },
+  {
+   "id": "ec-lethargic",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Lethargic",
+   "m": "slow and lacking energy",
+   "ml": "ഉന്മേഷമില്ലാത്ത",
+   "syn": "Sluggish",
+   "ant": "Energetic",
+   "ex": "The heat made everyone feel lethargic."
+  },
+  {
+   "id": "ec-meagre",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Meagre",
+   "m": "very small in amount; not enough",
+   "ml": "തുച്ഛമായ",
+   "syn": "Scanty",
+   "ant": "Ample",
+   "ex": "He supports his family on a meagre salary."
+  },
+  {
+   "id": "ec-vivid",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Vivid",
+   "m": "very clear, bright or detailed",
+   "ml": "തെളിമയുള്ള",
+   "syn": "Bright",
+   "ant": "Dull",
+   "ex": "She has vivid memories of her childhood."
+  },
+  {
+   "id": "ec-prudent",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Prudent",
+   "m": "wise and careful in making decisions",
+   "ml": "വിവേകമുള്ള",
+   "syn": "Sensible",
+   "ant": "Reckless",
+   "ex": "It is prudent to save some money every month."
+  },
+  {
+   "id": "ec-diminish",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Diminish",
+   "m": "to become or make smaller or less",
+   "ml": "കുറയുക",
+   "syn": "Decrease",
+   "ant": "Augment",
+   "ex": "The pain diminished after he took the medicine."
+  },
+  {
+   "id": "ec-eminent",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Eminent",
+   "m": "famous and respected",
+   "ml": "പ്രമുഖനായ",
+   "syn": "Distinguished",
+   "ant": "Obscure",
+   "ex": "An eminent scientist opened the science fair."
+  },
+  {
+   "id": "ec-enormous",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Enormous",
+   "m": "very large",
+   "ml": "വളരെ വലിയ",
+   "syn": "Huge",
+   "ant": "Tiny",
+   "ex": "An enormous crowd gathered at the stadium."
+  },
+  {
+   "id": "ec-gratitude",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Gratitude",
+   "m": "the feeling of being thankful",
+   "ml": "കൃതജ്ഞത",
+   "syn": "Thankfulness",
+   "ant": "Ingratitude",
+   "ex": "He expressed his gratitude to the doctors."
+  },
+  {
+   "id": "ec-hazardous",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Hazardous",
+   "m": "dangerous; risky",
+   "ml": "അപകടകരമായ",
+   "syn": "Risky",
+   "ant": "Safe",
+   "ex": "Mining is a hazardous job."
+  },
+  {
+   "id": "ec-jovial",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Jovial",
+   "m": "cheerful and friendly",
+   "ml": "ഉല്ലാസവാനായ",
+   "syn": "Cheerful",
+   "ant": "Morose",
+   "ex": "Our jovial uncle made everyone laugh."
+  },
+  {
+   "id": "ec-lucid",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Lucid",
+   "m": "clear and easy to understand",
+   "ml": "എളുപ്പം മനസ്സിലാകുന്ന",
+   "syn": "Clear",
+   "ant": "Vague",
+   "ex": "The teacher gave a lucid explanation of the rule."
+  },
+  {
+   "id": "ec-mitigate",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Mitigate",
+   "m": "to make something less severe or serious",
+   "ml": "ലഘൂകരിക്കുക",
+   "syn": "Alleviate",
+   "ant": "Aggravate",
+   "ex": "Planting trees can mitigate the effects of floods."
+  },
+  {
+   "id": "ec-novice",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Novice",
+   "m": "a person who is new to an activity",
+   "ml": "തുടക്കക്കാരൻ",
+   "syn": "Beginner",
+   "ant": "Expert",
+   "ex": "As a novice, he made a few mistakes."
+  },
+  {
+   "id": "ec-opulent",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Opulent",
+   "m": "showing great wealth; luxurious",
+   "ml": "ആഡംബരപൂർണമായ",
+   "syn": "Lavish",
+   "ant": "Impoverished",
+   "ex": "They stayed in an opulent hotel in Mumbai."
+  },
+  {
+   "id": "ec-prohibit",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Prohibit",
+   "m": "to officially forbid something",
+   "ml": "നിരോധിക്കുക",
+   "syn": "Forbid",
+   "ant": "Permit",
+   "ex": "Smoking is prohibited in public places."
+  },
+  {
+   "id": "ec-reluctant",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Reluctant",
+   "m": "unwilling to do something",
+   "ml": "മടിയുള്ള",
+   "syn": "Unwilling",
+   "ant": "Eager",
+   "ex": "He was reluctant to speak in public."
+  },
+  {
+   "id": "ec-ridicule",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Ridicule",
+   "m": "to make fun of someone unkindly",
+   "ml": "പരിഹസിക്കുക",
+   "syn": "Mock",
+   "ant": "Admire",
+   "ex": "Do not ridicule anyone for their accent."
+  },
+  {
+   "id": "ec-tranquil",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Tranquil",
+   "m": "calm and peaceful",
+   "ml": "ശാന്തമായ",
+   "syn": "Serene",
+   "ant": "Turbulent",
+   "ex": "The lake looked tranquil in the morning."
+  },
+  {
+   "id": "ec-vague",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Vague",
+   "m": "not clear or definite",
+   "ml": "അവ്യക്തമായ",
+   "syn": "Hazy",
+   "ant": "Precise",
+   "ex": "He gave only a vague reply to my question."
+  },
+  {
+   "id": "ec-wary",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Wary",
+   "m": "careful because of possible danger",
+   "ml": "ജാഗ്രതയുള്ള",
+   "syn": "Cautious",
+   "ant": "Careless",
+   "ex": "Be wary of strangers who ask for your OTP."
+  },
+  {
+   "id": "ec-zeal",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Zeal",
+   "m": "great energy and enthusiasm",
+   "ml": "ആവേശം",
+   "syn": "Enthusiasm",
+   "ant": "Apathy",
+   "ex": "She works for the poor with great zeal."
+  },
+  {
+   "id": "ec-adversity",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Adversity",
+   "m": "a difficult or unlucky situation",
+   "ml": "പ്രതികൂല സാഹചര്യം",
+   "syn": "Hardship",
+   "ant": "Prosperity",
+   "ex": "He showed courage in the face of adversity."
+  },
+  {
+   "id": "ec-abandon",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Abandon",
+   "m": "to leave completely and not come back",
+   "ml": "ഉപേക്ഷിക്കുക",
+   "syn": "Desert",
+   "ant": "Retain",
+   "ex": "The crew had to abandon the sinking ship."
+  },
+  {
+   "id": "ec-conceal",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Conceal",
+   "m": "to hide something",
+   "ml": "മറച്ചുവെക്കുക",
+   "syn": "Hide",
+   "ant": "Reveal",
+   "ex": "He tried to conceal his anger."
+  },
+  {
+   "id": "ec-frugal",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Frugal",
+   "m": "careful in spending money; economical",
+   "ml": "മിതവ്യയമുള്ള",
+   "syn": "Thrifty",
+   "ant": "Extravagant",
+   "ex": "A frugal lifestyle helped him save for a house."
+  },
+  {
+   "id": "ec-hamper",
+   "kind": "word",
+   "lv": "ssc",
+   "w": "Hamper",
+   "m": "to slow down or stop progress",
+   "ml": "തടസ്സപ്പെടുത്തുക",
+   "syn": "Hinder",
+   "ant": "Facilitate",
+   "ex": "Heavy rain hampered the rescue work."
+  },
+  {
+   "id": "ec-let-the-cat-out-of-the-bag",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Let the cat out of the bag",
+   "m": "to reveal a secret by mistake",
+   "ml": "അറിയാതെ രഹസ്യം പുറത്താക്കുക",
+   "ex": "She let the cat out of the bag about the wedding plans."
+  },
+  {
+   "id": "ec-a-bolt-from-the-blue",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "A bolt from the blue",
+   "m": "a sudden, unexpected event, usually a shock",
+   "ml": "പ്രതീക്ഷിക്കാതെ വന്ന ആഘാതം",
+   "ex": "The news of the factory closing was a bolt from the blue."
+  },
+  {
+   "id": "ec-at-the-eleventh-hour",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "At the eleventh hour",
+   "m": "at the last possible moment",
+   "ml": "അവസാന നിമിഷം",
+   "ex": "He submitted the form at the eleventh hour."
+  },
+  {
+   "id": "ec-beat-about-the-bush",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Beat about the bush",
+   "m": "to avoid talking about the main point",
+   "ml": "കാര്യം നേരിട്ട് പറയാതെ ചുറ്റിക്കറങ്ങുക",
+   "ex": "Stop beating about the bush and tell me what happened."
+  },
+  {
+   "id": "ec-cut-corners",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Cut corners",
+   "m": "to do something in the easiest or cheapest way, often badly",
+   "ml": "എളുപ്പവഴിയിൽ ചെയ്ത് ഗുണനിലവാരം കുറയ്ക്കുക",
+   "ex": "The builder cut corners, and the wall cracked within a year."
+  },
+  {
+   "id": "ec-turn-a-deaf-ear",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Turn a deaf ear",
+   "m": "to refuse to listen",
+   "ml": "കേട്ടില്ലെന്ന് നടിക്കുക",
+   "ex": "The officer turned a deaf ear to our complaints."
+  },
+  {
+   "id": "ec-bury-the-hatchet",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Bury the hatchet",
+   "m": "to end a quarrel and become friends again",
+   "ml": "പിണക്കം മറന്ന് രമ്യതയിലാവുക",
+   "ex": "The two brothers finally buried the hatchet."
+  },
+  {
+   "id": "ec-cost-an-arm-and-a-leg",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Cost an arm and a leg",
+   "m": "to be very expensive",
+   "ml": "വളരെ വിലയേറിയതാവുക",
+   "ex": "A new laptop costs an arm and a leg these days."
+  },
+  {
+   "id": "ec-hand-in-glove",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Hand in glove",
+   "m": "working very closely together, often in something wrong",
+   "ml": "ഒത്തുകളിച്ച് / ഒത്തുചേർന്ന്",
+   "ex": "The clerk was hand in glove with the smugglers."
+  },
+  {
+   "id": "ec-keep-ones-fingers-crossed",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Keep one's fingers crossed",
+   "m": "to hope that things will happen as one wants",
+   "ml": "നല്ലത് സംഭവിക്കാൻ പ്രതീക്ഷിച്ചിരിക്കുക",
+   "ex": "I am keeping my fingers crossed for the exam result."
+  },
+  {
+   "id": "ec-a-blessing-in-disguise",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "A blessing in disguise",
+   "m": "something that seems bad at first but turns out to be good",
+   "ml": "ആദ്യം ദോഷമെന്ന് തോന്നി പിന്നീട് ഗുണമായ കാര്യം",
+   "ex": "Missing that bus was a blessing in disguise."
+  },
+  {
+   "id": "ec-add-fuel-to-the-fire",
+   "kind": "idiom",
+   "lv": "ssc",
+   "w": "Add fuel to the fire",
+   "m": "to make a bad situation worse",
+   "ml": "എരിതീയിൽ എണ്ണയൊഴിക്കുക",
+   "ex": "His rude reply only added fuel to the fire."
+  },
+  {
+   "id": "ec-omnipotent",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Omnipotent",
+   "m": "having unlimited power; all-powerful",
+   "ml": "സർവശക്തനായ",
+   "ex": "Many people believe that God is omnipotent."
+  },
+  {
+   "id": "ec-omniscient",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Omniscient",
+   "m": "knowing everything",
+   "ml": "സർവജ്ഞനായ",
+   "ex": "No teacher is omniscient; everyone keeps learning."
+  },
+  {
+   "id": "ec-philanthropist",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Philanthropist",
+   "m": "a person who helps others, especially by giving money to good causes",
+   "ml": "ജീവകാരുണ്യ പ്രവർത്തകൻ",
+   "ex": "The philanthropist donated a building to the hospital."
+  },
+  {
+   "id": "ec-optimist",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Optimist",
+   "m": "a person who always expects good things to happen",
+   "ml": "ശുഭാപ്തിവിശ്വാസി",
+   "ex": "As an optimist, she believes she will clear the exam this year."
+  },
+  {
+   "id": "ec-pessimist",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Pessimist",
+   "m": "a person who always expects bad things to happen",
+   "ml": "അശുഭാപ്തിവിശ്വാസി",
+   "ex": "A pessimist sees a problem in every chance."
+  },
+  {
+   "id": "ec-amateur",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Amateur",
+   "m": "a person who does something for pleasure, not as a job",
+   "ml": "വിനോദത്തിനായി മാത്രം ചെയ്യുന്നയാൾ",
+   "ex": "He is an amateur photographer, not a professional."
+  },
+  {
+   "id": "ec-fatal",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Fatal",
+   "m": "causing death",
+   "ml": "മാരകമായ",
+   "ex": "The accident on the highway was fatal."
+  },
+  {
+   "id": "ec-contemporary",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Contemporary",
+   "m": "a person living or working at the same time as another",
+   "ml": "സമകാലികൻ",
+   "ex": "Kumaran Asan was a contemporary of Ulloor and Vallathol."
+  },
+  {
+   "id": "ec-insolvent",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Insolvent",
+   "m": "unable to pay one's debts",
+   "ml": "പാപ്പരായ",
+   "ex": "The firm was declared insolvent last year."
+  },
+  {
+   "id": "ec-infallible",
+   "kind": "ows",
+   "lv": "ssc",
+   "w": "Infallible",
+   "m": "never making mistakes",
+   "ml": "തെറ്റുപറ്റാത്ത",
+   "ex": "No machine is infallible; always keep a backup."
+  },
+  {
+   "id": "ec-conscience",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Conscience",
+   "m": "the inner sense of right and wrong",
+   "ml": "മനസ്സാക്ഷി",
+   "wrong": [
+    "Concience",
+    "Conscence"
+   ]
+  },
+  {
+   "id": "ec-accommodate",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Accommodate",
+   "m": "to provide space or a place to stay",
+   "ml": "താമസസൗകര്യം നൽകുക / ഉൾക്കൊള്ളുക",
+   "wrong": [
+    "Accomodate",
+    "Acommodate"
+   ]
+  },
+  {
+   "id": "ec-embarrass",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Embarrass",
+   "m": "to make someone feel shy or ashamed",
+   "ml": "ലജ്ജിപ്പിക്കുക",
+   "wrong": [
+    "Embarass",
+    "Embarras"
+   ]
+  },
+  {
+   "id": "ec-occurrence",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Occurrence",
+   "m": "something that happens; an event",
+   "ml": "സംഭവം",
+   "wrong": [
+    "Occurence",
+    "Ocurrence"
+   ]
+  },
+  {
+   "id": "ec-committee",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Committee",
+   "m": "a group of people chosen to do a particular job",
+   "ml": "സമിതി",
+   "wrong": [
+    "Commitee",
+    "Comittee"
+   ]
+  },
+  {
+   "id": "ec-guarantee",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Guarantee",
+   "m": "a firm promise that something will happen or work",
+   "ml": "ഉറപ്പ്",
+   "wrong": [
+    "Gaurantee",
+    "Guarentee"
+   ]
+  },
+  {
+   "id": "ec-maintenance",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Maintenance",
+   "m": "the work of keeping something in good condition",
+   "ml": "പരിപാലനം",
+   "wrong": [
+    "Maintainance",
+    "Maintenence"
+   ]
+  },
+  {
+   "id": "ec-privilege",
+   "kind": "spell",
+   "lv": "ssc",
+   "w": "Privilege",
+   "m": "a special right given to some people",
+   "ml": "പ്രത്യേക അവകാശം",
+   "wrong": [
+    "Priviledge",
+    "Privelege"
+   ]
+  },
+  {
+   "id": "ec-ubiquitous",
+   "kind": "word",
+   "lv": "series",
+   "w": "Ubiquitous",
+   "m": "present or found everywhere",
+   "ml": "എല്ലായിടത്തും കാണപ്പെടുന്ന",
+   "syn": "Omnipresent",
+   "ant": "Rare",
+   "ex": "Mobile phones have become ubiquitous in India."
+  },
+  {
+   "id": "ec-ephemeral",
+   "kind": "word",
+   "lv": "series",
+   "w": "Ephemeral",
+   "m": "lasting for a very short time",
+   "ml": "ക്ഷണികമായ",
+   "syn": "Transient",
+   "ant": "Everlasting",
+   "ex": "Fame on social media is often ephemeral."
+  },
+  {
+   "id": "ec-obsequious",
+   "kind": "word",
+   "lv": "series",
+   "w": "Obsequious",
+   "m": "too eager to please or obey others",
+   "ml": "അമിത വിധേയത്വം കാട്ടുന്ന",
+   "syn": "Servile",
+   "ant": "Haughty",
+   "ex": "The obsequious clerk agreed with everything the boss said."
+  },
+  {
+   "id": "ec-garrulous",
+   "kind": "word",
+   "lv": "series",
+   "w": "Garrulous",
+   "m": "talking too much, especially about unimportant things",
+   "ml": "വായാടിയായ",
+   "syn": "Loquacious",
+   "ant": "Reticent",
+   "ex": "The garrulous passenger talked all the way to Kochi."
+  },
+  {
+   "id": "ec-sanguine",
+   "kind": "word",
+   "lv": "series",
+   "w": "Sanguine",
+   "m": "hopeful and confident about the future",
+   "ml": "ശുഭപ്രതീക്ഷയുള്ള",
+   "syn": "Optimistic",
+   "ant": "Pessimistic",
+   "ex": "The coach is sanguine about the team's chances."
+  },
+  {
+   "id": "ec-pernicious",
+   "kind": "word",
+   "lv": "series",
+   "w": "Pernicious",
+   "m": "having a harmful effect, often slowly",
+   "ml": "ഹാനികരമായ",
+   "syn": "Detrimental",
+   "ant": "Beneficial",
+   "ex": "Corruption has a pernicious effect on society."
+  },
+  {
+   "id": "ec-recalcitrant",
+   "kind": "word",
+   "lv": "series",
+   "w": "Recalcitrant",
+   "m": "refusing to obey or co-operate",
+   "ml": "വഴങ്ങാത്ത",
+   "syn": "Defiant",
+   "ant": "Compliant",
+   "ex": "The recalcitrant student ignored every warning."
+  },
+  {
+   "id": "ec-laconic",
+   "kind": "word",
+   "lv": "series",
+   "w": "Laconic",
+   "m": "using very few words",
+   "ml": "ചുരുക്കി സംസാരിക്കുന്ന",
+   "syn": "Terse",
+   "ant": "Verbose",
+   "ex": "His laconic reply was just 'No'."
+  },
+  {
+   "id": "ec-fastidious",
+   "kind": "word",
+   "lv": "series",
+   "w": "Fastidious",
+   "m": "very careful about details and hard to please",
+   "ml": "എളുപ്പം തൃപ്തിപ്പെടാത്ത",
+   "syn": "Fussy",
+   "ant": "Undemanding",
+   "ex": "He is fastidious about the cleanliness of his room."
+  },
+  {
+   "id": "ec-insipid",
+   "kind": "word",
+   "lv": "series",
+   "w": "Insipid",
+   "m": "lacking taste or interest",
+   "ml": "രുചിയില്ലാത്ത / വിരസമായ",
+   "syn": "Bland",
+   "ant": "Flavourful",
+   "ex": "The hostel food was insipid."
+  },
+  {
+   "id": "ec-ameliorate",
+   "kind": "word",
+   "lv": "series",
+   "w": "Ameliorate",
+   "m": "to make a bad situation better",
+   "ml": "മെച്ചപ്പെടുത്തുക",
+   "syn": "Improve",
+   "ant": "Worsen",
+   "ex": "The new scheme aims to ameliorate the lives of farmers."
+  },
+  {
+   "id": "ec-cajole",
+   "kind": "word",
+   "lv": "series",
+   "w": "Cajole",
+   "m": "to persuade someone by gentle talk or flattery",
+   "ml": "മധുരവാക്കുകൾ കൊണ്ട് സമ്മതിപ്പിക്കുക",
+   "syn": "Coax",
+   "ant": "Coerce",
+   "ex": "She cajoled her father into buying a new phone."
+  },
+  {
+   "id": "ec-despondent",
+   "kind": "word",
+   "lv": "series",
+   "w": "Despondent",
+   "m": "sad and without hope",
+   "ml": "നിരാശനായ",
+   "syn": "Dejected",
+   "ant": "Hopeful",
+   "ex": "He felt despondent after failing the interview."
+  },
+  {
+   "id": "ec-enervate",
+   "kind": "word",
+   "lv": "series",
+   "w": "Enervate",
+   "m": "to make someone feel weak and tired",
+   "ml": "തളർത്തുക",
+   "syn": "Debilitate",
+   "ant": "Invigorate",
+   "ex": "The long illness enervated him."
+  },
+  {
+   "id": "ec-fortuitous",
+   "kind": "word",
+   "lv": "series",
+   "w": "Fortuitous",
+   "m": "happening by chance",
+   "ml": "യാദൃച്ഛികമായ",
+   "syn": "Accidental",
+   "ant": "Deliberate",
+   "ex": "Our meeting at the station was fortuitous."
+  },
+  {
+   "id": "ec-gregarious",
+   "kind": "word",
+   "lv": "series",
+   "w": "Gregarious",
+   "m": "fond of the company of others",
+   "ml": "കൂട്ടുകൂടാൻ ഇഷ്ടമുള്ള",
+   "syn": "Sociable",
+   "ant": "Reclusive",
+   "ex": "Being gregarious, she made friends quickly in the new office."
+  },
+  {
+   "id": "ec-impeccable",
+   "kind": "word",
+   "lv": "series",
+   "w": "Impeccable",
+   "m": "without any fault; perfect",
+   "ml": "കുറ്റമറ്റ",
+   "syn": "Flawless",
+   "ant": "Flawed",
+   "ex": "His English pronunciation is impeccable."
+  },
+  {
+   "id": "ec-inundate",
+   "kind": "word",
+   "lv": "series",
+   "w": "Inundate",
+   "m": "to flood; to overwhelm with too many things",
+   "ml": "വെള്ളത്തിൽ മുക്കുക / നിറയ്ക്കുക",
+   "syn": "Swamp",
+   "ant": "Drain",
+   "ex": "After the result, the office was inundated with calls."
+  },
+  {
+   "id": "ec-lugubrious",
+   "kind": "word",
+   "lv": "series",
+   "w": "Lugubrious",
+   "m": "looking or sounding sad and gloomy",
+   "ml": "ദുഃഖഭരിതമായ",
+   "syn": "Mournful",
+   "ant": "Cheerful",
+   "ex": "The song had a lugubrious tune."
+  },
+  {
+   "id": "ec-mollify",
+   "kind": "word",
+   "lv": "series",
+   "w": "Mollify",
+   "m": "to make someone less angry",
+   "ml": "അനുനയിപ്പിക്കുക",
+   "syn": "Pacify",
+   "ant": "Provoke",
+   "ex": "The manager tried to mollify the angry customer."
+  },
+  {
+   "id": "ec-nefarious",
+   "kind": "word",
+   "lv": "series",
+   "w": "Nefarious",
+   "m": "very wicked or criminal",
+   "ml": "നീചമായ",
+   "syn": "Wicked",
+   "ant": "Virtuous",
+   "ex": "The police exposed the gang's nefarious plans."
+  },
+  {
+   "id": "ec-parsimonious",
+   "kind": "word",
+   "lv": "series",
+   "w": "Parsimonious",
+   "m": "extremely unwilling to spend money",
+   "ml": "അതിപിശുക്കുള്ള",
+   "syn": "Miserly",
+   "ant": "Lavish",
+   "ex": "The parsimonious landlord never repaired the roof."
+  },
+  {
+   "id": "ec-reprimand",
+   "kind": "word",
+   "lv": "series",
+   "w": "Reprimand",
+   "m": "to scold someone formally",
+   "ml": "ശാസിക്കുക",
+   "syn": "Rebuke",
+   "ant": "Commend",
+   "ex": "The officer was reprimanded for his rude behaviour."
+  },
+  {
+   "id": "ec-tacit",
+   "kind": "word",
+   "lv": "series",
+   "w": "Tacit",
+   "m": "understood without being said openly",
+   "ml": "പറയാതെ മനസ്സിലാക്കുന്ന",
+   "syn": "Implicit",
+   "ant": "Explicit",
+   "ex": "There was a tacit agreement between the two neighbours."
+  },
+  {
+   "id": "ec-vindicate",
+   "kind": "word",
+   "lv": "series",
+   "w": "Vindicate",
+   "m": "to prove that someone is not guilty or was right",
+   "ml": "നിരപരാധിത്വം തെളിയിക്കുക",
+   "syn": "Exonerate",
+   "ant": "Incriminate",
+   "ex": "The new evidence vindicated the accused."
+  },
+  {
+   "id": "ec-zenith",
+   "kind": "word",
+   "lv": "series",
+   "w": "Zenith",
+   "m": "the highest point of success or power",
+   "ml": "ഉച്ചകോടി",
+   "syn": "Pinnacle",
+   "ant": "Nadir",
+   "ex": "The empire reached its zenith under this king."
+  },
+  {
+   "id": "ec-alacrity",
+   "kind": "word",
+   "lv": "series",
+   "w": "Alacrity",
+   "m": "quick and cheerful readiness",
+   "ml": "ഉത്സാഹത്തോടെയുള്ള തയ്യാറെടുപ്പ്",
+   "syn": "Eagerness",
+   "ant": "Reluctance",
+   "ex": "She accepted the offer with alacrity."
+  },
+  {
+   "id": "ec-clandestine",
+   "kind": "word",
+   "lv": "series",
+   "w": "Clandestine",
+   "m": "done secretly, often because it is illegal",
+   "ml": "രഹസ്യമായ",
+   "syn": "Covert",
+   "ant": "Overt",
+   "ex": "The two leaders held a clandestine meeting."
+  },
+  {
+   "id": "ec-diffident",
+   "kind": "word",
+   "lv": "series",
+   "w": "Diffident",
+   "m": "shy and lacking self-confidence",
+   "ml": "ആത്മവിശ്വാസമില്ലാത്ത",
+   "syn": "Timid",
+   "ant": "Self-assured",
+   "ex": "The diffident boy hesitated to answer in class."
+  },
+  {
+   "id": "ec-exacerbate",
+   "kind": "word",
+   "lv": "series",
+   "w": "Exacerbate",
+   "m": "to make a problem worse",
+   "ml": "കൂടുതൽ വഷളാക്കുക",
+   "syn": "Aggravate",
+   "ant": "Alleviate",
+   "ex": "Cutting trees will exacerbate the flood problem."
+  },
+  {
+   "id": "ec-a-herculean-task",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "A Herculean task",
+   "m": "a task that needs very great effort",
+   "ml": "അതികഠിനമായ ജോലി",
+   "ex": "Cleaning the river was a Herculean task."
+  },
+  {
+   "id": "ec-cut-the-gordian-knot",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "Cut the Gordian knot",
+   "m": "to solve a difficult problem in a quick, bold way",
+   "ml": "സങ്കീർണ്ണ പ്രശ്നം ധീരമായി ഒറ്റയടിക്ക് പരിഹരിക്കുക",
+   "ex": "The new manager cut the Gordian knot by closing the loss-making unit."
+  },
+  {
+   "id": "ec-achilles-heel",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "Achilles' heel",
+   "m": "a weak point in a strong person or thing",
+   "ml": "ദുർബലമായ ഭാഗം",
+   "ex": "Spelling is his Achilles' heel in the English section."
+  },
+  {
+   "id": "ec-crocodile-tears",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "Crocodile tears",
+   "m": "false sorrow; pretended sadness",
+   "ml": "മുതലക്കണ്ണീർ",
+   "ex": "The cheat shed crocodile tears in court."
+  },
+  {
+   "id": "ec-a-red-letter-day",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "A red-letter day",
+   "m": "a very happy or important day to remember",
+   "ml": "അവിസ്മരണീയമായ സന്തോഷദിനം",
+   "ex": "The day she got her appointment order was a red-letter day."
+  },
+  {
+   "id": "ec-show-the-white-feather",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "Show the white feather",
+   "m": "to show cowardice",
+   "ml": "ഭീരുത്വം കാണിക്കുക",
+   "ex": "A true soldier never shows the white feather."
+  },
+  {
+   "id": "ec-a-wild-goose-chase",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "A wild goose chase",
+   "m": "a long, useless search for something that cannot be found",
+   "ml": "ഫലമില്ലാത്ത അന്വേഷണം",
+   "ex": "Looking for the file in the old store was a wild goose chase."
+  },
+  {
+   "id": "ec-steal-the-show",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "Steal the show",
+   "m": "to get the most attention and praise",
+   "ml": "എല്ലാവരുടെയും ശ്രദ്ധ പിടിച്ചുപറ്റുക",
+   "ex": "The youngest dancer stole the show."
+  },
+  {
+   "id": "ec-take-the-bull-by-the-horns",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "Take the bull by the horns",
+   "m": "to face a difficult situation bravely and directly",
+   "ml": "പ്രശ്നത്തെ ധൈര്യത്തോടെ നേരിടുക",
+   "ex": "She took the bull by the horns and complained to the director."
+  },
+  {
+   "id": "ec-throw-down-the-gauntlet",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "Throw down the gauntlet",
+   "m": "to challenge someone",
+   "ml": "വെല്ലുവിളിക്കുക",
+   "ex": "The champion threw down the gauntlet to all challengers."
+  },
+  {
+   "id": "ec-a-dark-horse",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "A dark horse",
+   "m": "a little-known person who wins or succeeds unexpectedly",
+   "ml": "അപ്രതീക്ഷിതമായി വിജയിക്കുന്ന അത്ര അറിയപ്പെടാത്തയാൾ",
+   "ex": "The new candidate turned out to be a dark horse in the election."
+  },
+  {
+   "id": "ec-a-feather-in-ones-cap",
+   "kind": "idiom",
+   "lv": "series",
+   "w": "A feather in one's cap",
+   "m": "an achievement to be proud of",
+   "ml": "അഭിമാനിക്കാവുന്ന നേട്ടം",
+   "ex": "Winning the state award was a feather in his cap."
+  },
+  {
+   "id": "ec-misanthrope",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Misanthrope",
+   "m": "a person who hates mankind",
+   "ml": "മനുഷ്യവിദ്വേഷി",
+   "ex": "The old misanthrope lived alone and spoke to no one."
+  },
+  {
+   "id": "ec-misogynist",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Misogynist",
+   "m": "a person who hates women",
+   "ml": "സ്ത്രീവിദ്വേഷി",
+   "ex": "The film's villain is a cruel misogynist."
+  },
+  {
+   "id": "ec-polyglot",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Polyglot",
+   "m": "a person who knows many languages",
+   "ml": "ബഹുഭാഷാ പണ്ഡിതൻ",
+   "ex": "The guide was a polyglot who spoke seven languages."
+  },
+  {
+   "id": "ec-plagiarism",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Plagiarism",
+   "m": "copying someone else's work and presenting it as one's own",
+   "ml": "മറ്റൊരാളുടെ രചന സ്വന്തമെന്ന പേരിൽ പകർത്തൽ",
+   "ex": "The thesis was rejected for plagiarism."
+  },
+  {
+   "id": "ec-panacea",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Panacea",
+   "m": "a remedy for all diseases or problems",
+   "ml": "സർവരോഗസംഹാരി",
+   "ex": "Money is not a panacea for every problem."
+  },
+  {
+   "id": "ec-posthumous",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Posthumous",
+   "m": "happening, given or published after a person's death",
+   "ml": "മരണാനന്തര",
+   "ex": "The soldier received a posthumous award for bravery."
+  },
+  {
+   "id": "ec-soliloquy",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Soliloquy",
+   "m": "a speech in a play in which a character speaks their thoughts alone",
+   "ml": "ആത്മഗതം",
+   "ex": "Hamlet's soliloquy is famous all over the world."
+  },
+  {
+   "id": "ec-euthanasia",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Euthanasia",
+   "m": "painless killing of a patient suffering from an incurable disease",
+   "ml": "ദയാവധം",
+   "ex": "Laws on euthanasia differ from country to country."
+  },
+  {
+   "id": "ec-sinecure",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Sinecure",
+   "m": "a job that gives pay but needs very little work",
+   "ml": "ജോലി കുറഞ്ഞ ശമ്പളപ്പദവി",
+   "ex": "The post of honorary adviser was a sinecure."
+  },
+  {
+   "id": "ec-iconoclast",
+   "kind": "ows",
+   "lv": "series",
+   "w": "Iconoclast",
+   "m": "a person who attacks cherished beliefs or old traditions",
+   "ml": "പരമ്പരാഗത വിശ്വാസങ്ങളെ എതിർക്കുന്നയാൾ",
+   "ex": "The young writer was an iconoclast who questioned every custom."
+  },
+  {
+   "id": "ec-entrepreneur",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Entrepreneur",
+   "m": "a person who starts and runs a business",
+   "ml": "സംരംഭകൻ",
+   "wrong": [
+    "Enterpreneur",
+    "Entrepreneor"
+   ]
+  },
+  {
+   "id": "ec-connoisseur",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Connoisseur",
+   "m": "an expert judge of art, food or music",
+   "ml": "വിദഗ്ധ ആസ്വാദകൻ",
+   "wrong": [
+    "Connoiseur",
+    "Conoisseur"
+   ]
+  },
+  {
+   "id": "ec-bureaucracy",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Bureaucracy",
+   "m": "a system of government run by officials",
+   "ml": "ഉദ്യോഗസ്ഥ ഭരണം",
+   "wrong": [
+    "Beaurocracy",
+    "Bureaucrasy"
+   ]
+  },
+  {
+   "id": "ec-mischievous",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Mischievous",
+   "m": "playfully causing trouble",
+   "ml": "കുസൃതിയുള്ള",
+   "wrong": [
+    "Mischievious",
+    "Mischevous"
+   ]
+  },
+  {
+   "id": "ec-rendezvous",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Rendezvous",
+   "m": "a meeting at an agreed time and place",
+   "ml": "മുൻകൂട്ടി നിശ്ചയിച്ച കൂടിക്കാഴ്ച",
+   "wrong": [
+    "Rendezvouz",
+    "Rendevous"
+   ]
+  },
+  {
+   "id": "ec-questionnaire",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Questionnaire",
+   "m": "a set of written questions used to collect information",
+   "ml": "ചോദ്യാവലി",
+   "wrong": [
+    "Questionaire",
+    "Questionnare"
+   ]
+  },
+  {
+   "id": "ec-surveillance",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Surveillance",
+   "m": "close watch kept on a person or place",
+   "ml": "നിരീക്ഷണം",
+   "wrong": [
+    "Survaillance",
+    "Surveilance"
+   ]
+  },
+  {
+   "id": "ec-liaison",
+   "kind": "spell",
+   "lv": "series",
+   "w": "Liaison",
+   "m": "communication or co-operation between groups",
+   "ml": "ബന്ധം / ഏകോപനം",
+   "wrong": [
+    "Liason",
+    "Liaision"
+   ]
+  }
+ ],
+ "qs": [
+  {
+   "id": "eq-1",
+   "lv": "text",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nAbundant",
+   "o": [
+    "Scarce",
+    "Plentiful",
+    "Rare",
+    "Empty"
+   ],
+   "a": 1,
+   "e": "'Abundant' means existing in large quantities. 'Plentiful' has the same meaning.",
+   "ml": "Abundant എന്നാൽ ധാരാളമുള്ളത്; അതേ അർഥമാണ് Plentiful.",
+   "w": [
+    "'Scarce' means too little; it is the opposite.",
+    "",
+    "'Rare' means seldom found; it is opposite in sense.",
+    "'Empty' means containing nothing."
+   ]
+  },
+  {
+   "id": "eq-2",
+   "lv": "text",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nCommence",
+   "o": [
+    "End",
+    "Begin",
+    "Delay",
+    "Cancel"
+   ],
+   "a": 1,
+   "e": "'Commence' means to start. Its synonym is 'Begin'.",
+   "ml": "Commence എന്നാൽ ആരംഭിക്കുക; അതിനാൽ Begin ആണ് ശരി.",
+   "w": [
+    "'End' means to finish; it is the antonym.",
+    "",
+    "'Delay' means to make late, not to start.",
+    "'Cancel' means to call off."
+   ]
+  },
+  {
+   "id": "eq-3",
+   "lv": "text",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nCourteous",
+   "o": [
+    "Rude",
+    "Shy",
+    "Polite",
+    "Angry"
+   ],
+   "a": 2,
+   "e": "'Courteous' means polite and respectful. 'Polite' is the synonym.",
+   "ml": "Courteous എന്നാൽ മര്യാദയുള്ള; Polite ആണ് സമാനപദം.",
+   "w": [
+    "'Rude' means impolite; it is the antonym.",
+    "'Shy' means nervous with people, not polite.",
+    "",
+    "'Angry' means full of anger."
+   ]
+  },
+  {
+   "id": "eq-4",
+   "lv": "text",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nEnormous",
+   "o": [
+    "Tiny",
+    "Narrow",
+    "Light",
+    "Huge"
+   ],
+   "a": 3,
+   "e": "'Enormous' means very large. 'Huge' has the same meaning.",
+   "ml": "Enormous എന്നാൽ വളരെ വലിയ; Huge എന്നതും അതുതന്നെ.",
+   "w": [
+    "'Tiny' means very small; it is the opposite.",
+    "'Narrow' means not wide.",
+    "'Light' means not heavy.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-5",
+   "lv": "text",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nRapid",
+   "o": [
+    "Swift",
+    "Slow",
+    "Steady",
+    "Late"
+   ],
+   "a": 0,
+   "e": "'Rapid' means very fast. 'Swift' also means fast.",
+   "ml": "Rapid എന്നാൽ വേഗതയേറിയ; Swift എന്നതിനും അതേ അർഥം.",
+   "w": [
+    "",
+    "'Slow' is the opposite of rapid.",
+    "'Steady' means regular and even, not fast.",
+    "'Late' means after the expected time."
+   ]
+  },
+  {
+   "id": "eq-6",
+   "lv": "text",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nAncient",
+   "o": [
+    "Old",
+    "Modern",
+    "Historic",
+    "Aged"
+   ],
+   "a": 1,
+   "e": "'Ancient' means very old. Its opposite is 'Modern' (belonging to the present time).",
+   "ml": "Ancient എന്നാൽ പുരാതനം; വിപരീതം Modern (ആധുനികം).",
+   "w": [
+    "'Old' is a synonym, not an antonym.",
+    "",
+    "'Historic' relates to the past; it is close in meaning.",
+    "'Aged' means old; it is a synonym."
+   ]
+  },
+  {
+   "id": "eq-7",
+   "lv": "text",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nAccept",
+   "o": [
+    "Receive",
+    "Admit",
+    "Reject",
+    "Take"
+   ],
+   "a": 2,
+   "e": "'Accept' means to agree to take. The opposite is 'Reject' (to refuse).",
+   "ml": "Accept എന്നാൽ സ്വീകരിക്കുക; വിപരീതം Reject (നിരസിക്കുക).",
+   "w": [
+    "'Receive' is similar in meaning.",
+    "'Admit' can mean to let in or accept; it is not the opposite.",
+    "",
+    "'Take' is similar in meaning."
+   ]
+  },
+  {
+   "id": "eq-8",
+   "lv": "text",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nVictory",
+   "o": [
+    "Success",
+    "Triumph",
+    "Win",
+    "Defeat"
+   ],
+   "a": 3,
+   "e": "'Victory' means success in a contest. Its opposite is 'Defeat'.",
+   "ml": "Victory എന്നാൽ വിജയം; വിപരീതം Defeat (തോൽവി).",
+   "w": [
+    "'Success' is a synonym.",
+    "'Triumph' is a synonym.",
+    "'Win' is a synonym.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-9",
+   "lv": "text",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nFertile",
+   "o": [
+    "Barren",
+    "Productive",
+    "Rich",
+    "Fruitful"
+   ],
+   "a": 0,
+   "e": "'Fertile' land produces good crops. Land that produces nothing is 'Barren'.",
+   "ml": "Fertile എന്നാൽ ഫലഭൂയിഷ്ഠം; വിപരീതം Barren (തരിശായ).",
+   "w": [
+    "",
+    "'Productive' is a synonym.",
+    "'Rich' (soil) is close in meaning.",
+    "'Fruitful' is a synonym."
+   ]
+  },
+  {
+   "id": "eq-10",
+   "lv": "text",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nTemporary",
+   "o": [
+    "Brief",
+    "Permanent",
+    "Passing",
+    "Short"
+   ],
+   "a": 1,
+   "e": "'Temporary' means lasting for a short time. The opposite is 'Permanent'.",
+   "ml": "Temporary എന്നാൽ താൽക്കാലികം; വിപരീതം Permanent (സ്ഥിരം).",
+   "w": [
+    "'Brief' means short; it is similar.",
+    "",
+    "'Passing' means lasting a short time; it is similar.",
+    "'Short' is similar in meaning."
+   ]
+  },
+  {
+   "id": "eq-11",
+   "lv": "text",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nA piece of cake",
+   "o": [
+    "A sweet dish",
+    "Something very costly",
+    "Something very easy",
+    "A small share"
+   ],
+   "a": 2,
+   "e": "'A piece of cake' is an idiom for a task that is very easy to do.",
+   "ml": "A piece of cake എന്നാൽ വളരെ എളുപ്പമുള്ള കാര്യം.",
+   "w": [
+    "This is the literal meaning, not the idiom.",
+    "The idiom has nothing to do with cost.",
+    "",
+    "The idiom does not mean a share of something."
+   ]
+  },
+  {
+   "id": "eq-12",
+   "lv": "text",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nOnce in a blue moon",
+   "o": [
+    "Every night",
+    "On a full-moon day",
+    "Very often",
+    "Very rarely"
+   ],
+   "a": 3,
+   "e": "'Once in a blue moon' means very rarely.",
+   "ml": "Once in a blue moon എന്നാൽ വല്ലപ്പോഴും മാത്രം.",
+   "w": [
+    "It means rarely, not every night.",
+    "This is a literal reading of 'moon'.",
+    "'Very often' is the opposite of the idiom.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-13",
+   "lv": "text",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nUnder the weather",
+   "o": [
+    "Slightly unwell",
+    "Out in the rain",
+    "Very happy",
+    "Worried about the weather"
+   ],
+   "a": 0,
+   "e": "'Under the weather' means feeling slightly ill.",
+   "ml": "Under the weather എന്നാൽ അൽപം സുഖമില്ലാതിരിക്കുക.",
+   "w": [
+    "",
+    "This is a literal reading.",
+    "The idiom is about being ill, not happy.",
+    "The idiom is not about the weather itself."
+   ]
+  },
+  {
+   "id": "eq-14",
+   "lv": "text",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nBurn the midnight oil",
+   "o": [
+    "Waste fuel",
+    "Work or study late into the night",
+    "Cook food late at night",
+    "Go to bed early"
+   ],
+   "a": 1,
+   "e": "'Burn the midnight oil' means to work or study late into the night.",
+   "ml": "രാത്രി ഉറക്കമൊഴിച്ച് പഠിക്കുക / ജോലി ചെയ്യുക എന്നാണ് അർഥം.",
+   "w": [
+    "This is a literal reading of 'burn oil'.",
+    "",
+    "The idiom is about working, not cooking.",
+    "It is the opposite of staying up late."
+   ]
+  },
+  {
+   "id": "eq-15",
+   "lv": "text",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who does not believe in God",
+   "o": [
+    "Theist",
+    "Pilgrim",
+    "Atheist",
+    "Priest"
+   ],
+   "a": 2,
+   "e": "An 'Atheist' is a person who does not believe in God.",
+   "ml": "ദൈവത്തിൽ വിശ്വസിക്കാത്തയാൾ Atheist (നിരീശ്വരവാദി).",
+   "w": [
+    "A 'Theist' believes in God.",
+    "A 'Pilgrim' travels to a holy place.",
+    "",
+    "A 'Priest' performs religious duties."
+   ]
+  },
+  {
+   "id": "eq-16",
+   "lv": "text",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nThe story of a person's life written by that person",
+   "o": [
+    "Biography",
+    "Diary",
+    "Novel",
+    "Autobiography"
+   ],
+   "a": 3,
+   "e": "A life story written by the person himself or herself is an 'Autobiography'.",
+   "ml": "സ്വന്തം ജീവിതകഥ സ്വയം എഴുതുന്നത് Autobiography (ആത്മകഥ).",
+   "w": [
+    "A 'Biography' is written by someone else.",
+    "A 'Diary' is a daily personal record, not a life story.",
+    "A 'Novel' is a made-up story.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-17",
+   "lv": "text",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who cannot read or write",
+   "o": [
+    "Illiterate",
+    "Ignorant",
+    "Innocent",
+    "Literate"
+   ],
+   "a": 0,
+   "e": "A person who cannot read or write is 'Illiterate'.",
+   "ml": "എഴുതാനും വായിക്കാനും അറിയാത്തയാൾ Illiterate.",
+   "w": [
+    "",
+    "'Ignorant' means lacking knowledge in general, not unable to read.",
+    "'Innocent' means not guilty.",
+    "'Literate' means able to read and write."
+   ]
+  },
+  {
+   "id": "eq-18",
+   "lv": "text",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who travels on foot",
+   "o": [
+    "Passenger",
+    "Pedestrian",
+    "Driver",
+    "Tourist"
+   ],
+   "a": 1,
+   "e": "A person walking on the road is a 'Pedestrian'.",
+   "ml": "നടന്നു യാത്ര ചെയ്യുന്നയാൾ Pedestrian.",
+   "w": [
+    "A 'Passenger' travels in a vehicle.",
+    "",
+    "A 'Driver' drives a vehicle.",
+    "A 'Tourist' travels for pleasure, by any means."
+   ]
+  },
+  {
+   "id": "eq-19",
+   "lv": "text",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Neccessary",
+    "Necesary",
+    "Necessary",
+    "Nesessary"
+   ],
+   "a": 2,
+   "e": "The correct spelling is 'Necessary': one 'c' and double 's'.",
+   "ml": "ശരിയായ സ്പെല്ലിംഗ് Necessary: ഒരു c, രണ്ട് s.",
+   "w": [
+    "It has only one 'c'.",
+    "It needs double 's'.",
+    "",
+    "The first 's' sound is written with 'c'."
+   ]
+  },
+  {
+   "id": "eq-20",
+   "lv": "text",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Seperate",
+    "Separete",
+    "Saparate",
+    "Separate"
+   ],
+   "a": 3,
+   "e": "The correct spelling is 'Separate' (s-e-p-a-r-a-t-e).",
+   "ml": "ശരിയായത് Separate; 'par' ആണ്, 'per' അല്ല.",
+   "w": [
+    "The second letter group is 'par', not 'per'.",
+    "The ending is '-rate', not '-rete'.",
+    "The first vowel is 'e', not 'a'.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-21",
+   "lv": "text",
+   "t": "Spelling",
+   "q": "Select the INCORRECTLY spelt word.",
+   "o": [
+    "Recieve",
+    "Believe",
+    "Achieve",
+    "Piece"
+   ],
+   "a": 0,
+   "e": "'Recieve' is wrong; the correct spelling is 'Receive'. Rule: 'i' before 'e', except after 'c'.",
+   "ml": "c കഴിഞ്ഞാൽ ei വരും; അതിനാൽ Receive ശരി, Recieve തെറ്റ്.",
+   "w": [
+    "",
+    "'Believe' is spelt correctly.",
+    "'Achieve' is spelt correctly.",
+    "'Piece' is spelt correctly."
+   ]
+  },
+  {
+   "id": "eq-22",
+   "lv": "text",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Goverment",
+    "Government",
+    "Governmant",
+    "Govenment"
+   ],
+   "a": 1,
+   "e": "The correct spelling is 'Government' — 'govern' + 'ment'.",
+   "ml": "Govern + ment = Government; n വിട്ടുപോകരുത്.",
+   "w": [
+    "The 'n' of 'govern' is missing.",
+    "",
+    "The ending is '-ment', not '-mant'.",
+    "The 'r' of 'govern' is missing."
+   ]
+  },
+  {
+   "id": "eq-23",
+   "lv": "text",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nShe has been living in Kottayam ____ 2015.",
+   "o": [
+    "for",
+    "from",
+    "since",
+    "by"
+   ],
+   "a": 2,
+   "e": "With the perfect continuous tense, 'since' is used before a point of time (2015); 'for' is used before a period (five years).",
+   "ml": "ഒരു നിശ്ചിത സമയം (2015) മുതൽ എന്ന് പറയാൻ since ഉപയോഗിക്കുന്നു.",
+   "w": [
+    "'For' is used with a length of time, e.g. 'for ten years'.",
+    "'From' is not used with the perfect tense in this way.",
+    "",
+    "'By' means 'not later than', which does not fit."
+   ]
+  },
+  {
+   "id": "eq-24",
+   "lv": "text",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nHe is ____ honest man.",
+   "o": [
+    "a",
+    "some",
+    "many",
+    "an"
+   ],
+   "a": 3,
+   "e": "'Honest' begins with a vowel sound (the 'h' is silent), so the article 'an' is used.",
+   "ml": "Honest-ൽ h ഉച്ചരിക്കില്ല; സ്വരശബ്ദം വരുന്നതിനാൽ an.",
+   "w": [
+    "'A' is used before a consonant sound; 'honest' starts with a vowel sound.",
+    "'Some' is not used before a singular countable noun like this.",
+    "'Many' needs a plural noun.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-25",
+   "lv": "text",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nThe sun ____ in the east.",
+   "o": [
+    "rises",
+    "rise",
+    "rising",
+    "risen"
+   ],
+   "a": 0,
+   "e": "Universal truths take the simple present tense. With a singular subject ('The sun'), the verb takes '-s': 'rises'.",
+   "ml": "എല്ലായ്പ്പോഴും സത്യമായ കാര്യത്തിന് simple present; singular subject ആയതിനാൽ rises.",
+   "w": [
+    "",
+    "A singular subject needs 'rises', not 'rise'.",
+    "'Rising' needs a helping verb such as 'is'.",
+    "'Risen' needs 'has' or 'had'."
+   ]
+  },
+  {
+   "id": "eq-26",
+   "lv": "text",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nI am fond ____ music.",
+   "o": [
+    "with",
+    "of",
+    "for",
+    "about"
+   ],
+   "a": 1,
+   "e": "The adjective 'fond' always takes the preposition 'of'.",
+   "ml": "Fond കഴിഞ്ഞാൽ എപ്പോഴും of വരും.",
+   "w": [
+    "'Fond with' is not correct English.",
+    "",
+    "'Fond for' is not correct English.",
+    "'Fond about' is not correct English."
+   ]
+  },
+  {
+   "id": "eq-27",
+   "lv": "text",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nIf it rains, we ____ at home.",
+   "o": [
+    "stayed",
+    "would stay",
+    "will stay",
+    "had stayed"
+   ],
+   "a": 2,
+   "e": "First conditional: If + simple present, will + base verb. So 'will stay'.",
+   "ml": "If + present tense വന്നാൽ മറുഭാഗത്ത് will + verb.",
+   "w": [
+    "Past tense does not match 'If it rains'.",
+    "'Would stay' goes with 'If it rained'.",
+    "",
+    "'Had stayed' is used in the third conditional."
+   ]
+  },
+  {
+   "id": "eq-28",
+   "lv": "text",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nHe do not like to play cricket in the evening.",
+   "o": [
+    "He do not",
+    "like to",
+    "play cricket",
+    "in the evening."
+   ],
+   "a": 0,
+   "e": "With the third-person singular subject 'He', the helping verb is 'does': 'He does not like...'.",
+   "ml": "He പോലെയുള്ള singular subject-ന് does വേണം, do അല്ല.",
+   "w": [
+    "",
+    "This segment is correct.",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-29",
+   "lv": "text",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nMy father go to the office every day by bus.",
+   "o": [
+    "My father",
+    "go to the office",
+    "every day",
+    "by bus."
+   ],
+   "a": 1,
+   "e": "'My father' is third-person singular, so the verb must be 'goes'.",
+   "ml": "My father singular ആയതിനാൽ goes വേണം.",
+   "w": [
+    "This segment is correct.",
+    "",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-30",
+   "lv": "text",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nWe have been waiting here for two hours, but no bus came yet.",
+   "o": [
+    "We have been",
+    "waiting here",
+    "for two hours, but",
+    "no bus came yet."
+   ],
+   "a": 3,
+   "e": "'Yet' is used with the present perfect tense: 'no bus has come yet'.",
+   "ml": "yet ഉള്ളപ്പോൾ present perfect (has come) ഉപയോഗിക്കണം.",
+   "w": [
+    "This segment is correct.",
+    "This segment is correct.",
+    "This segment is correct.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-31",
+   "lv": "text",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nShe is one of the best singer in our school.",
+   "o": [
+    "She is one of",
+    "the best singer",
+    "in our",
+    "school."
+   ],
+   "a": 1,
+   "e": "After 'one of the', the noun must be plural: 'one of the best singers'.",
+   "ml": "one of the കഴിഞ്ഞ് plural noun വേണം: singers.",
+   "w": [
+    "This segment is correct.",
+    "",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-32",
+   "lv": "text",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nNeither of the two boys were present in class today.",
+   "o": [
+    "Neither of",
+    "the two boys",
+    "were present",
+    "in class today."
+   ],
+   "a": 2,
+   "e": "'Neither of' takes a singular verb: 'Neither of the two boys was present'.",
+   "ml": "Neither of കൂടെ singular verb (was) വേണം.",
+   "w": [
+    "This segment is correct.",
+    "This segment is correct.",
+    "",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-33",
+   "lv": "text",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nHe [did not went] to school yesterday.",
+   "o": [
+    "did not go",
+    "does not go",
+    "had not went",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "After 'did', the base form of the verb is used: 'did not go'.",
+   "ml": "did കഴിഞ്ഞാൽ verb-ന്റെ base form (go) വരണം.",
+   "w": [
+    "",
+    "'Does' is present tense, but 'yesterday' needs the past.",
+    "'Went' cannot follow 'had'; it should be 'gone'.",
+    "The original 'did not went' is wrong."
+   ]
+  },
+  {
+   "id": "eq-34",
+   "lv": "text",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nI [am knowing] the answer.",
+   "o": [
+    "know",
+    "knows",
+    "have knowing",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "'Know' is a stative verb and is not normally used in the continuous tense. So: 'I know the answer'.",
+   "ml": "know പോലുള്ള verb-കൾ continuous tense-ൽ (ing) ഉപയോഗിക്കാറില്ല.",
+   "w": [
+    "",
+    "With 'I', the verb is 'know', not 'knows'.",
+    "'Have knowing' is not correct English.",
+    "'Am knowing' is wrong because 'know' is a stative verb."
+   ]
+  },
+  {
+   "id": "eq-35",
+   "lv": "text",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nThe teacher asked us [to be quiet].",
+   "o": [
+    "being quiet",
+    "to quiet",
+    "for be quiet",
+    "No improvement"
+   ],
+   "a": 3,
+   "e": "'Ask someone to do something' is correct, so 'asked us to be quiet' needs no change.",
+   "ml": "asked us to be quiet ശരിയാണ്; മാറ്റം വേണ്ട.",
+   "w": [
+    "'Asked us being quiet' is not correct English.",
+    "'Quiet' here is an adjective; it needs 'be'.",
+    "'For be' is not correct English.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-36",
+   "lv": "text",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nShe [is working] here since 2020.",
+   "o": [
+    "was working",
+    "works",
+    "has been working",
+    "No improvement"
+   ],
+   "a": 2,
+   "e": "An action that started in the past and is still going on, with 'since', takes the present perfect continuous: 'has been working'.",
+   "ml": "since കൂടെ തുടരുന്ന പ്രവൃത്തിക്ക് has been working ഉപയോഗിക്കണം.",
+   "w": [
+    "'Was working' does not show that the action is still going on.",
+    "Simple present is not used with 'since'.",
+    "",
+    "'Is working' cannot be used with 'since 2020'."
+   ]
+  },
+  {
+   "id": "eq-37",
+   "lv": "text",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in passive voice.\nRavi wrote a letter.",
+   "o": [
+    "A letter was written by Ravi.",
+    "A letter is written by Ravi.",
+    "A letter was wrote by Ravi.",
+    "A letter has been written by Ravi."
+   ],
+   "a": 0,
+   "e": "Simple past active becomes 'was/were + past participle' in the passive: 'A letter was written by Ravi.'",
+   "ml": "Simple past-ന്റെ passive: was/were + V3 (written).",
+   "w": [
+    "",
+    "'Is written' is present tense; the original is past.",
+    "The past participle is 'written', not 'wrote'.",
+    "'Has been written' is present perfect; the tense has changed."
+   ]
+  },
+  {
+   "id": "eq-38",
+   "lv": "text",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in passive voice.\nThe cat is chasing the mouse.",
+   "o": [
+    "The mouse is chased by the cat.",
+    "The mouse was being chased by the cat.",
+    "The mouse has been chased by the cat.",
+    "The mouse is being chased by the cat."
+   ],
+   "a": 3,
+   "e": "Present continuous active becomes 'is/am/are + being + past participle': 'The mouse is being chased by the cat.'",
+   "ml": "Present continuous-ന്റെ passive: is + being + V3.",
+   "w": [
+    "'Is chased' is simple present; 'being' is missing.",
+    "'Was being' changes the tense to past.",
+    "'Has been chased' is present perfect.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-39",
+   "lv": "text",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in indirect speech.\nHe said, \"I am tired.\"",
+   "o": [
+    "He said that I was tired.",
+    "He told that he was tired.",
+    "He said that he was tired.",
+    "He said that he had been tired."
+   ],
+   "a": 2,
+   "e": "When the reporting verb is past ('said'), 'am' changes to 'was' and 'I' changes to 'he' (the speaker).",
+   "ml": "said past ആയതിനാൽ am → was, I → he എന്ന് മാറും.",
+   "w": [
+    "'I' must change to 'he', the person who spoke.",
+    "'Told' needs an object (told me / told us).",
+    "",
+    "'Am' changes to 'was', not 'had been'."
+   ]
+  },
+  {
+   "id": "eq-40",
+   "lv": "text",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in indirect speech.\nThe teacher said to me, \"Sit down.\"",
+   "o": [
+    "The teacher said me to sit down.",
+    "The teacher told me that I sit down.",
+    "The teacher told to me to sit down.",
+    "The teacher told me to sit down."
+   ],
+   "a": 3,
+   "e": "An order in direct speech is reported with 'told/ordered' + object + 'to' + verb: 'The teacher told me to sit down.'",
+   "ml": "ആജ്ഞ indirect ആക്കുമ്പോൾ told + object + to + verb.",
+   "w": [
+    "'Said me' is wrong; 'said' does not take a direct object like this.",
+    "An order is not reported with 'that'.",
+    "'Told' takes an object directly, without 'to'.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-41",
+   "lv": "text",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. He bought a ticket and got into the train.\nQ. Ramu wanted to visit his grandmother in Thrissur.\nR. When he reached Thrissur, his grandmother was waiting at the station.\nS. So he went to the railway station early in the morning.",
+   "o": [
+    "QSPR",
+    "SQPR",
+    "QPSR",
+    "PSQR"
+   ],
+   "a": 0,
+   "e": "Q introduces Ramu and his wish. S ('So he went to the station') follows from it. P (bought a ticket, got into the train) comes next, and R (reached Thrissur) ends the story.",
+   "ml": "Q-ൽ കഥ തുടങ്ങുന്നു, S-ൽ സ്റ്റേഷനിൽ പോകുന്നു, P-ൽ ടിക്കറ്റ് എടുക്കുന്നു, R-ൽ എത്തുന്നു.",
+   "w": [
+    "",
+    "S begins with 'So he', which needs Q before it.",
+    "He must go to the station (S) before buying a ticket (P).",
+    "P cannot open the paragraph; 'He' is not yet introduced."
+   ]
+  },
+  {
+   "id": "eq-42",
+   "lv": "text",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. It is the largest living bird in the world.\nQ. The ostrich is found in Africa.\nR. However, it can run very fast.\nS. But despite its size, it cannot fly.",
+   "o": [
+    "PQSR",
+    "QPSR",
+    "QSPR",
+    "SRQP"
+   ],
+   "a": 1,
+   "e": "Q names the ostrich. P ('It is the largest') describes it. S ('despite its size, it cannot fly') follows P's mention of size. R ('However, it can run') contrasts with S.",
+   "ml": "Q-ൽ ഒട്ടകപ്പക്ഷി, P-ൽ വലിപ്പം, S-ൽ പറക്കില്ല, R-ൽ എന്നാൽ വേഗത്തിൽ ഓടും.",
+   "w": [
+    "P starts with 'It', so the ostrich must be named first (Q).",
+    "",
+    "S's 'despite its size' needs P (size) before it.",
+    "S and R need the ostrich to be introduced first."
+   ]
+  },
+  {
+   "id": "eq-43",
+   "lv": "text",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. Once the fields are full, the farmers start planting rice.\nQ. Every year, the monsoon reaches Kerala in early June.\nR. It brings heavy rain to the whole state.\nS. The dry paddy fields slowly fill with water.",
+   "o": [
+    "QSRP",
+    "RQSP",
+    "QRSP",
+    "QRPS"
+   ],
+   "a": 2,
+   "e": "Q introduces the monsoon; R ('It brings heavy rain') refers to it; S says the fields fill with water; P says that once they are full, planting starts.",
+   "ml": "മൺസൂൺ → മഴ → പാടം നിറയുന്നു → നടീൽ തുടങ്ങുന്നു എന്ന ക്രമം.",
+   "w": [
+    "The rain (R) must come before the fields fill (S).",
+    "R starts with 'It', which needs Q first.",
+    "",
+    "P ('once the fields are full') must come after S."
+   ]
+  },
+  {
+   "id": "eq-44",
+   "lv": "text",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nKerala is known as 'God's Own Country'. Every year, thousands of tourists ____ the state to enjoy its backwaters, beaches and hill stations.",
+   "o": [
+    "visits",
+    "visiting",
+    "visitor",
+    "visit"
+   ],
+   "a": 3,
+   "e": "The subject 'thousands of tourists' is plural and the passage is in the present tense, so the plural verb 'visit' is correct.",
+   "ml": "tourists plural ആയതിനാൽ visit (s ഇല്ലാതെ) വേണം.",
+   "w": [
+    "'Visits' goes with a singular subject.",
+    "'Visiting' needs a helping verb such as 'are'.",
+    "'Visitor' is a noun, but a verb is needed.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-45",
+   "lv": "text",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nWater is very important for all living things. We cannot live ____ water. So we must not waste it.",
+   "o": [
+    "without",
+    "with",
+    "within",
+    "beside"
+   ],
+   "a": 0,
+   "e": "The sense is that life is impossible if there is no water, so 'without' is correct.",
+   "ml": "വെള്ളമില്ലാതെ ജീവിക്കാനാവില്ല എന്ന അർഥത്തിൽ without.",
+   "w": [
+    "",
+    "'We cannot live with water' gives the wrong meaning.",
+    "'Within' means inside; it does not fit.",
+    "'Beside' means next to; it does not fit."
+   ]
+  },
+  {
+   "id": "eq-46",
+   "lv": "text",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nOur school library is a quiet place. Students go there to read books and newspapers. Everyone must speak in a low ____ inside the library.",
+   "o": [
+    "noise",
+    "voice",
+    "word",
+    "song"
+   ],
+   "a": 1,
+   "e": "'Speak in a low voice' is the correct phrase, and it fits a quiet library.",
+   "ml": "Speak in a low voice = പതുക്കെ സംസാരിക്കുക.",
+   "w": [
+    "'Speak in a low noise' is not a correct phrase.",
+    "",
+    "'Speak in a low word' is not a correct phrase.",
+    "'Speak in a low song' does not make sense."
+   ]
+  },
+  {
+   "id": "eq-47",
+   "lv": "text",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nPlease put the books over ____.",
+   "o": [
+    "their",
+    "they're",
+    "there",
+    "theirs"
+   ],
+   "a": 2,
+   "e": "'There' refers to a place. 'Their' shows possession, 'they're' means 'they are', and 'theirs' means 'belonging to them'.",
+   "ml": "സ്ഥലം സൂചിപ്പിക്കാൻ there (അവിടെ).",
+   "w": [
+    "'Their' means 'belonging to them'.",
+    "'They're' means 'they are'.",
+    "",
+    "'Theirs' is a possessive pronoun."
+   ]
+  },
+  {
+   "id": "eq-48",
+   "lv": "text",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nThe noise did not ____ his studies.",
+   "o": [
+    "effect",
+    "effort",
+    "afford",
+    "affect"
+   ],
+   "a": 3,
+   "e": "'Affect' is a verb meaning 'to influence'. 'Effect' is usually a noun meaning 'result'.",
+   "ml": "സ്വാധീനിക്കുക എന്ന verb affect; effect സാധാരണ noun (ഫലം).",
+   "w": [
+    "'Effect' is usually a noun; as a verb it means 'to bring about'.",
+    "'Effort' is a noun meaning 'hard work'.",
+    "'Afford' means to have enough money for.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-49",
+   "lv": "text",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nI like tea more ____ coffee.",
+   "o": [
+    "than",
+    "then",
+    "that",
+    "them"
+   ],
+   "a": 0,
+   "e": "'Than' is used for comparison. 'Then' means 'after that' or 'at that time'.",
+   "ml": "താരതമ്യത്തിന് than; then എന്നാൽ പിന്നെ/അപ്പോൾ.",
+   "w": [
+    "",
+    "'Then' refers to time, not comparison.",
+    "'That' does not show comparison.",
+    "'Them' is a pronoun."
+   ]
+  },
+  {
+   "id": "eq-50",
+   "lv": "text",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nDo not ____ your keys again.",
+   "o": [
+    "loose",
+    "lose",
+    "loss",
+    "lost"
+   ],
+   "a": 1,
+   "e": "'Lose' is a verb meaning 'to be unable to find'. 'Loose' is an adjective meaning 'not tight'.",
+   "ml": "നഷ്ടപ്പെടുത്തുക എന്ന verb lose; loose എന്നാൽ അയഞ്ഞ.",
+   "w": [
+    "'Loose' means 'not tight'.",
+    "",
+    "'Loss' is a noun.",
+    "After 'Do not', the base form is needed, not 'lost'."
+   ]
+  },
+  {
+   "id": "eq-51",
+   "lv": "ssc",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nCandid",
+   "o": [
+    "Secretive",
+    "Rude",
+    "Timid",
+    "Frank"
+   ],
+   "a": 3,
+   "e": "'Candid' means truthful and straightforward. 'Frank' has the same meaning.",
+   "ml": "Candid എന്നാൽ തുറന്നുപറയുന്ന; Frank എന്നതും അതുതന്നെ.",
+   "w": [
+    "'Secretive' means hiding things; it is opposite in sense.",
+    "'Rude' means impolite; a candid person need not be rude.",
+    "'Timid' means shy and fearful.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-52",
+   "lv": "ssc",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nMeagre",
+   "o": [
+    "Ample",
+    "Scanty",
+    "Huge",
+    "Rich"
+   ],
+   "a": 1,
+   "e": "'Meagre' means very small in amount. 'Scanty' means the same.",
+   "ml": "Meagre എന്നാൽ തുച്ഛമായ; Scanty എന്നതിനും അതേ അർഥം.",
+   "w": [
+    "'Ample' means more than enough; it is the antonym.",
+    "",
+    "'Huge' means very large.",
+    "'Rich' means plentiful or wealthy."
+   ]
+  },
+  {
+   "id": "eq-53",
+   "lv": "ssc",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nBenevolent",
+   "o": [
+    "Cruel",
+    "Wealthy",
+    "Kind",
+    "Greedy"
+   ],
+   "a": 2,
+   "e": "'Benevolent' means kind and wishing good to others. 'Kind' is the synonym.",
+   "ml": "Benevolent എന്നാൽ ദയാലുവായ; Kind ആണ് ശരി.",
+   "w": [
+    "'Cruel' is the opposite.",
+    "'Wealthy' means rich, not kind.",
+    "",
+    "'Greedy' is opposite in sense."
+   ]
+  },
+  {
+   "id": "eq-54",
+   "lv": "ssc",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nMitigate",
+   "o": [
+    "Aggravate",
+    "Intensify",
+    "Ignore",
+    "Alleviate"
+   ],
+   "a": 3,
+   "e": "'Mitigate' means to make less severe. 'Alleviate' has the same meaning.",
+   "ml": "Mitigate എന്നാൽ ലഘൂകരിക്കുക; Alleviate എന്നതും അതുതന്നെ.",
+   "w": [
+    "'Aggravate' means to make worse; it is the antonym.",
+    "'Intensify' means to make stronger; it is opposite.",
+    "'Ignore' means to pay no attention.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-55",
+   "lv": "ssc",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nObstinate",
+   "o": [
+    "Stubborn",
+    "Flexible",
+    "Obedient",
+    "Gentle"
+   ],
+   "a": 0,
+   "e": "'Obstinate' means refusing to change one's mind. 'Stubborn' is the synonym.",
+   "ml": "Obstinate എന്നാൽ പിടിവാശിയുള്ള; Stubborn ആണ് സമാനപദം.",
+   "w": [
+    "",
+    "'Flexible' means ready to change; it is the antonym.",
+    "'Obedient' means willing to obey; it is opposite in sense.",
+    "'Gentle' means mild and kind."
+   ]
+  },
+  {
+   "id": "eq-56",
+   "lv": "ssc",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nFeeble",
+   "o": [
+    "Weak",
+    "Robust",
+    "Frail",
+    "Delicate"
+   ],
+   "a": 1,
+   "e": "'Feeble' means very weak. Its opposite is 'Robust' (strong and healthy).",
+   "ml": "Feeble എന്നാൽ ദുർബലം; വിപരീതം Robust (ശക്തമായ).",
+   "w": [
+    "'Weak' is a synonym.",
+    "",
+    "'Frail' is a synonym.",
+    "'Delicate' is close in meaning."
+   ]
+  },
+  {
+   "id": "eq-57",
+   "lv": "ssc",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nLethargic",
+   "o": [
+    "Sluggish",
+    "Lazy",
+    "Energetic",
+    "Dull"
+   ],
+   "a": 2,
+   "e": "'Lethargic' means lacking energy. Its opposite is 'Energetic'.",
+   "ml": "Lethargic എന്നാൽ ഉന്മേഷമില്ലാത്ത; വിപരീതം Energetic.",
+   "w": [
+    "'Sluggish' is a synonym.",
+    "'Lazy' is close in meaning.",
+    "",
+    "'Dull' is close in meaning."
+   ]
+  },
+  {
+   "id": "eq-58",
+   "lv": "ssc",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nConceal",
+   "o": [
+    "Hide",
+    "Cover",
+    "Mask",
+    "Reveal"
+   ],
+   "a": 3,
+   "e": "'Conceal' means to hide. Its opposite is 'Reveal' (to make known).",
+   "ml": "Conceal എന്നാൽ മറയ്ക്കുക; വിപരീതം Reveal (വെളിപ്പെടുത്തുക).",
+   "w": [
+    "'Hide' is a synonym.",
+    "'Cover' is similar in meaning.",
+    "'Mask' is similar in meaning.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-59",
+   "lv": "ssc",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nFrugal",
+   "o": [
+    "Extravagant",
+    "Thrifty",
+    "Economical",
+    "Careful"
+   ],
+   "a": 0,
+   "e": "'Frugal' means careful in spending. Its opposite is 'Extravagant' (spending too much).",
+   "ml": "Frugal എന്നാൽ മിതവ്യയം; വിപരീതം Extravagant (ധൂർത്തുള്ള).",
+   "w": [
+    "",
+    "'Thrifty' is a synonym.",
+    "'Economical' is a synonym.",
+    "'Careful' is close in meaning."
+   ]
+  },
+  {
+   "id": "eq-60",
+   "lv": "ssc",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nAdversity",
+   "o": [
+    "Misfortune",
+    "Prosperity",
+    "Hardship",
+    "Calamity"
+   ],
+   "a": 1,
+   "e": "'Adversity' means a difficult or unlucky situation. Its opposite is 'Prosperity' (success and good fortune).",
+   "ml": "Adversity എന്നാൽ കഷ്ടകാലം; വിപരീതം Prosperity (ഐശ്വര്യം).",
+   "w": [
+    "'Misfortune' is a synonym.",
+    "",
+    "'Hardship' is a synonym.",
+    "'Calamity' is close in meaning."
+   ]
+  },
+  {
+   "id": "eq-61",
+   "lv": "ssc",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nA bolt from the blue",
+   "o": [
+    "A flash of lightning",
+    "A blue-coloured object",
+    "A complete surprise",
+    "A planned event"
+   ],
+   "a": 2,
+   "e": "'A bolt from the blue' is a sudden, unexpected event, usually a shock.",
+   "ml": "A bolt from the blue എന്നാൽ തീരെ പ്രതീക്ഷിക്കാത്ത സംഭവം.",
+   "w": [
+    "This is the literal meaning.",
+    "This is a literal reading of 'blue'.",
+    "",
+    "A planned event is expected; the idiom means unexpected."
+   ]
+  },
+  {
+   "id": "eq-62",
+   "lv": "ssc",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nAt the eleventh hour",
+   "o": [
+    "At 11 o'clock",
+    "Very early",
+    "After the deadline",
+    "At the last moment"
+   ],
+   "a": 3,
+   "e": "'At the eleventh hour' means at the last possible moment.",
+   "ml": "At the eleventh hour എന്നാൽ അവസാന നിമിഷം.",
+   "w": [
+    "This is the literal meaning.",
+    "It means late, not early.",
+    "It means just before the deadline, not after it.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-63",
+   "lv": "ssc",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nBury the hatchet",
+   "o": [
+    "To make peace",
+    "To hide a weapon",
+    "To start a fight",
+    "To dig a grave"
+   ],
+   "a": 0,
+   "e": "'Bury the hatchet' means to end a quarrel and become friendly again.",
+   "ml": "Bury the hatchet എന്നാൽ പിണക്കം മറന്ന് രമ്യതയിലാവുക.",
+   "w": [
+    "",
+    "This is a literal reading.",
+    "It is the opposite of the idiom.",
+    "This is a literal reading of 'bury'."
+   ]
+  },
+  {
+   "id": "eq-64",
+   "lv": "ssc",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nTurn a deaf ear",
+   "o": [
+    "To become deaf",
+    "To refuse to listen",
+    "To listen carefully",
+    "To speak softly"
+   ],
+   "a": 1,
+   "e": "'Turn a deaf ear' means to ignore what someone says.",
+   "ml": "Turn a deaf ear എന്നാൽ കേട്ടില്ലെന്ന് നടിക്കുക.",
+   "w": [
+    "This is the literal meaning.",
+    "",
+    "It is the opposite of the idiom.",
+    "The idiom is about listening, not speaking."
+   ]
+  },
+  {
+   "id": "eq-65",
+   "lv": "ssc",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nOne who knows everything",
+   "o": [
+    "Omnipotent",
+    "Omnipresent",
+    "Omniscient",
+    "Optimist"
+   ],
+   "a": 2,
+   "e": "'Omniscient' means knowing everything ('omni' = all, 'scient' = knowing).",
+   "ml": "എല്ലാം അറിയുന്നയാൾ Omniscient (സർവജ്ഞൻ).",
+   "w": [
+    "'Omnipotent' means all-powerful.",
+    "'Omnipresent' means present everywhere.",
+    "",
+    "An 'Optimist' expects good things."
+   ]
+  },
+  {
+   "id": "eq-66",
+   "lv": "ssc",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who does something for pleasure and not as a profession",
+   "o": [
+    "Professional",
+    "Expert",
+    "Veteran",
+    "Amateur"
+   ],
+   "a": 3,
+   "e": "An 'Amateur' does an activity for pleasure, not for money or as a job.",
+   "ml": "ജോലിയായല്ല, ഇഷ്ടത്തിനായി ചെയ്യുന്നയാൾ Amateur.",
+   "w": [
+    "A 'Professional' does it as a paid job.",
+    "An 'Expert' has great skill; it says nothing about pleasure.",
+    "A 'Veteran' has long experience.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-67",
+   "lv": "ssc",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nIncapable of making mistakes",
+   "o": [
+    "Infallible",
+    "Invincible",
+    "Inevitable",
+    "Indelible"
+   ],
+   "a": 0,
+   "e": "'Infallible' means never wrong or never making mistakes.",
+   "ml": "തെറ്റുപറ്റാത്ത എന്നതിന് Infallible.",
+   "w": [
+    "",
+    "'Invincible' means impossible to defeat.",
+    "'Inevitable' means certain to happen.",
+    "'Indelible' means impossible to remove or erase."
+   ]
+  },
+  {
+   "id": "eq-68",
+   "lv": "ssc",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who is unable to pay debts",
+   "o": [
+    "Creditor",
+    "Insolvent",
+    "Miser",
+    "Solvent"
+   ],
+   "a": 1,
+   "e": "A person or firm unable to pay debts is 'Insolvent'.",
+   "ml": "കടം വീട്ടാൻ കഴിയാത്തയാൾ Insolvent (പാപ്പർ).",
+   "w": [
+    "A 'Creditor' is the one who lends money.",
+    "",
+    "A 'Miser' hates spending money.",
+    "'Solvent' means able to pay debts; it is the opposite."
+   ]
+  },
+  {
+   "id": "eq-69",
+   "lv": "ssc",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Accomodate",
+    "Acommodate",
+    "Accommodate",
+    "Accommodete"
+   ],
+   "a": 2,
+   "e": "'Accommodate' has double 'c' and double 'm'.",
+   "ml": "Accommodate-ൽ രണ്ട് c, രണ്ട് m.",
+   "w": [
+    "It needs double 'm'.",
+    "It needs double 'c'.",
+    "",
+    "The ending is '-date', not '-dete'."
+   ]
+  },
+  {
+   "id": "eq-70",
+   "lv": "ssc",
+   "t": "Spelling",
+   "q": "Select the INCORRECTLY spelt word.",
+   "o": [
+    "Necessary",
+    "Occasion",
+    "Possession",
+    "Embarass"
+   ],
+   "a": 3,
+   "e": "'Embarass' is wrong; the correct spelling is 'Embarrass', with double 'r' and double 's'.",
+   "ml": "ശരി Embarrass: രണ്ട് r, രണ്ട് s; Embarass തെറ്റ്.",
+   "w": [
+    "'Necessary' is spelt correctly.",
+    "'Occasion' is spelt correctly.",
+    "'Possession' is spelt correctly.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-71",
+   "lv": "ssc",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Committee",
+    "Commitee",
+    "Comittee",
+    "Comitee"
+   ],
+   "a": 0,
+   "e": "'Committee' has double 'm', double 't' and double 'e'.",
+   "ml": "Committee-ൽ mm, tt, ee മൂന്നും ഇരട്ടിക്കും.",
+   "w": [
+    "",
+    "It needs double 't'.",
+    "It needs double 'm'.",
+    "It needs double 'm' and double 't'."
+   ]
+  },
+  {
+   "id": "eq-72",
+   "lv": "ssc",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Concience",
+    "Conscience",
+    "Conscence",
+    "Consience"
+   ],
+   "a": 1,
+   "e": "'Conscience' is 'con' + 'science'.",
+   "ml": "Con + science = Conscience.",
+   "w": [
+    "The 's' of 'science' is missing.",
+    "",
+    "The 'i' of 'science' is missing.",
+    "The 'c' of 'science' is missing."
+   ]
+  },
+  {
+   "id": "eq-73",
+   "lv": "ssc",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nThe train had left before we ____ the station.",
+   "o": [
+    "reach",
+    "have reached",
+    "reached",
+    "will reach"
+   ],
+   "a": 2,
+   "e": "When two past actions are compared, the earlier one takes the past perfect ('had left') and the later one the simple past ('reached').",
+   "ml": "ആദ്യം നടന്നത് had left; പിന്നീട് നടന്നത് simple past (reached).",
+   "w": [
+    "Present tense does not fit a past event.",
+    "Present perfect does not fit with 'had left'.",
+    "",
+    "Future tense does not fit a past event."
+   ]
+  },
+  {
+   "id": "eq-74",
+   "lv": "ssc",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nShe prefers coffee ____ tea.",
+   "o": [
+    "than",
+    "from",
+    "with",
+    "to"
+   ],
+   "a": 3,
+   "e": "The verb 'prefer' takes 'to' when comparing two things: 'prefer A to B'.",
+   "ml": "prefer A to B എന്നാണ് ശരി; than അല്ല.",
+   "w": [
+    "'Prefer' is not followed by 'than' in this pattern.",
+    "'Prefer from' is not correct.",
+    "'Prefer with' is not correct.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-75",
+   "lv": "ssc",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nThe thief was sentenced ____ five years in prison.",
+   "o": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "a": 0,
+   "e": "The correct phrase is 'sentenced to' a punishment.",
+   "ml": "sentenced to എന്നതാണ് ശരിയായ പ്രയോഗം.",
+   "w": [
+    "",
+    "'Sentenced for' is used with the crime (sentenced for theft), not the punishment.",
+    "'Sentenced with' is not correct.",
+    "'Sentenced at' is not correct."
+   ]
+  },
+  {
+   "id": "eq-76",
+   "lv": "ssc",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\n____ Ganga is a holy river.",
+   "o": [
+    "A",
+    "The",
+    "An",
+    "Some"
+   ],
+   "a": 1,
+   "e": "The definite article 'the' is used before the names of rivers.",
+   "ml": "നദികളുടെ പേരിന് മുൻപ് the വരും.",
+   "w": [
+    "'A' is not used before the name of a particular river.",
+    "",
+    "'An' is not used here.",
+    "'Some' cannot be used before a proper noun like this."
+   ]
+  },
+  {
+   "id": "eq-77",
+   "lv": "ssc",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nNo sooner had he reached the station ____ the train left.",
+   "o": [
+    "when",
+    "then",
+    "than",
+    "that"
+   ],
+   "a": 2,
+   "e": "'No sooner' is always followed by 'than'.",
+   "ml": "No sooner കൂടെ എപ്പോഴും than.",
+   "w": [
+    "'When' goes with 'hardly' or 'scarcely', not 'no sooner'.",
+    "'Then' is not used in this structure.",
+    "",
+    "'That' is not used in this structure."
+   ]
+  },
+  {
+   "id": "eq-78",
+   "lv": "ssc",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nEach of the students have submitted the assignment on time.",
+   "o": [
+    "Each of the students",
+    "have submitted",
+    "the assignment",
+    "on time."
+   ],
+   "a": 1,
+   "e": "'Each of' takes a singular verb: 'Each of the students has submitted'.",
+   "ml": "Each of കൂടെ singular verb (has) വേണം.",
+   "w": [
+    "This segment is correct.",
+    "",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-79",
+   "lv": "ssc",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nOne of my friend has gone to Delhi for higher studies.",
+   "o": [
+    "One of my friend",
+    "has gone",
+    "to Delhi",
+    "for higher studies."
+   ],
+   "a": 0,
+   "e": "After 'one of', a plural noun is used: 'One of my friends'.",
+   "ml": "One of കഴിഞ്ഞ് plural noun വേണം: friends.",
+   "w": [
+    "",
+    "This segment is correct.",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-80",
+   "lv": "ssc",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nScarcely had I reached home than it started raining.",
+   "o": [
+    "Scarcely had I",
+    "reached home",
+    "than it",
+    "started raining."
+   ],
+   "a": 2,
+   "e": "'Scarcely' is followed by 'when', not 'than': 'Scarcely had I reached home when it started raining'.",
+   "ml": "Scarcely/Hardly കൂടെ when; than അല്ല.",
+   "w": [
+    "This segment is correct.",
+    "This segment is correct.",
+    "",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-81",
+   "lv": "ssc",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nThe doctor advised him to give up smoking as it was injurious for his health.",
+   "o": [
+    "The doctor advised him",
+    "to give up smoking",
+    "as it was injurious",
+    "for his health."
+   ],
+   "a": 3,
+   "e": "The adjective 'injurious' takes the preposition 'to': 'injurious to his health'.",
+   "ml": "injurious to എന്നാണ് ശരി; for അല്ല.",
+   "w": [
+    "This segment is correct.",
+    "This segment is correct.",
+    "This segment is correct.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-82",
+   "lv": "ssc",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nHe has been working in this company since ten years now.",
+   "o": [
+    "He has been",
+    "working in this company",
+    "since ten years",
+    "now."
+   ],
+   "a": 2,
+   "e": "'For' is used with a period of time: 'for ten years'. 'Since' is used with a point of time.",
+   "ml": "സമയദൈർഘ്യത്തിന് for (for ten years) വേണം.",
+   "w": [
+    "This segment is correct.",
+    "This segment is correct.",
+    "",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-83",
+   "lv": "ssc",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nHe [insisted to go] there alone.",
+   "o": [
+    "insisted for going",
+    "insisted at going",
+    "insisted on going",
+    "No improvement"
+   ],
+   "a": 2,
+   "e": "'Insist' takes 'on' followed by a gerund: 'insisted on going'.",
+   "ml": "insist on + verb-ing എന്നാണ് ശരി.",
+   "w": [
+    "'Insist for' is not correct.",
+    "'Insist at' is not correct.",
+    "",
+    "'Insisted to go' is wrong."
+   ]
+  },
+  {
+   "id": "eq-84",
+   "lv": "ssc",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nI [prefer reading than] watching TV.",
+   "o": [
+    "prefer reading to",
+    "preferred reading than",
+    "prefer read than",
+    "No improvement"
+   ],
+   "a": 0,
+   "e": "With gerunds, 'prefer' takes 'to': 'prefer reading to watching'.",
+   "ml": "prefer X to Y; than ഉപയോഗിക്കില്ല.",
+   "w": [
+    "",
+    "The tense changes and 'than' is still wrong.",
+    "'Prefer read' is wrong and 'than' is still wrong.",
+    "'Prefer ... than' is wrong."
+   ]
+  },
+  {
+   "id": "eq-85",
+   "lv": "ssc",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nHardly [had he left] when it started raining.",
+   "o": [
+    "he had left",
+    "has he left",
+    "he left",
+    "No improvement"
+   ],
+   "a": 3,
+   "e": "After 'Hardly' at the start, the past perfect is inverted: 'Hardly had he left when...'. The sentence is already correct.",
+   "ml": "Hardly തുടക്കത്തിൽ വന്നാൽ had he left എന്ന ക്രമം ശരി; മാറ്റം വേണ്ട.",
+   "w": [
+    "Inversion is needed after 'Hardly'.",
+    "Present perfect does not match 'started'.",
+    "Inversion with past perfect is needed.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-86",
+   "lv": "ssc",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nThe [news are] good.",
+   "o": [
+    "news were",
+    "news is",
+    "new is",
+    "No improvement"
+   ],
+   "a": 1,
+   "e": "'News' looks plural but is an uncountable noun and takes a singular verb: 'The news is good'.",
+   "ml": "News singular ആയി കണക്കാക്കുന്നു; is വേണം.",
+   "w": [
+    "'News' takes a singular verb.",
+    "",
+    "'New' changes the word itself.",
+    "'News are' is wrong."
+   ]
+  },
+  {
+   "id": "eq-87",
+   "lv": "ssc",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in passive voice.\nWho wrote this letter?",
+   "o": [
+    "By whom was this letter written?",
+    "Who was this letter written?",
+    "By whom this letter was written?",
+    "By whom was this letter wrote?"
+   ],
+   "a": 0,
+   "e": "'Who' becomes 'By whom' in the passive, and the question keeps the order 'was + subject + past participle'.",
+   "ml": "Who → By whom; ചോദ്യരൂപം നിലനിർത്തണം: was this letter written?",
+   "w": [
+    "",
+    "'Who' must change to 'By whom'.",
+    "A question needs 'was' before the subject.",
+    "The past participle is 'written', not 'wrote'."
+   ]
+  },
+  {
+   "id": "eq-88",
+   "lv": "ssc",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in passive voice.\nThey are building a new bridge.",
+   "o": [
+    "A new bridge is built by them.",
+    "A new bridge was being built by them.",
+    "A new bridge has been built by them.",
+    "A new bridge is being built by them."
+   ],
+   "a": 3,
+   "e": "Present continuous passive: 'is/are + being + past participle'.",
+   "ml": "Present continuous passive: is being + V3.",
+   "w": [
+    "'Being' is missing; this is simple present.",
+    "'Was' changes the tense to past.",
+    "This is present perfect.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-89",
+   "lv": "ssc",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in indirect speech.\nShe said to me, \"Where do you live?\"",
+   "o": [
+    "She asked me where did I live.",
+    "She said to me where I lived.",
+    "She asked me where I lived.",
+    "She asked me where do you live."
+   ],
+   "a": 2,
+   "e": "In a reported question, 'said to' becomes 'asked', the question becomes a statement (no 'do/did'), 'you' becomes 'I', and the tense goes back to the past.",
+   "ml": "ചോദ്യം indirect ആക്കുമ്പോൾ asked; did ഇല്ലാതെ statement രൂപം: where I lived.",
+   "w": [
+    "A reported question does not keep 'did' and the question order.",
+    "'Said to' must change to 'asked' for a question.",
+    "",
+    "Pronoun and tense are not changed, and the question order is kept."
+   ]
+  },
+  {
+   "id": "eq-90",
+   "lv": "ssc",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in indirect speech.\nThe boy said, \"I have finished my homework.\"",
+   "o": [
+    "The boy said that I had finished my homework.",
+    "The boy said that he finished my homework.",
+    "The boy told that he had finished his homework.",
+    "The boy said that he had finished his homework."
+   ],
+   "a": 3,
+   "e": "With a past reporting verb, present perfect changes to past perfect ('had finished'), and 'I/my' become 'he/his'.",
+   "ml": "have finished → had finished; I, my → he, his.",
+   "w": [
+    "'I' must change to 'he'.",
+    "The tense must be 'had finished' and 'my' must change to 'his'.",
+    "'Told' needs an object (told me / told us).",
+    ""
+   ]
+  },
+  {
+   "id": "eq-91",
+   "lv": "ssc",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. She started saving a small amount from her salary every month.\nQ. Anita wanted to buy a scooter of her own.\nR. After two years, she had enough money to buy it.\nS. However, she did not have enough money at that time.",
+   "o": [
+    "QSPR",
+    "PQSR",
+    "SQPR",
+    "RSQP"
+   ],
+   "a": 0,
+   "e": "Q states the wish; S ('However... not enough money') gives the problem; P gives the solution (saving); R gives the result after two years.",
+   "ml": "ആഗ്രഹം (Q) → പ്രശ്നം (S) → പരിഹാരം (P) → ഫലം (R).",
+   "w": [
+    "",
+    "P uses 'She' before Anita is introduced.",
+    "S begins with 'However', which needs Q before it.",
+    "R cannot come first; 'it' has nothing to refer to."
+   ]
+  },
+  {
+   "id": "eq-92",
+   "lv": "ssc",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. This made travel between cities much faster.\nQ. The first railway line in India was opened in 1853.\nR. It ran between Bombay and Thane.\nS. Since then, the railway network has grown to cover almost the whole country.",
+   "o": [
+    "QPRS",
+    "QRPS",
+    "RQPS",
+    "SQRP"
+   ],
+   "a": 1,
+   "e": "Q introduces the first railway line; R ('It ran between...') describes it; P ('This made travel faster') gives its effect; S ('Since then...') concludes.",
+   "ml": "ആദ്യ റെയിൽവേ (Q) → അതിന്റെ വഴി (R) → ഫലം (P) → പിന്നീടുള്ള വളർച്ച (S).",
+   "w": [
+    "R ('It ran between...') must come right after Q to describe the line.",
+    "",
+    "R begins with 'It', which needs Q first.",
+    "S ('Since then') needs a time already mentioned."
+   ]
+  },
+  {
+   "id": "eq-93",
+   "lv": "ssc",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. He was later known as the 'Missile Man of India'.\nQ. Dr. A. P. J. Abdul Kalam was born in Rameswaram in 1931.\nR. He became the 11th President of India in 2002.\nS. As a young boy, he sold newspapers to help his family.",
+   "o": [
+    "QRSP",
+    "SQPR",
+    "QSPR",
+    "QPRS"
+   ],
+   "a": 2,
+   "e": "The sentences follow time order: birth (Q), boyhood (S), his work on missiles (P, 'later'), and the Presidency in 2002 (R).",
+   "ml": "ജനനം → ബാല്യം → മിസൈൽ മാൻ → രാഷ്ട്രപതി എന്ന കാലക്രമം.",
+   "w": [
+    "His boyhood (S) cannot come after his Presidency (R).",
+    "S uses 'he' before Dr. Kalam is named.",
+    "",
+    "His boyhood (S) cannot come last."
+   ]
+  },
+  {
+   "id": "eq-94",
+   "lv": "ssc",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nRegular exercise keeps the body fit. It also reduces stress and ____ the mind fresh.",
+   "o": [
+    "keep",
+    "kept",
+    "keeping",
+    "keeps"
+   ],
+   "a": 3,
+   "e": "The verbs joined by 'and' must match: 'It reduces stress and keeps the mind fresh' (both simple present, singular).",
+   "ml": "and കൊണ്ട് ചേർക്കുന്ന verb-കൾ ഒരേ രൂപത്തിൽ: reduces ... keeps.",
+   "w": [
+    "'It' needs the singular verb 'keeps'.",
+    "Past tense does not match 'reduces'.",
+    "'Keeping' does not match 'reduces'.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-95",
+   "lv": "ssc",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nMahatma Gandhi believed in non-violence. He led the Indian people ____ British rule through peaceful protests.",
+   "o": [
+    "against",
+    "for",
+    "with",
+    "on"
+   ],
+   "a": 0,
+   "e": "Gandhi led people in opposition to British rule, so 'against' is correct.",
+   "ml": "ബ്രിട്ടീഷ് ഭരണത്തിനെതിരെ എന്ന അർഥത്തിൽ against.",
+   "w": [
+    "",
+    "'For British rule' gives the opposite meaning.",
+    "'With British rule' does not make sense here.",
+    "'On British rule' is not correct."
+   ]
+  },
+  {
+   "id": "eq-96",
+   "lv": "ssc",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nThe government has launched a new scheme to help farmers. Under this scheme, farmers will get loans at a low rate of ____.",
+   "o": [
+    "price",
+    "interest",
+    "cost",
+    "profit"
+   ],
+   "a": 1,
+   "e": "Loans are given at a 'rate of interest', so 'interest' is the correct word.",
+   "ml": "വായ്പയ്ക്ക് പലിശനിരക്ക് (rate of interest).",
+   "w": [
+    "'Rate of price' is not used for loans.",
+    "",
+    "'Rate of cost' is not used for loans.",
+    "Profit is earned by a business, not charged on a loan."
+   ]
+  },
+  {
+   "id": "eq-97",
+   "lv": "ssc",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nThe principal gave me good ____ about my studies.",
+   "o": [
+    "advise",
+    "advices",
+    "advice",
+    "advised"
+   ],
+   "a": 2,
+   "e": "'Advice' is a noun (uncountable); 'advise' is the verb.",
+   "ml": "Advice noun (ഉപദേശം); advise verb (ഉപദേശിക്കുക).",
+   "w": [
+    "'Advise' is a verb, but a noun is needed after 'good'.",
+    "'Advice' is uncountable and has no plural form.",
+    "",
+    "'Advised' is a verb form."
+   ]
+  },
+  {
+   "id": "eq-98",
+   "lv": "ssc",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nPlease ____ me to buy milk on my way home.",
+   "o": [
+    "remember",
+    "recall",
+    "remain",
+    "remind"
+   ],
+   "a": 3,
+   "e": "'Remind someone to do something' means to make them remember. 'Remember' does not take this pattern.",
+   "ml": "മറ്റൊരാളെ ഓർമ്മിപ്പിക്കാൻ remind.",
+   "w": [
+    "'Remember me to buy' is not correct.",
+    "'Recall' means to bring back to mind oneself.",
+    "'Remain' means to stay.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-99",
+   "lv": "ssc",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nThe ____ of the school called a meeting of all teachers.",
+   "o": [
+    "principal",
+    "principle",
+    "principled",
+    "principally"
+   ],
+   "a": 0,
+   "e": "'Principal' is the head of a school. 'Principle' is a rule or belief.",
+   "ml": "സ്കൂൾ മേധാവി principal; principle എന്നാൽ തത്വം.",
+   "w": [
+    "",
+    "'Principle' means a rule or belief.",
+    "'Principled' is an adjective meaning having good principles.",
+    "'Principally' is an adverb meaning mainly."
+   ]
+  },
+  {
+   "id": "eq-100",
+   "lv": "ssc",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nI bought some ____ for the office: pens, paper and envelopes.",
+   "o": [
+    "stationary",
+    "stationery",
+    "station",
+    "stationed"
+   ],
+   "a": 1,
+   "e": "'Stationery' means writing materials. 'Stationary' means not moving.",
+   "ml": "എഴുത്തുസാമഗ്രികൾ stationery; stationary എന്നാൽ നിശ്ചലം.",
+   "w": [
+    "'Stationary' means not moving.",
+    "",
+    "A 'station' is a stopping place.",
+    "'Stationed' means placed at a post."
+   ]
+  },
+  {
+   "id": "eq-101",
+   "lv": "series",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nUbiquitous",
+   "o": [
+    "Omnipresent",
+    "Scarce",
+    "Unique",
+    "Hidden"
+   ],
+   "a": 0,
+   "e": "'Ubiquitous' means present or found everywhere. 'Omnipresent' has the same meaning.",
+   "ml": "Ubiquitous എന്നാൽ എല്ലായിടത്തും ഉള്ള; Omnipresent ആണ് സമാനപദം.",
+   "w": [
+    "",
+    "'Scarce' means hard to find; it is opposite.",
+    "'Unique' means the only one of its kind.",
+    "'Hidden' means kept out of sight."
+   ]
+  },
+  {
+   "id": "eq-102",
+   "lv": "series",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nEphemeral",
+   "o": [
+    "Eternal",
+    "Transient",
+    "Durable",
+    "Ancient"
+   ],
+   "a": 1,
+   "e": "'Ephemeral' means lasting a very short time. 'Transient' means the same.",
+   "ml": "Ephemeral എന്നാൽ ക്ഷണികം; Transient എന്നതും അതുതന്നെ.",
+   "w": [
+    "'Eternal' means lasting for ever; it is the antonym.",
+    "",
+    "'Durable' means long-lasting; it is opposite.",
+    "'Ancient' means very old."
+   ]
+  },
+  {
+   "id": "eq-103",
+   "lv": "series",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nGarrulous",
+   "o": [
+    "Reticent",
+    "Taciturn",
+    "Loquacious",
+    "Laconic"
+   ],
+   "a": 2,
+   "e": "'Garrulous' means excessively talkative. 'Loquacious' also means very talkative.",
+   "ml": "Garrulous എന്നാൽ വായാടി; Loquacious ആണ് സമാനപദം.",
+   "w": [
+    "'Reticent' means not saying much; it is opposite.",
+    "'Taciturn' means quiet and silent; it is opposite.",
+    "",
+    "'Laconic' means using few words; it is opposite."
+   ]
+  },
+  {
+   "id": "eq-104",
+   "lv": "series",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nPernicious",
+   "o": [
+    "Beneficial",
+    "Harmless",
+    "Benign",
+    "Detrimental"
+   ],
+   "a": 3,
+   "e": "'Pernicious' means harmful. 'Detrimental' also means causing harm.",
+   "ml": "Pernicious എന്നാൽ ഹാനികരം; Detrimental ആണ് സമാനപദം.",
+   "w": [
+    "'Beneficial' means helpful; it is the antonym.",
+    "'Harmless' is the opposite.",
+    "'Benign' means gentle or not harmful; it is opposite.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-105",
+   "lv": "series",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word.\nAlacrity",
+   "o": [
+    "Eagerness",
+    "Reluctance",
+    "Sluggishness",
+    "Apathy"
+   ],
+   "a": 0,
+   "e": "'Alacrity' means quick and cheerful readiness. 'Eagerness' is the closest synonym.",
+   "ml": "Alacrity എന്നാൽ ഉത്സാഹത്തോടെയുള്ള സന്നദ്ധത; Eagerness ശരി.",
+   "w": [
+    "",
+    "'Reluctance' means unwillingness; it is the antonym.",
+    "'Sluggishness' means slowness; it is opposite.",
+    "'Apathy' means lack of interest; it is opposite."
+   ]
+  },
+  {
+   "id": "eq-106",
+   "lv": "series",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nVerbose",
+   "o": [
+    "Wordy",
+    "Laconic",
+    "Prolix",
+    "Garrulous"
+   ],
+   "a": 1,
+   "e": "'Verbose' means using too many words. Its opposite is 'Laconic' (using very few words).",
+   "ml": "Verbose എന്നാൽ അമിതമായി വാക്കുകൾ ഉപയോഗിക്കുന്ന; വിപരീതം Laconic.",
+   "w": [
+    "'Wordy' is a synonym.",
+    "",
+    "'Prolix' (too long and wordy) is a synonym.",
+    "'Garrulous' (too talkative) is close in meaning."
+   ]
+  },
+  {
+   "id": "eq-107",
+   "lv": "series",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nAmeliorate",
+   "o": [
+    "Improve",
+    "Enhance",
+    "Worsen",
+    "Amend"
+   ],
+   "a": 2,
+   "e": "'Ameliorate' means to make better. Its opposite is 'Worsen'.",
+   "ml": "Ameliorate എന്നാൽ മെച്ചപ്പെടുത്തുക; വിപരീതം Worsen.",
+   "w": [
+    "'Improve' is a synonym.",
+    "'Enhance' is close in meaning.",
+    "",
+    "'Amend' means to correct or improve; it is similar."
+   ]
+  },
+  {
+   "id": "eq-108",
+   "lv": "series",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nClandestine",
+   "o": [
+    "Secret",
+    "Covert",
+    "Furtive",
+    "Overt"
+   ],
+   "a": 3,
+   "e": "'Clandestine' means secret. Its opposite is 'Overt' (done openly).",
+   "ml": "Clandestine എന്നാൽ രഹസ്യമായ; വിപരീതം Overt (പരസ്യമായ).",
+   "w": [
+    "'Secret' is a synonym.",
+    "'Covert' is a synonym.",
+    "'Furtive' (secretive, sly) is a synonym.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-109",
+   "lv": "series",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nZenith",
+   "o": [
+    "Nadir",
+    "Apex",
+    "Summit",
+    "Pinnacle"
+   ],
+   "a": 0,
+   "e": "'Zenith' is the highest point. Its opposite is 'Nadir', the lowest point.",
+   "ml": "Zenith ഏറ്റവും ഉയർന്ന ബിന്ദു; വിപരീതം Nadir (ഏറ്റവും താഴ്ന്നത്).",
+   "w": [
+    "",
+    "'Apex' is a synonym.",
+    "'Summit' is a synonym.",
+    "'Pinnacle' is a synonym."
+   ]
+  },
+  {
+   "id": "eq-110",
+   "lv": "series",
+   "t": "Antonyms",
+   "q": "Select the most appropriate ANTONYM of the given word.\nMollify",
+   "o": [
+    "Pacify",
+    "Provoke",
+    "Appease",
+    "Soothe"
+   ],
+   "a": 1,
+   "e": "'Mollify' means to calm someone's anger. Its opposite is 'Provoke' (to make angry).",
+   "ml": "Mollify എന്നാൽ ശാന്തമാക്കുക; വിപരീതം Provoke (പ്രകോപിപ്പിക്കുക).",
+   "w": [
+    "'Pacify' is a synonym.",
+    "",
+    "'Appease' is a synonym.",
+    "'Soothe' is a synonym."
+   ]
+  },
+  {
+   "id": "eq-111",
+   "lv": "series",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nAchilles' heel",
+   "o": [
+    "A strong defence",
+    "A foot injury",
+    "A weak point",
+    "A great achievement"
+   ],
+   "a": 2,
+   "e": "'Achilles' heel' means a weak point in someone who is otherwise strong (from the Greek hero Achilles).",
+   "ml": "Achilles' heel എന്നാൽ ദുർബലമായ ഭാഗം.",
+   "w": [
+    "It is the opposite of the idiom.",
+    "This is a literal reading of 'heel'.",
+    "",
+    "The idiom refers to weakness, not achievement."
+   ]
+  },
+  {
+   "id": "eq-112",
+   "lv": "series",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nCrocodile tears",
+   "o": [
+    "Tears of joy",
+    "Deep grief",
+    "Tears caused by pain",
+    "False sorrow"
+   ],
+   "a": 3,
+   "e": "'Crocodile tears' means pretended sorrow that is not sincere.",
+   "ml": "Crocodile tears = മുതലക്കണ്ണീർ, കപട ദുഃഖം.",
+   "w": [
+    "The idiom is about pretended sadness, not joy.",
+    "The grief is false, not deep.",
+    "The idiom is not about physical pain.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-113",
+   "lv": "series",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nTo show the white feather",
+   "o": [
+    "To act like a coward",
+    "To be peaceful",
+    "To grow old",
+    "To win honour"
+   ],
+   "a": 0,
+   "e": "'To show the white feather' means to show cowardice.",
+   "ml": "To show the white feather എന്നാൽ ഭീരുത്വം കാണിക്കുക.",
+   "w": [
+    "",
+    "The idiom means cowardice, not peace.",
+    "This is a literal reading of 'white' (grey hair).",
+    "It is the opposite of the idiom."
+   ]
+  },
+  {
+   "id": "eq-114",
+   "lv": "series",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the given idiom.\nTo throw down the gauntlet",
+   "o": [
+    "To accept defeat",
+    "To issue a challenge",
+    "To give up a job",
+    "To remove one's gloves"
+   ],
+   "a": 1,
+   "e": "'To throw down the gauntlet' means to challenge someone.",
+   "ml": "To throw down the gauntlet എന്നാൽ വെല്ലുവിളിക്കുക.",
+   "w": [
+    "It is opposite in sense.",
+    "",
+    "The idiom is not about leaving a job.",
+    "This is a literal reading of 'gauntlet' (a glove)."
+   ]
+  },
+  {
+   "id": "eq-115",
+   "lv": "series",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nOne who hates mankind",
+   "o": [
+    "Misogynist",
+    "Philanthropist",
+    "Misanthrope",
+    "Misogamist"
+   ],
+   "a": 2,
+   "e": "A 'Misanthrope' hates mankind ('mis' = hate, 'anthropos' = man).",
+   "ml": "മനുഷ്യരാശിയെ വെറുക്കുന്നയാൾ Misanthrope.",
+   "w": [
+    "A 'Misogynist' hates women.",
+    "A 'Philanthropist' loves and helps mankind.",
+    "",
+    "A 'Misogamist' hates marriage."
+   ]
+  },
+  {
+   "id": "eq-116",
+   "lv": "series",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nA remedy for all diseases or problems",
+   "o": [
+    "Placebo",
+    "Antidote",
+    "Vaccine",
+    "Panacea"
+   ],
+   "a": 3,
+   "e": "A 'Panacea' is a cure for all diseases or problems.",
+   "ml": "എല്ലാ രോഗത്തിനും പ്രതിവിധി Panacea (സർവരോഗസംഹാരി).",
+   "w": [
+    "A 'Placebo' is a dummy medicine with no real effect.",
+    "An 'Antidote' works against one particular poison.",
+    "A 'Vaccine' protects against one particular disease.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-117",
+   "lv": "series",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nBorn, published or awarded after a person's death",
+   "o": [
+    "Posthumous",
+    "Prenatal",
+    "Hereditary",
+    "Obituary"
+   ],
+   "a": 0,
+   "e": "'Posthumous' describes something that happens, or is given or published, after a person's death.",
+   "ml": "മരണശേഷം ലഭിക്കുന്നതോ പ്രസിദ്ധീകരിക്കുന്നതോ Posthumous.",
+   "w": [
+    "",
+    "'Prenatal' means before birth.",
+    "'Hereditary' means passed from parents to children.",
+    "An 'Obituary' is a notice of someone's death."
+   ]
+  },
+  {
+   "id": "eq-118",
+   "lv": "series",
+   "t": "One word substitution",
+   "q": "Select the option that can be used as a one-word substitute for the given group of words.\nA post with a salary but little or no work",
+   "o": [
+    "Vocation",
+    "Sinecure",
+    "Apprenticeship",
+    "Freelance"
+   ],
+   "a": 1,
+   "e": "A 'Sinecure' is a paid position that needs little or no work.",
+   "ml": "ജോലി കുറഞ്ഞ ശമ്പളപ്പദവി Sinecure.",
+   "w": [
+    "A 'Vocation' is a calling or career.",
+    "",
+    "An 'Apprenticeship' is a period of training.",
+    "'Freelance' work is done for several employers, not for a salary."
+   ]
+  },
+  {
+   "id": "eq-119",
+   "lv": "series",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Enterpreneur",
+    "Entreprenuer",
+    "Entrepreneur",
+    "Entrepreneaur"
+   ],
+   "a": 2,
+   "e": "The correct spelling is 'Entrepreneur' (entre-pre-neur).",
+   "ml": "Entre + pre + neur = Entrepreneur.",
+   "w": [
+    "The beginning is 'Entre-', not 'Enter-'.",
+    "The ending is '-eur', not '-uer'.",
+    "",
+    "The ending is '-eur', not '-eaur'."
+   ]
+  },
+  {
+   "id": "eq-120",
+   "lv": "series",
+   "t": "Spelling",
+   "q": "Select the INCORRECTLY spelt word.",
+   "o": [
+    "Liaison",
+    "Surveillance",
+    "Questionnaire",
+    "Mischievious"
+   ],
+   "a": 3,
+   "e": "'Mischievious' is wrong; the correct spelling is 'Mischievous' (no 'i' before '-ous').",
+   "ml": "ശരി Mischievous; -vious എന്ന് എഴുതരുത്.",
+   "w": [
+    "'Liaison' is spelt correctly.",
+    "'Surveillance' is spelt correctly.",
+    "'Questionnaire' is spelt correctly.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-121",
+   "lv": "series",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Bureaucracy",
+    "Beaurocracy",
+    "Bureaucrasy",
+    "Burocracy"
+   ],
+   "a": 0,
+   "e": "The correct spelling is 'Bureaucracy' ('bureau' + 'cracy').",
+   "ml": "Bureau + cracy = Bureaucracy.",
+   "w": [
+    "",
+    "'Bureau' is spelt b-u-r-e-a-u, not 'beau'.",
+    "The ending is '-cracy', not '-crasy'.",
+    "The 'eau' of 'bureau' is missing."
+   ]
+  },
+  {
+   "id": "eq-122",
+   "lv": "series",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Connoiseur",
+    "Connoisseur",
+    "Conoisseur",
+    "Connaisseur"
+   ],
+   "a": 1,
+   "e": "The correct spelling is 'Connoisseur': double 'n' and double 's'.",
+   "ml": "Connoisseur-ൽ nn, ss ഇരട്ടിക്കും.",
+   "w": [
+    "It needs double 's'.",
+    "",
+    "It needs double 'n'.",
+    "The vowel after 'conn' is 'oi', not 'ai'."
+   ]
+  },
+  {
+   "id": "eq-123",
+   "lv": "series",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nHardly had the match started ____ it began to rain.",
+   "o": [
+    "than",
+    "then",
+    "when",
+    "that"
+   ],
+   "a": 2,
+   "e": "'Hardly' and 'scarcely' are followed by 'when'.",
+   "ml": "Hardly കൂടെ when ആണ് വരുക; than അല്ല.",
+   "w": [
+    "'Than' goes with 'no sooner', not 'hardly'.",
+    "'Then' is not used in this structure.",
+    "",
+    "'That' is not used in this structure."
+   ]
+  },
+  {
+   "id": "eq-124",
+   "lv": "series",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nHe is one of those people who ____ always ready to help.",
+   "o": [
+    "is",
+    "was",
+    "has been",
+    "are"
+   ],
+   "a": 3,
+   "e": "In 'one of those people who...', the relative pronoun 'who' refers to the plural noun 'people', so the verb is plural: 'are'.",
+   "ml": "who എന്നത് people (plural) നെ സൂചിപ്പിക്കുന്നു; അതിനാൽ are.",
+   "w": [
+    "'Who' refers to 'people', which is plural.",
+    "'Was' is singular and past.",
+    "'Has been' is singular.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-125",
+   "lv": "series",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nI wish I ____ a bird.",
+   "o": [
+    "were",
+    "am",
+    "will be",
+    "have been"
+   ],
+   "a": 0,
+   "e": "An imaginary wish about the present uses the past subjunctive 'were' for all subjects.",
+   "ml": "നടക്കാത്ത ആഗ്രഹം പറയുമ്പോൾ I wish I were.",
+   "w": [
+    "",
+    "'Am' states a fact; a wish needs 'were'.",
+    "Future tense is not used after 'I wish' for an unreal present.",
+    "Present perfect does not express an unreal wish."
+   ]
+  },
+  {
+   "id": "eq-126",
+   "lv": "series",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nIt is high time we ____ for the station.",
+   "o": [
+    "leave",
+    "left",
+    "will leave",
+    "have left"
+   ],
+   "a": 1,
+   "e": "'It is high time' + subject is followed by the simple past: 'It is high time we left'.",
+   "ml": "It is high time കഴിഞ്ഞ് simple past (left).",
+   "w": [
+    "The base form is not used after 'It is high time we'.",
+    "",
+    "Future tense is not used in this structure.",
+    "Present perfect is not used in this structure."
+   ]
+  },
+  {
+   "id": "eq-127",
+   "lv": "series",
+   "t": "Fill in the blanks",
+   "q": "Fill in the blank with the most appropriate option.\nHe was accused ____ theft.",
+   "o": [
+    "for",
+    "with",
+    "of",
+    "about"
+   ],
+   "a": 2,
+   "e": "The correct phrase is 'accused of' a crime ('charged with' takes 'with').",
+   "ml": "accused of എന്നാണ് ശരി; charged with ആണ് with എടുക്കുന്നത്.",
+   "w": [
+    "'Accused for' is not correct.",
+    "'With' goes with 'charged', not 'accused'.",
+    "",
+    "'Accused about' is not correct."
+   ]
+  },
+  {
+   "id": "eq-128",
+   "lv": "series",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nThe number of students in the class have increased this year.",
+   "o": [
+    "The number of students",
+    "in the class",
+    "have increased",
+    "this year."
+   ],
+   "a": 2,
+   "e": "'The number of' takes a singular verb: 'The number of students has increased'. ('A number of' takes a plural verb.)",
+   "ml": "The number of കൂടെ singular verb (has) വേണം.",
+   "w": [
+    "This segment is correct.",
+    "This segment is correct.",
+    "",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-129",
+   "lv": "series",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nDespite of his illness, he attended the meeting.",
+   "o": [
+    "Despite of his",
+    "illness, he",
+    "attended",
+    "the meeting."
+   ],
+   "a": 0,
+   "e": "'Despite' is never followed by 'of'. Use 'Despite his illness' or 'In spite of his illness'.",
+   "ml": "Despite കഴിഞ്ഞ് of വരില്ല; In spite of എന്നാണെങ്കിൽ ശരി.",
+   "w": [
+    "",
+    "This segment is correct.",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-130",
+   "lv": "series",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nShe is very fond of reading and to write poems.",
+   "o": [
+    "She is",
+    "very fond",
+    "of reading",
+    "and to write poems."
+   ],
+   "a": 3,
+   "e": "Items joined by 'and' must be parallel: 'fond of reading and writing poems'.",
+   "ml": "and കൊണ്ട് ചേർക്കുമ്പോൾ ഒരേ രൂപം: reading and writing.",
+   "w": [
+    "This segment is correct.",
+    "This segment is correct.",
+    "This segment is correct.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-131",
+   "lv": "series",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nBeing a rainy day, we decided to stay indoors.",
+   "o": [
+    "Being a rainy day,",
+    "we decided",
+    "to stay",
+    "indoors."
+   ],
+   "a": 0,
+   "e": "The opening phrase has no proper subject (the day is not 'we'). It should be 'It being a rainy day,'.",
+   "ml": "Being a rainy day എന്നത് we-യുമായി ചേരില്ല; It being a rainy day വേണം.",
+   "w": [
+    "",
+    "This segment is correct.",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-132",
+   "lv": "series",
+   "t": "Error spotting",
+   "q": "The following sentence has been split into segments. Identify the segment that contains an error.\nThough he is rich, but he is not happy with his life.",
+   "o": [
+    "Though he is rich,",
+    "but he is",
+    "not happy",
+    "with his life."
+   ],
+   "a": 1,
+   "e": "'Though' and 'but' are not used together. Remove 'but': 'Though he is rich, he is not happy'.",
+   "ml": "Though ഉള്ളപ്പോൾ but ആവശ്യമില്ല.",
+   "w": [
+    "This segment is correct.",
+    "",
+    "This segment is correct.",
+    "This segment is correct."
+   ]
+  },
+  {
+   "id": "eq-133",
+   "lv": "series",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nUnless you [do not work hard], you will not pass.",
+   "o": [
+    "will work hard",
+    "did not work hard",
+    "work hard",
+    "No improvement"
+   ],
+   "a": 2,
+   "e": "'Unless' already means 'if not', so it is not followed by another 'not'. Also, the present tense is used after 'unless': 'Unless you work hard'.",
+   "ml": "Unless എന്നാൽ തന്നെ if not; വീണ്ടും not വേണ്ട.",
+   "w": [
+    "'Will' is not used after 'unless' for a future condition.",
+    "Past tense and double negative are both wrong.",
+    "",
+    "'Unless... do not' is a double negative."
+   ]
+  },
+  {
+   "id": "eq-134",
+   "lv": "series",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nThe [lion's share] of the profit went to the owner.",
+   "o": [
+    "lions' share",
+    "lion share",
+    "share of lion",
+    "No improvement"
+   ],
+   "a": 3,
+   "e": "'The lion's share' is a fixed idiom meaning 'the largest part'. The sentence is correct.",
+   "ml": "The lion's share (ഏറ്റവും വലിയ പങ്ക്) ശരിയായ idiom ആണ്; മാറ്റം വേണ്ട.",
+   "w": [
+    "The idiom uses the singular 'lion's'.",
+    "The possessive apostrophe is missing.",
+    "This changes the fixed idiom.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-135",
+   "lv": "series",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nIf he [would have worked] harder, he would have passed.",
+   "o": [
+    "worked",
+    "had worked",
+    "has worked",
+    "No improvement"
+   ],
+   "a": 1,
+   "e": "Third conditional: If + past perfect, would have + past participle. So: 'If he had worked harder'.",
+   "ml": "Third conditional-ൽ If + had + V3 വേണം; would have അല്ല.",
+   "w": [
+    "Simple past belongs to the second conditional.",
+    "",
+    "Present perfect is not used in a conditional clause like this.",
+    "'Would have' is not used in the if-clause."
+   ]
+  },
+  {
+   "id": "eq-136",
+   "lv": "series",
+   "t": "Sentence improvement",
+   "q": "Select the most appropriate option that can substitute the bracketed segment in the given sentence. If there is no need to substitute it, select 'No improvement'.\nShe [is senior than] me in service.",
+   "o": [
+    "was senior than",
+    "is seniors to",
+    "is senior to",
+    "No improvement"
+   ],
+   "a": 2,
+   "e": "Latin comparatives such as 'senior', 'junior', 'superior' and 'inferior' take 'to', not 'than'.",
+   "ml": "senior, junior, superior എന്നിവയ്ക്ക് to; than അല്ല.",
+   "w": [
+    "The tense changes and 'than' is still wrong.",
+    "'Seniors' is a noun; an adjective is needed.",
+    "",
+    "'Senior than' is wrong."
+   ]
+  },
+  {
+   "id": "eq-137",
+   "lv": "series",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in passive voice.\nLet him do the work.",
+   "o": [
+    "Let the work be done by him.",
+    "Let the work is done by him.",
+    "The work let be done by him.",
+    "Let the work been done by him."
+   ],
+   "a": 0,
+   "e": "Passive of 'Let + object + verb': 'Let + new object + be + past participle'.",
+   "ml": "Let വാക്യത്തിന്റെ passive: Let + object + be + V3.",
+   "w": [
+    "",
+    "After 'let', 'be' is used, not 'is'.",
+    "'Let' must stay at the start.",
+    "'Be' is needed, not 'been'."
+   ]
+  },
+  {
+   "id": "eq-138",
+   "lv": "series",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in active voice.\nThe letter had been posted by the clerk before noon.",
+   "o": [
+    "The clerk has posted the letter before noon.",
+    "The clerk had been posting the letter before noon.",
+    "The clerk was posting the letter before noon.",
+    "The clerk had posted the letter before noon."
+   ],
+   "a": 3,
+   "e": "'Had been + past participle' is the past perfect passive. Its active form is 'had + past participle': 'The clerk had posted the letter'.",
+   "ml": "had been posted (passive) → had posted (active); tense മാറാൻ പാടില്ല.",
+   "w": [
+    "Present perfect changes the tense.",
+    "This is past perfect continuous, a different tense.",
+    "This is past continuous, a different tense.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-139",
+   "lv": "series",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in indirect speech.\nHe said, \"Let us go for a walk.\"",
+   "o": [
+    "He said that let us go for a walk.",
+    "He proposed that let them go for a walk.",
+    "He proposed that they should go for a walk.",
+    "He told that they should go for a walk."
+   ],
+   "a": 2,
+   "e": "'Let us' expressing a suggestion is reported with 'proposed/suggested that ... should'.",
+   "ml": "Let us (നിർദ്ദേശം) → proposed / suggested that ... should.",
+   "w": [
+    "'Let us' cannot be kept after 'said that'.",
+    "'Let them' cannot follow 'proposed that'.",
+    "",
+    "'Told' needs an object (told me / told us)."
+   ]
+  },
+  {
+   "id": "eq-140",
+   "lv": "series",
+   "t": "Voice and narration",
+   "q": "Select the option that expresses the given sentence in indirect speech.\nShe said, \"Alas! I have lost my purse.\"",
+   "o": [
+    "She said alas that she had lost her purse.",
+    "She exclaimed sadly that I had lost my purse.",
+    "She exclaimed with joy that she had lost her purse.",
+    "She exclaimed sadly that she had lost her purse."
+   ],
+   "a": 3,
+   "e": "'Alas!' shows sorrow, so it is reported as 'exclaimed sadly / with sorrow'. 'I have lost' becomes 'she had lost'.",
+   "ml": "Alas ദുഃഖം കാണിക്കുന്നു: exclaimed sadly; have lost → had lost.",
+   "w": [
+    "The interjection 'alas' is not kept in indirect speech.",
+    "'I' and 'my' must change to 'she' and 'her'.",
+    "'Alas' shows sorrow, not joy.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-141",
+   "lv": "series",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. These tiny organisms produce a large part of the oxygen we breathe.\nQ. Most people think that forests are the main source of the earth's oxygen.\nR. However, a large share of it actually comes from the oceans.\nS. The oceans are home to countless tiny plants called phytoplankton.",
+   "o": [
+    "QRSP",
+    "RQSP",
+    "QPSR",
+    "SPQR"
+   ],
+   "a": 0,
+   "e": "Q gives the common belief; R ('However') corrects it; S introduces phytoplankton in the oceans; P ('These tiny organisms') refers back to S.",
+   "ml": "പൊതുധാരണ (Q) → However തിരുത്ത് (R) → phytoplankton (S) → These tiny organisms (P).",
+   "w": [
+    "",
+    "R starts with 'However', which needs Q before it.",
+    "P's 'These tiny organisms' needs S before it.",
+    "P cannot come before S; it refers to the organisms named in S."
+   ]
+  },
+  {
+   "id": "eq-142",
+   "lv": "series",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. Moved by the boy's honesty, the merchant rewarded him with a hundred rupees.\nQ. One evening, a poor boy found a purse full of money on the road.\nR. Instead of keeping it, he searched for its owner.\nS. Finally, he found the owner, a rich merchant, and returned the purse.",
+   "o": [
+    "QSRP",
+    "QRSP",
+    "RQSP",
+    "QRPS"
+   ],
+   "a": 1,
+   "e": "Q: the boy finds the purse. R: he searches for the owner. S: he finds and returns it to the merchant. P: the merchant rewards him.",
+   "ml": "പഴ്സ് കിട്ടുന്നു → ഉടമയെ തിരയുന്നു → തിരികെ നൽകുന്നു → സമ്മാനം.",
+   "w": [
+    "He must search (R) before he finally finds the owner (S).",
+    "",
+    "R's 'it' needs Q (the purse) before it.",
+    "The merchant (P) must be introduced in S first."
+   ]
+  },
+  {
+   "id": "eq-143",
+   "lv": "series",
+   "t": "Para jumble",
+   "q": "Sentences of a paragraph are given below in jumbled order. Select the option that arranges the sentences in the correct logical sequence to form a meaningful and coherent paragraph.\nP. The fox, who was very hungry, saw them and wanted to eat them.\nQ. One hot summer day, a fox was walking through an orchard.\nR. There it came across a bunch of ripe grapes hanging from a high branch.\nS. But no matter how high it jumped, it could not reach them, so it said the grapes were sour.",
+   "o": [
+    "QPRS",
+    "RQPS",
+    "QRPS",
+    "QRSP"
+   ],
+   "a": 2,
+   "e": "Q sets the scene; R ('There it came across grapes') introduces the grapes; P ('saw them') refers to the grapes; S gives the failed attempt and the ending.",
+   "ml": "കുറുക്കൻ തോട്ടത്തിൽ → മുന്തിരി കാണുന്നു → തിന്നാൻ ആഗ്രഹം → എത്താതെ പുളിയെന്ന് പറയുന്നു.",
+   "w": [
+    "P's 'them' needs R (the grapes) before it.",
+    "R's 'There it' needs Q before it.",
+    "",
+    "The wish to eat (P) must come before the failed jumps (S)."
+   ]
+  },
+  {
+   "id": "eq-144",
+   "lv": "series",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nDespite repeated warnings from experts, the authorities failed to take ____ measures to control the pollution, and the river continued to deteriorate.",
+   "o": [
+    "adequately",
+    "adequacy",
+    "inadequate",
+    "adequate"
+   ],
+   "a": 3,
+   "e": "An adjective is needed before the noun 'measures'. 'Failed to take adequate measures' fits the meaning: enough steps were not taken.",
+   "ml": "measures എന്ന noun-ന് മുൻപ് adjective വേണം: adequate.",
+   "w": [
+    "'Adequately' is an adverb; it cannot describe a noun.",
+    "'Adequacy' is a noun.",
+    "'Failed to take inadequate measures' gives an illogical meaning.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-145",
+   "lv": "series",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nThe minister's speech was so ____ that even those who had opposed the plan were convinced by it.",
+   "o": [
+    "persuasive",
+    "pervasive",
+    "perverse",
+    "persistent"
+   ],
+   "a": 0,
+   "e": "A speech that convinces even opponents is 'persuasive' (able to make people agree).",
+   "ml": "എതിർത്തവരെ പോലും ബോധ്യപ്പെടുത്തിയ പ്രസംഗം persuasive.",
+   "w": [
+    "",
+    "'Pervasive' means spreading everywhere.",
+    "'Perverse' means unreasonable or wrong.",
+    "'Persistent' means continuing for a long time; it does not explain why people were convinced."
+   ]
+  },
+  {
+   "id": "eq-146",
+   "lv": "series",
+   "t": "Cloze test",
+   "q": "In the following passage, one word has been removed. Select the most appropriate option to fill in the blank.\nScientists are ____ that the new vaccine will be ready by next year, although several trials are still pending.",
+   "o": [
+    "doubtful",
+    "optimistic",
+    "sceptical",
+    "pessimistic"
+   ],
+   "a": 1,
+   "e": "'Although several trials are still pending' shows a contrast with a positive main clause, so 'optimistic' is correct.",
+   "ml": "although ഒരു വൈരുദ്ധ്യം കാണിക്കുന്നു; അതിനാൽ പ്രതീക്ഷയുള്ള (optimistic).",
+   "w": [
+    "Pending trials support doubt, so 'although' would not fit.",
+    "",
+    "'Sceptical' gives no contrast with 'although'.",
+    "'Pessimistic' gives no contrast with 'although'."
+   ]
+  },
+  {
+   "id": "eq-147",
+   "lv": "series",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nThe weather office warned that a cyclone was ____.",
+   "o": [
+    "eminent",
+    "immanent",
+    "imminent",
+    "emanant"
+   ],
+   "a": 2,
+   "e": "'Imminent' means about to happen. 'Eminent' means famous and respected.",
+   "ml": "ഉടൻ സംഭവിക്കാനിരിക്കുന്നത് imminent; eminent എന്നാൽ പ്രശസ്തൻ.",
+   "w": [
+    "'Eminent' means famous and respected.",
+    "'Immanent' means existing within something.",
+    "",
+    "'Emanant' means flowing out from a source."
+   ]
+  },
+  {
+   "id": "eq-148",
+   "lv": "series",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nThe red scarf ____ her dress perfectly.",
+   "o": [
+    "compliments",
+    "complement",
+    "complimentary",
+    "complements"
+   ],
+   "a": 3,
+   "e": "'Complement' means to go well with something; with the singular subject 'scarf' it is 'complements'. 'Compliment' means to praise.",
+   "ml": "ഇണങ്ങിച്ചേരുക complement; compliment എന്നാൽ പ്രശംസിക്കുക.",
+   "w": [
+    "'Compliments' means praises.",
+    "The singular subject 'scarf' needs 'complements'.",
+    "'Complimentary' is an adjective meaning free or praising.",
+    ""
+   ]
+  },
+  {
+   "id": "eq-149",
+   "lv": "series",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nThe police seized a large quantity of ____ liquor.",
+   "o": [
+    "illicit",
+    "elicit",
+    "explicit",
+    "implicit"
+   ],
+   "a": 0,
+   "e": "'Illicit' means illegal. 'Elicit' is a verb meaning to draw out a response.",
+   "ml": "നിയമവിരുദ്ധം illicit; elicit എന്നാൽ പ്രതികരണം നേടിയെടുക്കുക.",
+   "w": [
+    "",
+    "'Elicit' is a verb meaning to draw out.",
+    "'Explicit' means clearly stated.",
+    "'Implicit' means suggested but not stated."
+   ]
+  },
+  {
+   "id": "eq-150",
+   "lv": "series",
+   "t": "Confusing words",
+   "q": "Select the most appropriate option to fill in the blank.\nThe accused was allowed to meet a defence ____ before the trial.",
+   "o": [
+    "council",
+    "counsel",
+    "consul",
+    "cancel"
+   ],
+   "a": 1,
+   "e": "'Counsel' means a lawyer (or advice). 'Council' is an elected or advisory body.",
+   "ml": "വക്കീൽ counsel; council എന്നാൽ സമിതി.",
+   "w": [
+    "A 'council' is a group of people that makes decisions.",
+    "",
+    "A 'consul' is a government official in a foreign city.",
+    "'Cancel' is a verb meaning to call off."
+   ]
+  }
+ ]
+}
