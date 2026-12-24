@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "days": [
+  {
+   "date": "2026-12-24",
+   "title": "Daily mock (MTS 2025 style)",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Simplification (mixed fractions)",
+     "q": "(7 + 3/4) − (2 + 5/6) + (1 + 1/3) = ?",
+     "o": [
+      "5 3/4",
+      "6 1/4",
+      "3 7/12",
+      "11 11/12"
+     ],
+     "a": 1,
+     "e": "Whole numbers: 7 − 2 + 1 = 6. Fractions (LCM of 4, 6, 3 is 12): 3/4 − 5/6 + 1/3 = 9/12 − 10/12 + 4/12 = 3/12 = 1/4. Total = 6 + 1/4 = 6 1/4. (As improper fractions: 31/4 − 17/6 + 4/3 = 93/12 − 34/12 + 16/12 = 75/12 = 25/4 = 6 1/4.)",
+     "ml": "Whole numbers: 7 − 2 + 1 = 6. Fractions-ന് LCM 12: 9/12 − 10/12 + 4/12 = 3/12 = 1/4. Answer = 6 1/4.",
+     "w": [
+      "5 3/4 is 6 − 1/4; the fraction part is +1/4 (9/12 − 10/12 + 4/12 = 3/12), not −1/4.",
+      "",
+      "3 7/12 subtracts (1 + 1/3) instead of adding it.",
+      "11 11/12 adds (2 + 5/6) instead of subtracting it."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Rhombus: diagonals to perimeter",
+     "q": "The diagonals of a rhombus are 24 cm and 18 cm. What is the perimeter of the rhombus?",
+     "o": [
+      "216 cm",
+      "84 cm",
+      "60 cm",
+      "30 cm"
+     ],
+     "a": 2,
+     "e": "The diagonals of a rhombus bisect each other at right angles, so each side is the hypotenuse of a right triangle with legs 24/2 = 12 cm and 18/2 = 9 cm. Side = √(12² + 9²) = √(144 + 81) = √225 = 15 cm. Perimeter = 4 × 15 = 60 cm.",
+     "ml": "Rhombus-ന്റെ diagonals പരസ്പരം right angle-ൽ പകുതിയാക്കുന്നു: 12 cm, 9 cm. Side = √(12² + 9²) = √225 = 15 cm. Perimeter = 4 × 15 = 60 cm.",
+     "w": [
+      "216 is the area in cm² (24 × 18 ÷ 2), not the perimeter.",
+      "84 cm is 2 × (24 + 18); the diagonals are not the sides of the rhombus.",
+      "",
+      "30 cm is only two sides (2 × 15); a rhombus has four equal sides."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage: income, expenditure and savings",
+     "q": "The income of a man increases by 20 percent and his expenditure increases by 10 percent. Earlier he used to save 25 percent of his income. By what percent do his savings increase?",
+     "o": [
+      "50 percent",
+      "10 percent",
+      "30 percent",
+      "37.5 percent"
+     ],
+     "a": 0,
+     "e": "Let the income be Rs. 100. Savings = 25, so expenditure = 75. New income = 120; new expenditure = 75 × 110/100 = 82.5. New savings = 120 − 82.5 = 37.5. Increase in savings = 37.5 − 25 = 12.5, and 12.5/25 × 100 = 50 percent.",
+     "ml": "Income = 100 എടുക്കുക: savings 25, expenditure 75. New income 120, new expenditure 82.5 → new savings 37.5. Increase = 12.5/25 × 100 = 50 percent.",
+     "w": [
+      "",
+      "10 percent is just 20 − 10; savings change by a different percent because they are a small part of income.",
+      "30 percent is 20 + 10; percentages of income and expenditure cannot be added like this.",
+      "37.5 is the new savings on an income of Rs. 100, not the percent increase (which is 12.5 on 25 = 50 percent)."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Speed: train passing a walking man",
+     "q": "A train 240 m long passes a man, who is walking at 6 km/hr in the same direction as the train, in 12 seconds. What is the speed of the train (in km/hr)?",
+     "o": [
+      "72",
+      "66",
+      "20",
+      "78"
+     ],
+     "a": 3,
+     "e": "To pass the man the train covers its own length, 240 m, in 12 seconds at the relative speed. Relative speed = 240 ÷ 12 = 20 m/s = 20 × 18/5 = 72 km/hr. In the same direction, relative speed = train speed − man's speed, so train speed = 72 + 6 = 78 km/hr.",
+     "ml": "Relative speed = 240 ÷ 12 = 20 m/s = 20 × 18/5 = 72 km/hr. Same direction ആയതുകൊണ്ട് train speed − 6 = 72 → train speed = 78 km/hr.",
+     "w": [
+      "72 km/hr is only the relative speed; the man's 6 km/hr must be added because he walks in the same direction.",
+      "66 km/hr subtracts the man's speed; that would be the case only if he walked towards the train.",
+      "20 is the relative speed in m/s, not the train's speed in km/hr.",
+      ""
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Simple interest from two amounts",
+     "q": "A sum of money amounts to Rs. 6,720 in 2 years and to Rs. 7,440 in 4 years at simple interest. What is the rate of interest per annum?",
+     "o": [
+      "12 percent",
+      "6 percent",
+      "3 percent",
+      "5.36 percent"
+     ],
+     "a": 1,
+     "e": "Interest for the extra 2 years = 7,440 − 6,720 = Rs. 720, so interest for 1 year = Rs. 360. Interest for the first 2 years = Rs. 720, so principal = 6,720 − 720 = Rs. 6,000. Rate = 360/6,000 × 100 = 6 percent per annum.",
+     "ml": "2 years-ന്റെ SI = 7,440 − 6,720 = 720 → 1 year = 360. Principal = 6,720 − 720 = 6,000. Rate = 360/6,000 × 100 = 6 percent.",
+     "w": [
+      "12 percent takes Rs. 720 (interest for 2 years) as the interest for one year.",
+      "",
+      "3 percent divides Rs. 720 by 4 years; Rs. 720 is the interest for only 2 years.",
+      "5.36 percent (360/6,720 × 100) uses the amount Rs. 6,720 as the principal; the principal is Rs. 6,000."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series (wrong term)",
+     "q": "A series is given with one term wrong. Select the wrong term from the given options. 2, 5, 14, 42, 122, 365",
+     "o": [
+      "14",
+      "5",
+      "42",
+      "122"
+     ],
+     "a": 2,
+     "e": "Rule: each term × 3 − 1. 2 × 3 − 1 = 5; 5 × 3 − 1 = 14; 14 × 3 − 1 = 41 (not 42); 41 × 3 − 1 = 122; 122 × 3 − 1 = 365. So 42 is wrong; it should be 41.",
+     "ml": "Rule: × 3 − 1. 2 → 5 → 14 → 41 → 122 → 365. 42 തെറ്റാണ്, 41 ആകണം.",
+     "w": [
+      "14 is correct: 5 × 3 − 1 = 14.",
+      "5 is correct: 2 × 3 − 1 = 5.",
+      "",
+      "122 is correct: 41 × 3 − 1 = 122, and 122 × 3 − 1 = 365."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Letter-cluster analogy",
+     "q": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. CART : USBD :: ROSE : ?",
+     "o": [
+      "FTPS",
+      "SPTF",
+      "FTQS",
+      "ESOR"
+     ],
+     "a": 0,
+     "e": "CART written in reverse is TRAC; then each letter + 1: T→U, R→S, A→B, C→D gives USBD. ROSE in reverse is ESOR; each letter + 1: E→F, S→T, O→P, R→S gives FTPS.",
+     "ml": "Rule: word reverse ചെയ്ത് ഓരോ letter-ഉം +1. CART → TRAC → USBD. ROSE → ESOR → FTPS.",
+     "w": [
+      "",
+      "SPTF adds 1 to each letter of ROSE but does not reverse the word first.",
+      "FTQS: O + 1 = P, not Q.",
+      "ESOR only reverses ROSE; each letter must also move +1."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Clock (angle between the hands)",
+     "q": "At what time between 3 PM and 4 PM will the hands of a clock make an angle of 60° for the first time?",
+     "o": [
+      "10 10/11 minutes past 3 PM",
+      "27 3/11 minutes past 3 PM",
+      "5 minutes past 3 PM",
+      "5 5/11 minutes past 3 PM"
+     ],
+     "a": 3,
+     "e": "At 3:00 the hour hand is 90° ahead of the minute hand. The minute hand gains 5.5° per minute on the hour hand, so after m minutes the angle is 90 − 5.5m. For 60°: 90 − 5.5m = 60, so 5.5m = 30 and m = 30 × 2/11 = 60/11 = 5 5/11 minutes. So the time is 5 5/11 minutes past 3 PM.",
+     "ml": "3:00-ന് angle 90°. Minute hand ഓരോ minute-ലും 5.5° കൂടുതൽ നീങ്ങും: 90 − 5.5m = 60 → m = 60/11 = 5 5/11 minutes. Time = 5 5/11 minutes past 3 PM.",
+     "w": [
+      "10 10/11 minutes past 3 gives 90 − 60 = 30°, not 60°.",
+      "27 3/11 minutes past 3 gives 60°, but only the second time (after the hands overlap); the question asks for the first time.",
+      "At exactly 5 minutes past 3 the angle is 90 − 27.5 = 62.5°, not 60°.",
+      ""
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding (sentence codes)",
+     "q": "In a certain code language, 'sky is blue' is written as 'ka lo mi', 'blue sea water' is written as 'mi tu ra' and 'water is cold' is written as 'ra ka zo'. What is the code for 'sky' in that language?",
+     "o": [
+      "ka",
+      "lo",
+      "mi",
+      "zo"
+     ],
+     "a": 1,
+     "e": "'blue' is common to the 1st and 2nd sentences, and 'mi' is their common code, so blue = mi. 'is' is common to the 1st and 3rd sentences, and 'ka' is common, so is = ka. 'water' is common to the 2nd and 3rd, so water = ra. In 'sky is blue' = 'ka lo mi', the code left for 'sky' is 'lo'.",
+     "ml": "1, 2 sentences-ൽ common 'blue' = mi. 1, 3-ൽ common 'is' = ka. 2, 3-ൽ common 'water' = ra. 'sky is blue' = 'ka lo mi'-ൽ ബാക്കി 'lo' → sky = lo.",
+     "w": [
+      "'ka' is the code for 'is' (common to the 1st and 3rd sentences).",
+      "",
+      "'mi' is the code for 'blue' (common to the 1st and 2nd sentences).",
+      "'zo' does not appear in the first sentence; it is the code for 'cold'."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Seating in a row facing north",
+     "q": "Six persons P, Q, R, S, T and U are sitting in a row, facing north (not necessarily in the same order). P sits at the extreme left end. Only two persons sit between P and S. T sits immediately to the right of S. Q sits immediately to the left of S. U does not sit at any end. Who sits at the extreme right end?",
+     "o": [
+      "R",
+      "T",
+      "U",
+      "Q"
+     ],
+     "a": 0,
+     "e": "Number the places 1 to 6 from left to right. P = 1. Two persons between P and S, so S = 4. T is immediately right of S, so T = 5. Q is immediately left of S, so Q = 3. Places 2 and 6 are left for R and U; U is not at an end, so U = 2 and R = 6. Order: P, U, Q, S, T, R. R sits at the extreme right end.",
+     "ml": "Places 1–6 (ഇടത്തുനിന്ന്). P = 1, S = 4, T = 5, Q = 3. U end-ൽ അല്ല → U = 2, R = 6. Order: P U Q S T R. Extreme right = R.",
+     "w": [
+      "",
+      "T is at place 5, immediately right of S, not at the end.",
+      "U cannot be at an end; U is at place 2.",
+      "Q is at place 3, immediately left of S."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Mughal architecture (medieval history)",
+     "q": "The Buland Darwaza at Fatehpur Sikri was built by Akbar to commemorate his victory over _____.",
+     "o": [
+      "Bengal",
+      "Mewar",
+      "Kashmir",
+      "Gujarat"
+     ],
+     "a": 3,
+     "e": "Akbar built the Buland Darwaza (about 1575–76) as the grand southern gateway of the Jama Masjid at Fatehpur Sikri, to commemorate his conquest of Gujarat (1573). It is one of the highest gateways in the world.",
+     "ml": "Gujarat കീഴടക്കിയതിന്റെ (1573) ഓർമ്മയ്ക്കായി Akbar, Fatehpur Sikri-ലെ Jama Masjid-ന്റെ തെക്കേ കവാടമായി Buland Darwaza പണിതു.",
+     "w": [
+      "Bengal was conquered by Akbar's forces in 1574–76, but the Buland Darwaza celebrates the Gujarat campaign.",
+      "Akbar's capture of Chittor in Mewar (1568) is not what the Buland Darwaza commemorates.",
+      "Kashmir was annexed in 1586, about ten years after the Buland Darwaza was built.",
+      ""
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Rajya Sabha (polity statements)",
+     "q": "Which of the following is correct regarding the Rajya Sabha? I. It is a permanent body and is not subject to dissolution. II. As nearly as possible, one-third of its members retire on the expiry of every second year.",
+     "o": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+     ],
+     "a": 2,
+     "e": "Article 83(1) of the Constitution says the Council of States (Rajya Sabha) shall not be subject to dissolution, and as nearly as possible one-third of its members retire on the expiry of every second year. So both statements are correct. A member's term is 6 years. Only the Lok Sabha can be dissolved.",
+     "ml": "Article 83(1): Rajya Sabha permanent body ആണ്, dissolve ചെയ്യാൻ പറ്റില്ല; ഓരോ 2 വർഷത്തിലും ഏകദേശം 1/3 members retire ചെയ്യും (term 6 years). രണ്ടും ശരി.",
+     "w": [
+      "Statement II is also correct: one-third of the members retire every second year.",
+      "Statement I is also correct: the Rajya Sabha is never dissolved.",
+      "",
+      "Both statements are correct as per Article 83(1)."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Industrial chemistry (science)",
+     "q": "The Haber process is used for the industrial manufacture of _____.",
+     "o": [
+      "Ammonia",
+      "Sulphuric acid",
+      "Nitric acid",
+      "Sodium hydroxide"
+     ],
+     "a": 0,
+     "e": "In the Haber process, nitrogen and hydrogen combine at high pressure and about 450 °C with an iron catalyst to form ammonia: N2 + 3H2 ⇌ 2NH3. Ammonia is used mainly to make fertilisers such as urea.",
+     "ml": "Haber process: N2 + 3H2 → 2NH3 (iron catalyst). Ammonia ഉണ്ടാക്കുന്നു – fertilisers (urea) നിർമ്മാണത്തിന്.",
+     "w": [
+      "",
+      "Sulphuric acid is made by the Contact process.",
+      "Nitric acid is made by the Ostwald process (from ammonia).",
+      "Sodium hydroxide is made by the chlor-alkali process (electrolysis of brine)."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Current affairs: Khelo India Youth Games 2026",
+     "q": "Which state won the overall title at the Khelo India Youth Games 2026, which concluded at Hyderabad, Telangana, on 22 December 2026?",
+     "o": [
+      "Haryana",
+      "Maharashtra",
+      "Rajasthan",
+      "Telangana"
+     ],
+     "a": 1,
+     "e": "Maharashtra won its fourth consecutive Khelo India Youth Games title with 143 medals (58 gold, 35 silver, 50 bronze). Haryana was second (49 gold) and Rajasthan third (22 gold). President Droupadi Murmu was the chief guest at the closing ceremony at Gachibowli Stadium, Hyderabad (source: News On AIR, 22 December 2026).",
+     "ml": "Khelo India Youth Games 2026 (Hyderabad) – Maharashtra തുടർച്ചയായ നാലാം തവണ overall title (143 medals, 58 gold). Haryana രണ്ടാമത്, Rajasthan മൂന്നാമത്.",
+     "w": [
+      "Haryana finished second with 49 gold medals.",
+      "",
+      "Rajasthan finished third with 22 gold medals.",
+      "Telangana was the host state (Hyderabad), not the overall winner."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "Government scheme: PM Vishwakarma",
+     "q": "'PM Vishwakarma', a Central Sector Scheme approved by the Union Cabinet in August 2023 with an outlay of Rs. 13,000 crore, covers _____ traditional trades in the first instance.",
+     "o": [
+      "12",
+      "15",
+      "21",
+      "18"
+     ],
+     "a": 3,
+     "e": "The Union Cabinet approved PM Vishwakarma on 16 August 2023 with an outlay of Rs. 13,000 crore for five years (2023-24 to 2027-28). It covers 18 traditional trades in the first instance, such as carpenter, boat maker, blacksmith, goldsmith, potter, cobbler, mason, barber, tailor and fishing net maker. Artisans get collateral-free credit of up to Rs. 1 lakh (first tranche) and Rs. 2 lakh (second tranche) at a concessional interest of 5 percent (source: PIB press release, 16 August 2023).",
+     "ml": "PM Vishwakarma (Cabinet approval 16 August 2023, outlay Rs. 13,000 crore): 18 traditional trades (carpenter, blacksmith, potter, tailor…). Loan Rs. 1 lakh + Rs. 2 lakh, 5 percent interest.",
+     "w": [
+      "The scheme covers 18 trades, not 12.",
+      "The scheme covers 18 trades, not 15.",
+      "The scheme covers 18 trades, not 21.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonym",
+     "q": "Match the word with its closest synonym. Word: Candid",
+     "o": [
+      "Secretive",
+      "Clever",
+      "Frank",
+      "Rude"
+     ],
+     "a": 2,
+     "e": "'Candid' means open, honest and direct in what one says. Its closest synonym is 'Frank'. Example: She gave a candid (frank) answer about her mistakes.",
+     "ml": "'Candid' = തുറന്നു സത്യസന്ധമായി പറയുന്ന. Synonym = Frank.",
+     "w": [
+      "'Secretive' means hiding things, which is nearly the opposite of candid.",
+      "'Clever' means intelligent or smart, not honest and open.",
+      "",
+      "'Rude' means impolite; a candid person can be polite."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonym",
+     "q": "Choose the word that is most opposite in meaning to 'Hostile'.",
+     "o": [
+      "Aggressive",
+      "Unkind",
+      "Angry",
+      "Friendly"
+     ],
+     "a": 3,
+     "e": "'Hostile' means unfriendly and ready to fight or oppose. Its opposite is 'Friendly'. Example: The villagers were not hostile; they were friendly to the visitors.",
+     "ml": "'Hostile' = ശത്രുതാപരമായ, unfriendly. Opposite = Friendly.",
+     "w": [
+      "'Aggressive' is close in meaning to hostile, not opposite.",
+      "'Unkind' is close in meaning to hostile, not opposite.",
+      "'Angry' is close in meaning to hostile, not opposite.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "The given sentence is divided into three segments. Select the segment that contains a grammatical error. If there is no error, select 'No error'. One of my friend / has bought / a new red bike.",
+     "o": [
+      "One of my friend",
+      "has bought",
+      "a new red bike",
+      "No error"
+     ],
+     "a": 0,
+     "e": "'One of' is always followed by a plural noun: one of my friends. So the first segment is wrong. Correct sentence: One of my friends has bought a new red bike. ('has' is correct because the subject is 'one'.)",
+     "ml": "'One of' കഴിഞ്ഞ് plural noun വേണം: One of my friends. Subject 'one' ആയതുകൊണ്ട് 'has bought' ശരിയാണ്.",
+     "w": [
+      "",
+      "'has bought' is correct, because the subject is 'one' (singular).",
+      "'a new red bike' is correct.",
+      "There is an error: 'friend' must be 'friends' after 'one of'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Active and passive voice",
+     "q": "Select the option that expresses the given sentence in passive voice. Rahul has completed the project.",
+     "o": [
+      "The project was completed by Rahul.",
+      "The project has been completed by Rahul.",
+      "The project had been completed by Rahul.",
+      "The project has completed by Rahul."
+     ],
+     "a": 1,
+     "e": "The sentence is in the present perfect tense (has + V3). Its passive form is has/have + been + V3. The object 'the project' becomes the subject: The project has been completed by Rahul.",
+     "ml": "Present perfect active (has + V3) → passive: has been + V3. The project has been completed by Rahul.",
+     "w": [
+      "'was completed' is simple past; the tense must stay present perfect.",
+      "",
+      "'had been completed' is past perfect; the tense must stay present perfect.",
+      "'has completed' misses 'been', so it is still active and wrong in meaning."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Para jumble",
+     "q": "Given below are six sentences taken from a paragraph. The first and the last sentences are numbered S1 and S6. The middle four sentences are labelled A, B, C and D. Find the correct order of A, B, C and D. S1: Ramu woke up early on the morning of his exam. A: After a quick bath, he put his admit card, pen and photo in his bag. B: He reached the exam centre half an hour before the gate closed. C: Then he caught the 7 o'clock bus to the town. D: Inside the hall, he read every question carefully before marking his answers. S6: When the results came, he found that he had passed with good marks.",
+     "o": [
+      "CABD",
+      "ABCD",
+      "ACBD",
+      "ACDB"
+     ],
+     "a": 2,
+     "e": "The events follow time order: he woke up (S1), bathed and packed his bag (A), 'Then' caught the bus (C), reached the centre (B), wrote the exam in the hall (D), and later got the result (S6). So the order is ACBD.",
+     "ml": "സമയക്രമം: ഉണർന്നു (S1) → കുളിച്ച് bag pack ചെയ്തു (A) → 'Then' bus കയറി (C) → centre-ൽ എത്തി (B) → hall-ൽ exam എഴുതി (D) → result (S6). Order = ACBD.",
+     "w": [
+      "C begins with 'Then', so it must come after another action (A); it cannot follow S1 directly.",
+      "B (reaching the centre) cannot come before C (catching the bus).",
+      "",
+      "D (inside the hall) cannot come before B (reaching the exam centre)."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "title": "Daily mock (MTS 2025 style)",
