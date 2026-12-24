@@ -726,13 +726,30 @@ const dayCheck=()=>{if(dayNow()===dkey)return;for(const id of ['simBox','focusBo
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(dayCheck,500)});
 setInterval(()=>{if(!document.hidden)dayCheck()},5*60000);
 let st={stats:{},mistakes:[],done:{},pomo:{},fs:18};
-try{const raw=localStorage.getItem('amalMts');if(raw)st=Object.assign(st,JSON.parse(raw));}catch(e){}
+/* Saved progress is checked before use (error test, 24 Dec 2026): a field of the wrong kind is dropped instead of stopping the app;
+   a save that cannot be read is kept aside, and yesterday's backup copy is used instead. */
+const ST_TYPES={stats:'o',mistakes:'a',done:'o',pomo:'o',fs:'n',myMocks:'a',course:'o',today:'o',lq:'o',wk:'o',wkTry:'o',rev:'o',top:'o',log:'o',seen:'o',passed:'o',revDone:'o',dmDone:'o',genMist:'o',rtWake:'o',fmHist:'a',set:'o',shown:'o',schDone:'o',fix:'o',qq:'o',qqLog:'o',bestStreak:'n',rd:'o',pwdChk:'o',wnSeen:'a',drill:'o',tw:'o',cards:'o',hiddenQ:'a',target:'n',mkS:'o',spd:'o',heard:'o',applied:'o',coach:'o',act:'a',wrongLog:'a',method:'o',auto:'o',wrote:'o',explained:'o',rehearse:'a',actSnap:'o',sleepOn:'o',motivOn:'o',ready:'o',busy:'o',ev:'o',heardNews:'o',doneOn:'o',mixN:'o',fmUsed:'o',fmLast:'o',dmOther:'o',reports:'a'};
+function stFix(o){if(!o||typeof o!=='object'||Array.isArray(o))return null;let n=0;
+  Object.keys(ST_TYPES).forEach(k=>{if(!(k in o))return;const v=o[k],t=ST_TYPES[k],ok=v!==null&&(t==='a'?Array.isArray(v):t==='n'?typeof v==='number':typeof v==='object'&&!Array.isArray(v));if(!ok){delete o[k];n++}});
+  if(o.stats)Object.keys(o.stats).forEach(k=>{const x=o.stats[k];if(!x||typeof x!=='object'){delete o.stats[k];n++}});
+  if(o.fmRun&&(typeof o.fmRun!=='object'||!Array.isArray(o.fmRun.parts)||!Array.isArray(o.fmRun.sessions)||o.fmRun.parts.some(p=>!p||!Array.isArray(p.qs)))){delete o.fmRun;n++}
+  if(o.qRun&&typeof o.qRun!=='object'){delete o.qRun;n++}
+  ['fmHist','mistakes','wrongLog'].forEach(k=>{if(Array.isArray(o[k]))o[k]=o[k].filter(x=>x!==null&&x!==undefined)});
+  o._fixed=n;return o}
+let stRestored='';
+try{const raw=localStorage.getItem('amalMts');if(raw){let o=null;try{o=stFix(JSON.parse(raw))}catch(e){o=null}
+  if(!o){try{if(!localStorage.getItem('amalMts.broken'))localStorage.setItem('amalMts.broken',raw.slice(0,2000000))}catch(e){}
+    try{const b=localStorage.getItem('amalMts.bak');o=b?stFix(JSON.parse(b)):null;if(o)stRestored='backup'}catch(e){o=null}}
+  if(o){delete o._fixed;st=Object.assign(st,o)}}}catch(e){}
+function stBackup(){try{const d=new Date().toISOString().slice(0,10);if(localStorage.getItem('amalMts.bakDay')===d)return;const raw=localStorage.getItem('amalMts');if(!raw)return;JSON.parse(raw);localStorage.setItem('amalMts.bak',raw);localStorage.setItem('amalMts.bakDay',d)}catch(e){try{localStorage.removeItem('amalMts.bak')}catch(e2){}}}
+setTimeout(stBackup,20000);
+if(stRestored)setTimeout(()=>{try{const b=document.createElement('div');b.className='note';b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;border-left:4px solid #b45309;background:var(--card,#fff)';b.textContent='Your saved progress could not be read, so the app used its backup copy from the last day you studied. Anything after that may be missing.';document.body.appendChild(b);setTimeout(()=>b.remove(),12000)}catch(e){}},1500);
 SECS.forEach(s=>{if(!st.stats[s])st.stats[s]={a:0,c:0}});
 let MOCKS=[];if(!st.myMocks)st.myMocks=[];
 const freeLS=()=>{const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('data:')===0)ks.push(k)}ks.forEach(k=>localStorage.removeItem(k))};
 let saveWarned=false;
 const saveFail=()=>{if(saveWarned)return;saveWarned=true;try{const b=document.createElement('div');b.id='saveWarn';b.setAttribute('role','alert');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;background:#b91c1c;color:#fff;padding:12px 14px;border-radius:10px;font-size:15px;line-height:1.4';b.textContent='Your progress could not be saved on this phone because its storage for the app is full. Tell Claude so it can be fixed. Tap to close.';b.onclick=()=>b.remove();document.body.appendChild(b)}catch(e){}};
-const lsSave=()=>{const t=JSON.stringify(st);try{localStorage.setItem('amalMts',t)}catch(e){try{freeLS();localStorage.setItem('amalMts',t)}catch(e2){saveFail()}}};
+const lsSave=()=>{const t=JSON.stringify(st);try{localStorage.setItem('amalMts',t)}catch(e){try{freeLS();localStorage.setItem('amalMts',t)}catch(e2){try{localStorage.removeItem('amalMts.bak');localStorage.removeItem('amalMts.broken');localStorage.setItem('amalMts',t)}catch(e3){saveFail()}}}};
 const save=()=>{st._t=Date.now();try{markKeys()}catch(e){}lsSave();try{syncSoon()}catch(e){}};
 const setFs=()=>document.documentElement.style.setProperty('--fs',st.fs+'px');setFs();
 $('bigger').onclick=()=>{st.fs=Math.min(26,st.fs+2);setFs();save()};
@@ -1650,6 +1667,14 @@ function autoUpd(){try{if(!UPD||!UPD.url||Date.now()-_autoTried<30*60000)return;
 {const _du=drawUpd;drawUpd=function(){const r=_du.apply(this,arguments);try{autoUpd()}catch(e){}return r}}
 setInterval(()=>{try{checkUpd(false)}catch(e){}},60*60000);
 setInterval(()=>{try{autoUpd()}catch(e){}},5*60000);
+
+/* Error test, 24 Dec 2026: (1) a mock part that comes out short (first start with no internet) is filled from the other questions
+   of that subject, class questions too; (2) a second Submit at the same moment as the timer's own submit is ignored. */
+{const _bmF=buildMock;buildMock=function(kind,subj){const f=_bmF.apply(this,arguments);try{const N={Quant:20,Reasoning:20,GA:25,English:25,CA:25};
+  f.parts.forEach(p=>{const n=kind==='full'||kind==='s1'?N[p.s]:(['GA','English','CA'].includes(p.s)?25:20);if(!n||p.qs.length>=n)return;const have=new Set(p.qs.map(q=>q.q));
+    const pool=freshFirst(Q.filter(q=>(p.s==='GA'?(q.s==='GA'||q.s==='CA'):q.s===p.s)&&Array.isArray(q.o)&&q.o.length===4&&!have.has(q.q)));
+    for(const q0 of pool){if(p.qs.length>=n)break;const q=shufO(q0);have.add(q.q);p.qs.push({id:q.id,s:q.s,t:topicOf(q),q:q.q,o:q.o,a:q.a,e:q.e,ml:q.ml,w:q.w||undefined})}})}catch(e){}return f}}
+{const _fss=fmSubmitSession;fmSubmitSession=function(){if(!fm||!Array.isArray(fm.sessions))return;return _fss.apply(this,arguments)}}
 
 /* daily mock and weekly test come in exam order: Session 1 (Maths, Reasoning) then Session 2 (GA, English), as in the MTS 2025 paper */
 const EXAM_ORD=s=>({Quant:0,Reasoning:1,GA:2,CA:2,English:3})[s]??4;
@@ -3446,8 +3471,13 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
    the daily mock file and the lesson tests with different ids, so it kept coming back. Mocks, smart practice
    and the pop-up quiz now pick questions you have not answered before first. */
 function sKey(q){return 't:'+String((q&&q.q)||'').toLowerCase().replace(/\s+/g,' ').trim().slice(0,140)}
-function seenN(q){const S=st.seen||{};return Math.max(S[q.id]||0,S[sKey(q)]||0)}
-{const _recNR=rec;rec=function(q,ok,skip){_recNR(q,ok,skip);try{const k=sKey(q);st.seen[k]=(st.seen[k]||0)+1}catch(e){}}}
+/* question text is kept as a short code, not the whole text (error test, 24 Dec 2026: the saved progress grew about 220 bytes per question) */
+function hStr(t){let h=5381;for(let i=0;i<t.length;i++)h=((h*33)^t.charCodeAt(i))>>>0;return h.toString(36)}
+function sKeyH(q){return 'h:'+hStr(sKey(q))}
+function seenN(q){const S=st.seen||{};return Math.max(S[q.id]||0,S[sKeyH(q)]||0)}
+try{const S=st.seen||{};let ch=0;Object.keys(S).forEach(k=>{if(k.startsWith('t:')){const h='h:'+hStr(k);S[h]=Math.max(S[h]||0,S[k]);delete S[k];ch++}});
+  const sh=st.shown||{},old=new Date(Date.now()-150*864e5).toISOString().slice(0,10);Object.keys(sh).forEach(k=>{if(sh[k]<old){delete sh[k];ch++}});if(ch)setTimeout(()=>{try{save()}catch(e){}},3000)}catch(e){}
+{const _recNR=rec;rec=function(q,ok,skip){_recNR(q,ok,skip);try{const k=sKeyH(q);st.seen[k]=(st.seen[k]||0)+1}catch(e){}}}
 /* pop-up quiz pack big enough for a whole work day, so it does not wrap around and repeat */
 function qqN(){const e=Math.max(5,+(st.qq&&st.qq.every)||60);let span=600;try{const c=qqCfg();span=Math.max(60,(+c.to.slice(0,2)*60+ +c.to.slice(3))-(+c.from.slice(0,2)*60+ +c.from.slice(3)))}catch(x){}return Math.max(40,Math.min(160,Math.ceil(span/e)+10))}
 

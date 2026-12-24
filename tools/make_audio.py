@@ -59,7 +59,7 @@ def build():
         if ps:
             items.append({'kind': kind, 'title': clean(title)[:200], 'parts': ps})
 
-    add('intro', 'Bus mode', part('ബസ് മോഡ് തുടങ്ങുന്നു. ആദ്യം ഇന്നത്തെ ക്ലാസ് നോട്ടുകൾ, പിന്നെ ഷോർട്ട്കട്ടുകൾ, പിന്നെ വാർത്തകൾ, ക്വിസ്, ഇന്നത്തെ വാക്കുകൾ. ഹെഡ്സെറ്റ് ബട്ടൺ ഒരു തവണ അമർത്തിയാൽ നിർത്താം.', 500))
+    add('intro', 'Bus mode', part('ബസ് മോഡ് തുടങ്ങുന്നു. ആദ്യം ഷോർട്ട്കട്ടുകൾ, പിന്നെ വാർത്തകൾ, ക്വിസ്, ഇന്നത്തെ വാക്കുകൾ. ഹെഡ്സെറ്റ് ബട്ടൺ ഒരു തവണ അമർത്തിയാൽ നിർത്താം.', 500))
     # teaching first: the class notes of today's and the last class day's lessons, then today's shortcuts
     try:
         top, sched = load('topics.json'), load('schedule.json')
@@ -70,7 +70,9 @@ def build():
         # no revision of a class day from before a break (more than three days back), so a restart plays only the new classes
         days = [d for d in days if (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(d)).days <= 3]
         for d in reversed(days):
-            for x in [x for x in sched['lessons'] if x['date'] == d and x['id'] in notes]:
+            # the class notes are no longer read here (error test, 24 Dec 2026): every audio class has its own natural voice
+            # in the 'class-audio' release, and these old video-schedule classes cost about 85 MB of mobile data a day
+            for x in []:
                 n, maths = notes[x['id']], x['subject'] in ('Quant', 'Reasoning')
                 head = ('Today\'s class. ' if d == today else 'Revision of the last class. ') + x['subject'] + ': ' + re.sub(r'\s*\+.*$', '', x['title']) + '.'
                 if n.get('story'):
