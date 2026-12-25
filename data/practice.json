@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "days": [
+  {
+   "date": "2026-12-25",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "If A : B = 3 : 5 and B : C = 4 : 7, then A : C = ?",
+     "o": [
+      "12 : 35",
+      "3 : 7",
+      "15 : 28",
+      "21 : 20"
+     ],
+     "a": 0,
+     "e": "Make B the same: A : B = 12 : 20 and B : C = 20 : 35. So A : B : C = 12 : 20 : 35. A : C = 12 : 35.",
+     "ml": "B ഒരേ സംഖ്യയാക്കുക (20). A : C = 12 : 35.",
+     "w": [
+      "",
+      "You took 3 and 7 directly. First make B equal in both ratios.",
+      "You multiplied 3 × 5 and 4 × 7. Make B equal instead.",
+      "You turned the ratio upside down."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "Two numbers are in the ratio 5 : 8. If 12 is added to each, the ratio becomes 2 : 3. What is the smaller number?",
+     "o": [
+      "48",
+      "60",
+      "72",
+      "96"
+     ],
+     "a": 1,
+     "e": "Let the numbers be 5x and 8x. (5x + 12) : (8x + 12) = 2 : 3. So 15x + 36 = 16x + 24, x = 12. Smaller number = 5 × 12 = 60.",
+     "ml": "5x, 8x എടുക്കുക. 3(5x+12) = 2(8x+12) → x = 12. ചെറിയ സംഖ്യ 60.",
+     "w": [
+      "You took x = 12 but multiplied by 4. The smaller number is 5x.",
+      "",
+      "72 is 60 + 12, the number after adding 12.",
+      "96 is the bigger number, 8x."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "A price is increased by 20% and then decreased by 20%. What is the net change?",
+     "o": [
+      "No change",
+      "4% decrease",
+      "4% increase",
+      "2% decrease"
+     ],
+     "a": 1,
+     "e": "Take 100. After +20%: 120. After −20%: 120 − 24 = 96. Net change = 4% decrease.",
+     "ml": "100 → 120 → 96. 4% കുറവ്.",
+     "w": [
+      "The 20% decrease is on 120, not on 100, so it is not 'no change'.",
+      "",
+      "The final value 96 is less than 100, so it is a decrease.",
+      "Net change = 20 × 20 ÷ 100 = 4%, not 2%."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Percentage",
+     "q": "35% of a number is 245. What is the number?",
+     "o": [
+      "650",
+      "700",
+      "750",
+      "857"
+     ],
+     "a": 1,
+     "e": "1% = 245 ÷ 35 = 7. 100% = 7 × 100 = 700.",
+     "ml": "1% = 245 ÷ 35 = 7. സംഖ്യ = 700.",
+     "w": [
+      "Check: 35% of 650 is 227.5, not 245.",
+      "",
+      "Check: 35% of 750 is 262.5, not 245.",
+      "857 is about 245 × 3.5. Divide 245 by 35 to get 1% = 7."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "What is the mean proportional between 9 and 25?",
+     "o": [
+      "15",
+      "17",
+      "16",
+      "225"
+     ],
+     "a": 0,
+     "e": "Mean proportional = √(9 × 25) = √225 = 15.",
+     "ml": "Mean proportional = √(9 × 25) = 15.",
+     "w": [
+      "",
+      "17 is the average (9 + 25) ÷ 2. Mean proportional uses the square root of the product.",
+      "16 is not √225.",
+      "225 is the product. Take its square root: 15."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Maths operations",
+     "q": "If '+' means '×', '×' means '−', '−' means '÷' and '÷' means '+', what is 8 + 3 × 12 − 4 ÷ 5?",
+     "o": [
+      "26",
+      "24",
+      "31",
+      "20"
+     ],
+     "a": 0,
+     "e": "Change the signs: 8 × 3 − 12 ÷ 4 + 5. Do ÷ and × first: 24 − 3 + 5. Answer = 26.",
+     "ml": "ചിഹ്നങ്ങൾ മാറ്റുക: 8 × 3 − 12 ÷ 4 + 5 = 24 − 3 + 5 = 26.",
+     "w": [
+      "",
+      "You forgot to add 5 at the end and added 3 instead.",
+      "You did not divide 12 by 4 first (BODMAS).",
+      "You subtracted 4 instead of 12 ÷ 4 = 3."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Ravi walks 5 km north, turns right and walks 3 km, then turns right and walks 9 km. How far is he from the start?",
+     "o": [
+      "5 km",
+      "7 km",
+      "4 km",
+      "17 km"
+     ],
+     "a": 0,
+     "e": "North 5, then east 3, then south 9. He is 4 km south and 3 km east of the start. Distance = √(4² + 3²) = 5 km.",
+     "ml": "4 km തെക്ക്, 3 km കിഴക്ക്. ദൂരം = √(16 + 9) = 5 km.",
+     "w": [
+      "",
+      "7 = 4 + 3. Use the straight-line distance, √(4² + 3²).",
+      "4 km is only the north-south gap.",
+      "17 is the total distance walked, not the distance from start."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "A man faces east. He turns 90° clockwise, then 180° anticlockwise. Which direction does he face now?",
+     "o": [
+      "North",
+      "South",
+      "West",
+      "East"
+     ],
+     "a": 0,
+     "e": "East, turned 90° clockwise = South. South, turned 180° = North.",
+     "ml": "കിഴക്ക് → 90° ക്ലോക്ക്‌വൈസ് = തെക്ക് → 180° = വടക്ക്.",
+     "w": [
+      "",
+      "South is after the first turn only.",
+      "West would need a 90° turn from south.",
+      "East is where he started."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Number series",
+     "q": "Find the next number: 3, 8, 15, 24, 35, ?",
+     "o": [
+      "46",
+      "48",
+      "49",
+      "50"
+     ],
+     "a": 1,
+     "e": "The terms are 2² − 1, 3² − 1, 4² − 1, 5² − 1, 6² − 1. Next = 7² − 1 = 48. (Differences 5, 7, 9, 11, 13.)",
+     "ml": "n² − 1: അടുത്തത് 7² − 1 = 48.",
+     "w": [
+      "46 adds 11 again; the difference grows by 2 each time.",
+      "",
+      "49 is 7²; you forgot the − 1.",
+      "50 is 7² + 1."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Coding-decoding",
+     "q": "If TABLE is coded as UBCMF, how is CHAIR coded?",
+     "o": [
+      "DIBJS",
+      "DIBKS",
+      "BGZHQ",
+      "DJBJS"
+     ],
+     "a": 0,
+     "e": "Each letter moves one step forward: T→U, A→B. So C→D, H→I, A→B, I→J, R→S = DIBJS.",
+     "ml": "ഓരോ അക്ഷരവും +1: CHAIR → DIBJS.",
+     "w": [
+      "",
+      "I + 1 is J, not K.",
+      "You moved each letter one step back.",
+      "H + 1 is I, not J."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "This is the boy ______ father is a doctor.",
+     "o": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "a": 2,
+     "e": "We need a word that shows possession (the boy's father). 'Whose' shows possession.",
+     "ml": "'whose' = ആരുടെ (possession).",
+     "w": [
+      "'Who' is a subject; it cannot show the boy's father.",
+      "'Whom' is an object.",
+      "",
+      "'Which' is for things, not people."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "She sings ______.",
+     "o": [
+      "beautiful",
+      "beautifully",
+      "beauty",
+      "beautify"
+     ],
+     "a": 1,
+     "e": "'Sings' is a verb. A verb is described by an adverb: 'beautifully'.",
+     "ml": "Verb-നെ വിശദീകരിക്കാൻ adverb: beautifully.",
+     "w": [
+      "'Beautiful' is an adjective; it describes nouns.",
+      "",
+      "'Beauty' is a noun.",
+      "'Beautify' is a verb."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the part with the error: (A) He is / (B) more taller / (C) than his brother. / (D) No error",
+     "o": [
+      "He is",
+      "more taller",
+      "than his brother",
+      "No error"
+     ],
+     "a": 1,
+     "e": "'Taller' is already a comparative. Do not add 'more'. Correct: 'He is taller than his brother.'",
+     "ml": "'taller' തന്നെ comparative ആണ്; 'more' വേണ്ട.",
+     "w": [
+      "'He is' is correct.",
+      "",
+      "'than his brother' is correct.",
+      "There is an error: 'more taller' is a double comparative."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Synonyms",
+     "q": "Select the word closest in meaning to 'DILIGENT'.",
+     "o": [
+      "Lazy",
+      "Hard-working",
+      "Careless",
+      "Clever"
+     ],
+     "a": 1,
+     "e": "Diligent means working carefully and with effort. Hard-working means the same.",
+     "ml": "Diligent = കഠിനാധ്വാനിയായ = hard-working.",
+     "w": [
+      "Lazy is the opposite.",
+      "",
+      "Careless is the opposite.",
+      "Clever is about intelligence, not effort."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Antonyms",
+     "q": "Select the word opposite in meaning to 'GENEROUS'.",
+     "o": [
+      "Kind",
+      "Selfish",
+      "Helpful",
+      "Rich"
+     ],
+     "a": 1,
+     "e": "Generous means happy to give. The opposite is selfish.",
+     "ml": "Generous = ഉദാരമനസ്കൻ; opposite = selfish.",
+     "w": [
+      "Kind is close in meaning, not opposite.",
+      "",
+      "Helpful is close in meaning.",
+      "Rich is about money, not about giving."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Hampi, the capital of the Vijayanagara Empire, stands on the bank of which river?",
+     "o": [
+      "Krishna",
+      "Tungabhadra",
+      "Godavari",
+      "Kaveri"
+     ],
+     "a": 1,
+     "e": "Hampi is on the south bank of the Tungabhadra river in Karnataka.",
+     "ml": "ഹംപി തുംഗഭദ്ര നദിയുടെ തീരത്ത്.",
+     "w": [
+      "The Krishna is further north; Raichur doab lies between Krishna and Tungabhadra.",
+      "",
+      "The Godavari flows far to the north.",
+      "The Kaveri flows in south Karnataka and Tamil Nadu."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who founded the Bahmani kingdom in 1347?",
+     "o": [
+      "Alauddin Hasan Bahman Shah",
+      "Muhammad bin Tughlaq",
+      "Mahmud Gawan",
+      "Firuz Shah Tughlaq"
+     ],
+     "a": 0,
+     "e": "Alauddin Hasan Bahman Shah founded the Bahmani kingdom in 1347; its first capital was Gulbarga.",
+     "ml": "ബഹ്മനി രാജ്യം: അലാവുദ്ദീൻ ഹസൻ ബഹ്മൻ ഷാ (1347).",
+     "w": [
+      "",
+      "He was the Delhi Sultan; the Bahmani kingdom broke away from him.",
+      "Mahmud Gawan was a later Bahmani minister.",
+      "Firuz Shah Tughlaq ruled Delhi, not the Deccan."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Which Delhi Sultan introduced market reforms and price control?",
+     "o": [
+      "Iltutmish",
+      "Balban",
+      "Alauddin Khalji",
+      "Firuz Shah Tughlaq"
+     ],
+     "a": 2,
+     "e": "Alauddin Khalji fixed prices of grain and goods and set up market officers.",
+     "ml": "വിപണി പരിഷ്കാരം: അലാവുദ്ദീൻ ഖിൽജി.",
+     "w": [
+      "Iltutmish started the iqta system and silver tanka.",
+      "Balban is known for 'blood and iron' policy.",
+      "",
+      "Firuz Shah built canals and towns."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "In the First Battle of Panipat (1526), Babur defeated:",
+     "o": [
+      "Ibrahim Lodi",
+      "Hemu",
+      "Rana Sanga",
+      "Sher Shah Suri"
+     ],
+     "a": 0,
+     "e": "Babur defeated Ibrahim Lodi in 1526 and founded the Mughal Empire.",
+     "ml": "1526 പാനിപ്പത്ത്: ബാബർ ഇബ്രാഹിം ലോദിയെ തോൽപ്പിച്ചു.",
+     "w": [
+      "",
+      "Hemu lost the Second Battle of Panipat (1556) to Akbar.",
+      "Babur defeated Rana Sanga at Khanwa (1527).",
+      "Sher Shah defeated Humayun, not Babur."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who wrote 'Harshacharita', the life of King Harshavardhana?",
+     "o": [
+      "Kalidasa",
+      "Banabhatta",
+      "Harisena",
+      "Kalhana"
+     ],
+     "a": 1,
+     "e": "Banabhatta, Harsha's court poet, wrote Harshacharita and Kadambari.",
+     "ml": "ഹർഷചരിതം എഴുതിയത് ബാണഭട്ടൻ.",
+     "w": [
+      "Kalidasa wrote Abhijnanashakuntalam.",
+      "",
+      "Harisena wrote the Allahabad Pillar inscription.",
+      "Kalhana wrote Rajatarangini."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "title": "Daily mock (MTS 2025 style)",

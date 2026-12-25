@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-25",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 13 Dec)",
+   "name": "December 2026 (till 25 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -265,6 +265,35 @@
      "cat": "International",
      "title": "India and Canada finish trade deal talks",
      "text": "PM Modi and Canada's PM Mark Carney announced the end of talks on the India–Canada CEPA trade deal in Ottawa. It will be signed in 2027. The aim is 70 billion Canadian dollars of trade by 2030."
+    },
+    {
+     "cat": "Days",
+     "title": "National Consumer Day, 24 December: 40 years of the Consumer Protection Act",
+     "text": "National Consumer Day was observed on 24 December 2026. It marks 40 years since the Consumer Protection Act, 1986 got the President's assent on 24 December 1986. This year's theme is 'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'. Consumer Affairs Minister Pralhad Joshi launched the SAJAG dashboard, which flags sudden rises in complaints.",
+     "gk": "The Consumer Protection Act, 2019 replaced the 1986 Act and created the Central Consumer Protection Authority (CCPA). World Consumer Rights Day is on 15 March.",
+     "ml": "ഡിസംബർ 24 ദേശീയ ഉപഭോക്തൃ ദിനം. 1986-ലെ ഉപഭോക്തൃ സംരക്ഷണ നിയമത്തിന് 40 വർഷം. മന്ത്രി പ്രൾഹാദ് ജോഷി SAJAG ഡാഷ്ബോർഡ് പുറത്തിറക്കി."
+    },
+    {
+     "cat": "Schemes",
+     "title": "National PESA Day: 30 years of the PESA Act",
+     "text": "National PESA Day on 24 December 2026 marked 30 years of the PESA Act, enacted on 24 December 1996. PESA takes Panchayati Raj to tribal Scheduled Areas in ten States and gives the Gram Sabha the main role. The Ministry of Panchayati Raj launched the PESA App and released a postage stamp, '30 Years of PESA'.",
+     "gk": "PESA = Panchayats (Extension to the Scheduled Areas) Act, 1996. Panchayati Raj got constitutional status by the 73rd Amendment (1992).",
+     "ml": "PESA നിയമത്തിന് 30 വർഷം (1996 ഡിസംബർ 24). പത്ത് സംസ്ഥാനങ്ങളിലെ ആദിവാസി മേഖലകളിൽ ഗ്രാമസഭയ്ക്ക് പ്രധാന അധികാരം. PESA ആപ്പും സ്റ്റാമ്പും പുറത്തിറക്കി."
+    },
+    {
+     "cat": "States",
+     "state": "Madhya Pradesh",
+     "title": "Asia's first Telecom Manufacturing Zone in Gwalior",
+     "text": "Union Home Minister Amit Shah laid the foundation (bhoomipoojan) of Asia's first Telecom Manufacturing Zone in Gwalior, Madhya Pradesh, on 24 December 2026. It is expected to bring over Rs 5,000 crore of investment and more than 19,000 jobs.",
+     "gk": "Gwalior is in Madhya Pradesh; the capital of Madhya Pradesh is Bhopal.",
+     "ml": "ഏഷ്യയിലെ ആദ്യ ടെലികോം നിർമ്മാണ മേഖല മധ്യപ്രദേശിലെ ഗ്വാളിയോറിൽ. അമിത് ഷാ ഡിസംബർ 24-ന് ഭൂമിപൂജ നടത്തി. 5,000 കോടിയിലധികം നിക്ഷേപം, 19,000-ലധികം ജോലി."
+    },
+    {
+     "cat": "Awards",
+     "title": "Azim Premji gets the Indira Gandhi Prize for Peace, Disarmament and Development 2026",
+     "text": "Wipro founder Azim Premji is the recipient of the Indira Gandhi Prize for Peace, Disarmament and Development for 2026. The jury was chaired by Shivshankar Menon. The prize is given by the Indira Gandhi Memorial Trust.",
+     "gk": "The Indira Gandhi Prize for Peace, Disarmament and Development was instituted in 1986.",
+     "ml": "2026-ലെ ഇന്ദിരാ ഗാന്ധി സമാധാന, നിരായുധീകരണ, വികസന സമ്മാനം വിപ്രോ സ്ഥാപകൻ അസിം പ്രേംജിക്ക്."
     }
    ],
    "quiz": [
@@ -571,6 +600,44 @@
       "That ended Anglo-Indian seats.",
       "That was GST."
      ]
+    },
+    {
+     "q": "The PESA Act, which completed 30 years on 24 December 2026, was enacted in which year?",
+     "o": [
+      "1992",
+      "1993",
+      "1996",
+      "2006"
+     ],
+     "a": 2,
+     "e": "PESA was enacted on 24 December 1996. It extends Panchayati Raj to Scheduled Areas.",
+     "t": "Current affairs",
+     "ml": "1996.",
+     "w": [
+      "1992 is the year of the 73rd Amendment.",
+      "1993 is when the 73rd Amendment came into force.",
+      "",
+      "2006 is the Forest Rights Act."
+     ]
+    },
+    {
+     "q": "Who received the Indira Gandhi Prize for Peace, Disarmament and Development for 2026?",
+     "o": [
+      "N. R. Narayana Murthy",
+      "Shiv Nadar",
+      "Azim Premji",
+      "Nandan Nilekani"
+     ],
+     "a": 2,
+     "e": "Wipro founder Azim Premji is the 2026 recipient. The prize was instituted in 1986.",
+     "t": "Current affairs",
+     "ml": "അസിം പ്രേംജി.",
+     "w": [
+      "Narayana Murthy founded Infosys; he is not the 2026 winner.",
+      "Shiv Nadar founded HCL; he is not the 2026 winner.",
+      "",
+      "Nandan Nilekani is linked to Aadhaar, not this prize."
+     ]
     }
    ],
    "sources": [
@@ -677,6 +744,18 @@
     {
      "name": "CrackTarget, Current Affairs 13 December 2026",
      "url": "https://cracktarget.com/current-affairs-13-december-2026/"
+    },
+    {
+     "name": "Current Affairs Pulse, 24 December 2026",
+     "url": "https://currentaffairspulse.com/date/2026-12-24"
+    },
+    {
+     "name": "Questionpaper4exam, Daily Current Affairs 24 December 2026",
+     "url": "https://questionpaper4exam.com/daily-current-affairs-24-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 24 December 2026",
+     "url": "https://affairscloud.com/current-affairs-24-december-2026/"
     }
    ],
    "videos": [
