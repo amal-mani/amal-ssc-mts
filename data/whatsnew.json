@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-25-kpsc-dec",
+   "date": "25 Dec 2026",
+   "title": "New Kerala PSC posts and MTS news",
+   "text": "Exam alerts now show the Kerala PSC 16 December gazette (last date 20 January 2027) and the 31 December list of about 140 posts. SSC MTS 2026 notice is still not out."
+  },
+  {
    "id": "2026-12-16-new-day-storage",
    "date": "16 Dec 2026",
    "title": "📅 Today always shows today, and your progress always has room to save",
@@ -233,36 +239,6 @@
    "date": "27 Nov 2026",
    "title": "New: report a wrong question",
    "text": "After answering, tap ⚑ Report this question if something is wrong. It is hidden from your practice at once, and you can send it to the morning update to fix."
-  },
-  {
-   "id": "2026-11-27-attend",
-   "date": "27 Nov 2026",
-   "title": "Classes you attend now count",
-   "text": "When you pass a class test (or tap Mark done), that day counts as studied: 1 class = a study day, 2 classes = a full day, and each class adds 45 minutes to Today's study. Days when you already passed a test are fixed too."
-  },
-  {
-   "id": "2026-11-27-popup-sound",
-   "date": "27 Nov 2026",
-   "title": "Pop-up quiz: sound and shorter gaps",
-   "text": "Pop-up questions now play a sound on the phone and PC (turn it off in My day → Pop-up quiz → Sound). You can also choose a gap of 5, 10, 15, 20 or 25 minutes."
-  },
-  {
-   "id": "2026-11-27-pwd",
-   "date": "27 Nov 2026",
-   "title": "New: help for PwD students",
-   "text": "My day now has PwD exam rules with a checklist, and reading settings: an easy-to-read font, more line space, a background colour, a reading ruler, words that light up while the app reads, and Simple mode."
-  },
-  {
-   "id": "2026-11-27-practice",
-   "date": "27 Nov 2026",
-   "title": "New in Practice",
-   "text": "2-minute speed drills (tables, squares, fractions to %), a 5-question mini set, a 15-minute study block, and scribe practice. Maths mistakes now show a picture too (ratio, time and work, speed)."
-  },
-  {
-   "id": "2026-11-27-ca",
-   "date": "27 Nov 2026",
-   "title": "Current affairs for 26 November added",
-   "text": "16 news items and an 8-question quiz. From now on the update runs every morning at 4:45 AM, and you will see a message here when something important changes."
   }
  ]
 }

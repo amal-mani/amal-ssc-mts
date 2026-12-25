@@ -1,13 +1,181 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-25",
  "note": "Dates come from the official sites or from news pages that quote the official notice. Always read the official notice before you apply. Besides SSC, Railway and Kerala PSC, the app also tracks central bodies like CSIR and ISRO.",
  "items": [
+  {
+   "id": "kpsc-2026-12-16",
+   "body": "Kerala PSC",
+   "name": "Kerala PSC: 26 notifications (Gazette 16 Dec 2026)",
+   "level": "Different posts. Most need a degree or diploma. Check each post.",
+   "status": "open",
+   "start": "2026-12-16",
+   "end": "2027-01-20",
+   "endTime": "12 midnight",
+   "exam": "",
+   "text": "Kerala PSC has opened applications for Category numbers 221/2026 to 253/2026. Last date is Wednesday 20 January 2027. Most posts are only for one community (NCA) or for society staff. The general posts near your level: Police Constable (Trainee) in the Armed Police Battalion (Cat. 227) needs a physical test too. You apply through your One Time Registration (OTR) profile on the Thulasi site. Kerala PSC takes no fee.",
+   "who": "Read the tag next to each post. 'Open to all' posts are general recruitment. NCA, society and community posts are not for everyone.",
+   "fee": "No fee",
+   "pwd": "Kerala PSC gives PwD reservation in many posts, but police posts are not open to PwD. The notice of each post says it.",
+   "posts": [
+    [
+     "221/2026",
+     "Junior Chemist (Hydrochemistry)",
+     "Ground Water Department",
+     "Open to all",
+     "en"
+    ],
+    [
+     "222/2026",
+     "Junior Overseer (Civil)",
+     "Kerala Livestock Development Board",
+     "Open to all",
+     "en"
+    ],
+    [
+     "223/2026",
+     "Assistant Personnel Officer",
+     "Kerala State Cashew Development Corporation",
+     "Open to all",
+     "en"
+    ],
+    [
+     "224/2026",
+     "Deputy Manager (Fertilizer)",
+     "Rubber Marketing Federation",
+     "Open to all",
+     "en"
+    ],
+    [
+     "225/2026",
+     "Mixingyard Supervisor",
+     "Rubber Marketing Federation",
+     "Open to all",
+     "chk"
+    ],
+    [
+     "226/2026",
+     "Mixingyard Supervisor",
+     "RUBBERMARK",
+     "Society category only",
+     "chk"
+    ],
+    [
+     "227/2026",
+     "Police Constable (Trainee), Armed Police Battalion",
+     "Kerala Police",
+     "Open to all",
+     "em"
+    ],
+    [
+     "228-231/2026",
+     "Assistant Professor in Arabic / Urdu",
+     "Collegiate Education",
+     "Only one community (NCA)",
+     "en"
+    ],
+    [
+     "232-238/2026",
+     "Assistant Professor (medical subjects)",
+     "Medical Education",
+     "Only one community (NCA)",
+     "en"
+    ],
+    [
+     "239-240/2026",
+     "Assistant Manager",
+     "Backward Classes Development Corporation",
+     "Only one community (NCA)",
+     "en"
+    ],
+    [
+     "241/2026",
+     "Stores/Purchase Officer",
+     "Milk Marketing Federation (MILMA)",
+     "Open to all (plus NCA-SC)",
+     "en"
+    ],
+    [
+     "242/2026",
+     "Woman Police Constable",
+     "Kerala Police",
+     "Only SCCC (NCA)",
+     "em"
+    ],
+    [
+     "243/2026",
+     "Assistant Gr-II / Junior Assistant",
+     "MATSYAFED",
+     "Society category only (NCA-SC)",
+     "em"
+    ],
+    [
+     "244/2026",
+     "Accounts Officer",
+     "Milk Marketing Federation (MILMA)",
+     "Open to all (plus NCA-SC)",
+     "en"
+    ],
+    [
+     "245/2026",
+     "Accounts Officer",
+     "Milk Marketing Federation (MILMA)",
+     "Society category only (NCA)",
+     "en"
+    ],
+    [
+     "246/2026",
+     "Driver cum Office Attendant (LMV)",
+     "KSCARD Bank",
+     "Society category only (NCA)",
+     "em"
+    ],
+    [
+     "247/2026",
+     "Electrician",
+     "Kerala State Film Development Corporation",
+     "Only Muslim (NCA)",
+     "chk"
+    ],
+    [
+     "248/2026",
+     "Marketing Manager (Fertilizer)",
+     "State Co-operative Marketing Federation",
+     "Open to all (plus NCA)",
+     "en"
+    ],
+    [
+     "249-250/2026",
+     "Field Officer",
+     "State Co-operative Marketing Federation",
+     "Open to all (plus NCA)",
+     "chk"
+    ],
+    [
+     "251/2026",
+     "Lower Division Clerk",
+     "HANTEX",
+     "Society category only (NCA-SC)",
+     "em"
+    ],
+    [
+     "252-253/2026",
+     "Clerk",
+     "RUBBERMARK",
+     "Society category only (NCA)",
+     "em"
+    ]
+   ],
+   "apply": "https://thulasi.psc.kerala.gov.in/thulasi/",
+   "notice": "https://www.keralapsc.gov.in/index.php/extra-ordinary-gazette-date-16122026",
+   "src": "https://www.keralapsc.gov.in/index.php/extra-ordinary-gazette-date-16122026",
+   "lang": "Kerala PSC: general posts (clerk, attender, police) have each question in English and Malayalam side by side. Technical posts are usually English only. The exact medium is in the exam programme."
+  },
   {
    "id": "kpsc-2026-11-16",
    "body": "Kerala PSC",
    "name": "Kerala PSC: 18 new notifications (Gazette 16 Nov 2026)",
    "level": "Different posts. Some need 10th, some need a degree. Check each post.",
-   "status": "open",
+   "status": "closed",
    "start": "2026-11-16",
    "end": "2026-12-16",
    "endTime": "12 midnight",
@@ -286,13 +454,13 @@
    "start": "",
    "end": "",
    "exam": "",
-   "text": "This is YOUR exam. The SSC calendar said the notice would come on 30 June 2026, but SSC postponed it. No new date is given yet. News sites expect it soon. When it comes, the form is usually open for about one month. Keep your photo, signature, 10th certificate and PwD certificate (UDID) ready now.",
+   "text": "This is YOUR exam. Checked on 25 December 2026: SSC has still not published the MTS 2026 notice. Exam-news sites say it is expected in December 2026 or soon after. When it comes, the form is usually open for about one month. Keep your photo, signature, 10th certificate and PwD certificate (UDID) ready now.",
    "who": "10th pass. Age usually 18-25 (MTS) and 18-27 (Havaldar), with extra years for PwD. Confirm in the new notice.",
    "fee": "Usually ₹100. PwD, SC, ST, women and ex-servicemen usually pay nothing. Confirm in the notice.",
    "pwd": "PwD candidates get extra time and can ask for a scribe. See 'PwD rules' in My day.",
    "apply": "https://ssc.gov.in",
    "notice": "https://ssc.gov.in",
-   "src": "https://www.adda247.com/jobs/ssc-mts-ga-gk-questions",
+   "src": "https://testbook.com/ssc-mts",
    "lang": "English or Hindi. SSC MTS can also be taken in Malayalam and other regional languages; the English section is always in English. Confirm in the notice."
   },
   {
@@ -319,16 +487,16 @@
    "name": "Kerala PSC: next gazette",
    "level": "Different posts",
    "status": "soon",
-   "start": "",
+   "start": "2026-12-31",
    "end": "",
    "exam": "",
-   "text": "Kerala PSC usually publishes new notifications around the middle and end of each month. The morning update checks the Kerala PSC site every day and adds new posts here in simple English.",
+   "text": "Kerala PSC will publish about 140 new posts on 31 December 2026, including LD Clerk and Sub-Inspector (news report, 22 Dec). Teaching posts are not included. For clerk and Last Grade Servant posts the upper age limit is now 40 (was 36). Exams for clerk and LGS posts will be after June 2027 (OMR test). The full list will be added here when the gazette is out.",
    "who": "",
    "fee": "No fee",
    "pwd": "",
    "apply": "https://thulasi.psc.kerala.gov.in/thulasi/",
    "notice": "https://www.keralapsc.gov.in/notifications",
-   "src": "https://www.keralapsc.gov.in/notifications",
+   "src": "https://www.onmanorama.com/news/kerala/2026/12/22/kerala-psc-recruitment-notification-december.html",
    "lang": "Kerala PSC: general posts (clerk, attender, police) have each question in English and Malayalam side by side. Technical posts are usually English only. The exact medium is in the exam programme."
   },
   {
@@ -409,7 +577,7 @@
    "body": "CSIR",
    "name": "CSIR: 23 MTS posts + 6 other posts (Advt R&A/02/2026)",
    "level": "10th pass (MTS)",
-   "status": "open",
+   "status": "closed",
    "start": "2026-11-20",
    "end": "2026-12-21",
    "endTime": "5 PM",
@@ -428,7 +596,7 @@
    "body": "CSIR",
    "name": "CSIR-NPL (Delhi): 25 MTS posts",
    "level": "10th pass",
-   "status": "open",
+   "status": "closed",
    "start": "",
    "end": "2026-12-23",
    "endTime": "",
@@ -447,7 +615,7 @@
    "body": "Railway",
    "name": "RRB Ministerial & Isolated posts (CEN 09/2026)",
    "level": "Special qualifications",
-   "status": "open",
+   "status": "closed",
    "start": "2026-11-05",
    "end": "2026-12-04",
    "endTime": "11:59 PM",
