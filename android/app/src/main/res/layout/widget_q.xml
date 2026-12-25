@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="10dp" android:background="@drawable/w_bg">
+    <TextView android:id="@+id/wsub" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#1D4ED8" android:textSize="13sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+    <LinearLayout android:id="@+id/wtop" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:id="@+id/wq" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:layout_marginBottom="6dp"
+            android:textColor="#0F172A" android:textSize="15sp" android:textStyle="bold" android:maxLines="5" android:ellipsize="end"/>
+    </LinearLayout>
+    <Button android:id="@+id/wo0" style="@style/WOpt"/>
+    <Button android:id="@+id/wo1" style="@style/WOpt"/>
+    <Button android:id="@+id/wo2" style="@style/WOpt"/>
+    <Button android:id="@+id/wo3" style="@style/WOpt"/>
+    <TextView android:id="@+id/wres" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textColor="#0F172A" android:textSize="13sp" android:maxLines="4" android:ellipsize="end" android:visibility="gone"/>
+    <Button android:id="@+id/wnext" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="4dp"
+        android:background="@drawable/w_next" android:text="Next question ▶" android:textAllCaps="false"
+        android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" android:visibility="gone"/>
+</LinearLayout>

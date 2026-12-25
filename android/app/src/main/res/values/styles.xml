@@ -4,4 +4,18 @@
         <item name="android:navigationBarColor">#0e1014</item>
         <item name="android:windowBackground">#0e1014</item>
     </style>
+    <style name="WOpt">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:gravity">center_vertical|start</item>
+        <item name="android:background">@drawable/w_opt</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">#0F172A</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:maxLines">2</item>
+    </style>
 </resources>

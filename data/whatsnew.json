@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-25-walk-widget",
+   "date": "25 Dec 2026",
+   "title": "Walk quiz by voice, and a home-screen question",
+   "text": "Listen tab: the Walk quiz reads a question and you answer by saying A, B, C or D. On the phone you can also add the 'MTS: Just 1 question' widget to your home screen."
+  },
+  {
    "id": "2026-12-25-mock-time",
    "date": "25 Dec 2026",
    "title": "Full mock: time for each subject, and Pause",
@@ -233,12 +239,6 @@
    "date": "27 Nov 2026",
    "title": "New: Marks finder and target score",
    "text": "Today shows the 3 topics where your study time gains the most marks. Tap Practise 10 to start. Set your target score on the Full mock page; after each mock it shows how many more marks you need in each subject."
-  },
-  {
-   "id": "2026-11-27-pics",
-   "date": "27 Nov 2026",
-   "title": "New: picture questions",
-   "text": "Mirror image, water image and paper folding questions with real pictures. Every full mock now has a paper folding question."
   }
  ]
 }

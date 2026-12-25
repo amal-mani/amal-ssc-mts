@@ -156,6 +156,12 @@ tr.today td{background:rgba(255,122,89,.12)}
 details summary{cursor:pointer}
 #pxBox{position:fixed;inset:0;background:rgba(0,0,0,.65);display:grid;place-items:center;z-index:40;padding:16px}#pxBox[hidden]{display:none}
 #focusBox,#simBox{position:fixed;inset:0;background:var(--bg);z-index:35;overflow:auto}
+#wqBox{position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto;padding:14px}
+.wqCard{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.wqTop{display:flex;align-items:center;gap:10px;justify-content:space-between}.wqTop span{color:var(--soft);font-weight:600}
+.wqQ{font-size:1.25rem;line-height:1.5;font-weight:600;margin:6px 0}
+.wqS{min-height:1.6em;font-weight:700;color:var(--acc);font-size:1.05rem}
+
 #smCover{position:fixed;left:0;right:0;bottom:0;top:64px;z-index:3;background:var(--bg);padding:40px 16px;overflow:auto}#focusBox[hidden],#simBox[hidden]{display:none}
 .fwrap{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 18px}
 .fclock{font-size:clamp(4rem,18vw,9rem);font-weight:700;letter-spacing:.02em;line-height:1.1;font-variant-numeric:tabular-nums;margin:10px 0}
@@ -462,6 +468,7 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
 <section id="audio" hidden>
   <div class="hello"><div><h1>🎧 Audio Schedule</h1><p>Your story classes, day by day, in the same order and with the same rules as My schedule. Tap ▶ to listen. When a class plays to its end, it is passed by itself, and the same class in My schedule is ticked too.</p></div>
     <div class="row"><button class="btn ghost" id="auPrev">← Week</button><button class="btn" id="auToday">This week</button><button class="btn ghost" id="auNext">Week →</button></div></div>
+  <div id="wqPanel"></div>
   <p class="small" id="auLabel"></p>
   <div id="auBanner"></div>
   <div id="auDays" style="display:grid;gap:18px"></div>
@@ -3709,6 +3716,90 @@ function rpPanel(){const el=$('syncBox');if(!el||!SY.tok||!SY.id)return;let p=$(
 rpMark(true);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')rpMark(true);else{rpMark(false);rpPush(false)}});
 setTimeout(()=>rpPush(false),25000);setInterval(()=>rpPush(false),30*60000);
 
+/* ---------- Walk quiz (Amal, 25 Dec 2026): the app reads a question aloud and he answers by voice: "A", "B", "C" or "D" ----------
+   Phone app: Android speech (AndroidApp.speakThen / voiceListen). Other places: the browser's voice if it has one, else big A-D buttons.
+   Answers count like any practice answer (qqApply). Maths is left out by default: long sums are hard to follow by ear. */
+const WQ={on:false,list:[],i:0,ok:0,n:0,set:'mix',wait:null,phase:''};
+const wqDone={};
+window.__ttsDone=id=>{const f=wqDone[id];if(f){delete wqDone[id];f()}};
+function wqPhone(){return !!(window.AndroidApp&&AndroidApp.voiceListen&&AndroidApp.speakThen)}
+function wqWebRec(){return window.SpeechRecognition||window.webkitSpeechRecognition||null}
+function wqVoice(){return wqPhone()?!!(AndroidApp.voiceOk&&AndroidApp.voiceOk()):!!wqWebRec()&&!window.mtsDesktop}
+function wqSpoken(t){return String(t||'').replace(/_{2,}/g,' blank ').replace(/₹\s*/g,' rupees ').replace(/(\d)\s*%/g,'$1 percent').replace(/(\d)\s*:\s*(\d)/g,'$1 is to $2')
+  .replace(/×/g,' times ').replace(/÷/g,' divided by ').replace(/√/g,' square root of ').replace(/²/g,' squared').replace(/³/g,' cubed').replace(/\s*\/\s*/g,' or ').replace(/[()]/g,', ').replace(/\s+/g,' ').trim()}
+function wqSay(text){return new Promise(res=>{if(!WQ.on)return res();
+  if(wqPhone()){const id=String(Date.now())+Math.random().toString(36).slice(2,6);wqDone[id]=res;try{AndroidApp.speakThen(text,id)}catch(e){delete wqDone[id];return res()}
+    setTimeout(()=>{if(wqDone[id]){delete wqDone[id];res()}},Math.min(90000,4000+text.length*110));return}
+  if(window.speechSynthesis){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-IN';u.rate=.95;u.onend=()=>res();u.onerror=()=>res();speechSynthesis.speak(u);setTimeout(res,Math.min(90000,4000+text.length*110))}catch(e){res()}return}
+  res()})}
+function wqHear(){return new Promise(res=>{if(!WQ.on)return res({t:'',err:'stop'});
+  let done=false;const fin=r=>{if(done)return;done=true;WQ.wait=null;window.__voiceRes=null;res(r)};
+  WQ.wait=k=>fin({k});
+  if(wqPhone()&&wqVoice()){window.__voiceRes=(t,err)=>fin({t:t||'',err:err||''});wqStatus('🎤 Listening… say A, B, C or D');try{AndroidApp.voiceListen('en-IN')}catch(e){fin({t:'',err:'fail'})}
+    setTimeout(()=>{if(!done){try{AndroidApp.voiceStop()}catch(e){}fin({t:'',err:'timeout'})}},15000);return}
+  const R=wqWebRec();
+  if(R&&!window.mtsDesktop){try{const r=new R();r.lang='en-IN';r.maxAlternatives=5;r.onresult=e=>{const a=[];for(const x of e.results[0])a.push(x.transcript);fin({t:a.join('|')})};r.onerror=e=>fin({t:'',err:e.error||'err'});r.onend=()=>setTimeout(()=>fin({t:'',err:'end'}),300);wqStatus('🎤 Listening… say A, B, C or D');r.start()}catch(e){fin({t:'',err:'fail'})}return}
+  wqStatus('Tap A, B, C or D');})}
+/* "A", "option B", "see", "number 3", "first"… → 0-3; also "repeat", "skip", "stop" */
+function wqParse(t){const L={a:0,ay:0,eh:0,hey:0,first:0,one:0,'1':0,won:0,b:1,bee:1,be:1,bi:1,second:1,two:1,'2':1,to:1,too:1,c:2,see:2,sea:2,si:2,she:2,third:2,three:2,'3':2,tree:2,d:3,dee:3,di:3,fourth:3,four:3,'4':3,for:3,dey:3};
+  for(const alt of String(t||'').toLowerCase().split('|')){const w=alt.replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean);if(!w.length)continue;const s=w.join(' ');
+    if(/\b(stop|quit|exit|finish)\b/.test(s))return 'stop';if(/\b(repeat|again|once more|what)\b/.test(s))return 'repeat';if(/\b(skip|pass|next|don't know|dont know|no idea)\b/.test(s))return 'skip';
+    const k=w.filter(x=>!['option','answer','is','it','number','letter','my','i','think','say','ok','okay','the','its','that'].includes(x));if(k.length&&k.length<=2&&k[0] in L)return L[k[0]];
+    if(w.length<=3)for(const x of w)if(x in L&&x.length<=2)return L[x]}
+  return null}
+function wqStatus(t){const e=$('wqStat');if(e)e.textContent=t}
+function wqDraw(){const b=$('wqBox');if(!b)return;const q=WQ.list[WQ.i];
+  if(!WQ.on||!q){b.hidden=true;return}b.hidden=false;
+  b.innerHTML=`<div class="wqCard"><div class="wqTop"><b>🎧 Walk quiz · ${WQ.i+1} of ${WQ.list.length}</b><span>${WQ.ok} right</span><button class="btn ghost" id="wqStop" type="button">Stop</button></div>
+   <p class="wqQ">${esc(q.q)}</p>${q.o.map((o,k)=>`<button class="opt wqO" type="button" data-wq="${k}"><span class="b">${'ABCD'[k]}</span><span>${esc(o)}</span></button>`).join('')}
+   <p class="wqS" id="wqStat" aria-live="polite"></p><div class="row" style="gap:8px;justify-content:flex-start"><button class="btn ghost" type="button" data-wqc="repeat">🔁 Repeat</button><button class="btn ghost" type="button" data-wqc="skip">Skip ▶</button></div>
+   <p class="small">Say <b>A, B, C or D</b>. You can also say "repeat", "skip" or "stop". Keep the screen on; a headset with a mic works best.</p></div>`;
+  $('wqStop').onclick=wqStop}
+document.addEventListener('click',e=>{const o=e.target.closest&&e.target.closest('[data-wq],[data-wqc]');if(!o||!WQ.on)return;
+  const v=o.dataset.wq!=null?+o.dataset.wq:o.dataset.wqc;if(WQ.wait)WQ.wait(v);else WQ.tapped=v});
+function wqPick(set){let L=[];try{L=qqPack(80)}catch(e){}
+  const keep=set==='gk'?['GA','CA']:set==='eng'?['English']:set==='all'?['GA','CA','English','Reasoning','Quant']:['GA','CA','English','Reasoning'];
+  return L.filter(q=>keep.includes(q.s)&&q.q.length<=200).slice(0,20)}
+async function wqStart(set){if(WQ.on)return;WQ.set=set||'mix';WQ.list=wqPick(WQ.set);
+  if(!WQ.list.length){alert('Questions are still loading. Try again in a moment.');return}
+  WQ.on=true;WQ.i=0;WQ.ok=0;WQ.n=0;keepOn(true);
+  let b=$('wqBox');if(!b){b=document.createElement('div');b.id='wqBox';b.setAttribute('role','dialog');b.setAttribute('aria-label','Walk quiz');document.body.appendChild(b)}
+  wqDraw();
+  if(wqPhone()&&!wqVoice())wqStatus('This phone has no voice typing. Tap the answers instead.');
+  await wqSay(wqVoice()?'Walk quiz. Twenty questions. After each question, say A, B, C, or D.':'Walk quiz. Twenty questions. Tap A, B, C, or D.');
+  while(WQ.on&&WQ.i<WQ.list.length){const q=WQ.list[WQ.i];wqDraw();
+    const read=()=>wqSay(`Question ${WQ.i+1}. ${wqSpoken(q.q)}. `+q.o.map((o,k)=>`${'ABCD'[k]}: ${wqSpoken(o)}.`).join(' '));
+    await read();let ans=null,miss=0;
+    while(WQ.on&&ans===null){let r;if(WQ.tapped!=null){r={k:WQ.tapped};WQ.tapped=null}else r=await wqHear();if(!WQ.on)break;
+      let v=r.k!=null?r.k:wqParse(r.t);
+      if(r.err==='perm'){wqStatus('Allow the microphone, then answer. You can also tap.');await new Promise(z=>{window.__voicePerm=()=>z();setTimeout(z,15000)});continue}
+      if(v==='stop'){wqStop();break}if(v==='repeat'){await read();continue}if(v==='skip'){ans=-1;break}
+      if(typeof v==='number'){ans=v;break}
+      miss++;if(miss>=3){ans=-1;await wqSay('Skipping this one.');break}
+      await wqSay(r.err==='timeout'||!r.t?'I did not hear you. Say A, B, C, or D.':'Sorry. Please say only A, B, C, or D.')}
+    if(!WQ.on)break;
+    const right=ans===q.a,e1=String(q.e||'').split(/(?<=\.)\s/)[0].slice(0,220);
+    const opts=$('wqBox').querySelectorAll('.wqO');opts.forEach((x,k)=>{x.disabled=true;if(k===q.a)x.classList.add('right');else if(k===ans)x.classList.add('wrong')});
+    WQ.n++;if(right)WQ.ok++;
+    try{qqApply([Object.assign({},q,{i:ans,at:dkey})])}catch(e){}
+    wqStatus(right?'✓ Right':'✗ Answer: '+'ABCD'[q.a]);
+    await wqSay(right?`Right! ${wqSpoken(e1)}`:`${ans<0?'Skipped.':'Not quite.'} The answer is ${'ABCD'[q.a]}, ${wqSpoken(q.o[q.a])}. ${wqSpoken(e1)}`);
+    WQ.i++}
+  if(WQ.on){await wqSay(`Done. You got ${WQ.ok} out of ${WQ.n} right. Well done for studying on your walk.`);wqStop(true)}}
+function wqStop(finished){WQ.on=false;try{if(window.AndroidApp){AndroidApp.voiceStop&&AndroidApp.voiceStop();AndroidApp.ttsStop&&AndroidApp.ttsStop()}}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}
+  if(WQ.wait)WQ.wait('stop');keepOn(false);const b=$('wqBox');if(b){if(WQ.n){b.hidden=false;b.innerHTML=`<div class="wqCard"><h2>Walk quiz done</h2><p class="result">${WQ.ok} / ${WQ.n}</p><p>Your answers are saved like practice. Wrong ones go to My mistakes.</p><button class="btn" type="button" id="wqClose">Close</button></div>`;$('wqClose').onclick=()=>{b.hidden=true}}else b.hidden=true}
+  try{wqPanel()}catch(e){}}
+function wqPanel(){const el=$('wqPanel');if(!el)return;const v=wqVoice();
+  el.innerHTML=`<div class="panel" style="border-top:4px solid #0f766e;margin:0 0 18px"><h2>🎤 Walk quiz: answer by voice</h2>
+   <p>The app reads a question and the 4 options. You say <b>A, B, C or D</b>. It tells you right or wrong, and why. 20 questions, about 10 minutes, no need to look at the phone.</p>
+   ${v?'':`<p class="small">${wqPhone()?'Voice typing is not on in this phone. Turn on Google voice typing, or tap the answers.':'On this device you tap the answers; the questions are still read aloud.'}</p>`}
+   <div class="row" style="justify-content:flex-start;flex-wrap:wrap;gap:8px"><button class="btn" type="button" data-wqs="mix">Mixed (GK, English, Reasoning)</button><button class="btn ghost" type="button" data-wqs="gk">GK + current affairs</button><button class="btn ghost" type="button" data-wqs="eng">English</button></div>
+   <p class="small" style="margin-top:8px">Best with a headset that has a mic. Keep the screen on in your pocket.</p></div>`}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-wqs]');if(b){e.preventDefault();wqStart(b.dataset.wqs)}});
+{const _dAw=drawAudio;drawAudio=function(){const r=_dAw.apply(this,arguments);try{wqPanel()}catch(e){}return r}}
+setTimeout(()=>{try{wqPanel()}catch(e){}},1500);
+window.__wqStart=wqStart;
+
 /* Looks (25 Dec 2026): share what the Today hero needs, and redraw it when the plan changes */
 window.__app={get dkey(){return dkey},get st(){return st},examDays,dayUrl,TNAME,TESTED,lockNote,slotsFor,lessonFor,act,blockWeek,revRows,
  /* for the app's own tests (QA 25 Dec 2026) */ syConnect,syncNow,get SY(){return SY},setSyTok:t=>{SY.tok=t},aiSet:(p,k)=>{AI.prov=p;AI.key=k;AI.model='';aiSave()},mtAiReport:()=>{mtBusy=false;return mtAiReport()},get fm(){return fm}};
@@ -3982,12 +4073,13 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
    var go=l.day?'<a class="lkGo" href="'+E(dayUrl(l.day))+'" target="_blank" rel="noopener">'+PLAY+' Watch the class ↗</a>':'<button type="button" class="lkGo" data-lk="audio">'+PLAY+' Listen in Bus mode</button>';
    main='<div class="lkMain"><div class="lkTop"><span class="lkTag">TONIGHT\'S CLASS · '+i+' OF '+n+'</span>'+DD+'</div><h2>'+E(l.title)+'</h2><p>'+E(TNAME[l.t]||'')+(TESTED.indexOf(l.t)>=0?'. Watch the class, then pass a 5-question test.':'.')+'</p>'+
     (locked?'<p>'+lockNote(l).replace(/<\/?span[^>]*>/g,'')+'</p>':go+'<div style="margin-top:8px">'+a+'</div>')+
-    '<button type="button" class="lkAlt" data-lk="tired">Too tired? Do 10 quick questions</button></div>'}
+    '<button type="button" class="lkAlt" data-lk="tired">Too tired? Do 10 quick questions</button><button type="button" class="lkAlt" data-lk="walk">🎤 Walking? Walk quiz by voice</button></div>'}
   var rows=R.list.map(function(x,k){
    if(x.kind!=='l')return '<div class="lkRow"><span class="lkRail"><span class="lkDot">'+TICK+'</span><span class="lkLine"></span></span><span class="lkT"><b>'+(x.kind==='Weekly'?'Weekly test':'Review the mock')+'</b><span>See More tools</span></span></div>';
    var c=x.done?'done':(x===cur?'now':'lock');
    return '<div class="lkRow '+c+'"><span class="lkRail"><span class="lkDot">'+(x.done?TICK:x===cur?PLAY:(document.documentElement.classList.contains('lkRoad')?LOCK:''))+'</span><span class="lkLine"></span></span><span class="lkT"><b>'+E(x.l.title)+'</b><span>'+E(TNAME[x.l.t]||'')+(x.done?' · done':x===cur?' · now':'')+'</span></span></div>'}).join('');
   if(R.block){try{rows='<ul class="plan" style="margin:0">'+revRows(R.block)+'</ul>'}catch(e){rows=''}}
+  if(main.indexOf('data-lk="walk"')<0)main=main.replace(/<\/div>$/,'<button type="button" class="lkAlt" data-lk="walk">🎤 Walking? Walk quiz by voice</button></div>');
   hero.innerHTML=main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
   fold(t);
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
@@ -4008,6 +4100,7 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   var b=e.target.closest&&e.target.closest('[data-look]');if(b){setLook(b.dataset.look);return}
   var k=e.target.closest&&e.target.closest('[data-lk]');if(!k)return;
   if(k.dataset.lk==='audio'){try{go('audio')}catch(x){}window.scrollTo(0,0)}
+  if(k.dataset.lk==='walk'){if(window.__wqStart)window.__wqStart('mix');return}
   if(k.dataset.lk==='tired'){var f=document.querySelector('#feelBox [data-fb=tired]');if(f)f.click();else{try{go('practice')}catch(x){}}}
  });
  function start(){

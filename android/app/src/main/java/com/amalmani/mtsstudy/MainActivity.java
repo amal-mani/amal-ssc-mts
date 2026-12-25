@@ -8,6 +8,11 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
+import android.speech.RecognitionListener;
+import android.speech.RecognizerIntent;
+import android.speech.SpeechRecognizer;
+import java.util.ArrayList;
 import android.view.View;
 import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
@@ -40,7 +45,12 @@ public class MainActivity extends Activity {
         s.setSupportMultipleWindows(false);
         s.setMediaPlaybackRequiresUserGesture(false);
         tts = new TextToSpeech(this, status -> {
-            if (status == TextToSpeech.SUCCESS) { tts.setLanguage(new Locale("en", "IN")); tts.setSpeechRate(0.9f); }
+            if (status == TextToSpeech.SUCCESS) { tts.setLanguage(new Locale("en", "IN")); tts.setSpeechRate(0.9f);
+                tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
+                    @Override public void onStart(String id) { }
+                    @Override public void onDone(String id) { ttsDone(id); }
+                    @Override public void onError(String id) { ttsDone(id); }
+                }); }
         });
         web.addJavascriptInterface(new Speaker(), "AndroidTTS");
         web.addJavascriptInterface(new AppBridge(), "AndroidApp");
@@ -132,6 +142,54 @@ public class MainActivity extends Activity {
                 try { startActivity(it); } catch (Exception e) { startActivity(new Intent(android.provider.Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)); }
             } catch (Exception e) { }
         });
+    }
+
+    /* ---------- Walk quiz (Amal, 25 Dec 2026): the app reads a question, he answers by voice ---------- */
+    private SpeechRecognizer sr;
+    void js(String code) { if (web != null) web.post(() -> web.evaluateJavascript(code, null)); }
+    void ttsDone(String id) {
+        if (id != null && id.startsWith("v_")) js("window.__ttsDone&&__ttsDone(" + org.json.JSONObject.quote(id.substring(2)) + ")");
+    }
+    void voiceResult(String text, String err) {
+        js("window.__voiceRes&&__voiceRes(" + org.json.JSONObject.quote(text == null ? "" : text) + "," + org.json.JSONObject.quote(err == null ? "" : err) + ")");
+    }
+    void startListening(String lang) {
+        try {
+            if (!SpeechRecognizer.isRecognitionAvailable(this)) { voiceResult("", "none"); return; }
+            if (Build.VERSION.SDK_INT >= 23 && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+                requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, 11);
+                voiceResult("", "perm");
+                return;
+            }
+            if (sr == null) {
+                sr = SpeechRecognizer.createSpeechRecognizer(this);
+                sr.setRecognitionListener(new RecognitionListener() {
+                    @Override public void onReadyForSpeech(Bundle b) { js("window.__voiceReady&&__voiceReady()"); }
+                    @Override public void onBeginningOfSpeech() { }
+                    @Override public void onRmsChanged(float v) { }
+                    @Override public void onBufferReceived(byte[] b) { }
+                    @Override public void onEndOfSpeech() { }
+                    @Override public void onError(int code) { voiceResult("", "err" + code); }
+                    @Override public void onResults(Bundle b) {
+                        ArrayList<String> r = b == null ? null : b.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION);
+                        voiceResult(r == null ? "" : String.join("|", r), "");
+                    }
+                    @Override public void onPartialResults(Bundle b) { }
+                    @Override public void onEvent(int t, Bundle b) { }
+                });
+            }
+            Intent it = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
+            it.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+            it.putExtra(RecognizerIntent.EXTRA_LANGUAGE, lang == null || lang.isEmpty() ? "en-IN" : lang);
+            it.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 5);
+            it.putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, getPackageName());
+            sr.startListening(it);
+        } catch (Exception e) { voiceResult("", "fail"); }
+    }
+    @Override
+    public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
+        super.onRequestPermissionsResult(code, perms, res);
+        if (code == 11) js("window.__voicePerm&&__voicePerm(" + (res.length > 0 && res[0] == PackageManager.PERMISSION_GRANTED) + ")");
     }
 
     class Speaker {
@@ -264,6 +322,22 @@ public class MainActivity extends Activity {
             } catch (Exception e) { return false; }
         }
         @JavascriptInterface
+        public boolean voiceOk() { try { return SpeechRecognizer.isRecognitionAvailable(MainActivity.this); } catch (Exception e) { return false; } }
+        @JavascriptInterface
+        public void voiceListen(String lang) { runOnUiThread(() -> startListening(lang)); }
+        @JavascriptInterface
+        public void voiceStop() { runOnUiThread(() -> { try { if (sr != null) sr.cancel(); } catch (Exception e) { } }); }
+        @JavascriptInterface
+        public void speakThen(String text, String id) {
+            if (tts == null) { ttsDone("v_" + id); return; }
+            Bundle b = new Bundle();
+            if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, b, "v_" + id) != TextToSpeech.SUCCESS) ttsDone("v_" + id);
+        }
+        @JavascriptInterface
+        public void ttsStop() { try { if (tts != null) tts.stop(); } catch (Exception e) { } }
+        @JavascriptInterface
+        public void widgetRefresh() { QuestionWidget.updateAll(MainActivity.this); }
+        @JavascriptInterface
         public void quickSet(String cfg, String qs) {
             runOnUiThread(() -> {
                 // ask for notification permission only once for the pop-up quiz
@@ -273,6 +347,7 @@ public class MainActivity extends Activity {
                     requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 9);
                 }
                 QuickQuiz.save(MainActivity.this, cfg, qs);
+                QuestionWidget.updateAll(MainActivity.this);
             });
         }
         @JavascriptInterface
@@ -301,5 +376,5 @@ public class MainActivity extends Activity {
 
     @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
     @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
-    @Override protected void onDestroy() { ListenService.listener = null; if (tts != null) tts.shutdown(); super.onDestroy(); }
+    @Override protected void onDestroy() { ListenService.listener = null; if (tts != null) tts.shutdown(); try { if (sr != null) sr.destroy(); } catch (Exception e) { } super.onDestroy(); }
 }
