@@ -155,7 +155,8 @@ tr.today td{background:rgba(255,122,89,.12)}
 .ta{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font:inherit;font-size:16px;padding:10px 12px;margin-top:6px}
 details summary{cursor:pointer}
 #pxBox{position:fixed;inset:0;background:rgba(0,0,0,.65);display:grid;place-items:center;z-index:40;padding:16px}#pxBox[hidden]{display:none}
-#focusBox,#simBox{position:fixed;inset:0;background:var(--bg);z-index:35;overflow:auto}#focusBox[hidden],#simBox[hidden]{display:none}
+#focusBox,#simBox{position:fixed;inset:0;background:var(--bg);z-index:35;overflow:auto}
+#smCover{position:fixed;left:0;right:0;bottom:0;top:64px;z-index:3;background:var(--bg);padding:40px 16px;overflow:auto}#focusBox[hidden],#simBox[hidden]{display:none}
 .fwrap{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 18px}
 .fclock{font-size:clamp(4rem,18vw,9rem);font-weight:700;letter-spacing:.02em;line-height:1.1;font-variant-numeric:tabular-nums;margin:10px 0}
 .fwrap .row{justify-content:center}
@@ -1534,25 +1535,41 @@ function fmClose(){try{clearInterval(fmTick);if(fm)st.fmRun=fm;save();keepOn(fal
     a.innerHTML=`<b>Finish the mock now and see your result?</b> ${last?'Questions you left blank count as not answered.':'Session 2 has not been taken: it will count as all blank (0 marks).'}<div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px"><button class="btn" type="button" id="smFinYes">Finish and see result</button><button class="btn ghost" type="button" id="smFinNo">Keep going</button></div>`;
     t.insertAdjacentElement('afterend',a);$('smFinYes').onclick=()=>{try{clearInterval(fmTick);fm.used[fm.sessions[fm.si]]=Math.round((Date.now()-(fm.sessStart||Date.now()))/60000)}catch(e){}fmFinish()};$('smFinNo').onclick=()=>a.remove()};t.appendChild(f)}
   }catch(e){}return r}}
-/* 15-minute section timer (CHSL 2026 Tier-I rule): in a full mock each subject gets its own 15 minutes, one after another */
+/* Section timer (Amal, 25 Dec 2026): each session's time is shared equally by its subjects, as in MTS (45 min a session, 60 with PwD extra time):
+   Session 1 = Maths 22½ + Reasoning 22½ min, Session 2 = GA 22½ + English 22½ min, 90 min in all (120 with extra time). */
 const SEC_MIN=15;
+function secMs(){try{return Math.round(fm.mins*60000/Math.max(1,secParts().length))}catch(e){return SEC_MIN*60000}}
+function minTxt(ms){const m=ms/60000,w=Math.floor(m),f=m-w;return f>0.4&&f<0.6?w+'½':String(Math.round(m))}
+function secMinTxt(){return minTxt(secMs())}
 function secOn(){return st.set.secTimer!==false}
 function secParts(){return fm.parts.map((p,i)=>({p,i})).filter(x=>x.p.sess===fm.sessions[fm.si])}
-{const _fsS=fmSession;fmSession=function(){try{if(fm){fm.secOn=false;fm.secEnd=null}}catch(e){}const r=_fsS.apply(this,arguments);try{if(fm&&secOn()){const ps=secParts();fm.secOn=true;fm.cur={p:ps[0].i,i:0};fm.secEnd=Date.now()+SEC_MIN*60000;fm.end=Date.now()+ps.length*SEC_MIN*60000;save();fmDraw()}else if(fm)fm.secOn=false}catch(e){}return r}}
+{const _fsS=fmSession;fmSession=function(){try{if(fm){fm.secOn=false;fm.secEnd=null}}catch(e){}const r=_fsS.apply(this,arguments);try{if(fm&&secOn()){const ps=secParts();fm.secOn=true;fm.cur={p:ps[0].i,i:0};fm.secEnd=Date.now()+secMs();fm.end=Date.now()+ps.length*secMs();save();fmDraw()}else if(fm)fm.secOn=false}catch(e){}return r}}
 function secAdvance(timeUp,early){const ps=secParts(),k=ps.findIndex(x=>x.i===fm.cur.p);
-  if(k+1<ps.length){fm.cur={p:ps[k+1].i,i:0};fm.secEnd=early?Date.now()+SEC_MIN*60000:fm.secEnd+SEC_MIN*60000;fm.end=fm.secEnd+(ps.length-k-2)*SEC_MIN*60000;save();fmDraw();
-    try{const b=$('simBox'),n=document.createElement('div');n.className='note';n.style.cssText='margin:10px 16px;border-left:4px solid #1d4ed8';n.innerHTML=`<b>${timeUp?'Time up for '+esc(PNAME[ps[k].p.s])+'.':'Section submitted.'}</b> Now: <b>${esc(PNAME[ps[k+1].p.s])}</b>, ${SEC_MIN} minutes. You cannot go back to the earlier section.`;const t=b.querySelector('.simTop');if(t)t.insertAdjacentElement('afterend',n)}catch(e){}}
+  if(k+1<ps.length){fm.cur={p:ps[k+1].i,i:0};fm.secEnd=early?Date.now()+secMs():fm.secEnd+secMs();fm.end=fm.secEnd+(ps.length-k-2)*secMs();save();fmDraw();
+    try{const b=$('simBox'),n=document.createElement('div');n.className='note';n.style.cssText='margin:10px 16px;border-left:4px solid #1d4ed8';n.innerHTML=`<b>${timeUp?'Time up for '+esc(PNAME[ps[k].p.s])+'.':'Section submitted.'}</b> Now: <b>${esc(PNAME[ps[k+1].p.s])}</b>, ${secMinTxt()} minutes. You cannot go back to the earlier section.`;const t=b.querySelector('.simTop');if(t)t.insertAdjacentElement('afterend',n)}catch(e){}}
   else fmSubmitSession(timeUp)}
 {const _ftS=fmTimer;fmTimer=function(){if(fm&&fm.secOn&&fm.secEnd){let g=0;while(fm&&fm.secOn&&Date.now()>=fm.secEnd&&g++<6){const before=fm.si;secAdvance(true,false);if(!fm||fm.si!==before)return}
    if(fm&&fm.secOn&&fm.secEnd){const left=Math.max(0,Math.round((fm.secEnd-Date.now())/1000)),el=$('simTime');if(el){el.textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');el.classList.toggle('low',left<120)}return}}
   return _ftS.apply(this,arguments)}}
 {const _fdS=fmDraw;fmDraw=function(){const r=_fdS.apply(this,arguments);try{if(!fm||!fm.secOn)return r;const b=$('simBox'),ps=secParts(),k=ps.findIndex(x=>x.i===fm.cur.p),last=k+1>=ps.length,P=fm.parts[fm.cur.p],atEnd=fm.cur.i+1>=P.qs.length;
-   b.querySelectorAll('[data-sp]').forEach(x=>{if(+x.dataset.sp!==fm.cur.p){x.disabled=true;x.title='Each section has its own '+SEC_MIN+' minutes'}});
+   b.querySelectorAll('[data-sp]').forEach(x=>{if(+x.dataset.sp!==fm.cur.p){x.disabled=true;x.title='Each section has its own '+secMinTxt()+' minutes'}});
    const st2=b.querySelector('.simT');if(st2&&!b.querySelector('#secLbl'))st2.insertAdjacentHTML('afterbegin',`<span id="secLbl" class="small" style="margin-right:4px">${esc(PNAME[P.s])} · section ${k+1} of ${ps.length} ·</span>`);
    if(atEnd){const stay=()=>{save();fmDraw()};const nx=$('smNext');if(nx)nx.onclick=stay;const mk=$('smMark');if(mk)mk.onclick=()=>{const kk=qk(fm.cur.p,fm.cur.i);fm.mark[kk]=!fm.mark[kk];stay()}}
    if(!last){const sb=$('smSub');if(sb){sb.textContent='Next section ▶';sb.onclick=()=>{let a=$('smAsk');if(!a){a=document.createElement('div');a.id='smAsk';a.className='note';a.style.cssText='margin-top:10px;border-left:4px solid #1d4ed8';sb.insertAdjacentElement('afterend',a)}
      const un=P.qs.filter((_,j)=>fm.ans[qk(fm.cur.p,j)]==null).length;a.innerHTML=`<b>Go to ${esc(PNAME[ps[k+1].p.s])} now?</b> ${un?un+' question'+(un===1?'':'s')+' here not answered. ':''}You cannot come back to this section.<div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px"><button class="btn" id="secYes">Next section</button><button class="btn ghost" id="secNo">Stay</button></div>`;$('secYes').onclick=()=>secAdvance(false,true);$('secNo').onclick=()=>a.remove()}}}
    fmTimer()}catch(e){}return r}}
+/* Pause (Amal, 25 Dec 2026): the mock clock can be paused; questions are hidden while paused, and the paused time is not counted */
+function fmIsP(){return !!(fm&&fm.pausedAt)}
+function fmPause(){if(!fm||fm.pausedAt)return;fm.pausedAt=Date.now();save();fmDraw()}
+function fmPlay(){if(!fm||!fm.pausedAt)return;const d=Date.now()-fm.pausedAt;fm.pausedAt=null;fm.pausedMs=(fm.pausedMs||0)+d;['end','secEnd','sessStart'].forEach(k=>{if(fm[k])fm[k]+=d});save();fmDraw()}
+{const _ftP=fmTimer;fmTimer=function(){if(fmIsP())return;return _ftP.apply(this,arguments)}}
+{const _fdP=fmDraw;fmDraw=function(){const r=_fdP.apply(this,arguments);try{const b=$('simBox');if(!b||!fm)return r;const t=b.querySelector('.simTop');
+  if(t&&!$('smPause')){const p=document.createElement('button');p.id='smPause';p.type='button';p.className='btn ghost';p.style.cssText='padding:4px 12px;margin-left:8px';p.onclick=()=>fmIsP()?fmPlay():fmPause();t.appendChild(p)}
+  const p=$('smPause');if(p)p.textContent=fmIsP()?'▶ Resume':'⏸ Pause';
+  let c=$('smCover');
+  if(fmIsP()){if(!c){c=document.createElement('div');c.id='smCover';c.setAttribute('role','dialog');c.setAttribute('aria-label','Mock paused');b.appendChild(c)}
+    const m=Math.round((fm.pausedMs||0)/60000);c.innerHTML=`<div class="panel" style="max-width:440px;margin:0 auto;text-align:center"><h2>Mock paused</h2><p>The clock has stopped with <b style="white-space:nowrap">${(()=>{const L=Math.max(0,Math.round(((fm.secOn&&fm.secEnd?fm.secEnd:fm.end)-fm.pausedAt)/1000));return Math.floor(L/60)+' min '+String(L%60).padStart(2,'0')+' s'})()}</b> left. The questions are hidden until you come back.</p><p class="small">In the real exam hall you cannot pause, so try to finish without it.${m?' Paused so far: '+m+' min.':''}</p><button class="btn" type="button" id="smPlay">▶ Resume mock</button></div>`;$('smPlay').onclick=fmPlay}
+  else if(c)c.remove()}catch(e){}return r}}
 /* ---------- No repeats (Amal, 23 Dec 2026): a question already shown should not come back in mocks and tests ----------
    Every question shown is remembered by its text. Mocks, sectional mocks, practice and boosters pick questions never shown first,
    then the ones shown longest ago. Class questions stay in class tests, evening tests and weekly tests only. Duplicate texts across files count once.
@@ -1687,7 +1704,7 @@ setInterval(()=>{try{autoUpd()}catch(e){}},5*60000);
 /* daily mock and weekly test come in exam order: Session 1 (Maths, Reasoning) then Session 2 (GA, English), as in the MTS 2025 paper */
 const EXAM_ORD=s=>({Quant:0,Reasoning:1,GA:2,CA:2,English:3})[s]??4;
 {const _sqO=startQuiz;startQuiz=function(list,keep,ctx){try{if(ctx&&(ctx.dm||ctx.weekly)&&Array.isArray(list))list=list.map((q,i)=>[q,i]).sort((x,y)=>EXAM_ORD(x[0].s)-EXAM_ORD(y[0].s)||x[1]-y[1]).map(x=>x[0])}catch(e){}return _sqO.call(this,list,keep,ctx)}}
-function secToggle(){return `<label class="small" id="secTgl" style="display:block;margin:8px 0"><input type="checkbox" id="secChk" ${secOn()?'checked':''}> 15-minute timer for each section (SSC 2026 rule, on by default): each subject gets its own ${SEC_MIN} minutes, then the next one opens and you cannot go back.</label>`}
+function secToggle(){return `<label class="small" id="secTgl" style="display:block;margin:8px 0"><input type="checkbox" id="secChk" ${secOn()?'checked':''}> Time for each subject (on by default). Session 1: Maths ${minTxt((st.set.extra?60:45)*30000)} min + Reasoning ${minTxt((st.set.extra?60:45)*30000)} min = ${st.set.extra?60:45} min. Session 2: GA ${minTxt((st.set.extra?60:45)*30000)} min + English ${minTxt((st.set.extra?60:45)*30000)} min = ${st.set.extra?60:45} min. In all ${st.set.extra?120:90} minutes. When a subject's time ends, the next subject opens. You can pause the mock with ⏸ Pause.</label>`}
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='secChk'){st.set.secTimer=e.target.checked;save()}});
 {const _deS=drawExam;drawExam=function(){const r=_deS.apply(this,arguments);try{const el=$('examBody');if(el&&!$('secTgl')){const f=el.querySelector('[data-px=fm]');if(f)f.insertAdjacentHTML('beforebegin',secToggle())}}catch(e){}return r}}
 /* a real past paper with the full 20/20/25/25 questions can be taken as a full mock */
@@ -3694,7 +3711,7 @@ setTimeout(()=>rpPush(false),25000);setInterval(()=>rpPush(false),30*60000);
 
 /* Looks (25 Dec 2026): share what the Today hero needs, and redraw it when the plan changes */
 window.__app={get dkey(){return dkey},get st(){return st},examDays,dayUrl,TNAME,TESTED,lockNote,slotsFor,lessonFor,act,blockWeek,revRows,
- /* for the app's own tests (QA 25 Dec 2026) */ syConnect,syncNow,get SY(){return SY},setSyTok:t=>{SY.tok=t},aiSet:(p,k)=>{AI.prov=p;AI.key=k;AI.model='';aiSave()},mtAiReport:()=>{mtBusy=false;return mtAiReport()}};
+ /* for the app's own tests (QA 25 Dec 2026) */ syConnect,syncNow,get SY(){return SY},setSyTok:t=>{SY.tok=t},aiSet:(p,k)=>{AI.prov=p;AI.key=k;AI.model='';aiSave()},mtAiReport:()=>{mtBusy=false;return mtAiReport()},get fm(){return fm}};
 {const _lkDP=drawPlan;drawPlan=function(){const r=_lkDP.apply(this,arguments);try{window.__looks&&window.__looks.draw()}catch(e){}return r}}
 
 refreshAll();

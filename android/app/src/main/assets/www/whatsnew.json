@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "2026-12-25-mock-time",
+   "date": "25 Dec 2026",
+   "title": "Full mock: time for each subject, and Pause",
+   "text": "Each session's time is now shared by its two subjects: 22½ minutes each (45 a session, 90 in all), or 30 minutes each with PwD extra time. A new ⏸ Pause button stops the clock and hides the questions."
+  },
+  {
    "id": "2026-12-25-looks",
    "date": "25 Dec 2026",
    "title": "New look: a simple Today page",
@@ -233,12 +239,6 @@
    "date": "27 Nov 2026",
    "title": "New: picture questions",
    "text": "Mirror image, water image and paper folding questions with real pictures. Every full mock now has a paper folding question."
-  },
-  {
-   "id": "2026-11-27-cards",
-   "date": "27 Nov 2026",
-   "title": "New: GK memory cards and Sunday review",
-   "text": "Every GK or current affairs question you get wrong becomes a card that comes back after 1, 3, 7, 14 and 30 days. On Sundays, Today shows your week: minutes, classes, questions, your most common mistakes and next week's focus."
   }
  ]
 }
