@@ -595,8 +595,11 @@ const saved=()=>cacheGet(name).then(o=>o||lsData(name));
 const local=()=>fetch(name).then(r=>r.json());
 const wrap=o=>({json:()=>Promise.resolve(o)});
 if(name==='mocks.json')return local().then(wrap);
-return fetch(GH_RAW+name+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const o=JSON.parse(t);cachePut(name,t).then(ok=>{try{if(ok)localStorage.removeItem('data:'+name);else localStorage.setItem('data:'+name,t)}catch(e){}});return wrap(o)})
+const net=fetch(GH_RAW+name+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const o=JSON.parse(t);cachePut(name,t).then(ok=>{try{if(ok)localStorage.removeItem('data:'+name);else localStorage.setItem('data:'+name,t)}catch(e){}});return wrap(o)})
 .catch(()=>saved().then(s=>s?wrap(s):local().then(wrap)));
+/* weak network (QA 25 Dec 2026): after 8 s use the last saved copy; the download still finishes and is saved for the next opening */
+const slow=new Promise(res=>setTimeout(res,8000)).then(()=>saved()).then(s=>s?wrap(s):net);
+return Promise.race([net,slow]);
 }
 /* move old copies out of localStorage */
 try{const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('data:')===0)ks.push(k)}ks.forEach(k=>{const t=localStorage.getItem(k);if(t)cachePut(k.slice(5),t).then(ok=>{if(ok)try{localStorage.removeItem(k)}catch(e){}})})}catch(e){}
@@ -3920,6 +3923,8 @@ html.lkNight{filter:invert(1) hue-rotate(180deg);background:#fff}
 html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filter:invert(1) hue-rotate(180deg)}
 </style>
 <script>
+/* Safety (QA 25 Dec 2026): a link that starts with javascript: or data: never runs, whatever the data files say */
+ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=(a.getAttribute('href')||'').trim().toLowerCase().replace(/\s+/g,'');if(h.indexOf('javascript:')===0||h.indexOf('data:')===0||h.indexOf('vbscript:')===0){e.preventDefault();e.stopImmediatePropagation()}},true);
 /* Looks (25 Dec 2026). Stored only on this device (amalLook, amalMoreOpen). */
 (function(){
  var K='amalLook',LOOKS={simple:'Simple',night:'Night calm',road:'Road map'};
