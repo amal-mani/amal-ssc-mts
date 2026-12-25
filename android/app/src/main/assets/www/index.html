@@ -2908,7 +2908,10 @@ const aiSave=()=>{try{localStorage.setItem('mtsAi',JSON.stringify(AI))}catch(e){
 try{if(window.claude&&typeof window.claude.use==='function')window.claude.use('sample').then(s=>{if(s){aiSample=s;try{mtDraw()}catch(e){}}}).catch(()=>{})}catch(e){}
 const aiReady=()=>!!aiSample||!!(AI.prov&&AI.key);
 const AI_SYS=`You are the study mentor inside an SSC MTS preparation app. The student lives in Kerala, works full time, and has a specific learning disability. The exam: Session 1 has 20 Maths and 20 Reasoning questions with no negative marking; Session 2 has 25 General Awareness and 25 English questions with minus 1 for each wrong answer; every right answer gives 3 marks; total 270. Your job: watch the study data and mocks, find exactly where marks are lost, and say what to do to raise the marks. Write in very simple English: short sentences, one idea per line, common words, no jargon. Speak to the student as "you". Be honest and kind. Use only the numbers in the data. Never invent scores, dates, cut-offs or news. If data is missing, say which action in the app will give it (for example: take a full mock).`;
-async function aiAsk(msgs){
+/* QA 25 Dec 2026: never wait for ever, and never save an empty answer */
+async function aiAsk(msgs){const t=await Promise.race([aiAsk0(msgs),new Promise((_,j)=>setTimeout(()=>j(new Error('The AI took too long to answer. Try again in a few minutes.')),60000))]);
+  if(!String(t||'').trim())throw new Error('The AI sent an empty answer. Try again in a few minutes.');return t}
+async function aiAsk0(msgs){
   if(aiSample){const arr=msgs.map((m,i)=>({role:m.role,content:i===0?AI_SYS+'\n\n'+m.content:m.content}));const r=await aiSample(arr,{modelTier:'default',cache:false});return r.text||''}
   if(AI.prov==='gemini'){const H={'Content-Type':'application/json','x-goog-api-key':AI.key};
     if(!AI.model){const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200',{headers:H});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(aiErr(r.status,j));
@@ -3378,6 +3381,7 @@ const syS=()=>{try{localStorage.setItem('mtsSync',JSON.stringify(SY))}catch(e){}
 const SYNC_FILE='mts-sync.json',LOCAL_ONLY=['alarmsOn','fs'];
 const SYNC_MAX=['course','passed','revDone','dmDone','rtWake','lq','wk','seen','top','stats','log','pomo','genMist','done'];
 const ghF=(path,opt)=>{opt=opt||{};return fetch('https://api.github.com'+path,Object.assign({},opt,{cache:'no-store',headers:Object.assign({Authorization:'Bearer '+SY.tok,Accept:'application/vnd.github+json'},opt.body?{'Content-Type':'application/json'}:{})}))
+  .catch(()=>{throw new Error('No internet right now. Sync will try again when you are online.')})
   .then(async r=>{if(r.status===401)throw new Error('The GitHub key is wrong or has expired. Make a new key and connect again.');if(r.status===403||r.status===404)throw new Error('The GitHub key cannot use gists. Make the key again and tick "gist".');if(!r.ok)throw new Error('GitHub error '+r.status+'. Try again later.');return r.json()})};
 function deepM(a,b,mode){if(a==null)return b;if(b==null)return a;
   if(typeof a==='number'&&typeof b==='number')return Math.max(a,b);
@@ -3689,7 +3693,8 @@ rpMark(true);document.addEventListener('visibilitychange',()=>{if(document.visib
 setTimeout(()=>rpPush(false),25000);setInterval(()=>rpPush(false),30*60000);
 
 /* Looks (25 Dec 2026): share what the Today hero needs, and redraw it when the plan changes */
-window.__app={get dkey(){return dkey},get st(){return st},examDays,dayUrl,TNAME,TESTED,lockNote,slotsFor,lessonFor,act,blockWeek,revRows};
+window.__app={get dkey(){return dkey},get st(){return st},examDays,dayUrl,TNAME,TESTED,lockNote,slotsFor,lessonFor,act,blockWeek,revRows,
+ /* for the app's own tests (QA 25 Dec 2026) */ syConnect,syncNow,get SY(){return SY},setSyTok:t=>{SY.tok=t},aiSet:(p,k)=>{AI.prov=p;AI.key=k;AI.model='';aiSave()},mtAiReport:()=>{mtBusy=false;return mtAiReport()}};
 {const _lkDP=drawPlan;drawPlan=function(){const r=_lkDP.apply(this,arguments);try{window.__looks&&window.__looks.draw()}catch(e){}return r}}
 
 refreshAll();
