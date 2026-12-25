@@ -243,6 +243,7 @@ html.examlook #simBox .btn{border-radius:4px}html.examlook #simBox .btn.ghost{ba
 .mfRow{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line,#dfe5ee)}.mfRow .btn{flex:none}
 .wkGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}.wkGrid div{background:var(--card2,#eef2f7);border-radius:10px;padding:10px}.wkGrid b{display:block;font-size:1.3rem}
 @media(max-width:600px){.wkGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.msSteps li{opacity:.15;transform:translateY(6px);transition:opacity .5s,transform .5s;margin:6px 0}.msSteps li.on{opacity:1;transform:none;font-weight:600}.msPic{margin:10px 0;padding:10px;border:1px dashed #cbd5e1;border-radius:10px}.msBar{height:22px;border-radius:6px;background:#e2e8f0;overflow:hidden}.msBar span{display:block;height:100%;width:0;background:#1d4ed8;animation:msGrow 1.6s ease forwards;--w:50%}@keyframes msGrow{to{width:var(--w)}}.msParts{display:flex;gap:3px;flex-wrap:wrap;margin:6px 0}.msParts i{width:22px;height:22px;border-radius:4px;animation:msPop .4s ease both}.msParts i.a{background:#1d4ed8}.msParts i.b{background:#f59e0b}@keyframes msPop{from{transform:scale(0)}to{transform:scale(1)}}
 .mcOverlay{position:fixed;inset:0;z-index:80;background:#000a;display:grid;place-items:center;padding:16px}
 .mcCard{background:var(--card,#ffffff);border:1px solid #dfe5ee;border-radius:16px;padding:18px;width:min(520px,100%);max-height:90vh;overflow:auto}
 .mcQ{font-size:1.2rem;font-weight:700;line-height:1.5}.mcAns{font-size:1.3rem;font-weight:800;color:#15803d}
@@ -739,7 +740,7 @@ setInterval(()=>{if(!document.hidden)dayCheck()},5*60000);
 let st={stats:{},mistakes:[],done:{},pomo:{},fs:18};
 /* Saved progress is checked before use (error test, 24 Dec 2026): a field of the wrong kind is dropped instead of stopping the app;
    a save that cannot be read is kept aside, and yesterday's backup copy is used instead. */
-const ST_TYPES={stats:'o',mistakes:'a',done:'o',pomo:'o',fs:'n',myMocks:'a',course:'o',today:'o',lq:'o',wk:'o',wkTry:'o',rev:'o',top:'o',log:'o',seen:'o',passed:'o',revDone:'o',dmDone:'o',genMist:'o',rtWake:'o',fmHist:'a',set:'o',shown:'o',schDone:'o',fix:'o',qq:'o',qqLog:'o',bestStreak:'n',rd:'o',pwdChk:'o',wnSeen:'a',drill:'o',tw:'o',cards:'o',hiddenQ:'a',target:'n',mkS:'o',spd:'o',heard:'o',applied:'o',coach:'o',act:'a',wrongLog:'a',method:'o',auto:'o',wrote:'o',explained:'o',rehearse:'a',actSnap:'o',sleepOn:'o',motivOn:'o',ready:'o',busy:'o',ev:'o',heardNews:'o',doneOn:'o',mixN:'o',fmUsed:'o',fmLast:'o',dmOther:'o',reports:'a',msd:'o',ec:'o',ecNew:'o',ecLog:'o'};
+const ST_TYPES={stats:'o',mistakes:'a',done:'o',pomo:'o',fs:'n',myMocks:'a',course:'o',today:'o',lq:'o',wk:'o',wkTry:'o',rev:'o',top:'o',log:'o',seen:'o',passed:'o',revDone:'o',dmDone:'o',genMist:'o',rtWake:'o',fmHist:'a',set:'o',shown:'o',schDone:'o',fix:'o',qq:'o',qqLog:'o',bestStreak:'n',rd:'o',pwdChk:'o',wnSeen:'a',drill:'o',tw:'o',cards:'o',hiddenQ:'a',target:'n',mkS:'o',spd:'o',heard:'o',applied:'o',coach:'o',act:'a',wrongLog:'a',method:'o',auto:'o',wrote:'o',explained:'o',rehearse:'a',actSnap:'o',sleepOn:'o',motivOn:'o',ready:'o',busy:'o',ev:'o',heardNews:'o',doneOn:'o',mixN:'o',fmUsed:'o',fmLast:'o',dmOther:'o',reports:'a',msd:'o',ec:'o',ecNew:'o',ecLog:'o',maQ:'a'};
 function stFix(o){if(!o||typeof o!=='object'||Array.isArray(o))return null;let n=0;
   Object.keys(ST_TYPES).forEach(k=>{if(!(k in o))return;const v=o[k],t=ST_TYPES[k],ok=v!==null&&(t==='a'?Array.isArray(v):t==='n'?typeof v==='number':typeof v==='object'&&!Array.isArray(v));if(!ok){delete o[k];n++}});
   if(o.stats)Object.keys(o.stats).forEach(k=>{const x=o.stats[k];if(!x||typeof x!=='object'){delete o.stats[k];n++}});
@@ -3678,7 +3679,12 @@ document.addEventListener('click',e=>{const t=e.target;if(!t||!t.closest)return;
 {const _sbT=drawPlusToday;drawPlusToday=function(){_sbT();try{const x=$('msBox');if(x)x.remove();const a=$('mcBox')||$('mfBox')||$('wkRev')||$('pwdRemind')||$('wnBox')||$('nextStep')||document.querySelector('#today .hello');if(a)a.insertAdjacentHTML('afterend',strongBox())}catch(e){}}}
 
 /* ---------- daily study report for Claude (Amal, 24 Dec 2026): study numbers only, sent with the sync key to a separate secret gist ---------- */
-const RP_DEV=window.AndroidApp?'phone':/Electron/i.test(navigator.userAgent)?'pc':'web',RP_FILE='mts-report-'+RP_DEV+'.json',RP_DESC='MTS Study daily report (study numbers only)';
+const RP_DEV=window.AndroidApp?'phone':/Electron/i.test(navigator.userAgent)?'pc':'web',RP_DESC='MTS Study daily report (study numbers only)';
+/* each device has its own id and name (Amal, 25 Dec 2026: office desktop, home computer and phone must not overwrite each other) */
+const RP_ID=(()=>{try{let v=localStorage.getItem('mtsDevId');if(!v||!/^[a-z]+-[a-z0-9]{4,}$/.test(v)){v=RP_DEV+'-'+Math.random().toString(36).slice(2,8);localStorage.setItem('mtsDevId',v)}return v}catch(e){return RP_DEV+'-x'}})();
+const RP_FILE='mts-report-'+RP_ID+'.json',RP_OLD=['mts-report-phone.json','mts-report-pc.json','mts-report-web.json'];
+function rpName(){let n='';try{n=(localStorage.getItem('mtsDevName')||'').trim()}catch(e){}return n||(RP_DEV==='phone'?'Phone':RP_DEV==='pc'?'Computer '+RP_ID.slice(-4).toUpperCase():'Browser '+RP_ID.slice(-4).toUpperCase())}
+const rpJ=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v==null?d:v}catch(e){return d}};
 const rpOpen=()=>{try{const o=JSON.parse(localStorage.getItem('mtsOpen')||'{}');return o&&typeof o==='object'?o:{}}catch(e){return{}}};
 function rpMark(count){try{const o=rpOpen(),t=new Date(),hm=String(t.getHours()).padStart(2,'0')+':'+String(t.getMinutes()).padStart(2,'0');const d=o[dkey]||(o[dkey]={first:hm,last:hm,n:0});d.last=hm;if(count)d.n++;
   const ks=Object.keys(o).sort();while(ks.length>21)delete o[ks.shift()];localStorage.setItem('mtsOpen',JSON.stringify(o))}catch(e){}}
@@ -3693,28 +3699,91 @@ function rpDay(d){const L=st.log[d]||{},o=rpOpen()[d]||null,on=(m,k)=>Object.ent
    drills:st.msd[d]||null,englishCards:st.ecLog[d]||0}}
 function rpBuild(){const days={};for(let i=0;i<14;i++){const d=addD(dkey,-i);days[d]=rpDay(d)}const o=rpOpen(),last=Object.keys(o).sort().pop();
   let sk=0;try{sk=streak()}catch(e){}
-  return{app:'MTS Study',v:1,device:RP_DEV,updated:new Date().toISOString(),today:dkey,lastOpened:last?last+' '+o[last].last:null,streak:sk,
+  return{app:'MTS Study',v:2,device:RP_DEV,deviceId:RP_ID,deviceName:rpName(),updated:new Date().toISOString(),today:dkey,lastOpened:last?last+' '+o[last].last:null,streak:sk,
    mistakesWaiting:(st.mistakes||[]).length,weakTopics:weakTopics().slice(0,6).map(x=>({subject:x.s,topic:x.t,percent:Math.round(x.acc*100)})),days}}
 let rpBusy=false;
+/* the list of devices that report: read from the report gist after each send */
+function rpDevs(g){if(!g||!g.files)return;const L=[];Object.entries(g.files).forEach(([fn,x])=>{const m=fn.match(/^mts-report-(.+)\.json$/);if(!m||RP_OLD.includes(fn))return;let o=null;try{o=JSON.parse(x.content||'null')}catch(e){}
+    L.push({id:m[1],name:(o&&o.deviceName)||m[1],kind:(o&&o.device)||'',updated:(o&&o.updated)||null})});
+  L.sort((a,b)=>String(b.updated).localeCompare(String(a.updated)));localStorage.setItem('mtsDevs',JSON.stringify(L));
+  const known=rpJ('mtsDevKnown',null),ids=L.map(x=>x.id);
+  if(known===null)localStorage.setItem('mtsDevKnown',JSON.stringify(ids.filter(x=>x===RP_ID)));
+  const kn=rpJ('mtsDevKnown',[]),fresh=L.filter(x=>x.id!==RP_ID&&!kn.includes(x.id));
+  if(fresh.length){const P=rpJ('mtsDevNew',[]);fresh.forEach(x=>{if(!P.some(p=>p.id===x.id))P.push({id:x.id,name:x.name,kind:x.kind})});localStorage.setItem('mtsDevNew',JSON.stringify(P));
+    localStorage.setItem('mtsDevKnown',JSON.stringify(kn.concat(fresh.map(x=>x.id))))}
+  rpAlert()}
+function rpAlert(){const P=rpJ('mtsDevNew',[]);if(!P.length)return;const qz=$('quiz');if(mockOpen()||(qz&&qz.querySelector('.qtop')&&qz.offsetParent!==null&&!qz.closest('[hidden]'))||$('pxBox')&&!$('pxBox').hidden&&$('pxBox').innerHTML)return;
+  const n=rpJ('mtsDevs',[]).length;
+  pxBox(`<h2>New device joined</h2><p>${P.map(x=>`<b>${esc(x.name)}</b>${x.kind==='phone'?' (phone)':x.kind==='pc'?' (computer)':''}`).join(', ')} now sends its daily study report too.</p><p class="small">${n} device${n===1?'':'s'} connected. If you don't know this device, open Sync and turn sync off on it, or make a new GitHub key.</p><div class="row" style="justify-content:flex-end"><button class="btn" type="button" id="rpNewOk">OK</button></div>`);
+  $('rpNewOk').onclick=()=>{localStorage.setItem('mtsDevNew','[]');pxClose()}}
 async function rpPush(force){if(!SY.tok||rpBusy)return;const lastT=+localStorage.getItem('mtsRepT')||0;if(!force&&Date.now()-lastT<10*60000)return;rpBusy=true;
-  try{let id=localStorage.getItem('mtsRepGist');const body=JSON.stringify(rpBuild());
-    if(id){try{await ghF('/gists/'+id,{method:'PATCH',body:JSON.stringify({files:{[RP_FILE]:{content:body}}})})}catch(e){id=null}}
-    if(!id){const list=await ghF('/gists?per_page=100');let g=(list||[]).find(x=>x.description===RP_DESC);
-      if(g)await ghF('/gists/'+g.id,{method:'PATCH',body:JSON.stringify({files:{[RP_FILE]:{content:body}}})});
-      else g=await ghF('/gists',{method:'POST',body:JSON.stringify({description:RP_DESC,public:false,files:{[RP_FILE]:{content:body}}})});
-      id=g.id;localStorage.setItem('mtsRepGist',id)}
-    localStorage.setItem('mtsRepT',String(Date.now()));localStorage.removeItem('mtsRepErr')}catch(e){try{localStorage.setItem('mtsRepErr',String(e.message||e))}catch(x){}}
+  try{let id=localStorage.getItem('mtsRepGist'),g=null;const files={[RP_FILE]:{content:JSON.stringify(rpBuild())}};
+    if(!localStorage.getItem('mtsRepOldGone'))RP_OLD.forEach(n=>{files[n]=null});
+    const send=async gid=>{const body={files};let r;try{r=await ghF('/gists/'+gid,{method:'PATCH',body:JSON.stringify(body)})}catch(e){if(!localStorage.getItem('mtsRepOldGone')){RP_OLD.forEach(n=>delete files[n]);r=await ghF('/gists/'+gid,{method:'PATCH',body:JSON.stringify({files})})}else throw e}localStorage.setItem('mtsRepOldGone','1');return r};
+    if(id){try{g=await send(id)}catch(e){id=null}}
+    if(!id){const list=await ghF('/gists?per_page=100');const f=(list||[]).find(x=>x.description===RP_DESC);
+      if(f)g=await send(f.id);else{RP_OLD.forEach(n=>delete files[n]);g=await ghF('/gists',{method:'POST',body:JSON.stringify({description:RP_DESC,public:false,files})});localStorage.setItem('mtsRepOldGone','1')}
+      id=(g&&g.id)||(f&&f.id);localStorage.setItem('mtsRepGist',id)}
+    localStorage.setItem('mtsRepT',String(Date.now()));localStorage.removeItem('mtsRepErr');try{rpDevs(g)}catch(e){}}catch(e){try{localStorage.setItem('mtsRepErr',String(e.message||e))}catch(x){}}
   rpBusy=false;try{rpPanel()}catch(e){}}
 function rpPanel(){const el=$('syncBox');if(!el||!SY.tok||!SY.id)return;let p=$('rpBox');if(!p){el.insertAdjacentHTML('beforeend','<div class="panel" id="rpBox" style="margin-top:12px;border-top:4px solid #b45309"></div>');p=$('rpBox')}
   const id=localStorage.getItem('mtsRepGist'),t=+localStorage.getItem('mtsRepT')||0,err=localStorage.getItem('mtsRepErr'),url=id?'https://gist.github.com/'+id:'';
-  p.innerHTML=`<h2>Daily report for Claude</h2><p class="small" style="margin-top:-6px">Each day this ${RP_DEV==='phone'?'phone':RP_DEV==='pc'?'computer':'device'} sends your study numbers (classes heard, mocks, scores, when you opened the app) so Claude can check your day. No name or personal details.</p>
-   <p>${t?'Last sent '+ago(t)+'.':'Not sent yet.'}${err?` <span style="color:#b91c1c">${esc(err)}</span>`:''}</p>
+  const D=rpJ('mtsDevs',[]),age=u=>{const ms=Date.now()-new Date(u).getTime();return isNaN(ms)?null:ms};
+  const devList=D.length?`<p style="margin-bottom:4px"><b>${D.length} device${D.length===1?'':'s'} connected</b></p><ul class="plan" style="margin-top:4px">${D.map(x=>{const a=age(x.updated),off=a==null||a>2*3600000;
+     return `<li style="--c:${off?'#94a3b8':'#15803d'}"><span class="t">${x.kind==='phone'?'📱':'💻'}</span><span class="what">${esc(x.name)}${x.id===RP_ID?' (this device)':''}<span class="how">${x.updated?'Last report '+ago(new Date(x.updated).getTime()):'No report yet'}${off?' · not reporting now (switched off?)':''}</span></span></li>`}).join('')}</ul>`:'<p class="small">The device list shows after the first report.</p>';
+  p.innerHTML=`<h2>Daily report for Claude</h2><p class="small" style="margin-top:-6px">Every device with sync on sends its own study numbers (classes heard, mocks, scores, when you opened the app) about every 30 minutes while the app is open, so Claude can check your day. A device that is off is skipped. No name or personal details.</p>
+   <form id="rpNameF" class="row" style="justify-content:flex-start;gap:8px;flex-wrap:wrap;align-items:center"><label class="small">This device's name <input id="rpName" maxlength="30" value="${esc(rpName())}" style="max-width:200px"></label><button class="btn ghost" type="submit">Save name</button></form>
+   <p>${t?'This device last sent '+ago(t)+'.':'Not sent yet.'}${err?` <span style="color:#b91c1c">${esc(err)}</span>`:''}</p>${devList}
    ${url?`<p class="small">Report link (send it to Claude once): <b style="word-break:break-all">${esc(url)}</b></p><div class="row" style="justify-content:flex-start;gap:8px"><button class="btn" type="button" id="rpCopy">Copy link</button><button class="btn ghost" type="button" id="rpNow">Send now</button></div><p class="small">Anyone with this link can read these study numbers. It is not listed on GitHub.</p>`:'<button class="btn" type="button" id="rpNow">Send now</button>'}`;
   const c=$('rpCopy');if(c)c.onclick=()=>{try{navigator.clipboard.writeText(url).then(()=>{c.textContent='Copied ✓'},()=>{c.textContent='Copy failed: select the link above'})}catch(e){c.textContent='Copy failed: select the link above'}};
+  $('rpNameF').onsubmit=e=>{e.preventDefault();const v=($('rpName').value||'').replace(/[<>]/g,'').trim().slice(0,30);try{if(v)localStorage.setItem('mtsDevName',v);else localStorage.removeItem('mtsDevName')}catch(x){}rpPush(true)};
   $('rpNow').onclick=()=>rpPush(true)}
 {const _rpDS=drawSync;drawSync=function(){const r=_rpDS.apply(this,arguments);try{rpPanel()}catch(e){}return r}}
 rpMark(true);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')rpMark(true);else{rpMark(false);rpPush(false)}});
-setTimeout(()=>rpPush(false),25000);setInterval(()=>rpPush(false),30*60000);
+setTimeout(()=>rpPush(false),25000);setInterval(()=>rpPush(false),30*60000);setTimeout(()=>{try{rpAlert()}catch(e){}},8000);setInterval(()=>{try{rpAlert()}catch(e){}},120000);
+/* ---------- carry on a mock on another device (Amal, 25 Dec 2026): every tap is saved to a small live-mock gist; offline taps wait and go up together when the net is back ---------- */
+const LV_FILE='mts-mock-live.json',LV_DESC='MTS Study live mock (carry on a mock on another device)';let lvTimer=null,lvBusy=false,lvSeen=+(localStorage.getItem('mtsLiveSeen')||0);
+const lvPend=v=>{try{if(v===undefined)return localStorage.getItem('mtsLivePend')==='1';if(v)localStorage.setItem('mtsLivePend','1');else localStorage.removeItem('mtsLivePend')}catch(e){}return v};
+async function lvId(create,body){let id=localStorage.getItem('mtsLiveGist');if(id)return id;const L=await ghF('/gists?per_page=100');const g=(L||[]).find(x=>x.description===LV_DESC);
+  if(g){localStorage.setItem('mtsLiveGist',g.id);return g.id}if(!create)return null;const n=await ghF('/gists',{method:'POST',body:JSON.stringify({description:LV_DESC,public:false,files:{[LV_FILE]:{content:body}}})});localStorage.setItem('mtsLiveGist',n.id);return n.id}
+async function lvGet(){const id=await lvId(false);if(!id)return null;let g;try{g=await ghF('/gists/'+id)}catch(e){if(/GitHub key cannot/.test(String(e.message)))localStorage.removeItem('mtsLiveGist');throw e}const f=g.files&&g.files[LV_FILE];if(!f)return null;let t=f.content;if(f.truncated)t=await fetch(f.raw_url,{cache:'no-store'}).then(r=>r.text());try{return JSON.parse(t)}catch(e){return null}}
+function lvMerge(dst,src){if(!dst||!src)return;const da=dst.at||(dst.at={}),sa=src.at||{};dst.ans=dst.ans||{};dst.mark=dst.mark||{};dst.guess=dst.guess||{};dst.vis=dst.vis||{};
+  Object.keys(src.ans||{}).forEach(k=>{if(src.ans[k]==null)return;if(dst.ans[k]==null||(sa[k]||0)>(da[k]||0)){dst.ans[k]=src.ans[k];da[k]=sa[k]||0;if(src.guess&&src.guess[k]!=null)dst.guess[k]=src.guess[k]}});
+  Object.keys(src.mark||{}).forEach(k=>{if(src.mark[k]&&(sa[k]||0)>=(da[k]||0))dst.mark[k]=true});Object.keys(src.vis||{}).forEach(k=>{dst.vis[k]=1})}
+const lvAnswered=r=>Object.values((r&&r.ans)||{}).filter(x=>x!=null).length,lvTotal=r=>((r&&r.parts)||[]).reduce((a,p)=>a+((p&&p.qs)||[]).length,0);
+function lvSave(){if(!fm||!SY.tok)return;fm.lid=fm.lid||('m'+Date.now().toString(36)+Math.random().toString(36).slice(2,6));fm.lt=Date.now();try{localStorage.setItem('mtsLiveLid',fm.lid)}catch(e){}lvPend(true);clearTimeout(lvTimer);lvTimer=setTimeout(lvPush,2000)}
+async function lvPush(){if(!SY.tok||lvBusy||!lvPend())return;lvBusy=true;clearTimeout(lvTimer);
+  try{const lid=localStorage.getItem('mtsLiveLid');let body;
+    if(fm&&st.fmRun===fm){let r=null;try{r=await lvGet()}catch(e){throw e}
+      if(r&&r.run&&r.run.lid===fm.lid&&r.dev!==RP_ID&&r.t>lvSeen){lvMerge(fm,r.run);try{if(mockOpen())fmDraw()}catch(e){}}
+      body={v:1,dev:RP_ID,devName:rpName(),t:Date.now(),left:fm.end?Math.max(0,fm.end-Date.now()):null,run:fm}}
+    else body={v:1,dev:RP_ID,devName:rpName(),t:Date.now(),done:lid||null,run:null};
+    const txt=JSON.stringify(body),id=await lvId(true,txt);await ghF('/gists/'+id,{method:'PATCH',body:JSON.stringify({files:{[LV_FILE]:{content:txt}}})});
+    lvSeen=body.t;localStorage.setItem('mtsLiveSeen',String(lvSeen));lvPend(false);if(!body.run)localStorage.removeItem('mtsLiveLid');localStorage.setItem('mtsLiveT',String(body.t));localStorage.removeItem('mtsLiveErr')}
+  catch(e){try{localStorage.setItem('mtsLiveErr',String(e.message||e))}catch(x){}clearTimeout(lvTimer);lvTimer=setTimeout(lvPush,15000)}
+  lvBusy=false;try{lvBadge()}catch(e){}}
+/* a small line in the mock shows whether the taps are safe in the cloud */
+function lvBadge(){const t=$('simBox')&&$('simBox').querySelector('.simTop');if(!t||!SY.tok)return;let b=$('lvBadge');if(!b){t.insertAdjacentHTML('beforeend','<div id="lvBadge" class="small" style="width:100%;margin-top:2px"></div>');b=$('lvBadge')}
+  b.textContent=lvPend()?(localStorage.getItem('mtsLiveErr')?'☁ No internet: answers are kept on this device and go up as soon as the net is back':'☁ Saving to the cloud…'):'☁ Saved: you can carry on this mock on another device'}
+{const _lvD=fmDraw;fmDraw=function(){const r=_lvD.apply(this,arguments);try{if(fm){const k=qk(fm.cur.p,fm.cur.i);$('simBox').querySelectorAll('.opt').forEach(x=>x.addEventListener('click',()=>{if(fm){(fm.at=fm.at||{})[k]=Date.now();lvSave()}}));const c=$('smClr');if(c)c.addEventListener('click',()=>{if(fm){(fm.at=fm.at||{})[k]=Date.now();lvSave()}});lvSave();lvBadge()}}catch(e){}return r}}
+{const _lvF=fmFinish;fmFinish=function(){const r=_lvF.apply(this,arguments);try{if(SY.tok&&localStorage.getItem('mtsLiveLid')){lvPend(true);lvPush()}}catch(e){}return r}}
+setInterval(()=>{try{if(!st.fmRun&&!fm&&localStorage.getItem('mtsLiveLid')&&!lvPend()){lvPend(true);lvPush()}}catch(e){}},20000);
+window.addEventListener('online',()=>{try{lvPush()}catch(e){}});
+/* the other device: offer to carry on */
+async function lvCheck(){if(!SY.tok||lvBusy||mockOpen())return;let r;try{r=await lvGet()}catch(e){return}if(!r)return;
+  if(!r.run){if(r.done&&st.fmRun&&st.fmRun.lid===r.done&&r.dev!==RP_ID&&!mockOpen()){st.fmRun=null;fm=null;save();try{drawExam()}catch(e){}}return}
+  if(r.dev===RP_ID||r.t<=lvSeen||+(localStorage.getItem('mtsLiveNo')||0)===r.t)return;
+  if(st.fmRun&&st.fmRun.lid===r.run.lid&&(st.fmRun.lt||0)>=r.t)return;
+  if($('pxBox')&&!$('pxBox').hidden&&$('pxBox').innerHTML)return;
+  const run=r.run,n=lvAnswered(run),tot=lvTotal(run),left=r.left!=null?Math.round(r.left/60000):null,other=st.fmRun&&st.fmRun.lid!==run.lid;
+  pxBox(`<h2>Carry on your mock from ${esc(r.devName||'your other device')}?</h2><p><b>${esc(run.title||'Mock')}</b>: ${n} of ${tot} answered${left!=null?`, ${left} min left`:''}. Last saved ${ago(r.t)}.</p><p class="small">The clock starts again from the same time left, on the same question.${other?' The unfinished mock on this device will be replaced.':''}</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" type="button" id="lvNo">Not now</button><button class="btn" type="button" id="lvGo">Carry on here</button></div>`);
+  $('lvNo').onclick=()=>{localStorage.setItem('mtsLiveNo',String(r.t));pxClose()};
+  $('lvGo').onclick=()=>{pxClose();const R=JSON.parse(JSON.stringify(run));if(st.fmRun&&st.fmRun.lid===R.lid)lvMerge(R,st.fmRun);
+    const d=Math.max(0,Date.now()-r.t);['end','secEnd','sessStart','pausedAt'].forEach(k=>{if(R[k])R[k]+=d});lvSeen=r.t;localStorage.setItem('mtsLiveSeen',String(lvSeen));
+    fm=R;st.fmRun=fm;save();try{document.querySelector('nav button[data-tab=exam]').click()}catch(e){}fmOpen()}}
+setTimeout(()=>{try{lvCheck()}catch(e){}},9000);setInterval(()=>{try{lvCheck()}catch(e){}},60000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')setTimeout(()=>{try{lvCheck();lvPush()}catch(e){}},1500)});
+
 
 /* ---------- Walk quiz (Amal, 25 Dec 2026): the app reads a question aloud and he answers by voice: "A", "B", "C" or "D" ----------
    Phone app: Android speech (AndroidApp.speakThen / voiceListen). Other places: the browser's voice if it has one, else big A-D buttons.
@@ -3804,6 +3873,108 @@ window.__wqStart=wqStart;
 window.__app={get dkey(){return dkey},get st(){return st},examDays,dayUrl,TNAME,TESTED,lockNote,slotsFor,lessonFor,act,blockWeek,revRows,
  /* for the app's own tests (QA 25 Dec 2026) */ syConnect,syncNow,get SY(){return SY},setSyTok:t=>{SY.tok=t},aiSet:(p,k)=>{AI.prov=p;AI.key=k;AI.model='';aiSave()},mtAiReport:()=>{mtBusy=false;return mtAiReport()},get fm(){return fm}};
 {const _lkDP=drawPlan;drawPlan=function(){const r=_lkDP.apply(this,arguments);try{window.__looks&&window.__looks.draw()}catch(e){}return r}}
+
+/* ---------- Mock analysis (Amal, 25 Dec 2026): mistakes by subject and topic, weak and strong, negative-marking loss, time, progress, a test from a mock's mistakes ---------- */
+if(!Array.isArray(st.maQ))st.maQ=[];
+/* time on each question of a full or sectional mock */
+{const _qtO=fmOpen;fmOpen=function(){try{if(fm){fm._qk=null;fm._qt=null}}catch(e){}return _qtO.apply(this,arguments)}}
+function maTick(){try{if(!fm)return;const now=Date.now();fm.qt=fm.qt||{};if(fm._qk!=null&&fm._qt&&!fm.pausedAt)fm.qt[fm._qk]=(fm.qt[fm._qk]||0)+Math.min(600000,now-fm._qt);fm._qk=fm.cur?qk(fm.cur.p,fm.cur.i):null;fm._qt=now}catch(e){}}
+{const _qtD=fmDraw;fmDraw=function(){maTick();return _qtD.apply(this,arguments)}}
+function maBuild(parts,ansOf,qtOf){const tops={},wr=[],bl=[],qt={},wd=[];parts.forEach((P,pi)=>(P.qs||[]).forEach((q,j)=>{const a=ansOf(pi,j),key=q.s+'|'+(q.s==='CA'?'Current affairs':topicOf(q)),T=tops[key]||(tops[key]={n:0,w:0,sk:0});T.n++;
+    if(a==null){T.sk++;bl.push(q.id)}else if(a!==q.a){T.w++;wr.push(q.id)}if(a!==q.a)wd.push(q.gen||!Q.some(z=>z.id===q.id)?[q.id,a,{s:q.s,t:q.t,q:q.q,o:q.o,a:q.a,e:q.e,ml:q.ml}]:[q.id,a]);const ms=qtOf(pi,j);if(ms){const x=qt[q.s]||(qt[q.s]={ms:0,n:0});x.ms+=ms;x.n++}}));return{tops,wr:wr.slice(0,60),bl:bl.slice(0,60),qt,wd:wd.slice(0,90)}}
+{const _maF=fmFinish;fmFinish=function(){let F=null;try{maTick();F=fm}catch(e){}const r=_maF.apply(this,arguments);
+  try{const R=st.fmHist[0];if(F&&R&&!R.ma){R.ma=maBuild(F.parts,(pi,j)=>F.ans[qk(pi,j)],(pi,j)=>(F.qt||{})[qk(pi,j)]||0);R.ma.used=F.used||{};maAfter();save()}}catch(e){}return r}}
+/* daily mocks, weekly tests and evening tests: keep a short record of each too */
+let maT0=0;
+{const _maQ=drawQ;drawQ=function(){maT0=Date.now();return _maQ.apply(this,arguments)}}
+{const _maA=answer;answer=function(i){try{if(!answered&&qctx&&(qctx.dm||qctx.weekly||qctx.evening)){const q=set[qi];(qctx._ma=qctx._ma||[]).push({q,a:i===-1?null:i,ms:Math.min(600000,Date.now()-maT0)})}}catch(e){}return _maA.apply(this,arguments)}}
+{const _maE=drawEnd;drawEnd=function(){const c=qctx;const r=_maE.apply(this,arguments);
+  try{if(c&&c._ma&&c._ma.length&&!c._maDone){c._maDone=1;const L=c._ma,P={};L.forEach(x=>{const p=P[x.q.s]||(P[x.q.s]={s:x.q.s,c:0,w:0,sk:0,qs:[],ans:[],ms:[]});p.qs.push(x.q);p.ans.push(x.a);p.ms.push(x.ms);if(x.a==null)p.sk++;else if(x.a===x.q.a)p.c++;else p.w++});
+    const parts=Object.values(P),ma=maBuild(parts,(pi,j)=>parts[pi].ans[j],(pi,j)=>parts[pi].ms[j]);
+    st.maQ.unshift({id:'q'+Date.now(),date:dkey,kind:c.dm?'daily':c.weekly?'weekly':'evening',title:c.dm?'Daily mock':c.weekly?'Weekly test':'Evening test',parts:parts.map(p=>({s:p.s,c:p.c,w:p.w,sk:p.sk})),ma});
+    st.maQ=st.maQ.slice(0,180);maAfter();save();const qz=$('quiz');if(qz)qz.insertAdjacentHTML('beforeend',maLastBox()+'<p><button class="btn ghost" type="button" data-maopen="1">Open mock analysis</button></p>')}}catch(e){}return r}}
+function maAll(){const n=x=>+String(x.id).replace(/\D/g,'')||0;
+  const A=(st.fmHist||[]).map(r=>({id:r.id,date:r.date,title:r.title,kind:r.kind,parts:r.parts||[],neg:r.neg||0,guess:r.guess,minutes:r.minutes,score:r.score,max:r.max,ma:r.ma,app:1}));
+  return A.concat((st.maQ||[]).map(x=>Object.assign({app:0},x))).sort((a,b)=>n(b)-n(a))}
+const maPct=(c,t)=>t?Math.round(c/t*100):0,maTot=p=>p.c+p.w+p.sk;
+/* topics wrong in the last 2 mocks that had them: start a mini-study */
+function maRepeat(){const L=maAll().filter(x=>x.ma&&x.ma.tops),seen={},rep=[];
+  L.forEach(x=>Object.entries(x.ma.tops).forEach(([k,T])=>{const s=seen[k]||(seen[k]=[]);if(s.length<2)s.push(T.w+T.sk>0)}));
+  Object.entries(seen).forEach(([k,v])=>{if(v.length===2&&v[0]&&v[1]){const[s,t]=k.split('|');if(t&&t!=='Mixed')rep.push({s,t})}});return rep}
+/* after EACH mock (Amal, 25 Dec 2026): that mock's weak topics get a mini study straight away */
+function maWeakOf(x){if(!x||!x.ma||!x.ma.tops)return[];return Object.entries(x.ma.tops).map(([k,T])=>{const[s,t]=k.split('|');return{s,t,n:T.n,w:T.w+T.sk}}).filter(y=>y.t&&y.t!=='Mixed'&&y.w>=1&&(y.w>=2||y.w/y.n>=.5)).sort((a,b)=>b.w-a.w||b.w/b.n-a.w/a.n).slice(0,3)}
+function maAfter(){try{const x=maAll()[0];let n=fixActive().length;maWeakOf(x).forEach(y=>{const k=fixKey(y.s,y.t),f=st.fix[k];if(f&&!f.done)return;if(n>=8)return;fixStart(y.s,y.t,true);st.fix[k].from='mock';n++})}catch(e){}}
+function maLastBox(){const x=maAll()[0],w=maWeakOf(x);if(!w.length)return '';return `<div class="note" style="border-left:4px solid #b91c1c;color:var(--ink);margin-top:8px"><b>Weak topics in your last ${esc(x.title)}:</b> ${w.map(y=>`${esc(y.t)} (${y.w} of ${y.n} wrong or blank) <button class="btn" type="button" data-mas="${esc(y.s)}|${esc(y.t)}" style="padding:6px 10px">Mini study</button>`).join(' ')}</div>`}
+function maSpark(v){if(v.length<2)return '';const w=120,h=30,X=i=>Math.round(i*(w-6)/(v.length-1))+3,Y=p=>Math.round(h-3-(p/100)*(h-6));
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true" style="vertical-align:middle"><polyline fill="none" stroke="currentColor" stroke-width="2" points="${v.map((p,i)=>X(i)+','+Y(p)).join(' ')}"/>${v.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p)}" r="2.5" fill="currentColor"/>`).join('')}</svg>`}
+function maAdvice(s,S,wk,qt){const out=[],acc=maPct(S.c,maTot(S)),att=S.c+S.w,attAcc=maPct(S.c,att),top=wk.filter(x=>x.s===s).slice(0,2).map(x=>x.t);
+  if(top.length)out.push(`വീണ്ടും പഠിക്കുക: ${top.join(', ')}. താഴെയുള്ള "Mini study" തുറക്കുക: rule, step-by-step ഉദാഹരണങ്ങൾ, പിന്നെ 10 ചോദ്യം.`);
+  if(S.sk>=Math.max(3,maTot(S)*.2))out.push(s==='Quant'||s==='Reasoning'?'കുറേ ചോദ്യങ്ങൾ വിട്ടുകളയുന്നു. Session 1-ൽ negative marking ഇല്ല, എല്ലാ ചോദ്യത്തിനും ഒരു ഉത്തരം കൊടുക്കുക.':'കുറേ ചോദ്യങ്ങൾ വിട്ടുകളയുന്നു. Session 2-ൽ 2 ഓപ്ഷൻ വെട്ടാൻ പറ്റിയാൽ ഉത്തരം കൊടുക്കുക; ഒരു ഐഡിയയും ഇല്ലെങ്കിൽ മാത്രം വിടുക.');
+  if(att>=5&&attAcc<60)out.push('കൊടുക്കുന്ന ഉത്തരങ്ങളിൽ കുറേ തെറ്റുന്നു. ചോദ്യം രണ്ട് തവണ വായിക്കുക, 2 ഓപ്ഷൻ വെട്ടിയിട്ട് മാത്രം തിരഞ്ഞെടുക്കുക.');
+  if(qt&&qt.n>=5){const sec=Math.round(qt.ms/qt.n/1000);if(sec>70)out.push(`ഒരു ചോദ്യത്തിന് ഏകദേശം ${sec} സെക്കൻഡ് എടുക്കുന്നു. 60-ൽ താഴെ ആക്കുക: നീളമുള്ളത് വിട്ട് അവസാനം തിരികെ വരിക.`)}
+  if(s==='Quant')out.push(acc<50?'എല്ലാ ദിവസവും 10 മിനിറ്റ് Maths drill ചെയ്യുക, ഓരോ step-ഉം പേപ്പറിൽ എഴുതുക (percentage, ratio, profit and loss എല്ലാ പരീക്ഷയിലും വരും).':'Speed കുറയാതിരിക്കാൻ 10 മിനിറ്റ് Maths drill തുടരുക.');
+  else if(s==='English')out.push(acc<50?'English cards-ഉം 10 മിനിറ്റ് English drill-ഉം ദിവസവും ചെയ്യുക. Error spotting-ൽ ആദ്യം subject-verb agreement, tense, article, preposition നോക്കുക.':'പുതിയ words-ഉം idioms-ഉം കിട്ടാൻ English cards തുടരുക.');
+  else if(s==='Reasoning')out.push(acc<50?'വരച്ച് ചെയ്യുക: blood relation-ന് family tree, direction-ന് arrows, order and ranking-ന് table.':'ആഴ്ചയിൽ ഒരു Reasoning sectional mock തുടരുക.');
+  else out.push(acc<50?'GK memory cards ദിവസവും നോക്കുക, news episode കേൾക്കുക; 3 തവണ revise ചെയ്താൽ facts മനസ്സിൽ നിൽക്കും.':'GK cards-ഉം daily news episode-ഉം തുടരുക.');
+  return out}
+function maPage(){const L=maAll(),SUB=['Quant','Reasoning','English','GA','CA'];
+  const S={};SUB.forEach(s=>S[s]={c:0,w:0,sk:0});L.forEach(x=>x.parts.forEach(p=>{const t=S[p.s];if(t){t.c+=p.c||0;t.w+=p.w||0;t.sk+=p.sk||0}}));
+  const QT={};L.forEach(x=>x.ma&&x.ma.qt&&Object.entries(x.ma.qt).forEach(([s,v])=>{const q=QT[s]||(QT[s]={ms:0,n:0});q.ms+=v.ms;q.n+=v.n}));
+  const TP={};L.forEach(x=>x.ma&&Object.entries(x.ma.tops||{}).forEach(([k,T])=>{const o=TP[k]||(TP[k]={n:0,w:0,m:0});o.n+=T.n;o.w+=T.w+T.sk;if(T.w+T.sk)o.m++}));
+  const wk=Object.entries(TP).map(([k,o])=>{const[s,t]=k.split('|');return{s,t,n:o.n,w:o.w,m:o.m,p:maPct(o.n-o.w,o.n)}}).filter(x=>x.w&&x.t!=='Mixed').sort((a,b)=>b.w-a.w||a.p-b.p);
+  const top=weakTopics();top.forEach(x=>{if(!wk.some(y=>y.s===x.s&&y.t===x.t))wk.push({s:x.s,t:x.t,n:x.a,w:x.a-x.c,m:0,p:Math.round(x.acc*100),prac:1})});
+  const rep=maRepeat(),isRep=x=>rep.some(r=>r.s===x.s&&r.t===x.t);
+  const app=L.filter(x=>x.app&&x.kind==='full'),neg=app.reduce((a,x)=>a+(x.neg||0),0),lastNeg=app[0]?app[0].neg||0:null;
+  const trend=s=>L.filter(x=>x.parts.some(p=>p.s===s&&maTot(p))).slice(0,8).reverse().map(x=>{const p=x.parts.filter(p=>p.s===s).reduce((a,p)=>({c:a.c+p.c,t:a.t+maTot(p)}),{c:0,t:0});return maPct(p.c,p.t)});
+  const stat=a=>a>=70?['Strong','#15803d']:a>=50?['ശരാശരി','#b45309']:['Weak','#b91c1c'];
+  const allC=SUB.reduce((a,s)=>a+S[s].c,0),allT=SUB.reduce((a,s)=>a+maTot(S[s]),0);
+  const rows=SUB.filter(s=>maTot(S[s])).map(s=>{const t=maTot(S[s]),a=maPct(S[s].c,t),[w,c]=stat(a),tr=trend(s),q=QT[s];
+    return `<tr><td><b>${esc(SL(s))}</b></td><td>${S[s].c}</td><td>${S[s].w}</td><td>${S[s].sk}</td><td><b style="color:${c}">${a}% ${w}</b></td><td style="color:${c}">${maSpark(tr)}${tr.length>1?`<span class="small"> ${tr[0]}→${tr[tr.length-1]}%</span>`:''}</td><td class="small">${q&&q.n?Math.round(q.ms/q.n/1000)+' s':'-'}</td></tr>`}).join('');
+  const adv=SUB.filter(s=>maTot(S[s])).map(s=>{const a=maPct(S[s].c,maTot(S[s]));return{s,a,l:maAdvice(s,S[s],wk,QT[s])}}).sort((x,y)=>x.a-y.a);
+  const last=L.slice(0,12).map(x=>{const t=x.parts.reduce((a,p)=>a+maTot(p),0),w=x.parts.reduce((a,p)=>a+(p.w||0),0),sk=x.parts.reduce((a,p)=>a+(p.sk||0),0),have=x.ma?(x.ma.wd||x.ma.wr.concat(x.ma.bl).map(id=>[id])).filter(z=>z[2]||Q.some(q=>q.id===z[0])).length:0;
+    const tw=x.ma?Object.entries(x.ma.tops).filter(([k,T])=>T.w+T.sk).sort((a,b)=>(b[1].w+b[1].sk)-(a[1].w+a[1].sk)).slice(0,3).map(([k,T])=>k.split('|')[1]+' '+(T.w+T.sk)):[];
+    const used=x.ma&&x.ma.used?Object.entries(x.ma.used).map(([k,v])=>'Session '+k+': '+v+' min').join(', '):x.minutes?x.minutes+' min':'';
+    return `<li style="--c:${x.app?'#1d4ed8':'#6d28d9'}"><span class="t">${esc(fmtDate(x.date))}</span><span class="what">${esc(x.title)}${x.app&&x.max?` · ${x.score}/${x.max}`:` · ${t-w-sk}/${t} right`}<span class="how">${w} wrong, ${sk} blank · ${x.parts.filter(p=>p.w||p.sk).map(p=>SL(p.s)+' '+((p.w||0)+(p.sk||0))).join(', ')}${x.app&&x.kind==='full'?` · negative marking −${x.neg||0}`:''}${used?' · '+esc(used):''}${tw.length?'<br>Mistakes in: '+esc(tw.join(', ')):''}</span></span>${have?`<span class="row" style="gap:6px;flex-wrap:wrap"><button class="btn ghost" type="button" data-marev="${esc(x.id)}" style="padding:8px 12px">തെറ്റുകൾ കാണുക</button><button class="btn ghost" type="button" data-mat="${esc(x.id)}" style="padding:8px 12px">തെറ്റുകൾ വീണ്ടും ചെയ്യുക (${have})</button></span>`:''}</li>`}).join('');
+  return `<div class="mcCard" style="width:min(860px,100%)"><div class="row" style="justify-content:space-between;align-items:center"><h2 style="margin:0">മോക്ക് അനാലിസിസ്</h2><button class="btn ghost" type="button" id="maX">അടയ്ക്കുക</button></div>
+   ${L.length?`<p class="small">${L.length} മോക്കുകളും ടെസ്റ്റുകളും · ${allT}-ൽ ${allC} ശരി (${maPct(allC,allT)}%). ടോപ്പിക്കും സമയവും 25 Dec 2026 മുതലുള്ള മോക്കുകൾക്കേ ഉള്ളൂ; പഴയവയിൽ സബ്ജക്റ്റ് തിരിച്ചുള്ള മാർക്ക് മാത്രം. എല്ലാ മോക്കിന്റെയും റിപ്പോർട്ട് ഇവിടെ സ്ഥിരമായി കിടക്കും.</p>
+   <h3>സബ്ജക്റ്റുകൾ</h3><div style="overflow-x:auto"><table class="small" style="width:100%;border-collapse:collapse"><tr style="text-align:left"><th>സബ്ജക്റ്റ്</th><th>ശരി</th><th>തെറ്റ്</th><th>വിട്ടത്</th><th>ഫലം</th><th>പുരോഗതി (അവസാന മോക്കുകൾ)</th><th>ഒരു ചോദ്യത്തിന് സമയം</th></tr>${rows}</table></div>
+   ${app.length?`<h3>Negative marking</h3><p>${app.length} full mock-ൽ Session 2-ലെ തെറ്റുകൾ കൊണ്ട് <b style="color:#b91c1c">${neg} മാർക്ക്</b> പോയി${lastNeg!=null?` (അവസാന മോക്ക്: −${lastNeg})`:''}. ഓരോ തെറ്റിനും ശരിയായാൽ കിട്ടേണ്ട 3 മാർക്കും പോകും. 2 ഓപ്ഷൻ വെട്ടാൻ പറ്റുമ്പോൾ മാത്രം guess ചെയ്യുക.</p>`:''}
+   <h3>ഇനി എന്ത് ചെയ്യണം</h3>${adv.map(x=>`<p style="margin:8px 0 2px"><b>${esc(SL(x.s))}</b> (${x.a}%)</p><ul class="rep" style="margin-top:2px">${x.l.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`).join('')}
+   <h3>വീണ്ടും പഠിക്കേണ്ട ടോപ്പിക്കുകൾ</h3>${wk.length?`<ul class="plan">${wk.slice(0,10).map(x=>`<li style="--c:${isRep(x)?'#b91c1c':'#b45309'}"><span class="t">${esc(SL(x.s))}</span><span class="what">${esc(x.t)}<span class="how">${x.w} /${x.n} തെറ്റ് അല്ലെങ്കിൽ വിട്ടത്${x.m?` · ${x.m} മോക്കിൽ`:''}${isRep(x)?' · <b>തുടർച്ചയായി 2 മോക്കിൽ തെറ്റി</b>':''}</span></span><button class="btn" type="button" data-mas="${esc(x.s)}|${esc(x.t)}" style="padding:8px 12px">Mini study</button></li>`).join('')}</ul>`:'<p class="small">ഇപ്പോൾ weak topic ഇല്ല.</p>'}
+   <h3>ഓരോ മോക്കും</h3><ul class="plan">${last}</ul>`:'<p>ആദ്യം ഒരു മോക്ക് എടുക്കുക. ഓരോ മോക്കിനും ശേഷം തെറ്റുകൾ സബ്ജക്റ്റും ടോപ്പിക്കും തിരിച്ച് ഇവിടെ കാണാം.</p>'}</div>`}
+function maRev(id){const x=maAll().find(y=>String(y.id)===id);if(!x||!x.ma)return;const W=(x.ma.wd||x.ma.wr.concat(x.ma.bl).map(i=>[i])).map(w=>({q:Q.find(q=>q.id===w[0])||w[2],my:w[1]})).filter(z=>z.q&&z.q.o);
+  let b=$('maRun');if(!b){b=document.createElement('div');b.id='maRun';b.className='mcOverlay';document.body.appendChild(b)}
+  b.innerHTML=`<div class="mcCard" style="width:min(860px,100%)"><div class="row" style="justify-content:space-between;align-items:center"><h2 style="margin:0">${esc(x.title)} · ${esc(fmtDate(x.date))}</h2><button class="btn ghost" type="button" id="maBack">തിരികെ</button></div><p class="small">${W.length} തെറ്റ് അല്ലെങ്കിൽ വിട്ടുകളഞ്ഞ ചോദ്യങ്ങൾ. ഈ റിപ്പോർട്ട് ആപ്പിൽ സ്ഥിരമായി ഉണ്ടാകും, Sync വഴി ബാക്കപ്പും ആകും.</p><ol>${W.map(z=>`<li style="margin:12px 0"><b>${esc(SL(z.q.s||''))}${z.q.t?' · '+esc(z.q.t):''}</b><br>${esc(z.q.q)}<br><span style="color:#b91c1c">നിന്റെ ഉത്തരം: ${z.my==null?'വിട്ടുകളഞ്ഞു':esc(z.q.o[z.my])}</span><br><span style="color:#15803d">ശരിയുത്തരം: ${esc(z.q.o[z.q.a])}</span>${z.q.e?`<br><span class="small">${esc(z.q.e)}</span>`:''}${z.q.ml?`<br><span class="small" lang="ml">${esc(z.q.ml)}</span>`:''}</li>`).join('')}</ol></div>`;$('maBack').onclick=maOpen}
+function maOpen(){let b=$('maRun');if(!b){b=document.createElement('div');b.id='maRun';b.className='mcOverlay';document.body.appendChild(b)}b.innerHTML=maPage();$('maX').onclick=()=>b.remove()}
+document.addEventListener('click',e=>{const t=e.target;if(!t||!t.closest)return;
+  if(t.closest('[data-maopen]')){e.preventDefault();maOpen();return}
+  const rv=t.closest('[data-marev]');if(rv){e.preventDefault();maRev(rv.dataset.marev);return}
+  const m=t.closest('[data-mat]');if(m){e.preventDefault();const x=maAll().find(y=>String(y.id)===m.dataset.mat);if(!x||!x.ma)return;const L=(x.ma.wd||x.ma.wr.concat(x.ma.bl).map(id=>[id])).map(w=>Q.find(q=>q.id===w[0])||(w[2]&&Object.assign({id:w[0],gen:1},w[2]))).filter(q=>q&&q.o&&q.o.length===4);if(!L.length)return;const b=$('maRun');if(b)b.remove();goPractice();startQuiz(shuffle(L).slice(0,25),true);return}
+  const s=t.closest('[data-mas]');if(s){e.preventDefault();const[a,b2]=s.dataset.mas.split('|');const k=fixKey(a,b2);if(!st.fix[k]||st.fix[k].done){fixStart(a,b2,true);st.fix[k].stage='learn'}const b=$('maRun');if(b)b.remove();fixGo(k)}});
+{const _maX=drawExam;drawExam=function(){const r=_maX.apply(this,arguments);try{const el=$('examBody');if(el&&!$('maBox')){const n=maAll().length;el.insertAdjacentHTML('afterbegin',`<div class="panel" id="maBox" style="margin-bottom:18px;border-top:4px solid #1d4ed8;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><h2 style="margin:0">Mock analysis</h2><div class="small">${n?`${n} mock${n===1?'':'s'} and tests: mistakes by subject and topic, weak and strong, what to study again`:'Shows after your first mock'}</div></div><button class="btn" type="button" data-maopen="1">Open mock analysis</button></div>`.replace(/<\/div>$/,maLastBox()+'</div>'))}}catch(e){}return r}}
+
+/* ---------- Mini study for a topic that keeps going wrong: class audio + step-by-step animated examples + 10 questions (clears at 80% twice, 2 days apart) ---------- */
+function msSteps(q){const e=String(q.e||'').replace(/\s+/g,' ').trim();let p=e.split(/(?<=[.;])\s+(?=[A-Z0-9₹(])|\s*(?:→|=>)\s*/).map(x=>x.trim()).filter(x=>x.length>1);if(p.length<2)p=e.split(/,\s+(?=so|then|now|hence|therefore)/i).map(x=>x.trim()).filter(Boolean);return p.slice(0,8)}
+function msPic(q,t){const s=String(q.q),tl=String(t||'').toLowerCase();
+  const pc=s.match(/(\d+(?:\.\d+)?)\s*%/),rt=s.match(/(\d+)\s*:\s*(\d+)/);
+  if(pc&&/percent|profit|loss|discount|interest/.test(tl)){const p=Math.min(100,+pc[1]);return `<div class="msPic"><div class="small">Whole = 100%</div><div class="msBar"><span style="--w:${p}%"></span></div><div class="small"><b>${p}%</b> of the whole is coloured</div></div>`}
+  if(rt&&/ratio|proportion|partnership|age|mixture/.test(tl)){const a=+rt[1],b=+rt[2];if(a+b<=24)return `<div class="msPic"><div class="small">Ratio ${a} : ${b} means ${a+b} equal parts</div><div class="msParts">${'<i class="a"></i>'.repeat(a)}${'<i class="b"></i>'.repeat(b)}</div><div class="small">${a} parts : ${b} parts</div></div>`}
+  return ''}
+function msPlay(k,list,i){const f=st.fix[k];if(!f)return;const q=list[i];if(!q){msFinal(k);return}const steps=msSteps(q);let n=0,tm=null;
+  pxBox(`<p class="small">Mini study · ${esc(f.t)} · example ${i+1} of ${list.length}</p><h2 style="font-size:1.1rem">${esc(q.q)}</h2>${q.o?`<p class="small">${q.o.map((o,j)=>'ABCD'[j]+'. '+esc(o)).join(' · ')}</p>`:''}${msPic(q,f.t)}
+   <ol id="msSt" class="msSteps">${steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p id="msAns" class="mcAns" hidden>Answer: ${esc(q.o?q.o[q.a]:'')}</p>${q.ml?`<p id="msMl" class="small" lang="ml" hidden>${esc(q.ml)}</p>`:''}
+   <div class="row" style="justify-content:flex-end;gap:8px"><button class="btn ghost" type="button" id="msX">Stop</button><button class="btn ghost" type="button" id="msRe">Play again</button><button class="btn" type="button" id="msNx">${i+1<list.length?'Next example':'Start 10 questions'}</button></div>`);
+  const L=[...document.querySelectorAll('#msSt li')];const show=()=>{if(!$('msSt'))return;if(n<L.length){L[n].classList.add('on');try{speak(L[n].textContent)}catch(e){}n++;tm=setTimeout(show,Math.max(2600,L[n-1].textContent.length*70))}else{$('msAns').hidden=false;const m=$('msMl');if(m)m.hidden=false}};
+  show();$('msRe').onclick=()=>{clearTimeout(tm);L.forEach(x=>x.classList.remove('on'));n=0;$('msAns').hidden=true;show()};
+  $('msX').onclick=()=>{clearTimeout(tm);try{speechSynthesis.cancel()}catch(e){}pxClose()};$('msNx').onclick=()=>{clearTimeout(tm);try{speechSynthesis.cancel()}catch(e){}msPlay(k,list,i+1)}}
+function msFinal(k){const f=st.fix[k];if(!f)return;f.stage='practice';save();pxClose();fixGo(k)}
+fixLearn=function(k){const f=st.fix[k];if(!f)return;const tip=TIPS[f.t]||(f.s==='GA'||f.s==='CA'?GA_TIP:TIPS.Grammar),l=fixLesson(f.s,f.t),L=l&&TOP.lessons&&TOP.lessons[l.id],aud=l&&L&&L.story;
+  const ex=[];const seen=new Set();for(let i=0;i<20&&ex.length<3;i++){const q=(fresh(f.s,1,f.t)||[])[0];if(q&&!seen.has(q.q)&&q.e){seen.add(q.q);ex.push(q)}}
+  pxBox(`<p class="small">Mini study · about 10 minutes</p><h2>${esc(f.t)}</h2><div class="note" style="border-left:4px solid #15803d;color:var(--ink)"><b>Rule:</b> ${esc(tip[0])}<p lang="ml" style="margin:8px 0 0">${esc(tip[1])}</p></div>
+   ${L&&L.points?`<p><b>From your class notes:</b></p><ul class="rep">${L.points.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+   <ol class="rep"><li>${aud?`<b>Listen</b> to the class for this topic in the serial.`:'Read the rule above.'}</li><li><b>Watch</b> ${ex.length} solved example${ex.length===1?'':'s'} step by step.</li><li><b>Practise</b> 10 questions. You need ${FIX_PASS}% twice, on 2 different days.</li></ol>
+   <div class="row" style="justify-content:flex-end;gap:8px;flex-wrap:wrap"><button class="btn ghost" id="flX" type="button">Later</button>${aud?'<button class="btn ghost" id="msAud" type="button">🔊 Listen to the class</button>':''}${ex.length?'<button class="btn" id="msGo" type="button">▶ Watch the examples</button>':''}<button class="btn${ex.length?' ghost':''}" id="flGo" type="button">Start 10 questions</button></div>`);
+  $('flX').onclick=pxClose;$('flGo').onclick=()=>msFinal(k);const g=$('msGo');if(g)g.onclick=()=>msPlay(k,ex,0);const a=$('msAud');if(a)a.onclick=()=>{pxClose();try{auPlay([l.id])}catch(e){}}};
 
 refreshAll();
 }
