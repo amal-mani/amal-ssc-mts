@@ -796,7 +796,7 @@ function wkStatus(date){if((st.wk[date]||0)>=PASS)return'pass';if(st.wkTry[date]
 function blockWeek(){let sc;try{sc=SCHED}catch(e){return null}for(const d of sc){if(d.date>dkey)break;if(d.date<PLAN_FROM||!d.items.some(it=>it.weekly))continue;const s=wkStatus(d.date);
   if((s==='fail')||(s==='missed'))if(weekLessons(d.date).some(l=>LQ[l.id]))return d.date}return null}
 function revRows(date){const s=wkStatus(date);const ls=weekLessons(date);
-  if(s==='missed')return `<li style="--c:#a16207"><span class="t">Missed</span><span class="what">Weekly test of ${esc(fmtDate(date))} was not taken<span class="how">Take it now. New classes stay locked until you pass it.</span></span><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">Start</button></li>`;
+  if(s==='missed')return `<li style="--c:#a16207"><span class="t">Missed</span><span class="what">Weekly test of ${esc(fmtDate(date))} was not taken<span class="how">Take it now. New classes stay locked until you pass it.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">Start</button><a href="#" class="small otherDev" data-lt="wkother" data-date="${date}">Took it on your other device?</a></span></li>`;
   const done=ls.filter(l=>st.rev[date+'|'+l.id]).length,all=done===ls.length;
   return `<li style="--c:#b91c1c"><span class="t">Revision</span><span class="what">Week of ${esc(fmtDate(date))}: weekly test ${st.wk[date]||0}%, below ${PASS}%<span class="how">Watch these ${ls.length} classes again, tick each one, then retake the weekly test. New classes are locked until you pass.</span></span><span class="small" style="white-space:nowrap">${done}/${ls.length}</span></li>`
    +ls.map(l=>{const r=!!st.rev[date+'|'+l.id];return `<li style="--c:${COL[l.t]}"><span class="t">${TNAME[l.t]}</span><span class="what">${esc(l.title)}<span class="how"><a href="${dayUrl(l.day)}" target="_blank" rel="noopener">▶ Watch Day ${l.day} again ↗</a>${noteLink(l)} · then <a href="#" data-lt="test" data-id="${l.id}">practise its test</a></span></span><button class="tick" aria-pressed="${r}" data-lt="rew" data-id="${l.id}" data-date="${date}" aria-label="Rewatched">${r?'✓':''}</button></li>`}).join('')
@@ -843,12 +843,15 @@ function weeklyQs(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)return[
   return shuffle(cur).slice(0,15).concat(shuffle(prev).slice(0,10))}
 function startWeekly(date){const qs=weeklyQs(date);if(!qs.length){openScore(null,'info','No lesson tests in this week yet. Do the week\'s lessons and their tests first.');return}
   goPractice();startQuiz(qs,true,{weekly:date})}
+function openWkOther(date){const box=$('scoreBox');$('sbTitle').textContent='Weekly test on your other device';
+  $('sbText').textContent=`Did you take the weekly test of ${fmtDate(date)} on your other device (PC or phone)? Enter the score you got there: right answers and the number of questions. You need ${PASS}% to open new classes.`;
+  $('sbForm').hidden=false;$('sbS').value='';$('sbM').value='20';box.hidden=false;box.dataset.id=date;box.dataset.kind='wkother'}
 function openScore(id,kind,msg){const l=id&&findL(id);const box=$('scoreBox');
   $('sbTitle').textContent=kind==='info'?'Weekly test':kind==='score'?'Enter your mock score':'Enter your test score';
   $('sbText').textContent=msg||(kind==='other'?`Did you pass the "${l.title}" test on your other device (PC or phone)? Enter the score you got there. You need ${PASS}% to unlock the next class.`:kind==='score'?`${l.title}: enter the score you got in the Falcon mock.`:`The app test for "${l.title}" is not ready yet. Do the Day ${l.day} PDF practice in the Falcon course and enter your score. You need ${PASS}% to unlock the next class.`);
   $('sbForm').hidden=kind==='info';$('sbS').value='';$('sbM').value=kind==='score'?'150':kind==='other'?'5':'10';box.hidden=false;box.dataset.id=id||'';box.dataset.kind=kind;}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lt]');if(!b||b.disabled)return;if(b.tagName==='A')e.preventDefault();const id=b.dataset.id,k=b.dataset.lt;
-  if(k==='test')startLessonTest(id);else if(k==='score')openScore(id,'score');else if(k==='other')openScore(id,'other');else if(k==='weekly')startWeekly(b.dataset.date);
+  if(k==='test')startLessonTest(id);else if(k==='score')openScore(id,'score');else if(k==='other')openScore(id,'other');else if(k==='wkother')openWkOther(b.dataset.date);else if(k==='weekly')startWeekly(b.dataset.date);
   else if(k==='notes'){e.preventDefault();openNotes(id)}
   else if(k==='rew'){e.preventDefault();const key=b.dataset.date+'|'+id;if(st.rev[key])delete st.rev[key];else st.rev[key]=true;save();refreshAll()}
   else if(k==='done'){(st.course[id]=true,(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey));st.today.ids[id]=(findL(id)||{}).t;save();refreshAll()}else if(k==='undo'){delete st.course[id];delete st.lq[id];save();refreshAll()}});
@@ -1054,6 +1057,8 @@ $('sbClose').onclick=()=>{$('scoreBox').hidden=true};
 $('sbForm').onsubmit=e=>{e.preventDefault();const box=$('scoreBox'),id=box.dataset.id,kind=box.dataset.kind,l=findL(id);const sc=+$('sbS').value,mx=+$('sbM').value;
   if(!(mx>0)||sc<0||sc>mx){$('sbText').textContent='Please check the score.';return}
   const pct=Math.round(sc/mx*100);
+  if(kind==='wkother'){const wd=id;st.wkTry[wd]=true;st.wk[wd]=Math.max(pct,st.wk[wd]||0);if(pct<PASS)Object.keys(st.rev).forEach(k=>{if(k.startsWith(wd+'|'))delete st.rev[k]});save();refreshAll();
+    $('sbForm').hidden=true;$('sbText').textContent=pct>=PASS?`Saved: ${pct}%. Passed, so your new classes are open again.`:`Saved: ${pct}%. You need ${PASS}%. This week's classes are now in your revision list.`;return}
   if(kind==='score'){(st.course[id]=true,(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey));st.today.ids[id]=l.t;st.lq[id]=pct;st.myMocks.push({date:dkey,name:'Falcon '+l.title,type:mx===150?'Full mock':'Sectional',score:sc,max:mx,attempt:'first',source:'Falcon'});save();box.hidden=true;refreshAll();try{drawMocks()}catch(e){}return}
   st.lq[id]=Math.max(pct,st.lq[id]||0);if(pct>=PASS){(st.course[id]=true,(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey));st.today.ids[id]=l.t}save();refreshAll();
   $('sbForm').hidden=true;$('sbText').textContent=pct>=PASS?`Passed with ${pct}%. The next class is unlocked.`:`${pct}%: you need ${PASS}%. Watch the video again, redo the practice, then enter your new score.`};
