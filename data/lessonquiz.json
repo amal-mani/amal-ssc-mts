@@ -13172,6 +13172,2126 @@
     ],
     "lv": "series"
    }
+  ],
+  "Quant21": [
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Discount on marked price",
+    "q": "The marked price of a table is Rs. 5,400. It is sold at a discount of 14%. What is the selling price of the table?",
+    "o": [
+     "Rs. 756",
+     "Rs. 4,736.84",
+     "Rs. 4,644",
+     "Rs. 6,156"
+    ],
+    "a": 2,
+    "e": "SP = 5,400 × 86/100 = Rs. 4,644 (discount Rs. 756).",
+    "ml": "5400 × 86/100 = 4644. കിഴിവ് എഴുതിയ വിലയിൽ.",
+    "w": [
+     "Rs. 756 is the discount, not the selling price.",
+     "Rs. 4,736.84 divides 5,400 by 1.14; the discount is taken off the marked price.",
+     "",
+     "Rs. 6,156 adds 14% instead of taking it off."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Successive discounts",
+    "q": "What is the single discount equivalent to two successive discounts of 25% and 8%?",
+    "o": [
+     "31%",
+     "33%",
+     "29%",
+     "30.5%"
+    ],
+    "a": 0,
+    "e": "25 + 8 − 25 × 8/100 = 33 − 2 = 31%.",
+    "ml": "25 + 8 − 2 = 31%. കൂട്ടരുത്.",
+    "w": [
+     "",
+     "33% simply adds 25 and 8.",
+     "29% subtracts the 2% twice.",
+     "30.5% is not 25 + 8 − 2."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Free articles",
+    "q": "A shopkeeper offers 2 articles free on the purchase of 6 articles. What is the effective discount percent?",
+    "o": [
+     "33 1/3%",
+     "20%",
+     "30%",
+     "25%"
+    ],
+    "a": 3,
+    "e": "He gives 8 articles for the price of 6, so the discount is 2/8 = 25%.",
+    "ml": "8 എണ്ണം, 6 ന്റെ വില. 2/8 = 25%.",
+    "w": [
+     "33 1/3% divides 2 by 6; the free articles are part of the 8 taken.",
+     "20% divides 2 by 10.",
+     "30% is not 2/8.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Mark-up and discount",
+    "q": "A shopkeeper marks his goods 45% above the cost price and allows a discount of 20%. What is his profit percent?",
+    "o": [
+     "25%",
+     "16%",
+     "17%",
+     "20%"
+    ],
+    "a": 1,
+    "e": "45 − 20 − 45 × 20/100 = 16% (1.45 × 0.8 = 1.16).",
+    "ml": "45 − 20 − 9 = 16%.",
+    "w": [
+     "25% subtracts 20 from 45 and forgets 45 × 20/100.",
+     "",
+     "17% is not 1.45 × 0.8 = 1.16.",
+     "20% is not 1.45 × 0.8 = 1.16."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Mark-up for a target gain",
+    "q": "At what percent above the cost price must a shopkeeper mark his goods so that after allowing a discount of 25% he gains 17%?",
+    "o": [
+     "42%",
+     "46%",
+     "56%",
+     "52%"
+    ],
+    "a": 2,
+    "e": "MP/CP = 117/75 = 1.56, so mark 56% above the cost price.",
+    "ml": "117/75 = 1.56 → 56%.",
+    "w": [
+     "42% adds 25 and 17; 1.42 × 0.75 = 1.065.",
+     "46%: 1.46 × 0.75 = 1.095, a gain of only 9.5%.",
+     "",
+     "52%: 1.52 × 0.75 = 1.14, a gain of 14%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Ratio of MP to CP",
+    "q": "A trader allows a discount of 12% on the marked price and still gains 10%. What is the ratio of the marked price to the cost price?",
+    "o": [
+     "5 : 4",
+     "11 : 10",
+     "4 : 5",
+     "6 : 5"
+    ],
+    "a": 0,
+    "e": "MP/CP = 110/88 = 5/4.",
+    "ml": "110/88 = 5 : 4. ലാഭം മുകളിൽ, കിഴിവ് താഴെ.",
+    "w": [
+     "",
+     "11 : 10 forgets the discount.",
+     "4 : 5 is CP : MP, the ratio turned upside down.",
+     "6 : 5 with 12% off gives 1.2 × 0.88 = 1.056, a gain of 5.6%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Same selling price",
+    "q": "Two articles are sold for Rs. 3,910 each. On one the seller gains 15% and on the other he loses 15%. What is his overall gain or loss percent?",
+    "o": [
+     "No profit no loss",
+     "2.25% loss",
+     "2.25% gain",
+     "1.5% loss"
+    ],
+    "a": 1,
+    "e": "CPs 3,400 and 4,600 = 8,000; SP 7,820; loss 180 = 2.25% (= 15²/100).",
+    "ml": "CP 3400 + 4600 = 8000, SP 7820, നഷ്ടം 180 = 2.25%.",
+    "w": [
+     "Equal gain and loss percents on the same SP never cancel; the costs differ.",
+     "",
+     "It is a loss, not a gain: the loss falls on the bigger cost.",
+     "1.5% loss is not 15 × 15/100."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Dishonest dealer",
+    "q": "A shopkeeper marks his goods 50% above the cost price, allows a discount of 10% and uses a weight of 800 g instead of 1 kg. What is his overall gain percent?",
+    "o": [
+     "35%",
+     "60%",
+     "65%",
+     "68.75%"
+    ],
+    "a": 3,
+    "e": "1.5 × 0.9 × 1000/800 = 1.35 × 1.25 = 1.6875, so 68.75%.",
+    "ml": "1.5 × 0.9 × 1.25 = 1.6875 → 68.75%. ഗുണിക്കണം.",
+    "w": [
+     "35% leaves out the false weight (1.5 × 0.9 = 1.35).",
+     "60% adds 35 and 25 instead of multiplying.",
+     "65% is not 1.35 × 1.25 = 1.6875.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Single vs successive discounts",
+    "q": "The difference between a single discount of 45% and two successive discounts of 30% and 15% on an article is Rs. 126. What is the marked price of the article?",
+    "o": [
+     "Rs. 2,800",
+     "Rs. 2,520",
+     "Rs. 3,150",
+     "Rs. 2,940"
+    ],
+    "a": 0,
+    "e": "30 and 15 make 40.5%; 45 − 40.5 = 4.5% = Rs. 126, so MP = Rs. 2,800.",
+    "ml": "30, 15 → 40.5%. 4.5% = 126 → 2800.",
+    "w": [
+     "",
+     "Rs. 2,520 takes the difference as 5% (45 − 30 − 15 is 0).",
+     "Rs. 3,150 takes the difference as 4%.",
+     "Rs. 2,940 is not 126 × 100/4.5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Discount with free articles",
+    "q": "A shopkeeper marks his goods 40% above the cost price, allows a discount of 10% and also gives 1 article free on the purchase of every 6 articles. What is his gain percent?",
+    "o": [
+     "26%",
+     "9 1/3%",
+     "8%",
+     "5%"
+    ],
+    "a": 2,
+    "e": "1.4 × 0.9 × 6/7 = 1.26 × 6/7 = 1.08, so 8%.",
+    "ml": "1.4 × 0.9 × 6/7 = 1.08 → 8%.",
+    "w": [
+     "26% forgets the free article.",
+     "9 1/3% takes the free article as 1/6 off (26 − 16 2/3); it is 1/7 of what he gives.",
+     "",
+     "5% is not 1.26 × 6/7 = 1.08."
+    ]
+   }
+  ],
+  "GA14": [
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "text",
+    "q": "Who among the following was proclaimed Emperor of Hindustan by the rebel sepoys at Delhi in May 1857?",
+    "o": [
+     "Akbar II",
+     "Shah Alam II",
+     "Muhammad Shah",
+     "Bahadur Shah Zafar"
+    ],
+    "a": 3,
+    "e": "On 11 May 1857 the sepoys from Meerut proclaimed Bahadur Shah II (Bahadur Shah Zafar), the last Mughal emperor, Emperor of Hindustan.",
+    "ml": "മീററ്റിൽ നിന്ന് വന്ന ശിപായിമാർ ബഹദൂർ ഷാ സഫറിനെ ചക്രവർത്തിയായി പ്രഖ്യാപിച്ചു.",
+    "w": [
+     "Akbar II died in 1837; he gave Ram Mohan Roy the title Raja.",
+     "Shah Alam II was the emperor at the time of Buxar (1764).",
+     "Muhammad Shah ruled in the 18th century (Nadir Shah invasion, 1739).",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "text",
+    "q": "Begum Hazrat Mahal led the Revolt of 1857 at ______.",
+    "o": [
+     "Kanpur",
+     "Lucknow",
+     "Delhi",
+     "Jhansi"
+    ],
+    "a": 1,
+    "e": "Begum Hazrat Mahal, wife of Wajid Ali Shah, led the revolt at Lucknow and made her son Birjis Qadr the Nawab of Awadh.",
+    "ml": "ബീഗം ഹസ്രത്ത് മഹൽ - ലക്നൗ.",
+    "w": [
+     "Kanpur was led by Nana Saheb and Tantia Tope.",
+     "",
+     "Delhi had Bahadur Shah and General Bakht Khan.",
+     "Jhansi was led by Rani Lakshmibai."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "text",
+    "q": "Who founded the Arya Samaj in 1875?",
+    "o": [
+     "Swami Vivekananda",
+     "Raja Ram Mohan Roy",
+     "Swami Dayananda Saraswati",
+     "Keshab Chandra Sen"
+    ],
+    "a": 2,
+    "e": "Swami Dayananda Saraswati founded the Arya Samaj at Bombay in 1875 and wrote Satyarth Prakash.",
+    "ml": "ആര്യ സമാജം 1875, ദയാനന്ദ സരസ്വതി, ബോംബെ.",
+    "w": [
+     "Vivekananda founded the Ramakrishna Mission (1897).",
+     "Ram Mohan Roy founded the Brahmo Sabha (1828).",
+     "",
+     "Keshab Chandra Sen led the Brahmo Samaj of India (1866)."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "ssc",
+    "q": "Which of the following British officers recaptured Jhansi from Rani Lakshmibai in 1858?",
+    "o": [
+     "Hugh Rose",
+     "Colin Campbell",
+     "John Nicholson",
+     "Henry Lawrence"
+    ],
+    "a": 0,
+    "e": "Sir Hugh Rose took Jhansi in April 1858 and then defeated the Rani near Gwalior in June 1858.",
+    "ml": "ഝാൻസി, ഗ്വാളിയോർ - ഹ്യൂ റോസ്.",
+    "w": [
+     "",
+     "Colin Campbell suppressed the revolt at Kanpur and Lucknow.",
+     "John Nicholson died in the assault on Delhi.",
+     "Henry Lawrence was killed in the siege of the Lucknow Residency."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "ssc",
+    "q": "The Atmiya Sabha was founded by Raja Ram Mohan Roy in the year ______.",
+    "o": [
+     "1809",
+     "1828",
+     "1833",
+     "1815"
+    ],
+    "a": 3,
+    "e": "Ram Mohan Roy founded the Atmiya Sabha at Calcutta in 1815; the Brahmo Sabha followed in 1828.",
+    "ml": "ആത്മീയ സഭ 1815; ബ്രഹ്മ സഭ 1828.",
+    "w": [
+     "1809 is not linked with any of his organisations.",
+     "1828 is the year of the Brahmo Sabha.",
+     "1833 is the year Roy died at Bristol.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "ssc",
+    "q": "Which of the following statements is/are correct regarding the Proclamation of Queen Victoria of 1858? 1. It was read out by Lord Canning at Allahabad on 1 November 1858. 2. It announced that the Doctrine of Lapse would be used to annex more Indian states.",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Canning read the Proclamation at Allahabad on 1 November 1858; it gave up the Doctrine of Lapse and promised no more annexation.",
+    "ml": "1 ശരി; വിളംബരം ദത്തവകാശ നിരോധനം ഉപേക്ഷിച്ചു, അതിനാൽ 2 തെറ്റ്.",
+    "w": [
+     "",
+     "Statement 2 is wrong: the Proclamation gave up the Doctrine of Lapse.",
+     "Statement 2 is wrong, so both cannot be correct.",
+     "Statement 1 is correct."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "ssc",
+    "q": "Gulamgiri, a book written in 1873 against caste slavery, was written by ______.",
+    "o": [
+     "Pandita Ramabai",
+     "Jyotirao Phule",
+     "Gopal Krishna Gokhale",
+     "B. R. Ambedkar"
+    ],
+    "a": 1,
+    "e": "Jyotirao Phule wrote Gulamgiri in 1873, the same year he founded the Satyashodhak Samaj.",
+    "ml": "ഗുലാംഗിരി - ജ്യോതിറാവു ഫുലെ, 1873.",
+    "w": [
+     "Pandita Ramabai wrote The High-Caste Hindu Woman and founded Sharada Sadan.",
+     "",
+     "Gokhale was a moderate Congress leader, not the author.",
+     "Ambedkar was born only in 1891."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "series",
+    "q": "Arrange the following events in chronological order. 1. Annexation of Awadh 2. Mangal Pandey incident at Barrackpore 3. Outbreak at Meerut 4. Proclamation of Queen Victoria at Allahabad",
+    "o": [
+     "2, 1, 3, 4",
+     "1, 3, 2, 4",
+     "1, 2, 3, 4",
+     "2, 3, 1, 4"
+    ],
+    "a": 2,
+    "e": "Awadh annexed 1856, Barrackpore 29 March 1857, Meerut 10 May 1857, Proclamation 1 November 1858.",
+    "ml": "അവധ് 1856, ബാരക്ക്പൂർ മാർച്ച് 1857, മീററ്റ് മെയ് 1857, വിളംബരം നവംബർ 1858.",
+    "w": [
+     "Awadh (1856) came before Barrackpore (1857).",
+     "Barrackpore (March) came before Meerut (May).",
+     "",
+     "Awadh (1856) was the first of all four."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "series",
+    "q": "Which of the following pairs is NOT correctly matched?",
+    "o": [
+     "Tattvabodhini Sabha - Debendranath Tagore",
+     "Prarthana Samaj - Atmaram Pandurang",
+     "Theosophical Society - Madame Blavatsky and Colonel Olcott",
+     "Ramakrishna Mission - Swami Dayananda Saraswati"
+    ],
+    "a": 3,
+    "e": "The Ramakrishna Mission was founded by Swami Vivekananda in 1897; Dayananda founded the Arya Samaj.",
+    "ml": "രാമകൃഷ്ണ മിഷൻ - വിവേകാനന്ദൻ; ദയാനന്ദ - ആര്യ സമാജം.",
+    "w": [
+     "This pair is correct (1839).",
+     "This pair is correct (Bombay, 1867).",
+     "This pair is correct (New York, 1875).",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "1857 revolt and social reformers",
+    "lv": "series",
+    "q": "The below description is related to which of the following personalities? He was the principal of the Sanskrit College at Calcutta, wrote the Bengali primer Barnaparichay and led the campaign that produced the Hindu Widows Remarriage Act of 1856.",
+    "o": [
+     "Ishwar Chandra Vidyasagar",
+     "Raja Ram Mohan Roy",
+     "Debendranath Tagore",
+     "Keshab Chandra Sen"
+    ],
+    "a": 0,
+    "e": "Ishwar Chandra Vidyasagar: Sanskrit College, Barnaparichay, Widows Remarriage Act 1856 under Canning.",
+    "ml": "വിദ്യാസാഗർ: സംസ്കൃത കോളേജ്, ബർണപരിചയ്, വിധവാ പുനർവിവാഹം 1856.",
+    "w": [
+     "",
+     "Ram Mohan Roy fought sati and died in 1833, before the Act.",
+     "Debendranath Tagore founded the Tattvabodhini Sabha.",
+     "Keshab Chandra Sen led the Brahmo Samaj of India."
+    ]
+   }
+  ],
+  "Reasoning14": [
+   {
+    "s": "Reasoning",
+    "t": "Coded blood relation",
+    "q": "In a certain code language, \"A + B\" means \"A is the mother of B\", \"A − B\" means \"A is the brother of B\", \"A × B\" means \"A is the wife of B\" and \"A ÷ B\" means \"A is the father of B\". Based on the above, how is P related to S if \"P × Q ÷ R − S\"?",
+    "o": [
+     "Sister",
+     "Mother",
+     "Aunt",
+     "Grandmother"
+    ],
+    "a": 1,
+    "e": "P is the wife of Q, Q is the father of R, and R is the brother of S, so S is also a child of Q; the wife of the father is the mother.",
+    "ml": "P = Q വിന്റെ ഭാര്യ; Q = R ന്റെ അപ്പൻ; R, S ന്റെ ആങ്ങള → S ഉം Q വിന്റെ മക്കൾ → P അമ്മ.",
+    "w": [
+     "A sister would be another child of Q; P is the wife of Q.",
+     "",
+     "An aunt is a sister of a parent; P is married to the father of S.",
+     "A grandmother is two generations above S; P is one generation above."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coded blood relation",
+    "q": "\"P # Q\" means \"P is the son of Q\", \"P @ Q\" means \"P is the sister of Q\" and \"P & Q\" means \"P is the husband of Q\". If \"J # K & L @ M\", how is J related to M?",
+    "o": [
+     "Son",
+     "Brother",
+     "Nephew",
+     "Cousin"
+    ],
+    "a": 2,
+    "e": "J is the son of K; K is the husband of L, so L is the mother of J; L is the sister of M, so J is the son of the sister of M: nephew.",
+    "ml": "J, K യുടെ മകൻ; K, L ന്റെ ഭർത്താവ് → L അമ്മ; L, M ന്റെ പെങ്ങൾ → J, M ന്റെ nephew.",
+    "w": [
+     "J is the son of K and L, not of M.",
+     "A brother would be a child of the parents of M; J is one generation below M.",
+     "",
+     "A cousin is in the same generation; M is a sister of the mother of J."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coded blood relation",
+    "q": "\"A $ B\" means \"A is the father of B\", \"A % B\" means \"A is the daughter of B\" and \"A * B\" means \"A is the sister of B\". If \"Z * Y % X\", how is Z related to X?",
+    "o": [
+     "Daughter",
+     "Sister",
+     "Mother",
+     "Niece"
+    ],
+    "a": 0,
+    "e": "Z is the sister of Y, and Y is the daughter of X, so Z is also a daughter of X.",
+    "ml": "Z, Y യുടെ പെങ്ങൾ; Y, X ന്റെ മകൾ → Z ഉം X ന്റെ മകൾ.",
+    "w": [
+     "",
+     "Z is the sister of Y, not of X.",
+     "Z is one generation below X, not above.",
+     "A niece is the daughter of a brother or sister; Z is the daughter of X."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Expression showing a relation",
+    "q": "If \"A + B\" means \"A is the mother of B\", \"A − B\" means \"A is the father of B\", \"A × B\" means \"A is the brother of B\" and \"A ÷ B\" means \"A is the sister of B\", then which of the following expressions shows that M is the paternal grandmother of R?",
+    "o": [
+     "M + N + R",
+     "M + N − R",
+     "M − N + R",
+     "M ÷ N − R"
+    ],
+    "a": 1,
+    "e": "M + N: M is the mother of N; N − R: N is the father of R. So M is the mother of the father of R: paternal grandmother.",
+    "ml": "M, N ന്റെ അമ്മ; N, R ന്റെ അപ്പൻ → അപ്പന്റെ അമ്മ = paternal grandmother.",
+    "w": [
+     "N is the mother of R here, so M is the maternal grandmother.",
+     "",
+     "M − N makes M the father of N: maternal grandfather of R.",
+     "M is the sister of the father of R: paternal aunt."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Coded relation: gender not given",
+    "q": "\"P @ Q\" means \"P is the brother of Q\", \"P # Q\" means \"P is the father of Q\" and \"P & Q\" means \"P is the wife of Q\". If \"A @ B # C\", how is C related to A?",
+    "o": [
+     "Nephew",
+     "Niece",
+     "Son",
+     "Cannot be determined"
+    ],
+    "a": 3,
+    "e": "A is the brother of B and B is the father of C, so A is the paternal uncle of C; no code gives the gender of C, so C may be the nephew or the niece.",
+    "ml": "A, B യുടെ ആങ്ങള; B, C യുടെ അപ്പൻ → C nephew ആണോ niece ആണോ എന്ന് പറയാൻ C യുടെ ലിംഗം ഇല്ല.",
+    "w": [
+     "Only if C were male; no code says so.",
+     "Only if C were female; no code says so.",
+     "C is the child of B, not of A.",
+     ""
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Family puzzle: counting members",
+    "q": "Seven members L, M, N, O, P, Q and R of a family belong to three generations. There are two married couples in the family. M is the husband of L. N is the son of L. O is the wife of N. P is the daughter of O. Q is the brother of P. R is the brother of N. How many male members are there in the family?",
+    "o": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 2,
+    "e": "M, N, Q and R are male; L, O and P are female.",
+    "ml": "ആണുങ്ങൾ M, N, Q, R = 4; പെണ്ണുങ്ങൾ L, O, P.",
+    "w": [
+     "That leaves out two of M, N, Q and R.",
+     "That misses one male, usually R, the brother of N.",
+     "",
+     "That counts one of L, O or P as male."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Code with a plain statement",
+    "q": "\"A × B\" means \"A is the sister of B\", \"A + B\" means \"A is the father of B\" and \"A − B\" means \"A is the son of B\". If \"P − Q + R × S\" and T is the wife of Q, how is P related to T?",
+    "o": [
+     "Son",
+     "Nephew",
+     "Brother",
+     "Son-in-law"
+    ],
+    "a": 0,
+    "e": "P is the son of Q; Q is the father of R; R is the sister of S. T is the wife of Q, and the wife of the father is the mother, so P is the son of T.",
+    "ml": "P, Q വിന്റെ മകൻ; T, Q വിന്റെ ഭാര്യ → T, P യുടെ അമ്മ → P മകൻ.",
+    "w": [
+     "",
+     "A nephew is the son of a brother or sister; T is the wife of the father of P.",
+     "A brother would be a child of T, not her husband or son.",
+     "A son-in-law is the husband of a daughter."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Long coded chain",
+    "q": "\"P @ Q\" means \"P is the daughter of Q\", \"P # Q\" means \"P is the husband of Q\", \"P $ Q\" means \"P is the brother of Q\" and \"P % Q\" means \"P is the mother of Q\". If \"A $ B @ C # D % E\", how is A related to E?",
+    "o": [
+     "Cousin",
+     "Uncle",
+     "Father",
+     "Brother"
+    ],
+    "a": 3,
+    "e": "A is the brother of B; B is the daughter of C, so A and B are children of C; C is the husband of D, so D is their mother; D is the mother of E, so E is a brother or sister of A. A is male: brother.",
+    "ml": "A, B, E മൂന്നും C യുടെയും D യുടെയും മക്കൾ; A ആൺ → brother.",
+    "w": [
+     "Cousins have different parents; A and E share C and D.",
+     "An uncle is one generation above; A and E are in the same row.",
+     "The father of E is C.",
+     ""
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Family puzzle: relation",
+    "q": "In a family of six persons J, K, L, M, N and O, there are two married couples. K is the father of M. L is the grandmother of N. O is the daughter-in-law of L. M is the only sister of N. J is the husband of L. How is J related to M?",
+    "o": [
+     "Father",
+     "Maternal grandfather",
+     "Paternal grandfather",
+     "Paternal uncle"
+    ],
+    "a": 2,
+    "e": "N, a brother or sister of M, is a grandchild of L, and O is the wife of a son of L; the only man left to be that son is K, the father of M and N. So J is the father of the father of M.",
+    "ml": "O, L ന്റെ മരുമകൾ → K യുടെ ഭാര്യ; K, J യുടെയും L ന്റെയും മകൻ → J, M ന്റെ അപ്പന്റെ അപ്പൻ.",
+    "w": [
+     "The father of M is K.",
+     "J is the father of the father of M, not of the mother.",
+     "",
+     "A paternal uncle is a brother of K; J is a generation above K."
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Expression showing a relation",
+    "q": "If \"A + B\" means \"A is the husband of B\", \"A − B\" means \"A is the sister of B\" and \"A × B\" means \"A is the son of B\", then which of the following expressions means that T is the brother-in-law of W?",
+    "o": [
+     "T + U − W",
+     "T × U + W",
+     "W − U + T",
+     "T × U − W"
+    ],
+    "a": 0,
+    "e": "T + U: T is the husband of U; U − W: U is the sister of W. T is the husband of the sister of W: brother-in-law.",
+    "ml": "T, U യുടെ ഭർത്താവ്; U, W ന്റെ പെങ്ങൾ → പെങ്ങളുടെ ഭർത്താവ് = brother-in-law.",
+    "w": [
+     "",
+     "T is the son of U, and U is the husband of W, so T is the son of W.",
+     "U is the husband of T, so T is a woman: the sister-in-law of W.",
+     "T is the son of the sister of W: nephew."
+    ],
+    "lv": "series"
+   }
+  ],
+  "English14": [
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Simple past with ago",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. My cousin / has returned / from Muscat / two days ago.",
+    "o": [
+     "My cousin",
+     "has returned",
+     "from Muscat",
+     "two days ago"
+    ],
+    "a": 1,
+    "e": "ago marks finished past time, so the simple past is needed: My cousin returned from Muscat two days ago.",
+    "ml": "ago ഉണ്ടെങ്കിൽ has വേണ്ട; returned (സിമ്പിൾ പാസ്റ്റ്).",
+    "w": [
+     "My cousin is the correct subject.",
+     "",
+     "from Muscat is correct.",
+     "two days ago is correct; it is the time word that makes has returned wrong."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "No will in a time clause",
+    "q": "Select the most appropriate option to fill in the blank. Please wait at the bus stand till the school van ______.",
+    "o": [
+     "will come",
+     "would come",
+     "comes",
+     "will have come"
+    ],
+    "a": 2,
+    "e": "After till in a clause of time, the simple present is used for a future action: till the school van comes.",
+    "ml": "till, when, if കഴിഞ്ഞ് will വേണ്ട; comes.",
+    "w": [
+     "will is not used after till in a time clause.",
+     "would does not fit a request about the future.",
+     "",
+     "the future perfect is not used after till here."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Third conditional",
+    "q": "Select the most appropriate option to fill in the blank. If the farmers had received rain in time last year, they ______ a better harvest.",
+    "o": [
+     "will get",
+     "would get",
+     "had got",
+     "would have got"
+    ],
+    "a": 3,
+    "e": "An unreal past condition (if + had + V3) takes would have + V3 in the main clause: would have got.",
+    "ml": "if + had + V3 ആണെങ്കിൽ മറുഭാഗത്ത് would have + V3.",
+    "w": [
+     "will get is for a real future condition (type one).",
+     "would get is for an unreal present (type two); last year needs would have got.",
+     "had got cannot stand in the main clause of a condition.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Scarcely ... when",
+    "q": "The following sentence has been divided into four parts. Identify the part that contains an error. Scarcely had the train / left the platform / than the passengers / heard a loud noise.",
+    "o": [
+     "Scarcely had the train",
+     "left the platform",
+     "than the passengers",
+     "heard a loud noise"
+    ],
+    "a": 2,
+    "e": "Scarcely (like hardly) is followed by when or before, not than: Scarcely had the train left the platform when the passengers heard a loud noise.",
+    "ml": "scarcely, hardly കഴിഞ്ഞ് when; than വരുന്നത് no sooner-ന് മാത്രം.",
+    "w": [
+     "Scarcely had the train is correct; the helper comes before the subject.",
+     "left the platform is the correct V3 after had.",
+     "",
+     "heard is the correct simple past for the later action."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "It is high time + past",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select No substitution required. It is high time the government takes strict action against food adulteration. (underlined: takes)",
+    "o": [
+     "took",
+     "will take",
+     "has taken",
+     "No substitution required"
+    ],
+    "a": 0,
+    "e": "It is high time is followed by the simple past with a present meaning: It is high time the government took strict action.",
+    "ml": "It is high time കഴിഞ്ഞ് പാസ്റ്റ്: took.",
+    "w": [
+     "",
+     "will is not used after It is high time.",
+     "the present perfect is not used after It is high time.",
+     "takes is wrong; the simple past is needed."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "wish + past perfect",
+    "q": "Select the most appropriate option to fill in the blank. Now that the results are out, Ravi wishes he ______ harder for the examination.",
+    "o": [
+     "had studied",
+     "studied",
+     "has studied",
+     "would study"
+    ],
+    "a": 0,
+    "e": "A wish about the past (the examination is over) takes the past perfect: wishes he had studied harder.",
+    "ml": "കഴിഞ്ഞുപോയ കാര്യത്തിലുള്ള wish: had + V3.",
+    "w": [
+     "",
+     "studied after wish refers to the present, but the examination is already over.",
+     "has studied is not used after wish.",
+     "would study refers to the future, which does not fit."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "since + present perfect continuous",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. The workers / are waiting / for their wages / since last Monday.",
+    "o": [
+     "The workers",
+     "are waiting",
+     "for their wages",
+     "since last Monday"
+    ],
+    "a": 1,
+    "e": "An action that began at a point in the past and is still going on takes the present perfect continuous: have been waiting since last Monday.",
+    "ml": "since ഉള്ളതുകൊണ്ട് are waiting അല്ല, have been waiting.",
+    "w": [
+     "The workers is the correct subject.",
+     "",
+     "for their wages is correct; wait for is the right preposition.",
+     "since last Monday is correct; since goes with a point of time."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "lest ... should",
+    "q": "Select the most appropriate option to fill in the blank. The old man walked slowly on the wet floor lest he ______.",
+    "o": [
+     "would fall",
+     "should not fall",
+     "will fall",
+     "should fall"
+    ],
+    "a": 3,
+    "e": "lest means for fear that and already contains the negative, so it takes should + V1: lest he should fall.",
+    "ml": "lest = വീഴാതിരിക്കാൻ; not ചേർക്കില്ല: should fall.",
+    "w": [
+     "would is not used with lest.",
+     "should not makes a double negative, because lest is already negative.",
+     "will is not used with lest.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Inversion: Had I known",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select No substitution required. If I would have known about the strike, I would not have travelled today. (underlined: If I would have known)",
+    "o": [
+     "If I knew",
+     "Had I known",
+     "If I have known",
+     "No substitution required"
+    ],
+    "a": 1,
+    "e": "would is never used in the if clause; the unreal past needs had + V3, and Had I known is the inverted form of If I had known.",
+    "ml": "if ക്ലോസിൽ would ഇല്ല; If I had known = Had I known.",
+    "w": [
+     "If I knew is an unreal present, but the main clause would not have travelled needs an unreal past.",
+     "",
+     "If I have known is not a conditional form.",
+     "If I would have known is an error."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Mixed conditional",
+    "q": "Select the most appropriate option to fill in the blank. If I had accepted that job offer in 2020, I ______ in Canada now.",
+    "o": [
+     "would have lived",
+     "will live",
+     "would be living",
+     "had lived"
+    ],
+    "a": 2,
+    "e": "A past condition (had accepted in 2020) with a present result (now) is a mixed conditional: would be living in Canada now.",
+    "ml": "കഴിഞ്ഞകാല വ്യവസ്ഥ, ഇപ്പോഴത്തെ ഫലം (now): would be living.",
+    "w": [
+     "would have lived is a past result, which clashes with now.",
+     "will live is for a real future condition.",
+     "",
+     "had lived cannot be the main verb of a conditional result."
+    ]
+   }
+  ],
+  "GA15": [
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "text",
+    "q": "The Indian National Congress was founded in 1885 during the viceroyalty of ______.",
+    "o": [
+     "Lord Ripon",
+     "Lord Dufferin",
+     "Lord Lansdowne",
+     "Lord Curzon"
+    ],
+    "a": 1,
+    "e": "Lord Dufferin was Viceroy (1884-1888) when the Congress met first at Bombay on 28 December 1885.",
+    "ml": "1885 ൽ വൈസ്രോയി ഡഫറിൻ.",
+    "w": [
+     "Lord Ripon left India in 1884, before the Congress was founded.",
+     "",
+     "Lord Lansdowne came only in 1888.",
+     "Lord Curzon (1899-1905) is linked with the partition of Bengal."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "text",
+    "q": "Who was the first Muslim president of the Indian National Congress?",
+    "o": [
+     "Rahimtullah M. Sayani",
+     "Muhammad Ali Jinnah",
+     "Badruddin Tyabji",
+     "Maulana Abul Kalam Azad"
+    ],
+    "a": 2,
+    "e": "Badruddin Tyabji presided over the Madras session of 1887.",
+    "ml": "ആദ്യ മുസ്ലിം പ്രസിഡന്റ് ബദ്റുദ്ദീൻ തയ്യബ്ജി, മദ്രാസ് 1887.",
+    "w": [
+     "Sayani presided in 1896, after Tyabji.",
+     "Jinnah was never president of the Congress.",
+     "",
+     "Azad presided much later, in the twentieth century."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "text",
+    "q": "In which year did Annie Besant become the first woman president of the Indian National Congress?",
+    "o": [
+     "1917",
+     "1916",
+     "1925",
+     "1919"
+    ],
+    "a": 0,
+    "e": "Annie Besant presided over the Calcutta session of December 1917.",
+    "ml": "ആനി ബസന്റ്, കൽക്കട്ട 1917.",
+    "w": [
+     "",
+     "1916 was the Lucknow session under Ambika Charan Mazumdar.",
+     "1925 (Kanpur) was Sarojini Naidu, the first Indian woman president.",
+     "1919 (Amritsar) was presided over by Motilal Nehru."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "ssc",
+    "q": "At which session of the Indian National Congress, presided over by Dadabhai Naoroji, was Swaraj declared the goal of the Congress?",
+    "o": [
+     "Banaras, 1905",
+     "Surat, 1907",
+     "Lucknow, 1916",
+     "Calcutta, 1906"
+    ],
+    "a": 3,
+    "e": "At the Calcutta session of 1906 Naoroji spoke of Swaraj, and resolutions on Swaraj, Swadeshi, Boycott and National Education were passed.",
+    "ml": "സ്വരാജ്: കൽക്കട്ട 1906, നവറോജി.",
+    "w": [
+     "Banaras 1905 was presided over by Gokhale.",
+     "Surat 1907 ended in the split under Rash Behari Ghosh.",
+     "Lucknow 1916 is known for the reunion and the Lucknow Pact.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "ssc",
+    "q": "Which of the following statements is/are correct regarding the Home Rule Leagues? 1. Bal Gangadhar Tilak set up his league in April 1916 at Belgaum. 2. Annie Besant set up her league in September 1916 at Madras.",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 2,
+    "e": "Both are correct: Tilak at Belgaum in April 1916, Besant at Madras in September 1916.",
+    "ml": "രണ്ടും ശരി: തിലക് ഏപ്രിൽ ബെൽഗാം, ബസന്റ് സെപ്റ്റംബർ മദ്രാസ്.",
+    "w": [
+     "Statement 2 is also correct.",
+     "Statement 1 is also correct.",
+     "",
+     "Both statements are correct."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "ssc",
+    "q": "The below description is related to which of the following personalities? He started the newspapers Kesari in Marathi and Mahratta in English, made the Ganapati and Shivaji festivals public celebrations, and was sent to Mandalay jail in 1908.",
+    "o": [
+     "Gopal Krishna Gokhale",
+     "Bal Gangadhar Tilak",
+     "Lala Lajpat Rai",
+     "Bipin Chandra Pal"
+    ],
+    "a": 1,
+    "e": "These are all facts about Bal Gangadhar Tilak, who wrote Gita Rahasya in Mandalay jail.",
+    "ml": "കേസരി, മറാഠ, ഗണപതി ഉത്സവം, മാൻഡലേ: തിലക്.",
+    "w": [
+     "Gokhale was a moderate who founded the Servants of India Society.",
+     "",
+     "Lajpat Rai, the Punjab Kesari, was deported to Mandalay in 1907 but did not start Kesari.",
+     "Bipin Chandra Pal was the Bengal member of Lal-Bal-Pal."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "ssc",
+    "q": "The Servants of India Society was founded in 1905 by ______.",
+    "o": [
+     "Bal Gangadhar Tilak",
+     "M. G. Ranade",
+     "Pherozeshah Mehta",
+     "Gopal Krishna Gokhale"
+    ],
+    "a": 3,
+    "e": "Gopal Krishna Gokhale, the political guru of Gandhi, founded the Servants of India Society in 1905.",
+    "ml": "സെർവന്റ്സ് ഓഫ് ഇന്ത്യ സൊസൈറ്റി: ഗോഖലെ, 1905.",
+    "w": [
+     "Tilak was an extremist leader; he did not found this society.",
+     "Ranade was the guru of Gokhale and is linked with the Poona Sarvajanik Sabha.",
+     "Pherozeshah Mehta was a moderate leader of Bombay.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "series",
+    "q": "Arrange the following events in chronological order. 1. Surat split of the Congress 2. Komagata Maru incident 3. Annulment of the partition of Bengal 4. Formation of the All-India Muslim League",
+    "o": [
+     "1, 4, 3, 2",
+     "4, 3, 1, 2",
+     "4, 1, 3, 2",
+     "1, 4, 2, 3"
+    ],
+    "a": 2,
+    "e": "Muslim League 1906, Surat split 1907, annulment at the Delhi Durbar 1911, Komagata Maru 1914.",
+    "ml": "1906, 1907, 1911, 1914.",
+    "w": [
+     "The Muslim League (1906) came before the Surat split (1907).",
+     "The Surat split (1907) came before the annulment (1911).",
+     "",
+     "The annulment (1911) came before the Komagata Maru (1914)."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "series",
+    "q": "Which of the following pairs is NOT correctly matched?",
+    "o": [
+     "Champaran Satyagraha - 1917",
+     "Kheda Satyagraha - Rajkumar Shukla",
+     "Ahmedabad mill strike - Anasuya Sarabhai",
+     "Komagata Maru - Gurdit Singh"
+    ],
+    "a": 1,
+    "e": "Rajkumar Shukla brought Gandhi to Champaran; Kheda is linked with Vallabhbhai Patel and Indulal Yagnik.",
+    "ml": "രാജ്കുമാർ ശുക്ല ചമ്പാരൻ; ഖേഡ പട്ടേൽ.",
+    "w": [
+     "This pair is correct.",
+     "",
+     "This pair is correct: she stood with the mill workers in 1918.",
+     "This pair is correct: Gurdit Singh chartered the ship in 1914."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "INC early phase and 1907-1918",
+    "lv": "series",
+    "q": "Which of the following statements is/are correct regarding the Indian Councils Act of 1909? 1. It provided separate electorates for Muslims. 2. It was passed when Lord Curzon was the Viceroy of India.",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "The Morley-Minto Reforms of 1909 gave separate electorates to Muslims; the Viceroy was Lord Minto, not Curzon (who left in 1905).",
+    "ml": "1 ശരി; 1909 ൽ വൈസ്രോയി മിന്റോ, കഴ്സൺ അല്ല.",
+    "w": [
+     "",
+     "Statement 2 is wrong: the Viceroy was Lord Minto.",
+     "Statement 2 is wrong, so both cannot be correct.",
+     "Statement 1 is correct."
+    ]
+   }
+  ],
+  "CA7": [
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "text",
+    "q": "Who among the following was awarded the Nobel Peace Prize 2025?",
+    "o": [
+     "Narges Mohammadi",
+     "Maria Ressa",
+     "Maria Corina Machado",
+     "Ales Bialiatski"
+    ],
+    "a": 2,
+    "e": "The Norwegian Nobel Committee announced on 10 October 2025 that Maria Corina Machado of Venezuela won for her work promoting democratic rights.",
+    "ml": "മരിയ കൊറീന മച്ചാഡോ, വെനസ്വേല; പ്രഖ്യാപനം 10 ഒക്ടോബർ 2025.",
+    "w": [
+     "She won the Peace Prize in 2023, not 2025.",
+     "She shared the Peace Prize in 2021.",
+     "",
+     "He shared the Peace Prize in 2022."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "ssc",
+    "q": "The Nobel Memorial Prize in Economic Sciences 2025, shared by Joel Mokyr, Philippe Aghion and Peter Howitt, was awarded for having explained _____.",
+    "o": [
+     "innovation-driven economic growth",
+     "the role of institutions in national prosperity",
+     "the causes of financial crises and bank failures",
+     "the gender gap in the labour market"
+    ],
+    "a": 0,
+    "e": "The 2025 prize (announced 13 October) went to Mokyr (half) and to Aghion and Howitt (half) for explaining innovation-driven economic growth.",
+    "ml": "നവീകരണം നയിക്കുന്ന സാമ്പത്തിക വളർച്ച; പകുതി മോക്കിർ, പകുതി അഗിയോൺ, ഹോവിറ്റ്.",
+    "w": [
+     "",
+     "This was the theme of the 2024 prize (Acemoglu, Johnson, Robinson).",
+     "This was the theme of the 2022 prize (Bernanke, Diamond, Dybvig).",
+     "This was the theme of the 2023 prize (Claudia Goldin)."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "series",
+    "q": "The Terms of Reference of the 8th Central Pay Commission were approved by the Union Cabinet on 28 October 2025. Within how much time of its constitution is the Commission to make its recommendations?",
+    "o": [
+     "12 months",
+     "18 months",
+     "24 months",
+     "6 months"
+    ],
+    "a": 1,
+    "e": "The Commission, chaired by Justice Ranjana Prakash Desai, is to give its recommendations within 18 months of its constitution.",
+    "ml": "18 മാസം; അധ്യക്ഷ ജസ്റ്റിസ് രഞ്ജന പ്രകാശ് ദേശായി.",
+    "w": [
+     "The period fixed is 18 months, not 12.",
+     "",
+     "The period fixed is 18 months, not 24.",
+     "Only an interim report may come earlier; the period is 18 months."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "text",
+    "q": "Which of the following countries became the 11th member state of ASEAN at the 47th ASEAN Summit held at Kuala Lumpur in October 2025?",
+    "o": [
+     "Papua New Guinea",
+     "Sri Lanka",
+     "Bangladesh",
+     "Timor-Leste"
+    ],
+    "a": 3,
+    "e": "Timor-Leste (East Timor) was admitted on 26 October 2025, the first expansion of ASEAN since 1999.",
+    "ml": "തിമോർ ലെസ്തെ, 11-ാമത്തെ അംഗം; 1999-ന് ശേഷം ആദ്യം.",
+    "w": [
+     "Papua New Guinea was not admitted.",
+     "Sri Lanka is not an ASEAN member.",
+     "Bangladesh is not an ASEAN member.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "ssc",
+    "q": "\"Konkan 2025\", conducted off the western coast of India from 5 to 12 October 2025, saw the carrier battle group of INS Vikrant exercise with the Carrier Strike Group led by _____.",
+    "o": [
+     "HMS Prince of Wales",
+     "HMS Queen Elizabeth",
+     "USS Nimitz",
+     "FS Charles de Gaulle"
+    ],
+    "a": 0,
+    "e": "Konkan is the India-UK naval exercise; the UK Carrier Strike Group (CSG-25) was led by HMS Prince of Wales.",
+    "ml": "കൊങ്കൺ: ഇന്ത്യ-യു കെ; എച്ച് എം എസ് പ്രിൻസ് ഓഫ് വെയിൽസ്.",
+    "w": [
+     "",
+     "HMS Queen Elizabeth did not lead the 2025 UK group.",
+     "USS Nimitz is a US carrier; Konkan is with the UK.",
+     "Charles de Gaulle is a French carrier; Konkan is with the UK."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "series",
+    "q": "The \"Mission for Aatmanirbharta in Pulses\", launched by the Prime Minister on 11 October 2025 at New Delhi, has an outlay of:",
+    "o": [
+     "Rs. 24,000 crore",
+     "Rs. 35,440 crore",
+     "Rs. 11,440 crore",
+     "Rs. 19,650 crore"
+    ],
+    "a": 2,
+    "e": "The pulses mission has Rs. 11,440 crore; PM Dhan-Dhaanya Krishi Yojana has Rs. 24,000 crore; together Rs. 35,440 crore.",
+    "ml": "പയർ ദൗത്യം 11,440 കോടി; ധൻ ധാന്യ 24,000; ആകെ 35,440.",
+    "w": [
+     "This is the outlay of PM Dhan-Dhaanya Krishi Yojana.",
+     "This is the total of the two schemes.",
+     "",
+     "This is the cost of phase 1 of Navi Mumbai airport."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "ssc",
+    "q": "Which of the following is correct regarding the 93rd Indian Air Force Day?\nI. It was celebrated on 8 October 2025 at Air Force Station Hindan.\nII. The Indian Air Force was established in 1947.",
+    "o": [
+     "Only I",
+     "Only II",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "a": 0,
+    "e": "Air Force Day 2025 (93rd) was held at Hindan, Ghaziabad; the IAF was established in 1932, so statement II is wrong.",
+    "ml": "I ശരി; IAF രൂപീകരിച്ചത് 1932-ൽ, 1947 അല്ല.",
+    "w": [
+     "",
+     "Statement II is wrong: the IAF was formed in 1932.",
+     "Statement II is wrong.",
+     "Statement I is correct."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "ssc",
+    "q": "Who scored an unbeaten 127 to lead India to a record chase of 339 against Australia in the semi-final of the ICC Women World Cup on 30 October 2025?",
+    "o": [
+     "Harmanpreet Kaur",
+     "Jemimah Rodrigues",
+     "Smriti Mandhana",
+     "Deepti Sharma"
+    ],
+    "a": 1,
+    "e": "Jemimah Rodrigues made 127* off 115 balls; India made 341/5 in 48.3 overs, a record chase in women ODIs.",
+    "ml": "ജെമീമ റോഡ്രിഗസ് 127*; ഹർമൻപ്രീത് 89.",
+    "w": [
+     "She scored 89 in that match.",
+     "",
+     "She did not score the unbeaten 127.",
+     "She was Player of the Tournament, not the centurion of the semi-final."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "series",
+    "q": "In its monetary policy announced on 1 October 2025, the Reserve Bank of India revised the real GDP growth projection for 2025-26 to:",
+    "o": [
+     "6.5 percent",
+     "6.6 percent",
+     "7.3 percent",
+     "6.8 percent"
+    ],
+    "a": 3,
+    "e": "The RBI raised the projection from 6.5% to 6.8% while keeping the repo rate at 5.5%; 6.6% was the IMF forecast of 14 October.",
+    "ml": "RBI 6.8% (6.5-ൽ നിന്ന്); IMF 6.6%.",
+    "w": [
+     "6.5 percent was the earlier projection.",
+     "6.6 percent was the IMF forecast, not the RBI.",
+     "7.3 percent was the RBI projection of December 2025.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "October 2025",
+    "lv": "text",
+    "q": "The Rashtriya Ekta Diwas parade held at Ekta Nagar, Gujarat on 31 October 2025 marked the _____ birth anniversary of Sardar Vallabhbhai Patel.",
+    "o": [
+     "125th",
+     "150th",
+     "100th",
+     "175th"
+    ],
+    "a": 1,
+    "e": "Patel was born on 31 October 1875, so 31 October 2025 was his 150th birth anniversary.",
+    "ml": "സർദാർ പട്ടേലിന്റെ 150-ാം ജന്മവാർഷികം.",
+    "w": [
+     "The 125th was in 2000.",
+     "",
+     "The 100th was in 1975.",
+     "The 175th will be in 2050."
+    ]
+   }
+  ],
+  "Quant22": [
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Simple interest",
+    "q": "Find the simple interest on Rs. 5,600 at 9% per annum for 3 years.",
+    "o": [
+     "Rs. 1,152",
+     "Rs. 1,512",
+     "Rs. 7,112",
+     "Rs. 1,680"
+    ],
+    "a": 1,
+    "e": "SI = 5,600 × 9 × 3/100 = Rs. 1,512.",
+    "ml": "5600 × 9 × 3 ÷ 100 = 1512. ഇത് പലിശ മാത്രം; തുക 7112.",
+    "w": [
+     "Rs. 1,152 swaps the digits; 5,600 × 27/100 = 1,512.",
+     "",
+     "Rs. 7,112 is the amount (5,600 + 1,512), not the interest.",
+     "Rs. 1,680 is the interest at 10% for 3 years."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Finding the rate",
+    "q": "A sum of Rs. 7,200 amounts to Rs. 8,712 in 3 years at simple interest. What is the rate of interest per annum?",
+    "o": [
+     "6%",
+     "8%",
+     "21%",
+     "7%"
+    ],
+    "a": 3,
+    "e": "SI = 8,712 − 7,200 = Rs. 1,512; R = 1,512 × 100/(7,200 × 3) = 7%.",
+    "ml": "പലിശ 1512. Rate = 1512 × 100 ÷ (7200 × 3) = 7%.",
+    "w": [
+     "At 6% the amount would be Rs. 8,496.",
+     "At 8% the amount would be Rs. 8,928.",
+     "21% is the interest for all 3 years together; divide by 3.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Finding the time",
+    "q": "At 6.5% per annum simple interest, in how many years will Rs. 4,800 amount to Rs. 6,048?",
+    "o": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "6 years"
+    ],
+    "a": 0,
+    "e": "SI = 6,048 − 4,800 = Rs. 1,248; one year gives Rs. 312, so T = 1,248/312 = 4 years.",
+    "ml": "പലിശ 1248. ഒരു കൊല്ലം 312. 1248 ÷ 312 = 4 കൊല്ലം.",
+    "w": [
+     "",
+     "In 3 years the amount is only Rs. 5,736.",
+     "In 5 years the amount is Rs. 6,360.",
+     "In 6 years the amount is Rs. 6,672."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Principal from the amount",
+    "q": "What sum of money will amount to Rs. 10,044 in 3 years at 8% per annum simple interest?",
+    "o": [
+     "Rs. 8,400",
+     "Rs. 7,633.44",
+     "Rs. 8,100",
+     "Rs. 7,800"
+    ],
+    "a": 2,
+    "e": "In 3 years Rs. 100 becomes Rs. 124, so P = 10,044 × 100/124 = Rs. 8,100.",
+    "ml": "100 → 124. 10044 × 100 ÷ 124 = 8100. 24% കുറയ്ക്കരുത്.",
+    "w": [
+     "Rs. 8,400 would amount to Rs. 10,416.",
+     "Rs. 7,633.44 takes 24% of the amount away; divide by 124 instead.",
+     "",
+     "Rs. 7,800 would amount to Rs. 9,672."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Sum becomes n times",
+    "q": "A sum of money becomes 7/5 of itself in 4 years at simple interest. What is the rate of interest per annum?",
+    "o": [
+     "12.5%",
+     "8%",
+     "10%",
+     "35%"
+    ],
+    "a": 2,
+    "e": "The interest is 2/5 of the sum in 4 years, so R = (2/5 × 100)/4 = 10%.",
+    "ml": "പലിശ = 7/5 − 1 = 2/5 = 40%. 4 കൊല്ലത്തിന് 40, ഒരു കൊല്ലത്തിന് 10%.",
+    "w": [
+     "12.5% would make it 3/2 of itself in 4 years.",
+     "8% would make it 33/25 of itself in 4 years.",
+     "",
+     "35% uses 7/5 × 100/4; the interest is only 7/5 − 1 = 2/5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Doubles and becomes m times",
+    "q": "A sum of money doubles itself in 12 years at simple interest. In how many years will it become 4 times itself?",
+    "o": [
+     "24 years",
+     "48 years",
+     "30 years",
+     "36 years"
+    ],
+    "a": 3,
+    "e": "Interest equal to the sum takes 12 years, so interest of 3 times the sum takes 3 × 12 = 36 years.",
+    "ml": "ഇരട്ടി = പലിശ 1 മടങ്ങ്, 12 കൊല്ലം. 4 മടങ്ങ് = പലിശ 3 മടങ്ങ്, 36 കൊല്ലം.",
+    "w": [
+     "In 24 years the interest is 2 times the sum, so the sum is only 3 times itself.",
+     "In 48 years the sum becomes 5 times itself.",
+     "In 30 years the sum becomes 3.5 times itself.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Interest for days",
+    "q": "Find the simple interest on Rs. 5,475 at 8% per annum from 11 March 2025 to 23 May 2025.",
+    "o": [
+     "Rs. 87.60",
+     "Rs. 88.80",
+     "Rs. 86.40",
+     "Rs. 438"
+    ],
+    "a": 0,
+    "e": "Days = 20 + 30 + 23 = 73 = 1/5 year; SI = 5,475 × 8/100 × 1/5 = Rs. 87.60.",
+    "ml": "മാർച്ച് 20 + ഏപ്രിൽ 30 + മേയ് 23 = 73 ദിവസം = 1/5 കൊല്ലം. 438 ÷ 5 = 87.60.",
+    "w": [
+     "",
+     "Rs. 88.80 counts 74 days, taking both 11 March and 23 May.",
+     "Rs. 86.40 counts only 72 days.",
+     "Rs. 438 is the interest for a full year."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Difference of two rates",
+    "q": "The difference between the simple interests on a certain sum at 12½% per annum and at 10% per annum for 3 years is Rs. 630. Find the sum.",
+    "o": [
+     "Rs. 7,560",
+     "Rs. 8,400",
+     "Rs. 25,200",
+     "Rs. 9,240"
+    ],
+    "a": 1,
+    "e": "P × 2.5 × 3/100 = 630, so P = 630 × 100/7.5 = Rs. 8,400.",
+    "ml": "Rate difference 2.5%, 3 കൊല്ലം = 7.5%. 630 × 100 ÷ 7.5 = 8400.",
+    "w": [
+     "Rs. 7,560 gives a difference of only Rs. 567.",
+     "",
+     "Rs. 25,200 forgets the 3 years (630 × 100/2.5).",
+     "Rs. 9,240 gives a difference of Rs. 693."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Time in years and months",
+    "q": "The simple interest on a sum of money for 2 years 8 months at 7½% per annum is Rs. 1,240. What is the sum?",
+    "o": [
+     "Rs. 5,904.76",
+     "Rs. 6,000",
+     "Rs. 7,440",
+     "Rs. 6,200"
+    ],
+    "a": 3,
+    "e": "2 years 8 months = 8/3 years and 7.5 × 8/3 = 20%, so P = 1,240 × 100/20 = Rs. 6,200.",
+    "ml": "2 കൊല്ലം 8 മാസം = 8/3 കൊല്ലം, 2.8 അല്ല. 7.5 × 8/3 = 20%. 1240 × 5 = 6200.",
+    "w": [
+     "Rs. 5,904.76 takes 2 years 8 months as 2.8 years.",
+     "Rs. 6,000 gives interest of only Rs. 1,200.",
+     "Rs. 7,440 adds the interest to the sum; that is the amount.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Ratio of principals",
+    "q": "The simple interests on two sums of money for the same period are in the ratio 3 : 4, and their rates of interest are in the ratio 9 : 8. What is the ratio of the two sums?",
+    "o": [
+     "3 : 2",
+     "2 : 3",
+     "27 : 32",
+     "32 : 27"
+    ],
+    "a": 1,
+    "e": "With the same time, P is proportional to SI/R: 3/9 : 4/8 = 1/3 : 1/2 = 2 : 3.",
+    "ml": "P ∝ SI ÷ R. 3/9 : 4/8 = 1/3 : 1/2 = 2 : 3.",
+    "w": [
+     "3 : 2 turns the correct ratio upside down.",
+     "",
+     "27 : 32 multiplies SI by R; divide instead.",
+     "32 : 27 is the wrong product turned around."
+    ]
+   }
+  ],
+  "English15": [
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Subject before an of-phrase",
+    "q": "Select the most appropriate option to fill in the blank. The colour of the new curtains in the hall ______ very bright.",
+    "o": [
+     "is",
+     "are",
+     "were",
+     "have been"
+    ],
+    "a": 0,
+    "e": "The subject is colour (singular), not curtains, so the verb is singular: The colour of the new curtains is very bright.",
+    "ml": "subject colour ആണ്, curtains അല്ല; അതുകൊണ്ട് is.",
+    "w": [
+     "",
+     "are agrees with curtains, which is not the subject.",
+     "were is plural and also changes the tense.",
+     "have been is plural; the subject colour is singular."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Neither ... nor: nearer subject",
+    "q": "Select the most appropriate option to fill in the blank. Neither the coach nor the players ______ happy with the result of the match yesterday.",
+    "o": [
+     "was",
+     "is",
+     "were",
+     "has been"
+    ],
+    "a": 2,
+    "e": "With neither ... nor, the verb agrees with the nearer subject, players (plural); yesterday needs the past: were.",
+    "ml": "neither nor: അടുത്ത subject players, ബഹുവചനം; yesterday: were.",
+    "w": [
+     "was agrees with coach, but players is the nearer subject.",
+     "is is singular and present; yesterday needs the past.",
+     "",
+     "has been is singular and does not fit yesterday."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Each of + singular verb",
+    "q": "Select the most appropriate option to fill in the blank. Each of the volunteers ______ given a badge before the rally began.",
+    "o": [
+     "were",
+     "are",
+     "have been",
+     "was"
+    ],
+    "a": 3,
+    "e": "Each of + plural noun takes a singular verb, and the past time (before the rally began) needs was: Each of the volunteers was given a badge.",
+    "ml": "each of കഴിഞ്ഞ് സിംഗുലർ verb; കഴിഞ്ഞ സംഭവം: was.",
+    "w": [
+     "were is plural; each of takes a singular verb.",
+     "are is plural and present.",
+     "have been is plural.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Along with: first subject",
+    "q": "The following sentence has been divided into segments. Identify the segment that contains an error. The headmaster, along with the teachers, / were present / at the annual day celebration / No error",
+    "o": [
+     "The headmaster, along with the teachers,",
+     "were present",
+     "at the annual day celebration",
+     "No error"
+    ],
+    "a": 1,
+    "e": "With along with, the verb agrees with the first subject, headmaster (singular): The headmaster, along with the teachers, was present.",
+    "ml": "along with ഉള്ളപ്പോൾ ആദ്യത്തെ subject headmaster നോട് ചേരും: was present.",
+    "w": [
+     "This segment is correct; along with the teachers is extra information between commas.",
+     "",
+     "at the annual day celebration is correct.",
+     "There is an error in were present."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "The number of + singular verb",
+    "q": "The following sentence has been divided into segments. Identify the segment that contains an error. The number of applicants / for the post of clerk / have increased sharply / No error",
+    "o": [
+     "The number of applicants",
+     "for the post of clerk",
+     "have increased sharply",
+     "No error"
+    ],
+    "a": 2,
+    "e": "The number of takes a singular verb because the subject is number: The number of applicants has increased sharply.",
+    "ml": "the number of: subject number, സിംഗുലർ: has increased.",
+    "w": [
+     "The number of applicants is correct; the error is in the verb that follows.",
+     "for the post of clerk is correct.",
+     "",
+     "There is an error in have increased."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Many a + singular verb",
+    "q": "Select the most appropriate option to improve the underlined part of the given sentence. If no improvement is needed, select No improvement. Many a passenger have complained about the delay in refunds. (underlined: have complained)",
+    "o": [
+     "have been complaining",
+     "has complained",
+     "were complaining",
+     "No improvement"
+    ],
+    "a": 1,
+    "e": "Many a takes a singular noun and a singular verb: Many a passenger has complained.",
+    "ml": "many a + സിംഗുലർ നാമം + സിംഗുലർ verb: has complained.",
+    "w": [
+     "have been complaining is still plural.",
+     "",
+     "were complaining is plural.",
+     "have complained is wrong after many a."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "News takes a singular verb",
+    "q": "Select the most appropriate option to fill in the blank. The news of the cyclone warning ______ the fishermen of the whole coast worried.",
+    "o": [
+     "have kept",
+     "were keeping",
+     "has kept",
+     "are keeping"
+    ],
+    "a": 2,
+    "e": "News is plural in form but singular in meaning, so it takes a singular verb: The news has kept the fishermen worried.",
+    "ml": "news എപ്പോഴും സിംഗുലർ: has kept.",
+    "w": [
+     "have kept is plural; news is singular.",
+     "were keeping is plural.",
+     "",
+     "are keeping is plural."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "One of the ... that + plural verb",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. One of the finest novels / that has been written / in Malayalam / is Randamoozham.",
+    "o": [
+     "One of the finest novels",
+     "that has been written",
+     "in Malayalam",
+     "is Randamoozham"
+    ],
+    "a": 1,
+    "e": "That refers to novels (plural), so its verb must be plural: that have been written. The main verb is stays singular because the subject is One.",
+    "ml": "that എന്നത് novels നെ കുറിക്കുന്നു: have been written; പ്രധാന verb is (One) ശരി.",
+    "w": [
+     "One of the finest novels is correct: one of the + plural noun.",
+     "",
+     "in Malayalam is correct.",
+     "is Randamoozham is correct because the subject is One."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Fractions and most of",
+    "q": "Select the most appropriate option to fill in the blanks. Two-thirds of the village ______ flooded last week, and most of the farmers ______ moved to the relief camp.",
+    "o": [
+     "were, has",
+     "was, has",
+     "were, have",
+     "was, have"
+    ],
+    "a": 3,
+    "e": "With fractions and most of, the verb agrees with the noun after of: village is singular (was flooded), farmers is plural (have moved).",
+    "ml": "of കഴിഞ്ഞുള്ള നാമം നോക്കണം: village - was, farmers - have.",
+    "w": [
+     "village is singular, so were is wrong; farmers is plural, so has is wrong.",
+     "was is right but has is wrong for farmers.",
+     "were is wrong for village, though have is right.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Either ... or: nearer subject",
+    "q": "Select the most appropriate option to improve the underlined part of the given sentence. If no improvement is needed, select No improvement. Either the manager or his assistants is responsible for the loss. (underlined: is)",
+    "o": [
+     "was",
+     "has been",
+     "are",
+     "No improvement"
+    ],
+    "a": 2,
+    "e": "With either ... or, the verb agrees with the nearer subject, assistants (plural): Either the manager or his assistants are responsible.",
+    "ml": "either or: അടുത്ത subject assistants, ബഹുവചനം: are.",
+    "w": [
+     "was is singular and agrees with manager, which is not the nearer subject.",
+     "has been is singular.",
+     "",
+     "is is wrong because the nearer subject assistants is plural."
+    ]
+   }
+  ],
+  "Quant23": [
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Sum lent in two parts",
+    "q": "A sum of Rs. 25,000 is lent in two parts, one at 8% p.a. and the other at 12% p.a. simple interest. If the total interest for one year is Rs. 2,400, what is the sum lent at 12%?",
+    "o": [
+     "Rs. 15,000",
+     "Rs. 12,500",
+     "Rs. 10,000",
+     "Rs. 8,000"
+    ],
+    "a": 2,
+    "e": "12% of 25,000 = 3,000; 3,000 − 2,400 = 600 = 4% of the 8% part, so the 8% part is 15,000 and the 12% part is Rs. 10,000.",
+    "ml": "25000 മുഴുവൻ 12% ആയാൽ 3000. 600 കുറവ് = 8% ഭാഗത്തിന്റെ 4% → 15000. 12% ഭാഗം 10000.",
+    "w": [
+     "Rs. 15,000 is the part lent at 8%.",
+     "Rs. 12,500 splits the sum equally; the mean rate 9.6% is not halfway between 8% and 12%.",
+     "",
+     "Rs. 8,000 at 12% and 17,000 at 8% give 960 + 1,360 = 2,320, not 2,400."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Different rates for successive years",
+    "q": "Find the amount on Rs. 15,000 after 3 years at simple interest, if the rate is 5% for the first year, 6% for the second year and 7% for the third year.",
+    "o": [
+     "Rs. 17,700",
+     "Rs. 17,863.65",
+     "Rs. 18,150",
+     "Rs. 17,250"
+    ],
+    "a": 0,
+    "e": "Add the rates: 5 + 6 + 7 = 18%; 18% of 15,000 = 2,700; amount = Rs. 17,700.",
+    "ml": "5 + 6 + 7 = 18%. 15000 × 18/100 = 2700. തുക 17700.",
+    "w": [
+     "",
+     "Rs. 17,863.65 multiplies 1.05 × 1.06 × 1.07; that is compound interest.",
+     "Rs. 18,150 uses 7% for all three years.",
+     "Rs. 17,250 uses 5% for all three years."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Rate equals time",
+    "q": "The simple interest on a sum of money is 4/9 of the sum. If the rate of interest per annum and the number of years are equal, what is the rate of interest?",
+    "o": [
+     "4 4/9%",
+     "6%",
+     "7 1/2%",
+     "6 2/3%"
+    ],
+    "a": 3,
+    "e": "R × R/100 = 4/9, so R² = 400/9 and R = 20/3 = 6 2/3%.",
+    "ml": "R² = 100 × 4/9 = 400/9 → R = 20/3 = 6 2/3%.",
+    "w": [
+     "4 4/9% is 4/9 of 10, not the square root of 400/9.",
+     "6% gives 36/100 = 9/25 of the sum, not 4/9.",
+     "7 1/2% gives 56.25/100 = 9/16 of the sum, not 4/9.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Amounts after two times",
+    "q": "A sum of money amounts to Rs. 7,670 in 3 years and to Rs. 8,450 in 5 years at simple interest. What is the rate of interest per annum?",
+    "o": [
+     "5%",
+     "6%",
+     "6.5%",
+     "7.5%"
+    ],
+    "a": 1,
+    "e": "2 years of interest = 780, one year = 390; P = 7,670 − 1,170 = 6,500; R = 390/6,500 × 100 = 6%.",
+    "ml": "780 രണ്ട് കൊല്ലത്തേക്ക് → 390 ഒരു കൊല്ലം. P = 7670 − 1170 = 6500. R = 6%.",
+    "w": [
+     "About 5% comes from dividing 390 by the amount 7,670 instead of the principal 6,500.",
+     "",
+     "6.5% takes the principal as 6,000.",
+     "7.5% is 390 on 5,200; the principal is 6,500."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Annual instalment",
+    "q": "What annual instalment will discharge a debt of Rs. 4,240 due in 4 years at 4% p.a. simple interest?",
+    "o": [
+     "Rs. 1,000",
+     "Rs. 1,060",
+     "Rs. 960",
+     "Rs. 1,040"
+    ],
+    "a": 0,
+    "e": "x(4 + 4 × 6/100) = 4.24x = 4,240, so x = Rs. 1,000 (100A ÷ (100T + RT(T − 1)/2) = 424000/424).",
+    "ml": "100 × 4 + 4 × 4 × 3/2 = 424. 424000/424 = 1000.",
+    "w": [
+     "",
+     "Rs. 1,060 is 4,240 ÷ 4; it ignores the interest the instalments earn.",
+     "Rs. 960 takes 4% off 1,000.",
+     "Rs. 1,040 adds one year of interest to 1,000."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Rate changing after some years",
+    "q": "A man borrowed some money at 6% p.a. simple interest for the first 3 years, 9% p.a. for the next 5 years and 13% p.a. for the period beyond 8 years. If the total interest paid at the end of 11 years is Rs. 8,160, how much money did he borrow?",
+    "o": [
+     "Rs. 8,500",
+     "Rs. 7,200",
+     "Rs. 8,000",
+     "Rs. 9,000"
+    ],
+    "a": 2,
+    "e": "Rate × years: 18 + 45 + 39 = 102% of P = 8,160, so P = Rs. 8,000.",
+    "ml": "6×3 + 9×5 + 13×3 = 102%. 8160 × 100/102 = 8000.",
+    "w": [
+     "Rs. 8,500 would pay 102% = 8,670 as interest.",
+     "Rs. 7,200 would pay 7,344 as interest.",
+     "",
+     "Rs. 9,000 would pay 9,180 as interest."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Equal amounts",
+    "q": "Rs. 5,000 is divided into two parts such that the amount of the first part after 4 years is equal to the amount of the second part after 6 years, both at 5% p.a. simple interest. What is the first part?",
+    "o": [
+     "Rs. 2,400",
+     "Rs. 2,500",
+     "Rs. 3,000",
+     "Rs. 2,600"
+    ],
+    "a": 3,
+    "e": "Amount factors 120 and 130; parts in the ratio 130 : 120 = 13 : 12; first part = 13/25 × 5,000 = Rs. 2,600.",
+    "ml": "120 : 130 → ഭാഗങ്ങൾ 13 : 12. ആദ്യ ഭാഗം 2600.",
+    "w": [
+     "Rs. 2,400 is the second part.",
+     "Equal parts give unequal amounts (3,000 and 3,250).",
+     "Rs. 3,000 uses the inverse ratio of RT (30 : 20), which is for equal interests, not equal amounts.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Alligation in interest",
+    "q": "Rs. 36,000 is lent partly at 5% p.a. and the rest at 8% p.a. simple interest. If the total interest after 3 years is Rs. 6,840, what is the ratio of the sum lent at 5% to the sum lent at 8%?",
+    "o": [
+     "4 : 5",
+     "5 : 4",
+     "3 : 2",
+     "2 : 3"
+    ],
+    "a": 1,
+    "e": "Mean rate = 6,840/(36,000 × 3) × 100 = 6 1/3%; (8 − 6 1/3) : (6 1/3 − 5) = 5/3 : 4/3 = 5 : 4.",
+    "ml": "ശരാശരി 6 1/3%. (8 − 6 1/3) : (6 1/3 − 5) = 5 : 4 → 20000, 16000.",
+    "w": [
+     "4 : 5 turns the alligation ratio upside down.",
+     "",
+     "3 : 2 gives 21,600 and 14,400, total interest 6,696.",
+     "2 : 3 gives 14,400 at 5% and 21,600 at 8%, total interest 7,344."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Instalments on a sum borrowed",
+    "q": "A sum of Rs. 14,000 is borrowed at 10% p.a. simple interest and is to be repaid in 2 equal annual instalments, the first at the end of the first year. What is each instalment?",
+    "o": [
+     "Rs. 8,000",
+     "Rs. 7,700",
+     "Rs. 8,400",
+     "Rs. 7,000"
+    ],
+    "a": 0,
+    "e": "Debt after 2 years = 16,800; the first instalment earns 10% for 1 year: x + 1.1x = 2.1x = 16,800, so x = Rs. 8,000.",
+    "ml": "2 കൊല്ലം കഴിഞ്ഞ് കടം 16800. 2.1x = 16800 → 8000.",
+    "w": [
+     "",
+     "Rs. 7,700 is 14,000 × 1.1 ÷ 2.",
+     "Rs. 8,400 is 16,800 ÷ 2; it ignores the interest on the first instalment.",
+     "Rs. 7,000 is 14,000 ÷ 2 and ignores all interest."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Sum divided into three parts",
+    "q": "A sum is divided into three parts such that the second part is Rs. 1,000 more than the first and the third part is Rs. 3,000 more than the first. The first part is invested at 4% p.a. simple interest for 2 years, the second at 6% p.a. for 3 years and the third at 8% p.a. for 4 years. If the total simple interest is Rs. 3,460, find the three parts.",
+    "o": [
+     "Rs. 3,500, Rs. 4,500, Rs. 6,500",
+     "Rs. 4,500, Rs. 5,500, Rs. 7,500",
+     "Rs. 4,000, Rs. 5,000, Rs. 7,000",
+     "Rs. 3,000, Rs. 4,000, Rs. 6,000"
+    ],
+    "a": 2,
+    "e": "8% of x + 18% of (x + 1,000) + 32% of (x + 3,000) = 0.58x + 1,140 = 3,460, so x = 4,000.",
+    "ml": "0.08x + 0.18(x + 1000) + 0.32(x + 3000) = 0.58x + 1140 = 3460 → x = 4000.",
+    "w": [
+     "These parts give 3,170 as interest.",
+     "These parts give 3,750 as interest.",
+     "",
+     "These parts give 2,880 as interest."
+    ]
+   }
+  ],
+  "Extra5": [
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "text",
+    "q": "The term ecosystem was first used by ______.",
+    "o": [
+     "Ernst Haeckel",
+     "A. G. Tansley",
+     "Charles Elton",
+     "Raymond Lindeman"
+    ],
+    "a": 1,
+    "e": "The British botanist Arthur George Tansley used the term ecosystem in 1935.",
+    "ml": "Ecosystem എന്ന വാക്ക് ടാൻസ്ലി, 1935. Ecology ഹെക്കൽ, 1866.",
+    "w": [
+     "Haeckel coined the term ecology (1866), not ecosystem.",
+     "",
+     "Charles Elton is known for ecological pyramids (1927).",
+     "Lindeman gave the ten percent law of energy transfer (1942)."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "text",
+    "q": "Which of the following is an example of ex-situ conservation?",
+    "o": [
+     "National park",
+     "Wildlife sanctuary",
+     "Seed bank",
+     "Biosphere reserve"
+    ],
+    "a": 2,
+    "e": "Ex-situ conservation protects species outside their natural habitat, as in seed banks, zoos and botanical gardens.",
+    "ml": "Seed bank സ്വന്തം വീടിന് പുറത്ത്: ex-situ. ബാക്കി മൂന്നും in-situ.",
+    "w": [
+     "A national park protects species in their natural habitat: in-situ.",
+     "A wildlife sanctuary is in-situ conservation.",
+     "",
+     "A biosphere reserve is in-situ conservation."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "text",
+    "q": "The Montreal Protocol of 1987 is related to ______.",
+    "o": [
+     "protection of wetlands",
+     "control of trade in endangered species",
+     "reduction of greenhouse gas emissions by developed countries",
+     "phasing out of ozone-depleting substances"
+    ],
+    "a": 3,
+    "e": "The Montreal Protocol (16 September 1987) phases out substances such as CFCs that deplete the ozone layer.",
+    "ml": "Montreal 1987: ഓസോൺ നശിപ്പിക്കുന്ന CFC പോലുള്ളവ നിർത്താൻ.",
+    "w": [
+     "Wetlands are covered by the Ramsar Convention (1971).",
+     "Trade in endangered species is covered by CITES (1973).",
+     "Binding emission cuts for developed countries came with the Kyoto Protocol (1997).",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "ssc",
+    "q": "Which of the following statements is/are correct?\n1. The pyramid of energy is always upright.\n2. The pyramid of biomass in a pond ecosystem is upright.",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Energy falls at every level, so its pyramid is always upright; in a pond the biomass of phytoplankton is less than that of the fish, so the biomass pyramid is inverted.",
+    "ml": "Energy pyramid എപ്പോഴും നേരെ. കുളത്തിൽ biomass pyramid തലകീഴ്.",
+    "w": [
+     "",
+     "Statement 2 is wrong: the pond biomass pyramid is inverted.",
+     "Statement 2 is wrong, so both cannot be correct.",
+     "Statement 1 is correct."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "ssc",
+    "q": "According to the ten percent law, if the producers in a food chain trap 20,000 J of energy, how much energy will be available to the secondary consumers?",
+    "o": [
+     "2,000 J",
+     "200 J",
+     "20 J",
+     "2 J"
+    ],
+    "a": 1,
+    "e": "Producers 20,000 J, primary consumers 10% = 2,000 J, secondary consumers 10% of 2,000 = 200 J.",
+    "ml": "20000 → 2000 (primary) → 200 (secondary).",
+    "w": [
+     "2,000 J reaches the primary consumers, not the secondary.",
+     "",
+     "20 J would reach the tertiary consumers.",
+     "2 J would reach the fifth level."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "ssc",
+    "q": "The Nicobar Islands of India are a part of which biodiversity hotspot?",
+    "o": [
+     "Indo-Burma",
+     "Western Ghats and Sri Lanka",
+     "Himalaya",
+     "Sundaland"
+    ],
+    "a": 3,
+    "e": "India has four hotspots; the Nicobar Islands fall in Sundaland, while the Andaman Islands and the North-East fall in Indo-Burma.",
+    "ml": "Nicobar = Sundaland. Andaman = Indo-Burma.",
+    "w": [
+     "Indo-Burma covers the North-East and the Andaman Islands, not the Nicobars.",
+     "This hotspot covers the Western Ghats of mainland India and Sri Lanka.",
+     "The Himalaya hotspot covers the Himalayan region.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "ssc",
+    "q": "The Chipko movement of 1973 began in a village of the present-day state of ______.",
+    "o": [
+     "Himachal Pradesh",
+     "Rajasthan",
+     "Uttarakhand",
+     "Karnataka"
+    ],
+    "a": 2,
+    "e": "Chipko began in 1973 at Mandal village in Chamoli district, then in Uttar Pradesh and now in Uttarakhand.",
+    "ml": "Chipko 1973: Chamoli, ഇന്നത്തെ ഉത്തരാഖണ്ഡ്.",
+    "w": [
+     "Himachal Pradesh is not where Chipko began.",
+     "Rajasthan is linked with the Bishnoi sacrifice at Khejarli (1730).",
+     "",
+     "Karnataka is linked with the Appiko movement (1983)."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "series",
+    "q": "Which of the following is correct regarding BOD and COD?\nI. A high BOD indicates that water is highly polluted with organic matter.\nII. The COD of a water sample is generally lower than its BOD.",
+    "o": [
+     "Only I",
+     "Only II",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "a": 0,
+    "e": "High BOD means microbes need much oxygen to break down organic matter, so the water is polluted; COD oxidises everything chemically and is generally higher than BOD.",
+    "ml": "BOD കൂടിയാൽ മലിനം. COD സാധാരണ BOD യെക്കാൾ കൂടുതൽ.",
+    "w": [
+     "",
+     "Statement II is wrong: COD is generally higher than BOD.",
+     "Statement II is wrong, so both cannot be correct.",
+     "Statement I is correct."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "series",
+    "q": "Under the Panchamrit announced at COP26 in Glasgow (2021), India aims to reduce the carbon intensity of its economy by ______ by 2030 over 2005 levels.",
+    "o": [
+     "33 to 35 percent",
+     "45 percent",
+     "50 percent",
+     "40 percent"
+    ],
+    "a": 1,
+    "e": "The fourth Panchamrit target is a 45 percent cut in carbon intensity by 2030 over 2005 levels.",
+    "ml": "Carbon intensity 45%. Renewable energy 50%. Net zero 2070.",
+    "w": [
+     "33 to 35 percent was the older target of 2015 (Paris).",
+     "",
+     "50 percent is the share of energy requirements from renewable energy.",
+     "40 percent is not a Panchamrit figure."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Environment and ecology",
+    "lv": "series",
+    "q": "Which of the following pairs (Environmental law : Year of enactment) is correctly matched?",
+    "o": [
+     "Wildlife (Protection) Act : 1974",
+     "Air (Prevention and Control of Pollution) Act : 1981",
+     "Forest (Conservation) Act : 1986",
+     "Biological Diversity Act : 2010"
+    ],
+    "a": 1,
+    "e": "The Air Act was passed in 1981; the Wildlife Act is of 1972, the Forest Act of 1980 and the Biological Diversity Act of 2002.",
+    "ml": "Air 1981 ശരി. Wildlife 1972, Forest 1980, Biodiversity 2002.",
+    "w": [
+     "The Wildlife (Protection) Act is of 1972; 1974 is the Water Act.",
+     "",
+     "The Forest (Conservation) Act is of 1980; 1986 is the Environment (Protection) Act.",
+     "The Biological Diversity Act is of 2002; 2010 is the National Green Tribunal Act."
+    ]
+   }
   ]
  }
 }
