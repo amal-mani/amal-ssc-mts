@@ -25,6 +25,7 @@ jobs:
       - id: l
         run: |
           if [ -n "${{ github.event.inputs.slugs }}" ]; then echo 'slugs=${{ github.event.inputs.slugs }}' >> $GITHUB_OUTPUT
+          elif [ -f .playtest-only ]; then echo "slugs=$(cat .playtest-only)" >> $GITHUB_OUTPUT
           else echo "slugs=$(python3 -c 'import json;print(json.dumps(list(json.load(open("android/app/src/main/assets/www/toons.json"))["toons"])))')" >> $GITHUB_OUTPUT; fi
   apk:
     runs-on: ubuntu-latest
