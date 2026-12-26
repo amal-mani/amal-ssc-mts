@@ -80,7 +80,9 @@ jobs:
           script: bash tools/playtest_android.sh apk/app-debug.apk ${{ matrix.slug }} playtest/phone-${{ matrix.slug }}
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: phone-${{ matrix.slug }}, path: playtest/ }
+        with:
+          name: phone-${{ matrix.slug }}
+          path: playtest/
   windows:
     needs: [list, exe]
     runs-on: windows-latest
@@ -108,4 +110,6 @@ jobs:
           node tools/toon_playtest.js http://127.0.0.1:9222 ${{ matrix.slug }} playtest/windows-${{ matrix.slug }}
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: windows-${{ matrix.slug }}, path: playtest/ }
+        with:
+          name: windows-${{ matrix.slug }}
+          path: playtest/
