@@ -42,7 +42,7 @@ def fname(voice, text):
     return hashlib.sha1(('c32|' + voice + '|' + rate + '|' + pitch + '|' + text).encode()).hexdigest()[:16] + '.mp3'
 
 
-async def speak(text, voice, path):
+async def speak(text, voice, path, depth=0):
     rate, pitch = STYLE.get(voice, ('-5%', '+0Hz'))
     raw = path + '.raw.mp3'
     for attempt in range(4):
@@ -55,6 +55,23 @@ async def speak(text, voice, path):
         except Exception as e:
             print('retry', attempt, voice, e, file=sys.stderr)
         await asyncio.sleep(3 + attempt * 5)
+    # the voice service sometimes refuses one long piece again and again: make it in two halves, cut at a sentence end, and join them
+    if len(text) > 120 and depth < 3:
+        mid = len(text) // 2
+        cut = max(text.rfind('. ', 0, mid), text.rfind('? ', 0, mid), text.rfind('! ', 0, mid))
+        if cut < 20:
+            cut = text.find('. ', mid)
+        if 20 <= cut < len(text) - 20:
+            a_, b_ = path + '.a.mp3', path + '.b.mp3'
+            await speak(text[:cut + 1].strip(), voice, a_, depth + 1)
+            await speak(text[cut + 1:].strip(), voice, b_, depth + 1)
+            lst = path + '.txt'
+            open(lst, 'w').write("file '%s'\nfile '%s'\n" % (os.path.abspath(a_), os.path.abspath(b_)))
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', path], check=True)
+            for x in (a_, b_, lst):
+                os.remove(x)
+            print('made in two halves:', text[:50], file=sys.stderr)
+            return
     raise RuntimeError('could not make audio: ' + text[:60])
 
 
