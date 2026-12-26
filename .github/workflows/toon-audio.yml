@@ -26,5 +26,6 @@ jobs:
       - name: Upload new files, remove files no lesson uses
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          ls toonaudio/*.mp3 >/dev/null 2>&1 && find toonaudio -name '*.mp3' -print0 | xargs -0 -n 40 gh release upload toon-audio --clobber
+          # a release holds at most 1000 files: remove the files no lesson uses first, then upload the new ones
           gh release view toon-audio --json assets --jq '.assets[].name' | grep '\.mp3$' | { grep -vxF -f toonaudio/need.txt || true; } | while read f; do gh release delete-asset toon-audio "$f" --yes; done
+          ls toonaudio/*.mp3 >/dev/null 2>&1 && find toonaudio -name '*.mp3' -print0 | xargs -0 -n 40 gh release upload toon-audio --clobber
