@@ -36,7 +36,7 @@ async function page() {
   const cmd = (method, params = {}) => new Promise((r, j) => { const n = ++id; const to = setTimeout(() => { delete wait[n]; j(new Error('no answer from the app page to ' + method)); }, 60000); wait[n] = m => { clearTimeout(to); r(m); }; ws.send(JSON.stringify({ id: n, method, params })); });
   const ev = async (expression, gesture) => { const r = await cmd('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true, userGesture: !!gesture }); return r.result && r.result.result ? r.result.result.value : undefined; };
   let shot = 0;
-  const snap = async name => { const r = await cmd('Page.captureScreenshot', { format: 'png' }); if (r.result) fs.writeFileSync(`${OUT}/${require('path').basename(OUT)}-${String(++shot).padStart(2, '0')}-${name}.png`, Buffer.from(r.result.data, 'base64')); };
+  const snap = async name => { let r = {}; try { r = await Promise.race([cmd('Page.captureScreenshot', { format: 'png' }), sleep(15000).then(() => ({}))]); } catch (e) { r = {}; } if (!r.result) log('(no picture: ' + name + ')'); if (r.result) fs.writeFileSync(`${OUT}/${require('path').basename(OUT)}-${String(++shot).padStart(2, '0')}-${name}.png`, Buffer.from(r.result.data, 'base64')); };
   await cmd('Runtime.enable'); await cmd('Page.enable');
   let ready = false;
   for (let k = 0; k < 60 && !ready; k++) { ready = await ev(`!!(window.mtsToonTest&&mtsToonTest.has(${JSON.stringify(SLUG)}))`); if (!ready) await sleep(2000); }

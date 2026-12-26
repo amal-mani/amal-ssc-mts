@@ -117,6 +117,7 @@ jobs:
             $app = Get-ChildItem "$env:LOCALAPPDATA\Programs", "$env:ProgramFiles" -Recurse -Filter 'MTS Study.exe' -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName
             if (-not $app) { Start-Sleep -Seconds 2 }
           }
+          if (-not $app) { Write-Host 'installing again'; Start-Process -FilePath exe\MTS-Study-Setup.exe -ArgumentList '/S' -Wait; Start-Sleep -Seconds 20; $app = Get-ChildItem "$env:LOCALAPPDATA\Programs", "$env:ProgramFiles" -Recurse -Filter 'MTS Study.exe' -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName }
           if (-not $app) { Write-Host (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter '*.exe' -ErrorAction SilentlyContinue | Out-String); throw 'app not installed' }
           Write-Host "installed: $app"
           Get-Process -Name 'MTS Study' -ErrorAction SilentlyContinue | Stop-Process -Force
