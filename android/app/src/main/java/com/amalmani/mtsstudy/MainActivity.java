@@ -40,6 +40,8 @@ public class MainActivity extends Activity {
         web.setBackgroundColor(0xFF0E1014);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
+        // debug builds only (the play test): lets the test drive the page; the phone's release app is not debuggable
+        if ((getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0) WebView.setWebContentsDebuggingEnabled(true);
         s.setDomStorageEnabled(true);
         s.setDatabaseEnabled(true);
         s.setSupportMultipleWindows(false);

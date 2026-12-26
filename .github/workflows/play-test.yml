@@ -1,0 +1,111 @@
+name: Cartoon play test (phone app and Windows app)
+# Builds the phone app and the Windows app from this branch, installs each one, and plays every cartoon lesson
+# through from start to end in the installed app. A cartoon goes into the real app only after it passes here.
+on:
+  push:
+    branches: [toon-test]
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: 'cartoons to play, JSON list (empty = all)'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      slugs: ${{ steps.l.outputs.slugs }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: l
+        run: |
+          if [ -n "${{ github.event.inputs.slugs }}" ]; then echo 'slugs=${{ github.event.inputs.slugs }}' >> $GITHUB_OUTPUT
+          else echo "slugs=$(python3 -c 'import json;print(json.dumps(list(json.load(open("android/app/src/main/assets/www/toons.json"))["toons"])))')" >> $GITHUB_OUTPUT; fi
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - name: Build the phone app (test build, same code)
+        working-directory: android
+        run: gradle --no-daemon assembleDebug
+      - uses: actions/upload-artifact@v4
+        with: { name: test-apk, path: android/app/build/outputs/apk/debug/app-debug.apk }
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '20' }
+      - name: Build the Windows installer
+        working-directory: desktop
+        shell: bash
+        run: |
+          cp -r ../android/app/src/main/assets/www ./www
+          npm install --no-audit --no-fund 2>&1 | tail -3
+          npm run dist 2>&1 | tail -5
+      - uses: actions/upload-artifact@v4
+        with: { name: test-exe, path: desktop/dist/MTS-Study-Setup.exe }
+  phone:
+    needs: [list, apk]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        slug: ${{ fromJSON(needs.list.outputs.slugs) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with: { name: test-apk, path: apk }
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Play the cartoon in the phone app (Android 14 emulator)
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
+          script: bash tools/playtest_android.sh apk/app-debug.apk ${{ matrix.slug }} playtest/phone-${{ matrix.slug }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: phone-${{ matrix.slug }}, path: playtest/ }
+  windows:
+    needs: [list, exe]
+    runs-on: windows-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        slug: ${{ fromJSON(needs.list.outputs.slugs) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - uses: actions/download-artifact@v4
+        with: { name: test-exe, path: exe }
+      - name: Install the Windows app and play the cartoon in it
+        shell: pwsh
+        run: |
+          Start-Process -FilePath exe\MTS-Study-Setup.exe -ArgumentList '/S' -Wait
+          Start-Sleep -Seconds 5
+          Get-Process -Name 'MTS Study' -ErrorAction SilentlyContinue | Stop-Process -Force
+          Start-Sleep -Seconds 3
+          $app = Join-Path $env:LOCALAPPDATA 'Programs\MTS Study\MTS Study.exe'
+          if (-not (Test-Path $app)) { Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter '*.exe' | Select-Object -First 20 FullName; throw 'app not installed' }
+          Start-Process -FilePath $app -ArgumentList '--remote-debugging-port=9222'
+          node tools/toon_playtest.js http://127.0.0.1:9222 ${{ matrix.slug }} playtest/windows-${{ matrix.slug }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: windows-${{ matrix.slug }}, path: playtest/ }

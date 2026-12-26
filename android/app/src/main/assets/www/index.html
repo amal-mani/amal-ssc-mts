@@ -244,6 +244,7 @@ html.examlook #simBox .btn{border-radius:4px}html.examlook #simBox .btn.ghost{ba
 .wkGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}.wkGrid div{background:var(--card2,#eef2f7);border-radius:10px;padding:10px}.wkGrid b{display:block;font-size:1.3rem}
 @media(max-width:600px){.wkGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .msSteps li{opacity:.15;transform:translateY(6px);transition:opacity .5s,transform .5s;margin:6px 0}.msSteps li.on{opacity:1;transform:none;font-weight:600}.msPic{margin:10px 0;padding:10px;border:1px dashed #cbd5e1;border-radius:10px}.msBar{height:22px;border-radius:6px;background:#e2e8f0;overflow:hidden}.msBar span{display:block;height:100%;width:0;background:#1d4ed8;animation:msGrow 1.6s ease forwards;--w:50%}@keyframes msGrow{to{width:var(--w)}}.msParts{display:flex;gap:3px;flex-wrap:wrap;margin:6px 0}.msParts i{width:22px;height:22px;border-radius:4px;animation:msPop .4s ease both}.msParts i.a{background:#1d4ed8}.msParts i.b{background:#f59e0b}@keyframes msPop{from{transform:scale(0)}to{transform:scale(1)}}
+.toonWrap{width:min(1100px,100%);display:grid;gap:6px}#tnStage{width:100%;height:auto;max-height:70vh;background:#000;border-radius:12px}.toonSub{background:#111c;color:#fff;padding:10px 12px;border-radius:10px;font-size:1.05rem;line-height:1.5;min-height:3em}.toonBar{height:6px;background:#ffffff33;border-radius:4px;overflow:hidden}.toonBar span{display:block;height:100%;width:0;background:#facc15;transition:width .3s}.tcIn{animation:tcIn .5s ease both}@keyframes tcIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}.tcSay>.tcIn{animation:tcIn .5s ease both,tcBob 1.2s ease-in-out .5s infinite}@keyframes tcBob{50%{transform:translateY(-6px)}}.tcTalk{opacity:0}.tcSay .tcTalk{animation:tcTalk .28s steps(2) infinite}@keyframes tcTalk{0%{opacity:1}100%{opacity:0}}.tcWave{animation:tcWave .6s ease-in-out infinite alternate;transform-box:fill-box}.tcEyes{animation:tcBlink 4s infinite;transform-origin:0 -266px}@keyframes tcBlink{0%,96%,100%{transform:scaleY(1)}98%{transform:scaleY(.1)}}.tbLine{animation:tbIn .6s ease both}@keyframes tbIn{from{opacity:0}to{opacity:1}}
 .mcOverlay{position:fixed;inset:0;z-index:80;background:#000a;display:grid;place-items:center;padding:16px}
 .mcCard{background:var(--card,#ffffff);border:1px solid #dfe5ee;border-radius:16px;padding:18px;width:min(520px,100%);max-height:90vh;overflow:auto}
 .mcQ{font-size:1.2rem;font-weight:700;line-height:1.5}.mcAns{font-size:1.3rem;font-weight:800;color:#15803d}
@@ -740,7 +741,7 @@ setInterval(()=>{if(!document.hidden)dayCheck()},5*60000);
 let st={stats:{},mistakes:[],done:{},pomo:{},fs:18};
 /* Saved progress is checked before use (error test, 24 Dec 2026): a field of the wrong kind is dropped instead of stopping the app;
    a save that cannot be read is kept aside, and yesterday's backup copy is used instead. */
-const ST_TYPES={stats:'o',mistakes:'a',done:'o',pomo:'o',fs:'n',myMocks:'a',course:'o',today:'o',lq:'o',wk:'o',wkTry:'o',rev:'o',top:'o',log:'o',seen:'o',passed:'o',revDone:'o',dmDone:'o',genMist:'o',rtWake:'o',fmHist:'a',set:'o',shown:'o',schDone:'o',fix:'o',qq:'o',qqLog:'o',bestStreak:'n',rd:'o',pwdChk:'o',wnSeen:'a',drill:'o',tw:'o',cards:'o',hiddenQ:'a',target:'n',mkS:'o',spd:'o',heard:'o',applied:'o',coach:'o',act:'a',wrongLog:'a',method:'o',auto:'o',wrote:'o',explained:'o',rehearse:'a',actSnap:'o',sleepOn:'o',motivOn:'o',ready:'o',busy:'o',ev:'o',heardNews:'o',doneOn:'o',mixN:'o',fmUsed:'o',fmLast:'o',dmOther:'o',reports:'a',msd:'o',ec:'o',ecNew:'o',ecLog:'o',maQ:'a'};
+const ST_TYPES={stats:'o',mistakes:'a',done:'o',pomo:'o',fs:'n',myMocks:'a',course:'o',today:'o',lq:'o',wk:'o',wkTry:'o',rev:'o',top:'o',log:'o',seen:'o',passed:'o',revDone:'o',dmDone:'o',genMist:'o',rtWake:'o',fmHist:'a',set:'o',shown:'o',schDone:'o',fix:'o',qq:'o',qqLog:'o',bestStreak:'n',rd:'o',pwdChk:'o',wnSeen:'a',drill:'o',tw:'o',cards:'o',hiddenQ:'a',target:'n',mkS:'o',spd:'o',heard:'o',applied:'o',coach:'o',act:'a',wrongLog:'a',method:'o',auto:'o',wrote:'o',explained:'o',rehearse:'a',actSnap:'o',sleepOn:'o',motivOn:'o',ready:'o',busy:'o',ev:'o',heardNews:'o',doneOn:'o',mixN:'o',fmUsed:'o',fmLast:'o',dmOther:'o',reports:'a',msd:'o',ec:'o',ecNew:'o',ecLog:'o',maQ:'a',toonSeen:'o'};
 function stFix(o){if(!o||typeof o!=='object'||Array.isArray(o))return null;let n=0;
   Object.keys(ST_TYPES).forEach(k=>{if(!(k in o))return;const v=o[k],t=ST_TYPES[k],ok=v!==null&&(t==='a'?Array.isArray(v):t==='n'?typeof v==='number':typeof v==='object'&&!Array.isArray(v));if(!ok){delete o[k];n++}});
   if(o.stats)Object.keys(o.stats).forEach(k=>{const x=o.stats[k];if(!x||typeof x!=='object'){delete o.stats[k];n++}});
@@ -3975,6 +3976,90 @@ fixLearn=function(k){const f=st.fix[k];if(!f)return;const tip=TIPS[f.t]||(f.s===
    <ol class="rep"><li>${aud?`<b>Listen</b> to the class for this topic in the serial.`:'Read the rule above.'}</li><li><b>Watch</b> ${ex.length} solved example${ex.length===1?'':'s'} step by step.</li><li><b>Practise</b> 10 questions. You need ${FIX_PASS}% twice, on 2 different days.</li></ol>
    <div class="row" style="justify-content:flex-end;gap:8px;flex-wrap:wrap"><button class="btn ghost" id="flX" type="button">Later</button>${aud?'<button class="btn ghost" id="msAud" type="button">🔊 Listen to the class</button>':''}${ex.length?'<button class="btn" id="msGo" type="button">▶ Watch the examples</button>':''}<button class="btn${ex.length?' ghost':''}" id="flGo" type="button">Start 10 questions</button></div>`);
   $('flX').onclick=pxClose;$('flGo').onclick=()=>msFinal(k);const g=$('msGo');if(g)g.onclick=()=>msPlay(k,ex,0);const a=$('msAud');if(a)a.onclick=()=>{pxClose();try{auPlay([l.id])}catch(e){}}};
+
+/* ---------- Cartoon lessons for weak topics (Amal, 25-26 Dec 2026): the serial's people as simple cartoons in village scenes,
+   each line spoken by a natural voice, the maths steps appearing on a board beside them; then 10 questions.
+   Scripts: data/toons.json (tools/build_toons.py). Voices: the 'toon-audio' release (tools/make_toon_audio.py). ---------- */
+let TOON=null;const TOON_URL='https://github.com/amal-mani/amal-ssc-mts/releases/download/toon-audio/';
+let TS=null;window.mtsToonTest={has:k=>!!(TOON&&TOON[k]),play:k=>{const T=TOON[k],s=T.s||'Quant',fk=fixKey(s,T.topics[0]);fixStart(s,T.topics[0],true);return toonPlay(k,()=>{TS.go=1;msFinal(fk)})},q:()=>({n:(typeof set!=='undefined'&&set)?set.length:0,fix:!!(typeof qctx!=='undefined'&&qctx&&qctx.fix)}),stat:()=>TS,go:()=>{const b=$('tnGo');if(b)b.click();return !!b}};
+getData('toons.json').then(r=>r.json()).then(d=>{if(d&&d.toons&&typeof d.toons==='object')TOON=d.toons}).catch(()=>{});
+function toonFor(t){if(!TOON||!t)return null;const k=Object.keys(TOON).find(k=>(TOON[k].topics||[]).includes(t));return k||null}
+/* the people: same look in every lesson */
+const TC={unni:{sk:'#c68642',hr:'#1b1b1b',hs:'short',top:'#8cc0ec',bot:'#4b5563',sc:1},
+ chinnu:{sk:'#d9a066',hr:'#141414',hs:'braid',top:'#f6c445',bot:'#f6c445',dup:'#2f9e5a',sc:.95,f:1,jas:1},
+ kuttan:{sk:'#b97a45',hr:'#161616',hs:'spiky',top:'#e04848',bot:'#2b3a67',sc:.82,shorts:1},
+ leela:{sk:'#c98b55',hr:'#9aa0a6',hs:'bun',top:'#8a1c3a',bot:'#8a1c3a',dup:'#d4a017',sc:.96,f:1,gl:1,saree:1},
+ mathai:{sk:'#b9804a',hr:'#e5e7eb',hs:'bald',top:'#ffffff',bot:'#f8fafc',sc:1.02,mus:'#e5e7eb',mundu:1},
+ kunjappan:{sk:'#a86b3c',hr:'#222',hs:'short',top:'#e8d9b5',bot:'#fafafa',sc:1,mus:'#222',mundu:1,towel:1},
+ babu:{sk:'#c07a46',hr:'#2a2a2a',hs:'side',top:'#fbfbf5',bot:'#fbfbf5',sc:1.05,mus:'#2a2a2a',mundu:1,belly:1,gl:1},
+ shantha:{sk:'#c48a57',hr:'#3a3a3a',hs:'bun',top:'#9fd3a8',bot:'#9fd3a8',dup:'#5f9e6e',sc:.95,f:1,saree:1},
+ annie:{sk:'#d19a68',hr:'#1f1f1f',hs:'bun',top:'#ffffff',bot:'#ffffff',sc:.95,f:1,cap:1},
+ joji:{sk:'#c99260',hr:'#101010',hs:'neat',top:'#2563eb',bot:'#1f2937',sc:1.06}};
+const TCNAME={unni:'ഉണ്ണി',chinnu:'ചിന്നു',kuttan:'കുട്ടൻ',leela:'ലീല ടീച്ചർ',mathai:'മത്തായി സാർ',kunjappan:'കുഞ്ഞപ്പൻ',babu:'ബാബു മെമ്പർ',shantha:'ശാന്ത',annie:'ആനി സിസ്റ്റർ',joji:'ജോജി'};
+function tcSVG(id,act){const c=TC[id]||TC.unni,s=c.sc,hairs={
+   short:`<path d="M-42 -268 Q-40 -312 0 -314 Q40 -312 42 -268 Q30 -290 0 -292 Q-30 -290 -42 -268Z" fill="${c.hr}"/>`,
+   neat:`<path d="M-43 -266 Q-44 -316 4 -316 Q44 -312 43 -270 Q36 -296 -6 -296 Q-28 -292 -43 -266Z" fill="${c.hr}"/>`,
+   side:`<path d="M-43 -262 Q-42 -306 -4 -310 Q40 -308 43 -268 L30 -290 Q-10 -300 -43 -262Z" fill="${c.hr}"/>`,
+   spiky:`<path d="M-42 -268 L-38 -300 L-26 -290 L-18 -318 L-6 -296 L6 -322 L14 -296 L26 -316 L30 -292 L42 -300 L42 -268 Q20 -288 0 -288 Q-22 -288 -42 -268Z" fill="${c.hr}"/>`,
+   bald:`<path d="M-44 -258 Q-46 -280 -38 -284 L-36 -262Z M44 -258 Q46 -280 38 -284 L36 -262Z" fill="${c.hr}"/>`,
+   bun:`<circle cx="0" cy="-318" r="16" fill="${c.hr}"/><path d="M-43 -262 Q-44 -314 0 -314 Q44 -314 43 -262 Q32 -298 0 -298 Q-32 -298 -43 -262Z" fill="${c.hr}"/>`,
+   braid:`<path d="M-44 -258 Q-46 -316 0 -316 Q46 -316 44 -258 Q34 -300 0 -298 Q-34 -300 -44 -258Z" fill="${c.hr}"/><path d="M30 -240 Q52 -200 40 -150 Q36 -130 44 -110" stroke="${c.hr}" stroke-width="12" fill="none" stroke-linecap="round"/>`};
+ const arm=(side)=>{const x=side*48,pose=act==='point'&&side>0?`rotate(-115 ${x} -205)`:act==='wave'&&side>0?`rotate(-150 ${x} -205)`:act==='think'&&side>0?`rotate(-135 ${x} -205)`:act==='happy'||act==='laugh'?`rotate(${side*-25} ${x} -205)`:`rotate(${side*-8} ${x} -205)`;
+   return `<g class="${act==='wave'&&side>0?'tcWave':''}" transform="${pose}"><rect x="${x-9}" y="-205" width="18" height="${act==='think'&&side>0?78:92}" rx="9" fill="${c.top}" stroke="#0002"/><circle cx="${x}" cy="${-205+(act==='think'&&side>0?80:96)}" r="10" fill="${c.sk}"/></g>`};
+ const legs=c.mundu?`<path d="M-44 -110 L44 -110 L52 0 L-52 0Z" fill="${c.bot}" stroke="#0002"/><line x1="-50" y1="-10" x2="50" y2="-10" stroke="#d4a017" stroke-width="4"/>`
+   :c.f?`<path d="M-40 -120 L40 -120 L${c.saree?56:46} 0 L-${c.saree?56:46} 0Z" fill="${c.bot}" stroke="#0002"/>`
+   :c.shorts?`<rect x="-34" y="-110" width="30" height="46" fill="${c.bot}"/><rect x="4" y="-110" width="30" height="46" fill="${c.bot}"/><rect x="-28" y="-64" width="18" height="64" fill="${c.sk}"/><rect x="10" y="-64" width="18" height="64" fill="${c.sk}"/>`
+   :`<rect x="-34" y="-110" width="30" height="110" rx="6" fill="${c.bot}"/><rect x="4" y="-110" width="30" height="110" rx="6" fill="${c.bot}"/>`;
+ const body=`<rect x="-46" y="-222" width="92" height="${c.f?110:118}" rx="22" fill="${c.top}" stroke="#0002"/>${c.belly?'<ellipse cx="0" cy="-140" rx="52" ry="40" fill="'+c.top+'" stroke="#0002"/>':''}${c.dup?`<path d="M-46 -216 L40 -120 L28 -112 L-46 -196Z" fill="${c.dup}" opacity=".95"/>`:''}${c.towel?'<path d="M-40 -222 L-20 -222 L-26 -150 L-44 -150Z" fill="#f1f5f9" stroke="#cbd5e1"/>':''}${c.cap?'<rect x="-6" y="-200" width="12" height="30" fill="#dc2626"/><rect x="-15" y="-191" width="30" height="12" fill="#dc2626"/>':''}`;
+ const eb=act==='surprised'?-292:-286,sad=act==='sad';
+ const face=`<circle cx="0" cy="-262" r="42" fill="${c.sk}"/>${hairs[c.hs]||hairs.short}<circle cx="-43" cy="-260" r="8" fill="${c.sk}"/><circle cx="43" cy="-260" r="8" fill="${c.sk}"/>
+  <g class="tcEyes"><ellipse cx="-15" cy="-266" rx="5" ry="${act==='surprised'?7:6}" fill="#111"/><ellipse cx="15" cy="-266" rx="5" ry="${act==='surprised'?7:6}" fill="#111"/></g>
+  <path d="M-24 ${eb+(sad?4:0)} L-8 ${eb}" stroke="#222" stroke-width="3" stroke-linecap="round"/><path d="M8 ${eb} L24 ${eb+(sad?4:0)}" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+  ${c.gl?'<g fill="none" stroke="#222" stroke-width="2.5"><circle cx="-15" cy="-266" r="11"/><circle cx="15" cy="-266" r="11"/><line x1="-4" y1="-266" x2="4" y2="-266"/></g>':''}
+  ${c.mus?`<path d="M-18 -244 Q0 -236 18 -244 Q0 -252 -18 -244Z" fill="${c.mus}"/>`:''}
+  <g class="tcMouth"><path d="${sad?'M-12 -230 Q0 -238 12 -230':act==='happy'||act==='laugh'?'M-14 -236 Q0 -222 14 -236':'M-11 -234 Q0 -228 11 -234'}" stroke="#7a2e2e" stroke-width="3.5" fill="${act==='laugh'?'#7a2e2e':'none'}" stroke-linecap="round"/></g><ellipse class="tcTalk" cx="0" cy="-232" rx="8" ry="6" fill="#7a2e2e"/>
+  ${c.jas?'<g fill="#fff"><circle cx="-30" cy="-300" r="4"/><circle cx="-22" cy="-306" r="4"/><circle cx="-12" cy="-310" r="4"/></g>':''}
+  ${c.cap?'<path d="M-30 -306 L30 -306 L24 -326 L-24 -326Z" fill="#fff" stroke="#cbd5e1"/><rect x="-4" y="-322" width="8" height="12" fill="#dc2626"/>':''}`;
+ return `<g class="tcIn"><g transform="scale(${s})">${legs}${arm(-1)}${body}${arm(1)}${face}</g></g>`}
+function tbgSVG(bg){const sky='<rect width="1280" height="720" fill="#bfe3f5"/>',ground=(c)=>`<rect y="560" width="1280" height="160" fill="${c}"/>`;
+ const B={teashop:`<rect width="1280" height="720" fill="#f3d9a4"/>${ground('#9c6b3c')}<rect x="40" y="380" width="560" height="190" fill="#7c4a22"/><rect x="40" y="370" width="560" height="18" fill="#5c3517"/>${[80,150,220].map(x=>`<rect x="${x}" y="300" width="50" height="70" rx="8" fill="#ffffffaa" stroke="#9ca3af"/><rect x="${x+5}" y="330" width="40" height="36" fill="#f59e0b"/>`).join('')}<ellipse cx="420" cy="350" rx="40" ry="24" fill="#94a3b8"/><rect x="408" y="310" width="24" height="20" fill="#94a3b8"/><rect x="60" y="80" width="420" height="80" rx="10" fill="#b91c1c"/><text x="270" y="135" font-size="44" fill="#fff" text-anchor="middle" font-weight="700">ചായക്കട</text>`,
+  readingroom:`<rect width="1280" height="720" fill="#e9e1cf"/>${ground('#a07b52')}${[60,240].map(x=>`<rect x="${x}" y="150" width="160" height="380" fill="#8b5a2b"/>${[0,1,2,3].map(r=>`<rect x="${x+10}" y="${170+r*90}" width="140" height="70" fill="${['#ef4444','#3b82f6','#22c55e','#eab308'][r]}" opacity=".8"/>`).join('')}`).join('')}<rect x="440" y="120" width="220" height="160" fill="#bfe3f5" stroke="#8b5a2b" stroke-width="10"/><text x="300" y="100" font-size="38" fill="#5b3a1a" text-anchor="middle" font-weight="700">വായനശാല</text>`,
+  junction:`${sky}${ground('#9ca3af')}<rect y="520" width="1280" height="60" fill="#4b5563"/><rect x="40" y="250" width="300" height="270" fill="#fde68a"/><rect x="60" y="330" width="260" height="190" fill="#cbd5e1"/>${[0,1,2,3,4,5].map(i=>`<line x1="60" y1="${345+i*30}" x2="320" y2="${345+i*30}" stroke="#94a3b8" stroke-width="3"/>`).join('')}<text x="190" y="300" font-size="30" fill="#1e3a8a" text-anchor="middle" font-weight="700">ഫോട്ടോസ്റ്റാറ്റ്</text><rect x="400" y="320" width="16" height="200" fill="#6b7280"/><rect x="370" y="300" width="80" height="30" fill="#facc15"/><text x="410" y="322" font-size="20" text-anchor="middle">BUS</text>`,
+  estate:`${sky}${ground('#4d7c0f')}<path d="M0 420 Q300 300 640 400 Q900 330 1280 420 L1280 560 L0 560Z" fill="#65a30d"/>${[60,200,340,480,620].map(x=>`<rect x="${x}" y="300" width="18" height="260" fill="#6b4423"/><ellipse cx="${x+9}" cy="290" rx="60" ry="80" fill="#166534"/><rect x="${x+16}" y="420" width="16" height="22" fill="#fff" stroke="#999"/>`).join('')}`,
+  verandah:`<rect width="1280" height="720" fill="#f5e6c8"/>${ground('#b45309')}<rect x="0" y="80" width="740" height="40" fill="#7c2d12"/>${[60,320,580].map(x=>`<rect x="${x}" y="120" width="40" height="440" fill="#fff7ed" stroke="#d6d3d1"/>`).join('')}<rect x="180" y="250" width="110" height="310" fill="#7c4a22"/><circle cx="270" cy="410" r="6" fill="#facc15"/>`,
+  market:`${sky}${ground('#d6c08f')}${[0,1,2].map(i=>`<rect x="${40+i*230}" y="300" width="210" height="220" fill="#fff7ed" stroke="#d6d3d1"/><path d="M${30+i*230} 300 L${260+i*230} 300 L${240+i*230} 240 L${50+i*230} 240Z" fill="${['#ef4444','#3b82f6','#16a34a'][i]}"/>${[0,1,2].map(j=>`<rect x="${60+i*230+j*60}" y="360" width="46" height="120" fill="${['#f472b6','#facc15','#60a5fa'][(i+j)%3]}"/>`).join('')}`).join('')}`};
+ return B[bg]||B.readingroom}
+const TCBOARD=`<rect x="770" y="50" width="480" height="420" rx="14" fill="#1f3d2b" stroke="#8b5a2b" stroke-width="14"/>`;
+let TP=null;
+function toonPlay(slug,onDone){const T=TOON&&TOON[slug];if(!T)return false;try{LS&&LS.playing&&lsCmd&&lsCmd('pause')}catch(e){}
+  const L=[];T.scenes.forEach((s,si)=>s.lines.forEach(l=>L.push(Object.assign({si},l))));
+  let box=$('toonRun');if(box)box.remove();box=document.createElement('div');box.id='toonRun';box.className='mcOverlay';box.style.padding='8px';document.body.appendChild(box);
+  box.innerHTML=`<div class="toonWrap"><div class="row" style="justify-content:space-between;align-items:center;gap:8px"><b class="small" style="color:#fff">🎬 ${esc(T.title)}</b><button class="btn ghost" type="button" id="tnX" style="padding:6px 12px">✕</button></div>
+   <svg id="tnStage" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(T.title)}"><g id="tnBg"></g>${TCBOARD}<g id="tnBoard"></g><g id="tnCast"></g></svg>
+   <div id="tnSub" class="toonSub"></div><div class="toonBar"><span id="tnProg"></span></div>
+   <div class="row" style="justify-content:center;gap:8px"><button class="btn ghost" type="button" id="tnBack">⏮</button><button class="btn" type="button" id="tnPP">⏸</button><button class="btn ghost" type="button" id="tnNext">⏭</button></div></div>`;
+  const au=new Audio(),pre=new Audio();au.preload='auto';pre.preload='auto';let i=-1,scene=-1,board=[],paused=false,tm=null,gone=false,tok=0;TS={slug,lines:L.length,play:0,end:0,err:0,fb:0,done:0};
+  TP={au,stop:()=>end(true)};
+  const drawCast=(l)=>{const s=T.scenes[l.si],n=s.cast.length,xs=n===1?[380]:n===2?[230,520]:[150,380,610];
+    $('tnCast').innerHTML=s.cast.map((id,k)=>`<g transform="translate(${xs[k]},640)" class="tcWho${id===l.who?' tcSay':''}">${tcSVG(id,id===l.who?(l.act||'talk'):'idle')}<text y="34" font-size="22" text-anchor="middle" fill="#111" font-weight="${id===l.who?800:500}">${esc(TCNAME[id]||id)}</text></g>`).join('')};
+  const drawBoard=()=>{$('tnBoard').innerHTML=board.slice(-7).map((t,k)=>`<text x="800" y="${110+k*52}" font-size="${t.length>26?24:30}" fill="#f8fafc" class="tbLine" font-family="Arial,sans-serif">${esc(t)}</text>`).join('')};
+  const next=()=>{clearTimeout(tm);if(!gone&&!paused)step(i+1)};
+  const speakFallback=(l,t)=>{if(t!==tok||gone||l._fb)return;l._fb=1;TS.fb++;clearTimeout(tm);try{speak(l.t)}catch(e){}if(!paused)tm=setTimeout(next,Math.max(2500,l.t.length*(l.en?75:85)))};
+  function step(k){if(gone)return;clearTimeout(tm);if(k<0)k=0;if(k>=L.length)return finish();i=k;const l=L[i];
+    if(l.si!==scene){scene=l.si;$('tnBg').innerHTML=tbgSVG(T.scenes[scene].bg)}
+    if(l.clear)board=[];if(Array.isArray(l.b))board=board.concat(l.b.map(String));drawBoard();drawCast(l);
+    $('tnSub').innerHTML=`<b>${esc(TCNAME[l.who]||'')}:</b> <span${l.en?'':' lang="ml"'}>${esc(l.t)}</span>`;$('tnProg').style.width=Math.round((i+1)/L.length*100)+'%';
+    const t=++tok;l._fb=0;try{speechSynthesis.cancel()}catch(e){}
+    au.onplaying=()=>{if(t===tok)TS.play++};au.onended=()=>{if(t!==tok)return;TS.end++;clearTimeout(tm);tm=setTimeout(next,350)};au.onerror=()=>{if(t!==tok)return;TS.err++;speakFallback(l,t)};au.src=TOON_URL+l.f;
+    const p=au.play();if(p&&p.catch)p.catch(e=>{if(e&&e.name==='AbortError')return;speakFallback(l,t)});if(L[i+1])pre.src=TOON_URL+L[i+1].f}
+  function finish(){au.pause();TS.done=1;box.querySelector('.toonWrap').insertAdjacentHTML('beforeend',`<div class="note" style="margin-top:8px"><b>Cartoon over.</b> ഇനി 10 ചോദ്യം. <button class="btn" type="button" id="tnGo">Start 10 questions</button></div>`);
+    $('tnGo').onclick=()=>{end(true);if(onDone)onDone()};try{(st.toonSeen=st.toonSeen||{})[slug]=dkey;save()}catch(e){}}
+  function end(){gone=true;clearTimeout(tm);try{au.pause();au.removeAttribute('src');speechSynthesis.cancel()}catch(e){}const b=$('toonRun');if(b)b.remove();TP=null}
+  $('tnX').onclick=()=>end();$('tnPP').onclick=()=>{paused=!paused;$('tnPP').textContent=paused?'▶':'⏸';if(paused){clearTimeout(tm);au.pause();try{speechSynthesis.cancel()}catch(e){}}else if(au.src&&!au.ended&&au.currentTime>0)au.play().catch(()=>next());else step(i)};
+  $('tnNext').onclick=()=>{paused=false;$('tnPP').textContent='⏸';au.pause();step(i+1)};$('tnBack').onclick=()=>{paused=false;$('tnPP').textContent='⏸';au.pause();step(i-1)};
+  step(0);return true}
+/* the mini study offers the cartoon first when the topic has one */
+{const _tnL=fixLearn;fixLearn=function(k){const r=_tnL.apply(this,arguments);try{const f=st.fix[k],slug=f&&toonFor(f.t);if(slug){const row=$('pxBox').querySelector('.row:last-child');if(row&&!$('tnOpen')){row.insertAdjacentHTML('afterbegin','<button class="btn" id="tnOpen" type="button">🎬 Cartoon class (about 10 min)</button>');$('tnOpen').onclick=()=>{pxClose();toonPlay(slug,()=>msFinal(k))}}}}catch(e){}return r}}
 
 refreshAll();
 }
