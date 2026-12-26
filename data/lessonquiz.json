@@ -12324,6 +12324,854 @@
      "Cleared means allowed to go ahead; it is a synonym here."
     ]
    }
+  ],
+  "Quant19": [
+   {
+    "s": "Quant",
+    "t": "Successive selling",
+    "q": "A sells an article to B at a profit of 10% and B sells it to C at a profit of 25%. If C pays Rs. 2,200 for it, what did it cost A?",
+    "o": [
+     "Rs. 1,430",
+     "Rs. 1,650",
+     "Rs. 1,600",
+     "Rs. 1,760"
+    ],
+    "a": 2,
+    "e": "Go back through both factors: 2,200 × 100/125 = 1,760 (B paid), then 1,760 × 100/110 = Rs. 1,600.",
+    "ml": "2200 × 4/5 = 1760, × 10/11 = 1600. ഓരോ ഘടകവും തലകീഴാക്കി ഹരിക്കണം.",
+    "w": [
+     "Rs. 1,430 takes 10 + 25 = 35% off 2,200; percents must not be added or taken off the last price.",
+     "Rs. 1,650 takes 25% off 2,200 instead of dividing by 1.25, and stops there.",
+     "",
+     "Rs. 1,760 is what B paid, only one step back."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Quant",
+    "t": "Successive selling, three hands",
+    "q": "A sold a watch to B at a gain of 20%, B sold it to C at a loss of 10% and C sold it to D at a gain of 25%. If D paid Rs. 4,050, what was the cost price of the watch for A?",
+    "o": [
+     "Rs. 3,000",
+     "Rs. 3,240",
+     "Rs. 2,880",
+     "Rs. 2,632.50"
+    ],
+    "a": 0,
+    "e": "Overall factor = 6/5 × 9/10 × 5/4 = 27/20; A paid 4,050 × 20/27 = Rs. 3,000 (3,000 → 3,600 → 3,240 → 4,050).",
+    "ml": "6/5 × 9/10 × 5/4 = 27/20 → 4050 × 20/27 = 3000.",
+    "w": [
+     "",
+     "Rs. 3,240 is what C paid, not A.",
+     "Rs. 2,880 takes 20% off 3,600 instead of dividing 3,600 by 1.2.",
+     "Rs. 2,632.50 subtracts 20 − 10 + 25 = 35% from 4,050."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Quant",
+    "t": "Gain equal to SP of articles",
+    "q": "By selling 66 metres of cloth, a shopkeeper gains the selling price of 22 metres. What is his gain percent?",
+    "o": [
+     "33 1/3%",
+     "25%",
+     "66 2/3%",
+     "50%"
+    ],
+    "a": 3,
+    "e": "CP of 66 m = SP of 66 − SP of 22 = SP of 44, so the gain is 22 on 44 = 50%.",
+    "ml": "ലാഭം = 22-ന്റെ വിറ്റ വില → 22/(66 − 22) = 22/44 = 50%.",
+    "w": [
+     "33 1/3% divides 22 by 66; that is for a gain equal to the cost price of 22 m.",
+     "25% divides 22 by 88 (N + n), the loss formula.",
+     "66 2/3% is not 22/44.",
+     ""
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Quant",
+    "t": "Loss equal to SP of articles",
+    "q": "On selling 33 pens, a shopkeeper incurs a loss equal to the selling price of 3 pens. What is his loss percent?",
+    "o": [
+     "9 1/11%",
+     "8 1/3%",
+     "10%",
+     "11 1/9%"
+    ],
+    "a": 1,
+    "e": "CP of 33 = SP of 33 + SP of 3 = SP of 36, so the loss is 3 on 36 = 8 1/3%.",
+    "ml": "നഷ്ടം = 3-ന്റെ വിറ്റ വില → 3/(33 + 3) = 3/36 = 8 1/3%.",
+    "w": [
+     "9 1/11% divides 3 by 33; with a loss equal to the SP of n, divide by N + n.",
+     "",
+     "10% divides 3 by 30 (N − n), the gain formula.",
+     "11 1/9% is 1/9, which is not 3/36."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Quant",
+    "t": "Profit on selling price",
+    "q": "A shopkeeper calculates his profit as 37.5% of the selling price. What is his profit as a percentage of the cost price?",
+    "o": [
+     "37.5%",
+     "27 3/11%",
+     "60%",
+     "62.5%"
+    ],
+    "a": 2,
+    "e": "Profit = 37.5 when SP = 100, so CP = 62.5; profit on CP = 37.5/62.5 × 100 = 60%.",
+    "ml": "37.5/(100 − 37.5) × 100 = 37.5/62.5 × 100 = 60%.",
+    "w": [
+     "37.5% is the profit on SP; on CP it is larger.",
+     "27 3/11% is 37.5/137.5, the conversion from CP to SP, the wrong way round.",
+     "",
+     "62.5% is the cost price when SP is 100, not the profit percent."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Quant",
+    "t": "Equal profit and loss",
+    "q": "The profit earned by selling an article for Rs. 1,240 is equal to the loss incurred when it is sold for Rs. 980. What is the cost price of the article?",
+    "o": [
+     "Rs. 1,120",
+     "Rs. 1,110",
+     "Rs. 1,100",
+     "Rs. 1,130"
+    ],
+    "a": 1,
+    "e": "1,240 − CP = CP − 980, so CP = (1,240 + 980)/2 = Rs. 1,110.",
+    "ml": "വാങ്ങിയ വില രണ്ട് വിലകളുടെ നടുക്ക്: (1240 + 980)/2 = 1110.",
+    "w": [
+     "Rs. 1,120 gives a profit of 120 but a loss of 140.",
+     "",
+     "Rs. 1,100 gives a profit of 140 but a loss of 120.",
+     "Rs. 1,130 gives a profit of 110 but a loss of 150."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Quant",
+    "t": "Profit double the loss",
+    "q": "The profit earned on selling an article for Rs. 1,560 is twice the loss incurred on selling it for Rs. 1,170. At what price should it be sold to gain 25%?",
+    "o": [
+     "Rs. 1,706.25",
+     "Rs. 1,560",
+     "Rs. 1,650",
+     "Rs. 1,625"
+    ],
+    "a": 3,
+    "e": "1,560 − CP = 2(CP − 1,170) → 3CP = 1,560 + 2,340 = 3,900 → CP = 1,300; SP for 25% gain = 1,300 × 5/4 = Rs. 1,625.",
+    "ml": "CP = (1560 + 2 × 1170)/3 = 1300; 1300 × 5/4 = 1625.",
+    "w": [
+     "Rs. 1,706.25 uses CP = (1,560 + 1,170)/2 = 1,365, the rule for equal profit and loss.",
+     "Rs. 1,560 is the SP for a 20% gain on 1,300.",
+     "Rs. 1,650 adds 25% of 1,320, a wrong cost price.",
+     ""
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Quant",
+    "t": "Part sold at a loss, target overall",
+    "q": "A shopkeeper bought 150 kg of sugar at Rs. 40 per kg. He sold 50 kg at a loss of 6%. At what price per kg must he sell the remaining sugar to gain 12% on the whole?",
+    "o": [
+     "Rs. 47.20",
+     "Rs. 48.40",
+     "Rs. 46.40",
+     "Rs. 49.60"
+    ],
+    "a": 1,
+    "e": "Total CP = 6,000, target SP = 6,720; 50 kg brought 50 × 37.60 = 1,880; the other 100 kg must bring 4,840 → Rs. 48.40 per kg (a 21% profit on that part).",
+    "ml": "6000 × 1.12 = 6720; 6720 − 1880 = 4840; 4840/100 = 48.40.",
+    "w": [
+     "Rs. 47.20 adds 12 + 6 = 18% to Rs. 40; the loss part is one third, so the rest needs 21%.",
+     "",
+     "Rs. 46.40 is only 16% above cost.",
+     "Rs. 49.60 is 24% above cost, more than needed."
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Quant",
+    "t": "Alligation in profit and loss",
+    "q": "A trader sold a part of his stock at 15% profit and the rest at 5% loss. On the whole he gained 9%. What fraction of the stock (by cost) was sold at 15% profit?",
+    "o": [
+     "7/10",
+     "3/10",
+     "3/5",
+     "2/3"
+    ],
+    "a": 0,
+    "e": "Alligation: (9 − (−5)) : (15 − 9) = 14 : 6 = 7 : 3, so 7/10 was sold at 15% profit.",
+    "ml": "(9 + 5) : (15 − 9) = 14 : 6 = 7 : 3 → 7/10.",
+    "w": [
+     "",
+     "3/10 is the part sold at a loss.",
+     "3/5 uses 9 : 6 instead of 14 : 6.",
+     "2/3 does not give a 9% overall gain (it gives 8 1/3%)."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Quant",
+    "t": "Two rates, equal numbers",
+    "q": "A vendor bought apples at 5 for Rs. 60 and an equal number at 3 for Rs. 60. He mixed them and sold all of them at 10 for Rs. 180. What is his gain or loss percent?",
+    "o": [
+     "20% gain",
+     "11 1/9% gain",
+     "12.5% loss",
+     "12.5% gain"
+    ],
+    "a": 3,
+    "e": "Take 15 of each (LCM of 5 and 3): cost 180 + 300 = Rs. 480 for 30; sale 30 × 18 = Rs. 540; gain 60/480 = 12.5%.",
+    "ml": "ഒരേ എണ്ണം: ശരാശരി വില (12 + 20)/2 = 16; വിറ്റത് 18 → 2/16 = 12.5% ലാഭം.",
+    "w": [
+     "20% gain is the answer for equal money (8 apples for Rs. 120 = Rs. 15 each).",
+     "11 1/9% divides the gain of Rs. 2 by the selling price Rs. 18.",
+     "The selling price Rs. 18 is above the average cost Rs. 16, so it is a gain.",
+     ""
+    ],
+    "lv": "series"
+   }
+  ],
+  "English13": [
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Transitive verb: discuss",
+    "q": "Select the most appropriate option to fill in the blank. The finance committee will ______ the new budget proposals on Monday.",
+    "o": [
+     "discuss about",
+     "discuss",
+     "discuss on",
+     "discussing about"
+    ],
+    "a": 1,
+    "e": "discuss is transitive and takes its object directly: discuss the new budget proposals.",
+    "ml": "discuss ന് ശേഷം about വേണ്ട; ഒബ്ജക്ട് നേരെ: discuss the proposals.",
+    "w": [
+     "about is not used after the verb discuss.",
+     "",
+     "on is not used after the verb discuss.",
+     "will needs V1, and about is also wrong."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Stative verb: know",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. I am knowing / the headmaster / of this school / for ten years.",
+    "o": [
+     "I am knowing",
+     "the headmaster",
+     "of this school",
+     "for ten years"
+    ],
+    "a": 0,
+    "e": "know is a stative verb and is not used in the continuous; with for ten years it must be I have known.",
+    "ml": "know സ്റ്റേറ്റീവ്, ing ഇല്ല; for ten years ഉള്ളതുകൊണ്ട് I have known.",
+    "w": [
+     "",
+     "the headmaster is correct.",
+     "of this school is correct.",
+     "for ten years is correct with the present perfect."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Linking verb + adjective",
+    "q": "Select the most appropriate option to fill in the blank. The fish curry at the wedding tasted ______.",
+    "o": [
+     "deliciously",
+     "deliciousness",
+     "delicious",
+     "most deliciously"
+    ],
+    "a": 2,
+    "e": "taste here is a linking verb (the curry was delicious), so it takes an adjective: tasted delicious.",
+    "ml": "ഇവിടെ taste ലിങ്കിംഗ് വെർബ്; അഡ്ജക്ടീവ് വേണം: delicious.",
+    "w": [
+     "deliciously is an adverb; a linking verb takes an adjective.",
+     "deliciousness is a noun and does not describe the curry here.",
+     "",
+     "most deliciously is an adverb form."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "make + object + bare infinitive",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select No substitution required. The teacher made the students to rewrite the essay. (underlined: made the students to rewrite)",
+    "o": [
+     "made the students rewrite",
+     "made the students rewriting",
+     "made the students rewritten",
+     "No substitution required"
+    ],
+    "a": 0,
+    "e": "In the active voice make + object takes the bare infinitive: made the students rewrite. (Passive: The students were made to rewrite.)",
+    "ml": "make കഴിഞ്ഞ് to ഇല്ല: made them rewrite. പാസീവിൽ മാത്രം were made to.",
+    "w": [
+     "",
+     "make + object does not take the ing form.",
+     "rewritten would mean the students were rewritten.",
+     "made the students to rewrite is an error."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "look forward to + gerund",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. She is looking forward / to meet her cousins / who live / in Canada.",
+    "o": [
+     "She is looking forward",
+     "to meet her cousins",
+     "who live",
+     "in Canada"
+    ],
+    "a": 1,
+    "e": "In look forward to, to is a preposition, so the gerund follows: to meeting her cousins.",
+    "ml": "look forward to ലെ to പ്രിപ്പോസിഷൻ; meeting വേണം.",
+    "w": [
+     "is looking forward is correct; look forward is an action, not stative.",
+     "",
+     "who live agrees with the plural cousins.",
+     "in Canada is correct."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "get + person + to V1",
+    "q": "Select the most appropriate option to fill in the blank. I finally got the mechanic ______ the brakes of my scooter.",
+    "o": [
+     "checked",
+     "checking",
+     "check",
+     "to check"
+    ],
+    "a": 3,
+    "e": "Causative get + person + to V1: got the mechanic to check. (get + thing + V3: got the brakes checked.)",
+    "ml": "get + ആൾ + to V1: got the mechanic to check.",
+    "w": [
+     "checked follows the thing, not the person: got the brakes checked.",
+     "the ing form is not the causative pattern here.",
+     "check without to follows have or make, not get.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Intransitive verb: no passive",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. The old farmer / was died / in the district hospital / last night.",
+    "o": [
+     "The old farmer",
+     "was died",
+     "in the district hospital",
+     "last night"
+    ],
+    "a": 1,
+    "e": "die is intransitive and has no passive: The old farmer died.",
+    "ml": "die ഇൻട്രാൻസിറ്റീവ്; പാസീവില്ല: died.",
+    "w": [
+     "The old farmer is correct.",
+     "",
+     "in the district hospital is correct.",
+     "last night correctly goes with the simple past."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "stop + gerund / infinitive",
+    "q": "Select the most appropriate option to fill in the blank. After the doctor warned him about his weak lungs, my uncle finally stopped ______.",
+    "o": [
+     "to smoke",
+     "smoke",
+     "to smoking",
+     "smoking"
+    ],
+    "a": 3,
+    "e": "stop + gerund means to give up a habit: stopped smoking. stopped to smoke would mean he paused something else in order to smoke.",
+    "ml": "ശീലം നിർത്തി = stopped smoking; stopped to smoke എന്നാൽ വലിക്കാൻ വേണ്ടി നിന്നു.",
+    "w": [
+     "stopped to smoke means he stopped in order to smoke, the opposite of the meaning here.",
+     "stopped needs a gerund or an infinitive with to, not a bare V1.",
+     "to smoking is not a correct form after stop.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Dangling participle",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select No substitution required. Having finished the report, the computer was switched off by the clerk. (underlined: the whole sentence)",
+    "o": [
+     "Having finished the report, the computer switched off",
+     "After finishing the report, the computer was switched off",
+     "Having finished the report, the clerk switched off the computer",
+     "No substitution required"
+    ],
+    "a": 2,
+    "e": "The doer of having finished must be the subject of the main clause: Having finished the report, the clerk switched off the computer.",
+    "ml": "റിപ്പോർട്ട് തീർത്തത് ക്ലർക്ക്; അതുകൊണ്ട് the clerk subject ആകണം.",
+    "w": [
+     "The computer did not finish the report; the participle still dangles.",
+     "After finishing still has the computer as the doer; it dangles.",
+     "",
+     "The sentence says the computer finished the report, so it needs a change."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Transitive / intransitive errors",
+    "q": "Select the grammatically correct sentence.",
+    "o": [
+     "The meeting was happened in the panchayat hall.",
+     "She replied my letter within a week.",
+     "The pilgrims reached the temple before dawn.",
+     "He returned back the book to the library."
+    ],
+    "a": 2,
+    "e": "reach is transitive and takes its object directly: reached the temple. happen has no passive, reply needs to (replied to my letter), and return back is redundant.",
+    "ml": "reach ന് ശേഷം to/at വേണ്ട: reached the temple. ബാക്കി മൂന്നിലും തെറ്റ്.",
+    "w": [
+     "happen is intransitive and has no passive: The meeting happened.",
+     "reply needs to before the thing replied to: replied to my letter.",
+     "",
+     "return already means give back, so return back is redundant."
+    ]
+   }
+  ],
+  "Quant20": [
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Price including GST",
+    "q": "The price of a washing machine including 18% GST is Rs. 21,240. What is its price before GST?",
+    "o": [
+     "Rs. 17,416.80",
+     "Rs. 18,000",
+     "Rs. 18,600",
+     "Rs. 17,700"
+    ],
+    "a": 1,
+    "e": "Price before GST = 21,240 × 100/118 = Rs. 18,000 (GST Rs. 3,240).",
+    "ml": "21240 × 100/118 = 18000. 18% കുറയ്ക്കരുത്, 118 കൊണ്ട് ഹരിക്കണം.",
+    "w": [
+     "Rs. 17,416.80 takes away 18% of 21,240; the tax is on the price before GST.",
+     "",
+     "Rs. 18,600 is not 21,240 × 100/118.",
+     "Rs. 17,700 would make the price with GST Rs. 20,886."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Commission",
+    "q": "A salesman receives a commission of 5% on his sales. If his commission for a month is Rs. 3,650, what is the value of his sales?",
+    "o": [
+     "Rs. 73,000",
+     "Rs. 69,350",
+     "Rs. 76,650",
+     "Rs. 18,250"
+    ],
+    "a": 0,
+    "e": "Sales = 3,650 × 100/5 = Rs. 73,000.",
+    "ml": "3650 × 100/5 = 73000.",
+    "w": [
+     "",
+     "Rs. 69,350 is 95% of 73,000, what the owner keeps.",
+     "Rs. 76,650 is 105% of 73,000.",
+     "Rs. 18,250 is only 3,650 × 5."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "text",
+    "t": "Commission agent",
+    "q": "A commission agent sells a farmer crop for Rs. 64,000 and charges 2.5% commission. How much does the farmer receive?",
+    "o": [
+     "Rs. 62,500",
+     "Rs. 61,440",
+     "Rs. 62,400",
+     "Rs. 1,600"
+    ],
+    "a": 2,
+    "e": "Commission = 2.5% of 64,000 = Rs. 1,600; the farmer gets 64,000 − 1,600 = Rs. 62,400.",
+    "ml": "2.5% of 64000 = 1600; 64000 − 1600 = 62400.",
+    "w": [
+     "Rs. 62,500 is a rounded guess, not 64,000 − 1,600.",
+     "Rs. 61,440 takes 4% instead of 2.5%.",
+     "",
+     "Rs. 1,600 is the commission, not what the farmer gets."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Two conditions: had he bought",
+    "q": "A man sold an article at a profit of 25%. Had he bought it for 20% less and sold it for Rs. 40 less, he would have gained 50%. What is the cost price of the article?",
+    "o": [
+     "Rs. 640",
+     "Rs. 1,000",
+     "Rs. 720",
+     "Rs. 800"
+    ],
+    "a": 3,
+    "e": "CP 100 → SP 125; new CP 80 → new SP 120; 5 units = Rs. 40 → 1 unit = 8 → CP Rs. 800.",
+    "ml": "CP 100: SP 125, പുതിയ SP 120; 5 യൂണിറ്റ് = 40 → CP 800.",
+    "w": [
+     "Rs. 640 is the new CP, 80% of 800.",
+     "Rs. 1,000 is the old SP.",
+     "Rs. 720 is not the CP; 720 × 1.25 − 40 = 860, while 576 × 1.5 = 864.",
+     ""
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Change in profit",
+    "q": "An article is sold at a profit of 20%. If its cost price increases by 10% and its selling price increases by 5%, by what percent does the profit decrease?",
+    "o": [
+     "20%",
+     "5%",
+     "15%",
+     "25%"
+    ],
+    "a": 0,
+    "e": "CP 100, SP 120, profit 20; new CP 110, new SP 126, profit 16; decrease 4/20 = 20%.",
+    "ml": "ലാഭം 20 → 16; കുറവ് 4/20 = 20%.",
+    "w": [
+     "",
+     "5% is just 10 − 5.",
+     "15% is 20 − 5, mixing up the percents.",
+     "25% is not 4/20."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "GST on a discounted price",
+    "q": "The marked price of a jacket is Rs. 3,200. The shopkeeper gives a discount of 15% and then charges 5% GST on the discounted price. How much does the customer pay?",
+    "o": [
+     "Rs. 2,880",
+     "Rs. 2,720",
+     "Rs. 2,856",
+     "Rs. 2,584"
+    ],
+    "a": 2,
+    "e": "Discounted price = 3,200 × 0.85 = 2,720; with 5% GST: 2,720 × 1.05 = Rs. 2,856.",
+    "ml": "3200 × 0.85 = 2720; 2720 × 1.05 = 2856.",
+    "w": [
+     "Rs. 2,880 takes the 5% tax on 3,200 instead of on the discounted price.",
+     "Rs. 2,720 leaves out the GST.",
+     "",
+     "Rs. 2,584 subtracts the 5% instead of adding it."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "ssc",
+    "t": "Tax deducted at source",
+    "q": "A quiz winner received Rs. 8,40,000 after a tax of 30% was deducted from the prize. What was the prize amount?",
+    "o": [
+     "Rs. 10,92,000",
+     "Rs. 12,00,000",
+     "Rs. 11,40,000",
+     "Rs. 10,50,000"
+    ],
+    "a": 1,
+    "e": "The winner got 70% of the prize: prize = 8,40,000 × 100/70 = Rs. 12,00,000.",
+    "ml": "8,40,000 = 70% → 8,40,000 × 100/70 = 12,00,000.",
+    "w": [
+     "Rs. 10,92,000 adds 30% to 8,40,000; the 30% was on the prize.",
+     "",
+     "Rs. 11,40,000 adds Rs. 3,00,000 without a reason.",
+     "Rs. 10,50,000 divides by 80 instead of 70."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Two conditions: loss to gain",
+    "q": "A trader sells an article at a loss of 5%. If he had bought it for 20% less and sold it for Rs. 108 more, he would have gained 30%. What is the cost price of the article?",
+    "o": [
+     "Rs. 1,080",
+     "Rs. 1,200",
+     "Rs. 1,350",
+     "Rs. 960"
+    ],
+    "a": 1,
+    "e": "CP 100 → SP 95; new CP 80 → new SP 104; 9 units = Rs. 108 → 1 unit = 12 → CP Rs. 1,200.",
+    "ml": "CP 100: SP 95, പുതിയ SP 104; 9 യൂണിറ്റ് = 108 → CP 1200.",
+    "w": [
+     "Rs. 1,080 is not 100 units of 12.",
+     "",
+     "Rs. 1,350 would need 9 units to be Rs. 121.50.",
+     "Rs. 960 is the new CP, 80% of 1,200."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "MRP including GST",
+    "q": "A retailer buys a pressure cooker for Rs. 1,600 (excluding tax) and sells it at its MRP of Rs. 2,242, which includes 18% GST. What is his profit percent?",
+    "o": [
+     "40.125%",
+     "21%",
+     "18.75%",
+     "15.79%"
+    ],
+    "a": 2,
+    "e": "Price without tax = 2,242 × 100/118 = Rs. 1,900; profit 300 on 1,600 = 18.75%.",
+    "ml": "2242 × 100/118 = 1900; ലാഭം 300/1600 = 18.75%.",
+    "w": [
+     "40.125% takes the whole MRP, tax included, as his price.",
+     "21% is not 300/1,600.",
+     "",
+     "15.79% divides the profit by the selling price 1,900 instead of the cost 1,600."
+    ]
+   },
+   {
+    "s": "Quant",
+    "lv": "series",
+    "t": "Brokerage and commission",
+    "q": "A man buys a shop room for Rs. 4,00,000 and pays 2.5% brokerage. He sells it for Rs. 4,92,000 through an agent who charges 5% commission. What is his profit percent?",
+    "o": [
+     "23%",
+     "15.5%",
+     "11.67%",
+     "14%"
+    ],
+    "a": 3,
+    "e": "Cost = 4,00,000 × 1.025 = 4,10,000; receipt = 4,92,000 × 0.95 = 4,67,400; profit 57,400 on 4,10,000 = 14%.",
+    "ml": "ചെലവ് 410000, വരവ് 467400; ലാഭം 57400/410000 = 14%.",
+    "w": [
+     "23% ignores both the brokerage and the commission.",
+     "15.5% subtracts 2.5 and 5 from 23.",
+     "11.67% divides the profit by the sale price 4,92,000.",
+     ""
+    ]
+   }
+  ],
+  "Reasoning13": [
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: pointing",
+    "q": "Pointing to a man in a photograph, Rahul said, \"He is the brother of my mother.\" How is the man related to Rahul?",
+    "o": [
+     "Paternal uncle",
+     "Cousin",
+     "Maternal uncle",
+     "Nephew"
+    ],
+    "a": 2,
+    "e": "The brother of the mother is the maternal uncle.",
+    "ml": "അമ്മയുടെ ആങ്ങള = maternal uncle (അമ്മാവൻ).",
+    "w": [
+     "Paternal uncle is the brother of the father.",
+     "A cousin is the child of an uncle or aunt.",
+     "",
+     "A nephew is the son of a brother or sister."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: in-laws",
+    "q": "A is the father of B. B is the wife of C. How is A related to C?",
+    "o": [
+     "Father",
+     "Father-in-law",
+     "Brother-in-law",
+     "Uncle"
+    ],
+    "a": 1,
+    "e": "A is the father of the wife of C, so A is the father-in-law of C.",
+    "ml": "ഭാര്യയുടെ അപ്പൻ = father-in-law.",
+    "w": [
+     "A is the father of B, not of C.",
+     "",
+     "A brother-in-law is in the same generation as C.",
+     "An uncle is a brother of a parent."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: grandparents",
+    "q": "Hari is the father of the mother of Ravi. How is Hari related to Ravi?",
+    "o": [
+     "Paternal grandfather",
+     "Maternal uncle",
+     "Father-in-law",
+     "Maternal grandfather"
+    ],
+    "a": 3,
+    "e": "The father of the mother is the maternal grandfather.",
+    "ml": "അമ്മയുടെ അപ്പൻ = maternal grandfather.",
+    "w": [
+     "Paternal grandfather is the father of the father.",
+     "A maternal uncle is the brother of the mother.",
+     "Father-in-law comes through marriage.",
+     ""
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: introducing",
+    "q": "Introducing a man, Priya said, \"He is the only son of the father-in-law of my sister.\" How is the man related to Priya?",
+    "o": [
+     "Brother",
+     "Brother-in-law",
+     "Husband",
+     "Cousin"
+    ],
+    "a": 1,
+    "e": "The father-in-law of her sister is the father of the husband of her sister; his only son is the husband of her sister, so the man is the brother-in-law of Priya.",
+    "ml": "ചേച്ചിയുടെ അമ്മായിയപ്പന്റെ ഒരേയൊരു മകൻ = ചേച്ചിയുടെ ഭർത്താവ് → brother-in-law.",
+    "w": [
+     "A brother would be a son of the father of Priya.",
+     "",
+     "Her own husband would be the son of her own father-in-law.",
+     "A cousin is the child of an uncle or aunt."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: pointing chain",
+    "q": "Pointing to a woman, Abhay said, \"She is the wife of the only son of the father of my father.\" How is the woman related to Abhay?",
+    "o": [
+     "Mother",
+     "Aunt",
+     "Sister-in-law",
+     "Grandmother"
+    ],
+    "a": 0,
+    "e": "The father of my father is my paternal grandfather; his only son is my father; the wife of my father is my mother.",
+    "ml": "അപ്പന്റെ അപ്പന്റെ ഒരേയൊരു മകൻ = അപ്പൻ → അപ്പന്റെ ഭാര്യ = അമ്മ.",
+    "w": [
+     "",
+     "An aunt would be the wife of another son, but there is only one son.",
+     "A sister-in-law is in the same generation as Abhay.",
+     "The grandmother is the wife of the grandfather, not of his son."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: gender not given",
+    "q": "Introducing Sam, Tara said, \"Sam is the child of the only sister of my husband.\" How is Sam related to Tara?",
+    "o": [
+     "Nephew",
+     "Niece",
+     "Cousin",
+     "Cannot be determined"
+    ],
+    "a": 3,
+    "e": "Sam is the child of the sister of her husband, so a nephew or a niece; the word child gives no gender.",
+    "ml": "child = ആണോ പെണ്ണോ പറയുന്നില്ല → nephew or niece → cannot be determined.",
+    "w": [
+     "Nephew only if Sam is male; the question does not say.",
+     "Niece only if Sam is female; the question does not say.",
+     "A cousin is in the same generation as Tara.",
+     ""
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: three generations",
+    "q": "K is the son of L. L is the daughter of M. M is the wife of N. How is M related to K?",
+    "o": [
+     "Paternal grandmother",
+     "Mother",
+     "Maternal grandmother",
+     "Aunt"
+    ],
+    "a": 2,
+    "e": "M is the mother of L, and L is the mother of K, so M is the maternal grandmother of K.",
+    "ml": "K യുടെ അമ്മ L, L ന്റെ അമ്മ M → maternal grandmother.",
+    "w": [
+     "L is a daughter, so she is the mother of K; the side is maternal, not paternal.",
+     "The mother of K is L, not M.",
+     "",
+     "An aunt is a sister of a parent."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: cousin needs no gender",
+    "q": "Pointing to a person, Leena said, \"That person is the only child of the brother of my father.\" How is that person related to Leena?",
+    "o": [
+     "Cousin",
+     "Brother",
+     "Sister",
+     "Cannot be determined"
+    ],
+    "a": 0,
+    "e": "The brother of her father is her paternal uncle; his child is her cousin, whether a boy or a girl.",
+    "ml": "അപ്പന്റെ ആങ്ങളയുടെ മകനോ മകളോ = cousin; ലിംഗം വേണ്ട.",
+    "w": [
+     "",
+     "A brother would be a child of her own father.",
+     "A sister would be a child of her own father.",
+     "Cousin needs no gender, so the answer can be determined."
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: photograph",
+    "q": "Pointing to a girl in a photograph, Manoj said, \"I have no brother or sister, but the mother of this girl is the only daughter-in-law of my mother.\" How is the girl related to Manoj?",
+    "o": [
+     "Niece",
+     "Daughter",
+     "Sister",
+     "Cousin"
+    ],
+    "a": 1,
+    "e": "With no brother, the only daughter-in-law of his mother is the wife of Manoj; the girl is her daughter, so the daughter of Manoj.",
+    "ml": "സഹോദരൻ ഇല്ല → അമ്മയുടെ ഒരേയൊരു മരുമകൾ = സ്വന്തം ഭാര്യ → മകൾ.",
+    "w": [
+     "A niece needs a brother or sister, and Manoj has none.",
+     "",
+     "A sister would be a daughter of the mother of Manoj.",
+     "A cousin needs an uncle or aunt."
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Blood relation: only son",
+    "q": "A man said to a woman, \"Your mother is the wife of the only son of my mother.\" How is the woman related to the man?",
+    "o": [
+     "Sister",
+     "Niece",
+     "Wife",
+     "Daughter"
+    ],
+    "a": 3,
+    "e": "The only son of the mother of the man is the man himself; the woman is the child of his wife, so his daughter.",
+    "ml": "എന്റെ അമ്മയുടെ ഒരേയൊരു മകൻ = ഞാൻ → നിന്റെ അമ്മ എന്റെ ഭാര്യ → മകൾ.",
+    "w": [
+     "A sister would have the mother of the man as her mother.",
+     "A niece is the daughter of a brother or sister.",
+     "Her mother is the wife of the man, so she cannot be the wife.",
+     ""
+    ],
+    "lv": "series"
+   }
   ]
  }
 }
