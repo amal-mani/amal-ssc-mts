@@ -594,7 +594,7 @@ html.easyRead main p,html.easyRead main li{max-width:68ch}
 {
 
 /* phone app: daily data comes from GitHub; last copy is kept for offline use */
-const GH_RAW='https://raw.githubusercontent.com/amal-mani/amal-ssc-mts/main/data/';
+const GH_RAW='https://raw.githubusercontent.com/amal-mani/amal-ssc-mts/toon-test/data/'; /* play-test branch only: never merge this line to main */
 /* the last copy of each data file is kept in the Cache API, not in localStorage, so progress always has room to save */
 const DC='mts-data-v1';
 const cOpen=()=>{try{return window.caches?caches.open(DC):Promise.reject(0)}catch(e){return Promise.reject(0)}};
