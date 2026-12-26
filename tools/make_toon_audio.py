@@ -11,6 +11,11 @@ OUT = os.path.join(ROOT, 'toonaudio')
 os.makedirs(OUT, exist_ok=True)
 have = set(open(sys.argv[1]).read().split()) if len(sys.argv) > 1 and os.path.exists(sys.argv[1]) else set()
 T = json.load(open(os.path.join(ROOT, 'data', 'toons.json'), encoding='utf-8'))['toons']
+# cartoons waiting for their play test (not shown in the app yet) get their voices too
+_next = os.path.join(ROOT, 'data', 'toons_next.json')
+if os.path.exists(_next):
+    for k, v in json.load(open(_next, encoding='utf-8'))['toons'].items():
+        T.setdefault(k, v)
 
 
 async def one(ln):

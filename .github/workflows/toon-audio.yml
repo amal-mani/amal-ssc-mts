@@ -3,7 +3,7 @@ name: Voices for the cartoon lessons
 on:
   push:
     branches: [main]
-    paths: ['data/toons.json', 'tools/make_toon_audio.py', 'tools/toon_names.py', '.github/workflows/toon-audio.yml']
+    paths: ['data/toons.json', 'data/toons_next.json', 'tools/make_toon_audio.py', 'tools/toon_names.py', '.github/workflows/toon-audio.yml']
   workflow_dispatch:
 permissions:
   contents: write

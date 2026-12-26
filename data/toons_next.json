@@ -1,0 +1,2228 @@
+{
+ "updated": "2026-12-26",
+ "toons": {
+  "errorspotting": {
+   "topics": [
+    "Error spotting",
+    "Grammar"
+   ],
+   "title": "ബാബു മെമ്പറുടെ നോട്ടീസ്",
+   "scenes": [
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "unni",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ഉണ്ണീ, ഇത് ഇരുനൂറെണ്ണം അടിക്കണം. വാർഡ് ഏഴിലെ ക്രിസ്മസ് ശുചീകരണത്തിന്റെ നോട്ടീസാ. ഞാൻ തന്നെ ഇംഗ്ലീഷിൽ എഴുതിയതാ!",
+       "act": "happy",
+       "f": "t-13ebe4711486962a.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "മെമ്പറേ, പുതിയ സെക്രട്ടറി ഇംഗ്ലീഷിൽ ഭയങ്കര കണിശക്കാരിയാ. അടിക്കും മുമ്പ് ഒന്ന് വായിച്ചോട്ടെ.",
+       "act": "think",
+       "f": "t-64840848c86fa3d6.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഞാൻ വായിക്കാം. അയ്യോ, ആദ്യത്തെ വരിയിൽ തന്നെ ചോറിൽ കല്ല് കടിച്ച പോലെ ഒരു തോന്നൽ.",
+       "act": "laugh",
+       "f": "t-2419fbbba4a1842e.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "കല്ലോ? എന്റെ ഇംഗ്ലീഷിലോ? പത്തിൽ എനിക്ക് ഇംഗ്ലീഷിന് മുപ്പത്തിയഞ്ച് കിട്ടിയതാ, അറിയാമോ!",
+       "act": "surprised",
+       "f": "t-6edc440f08b73013.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ലീല ടീച്ചറെ കാണിക്കാം. ഓരോ വരിയും പരീക്ഷയിലെ തെറ്റ് കണ്ടുപിടിക്കുന്ന ചോദ്യം പോലെ നോക്കാം.",
+       "act": "talk",
+       "f": "t-c503d3d69945f875.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ടീച്ചറുടെ ചുവന്ന പേന കണ്ടാൽ മെമ്പറുടെ നോട്ടീസ് ക്രിസ്മസ് നക്ഷത്രം പോലെ ചുവന്നു തിളങ്ങും.",
+       "act": "laugh",
+       "f": "t-b8f17a41e6a1d797.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "ഇരിക്ക്, മെമ്പറേ. നാണിക്കണ്ട. കുട്ടാ, നീയും ഇരിക്ക്. നിനക്കും ഇത് വേണം.",
+       "act": "talk",
+       "f": "t-c82ce9b5faa9a667.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "SSC asks it like this. The following sentence has been divided into parts. One of them contains an error. Select the part that contains the error.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Sentence divided into parts",
+        "One part has the error",
+        "Options A, B, C, D = No error"
+       ],
+       "clear": true,
+       "f": "t-2e679342d1cbd3bb.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ആദ്യം വാക്യം മുഴുവൻ അർത്ഥം നോക്കി ഒറ്റത്തവണ വായിക്കണം. ഒരു ഭാഗം മാത്രം നോക്കിയാൽ തെറ്റ് ഒളിച്ചിരിക്കും. എന്നിട്ട് ഏഴ് പരിശോധന, ഒന്നിന് പിറകെ ഒന്ന്.",
+       "act": "think",
+       "f": "t-c91a741cb16fdf4f.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "The seven checks. One, subject and verb agree. Two, tense and time words. Three, pronoun. Four, preposition. Five, article. Six, adjective or adverb. Seven, redundancy, meaning extra words.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "1 Subject-verb  2 Tense",
+        "3 Pronoun  4 Preposition",
+        "5 Article 6 Adj/Adv 7 Redundancy"
+       ],
+       "clear": true,
+       "f": "t-7faedc224e0a165b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഏഴെണ്ണം ഓർത്തിരിക്കാൻ എനിക്ക് ഒരു സൂത്രം വേണം. അപ്പന്റെ ചായക്കടയിൽ നിന്ന് തന്നെ ഒന്ന് ഉണ്ടാക്കാം.",
+       "act": "think",
+       "f": "t-55986b31c68f3690.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Some Tea Please, Papa, And Another Round. One first letter for each check, in the same order.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "Some Tea Please Papa,",
+        "And Another Round",
+        "S T P P A A R"
+       ],
+       "f": "t-4ddc68cd43d5b2e3.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "കൊള്ളാം! ചായയും പഠിത്തവും ഒരുമിച്ച്. പക്ഷേ ഈ ചായയുടെ കാശ് ആര് കൊടുക്കും?",
+       "act": "laugh",
+       "f": "t-0996f8e3fd2cf955.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "അത് കുഞ്ഞപ്പൻ ചേട്ടനോട് ചോദിച്ചാൽ മതി. ഇനി നോട്ടീസിലെ ഒന്നാമത്തെ വാക്യം.",
+       "act": "point",
+       "f": "t-9c15b0b10f156cfb.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "kuttan",
+      "babu"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "Sentence one. Part A, The cost of the new dustbins. Part B, are being met. Part C, by the panchayat. Part D, No error.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "A) The cost of the new dustbins",
+        "B) are being met",
+        "C) by the panchayat  D) No error"
+       ],
+       "clear": true,
+       "f": "t-118fd80b42922ebc.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Easy. Dustbins are. It sounds right. My answer is D, No error.",
+       "en": true,
+       "act": "happy",
+       "f": "t-4449e60eab615c19.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "അവിടെയാണ് കെണി, കുട്ടാ. തൊട്ടടുത്തുള്ള വാക്ക് നോക്കരുത്. ആരുടെ കാര്യമാണ് പറയുന്നത് എന്ന് ആദ്യം ചോദിക്ക്.",
+       "act": "talk",
+       "f": "t-80e08d54f6091298.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Ask, what is being met. Not the dustbins, the cost. The cost is singular, so the verb must be is. Of the new dustbins is only a passenger. Answer B.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "The cost [of the dustbins]",
+        "[are] → is being met",
+        "Answer: B"
+       ],
+       "f": "t-88202c735b5e8bc3.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അപ്പോ വീപ്പകൾ വെറും യാത്രക്കാർ. വണ്ടി ഓടിക്കുന്നത് ചെലവാണ്.",
+       "act": "laugh",
+       "f": "t-d8b287326bd6248a.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Sentence two. Part A, The panchayat. Part B, has received the funds. Part C, two weeks ago. Part D, No error.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "A) The panchayat",
+        "B) has received the funds",
+        "C) two weeks ago  D) No error"
+       ],
+       "clear": true,
+       "f": "t-5414c64d8605c338.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "പണം കിട്ടിയത് സത്യമാ, ടീച്ചറേ. രണ്ടാഴ്ച മുമ്പ്. ഞാൻ തന്നെയാ ഒപ്പിട്ട് വാങ്ങിയത്.",
+       "act": "talk",
+       "f": "t-cc4338c88082079f.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Ago is a past stamp. Ago, yesterday and last week take the simple past, never has or have. The panchayat received the funds two weeks ago. Answer B.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "ago, yesterday, last → past",
+        "[has received] → received",
+        "Answer: B"
+       ],
+       "f": "t-63f459dd9607312c.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോ മുമ്പ് എന്ന വാക്ക് ഒരു മുദ്രയാ. പതിഞ്ഞാൽ പിന്നെ കഴിഞ്ഞുപോയ കാര്യം മാത്രം.",
+       "act": "laugh",
+       "f": "t-1d10dfb574a197bd.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "chinnu",
+      "leela",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "chinnu",
+       "t": "ടീച്ചറേ, ഞങ്ങളും എത്തി. മെമ്പറും കുട്ടനും ചായ എടുക്കാൻ കടയിലേക്ക് ഓടി.",
+       "act": "wave",
+       "f": "t-94cf846563ea377c.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Sentence three. Part A, The secretary has asked. Part B, Unni and I. Part C, to call a meeting. Part D, No error.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "A) The secretary has asked",
+        "B) Unni and I",
+        "C) to call a meeting  D) No error"
+       ],
+       "clear": true,
+       "f": "t-a11986f7448f436e.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Remove the other person and read it again. The secretary has asked I, wrong. After a verb we use the object form, me. Answer B.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Remove Unni: asked [I] ✗",
+        "asked me ✓ → Unni and me",
+        "Answer: B"
+       ],
+       "f": "t-44b60e520e13d38d.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഉണ്ണിയേട്ടനെ മാറ്റിയാൽ തെറ്റ് തെളിയും. പക്ഷേ എന്റെ വാക്യത്തിൽ നിന്ന് ഞാൻ ഒരിക്കലും മാറ്റില്ല, കേട്ടോ.",
+       "act": "happy",
+       "f": "t-abb4aee60b62fd85.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Sentence four. Part A, Every family should bring. Part B, a broom and. Part C, an used sack. Part D, No error.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "A) Every family should bring",
+        "B) a broom and",
+        "C) an used sack  D) No error"
+       ],
+       "clear": true,
+       "f": "t-8589eaf458a638ae.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "This one has no error. U is a vowel, and before a vowel we always write an. So an used sack is correct. My answer is D.",
+       "en": true,
+       "act": "happy",
+       "f": "t-3d41f604b46a6e9a.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ചിന്നൂ, അക്ഷരം നോക്കിയല്ല, ശബ്ദം കേട്ടാണ് തീരുമാനിക്കേണ്ടത്. ഒന്ന് ഉറക്കെ പറഞ്ഞു നോക്ക്.",
+       "act": "talk",
+       "f": "t-4e08baeb69adc98c.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Say it aloud. Used begins with a you sound, a consonant sound, so a used sack, a uniform. But an hour, an honest man, as the h is silent. Answer C.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Sound decides, not the letter",
+        "[an] used → a used, a uniform",
+        "an hour, an honest man → C"
+       ],
+       "f": "t-1795b626b6d09454.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ചിന്നു തെറ്റിയാലും ഭംഗിയായിട്ടാ തെറ്റുന്നത്.",
+       "act": "laugh",
+       "f": "t-2a059f06d47af7df.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഇനി തെറ്റില്ല. ഓരോ വാക്കും ഉറക്കെ പറഞ്ഞ് കേട്ടിട്ടേ ഞാൻ എഴുതൂ.",
+       "act": "happy",
+       "f": "t-ac55af1ff0f177f2.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "leela",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "ഇതാ, ഏഴ് പരിശോധനയ്ക്ക് ഏഴ് ചൂട് ചായ. കാശ് മെമ്പറുടെ കണക്കിൽ.",
+       "act": "happy",
+       "f": "t-4987e3afd1e5cc78.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Sentence five. Part A, The junction will. Part B, look beautifully. Part C, after the drive. Part D, No error.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "A) The junction will",
+        "B) look beautifully",
+        "C) after the drive  D) No error"
+       ],
+       "clear": true,
+       "f": "t-c7ce0718b49aedcc.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ടീച്ചറേ, ഇവിടെ ഭംഗി ആർക്കാ? കവലയ്ക്കോ, അതോ നോക്കുന്നവന്റെ കണ്ണിനോ?",
+       "act": "think",
+       "f": "t-9f4c6926f8fe2b90.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Look here means seem. It is a linking verb, so it takes an adjective, which describes the junction. The junction will look beautiful. Answer B.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "look, seem, smell, taste, feel",
+        "+ adjective, not adverb",
+        "[beautifully] → beautiful: B"
+       ],
+       "f": "t-0e389cf749cf3b9a.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോ കാണാൻ ഭംഗി, മണക്കാൻ സുഖം, രുചിക്കാൻ മധുരം. ഇതിനൊക്കെ ഒരേ നിയമം.",
+       "act": "happy",
+       "f": "t-b34c39b328c11e71.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Two quick checks from the same notice. Prefer takes to, not than. Return already means come back, so return back is redundancy. So is repeat again.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "prefer A [than] B → prefer A to B",
+        "[return back] → return",
+        "repeat again ✗ → repeat"
+       ],
+       "clear": true,
+       "f": "t-7d271054f22a82a9.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "തിരിച്ച് മടങ്ങി വരിക! എന്റെ പറ്റുബുക്കിലെ കടക്കാരെപ്പോലെ. പോയവർ ഒരിക്കലും വരില്ല.",
+       "act": "laugh",
+       "f": "t-28d7152c3d9fb343.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "Last sentence, exam level. Part A, Two hours. Part B, is enough time. Part C, to finish the job. Part D, No error.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "A) Two hours",
+        "B) is enough time",
+        "C) to finish the job  D) No error"
+       ],
+       "clear": true,
+       "f": "t-c11284fc74303826.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഇത് ഞാൻ പിടിച്ചു, ടീച്ചറേ!",
+       "act": "surprised",
+       "f": "t-c44b2126861e6f6e.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Two hours are, so the answer is B. Anyway, every question must have one mistake somewhere.",
+       "en": true,
+       "act": "happy",
+       "f": "t-755afc9fe38dc113.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മെമ്പറേ, ഒറ്റ വാക്യത്തിൽ രണ്ട് കെണിയിലും ഒരുമിച്ച് വീണല്ലോ.",
+       "act": "laugh",
+       "f": "t-a32c22cb6707f3c1.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Two hours here is one lump of time. Time, money and distance as one whole take a singular verb. Two hours is enough.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "time, money, distance as ONE",
+        "→ singular: Two hours is",
+        "Ten kilometres is a long walk"
+       ],
+       "f": "t-652fb3568213e8fa.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "No error is a real answer, but only after all seven checks pass. Here they all pass, so the answer is D, No error.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "All 7 checks pass → D",
+        "Never force an error"
+       ],
+       "clear": true,
+       "f": "t-628477547887eff9.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "മെമ്പർക്ക് ഇന്ന് ഇരട്ടി ഭാഗ്യം. ഒരു കെണി വാങ്ങിയാൽ ഒന്ന് സൗജന്യം!",
+       "act": "laugh",
+       "f": "t-5df7424f42007ee5.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ചിരിച്ചോ, ചിരിച്ചോ. ഇനി എന്റെ നോട്ടീസ് സെക്രട്ടറി വായിച്ചാലും ഒരു തെറ്റും കിട്ടില്ല.",
+       "act": "happy",
+       "f": "t-5faef50683040d62.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "unni",
+      "babu",
+      "leela"
+     ],
+     "lines": [
+      {
+       "who": "unni",
+       "t": "ഇരുനൂറെണ്ണവും അടിച്ചു കഴിഞ്ഞു, മെമ്പറേ. തിരുത്തിയ നോട്ടീസ്. രണ്ട് വരി കേട്ടോ.",
+       "act": "happy",
+       "f": "t-6d898810644ab12d.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "The cost of the new dustbins is being met by the panchayat. Every family should bring a broom and a used sack.",
+       "en": true,
+       "act": "talk",
+       "f": "t-ecf06db5f027a248.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "സെക്രട്ടറി ഇത് വായിക്കുമ്പോൾ ചോദിക്കും, ആരാ എഴുതിയതെന്ന്. ഞാൻ പറയും, ഞാനും എന്റെ ഏഴ് ചായയും!",
+       "act": "laugh",
+       "f": "t-7a60ba0abd2a069a.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Read the whole sentence first. Then run the seven checks, subject verb, tense, pronoun, preposition, article, adjective or adverb, redundancy. Choose No error only when all pass.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Read the whole sentence first",
+        "S T P P A A R: the 7 checks",
+        "All pass → No error (D)"
+       ],
+       "clear": true,
+       "f": "t-3ef5dffe37ddfaa6.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5153,
+   "s": "English"
+  },
+  "fillblanks": {
+   "topics": [
+    "Fill in the blanks",
+    "Cloze test"
+   ],
+   "title": "വിടവിലെ സൂചനയും സൗജന്യ ചായയും",
+   "scenes": [
+    {
+     "bg": "readingroom",
+     "cast": [
+      "mathai",
+      "kuttan",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "mathai",
+       "t": "ശ്രദ്ധിക്ക്! പുതുവർഷ ക്വിസിന് മുമ്പ് ഒരു കളി. ബോർഡിലെ വാചകത്തിലെ വിടവ് ശരിയായി നിറയ്ക്കുന്നവന് കുഞ്ഞപ്പന്റെ കടയിൽ ഒരാഴ്ച സൗജന്യ ചായ!",
+       "act": "wave",
+       "f": "t-8aaa60b4a8f0a701.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "This is how SSC asks it. Select the most appropriate option to fill in the blank.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Select the most appropriate",
+        "option to fill in the blank."
+       ],
+       "clear": true,
+       "f": "t-cb3f399baabbb999.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "She blank in this school since 2015. Options. teaches, is teaching, has been teaching, taught.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "She ____ in this school",
+        "since 2015.",
+        "teaches / is teaching /"
+       ],
+       "clear": true,
+       "f": "t-07e3b2065e0d049a.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Easy, sir. She teaches in this school. It sounds perfect. Teaches, option a.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "has been teaching / taught",
+        "Kuttan: (a) teaches"
+       ],
+       "f": "t-9e6d69821acaf8c7.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "കുട്ടാ, നീ വിടവ് വരെ മാത്രമേ വായിച്ചുള്ളൂ. വാചകം മുഴുവൻ വായിക്ക്. അവസാനം ഒരു സൂചന ഒളിച്ചിരിപ്പുണ്ട്.",
+       "act": "laugh",
+       "f": "t-9d4ae1462ae493e2.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Read the whole sentence. The clue is since 2015. It means she started then and still teaches. So, has been teaching, option c.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "clue: since 2015 → still going on",
+        "(a) teaches ✗",
+        "(c) has been teaching ✓"
+       ],
+       "clear": true,
+       "f": "t-7c82f882e5ff64fb.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "ശരി! ചിന്നുവിന് ഒരു ചായ. കുട്ടാ, ആദ്യത്തെ കെണിയിൽ തന്നെ നീ വീണല്ലോ!",
+       "act": "laugh",
+       "f": "t-91c161adf1e3010d.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "സാറേ, വാചകം തീരും മുമ്പേ ഉത്തരം ചാടിപ്പറയുന്നതാ എന്റെ ശീലം. ചായ കിട്ടാനുള്ള ആർത്തി.",
+       "act": "sad",
+       "f": "t-700c7d921cca4993.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "unni",
+      "chinnu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "unni",
+       "t": "കുട്ടാ, പരീക്ഷാഹാളിൽ ഇതിന് ഒരു വഴിയുണ്ട്. നാല് പടി. ഊഹിച്ച് എഴുതരുത്.",
+       "act": "talk",
+       "f": "t-9594e32f6306283c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Step 1. Read the whole sentence. Step 2. Find the clue words, like since, yesterday or although, and the words just before and after the blank.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "1. Read the whole sentence",
+        "2. Find the clue words"
+       ],
+       "clear": true,
+       "f": "t-e9f846f5feb3efef.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Step 3. Grammar first. Check tense, preposition, article and part of speech. Cut the options that are wrong in grammar.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "3. Grammar: tense, preposition,",
+        "   article, part of speech (POS)"
+       ],
+       "f": "t-120e90f94683310d.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Step 4. Then meaning. From what is left, choose the word that fits the context and its usual partner, the collocation.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "4. Meaning: context + collocation"
+       ],
+       "f": "t-2cd9c8517915deb4.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ആദ്യം വ്യാകരണം കൊണ്ട് വെട്ടിക്കളയണം, പിന്നെ അർത്ഥം നോക്കി എടുക്കണം. അപ്പോഴേക്കും ഒന്നോ രണ്ടോ എണ്ണമേ ബാക്കി കാണൂ.",
+       "act": "happy",
+       "f": "t-232b8a9e2dcb7c63.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "എന്നാ ഒരെണ്ണം കൂടി താ ഉണ്ണിയേട്ടാ. ഇത്തവണ ഞാൻ മുഴുവൻ വായിക്കും, സത്യം.",
+       "act": "think",
+       "f": "t-382e96e80d91891c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "My neighbour is envious blank my success. Options. of, at, with, for.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "My neighbour is envious",
+        "____ my success.",
+        "(a) of (b) at (c) with (d) for"
+       ],
+       "clear": true,
+       "f": "t-1610fb8ad5b71a6c.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "I read it all. The clue is envious. Its partner is of. Envious of my success. Option a.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "envious + of ✓"
+       ],
+       "f": "t-381b5c7b2d14dc24.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Correct. Some words take a fixed preposition. Envious of, afraid of, fond of, interested in, good at, angry with a person.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "envious of, afraid of, fond of",
+        "interested in, good at",
+        "angry with (a person)"
+       ],
+       "clear": true,
+       "f": "t-c53a65285f812ab9.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "joji",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "കടയുടെ പുറകിൽ ഒരു ചായ്പ്പ് പണിയുന്നുണ്ട്. മൂന്ന് മാസമായി, ഇതുവരെ തീർന്നിട്ടില്ല.",
+       "act": "sad",
+       "f": "t-26de9f8743af64a8.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "അത് തന്നെ ചോദ്യമാക്കാം ചേട്ടാ. കുട്ടാ, ഇത്തവണ അർത്ഥമല്ല, വാക്കിന്റെ ഇനമാണ് നോക്കേണ്ടത്.",
+       "act": "talk",
+       "f": "t-72f53937fb741dfb.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "The blank of the new shed has taken three months. Options. construct, constructed, construction, constructive.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "The ____ of the new shed",
+        "has taken three months.",
+        "construct / -ed / -ion / -ive"
+       ],
+       "clear": true,
+       "f": "t-89fe7aa45e04033b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "All four are about building. So how do I choose one.",
+       "en": true,
+       "act": "think",
+       "f": "t-ab83edcbd9e93b9d.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Look at the neighbours of the blank. The is before it, of is after it. Between the and of we need a noun. Construction, option c.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "the ____ of → noun needed",
+        "construction ✓ (noun)"
+       ],
+       "clear": true,
+       "f": "t-930c53a9d70f2b9b.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Payment, kindness and ability are nouns. Careful and famous are adjectives. Quickly is an adverb.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "-tion -ment -ness -ity → noun",
+        "-ive -ful -ous → adjective",
+        "-ly → adverb"
+       ],
+       "clear": true,
+       "f": "t-7cc7e515dc8ddf98.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ഹോ! എന്റെ ചായ്പ്പിന്റെ പണി പരീക്ഷയിലും കയറിക്കൂടി! അതെങ്കിലും വേഗം തീരട്ടെ.",
+       "act": "laugh",
+       "f": "t-90e6460fa202dfad.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "മുന്നിലും പിന്നിലും ഉള്ള വാക്ക് നോക്കിയാൽ ഇനം കിട്ടും. പിടികിട്ടി ജോജിച്ചേട്ടാ!",
+       "act": "happy",
+       "f": "t-ab51dbfa0afd0031.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "shantha",
+      "annie",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "shantha",
+       "t": "ആനി സിസ്റ്ററേ, പനിക്ക് ഡോക്ടർ തന്ന മരുന്നിന്റെ കുറിപ്പാ ഇത്. ഒന്ന് നോക്കാമോ?",
+       "act": "talk",
+       "f": "t-ac6665c5567a28f5.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "നോക്കാം ചേച്ചി. കുട്ടാ, ഇതിൽ നിന്ന് ഒരു ചോദ്യം. ഒരുപോലെ തോന്നുന്ന വാക്കുകളാണ് കെണി.",
+       "act": "wave",
+       "f": "t-0847c2080e4d643b.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "The doctor blank a strong medicine for her fever. Options. prescribed, proscribed, subscribed, described.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "The doctor ____ a strong",
+        "medicine for her fever.",
+        "prescribed  proscribed"
+       ],
+       "clear": true,
+       "f": "t-e398ab1de1945958.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Sister, all four look the same to me.",
+       "en": true,
+       "act": "surprised",
+       "b": [
+        "subscribed  described"
+       ],
+       "f": "t-16ec66596bbef266.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "That is the trap. Prescribe means a doctor orders a medicine. Proscribe means to ban by law.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "prescribe → order a medicine",
+        "proscribe → ban"
+       ],
+       "clear": true,
+       "f": "t-b82b0e1fd39befd7.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Subscribe means to pay regularly for a magazine. Describe means to tell what something is like. So, prescribed, option a.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "subscribe → pay regularly for",
+        "describe → tell what it is like",
+        "prescribed ✓"
+       ],
+       "f": "t-cdcaf9a978e48aaf.mp3"
+      },
+      {
+       "who": "shantha",
+       "t": "ഒരക്ഷരം മാറിയാൽ ഡോക്ടർ മരുന്ന് നിരോധിച്ചു എന്നാകും! എന്നാ എന്റെ പനി മാറിയതുതന്നെ!",
+       "act": "laugh",
+       "f": "t-b3a3620e4320ef9f.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "ഇനി ഒന്ന് കൂടി. ഇതിൽ ഒരു ചെറിയ വാക്കാണ് വഴികാട്ടി.",
+       "act": "talk",
+       "f": "t-cc40147cf5b2d7ae.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Although he was poor, he was always blank and helped everyone. Options. generous, miserly, greedy, selfish.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Although he was poor, he was",
+        "always ____ and helped everyone.",
+        "generous/miserly/greedy/selfish"
+       ],
+       "clear": true,
+       "f": "t-0f08778835ebc0dc.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Although shows a contrast with poor, and helped everyone shows a good quality. So, generous, option a.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "although → contrast with poor",
+        "helped everyone → good quality",
+        "generous ✓"
+       ],
+       "clear": true,
+       "f": "t-002d6a9bf050990f.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Well done. Although, but and yet turn the meaning around. And, so and because keep it the same way.",
+       "en": true,
+       "act": "laugh",
+       "b": [
+        "although, but, yet → opposite",
+        "and, so, because → same way"
+       ],
+       "clear": true,
+       "f": "t-b5012fad8570ca64.mp3"
+      },
+      {
+       "who": "shantha",
+       "t": "കുട്ടൻ നന്നായി പഠിക്കുന്നുണ്ടല്ലോ. ആ ചായ ഇനി നിനക്ക് തന്നെ.",
+       "act": "happy",
+       "f": "t-101a9d02d73479f7.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "unni",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ശുചീകരണ യജ്ഞത്തിന്റെ നോട്ടീസ് സായിപ്പിന്റെ ഭാഷയിലും വേണമെന്ന് പ്രസിഡന്റ്. ഞാൻ എഴുതി, പക്ഷേ മൂന്ന് സ്ഥലം വിട്ടുപോയി.",
+       "act": "talk",
+       "f": "t-b4b71c3cd9f2ebca.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "മെമ്പറേ, ഇതുപോലെ ഒരു ഖണ്ഡിക മുഴുവൻ പരീക്ഷയിലും വരും. അതിനും ഇതേ വഴി.",
+       "act": "talk",
+       "f": "t-994cc30a77fe9f87.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "That is the cloze test, a passage with numbered blanks. First read the whole passage to get its story and its time. Then use the same four steps.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Cloze = passage + numbered blanks",
+        "Read the whole passage first",
+        "Same 4 steps for each blank"
+       ],
+       "clear": true,
+       "f": "t-1ef3c63f55ee5f5e.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Last Sunday we blank 1 a cleaning drive. Despite blank 2 rain, we worked blank 3 dawn till dusk.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Last Sunday we (1)___ a cleaning",
+        "drive. Despite (2)___ rain, we",
+        "worked (3)___ dawn till dusk."
+       ],
+       "clear": true,
+       "f": "t-60307b6d6f6f62ac.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Blank 1. Options. organise, organised, will organise, are organising. Last Sunday is a finished past time, so the simple past, organised.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "(1) last Sunday → organised ✓"
+       ],
+       "f": "t-e384db135e924d4e.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Blank 2. Options. heavy, strong, big, thick. I wrote strong rain. In Malayalam we say a strong rain.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "(2) Babu: strong rain ✗"
+       ],
+       "f": "t-bedabba896e3a16e.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "മെമ്പറേ, മലയാളത്തിൽ ആലോചിച്ച് അതേപടി മൊഴിമാറ്റിയാൽ ഇതാ പറ്റുക. ഓരോ ഭാഷയ്ക്കും സ്വന്തം വാക്കുകൂട്ടുണ്ട്.",
+       "act": "laugh",
+       "f": "t-b5e4a25188327403.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "In English, rain is heavy, not strong. Heavy rain, heavy traffic, but strong wind, strong tea. That is collocation. So, heavy.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "heavy rain ✓  heavy traffic",
+        "strong wind, strong tea"
+       ],
+       "clear": true,
+       "f": "t-adb0872f43775739.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Blank 3. Options. from, since, at, by. Look ahead. Till dusk is already there, and its partner is from. From dawn till dusk. Since needs has or have, like has worked since dawn.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "(3) from ... till ✓",
+        "since → has / have + V3"
+       ],
+       "f": "t-d334918cc179be48.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ചായ കടുപ്പം, മഴ കനം! നോട്ടീസ് ഇനി സായിപ്പ് വായിച്ചാലും ചിരിക്കില്ല!",
+       "act": "laugh",
+       "f": "t-fcb48e21188aafdc.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "leela",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "ഒരാഴ്ചത്തെ സൗജന്യ ചായ ആർക്കാ ടീച്ചറേ? കുട്ടനോ ചിന്നുവിനോ?",
+       "act": "talk",
+       "f": "t-b5794358c6421481.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ആദ്യം കുട്ടൻ വീണു. പക്ഷേ പിന്നെ അവൻ മുഴുവൻ വായിച്ച് സൂചന കണ്ടുപിടിച്ചു. പകുതി ചായ കുട്ടന്, പകുതി ചിന്നുവിന്.",
+       "act": "happy",
+       "f": "t-26b44dfee61889e3.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "പകുതി ചായയും മുഴുവൻ സന്തോഷവും! ടീച്ചറേ, മൂന്ന് കെണിയും ഞാൻ ഓർത്തുവെച്ചു.",
+       "act": "laugh",
+       "f": "t-fe2d54d39587d998.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Trap one, stopping at the blank. Trap two, look alike words. Trap three, translating from Malayalam, like strong rain.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Trap 1: stopping at the blank",
+        "Trap 2: look-alike words",
+        "Trap 3: translating → strong rain"
+       ],
+       "clear": true,
+       "f": "t-b9f8b515da58be8b.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "In one breath. Read it all and find the clue word, fix the grammar first, then pick the meaning that fits the context and the collocation.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Read all → find the clue word",
+        "Grammar: tense, prep, article, POS",
+        "Meaning: context + collocation"
+       ],
+       "clear": true,
+       "f": "t-93de234fd2e71d70.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "കുട്ടാ, ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-dea8962c17ab8f2c.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5058,
+   "s": "English"
+  },
+  "idioms": {
+   "topics": [
+    "Idioms"
+   ],
+   "title": "മെമ്പറുടെ ശൈലി പ്രസംഗം",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "babu",
+      "kunjappan",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "കുഞ്ഞപ്പൻ ചേട്ടാ, നാളെ വാർഡ് സഭയിൽ എന്റെ പ്രസംഗം സായിപ്പിന്റെ ഭാഷയിലാ. പുസ്തകം നോക്കി ശൈലികൾ പഠിച്ചു.",
+       "act": "happy",
+       "f": "t-9df989ce1a19175c.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Dear villagers, the road work will be a piece of cake. I will burn the midnight oil for this ward.",
+       "act": "talk",
+       "b": [
+        "Babu member speech:",
+        "a piece of cake",
+        "burn the midnight oil"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-ac40fabbf1f39c7b.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ആഹാ, മെമ്പർക്ക് ഒരു കഷണം മധുരപലഹാരം വേണം, അല്ലേ? ഇന്നാ, ക്രിസ്മസിന് മിച്ചം വന്നതാ.",
+       "act": "laugh",
+       "f": "t-9f5b13d0af12572d.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അർദ്ധരാത്രി എണ്ണ കത്തിക്കുമെന്ന്! അപ്പോ വാർഡിൽ വൈദ്യുതി പോകുമോ മെമ്പറേ?",
+       "act": "surprised",
+       "f": "t-c5991a98bb579094.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അപ്പനും മകനും കൂടി എന്റെ പ്രസംഗം കൊല്ലും. ശൈലിക്ക് വാക്കിന്റെ അർത്ഥമല്ല, വേറെ അർത്ഥമാ. പക്ഷേ ഏതാണെന്ന് എനിക്കും ഉറപ്പില്ല.",
+       "act": "sad",
+       "f": "t-2fcc1353fb638b26.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "എങ്കിൽ വായനശാലയിൽ ലീല ടീച്ചറുടെ അടുത്ത് ചെല്ല്. കുട്ടാ, നീയും പോ. നിന്റെ പരീക്ഷയ്ക്കും ഇത് വരും.",
+       "act": "point",
+       "f": "t-9967b675144ba87e.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "kuttan",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "എരിതീയിൽ എണ്ണയൊഴിക്കുക എന്ന് പറഞ്ഞാൽ ആരും ശരിക്കും എണ്ണ ഒഴിക്കുന്നില്ലല്ലോ. ശൈലിക്ക് ഒരു ഉറച്ച അർത്ഥമാ.",
+       "act": "point",
+       "f": "t-3c1584b9e10c1498.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "An idiom has a fixed meaning, not the word by word meaning. SSC asks it in three forms: the meaning of the idiom, the idiom in a sentence, or the meaning given, pick the idiom.",
+       "act": "talk",
+       "b": [
+        "Idiom = a fixed meaning",
+        "1. Meaning  2. In a sentence",
+        "3. Meaning given → pick idiom"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-f7cedff872396190.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "പരീക്ഷാഹാളിൽ ഇതിനെ എങ്ങനെ പിടിക്കും ടീച്ചറേ?",
+       "act": "think",
+       "f": "t-e6fe9841237cb3f1.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Method. One, never take the literal meaning. Two, let the sentence tell you: good or bad, real or false. Three, cut the options that only repeat the picture words.",
+       "act": "point",
+       "b": [
+        "1. Never the literal meaning",
+        "2. Use the sentence context",
+        "3. Cut picture-word options"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-8abb313c6b32245a.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Question one. Select the most appropriate meaning of the given idiom. A piece of cake. a, a sweet dish. b, something very costly. c, something very easy. d, a small share.",
+       "act": "talk",
+       "b": [
+        "Q1. A piece of cake",
+        "a) A sweet dish  b) Very costly",
+        "c) Very easy  d) A small share"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-78c3deb9f52da1e1.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇത് എനിക്കറിയാം! അപ്പൻ ഇപ്പോ മെമ്പർക്ക് കൊടുത്തതല്ലേ. ഒന്നാമത്തേത്, മധുരപലഹാരം!",
+       "act": "happy",
+       "f": "t-913c89f6cdd5014d.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അയ്യോ കുട്ടാ, അതാണ് ആദ്യത്തെ കെണി. ശൈലിയിലെ ചിത്രം അതേപടി ഉത്തരത്തിൽ കണ്ടാൽ മിക്കവാറും തെറ്റാ.",
+       "act": "laugh",
+       "f": "t-629bda2d3525bff8.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Trap one, the literal option. Cut it. A piece of cake means something very easy to do. Answer c. For Unni, fixing the printer is a piece of cake.",
+       "act": "point",
+       "b": [
+        "[a) A sweet dish] ✗ literal",
+        "A piece of cake = very easy ✓",
+        "Unni + printer = piece of cake"
+       ],
+       "en": true,
+       "f": "t-4df7b920e1bc40ca.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ശരി, വീണത് ഞാനാ. ഇനി വീഴില്ല.",
+       "act": "sad",
+       "f": "t-ed8c62f045e0358b.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Question two. Once in a blue moon. a, every night. b, on a full moon day. c, very often. d, very rarely.",
+       "act": "talk",
+       "b": [
+        "Q2. Once in a blue moon",
+        "a) Every night  b) Full moon day",
+        "c) Very often  d) Very rarely"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-6b016610e6c3b8ff.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Cut b, the moon picture. c and d are opposites, and it means very rarely. Answer d. Babu member comes to the reading room once in a blue moon.",
+       "act": "laugh",
+       "b": [
+        "cut b → picture word",
+        "c and d are opposites",
+        "blue moon = very rarely ✓"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-f573193f519b1542.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ശരിയാ. രണ്ട് ഉത്തരം നേർവിപരീതമായി വന്നാൽ, ശരി മിക്കവാറും അതിൽ ഒന്നാ. ഏതെന്ന് സന്ദർഭം പറയും.",
+       "act": "point",
+       "f": "t-f7425992d1743a87.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "annie",
+      "unni",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "annie",
+       "t": "ഉണ്ണീ, അമ്മയ്ക്ക് ചെറിയൊരു ജലദോഷം. പേടിക്കാനൊന്നുമില്ല, ഇന്ന് വിശ്രമിച്ചാൽ മതി.",
+       "act": "talk",
+       "f": "t-cb868264fa1ef6f9.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Your mother is a little under the weather. It means feeling slightly ill. It has nothing to do with rain.",
+       "act": "talk",
+       "b": [
+        "Under the weather",
+        "= feeling slightly ill"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-f971730a2e5dc71a.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഹോ, ഞാൻ കുടയും കൊണ്ട് ഓടാൻ ഇരിക്കുകയായിരുന്നു.",
+       "act": "laugh",
+       "f": "t-b84989d453e9cee5.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "നീ രാത്രി രണ്ടു മണി വരെ ഇരുന്ന് പഠിക്കുന്നത് അമ്മ പറഞ്ഞു. അതിനും ഒരു ശൈലിയുണ്ട്.",
+       "act": "point",
+       "f": "t-b014209caef5e86a.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Burn the midnight oil means to work or study late into the night. I burn the midnight oil before every exam.",
+       "act": "happy",
+       "b": [
+        "Burn the midnight oil",
+        "= work or study late at night"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-cdbd61ff4d4c5694.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "A puzzle. Achilles was a Greek hero whose only weak spot was his heel. So Achilles heel means a weak point in a strong person or thing.",
+       "act": "point",
+       "b": [
+        "Achilles heel",
+        "= a weak point in a strong one"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-fccdff78a9ef26d8.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Kuttan is good at maths, but spelling is his Achilles heel.",
+       "act": "talk",
+       "b": [
+        "Kuttan: spelling = Achilles heel"
+       ],
+       "en": true,
+       "f": "t-3b9664a90600d142.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "എന്റെ ദൗർബല്യം നാട്ടുകാരെ അറിയിക്കണോ? എനിക്ക് കരച്ചിൽ വരുന്നു.",
+       "act": "sad",
+       "f": "t-c888d41fe208911c.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "ഒരു തുള്ളി പോലും സത്യമല്ല. ഇതാണ് നമ്മുടെ മുതലക്കണ്ണീർ.",
+       "act": "laugh",
+       "f": "t-6a315287d4b51aec.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Crocodile tears means false sorrow, pretended sadness. Kuttan sheds crocodile tears to escape his homework.",
+       "act": "laugh",
+       "b": [
+        "Crocodile tears",
+        "= false sorrow"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-6b3d24ee79f08011.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "mathai",
+      "babu",
+      "joji"
+     ],
+     "lines": [
+      {
+       "who": "mathai",
+       "t": "മെമ്പറേ! ശൈലി പഠിക്കുകയാണെന്ന് കേട്ടു. എന്നാ ഈ കവലയിൽ വെച്ച് ഒരു ചെറിയ മത്സരം!",
+       "act": "wave",
+       "f": "t-70a015651ba1dcde.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Question three. Select the most appropriate meaning of the idiom in the sentence. Babu member reached the meeting at the eleventh hour.",
+       "act": "point",
+       "b": [
+        "Q3. reached the meeting",
+        "[at the eleventh hour]"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-5db69842834bb2c0.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "a, at eleven in the morning. b, very early. c, after the meeting was over. d, at the last moment.",
+       "act": "talk",
+       "b": [
+        "a) At 11 a.m.  b) Very early",
+        "c) After it was over",
+        "d) At the last moment"
+       ],
+       "en": true,
+       "f": "t-2105f7b1e0256848.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അത് എനിക്കറിയാം മാഷേ. യോഗം എന്നും പതിനൊന്ന് മണിക്കാ. ഒന്നാമത്തേത്!",
+       "act": "happy",
+       "f": "t-dcf517b2ab2e4174.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "മെമ്പറേ, ഞാനും പണ്ട് ഇതിൽ വീണതാ. ശൈലിയിലെ സംഖ്യ ഘടികാരത്തിലെ സമയമല്ല.",
+       "act": "talk",
+       "f": "t-f16590100d54bbf5.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Trap two, the number trap. It is not a clock time. At the eleventh hour means at the last possible moment. Answer d.",
+       "act": "point",
+       "b": [
+        "[a) At 11 a.m.] ✗ number trap",
+        "eleventh hour = last moment ✓"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-6b7261d472f0050c.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Kuttan finished his record book at the eleventh hour.",
+       "act": "laugh",
+       "b": [
+        "Kuttan: record book",
+        "done at the eleventh hour"
+       ],
+       "en": true,
+       "f": "t-cdec789ecb7c7500.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Question four, exam level. The news of the fund cut came as a bolt from the blue. a, a flash of lightning. b, a complete surprise. c, a planned event. d, a blue letter.",
+       "act": "talk",
+       "b": [
+        "Q4. [a bolt from the blue]",
+        "a) Lightning  b) Complete surprise",
+        "c) Planned event  d) Blue letter"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-c300b79dfa9be34e.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Cut a and d, the picture words. The news was not planned, so cut c. It means a sudden, unexpected event, usually a shock. Answer b.",
+       "act": "think",
+       "b": [
+        "cut a, d → picture words",
+        "not planned → cut c",
+        "bolt from the blue = shock ✓"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-b1e5f2b86e26e44c.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഹഹ, ഇപ്പോ ഞാൻ പഠിച്ചു മാഷേ! അയ്യോ, ആ മൂരിക്കുട്ടൻ കയറും പൊട്ടിച്ച് ഇങ്ങോട്ട് വരുന്നു! ഞാൻ പോകുവാ!",
+       "act": "surprised",
+       "f": "t-57b69353e08c25ab.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Show the white feather means to show cowardice. Babu member showed the white feather when the young bull came near.",
+       "act": "laugh",
+       "b": [
+        "Show the white feather",
+        "= show cowardice"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-457f01d537c0def4.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "joji",
+      "chinnu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "chinnu",
+       "t": "ജോജീ, മത്സരങ്ങൾ ജയിച്ചവനല്ലേ നീ. അർത്ഥം തന്നിട്ട് ശൈലി ചോദിക്കുന്ന ചോദ്യം നീ ഇട്ടുതാ.",
+       "act": "talk",
+       "f": "t-4327f6f339ac4aad.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Question five. Which of the following idioms given in the alternatives has the meaning: to end a quarrel and become friends again?",
+       "act": "point",
+       "b": [
+        "Q5. end a quarrel, be friends",
+        "a) Throw down the gauntlet",
+        "b) Bury the hatchet"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-cc4d1ed852e27420.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "a, throw down the gauntlet. b, bury the hatchet. c, turn a deaf ear. d, show the white feather.",
+       "act": "talk",
+       "b": [
+        "c) Turn a deaf ear",
+        "d) Show the white feather"
+       ],
+       "en": true,
+       "f": "t-cbca516469df7afe.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "A hatchet is a small axe. Bury it, and the fight is over. Answer b, bury the hatchet.",
+       "act": "happy",
+       "b": [
+        "hatchet = small axe",
+        "Bury the hatchet ✓"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-dd533e730933973e.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Trap three, the opposite idiom. A gauntlet is a glove thrown down as a challenge. Throw down the gauntlet means to challenge someone. I once lost a quiz on this.",
+       "act": "point",
+       "b": [
+        "[Throw down the gauntlet] ✗",
+        "= to challenge someone",
+        "opposite of bury the hatchet"
+       ],
+       "en": true,
+       "f": "t-201a442b81a6b342.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "After a cricket fight, Kuttan and his friend buried the hatchet. Joji threw down the gauntlet for a carrom match.",
+       "act": "laugh",
+       "b": [
+        "Kuttan and friend: buried hatchet",
+        "Joji: threw down the gauntlet"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-2b48b5dc1057011a.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Turn a deaf ear means to refuse to listen. When my mother calls me to study, I turn a deaf ear.",
+       "act": "laugh",
+       "b": [
+        "Turn a deaf ear",
+        "= refuse to listen"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-0804c8e8aa71dc0e.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അത് നീ തന്നെ സമ്മതിച്ചല്ലോ. അമ്മച്ചിയോട് ഞാൻ പറഞ്ഞുകൊടുക്കും.",
+       "act": "laugh",
+       "f": "t-ab2d54c4ee18d2ae.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "മെമ്പറേ, ഇനി ആ പ്രസംഗം ഒന്നുകൂടി കേൾക്കട്ടെ. ഇത്തവണ ശരിയായി.",
+       "act": "happy",
+       "f": "t-ff1a1340e86bc407.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Dear villagers, I do not visit you once in a blue moon. The road work will not be a piece of cake, but I will not show the white feather.",
+       "act": "talk",
+       "b": [
+        "once in a blue moon ✓",
+        "not a piece of cake ✓",
+        "not show the white feather ✓"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-690cd92cc2bb7bc3.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇത്തവണ അപ്പൻ മധുരം കൊണ്ടുവരില്ല മെമ്പറേ. അർത്ഥം എല്ലാർക്കും മനസ്സിലാകും.",
+       "act": "laugh",
+       "f": "t-fa0a2eedeb8e7e0f.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Remember in one breath. Never the literal meaning. Let the sentence decide. Cut the picture words and the number trap. Watch for the opposite idiom.",
+       "act": "point",
+       "b": [
+        "1. Never the literal meaning",
+        "2. The sentence decides",
+        "3. Cut picture, number, opposite"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-d7c64da8bf124c08.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "കുട്ടാ, മെമ്പറേ, ഇനി നിങ്ങൾ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-1033ee85503548e5.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5168,
+   "s": "English"
+  },
+  "synonyms": {
+   "topics": [
+    "Synonyms",
+    "Antonyms",
+    "Vocabulary"
+   ],
+   "title": "ഗ്യാസ് കുറ്റിയും പഞ്ചായത്തിന്റെ കത്തും",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "babu",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "മെമ്പറേ, പുതിയ ഗ്യാസ് കുറ്റി വന്നു. പുറത്ത് ചുവന്ന അക്ഷരത്തിൽ ഒരു ഇംഗ്ലീഷ് വാക്ക്. ഒന്ന് വായിക്ക്.",
+       "act": "think",
+       "f": "t-872e60e876380200.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Inflammable. In means not, so it will not catch fire. A very safe cylinder.",
+       "act": "point",
+       "b": [
+        "INFLAMMABLE",
+        "in = not  →  will not burn?"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-cf9126110176884c.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അടുപ്പിന്റെ തൊട്ടടുത്ത് വെച്ചോ ചേട്ടാ. ഞാൻ ഒരു ബീഡി കത്തിക്കട്ടെ.",
+       "act": "happy",
+       "f": "t-3b59e19cbb174079.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അയ്യോ മെമ്പറേ, തീപ്പെട്ടി താഴെ വെക്ക്! അർത്ഥം നേരെ തിരിച്ചാ.",
+       "act": "surprised",
+       "f": "t-a78f3daa709b9e81.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Inflammable means it catches fire easily, the same as flammable. The opposite is non flammable.",
+       "act": "point",
+       "b": [
+        "Inflammable = catches fire easily",
+        "Inflammable = Flammable",
+        "Opposite: Non-flammable"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-fb94960469db441e.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ദൈവമേ! ഒരു വാക്ക് തെറ്റിയിരുന്നെങ്കിൽ എന്റെ ചായക്കട ആകാശത്ത് പോയേനെ!",
+       "act": "laugh",
+       "f": "t-cfd21eed067bcbeb.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "കരോൾ സംഘത്തിന് വെറുതെ ചായ കൊടുത്തതിന് പഞ്ചായത്തിന്റെ ഒരു ഇംഗ്ലീഷ് കത്തുണ്ട് ചേട്ടാ. കേൾക്ക്.",
+       "act": "talk",
+       "f": "t-9cca1c479321d56c.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Mister Kunjappan is a benevolent man.",
+       "act": "point",
+       "b": [
+        "Kunjappan is a benevolent man."
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-2e800e62ba0ea130.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ആ നീണ്ട വാക്ക് എന്നെ ചീത്ത വിളിച്ചതാണോ? കത്തുമായി ചിന്നുവിന്റെ കൂടെ പോയി ഉണ്ണിയോട് ചോദിക്ക്.",
+       "act": "sad",
+       "f": "t-705f1bb2f469e429.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "unni",
+      "chinnu",
+      "babu"
+     ],
+     "lines": [
+      {
+       "who": "unni",
+       "t": "അറിയാത്ത വാക്ക് കണ്ടാൽ പേടിക്കണ്ട മെമ്പറേ. അതിനെ കഷണങ്ങളാക്കി വേര് നോക്കണം.",
+       "act": "talk",
+       "f": "t-0da61d9aa9681d40.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Bene means good, as in benefit. Mal means bad, as in malpractice. So benevolent means kind and generous, wishing good to others.",
+       "act": "point",
+       "b": [
+        "bene = good: benefit",
+        "mal = bad: malpractice",
+        "Benevolent = kind, wishing good"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-a341ce4d34572429.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഹാവൂ! നല്ല വാക്കാ. കുഞ്ഞപ്പൻ ചേട്ടൻ ഒരാഴ്ച ചിരിക്കും.",
+       "act": "happy",
+       "f": "t-21c4c05303a2e290.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Its opposite is malevolent, wishing harm to others. SSC asks it like this.",
+       "act": "talk",
+       "b": [
+        "Malevolent = wishing harm"
+       ],
+       "en": true,
+       "f": "t-a8750a99cf49e128.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Select the most appropriate antonym of the given word. Benevolent. A, Generous. B, Malevolent. C, Charitable. D, Humble.",
+       "act": "point",
+       "b": [
+        "ANTONYM of: Benevolent",
+        "A Generous  B Malevolent",
+        "C Charitable  D Humble"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-c9807f71fae7b200.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ആദ്യം നോക്ക്, പര്യായമാണോ വിപരീതമാണോ ചോദിച്ചത്. എന്നിട്ട് ഉത്തരങ്ങൾ കാണും മുമ്പ് മനസ്സിൽ സ്വന്തം ഉത്തരം ഉണ്ടാക്ക്.",
+       "act": "point",
+       "f": "t-d81d17fc270a31d2.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Generous and charitable are synonyms, so they are traps. Humble is unrelated. The answer is B, Malevolent.",
+       "act": "talk",
+       "b": [
+        "Generous, Charitable = synonyms ✗",
+        "Humble = unrelated ✗",
+        "Answer: B Malevolent ✓"
+       ],
+       "en": true,
+       "f": "t-86780c5ba0690481.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "എന്റെ അടുത്ത പ്രസംഗത്തിലും ഒരു വലിയ ഇംഗ്ലീഷ് വാക്കുണ്ട്. കേട്ടോ.",
+       "act": "happy",
+       "f": "t-ec562ee413e61340.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "I am the most infamous member of this panchayat.",
+       "act": "laugh",
+       "b": [
+        "I am the most [infamous] member"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-6c0d62581a14c7cc.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അയ്യോ, അത് പറഞ്ഞാൽ നാട്ടുകാർ മെമ്പറെ ഓടിക്കും!",
+       "act": "laugh",
+       "f": "t-2acaf8640979833e.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Infamous does not mean very famous. It means well known for something bad, that is, notorious.",
+       "act": "point",
+       "b": [
+        "Infamous = known for bad deeds",
+        "Infamous = Notorious"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-cc11c834de2bc455.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "So in does not always mean not. Read the whole word, not just the first two letters.",
+       "act": "talk",
+       "b": [
+        "in- is NOT always not",
+        "Inflammable = burns easily",
+        "Infamous = notorious"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-1d35bbf9990a0470.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ദൈവമേ! ആ വാക്ക് പ്രസംഗത്തിൽ പറഞ്ഞിരുന്നെങ്കിൽ അടുത്ത തിരഞ്ഞെടുപ്പിൽ എന്റെ കാര്യം തീർന്നേനെ!",
+       "act": "surprised",
+       "f": "t-d0ccd6ec713a569c.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "mathai",
+      "joji",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "mathai",
+       "t": "എല്ലാരും ഇരിക്ക്! വാക്കുകളുടെ ചോദ്യമത്സരം! ജയിക്കുന്നവന് നാല് പഴംപൊരി!",
+       "act": "wave",
+       "f": "t-d186387e70b8b203.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Question one. Select the most appropriate synonym of the given word. Abundant. A, Scarce. B, Plentiful. C, Rare. D, Empty.",
+       "act": "point",
+       "b": [
+        "SYNONYM of: Abundant",
+        "A Scarce  B Plentiful",
+        "C Rare  D Empty"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-5bb637cbd86ce975.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇത് എനിക്കറിയാം സാറേ! നമ്മുടെ പറമ്പിലെ ചക്ക പോലെ. എണ്ണിയാൽ തീരില്ല.",
+       "act": "happy",
+       "f": "t-c62facfebb7222c7.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Abundant means more than enough. Scarce and rare are opposite. The answer is B, Plentiful.",
+       "act": "point",
+       "b": [
+        "Abundant = more than enough",
+        "Answer: B Plentiful ✓",
+        "Scarce, Rare = opposite ✗"
+       ],
+       "en": true,
+       "f": "t-7eec7f530d112611.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "കൊള്ളാം! ഇനി ജോജിക്ക്. പഴയ ജേതാവാ!",
+       "act": "laugh",
+       "f": "t-ef30787480928132.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Question two. Select the most appropriate antonym of the given word. Frugal. A, Thrifty. B, Economical. C, Extravagant. D, Careful.",
+       "act": "point",
+       "b": [
+        "ANTONYM of: Frugal",
+        "A Thrifty  B Economical",
+        "C Extravagant  D Careful"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-2f084092ecafe178.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "ഇതുപോലൊരു ചോദ്യത്തിലാ ഞാൻ പണ്ട് തോറ്റത്. ചോദ്യത്തിലെ ഒരു വാക്ക് വായിച്ചില്ല.",
+       "act": "think",
+       "f": "t-ed249b0d25be2017.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Frugal means careful with money. I saw Thrifty, which means the same, and chose it. But the question asked for the antonym.",
+       "act": "sad",
+       "b": [
+        "Frugal = careful with money",
+        "Thrifty = synonym ✗"
+       ],
+       "en": true,
+       "f": "t-e0316252d365b622.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Read the instruction word first. The answer is C, Extravagant, which means spending too much.",
+       "act": "point",
+       "b": [
+        "Read: SYNONYM or ANTONYM?",
+        "Answer: C Extravagant ✓",
+        "Extravagant = spends too much"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-a9c6af6305476033.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "അതാണ് കെണി! ഒരേ അർത്ഥമുള്ള രണ്ട് വാക്ക് കണ്ടാൽ രണ്ടും വെട്ടാം. രണ്ട് ഉത്തരം ശരിയാവില്ലല്ലോ!",
+       "act": "point",
+       "f": "t-12a4129e11b34c55.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "പഴംപൊരി ജോജിച്ചേട്ടന് തന്നെ. പക്ഷേ ഒരു കഷണം എനിക്കും വേണം.",
+       "act": "laugh",
+       "f": "t-8b2ca6cfc570279f.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "annie",
+      "shantha",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "annie",
+       "t": "കുട്ടാ, നായ കടിച്ച ഒരാളുടെ ചീട്ടിൽ കണ്ട വാക്കാ. വേര് നോക്കി അർത്ഥം പറ.",
+       "act": "talk",
+       "f": "t-62e74a34529dc18d.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Hydrophobia. Hydro means water, phobia means fear. So it means an extreme fear of water. It is also an old name for rabies.",
+       "act": "point",
+       "b": [
+        "hydro = water",
+        "phobia = fear",
+        "Hydrophobia = fear of water"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-bd8766a03bc0c19e.mp3"
+      },
+      {
+       "who": "shantha",
+       "t": "അതുകൊണ്ടാ നായ കടിച്ചാൽ ഉടനെ കുത്തിവെപ്പ് എടുക്കണം എന്ന് പറയുന്നത്.",
+       "act": "talk",
+       "f": "t-40d176ced8a6657b.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "ഇനി അടിവരയിട്ട വാക്കിന്റെ വിപരീതം. സൂക്ഷിച്ച്.",
+       "act": "point",
+       "f": "t-db206722dc446201.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Select the most appropriate antonym of the underlined word. The soldier got a medal for his valour. A, Bravery. B, Cowardly. C, Cowardice. D, Courage.",
+       "act": "talk",
+       "b": [
+        "ANTONYM: medal for his [valour]",
+        "A Bravery  B Cowardly",
+        "C Cowardice  D Courage"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-4140918803c5929b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Valour means bravery, opposite coward. So B, Cowardly.",
+       "act": "happy",
+       "b": [
+        "Kuttan: B Cowardly ✗"
+       ],
+       "en": true,
+       "f": "t-4dd43075d0f1bc5c.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "അടുത്തെത്തി, പക്ഷേ വീണു. അത് ഒരു കാര്യത്തിന്റെ പേരാണോ ഗുണമാണോ എന്ന് നോക്കിയോ?",
+       "act": "laugh",
+       "f": "t-ca9ac3878acfdd0b.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Valour is a noun meaning great courage. Cowardly is an adjective. A noun needs a noun, so the answer is C, Cowardice.",
+       "act": "point",
+       "b": [
+        "valour = noun",
+        "cowardly = adjective ✗",
+        "Answer: C Cowardice ✓"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-4d4fd330129f78bd.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Bravery and courage are synonyms, so strike them out too.",
+       "act": "talk",
+       "b": [
+        "Bravery, Courage = synonyms ✗"
+       ],
+       "en": true,
+       "f": "t-881151647153e10c.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "പേരിന് പേര്, ഗുണത്തിന് ഗുണം. ഇനി ഞാൻ വീഴില്ല!",
+       "act": "laugh",
+       "f": "t-66bfe12f436d915a.mp3"
+      },
+      {
+       "who": "shantha",
+       "t": "എന്നാ രണ്ടാളും വാ, ഒരു കട്ടൻ ചായ കുടിച്ചിട്ട് പോകാം.",
+       "act": "happy",
+       "f": "t-3dd06971433ecc74.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "leela",
+      "unni",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "ഇന്ന് മുഴുവൻ വാക്കുകളുടെ കളിയാണെന്ന് കേട്ടു. പരീക്ഷയിൽ മിക്കപ്പോഴും വാക്ക് ഒരു വാചകത്തിനകത്താ വരുന്നത്. അപ്പോ വഴി വേറെയാ.",
+       "act": "talk",
+       "f": "t-3e0ff37131689d6e.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Read the full sentence, guess the sense, then match an option to that sense.",
+       "act": "point",
+       "b": [
+        "1. Read the full sentence",
+        "2. Guess the sense",
+        "3. Match an option to it"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-ee4abc1545685906.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Select the most appropriate synonym of the underlined word. Unni gave a candid reply to the officer. A, Frank. B, Shy. C, Rude. D, Secret.",
+       "act": "point",
+       "b": [
+        "SYNONYM: a [candid] reply",
+        "A Frank  B Shy",
+        "C Rude  D Secret"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-ef28037e5a8b71e9.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Candid means frank and honest. Rude is a trap, frank is not rude. The answer is A, Frank.",
+       "act": "talk",
+       "b": [
+        "Candid = frank and honest",
+        "Rude = trap ✗",
+        "Answer: A Frank ✓"
+       ],
+       "en": true,
+       "f": "t-2c48a1ea3e3301d9.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഉണ്ണിയേട്ടൻ അങ്ങനെയാ. മനസ്സിലുള്ളത് നേരെ പറയും. ചിലപ്പോ കൂടുതലും.",
+       "act": "laugh",
+       "f": "t-8042c5197d107dd3.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Select the most appropriate antonym of the underlined word. The two families reached an amicable settlement. A, Friendly. B, Peaceful. C, Hostile. D, Legal.",
+       "act": "point",
+       "b": [
+        "ANTONYM: an [amicable] settlement",
+        "A Friendly  B Peaceful",
+        "C Hostile  D Legal"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-a8a4fdb702df3213.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Amicable means friendly. Friendly and peaceful are synonyms. Legal is unrelated. The answer is C, Hostile.",
+       "act": "happy",
+       "b": [
+        "Amicable = friendly",
+        "Friendly, Peaceful = synonyms ✗",
+        "Answer: C Hostile ✓"
+       ],
+       "en": true,
+       "f": "t-4cf162ea79fd710f.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മിടുക്കി. ദിവസവും പത്ത് വാക്ക് ഒരു വാചകത്തോടൊപ്പം പഠിക്കണം. വാക്ക് മാത്രം കാണാതെ പഠിച്ചാൽ പെട്ടെന്ന് മറക്കും.",
+       "act": "point",
+       "f": "t-6db868165c2287ed.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Diligent means hard working and careful. Its opposite is lazy.",
+       "act": "talk",
+       "b": [
+        "Diligent = hard-working, careful",
+        "Opposite: Lazy"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-edd587cf067aca6f.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "അതിന്റെ വിപരീതത്തിന് കുട്ടന്റെ പടം വെക്കാം ടീച്ചറേ!",
+       "act": "laugh",
+       "f": "t-f0e3c8ee884150d2.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "babu",
+      "leela"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ചേട്ടാ, കത്തിൽ ചീത്തയില്ല. ചേട്ടൻ നല്ല മനസ്സുള്ളവനാണെന്നാ.",
+       "act": "happy",
+       "f": "t-e3cc9f9e3e7f5111.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "അത് എനിക്ക് പണ്ടേ അറിയാം മെമ്പറേ. ഗ്യാസ് കുറ്റി അടുപ്പിൽ നിന്ന് മാറ്റി വെച്ചു. ഇന്നത്തെ ചായ എന്റെ വക!",
+       "act": "laugh",
+       "f": "t-cf04a96d3c1217ad.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ആ കത്തിലെ വാക്ക് ചേട്ടന് നന്നായി ചേരും. ഇനി എല്ലാരും ഒറ്റ ശ്വാസത്തിൽ ഓർത്തോ.",
+       "act": "happy",
+       "f": "t-34e2c42f2033a02d.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Remember in one breath. Read synonym or antonym first, guess the sense, strike out the wrong part of speech and the wrong sense, use roots like bene, mal and phobia, and in is not always not.",
+       "act": "point",
+       "b": [
+        "1 SYNONYM or ANTONYM? Sense first",
+        "2 Cut wrong part of speech/sense",
+        "3 bene good, mal bad, phobia fear"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-6c297d5ae7461f40.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5023,
+   "s": "English"
+  }
+ }
+}
