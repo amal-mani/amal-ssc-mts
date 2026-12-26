@@ -4033,7 +4033,7 @@ const TCBOARD=`<rect x="770" y="50" width="480" height="420" rx="14" fill="#1f3d
 let TP=null;
 function toonPlay(slug,onDone){const T=TOON&&TOON[slug];if(!T)return false;try{LS&&LS.playing&&lsCmd&&lsCmd('pause')}catch(e){}
   const L=[];T.scenes.forEach((s,si)=>s.lines.forEach(l=>L.push(Object.assign({si},l))));
-  let box=$('toonRun');if(box)box.remove();box=document.createElement('div');box.id='toonRun';box.className='mcOverlay';box.style.padding='8px';document.body.appendChild(box);
+  let box=$('toonRun');if(box)box.remove();box=document.createElement('div');box.id='toonRun';box.className='mcOverlay';box.style.padding='8px';box.style.background='#0b0f19f7';document.body.appendChild(box);
   box.innerHTML=`<div class="toonWrap"><div class="row" style="justify-content:space-between;align-items:center;gap:8px"><b class="small" style="color:#fff">🎬 ${esc(T.title)}</b><button class="btn ghost" type="button" id="tnX" style="padding:6px 12px">✕</button></div>
    <svg id="tnStage" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(T.title)}"><g id="tnBg"></g>${TCBOARD}<g id="tnBoard"></g><g id="tnCast"></g></svg>
    <div id="tnSub" class="toonSub"></div><div class="toonBar"><span id="tnProg"></span></div>

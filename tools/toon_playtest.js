@@ -27,7 +27,7 @@ async function page() {
   const cmd = (method, params = {}) => new Promise(r => { const n = ++id; wait[n] = r; ws.send(JSON.stringify({ id: n, method, params })); });
   const ev = async (expression, gesture) => { const r = await cmd('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true, userGesture: !!gesture }); return r.result && r.result.result ? r.result.result.value : undefined; };
   let shot = 0;
-  const snap = async name => { const r = await cmd('Page.captureScreenshot', { format: 'png' }); if (r.result) fs.writeFileSync(`${OUT}/${String(++shot).padStart(2, '0')}-${name}.png`, Buffer.from(r.result.data, 'base64')); };
+  const snap = async name => { const r = await cmd('Page.captureScreenshot', { format: 'png' }); if (r.result) fs.writeFileSync(`${OUT}/${require('path').basename(OUT)}-${String(++shot).padStart(2, '0')}-${name}.png`, Buffer.from(r.result.data, 'base64')); };
   await cmd('Runtime.enable'); await cmd('Page.enable');
   let ready = false;
   for (let k = 0; k < 60 && !ready; k++) { ready = await ev(`!!(window.mtsToonTest&&mtsToonTest.has(${JSON.stringify(SLUG)}))`); if (!ready) await sleep(2000); }
@@ -46,6 +46,6 @@ async function page() {
   const q = await ev('mtsToonTest.q()') || {}; await snap('questions');
   const res = { slug: SLUG, lines: s.lines, played: s.play, ended: s.end, audio_errors: s.err, fallback_voice: s.fb, reached_end: !!s.done, questions: q.n, topic_doctor: q.fix, go, minutes: Math.round((Date.now() - t0) / 6000) / 10, page_errors: errs.slice(0, 10) };
   const pass = res.reached_end && res.played === res.lines && res.ended === res.lines && !res.audio_errors && !res.fallback_voice && res.questions === 10 && res.topic_doctor && !errs.length;
-  res.pass = pass; log(JSON.stringify(res)); fs.writeFileSync(`${OUT}/result.json`, JSON.stringify(res, null, 1));
+  res.pass = pass; log(JSON.stringify(res)); fs.writeFileSync(`${OUT}/${require('path').basename(OUT)}-result.json`, JSON.stringify(res, null, 1));
   ws.close(); process.exit(pass ? 0 : 1);
 })().catch(e => { log('FAIL: ' + e.message); process.exit(1); });

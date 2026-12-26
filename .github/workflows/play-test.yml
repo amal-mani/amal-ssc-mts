@@ -11,7 +11,7 @@ on:
         required: false
         default: ''
 permissions:
-  contents: read
+  contents: write
 jobs:
   list:
     runs-on: ubuntu-latest
@@ -19,6 +19,9 @@ jobs:
       slugs: ${{ steps.l.outputs.slugs }}
     steps:
       - uses: actions/checkout@v5
+      - name: Release for the test pictures
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release view playtest -R ${{ github.repository }} >/dev/null 2>&1 || gh release create playtest -R ${{ github.repository }} --prerelease --title "Cartoon play test pictures" --notes "Screenshots from the cartoon play test on the phone app and the Windows app."
       - id: l
         run: |
           if [ -n "${{ github.event.inputs.slugs }}" ]; then echo 'slugs=${{ github.event.inputs.slugs }}' >> $GITHUB_OUTPUT
@@ -79,6 +82,10 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
           script: bash tools/playtest_android.sh apk/app-debug.apk ${{ matrix.slug }} playtest/phone-${{ matrix.slug }}
       - if: always()
+        shell: bash
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release upload playtest -R ${{ github.repository }} --clobber playtest/*/*.png playtest/*/*-result.json 2>&1 | tail -2 || true
+      - if: always()
         uses: actions/upload-artifact@v4
         with:
           name: phone-${{ matrix.slug }}
@@ -104,10 +111,21 @@ jobs:
           Start-Sleep -Seconds 5
           Get-Process -Name 'MTS Study' -ErrorAction SilentlyContinue | Stop-Process -Force
           Start-Sleep -Seconds 3
-          $app = Join-Path $env:LOCALAPPDATA 'Programs\MTS Study\MTS Study.exe'
-          if (-not (Test-Path $app)) { Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter '*.exe' | Select-Object -First 20 FullName; throw 'app not installed' }
+          $app = $null
+          for ($k = 0; $k -lt 45 -and -not $app; $k++) {
+            $app = Get-ChildItem "$env:LOCALAPPDATA\Programs", "$env:ProgramFiles" -Recurse -Filter 'MTS Study.exe' -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName
+            if (-not $app) { Start-Sleep -Seconds 2 }
+          }
+          if (-not $app) { Write-Host (Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter '*.exe' -ErrorAction SilentlyContinue | Out-String); throw 'app not installed' }
+          Write-Host "installed: $app"
+          Get-Process -Name 'MTS Study' -ErrorAction SilentlyContinue | Stop-Process -Force
+          Start-Sleep -Seconds 2
           Start-Process -FilePath $app -ArgumentList '--remote-debugging-port=9222'
           node tools/toon_playtest.js http://127.0.0.1:9222 ${{ matrix.slug }} playtest/windows-${{ matrix.slug }}
+      - if: always()
+        shell: bash
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release upload playtest -R ${{ github.repository }} --clobber playtest/*/*.png playtest/*/*-result.json 2>&1 | tail -2 || true
       - if: always()
         uses: actions/upload-artifact@v4
         with:
