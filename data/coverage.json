@@ -13404,6 +13404,2140 @@
     "final scores 32, 31, 29",
     "ചിന്നു മുപ്പത്തിരണ്ട്! ഉണ്ണി മുപ്പത്തിയൊന്ന്!"
    ]
+  ],
+  "Reasoning12": [
+   [
+    "chapter opening",
+    "അധ്യായം നാൽപ്പത്തിരണ്ട്: ചക്കമരത്തിന്റെ വഴി"
+   ],
+   [
+    "story: Chinnu leaves the trophy",
+    "ചിന്നു ട്രോഫി ലീല ടീച്ചറെ ഏൽപ്പിച്ചു"
+   ],
+   [
+    "story: night visit allowed",
+    "ഇന്ന് രാത്രി തന്നെ വന്നോളൂ"
+   ],
+   [
+    "story: Raghavan asks the others out",
+    "ബാക്കി എല്ലാവരും ഒന്ന് പുറത്ത് നിൽക്കണം"
+   ],
+   [
+    "story: he buried a tin box",
+    "ഞാൻ ഒരു ചെറിയ തകരപ്പെട്ടി കുഴിച്ചിട്ടു"
+   ],
+   [
+    "story: under the old jackfruit tree",
+    "പഴയ പ്ലാവിന്റെ ചുവട്ടിൽ. ശാന്തയ്ക്കുള്ളതാ"
+   ],
+   [
+    "story: the box will tell",
+    "പെട്ടി പറയും"
+   ],
+   [
+    "story: Kunjappan does not ask why",
+    "എന്തിന് എന്ന് അദ്ദേഹം ചോദിച്ചില്ല"
+   ],
+   [
+    "story: one big step is one metre",
+    "ഒരു വലിയ കാലടി ഒരു മീറ്റർ"
+   ],
+   [
+    "story: start at the well facing north",
+    "വടക്കോട്ട് നോക്കി നിൽക്കണം. നാൽപ്പത് മീറ്റർ നേരെ"
+   ],
+   [
+    "story: steps right thirty, right twenty",
+    "പിന്നെ വലത്തോട്ട് തിരിഞ്ഞ് മുപ്പത്"
+   ],
+   [
+    "story: steps left thirty, left sixty",
+    "ഒരിക്കൽ കൂടി ഇടത്തോട്ട്, അറുപത്"
+   ],
+   [
+    "story: Annie sister makes it a puzzle",
+    "ദൂരവും ദിശയും ചോദ്യം തന്നെ"
+   ],
+   [
+    "recap of directions parts one and two",
+    "വലത് ഘടികാരദിശ, ഇടത് എതിർ ഘടികാരദിശ"
+   ],
+   [
+    "method: two columns",
+    "Raghavan path, solved with two columns"
+   ],
+   [
+    "sign rule north plus south minus",
+    "In the north-south column, north is plus and south is minus"
+   ],
+   [
+    "sign rule east plus west minus",
+    "In the east-west column, east is plus and west is minus"
+   ],
+   [
+    "facing south, left is east (leg four)",
+    "Turn left; facing south, left is east"
+   ],
+   [
+    "facing east, left is north",
+    "Turn left; facing east, left is north"
+   ],
+   [
+    "N/S total 80 north",
+    "40 minus 20 plus 60 is 80 m north"
+   ],
+   [
+    "E/W total 60 east",
+    "East-west: 30 plus 30 is 60 m east"
+   ],
+   [
+    "Pythagoras 3600 + 6400",
+    "60 squared is 3600, 80 squared is 6400"
+   ],
+   [
+    "triplet 6-8-10 times 10",
+    "The triplet 6, 8, 10, multiplied by 10"
+   ],
+   [
+    "tree 100 m north-east of the well",
+    "the jackfruit tree is 100 m north-east of the well"
+   ],
+   [
+    "total distance 180 m",
+    "that is 180 m. Net displacement 100 m"
+   ],
+   [
+    "facing at the tree: north",
+    "His last turn was a left from east, so north"
+   ],
+   [
+    "return: 100 m towards south-west",
+    "100 m towards south-west, the opposite of north-east"
+   ],
+   [
+    "position vs facing (Malayalam)",
+    "നിൽക്കുന്ന സ്ഥലത്തിന്റെ ദിശയും മുഖത്തിന്റെ ദിശയും രണ്ടാണ്"
+   ],
+   [
+    "story: Raghavan proud",
+    "രാഘവൻ ഉറങ്ങിയിരുന്നില്ല"
+   ],
+   [
+    "E2: facing east, left, left",
+    "Starting from point A and facing east, Rahul walks 30 m"
+   ],
+   [
+    "E2: 576 + 1024 = 1600",
+    "24 squared is 576, 32 squared is 1024"
+   ],
+   [
+    "E2: north-east but facing west",
+    "he is 40 m north-east of A, but he is facing west"
+   ],
+   [
+    "read the last words of the question",
+    "from the starting point asks for the position"
+   ],
+   [
+    "story: chalk cross as zero",
+    "ചോക്ക് കൊണ്ട് ഒരു ചെറിയ കുരിശ് വരച്ചു"
+   ],
+   [
+    "ranking: Unni 13 m",
+    "so 13 m from zero, the triplet 5, 12, 13"
+   ],
+   [
+    "ranking: Chinnu 9 root 2",
+    "the square root is 9 root 2, about 12.73 m"
+   ],
+   [
+    "ranking: Kuttan 14 m south",
+    "so 14 m south, one straight line"
+   ],
+   [
+    "ranking: decreasing order",
+    "In decreasing order of distance: Kuttan 14, Unni 13"
+   ],
+   [
+    "ranking: north-south column only",
+    "look only at the north-south column"
+   ],
+   [
+    "ranking: northernmost and southernmost",
+    "Unni is the northernmost and Kuttan the southernmost"
+   ],
+   [
+    "story: Chinnu notices the silence",
+    "അപ്പൻ എന്താ ഒന്നും ചോദിക്കാത്തത്"
+   ],
+   [
+    "story: dawn of December twenty-nine",
+    "ഡിസംബർ ഇരുപത്തിയൊൻപത്, പുലർച്ചെ ആറര"
+   ],
+   [
+    "story: rope of ten metres",
+    "ഓരോ മീറ്ററിലും ഒരു ചുവന്ന തുണിക്കെട്ട്"
+   ],
+   [
+    "story: Babu member arrives",
+    "വാർഡ് മെമ്പർ ഇല്ലെങ്കിൽ പിന്നെ എന്തിനാ ജനാധിപത്യം"
+   ],
+   [
+    "story: Annamma named (plant)",
+    "പാവം അന്നമ്മച്ചേച്ചി, ജോജിയുടെയും സാജന്റെയും അമ്മ"
+   ],
+   [
+    "two persons: 1225 + 144 = 1369",
+    "35 squared is 1225, 12 squared is 144"
+   ],
+   [
+    "two persons: 37 m apart, 12-35-37",
+    "They were 37 m apart, the triplet 12, 35, 37"
+   ],
+   [
+    "opposite directions: add",
+    "In opposite directions, add"
+   ],
+   [
+    "same direction: subtract",
+    "In the same direction, subtract"
+   ],
+   [
+    "two persons with turns: 34 m",
+    "256 plus 900 is 1156, and the square root is 34"
+   ],
+   [
+    "both turned right, opposite sides",
+    "Both turned right, but to opposite sides"
+   ],
+   [
+    "story: church cross as north mark",
+    "മഞ്ഞിനപ്പുറം മലമുകളിൽ പള്ളിക്കുരിശ്"
+   ],
+   [
+    "story: Babu member counts wrong",
+    "ഫണ്ട് വരുമ്പോൾ ഞങ്ങൾ നാല് എണ്ണാറില്ല"
+   ],
+   [
+    "story: Kuttan turns west by mistake",
+    "കടലാസിൽ ഇടത് പടിഞ്ഞാറ് എന്ന ഓർമ്മയിൽ"
+   ],
+   [
+    "story: Kuttan at the cowshed",
+    "ഔസേപ്പച്ചന്റെ തൊഴുത്തിന്റെ മുന്നിൽ"
+   ],
+   [
+    "wrong turn: like the left of a page",
+    "but Kuttan went west, like the left side of a page"
+   ],
+   [
+    "wrong turn: ends 40 m south",
+    "he ended 40 m south of the well, facing south"
+   ],
+   [
+    "left turn always anticlockwise",
+    "a left turn is always anticlockwise"
+   ],
+   [
+    "story: Chinnu turns Kuttan east",
+    "ചിന്നു കുട്ടന്റെ കൈ പിടിച്ച് കിഴക്കോട്ട് തിരിച്ചു"
+   ],
+   [
+    "story: the old jackfruit tree found",
+    "ഒരു വയസ്സൻ പ്ലാവ്"
+   ],
+   [
+    "story: Kunjappan by the boundary path",
+    "അതിരിലെ ഒറ്റയടിപ്പാതയിലൂടെ"
+   ],
+   [
+    "meeting point: Kunjappan north leg 80 m",
+    "so his north leg was 80 m"
+   ],
+   [
+    "meeting point: 140, 180, 100",
+    "He walked 140 m, the children 180 m"
+   ],
+   [
+    "meeting point exam form",
+    "Sita starts from Q, walks 30 m north, turns left"
+   ],
+   [
+    "meeting point: Sita walked 70 m",
+    "Sita walked 30 plus 40, that is 70 m in all"
+   ],
+   [
+    "meeting point: 50 m north-west of Q",
+    "50 m towards north-west of Q"
+   ],
+   [
+    "story: Babu member shortcut half and half",
+    "പകുതി വടക്ക്, പകുതി കിഴക്ക്"
+   ],
+   [
+    "story: Babu member falls into the ditch",
+    "മൂന്ന് ചിരട്ട റബ്ബർപ്പാലും മെമ്പറും"
+   ],
+   [
+    "equal parts give root 2",
+    "Equal parts give a root 2 answer"
+   ],
+   [
+    "50 root 2 about 70.7",
+    "50 root 2, about 70.7 m"
+   ],
+   [
+    "5 root 2 about 7.07",
+    "5 root 2, about 7.07 m"
+   ],
+   [
+    "Babu member 10 root 10 from the tree",
+    "10 root 10, about 31.6 m"
+   ],
+   [
+    "north-east is not exactly 45 degrees",
+    "not exactly 45 degrees"
+   ],
+   [
+    "rope ten lengths, 100 m",
+    "exactly ten rope lengths, 100 m"
+   ],
+   [
+    "story: steps of twenty years were right",
+    "ഇരുപത് കൊല്ലം പഴയ കാലടികൾക്ക് ഒരു തെറ്റുമില്ല"
+   ],
+   [
+    "story: Annie sister practice sheet",
+    "ആനി സിസ്റ്ററുടെ ഹോംവർക്ക്"
+   ],
+   [
+    "P1: 51 m north-east",
+    "Answer: 51 m towards north-east"
+   ],
+   [
+    "P2: 13 km north-east",
+    "Answer: 13 km towards north-east"
+   ],
+   [
+    "P3: facing north, not north-east",
+    "North-east is where he is, not where he faces"
+   ],
+   [
+    "P4: return 10 m north-west",
+    "so the answer is 10 m towards north-west"
+   ],
+   [
+    "P4: SSC note on turns",
+    "(All turns are 90 degree turns only.)"
+   ],
+   [
+    "P5: 53 m, triplet 28-45-53",
+    "Answer: 53 m, the triplet 28, 45, 53"
+   ],
+   [
+    "P6: opposite starts, both left, 30 km",
+    "Gaps 24 and 18: 576 plus 324 is 900"
+   ],
+   [
+    "P7: meeting point 25 m south-east of Y",
+    "Answer: 25 m towards south-east"
+   ],
+   [
+    "P8: facing east",
+    "South, left is east, right is south, left is east"
+   ],
+   [
+    "P9: zig-zag 17 km",
+    "Answer: 17 km towards north-east, though he walked 23 km"
+   ],
+   [
+    "P10: 7 root 2",
+    "Answer: 7 root 2 m, about 9.9 m"
+   ],
+   [
+    "P11: nearest B",
+    "Answer: B. C is the farthest and A the northernmost"
+   ],
+   [
+    "P12: 25 m north-east, facing south",
+    "25 m towards north-east of S, facing south"
+   ],
+   [
+    "P13: return 30 m north-east",
+    "Answer: 30 m towards north-east"
+   ],
+   [
+    "P14: J is 52 km north-west of L",
+    "Answer: 52 km towards north-west"
+   ],
+   [
+    "story: total vs from start corrected",
+    "അത് നടന്ന ദൂരം. ചോദിച്ചത് തുടങ്ങിയിടത്ത് നിന്നുള്ള ദൂരം"
+   ],
+   [
+    "traps spoken",
+    "പരീക്ഷയിലെ കെണികൾ"
+   ],
+   [
+    "trap: facing south left is east",
+    "തെക്കോട്ട് നോക്കുമ്പോൾ ഇടത് കിഴക്കാണ്, പടിഞ്ഞാറല്ല"
+   ],
+   [
+    "trap: return asks the opposite",
+    "തിരിച്ചെത്താനുള്ള ദിശ ചോദിച്ചാൽ എതിർദിശ"
+   ],
+   [
+    "trap: two columns, never add all legs",
+    "എല്ലാ കാലും ഒന്നിച്ച് കൂട്ടരുത്"
+   ],
+   [
+    "recap",
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "recap: triplets",
+    "എട്ട് പതിനഞ്ച് പതിനേഴ്, ഏഴ് ഇരുപത്തിനാല് ഇരുപത്തിയഞ്ച്"
+   ],
+   [
+    "story: an old filled-in hole",
+    "പിന്നെ മൂടിയ ഒരു പഴയ കുഴിയുടെ ആകൃതി"
+   ],
+   [
+    "story: someone came before",
+    "ആരോ നമുക്ക് മുമ്പേ വന്നിട്ടുണ്ട്"
+   ],
+   [
+    "story: rusted hairpin with a cross",
+    "ഒരു പഴയ ഹെയർപിൻ"
+   ],
+   [
+    "shock ending",
+    "ഇത്... അന്നമ്മച്ചേച്ചിയുടെ ഹെയർപിന്നാ."
+   ],
+   [
+    "chapter end",
+    "അധ്യായം നാൽപ്പത്തിരണ്ട് ഇവിടെ തീരുന്നു"
+   ]
+  ],
+  "English12": [
+   [
+    "chapter opening",
+    "അധ്യായം നാൽപ്പത്തിമൂന്ന്: അമ്മയുടെ പെട്ടി"
+   ],
+   [
+    "story: hairpin is Annamma chechi",
+    "അന്നമ്മച്ചേച്ചിയുടെ ഹെയർപിന്നാ"
+   ],
+   [
+    "story: small cross on the hairpin",
+    "അതിന്റെ അറ്റത്ത് ഒരു കുഞ്ഞു കുരിശ്"
+   ],
+   [
+    "story: Annamma is mother of Joji and Sajan",
+    "ജോജിയുടെയും സാജന്റെയും അമ്മച്ചി"
+   ],
+   [
+    "story: do not tell Raghavan yet",
+    "അപ്പനോട് ഇപ്പോ ഒന്നും പറയണ്ട"
+   ],
+   [
+    "story: Joji stays at Sajan rented room",
+    "സാജന്റെ ചെറിയ വാടകമുറിയിൽ"
+   ],
+   [
+    "story: Joji sees the hairpin and goes pale",
+    "ആ മുഖത്തെ രക്തം മുഴുവൻ ഇറങ്ങിപ്പോയി"
+   ],
+   [
+    "verb: definition",
+    "A verb is a word that tells what the subject does"
+   ],
+   [
+    "verb: every sentence needs a verb",
+    "Every complete sentence needs at least one verb"
+   ],
+   [
+    "main verbs carry the meaning",
+    "Main verbs, also called principal verbs"
+   ],
+   [
+    "helping verbs show tense, voice, question, negative",
+    "help it to show tense, voice, a question or a negative"
+   ],
+   [
+    "main verb comes last in a verb phrase",
+    "In a verb phrase the main verb always comes last"
+   ],
+   [
+    "primary auxiliaries be, do, have",
+    "The primary auxiliaries are be, do and have"
+   ],
+   [
+    "modals and semi-modals",
+    "the semi-modals ought to, need, dare and used to"
+   ],
+   [
+    "Babu notice: will be held",
+    "The Ward Sabha will be held on Sunday"
+   ],
+   [
+    "Babu notice: did not come",
+    "Last time many people did not come"
+   ],
+   [
+    "jotting: error next to the helping verb",
+    "തെറ്റ് മിക്കവാറും ഹെൽപ്പിംഗ് വെർബിന്റെ തൊട്ടടുത്ത്"
+   ],
+   [
+    "be: forms with subjects",
+    "we, you, they and plural nouns are"
+   ],
+   [
+    "do: does, did",
+    "he, she and it does; the past is did for every subject"
+   ],
+   [
+    "have: has, had",
+    "he, she and it has; the past is had for every subject"
+   ],
+   [
+    "be + V4 continuous",
+    "be plus V4 makes the continuous"
+   ],
+   [
+    "be + V3 passive",
+    "Be plus V3 makes the passive"
+   ],
+   [
+    "have + V3 perfect",
+    "Have plus V3 makes the perfect"
+   ],
+   [
+    "has as main verb vs helper",
+    "In He has a cold, has is a main verb"
+   ],
+   [
+    "after does plain V1",
+    "He does not likes tea is wrong"
+   ],
+   [
+    "can: ability or permission",
+    "Can: ability or permission"
+   ],
+   [
+    "could: polite request",
+    "Could you lend me your pen?"
+   ],
+   [
+    "shall: offer",
+    "Shall I close the window?"
+   ],
+   [
+    "would: past habit",
+    "Every Sunday he would walk to the church"
+   ],
+   [
+    "must: strong guess",
+    "so she must be at home"
+   ],
+   [
+    "golden rule: modal + V1",
+    "after a modal comes the base form, V1"
+   ],
+   [
+    "must to go is wrong",
+    "He must to go is wrong"
+   ],
+   [
+    "modal never takes s",
+    "he cans and she musts do not exist"
+   ],
+   [
+    "only ought to and used to carry to",
+    "Only ought to and used to carry to"
+   ],
+   [
+    "two modals never together",
+    "He will be able to drive"
+   ],
+   [
+    "need, dare as modals",
+    "they take no s and no to, and are followed by V1"
+   ],
+   [
+    "how dare you",
+    "How dare you touch my file?"
+   ],
+   [
+    "need as main verb",
+    "He does not need to come early"
+   ],
+   [
+    "mixed forms are errors",
+    "You need not to wait are errors"
+   ],
+   [
+    "need not vs must not",
+    "must not means it is not allowed"
+   ],
+   [
+    "used to + V1 past habit",
+    "Kunjappan used to open the shop at five"
+   ],
+   [
+    "did not use to",
+    "He did not use to smoke"
+   ],
+   [
+    "be used to + V-ing",
+    "Annie is used to working at night"
+   ],
+   [
+    "I am used to walking",
+    "I am used to walk is wrong"
+   ],
+   [
+    "story: box in mother shawl",
+    "ഇളം നീല ഷാളിൽ പൊതിഞ്ഞ"
+   ],
+   [
+    "story: envelope on top of the box",
+    "മഞ്ഞച്ചുപോയ ഒരു എൻവലപ്പ്"
+   ],
+   [
+    "story: mother words",
+    "ശാന്തയ്ക്ക് കൊടുക്കണം, സമയം വരുമ്പോൾ"
+   ],
+   [
+    "story: do not open, father must not know",
+    "തുറക്കരുത്. നിന്റെ അപ്പൻ അറിയരുത്"
+   ],
+   [
+    "story: Joji never opened it",
+    "ഞാൻ ഒരിക്കലും തുറന്നില്ല"
+   ],
+   [
+    "story: it is Shantha house box",
+    "ഇത് ഞങ്ങളുടെ വീട്ടിലെ പെട്ടിയാ"
+   ],
+   [
+    "story: Shantha will open after he comes home",
+    "അദ്ദേഹം വീട്ടിൽ വന്നിട്ട് ഞാൻ തുറക്കും"
+   ],
+   [
+    "five forms V1 to V5",
+    "Every verb has five forms"
+   ],
+   [
+    "places of the forms",
+    "V3 after has, have and had, and after be in the passive"
+   ],
+   [
+    "spelling: es after s, sh, ch, x, o",
+    "add es: catches, fixes, goes"
+   ],
+   [
+    "spelling: ies and ied",
+    "A consonant plus y becomes ies or ied"
+   ],
+   [
+    "spelling: silent e dropped",
+    "hope, hoped, hoping"
+   ],
+   [
+    "spelling: doubling short verbs",
+    "stop, stopped, stopping"
+   ],
+   [
+    "spelling: doubling with last-syllable stress",
+    "prefer, preferred; admit, admitted"
+   ],
+   [
+    "spelling: no doubling visit, open",
+    "but visit, visited and open, opened"
+   ],
+   [
+    "spelling: British travelled",
+    "travel, travelled"
+   ],
+   [
+    "spelling: ie to y before ing",
+    "die, dying; lie, lying"
+   ],
+   [
+    "regular verbs add d or ed",
+    "Regular verbs add d or ed"
+   ],
+   [
+    "irregular: all three same",
+    "cut, put, hit, cost, hurt, set, burst, spread"
+   ],
+   [
+    "irregular: V2 and V3 same",
+    "bring brought brought"
+   ],
+   [
+    "irregular: all different",
+    "go went gone, eat ate eaten"
+   ],
+   [
+    "irregular: i a u family",
+    "begin began begun, swim swam swum"
+   ],
+   [
+    "has begun",
+    "She has began is wrong, she has begun"
+   ],
+   [
+    "swam and has swum",
+    "he swam across; he has swum"
+   ],
+   [
+    "went is only V2",
+    "went is only V2, so never I have went"
+   ],
+   [
+    "lie lay lain",
+    "lie, lay, lain"
+   ],
+   [
+    "lay laid laid takes an object",
+    "lay, laid, laid"
+   ],
+   [
+    "lie lied lied",
+    "lie, lied, lied"
+   ],
+   [
+    "rise rose risen",
+    "rise, rose, risen"
+   ],
+   [
+    "raise raised raised",
+    "raise, raised, raised"
+   ],
+   [
+    "sit vs set",
+    "set, set, set is to put or fix something"
+   ],
+   [
+    "hang hanged for execution",
+    "hanged is only for putting a person to death"
+   ],
+   [
+    "bear borne vs born",
+    "He has borne the pain bravely"
+   ],
+   [
+    "fly vs flow",
+    "The river has flowed over the road"
+   ],
+   [
+    "find vs found founded",
+    "found, founded, founded means to establish"
+   ],
+   [
+    "wind wound vs wound wounded",
+    "She wound the old clock"
+   ],
+   [
+    "mnemonic: lay needs an object",
+    "lay ക്ക് എപ്പോഴും ഒരു സാധനം വേണം"
+   ],
+   [
+    "story: Joji reads only the outside",
+    "പുറത്തെഴുതിയത് മാത്രം ഞാൻ വായിക്കാം"
+   ],
+   [
+    "envelope: whoever finds",
+    "Whoever finds this box"
+   ],
+   [
+    "envelope: I am leaving",
+    "I am leaving the village tonight"
+   ],
+   [
+    "envelope: did not take",
+    "I did not take one rupee"
+   ],
+   [
+    "envelope: may not be lost",
+    "so that the truth may not be lost"
+   ],
+   [
+    "envelope: six errors, four correct",
+    "Six errors, four correct sentences"
+   ],
+   [
+    "five checks for verb errors",
+    "The five checks for any verb error"
+   ],
+   [
+    "agreement in one line",
+    "the helper carries the change, not the main verb"
+   ],
+   [
+    "tomorrow: kinds of verbs",
+    "transitive and intransitive, linking verbs"
+   ],
+   [
+    "practice: did not give",
+    "After did comes V1: did not give"
+   ],
+   [
+    "practice: has left",
+    "left, because has needs V3"
+   ],
+   [
+    "practice: need not",
+    "need, because it is not necessary"
+   ],
+   [
+    "practice: used to walk",
+    "used to plus V1: used to walk"
+   ],
+   [
+    "practice: are used to sleeping",
+    "Annie sister laughed: are used to sleeping"
+   ],
+   [
+    "practice: rose",
+    "Unni: rose; rise takes no object"
+   ],
+   [
+    "practice: hanged for a person",
+    "for a person put to death, hanged"
+   ],
+   [
+    "practice: University of Calcutta founded",
+    "The University of Calcutta was found in 1857"
+   ],
+   [
+    "practice: occurred spelling",
+    "so the r is doubled: occurred"
+   ],
+   [
+    "traps",
+    "പരീക്ഷയിലെ കെണികൾ"
+   ],
+   [
+    "recap",
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "shock: Shantha opens the top letter",
+    "ഈ കവർ എന്റെ പേരിലാ"
+   ],
+   [
+    "shock: the letter line",
+    "he said he will burn this house with you and our son inside"
+   ],
+   [
+    "shock: did you know, chetta",
+    "ചേട്ടന് ഇത് അറിയാമായിരുന്നോ?"
+   ]
+  ],
+  "GA13": [
+   [
+    "Regulating Act 1773: first intervention of Parliament",
+    "ആദ്യമായി ഇടപെട്ട ആയിരത്തി എഴുനൂറ്റി എഴുപത്തിമൂന്നിലെ"
+   ],
+   [
+    "Warren Hastings first Governor-General of Bengal",
+    "വാറൻ ഹേസ്റ്റിംഗ്സിനെ ബംഗാളിന്റെ ആദ്യ ഗവർണർ ജനറലാക്കി"
+   ],
+   [
+    "Warren Hastings 1772-1785",
+    "വാറൻ ഹേസ്റ്റിംഗ്സ്, ആയിരത്തി എഴുനൂറ്റി എഴുപത്തിരണ്ട് മുതൽ"
+   ],
+   [
+    "1772: dual government ended",
+    "ക്ലൈവിന്റെ ഇരട്ട ഭരണം അവസാനിപ്പിച്ചു"
+   ],
+   [
+    "treasury moved from Murshidabad to Calcutta",
+    "ഖജനാവ് മുർഷിദാബാദിൽ നിന്ന് കൽക്കട്ടയിലേക്ക്"
+   ],
+   [
+    "District Collector post began 1772",
+    "ജില്ലാ കളക്ടർ എന്ന പദവിയുടെ തുടക്കം"
+   ],
+   [
+    "revenue collection auctioned for five years",
+    "അഞ്ച് വർഷത്തേക്ക് ലേലം ചെയ്തു"
+   ],
+   [
+    "Calcutta Madrasa 1781",
+    "എൺപത്തിയൊന്നിൽ കൽക്കട്ട മദ്രസ"
+   ],
+   [
+    "Asiatic Society of Bengal 1784, William Jones",
+    "വില്യം ജോൺസ് ഏഷ്യാറ്റിക് സൊസൈറ്റി ഓഫ് ബംഗാൾ"
+   ],
+   [
+    "impeachment by Edmund Burke, acquitted 1795",
+    "എഡ്മണ്ട് ബർക്ക് പാർലമെന്റിൽ കുറ്റവിചാരണ"
+   ],
+   [
+    "Decennial Settlement 1790",
+    "ദശവത്സര ഒത്തുതീർപ്പ്"
+   ],
+   [
+    "Permanent Settlement 22 March 1793",
+    "തൊണ്ണൂറ്റിമൂന്ന് മാർച്ച് ഇരുപത്തിരണ്ടിന്"
+   ],
+   [
+    "also called Zamindari system",
+    "സമീന്ദാരി വ്യവസ്ഥ എന്നും പേര്"
+   ],
+   [
+    "areas: Bengal, Bihar, Orissa",
+    "സ്ഥലം ബംഗാൾ, ബിഹാർ, ഒറീസ്സ"
+   ],
+   [
+    "zamindars made owners of land",
+    "സമീന്ദാർമാരെ ഭൂമിയുടെ ഉടമകളാക്കി"
+   ],
+   [
+    "revenue fixed for ever",
+    "എന്നേക്കുമായി നിശ്ചയിച്ചു, ഒരിക്കലും കൂട്ടില്ല"
+   ],
+   [
+    "ten elevenths to the Company, one eleventh to zamindar",
+    "പതിനൊന്നിൽ പത്ത് ഭാഗം കമ്പനിക്ക്"
+   ],
+   [
+    "Sunset Law",
+    "സൂര്യാസ്തമയ നിയമം"
+   ],
+   [
+    "John Shore helped design it",
+    "കോൺവാലിസിനെ സഹായിച്ചത് ജോൺ ഷോർ"
+   ],
+   [
+    "cultivator had no rights under Permanent Settlement",
+    "കൃഷിക്കാരന് ഭൂമിയിൽ ഒരവകാശവുമില്ല"
+   ],
+   [
+    "Cornwallis Code 1793",
+    "അതേ വർഷം കോൺവാലിസ് കോഡ്"
+   ],
+   [
+    "revenue and justice separated",
+    "നികുതി ഭരണവും നീതിന്യായവും വേർതിരിച്ചു"
+   ],
+   [
+    "district judge for civil cases",
+    "സിവിൽ കേസുകൾ കേൾക്കാൻ ജില്ലാ ജഡ്ജി"
+   ],
+   [
+    "thanas under a daroga",
+    "ഓരോ താനയ്ക്കും ഒരു ദാരോഗ"
+   ],
+   [
+    "private trade and gifts banned, high salaries",
+    "സ്വകാര്യ കച്ചവടവും സമ്മാനം വാങ്ങലും വിലക്കി"
+   ],
+   [
+    "covenanted civil service, top posts Europeans only",
+    "കവനന്റഡ് സിവിൽ സർവീസ്"
+   ],
+   [
+    "Cornwallis: Father of Civil Services in India",
+    "സിവിൽ സർവീസിന്റെ പിതാവ്"
+   ],
+   [
+    "Fort William College, Calcutta, 1800",
+    "ആയിരത്തി എണ്ണൂറിൽ കൽക്കട്ടയിൽ ഫോർട്ട് വില്യം കോളേജ്"
+   ],
+   [
+    "Censorship of Press Act 1799",
+    "പത്ര സെൻസർഷിപ്പ് നിയമം"
+   ],
+   [
+    "Vellore Mutiny 10 July 1806",
+    "ആയിരത്തി എണ്ണൂറ്റിയാറ് ജൂലൈ പത്ത്"
+   ],
+   [
+    "Vellore under Governor-General George Barlow",
+    "ഗവർണർ ജനറൽ ജോർജ് ബാർലോയുടെ കാലം"
+   ],
+   [
+    "Tipu family held in Vellore fort",
+    "ടിപ്പുവിന്റെ കുടുംബത്തെ തടവിൽ"
+   ],
+   [
+    "dress code of C-in-C John Cradock",
+    "ഇൻ ചീഫ് ജോൺ ക്രാഡോക്കിന്റെ"
+   ],
+   [
+    "Mysore flag raised on the fort",
+    "മൈസൂരിന്റെ കൊടി ഉയർത്തി"
+   ],
+   [
+    "crushed by Colonel Rollo Gillespie from Arcot",
+    "കേണൽ റോളോ ഗില്ലസ്പി"
+   ],
+   [
+    "Madras governor William Bentinck recalled",
+    "മദ്രാസ് ഗവർണർ വില്യം ബെന്റിങ്ക് തിരിച്ചുവിളിക്കപ്പെട്ടു"
+   ],
+   [
+    "Treaty of Amritsar 1809 with Ranjit Singh",
+    "രഞ്ജിത് സിംഗുമായി അമൃത്സർ ഉടമ്പടി"
+   ],
+   [
+    "Charter Acts every twenty years",
+    "ഓരോ ഇരുപത് വർഷം കൂടുമ്പോഴും"
+   ],
+   [
+    "Charter Act 1813",
+    "ആയിരത്തി എണ്ണൂറ്റി പതിമൂന്നിലെ ചാർട്ടർ നിയമം"
+   ],
+   [
+    "1813: monopoly ended except tea and China trade",
+    "തേയിലക്കച്ചവടവും ചൈനയുമായുള്ള കച്ചവടവും"
+   ],
+   [
+    "1813: one lakh rupees a year for education",
+    "വർഷം ഒരു ലക്ഷം രൂപ മാറ്റിവെക്കണം"
+   ],
+   [
+    "1813: missionaries allowed",
+    "ക്രിസ്ത്യൻ മിഷനറിമാർക്ക്"
+   ],
+   [
+    "Lord Hastings 1813-1823, not Warren Hastings",
+    "ഇദ്ദേഹം മാർക്വിസ് ഓഫ് ഹേസ്റ്റിംഗ്സ്"
+   ],
+   [
+    "Anglo-Nepal war 1814-16, Treaty of Sugauli 1816",
+    "പതിനാറിലെ സുഗൗളി ഉടമ്പടി"
+   ],
+   [
+    "Ryotwari: ryot means cultivator",
+    "റയട്ട് എന്നാൽ കൃഷിക്കാരൻ"
+   ],
+   [
+    "Alexander Read, Baramahal 1792",
+    "ബാരാമഹലിൽ ക്യാപ്റ്റൻ അലക്സാണ്ടർ റീഡ്"
+   ],
+   [
+    "Thomas Munro, Madras 1820",
+    "തോമസ് മൺറോ ആയിരത്തി എണ്ണൂറ്റി ഇരുപതിൽ"
+   ],
+   [
+    "Ryotwari later in Bombay, parts of Assam, Coorg",
+    "പിന്നെ ബോംബെ പ്രസിഡൻസി, അസമിന്റെ ചില ഭാഗങ്ങൾ, കൂർഗ്"
+   ],
+   [
+    "Ryotwari revenue revised periodically",
+    "കുറേ വർഷം കൂടുമ്പോൾ പുതുക്കി കൂട്ടും"
+   ],
+   [
+    "Mahalwari: mahal = village or group of villages",
+    "മഹൽ എന്നാൽ ഒരു ഗ്രാമം"
+   ],
+   [
+    "Mahalwari: village community jointly, lambardar",
+    "പിരിക്കുന്നത് ഗ്രാമത്തലവൻ, ലംബർദാർ"
+   ],
+   [
+    "Holt Mackenzie 1822",
+    "ഇരുപത്തിരണ്ടിൽ ഹോൾട്ട് മക്കെൻസി"
+   ],
+   [
+    "revised 1833 under Bentinck, R M Bird",
+    "റോബർട്ട് മെർട്ടിൻസ് ബേഡിന്റെ നേതൃത്വത്തിൽ"
+   ],
+   [
+    "Mahalwari areas: NW Provinces, Punjab, Central India",
+    "വടക്കുപടിഞ്ഞാറൻ പ്രവിശ്യകളിൽ"
+   ],
+   [
+    "sati banned 4 December 1829",
+    "ഇരുപത്തിയൊൻപത് ഡിസംബർ നാലിന്"
+   ],
+   [
+    "Regulation XVII",
+    "പതിനേഴാം റെഗുലേഷൻ വഴി"
+   ],
+   [
+    "extended to Madras and Bombay 1830",
+    "മുപ്പതിൽ മദ്രാസിലും ബോംബെയിലും"
+   ],
+   [
+    "Raja Ram Mohan Roy behind it",
+    "രാജാ റാം മോഹൻ റോയിയുടെ"
+   ],
+   [
+    "thugee suppressed by William Sleeman",
+    "തഗ്ഗുകളെ അടിച്ചമർത്തിയത് വില്യം സ്ലീമാൻ"
+   ],
+   [
+    "Coorg annexed 1834",
+    "മുപ്പത്തിനാലിൽ കൂർഗ് പിടിച്ചെടുത്തു"
+   ],
+   [
+    "Calcutta Medical College 1835",
+    "മുപ്പത്തിയഞ്ചിൽ കൽക്കട്ട മെഡിക്കൽ കോളേജ്"
+   ],
+   [
+    "Charter Act 1833: Governor-General of India, Bentinck first",
+    "ഇന്ത്യയുടെ ഗവർണർ ജനറലായി; ആദ്യത്തേത് ബെന്റിങ്ക്"
+   ],
+   [
+    "1833: Company trade ended completely",
+    "കമ്പനിയുടെ കച്ചവടം പൂർണ്ണമായി തീർന്നു"
+   ],
+   [
+    "law member, first Macaulay",
+    "നാലാമനായി ഒരു നിയമ അംഗം"
+   ],
+   [
+    "first Law Commission under Macaulay",
+    "ആദ്യത്തെ നിയമ കമ്മീഷൻ"
+   ],
+   [
+    "Section 87: no Indian barred by religion, birth, colour",
+    "എൺപത്തിയേഴാം വകുപ്പ്"
+   ],
+   [
+    "Macaulay Minute 2 February 1835",
+    "ഫെബ്രുവരി രണ്ടിന് മെക്കാളെയുടെ വിദ്യാഭ്യാസ മിനിറ്റ്"
+   ],
+   [
+    "downward filtration theory",
+    "അരിച്ചിറങ്ങൽ സിദ്ധാന്തം"
+   ],
+   [
+    "English Education Act 1835",
+    "ഇംഗ്ലീഷ് വിദ്യാഭ്യാസ നിയമം"
+   ],
+   [
+    "Metcalfe: liberator of the Indian press 1835",
+    "ഇന്ത്യൻ പത്രങ്ങളുടെ വിമോചകൻ"
+   ],
+   [
+    "First Anglo-Afghan war 1839-42, Auckland",
+    "ഒന്നാം ആംഗ്ലോ അഫ്ഗാൻ യുദ്ധം"
+   ],
+   [
+    "Sindh annexed 1843, Charles Napier, Ellenborough",
+    "ചാൾസ് നേപ്പിയർ സിന്ധ് പിടിച്ചു"
+   ],
+   [
+    "Charter Act 1853: the last Charter Act",
+    "അവസാനത്തെ ചാർട്ടർ നിയമം"
+   ],
+   [
+    "1853: legislative and executive functions separated",
+    "നിയമനിർമ്മാണ ജോലിയും ഭരണ ജോലിയും വേർതിരിച്ചു"
+   ],
+   [
+    "1853: open competition for civil services",
+    "തുറന്ന മത്സരപരീക്ഷ"
+   ],
+   [
+    "Macaulay Committee 1854",
+    "ഇതിനായി മെക്കാളെ കമ്മിറ്റി"
+   ],
+   [
+    "first passenger train 16 April 1853",
+    "അമ്പത്തിമൂന്ന് ഏപ്രിൽ പതിനാറ്"
+   ],
+   [
+    "Bori Bunder (Bombay) to Thane, 34 km",
+    "ബോറി ബന്ദറിൽ നിന്ന് താനെയിലേക്ക്"
+   ],
+   [
+    "engines Sahib, Sultan, Sindh",
+    "സാഹിബ്, സുൽത്താൻ, സിന്ധ്"
+   ],
+   [
+    "experimental telegraph Calcutta to Diamond Harbour 1851",
+    "കൽക്കട്ട മുതൽ ഡയമണ്ട് ഹാർബർ വരെ"
+   ],
+   [
+    "Post Office Act 1854: uniform rate whatever the distance",
+    "ദൂരം എത്രയായാലും രാജ്യത്തെല്ലായിടത്തും ഒരേ നിരക്ക്"
+   ],
+   [
+    "half anna per letter, postage stamps",
+    "ഒരു കത്തിന് അര അണ"
+   ],
+   [
+    "Public Works Department under Dalhousie",
+    "പൊതുമരാമത്ത് വകുപ്പും ഡൽഹൗസിയുടേത്"
+   ],
+   [
+    "Wood Despatch 1854, Charles Wood, Board of Control",
+    "ബോർഡ് ഓഫ് കൺട്രോളിന്റെ പ്രസിഡന്റ് ചാൾസ് വുഡ്"
+   ],
+   [
+    "Magna Carta of English education",
+    "ഇംഗ്ലീഷ് വിദ്യാഭ്യാസത്തിന്റെ മാഗ്നാ കാർട്ട"
+   ],
+   [
+    "universities on the London model at Calcutta, Bombay, Madras",
+    "ലണ്ടൻ സർവ്വകലാശാലയുടെ മാതൃകയിൽ"
+   ],
+   [
+    "vernacular primary schools, grants-in-aid, teacher training",
+    "ഗ്രാന്റ് ഇൻ എയ്ഡ്, അധ്യാപക പരിശീലനം"
+   ],
+   [
+    "Hindu Widows Remarriage Act 1856 under Canning, Vidyasagar",
+    "ഹിന്ദു വിധവാ പുനർവിവാഹ നിയമം"
+   ],
+   [
+    "drain of wealth: Dadabhai Naoroji",
+    "ദാദാഭായ് നവറോജി"
+   ],
+   [
+    "Sanyasi-Fakir rebellion after the 1770 Bengal famine",
+    "എഴുപതിലെ മഹാക്ഷാമത്തിന് ശേഷം"
+   ],
+   [
+    "leaders Majnu Shah, Bhawani Pathak, Devi Chaudhurani",
+    "മജ്നു ഷാ, ഭവാനി പാഠക്, ദേവി ചൗധുറാണി"
+   ],
+   [
+    "Anandamath of Bankim Chandra Chatterjee",
+    "ആനന്ദമഠം എന്ന നോവലിന്റെ പശ്ചാത്തലം"
+   ],
+   [
+    "Kurichya revolt 1812, Wayanad",
+    "ആയിരത്തി എണ്ണൂറ്റി പന്ത്രണ്ടിൽ കുറിച്യ കലാപം"
+   ],
+   [
+    "Kurichya: tax in cash, leader Rama Nambi",
+    "നേതാവ് രാമ നമ്പി"
+   ],
+   [
+    "Paika rebellion 1817, Odisha (Khurda)",
+    "പതിനേഴിൽ പൈക കലാപം"
+   ],
+   [
+    "Paika leader Bakshi Jagabandhu Bidyadhar",
+    "ബക്ഷി ജഗബന്ധു ബിദ്യാധർ"
+   ],
+   [
+    "Kittur Chennamma 1824, adopted son refused",
+    "റാണി ചെന്നമ്മ ദത്തെടുത്ത മകനെ"
+   ],
+   [
+    "collector Thackeray killed; Chennamma died 1829 at Bailhongal; Sangolli Rayanna",
+    "ബൈൽഹോംഗൽ കോട്ടയിൽ"
+   ],
+   [
+    "Ahom revolt 1828, Gomdhar Konwar",
+    "ഗോംധർ കൊൻവർ നയിച്ചു"
+   ],
+   [
+    "after Treaty of Yandabo 1826; Upper Assam to Purandar Singh 1833",
+    "യാന്താബൂ ഉടമ്പടിക്ക് ശേഷം"
+   ],
+   [
+    "Kol uprising 1831-32, Chotanagpur, Buddhu Bhagat",
+    "നേതാവ് ബുദ്ധു ഭഗത്"
+   ],
+   [
+    "Faraizi movement, Haji Shariatullah, Faridpur",
+    "ഹാജി ശരിയത്തുള്ള തുടങ്ങിയ ഫറാഇസി പ്രസ്ഥാനം"
+   ],
+   [
+    "Dudu Miyan: land belongs to God",
+    "ഭൂമി ദൈവത്തിന്റേത്"
+   ],
+   [
+    "Pagal Panthi: Karam Shah, son Tipu Shah",
+    "കരം ഷാ തുടങ്ങിയ പാഗൽ പന്തി"
+   ],
+   [
+    "Wahabi: Syed Ahmed of Rae Bareli, Patna; Balakot 1831",
+    "റായ്ബറേലിയിലെ സയ്യിദ് അഹമ്മദ്"
+   ],
+   [
+    "Santhal rebellion (Hul) 1855-56",
+    "സന്താൾ കലാപം, ഹൂൽ"
+   ],
+   [
+    "Damin-i-koh, Rajmahal hills",
+    "ദാമിൻ ഇ കോ എന്ന പ്രദേശത്ത്"
+   ],
+   [
+    "30 June 1855 Bhagnadih, Sidhu and Kanhu",
+    "ജൂൺ മുപ്പതിന് ഭഗ്നാദിഹ് ഗ്രാമത്തിൽ"
+   ],
+   [
+    "Santhal Parganas district created",
+    "സന്താൾ പർഗാനാസ് എന്ന പ്രത്യേക ജില്ല"
+   ],
+   [
+    "SSC trap: abolition of sati was not Dalhousie",
+    "NOT done during the tenure of Lord Dalhousie"
+   ]
+  ],
+  "CA6": [
+   [
+    "Kerala declared extreme poverty free on 1 Nov 2025",
+    "അതിദാരിദ്ര്യത്തിൽ നിന്ന് മുക്തമായി എന്ന് പ്രഖ്യാപിച്ചു"
+   ],
+   [
+    "69th Kerala formation anniversary",
+    "അറുപത്തിയൊൻപതാം വാർഷിക ദിനത്തിൽ"
+   ],
+   [
+    "venue Central Stadium Thiruvananthapuram",
+    "തിരുവനന്തപുരം സെൻട്രൽ സ്റ്റേഡിയത്തിൽ"
+   ],
+   [
+    "64,006 families identified",
+    "അറുപത്തിനാലായിരത്തി ആറ് കുടുംബങ്ങളെയാണ്"
+   ],
+   [
+    "Kudumbashree did the ground work",
+    "താഴെത്തട്ടിലെ പണി ചെയ്തത് കുടുംബശ്രീ"
+   ],
+   [
+    "four areas: food, housing, income, health",
+    "പോഷകമുള്ള ഭക്ഷണം, സുരക്ഷിതമായ വീട്"
+   ],
+   [
+    "mission began 2021",
+    "ദൗത്യം തുടങ്ങിയത് രണ്ടായിരത്തി ഇരുപത്തിയൊന്നിൽ"
+   ],
+   [
+    "CMS-03 on LVM3-M5, 2 Nov, 5:35 pm, Sriharikota",
+    "എൽ വി എം ത്രീ എം ഫൈവ് റോക്കറ്റ് സി എം എസ് സീറോ ത്രീ"
+   ],
+   [
+    "launch time 5:35 pm from SDSC",
+    "അഞ്ച് മുപ്പത്തിയഞ്ചിന് ശ്രീഹരിക്കോട്ടയിലെ"
+   ],
+   [
+    "mass about 4,400 kg",
+    "ഏകദേശം നാലായിരത്തി നാനൂറ് കിലോ"
+   ],
+   [
+    "heaviest communication satellite to GTO from India",
+    "ജി ടി ഒയിലേക്ക് വിക്ഷേപിച്ച ഏറ്റവും ഭാരമേറിയ"
+   ],
+   [
+    "multi-band, oceanic region incl. Indian landmass",
+    "ഇന്ത്യൻ ഭൂപ്രദേശം ഉൾപ്പെടെ വിശാലമായ സമുദ്രമേഖല"
+   ],
+   [
+    "fifth operational flight of LVM3",
+    "അഞ്ചാമത്തെ ഓപ്പറേഷണൽ പറക്കൽ"
+   ],
+   [
+    "previous LVM3 mission Chandrayaan-3",
+    "മുമ്പത്തെ എൽ വി എം ത്രീ ദൗത്യം ചന്ദ്രയാൻ ത്രീ"
+   ],
+   [
+    "Women ODI WC final 2 Nov at DY Patil, Navi Mumbai",
+    "നവി മുംബൈയിലെ ഡോക്ടർ ഡി വൈ പാട്ടീൽ"
+   ],
+   [
+    "India 298/7",
+    "ഏഴ് വിക്കറ്റിന് ഇരുനൂറ്റി തൊണ്ണൂറ്റിയെട്ട്"
+   ],
+   [
+    "South Africa 246 all out",
+    "ഇരുനൂറ്റി നാൽപ്പത്തിയാറിന് പുറത്ത്"
+   ],
+   [
+    "India won by 52 runs, first title",
+    "ഇന്ത്യക്ക് അമ്പത്തിരണ്ട് റൺസ് ജയം"
+   ],
+   [
+    "Shafali Verma 87 off 78, player of the final",
+    "എഴുപത്തിയെട്ട് പന്തിൽ എൺപത്തിയേഴ്"
+   ],
+   [
+    "Deepti Sharma 5/39 in final",
+    "മുപ്പത്തിയൊൻപത് റൺസിന് അഞ്ച് വിക്കറ്റും"
+   ],
+   [
+    "Deepti player of tournament, 215 runs 22 wkts",
+    "ഇരുനൂറ്റി പതിനഞ്ച് റൺസ്, ഇരുപത്തിരണ്ട് വിക്കറ്റ്"
+   ],
+   [
+    "Laura Wolvaardt 101",
+    "ലോറ വോൾവാർട്ട് നൂറ്റിയൊന്ന്"
+   ],
+   [
+    "Vande Mataram 150 years commemoration, 7 Nov",
+    "വന്ദേമാതരത്തിന് നൂറ്റിയമ്പത് വർഷം"
+   ],
+   [
+    "commemoration till 7 Nov 2026",
+    "രണ്ടായിരത്തി ഇരുപത്തിയാറ് നവംബർ ഏഴ് വരെ"
+   ],
+   [
+    "coin and stamp released",
+    "സ്മാരക നാണയവും ഒരു തപാൽ സ്റ്റാമ്പും"
+   ],
+   [
+    "Bankimchandra, Anandamath, Bangadarshan",
+    "ബംഗദർശൻ എന്ന സാഹിത്യ മാസികയിൽ"
+   ],
+   [
+    "written on Akshaya Navami, 7 Nov 1875",
+    "ആയിരത്തി എണ്ണൂറ്റി എഴുപത്തിയഞ്ച് നവംബർ ഏഴിന്"
+   ],
+   [
+    "Booker 2025: Flesh by David Szalay",
+    "ഡേവിഡ് സലായുടെ ഫ്ലെഷ് എന്ന നോവലിന്"
+   ],
+   [
+    "first Hungarian-British winner",
+    "ആദ്യ ഹംഗേറിയൻ ബ്രിട്ടീഷ് എഴുത്തുകാരൻ"
+   ],
+   [
+    "prize 50,000 pounds",
+    "അമ്പതിനായിരം പൗണ്ടും ട്രോഫിയും"
+   ],
+   [
+    "chair Roddy Doyle, 1993 winner",
+    "ജൂറി അധ്യക്ഷൻ റോഡി ഡോയൽ"
+   ],
+   [
+    "Kiran Desai shortlisted",
+    "ദ ലോൺലിനസ് ഓഫ് സോണിയ ആൻഡ് സണ്ണി"
+   ],
+   [
+    "Bihar 243 seats, polls 6 and 11 Nov",
+    "നവംബർ ആറിനും പതിനൊന്നിനും"
+   ],
+   [
+    "turnout 67.13 percent",
+    "അറുപത്തിയേഴ് ദശാംശം ഒന്ന് മൂന്ന് ശതമാനം"
+   ],
+   [
+    "NDA 202, BJP 89, JDU 85",
+    "ബി ജെ പി എൺപത്തിയൊൻപത്, ജെ ഡി യു എൺപത്തിയഞ്ച്"
+   ],
+   [
+    "LJP(RV) 19, HAM 5, RLM 4",
+    "എൽ ജെ പി രാം വിലാസ് പത്തൊമ്പത്"
+   ],
+   [
+    "Mahagathbandhan 35: RJD 25, Congress 6",
+    "ആർ ജെ ഡി ഇരുപത്തിയഞ്ച്, കോൺഗ്രസ് ആറ്"
+   ],
+   [
+    "Nitish oath 20 Nov, Gandhi Maidan, Governor Arif Mohammed Khan",
+    "ഗവർണർ ആരിഫ് മുഹമ്മദ് ഖാൻ"
+   ],
+   [
+    "Nitish 10th time",
+    "മുഖ്യമന്ത്രിയായി സത്യവാചകം ചൊല്ലിക്കൊടുത്തു, പത്താം തവണ"
+   ],
+   [
+    "deputy CMs Samrat Choudhary, Vijay Kumar Sinha",
+    "സമ്രാട്ട് ചൗധരിയും വിജയ് കുമാർ സിൻഹയും"
+   ],
+   [
+    "Bhutan visit 11-12 Nov, King Jigme Khesar Namgyel Wangchuck",
+    "ജിഗ്മെ ഖേസർ നംഗ്യേൽ വാങ്ചുക്ക്"
+   ],
+   [
+    "Fourth King 70th birth anniversary",
+    "ജിഗ്മെ സിംഗ്യേ വാങ്ചുക്കിന്റെ എഴുപതാം ജന്മവാർഷിക"
+   ],
+   [
+    "Punatsangchhu-II 1020 MW inaugurated",
+    "ആയിരത്തി ഇരുപത് മെഗാവാട്ടിന്റെ പുനാത്സാങ്ചു ടു"
+   ],
+   [
+    "Punatsangchhu-I 1200 MW dam work to resume",
+    "ആയിരത്തി ഇരുനൂറ് മെഗാവാട്ടിന്റെ പുനാത്സാങ്ചു വൺ"
+   ],
+   [
+    "LoC Rs 4000 crore",
+    "നാലായിരം കോടി രൂപയുടെ വായ്പാ സഹായം"
+   ],
+   [
+    "check post at Hatisar opposite Gelephu",
+    "ഗെലെഫുവിന് എതിർവശത്ത് ഹതിസറിൽ"
+   ],
+   [
+    "CPI October 2025 0.25%",
+    "വെറും പൂജ്യം ദശാംശം രണ്ട് അഞ്ച് ശതമാനം"
+   ],
+   [
+    "September 1.44%",
+    "സെപ്റ്റംബറിൽ ഒന്ന് ദശാംശം നാല് നാല്"
+   ],
+   [
+    "lowest of current CPI series, base 2012",
+    "നിലവിലുള്ള സി പി ഐ പരമ്പരയിലെ ഏറ്റവും താഴ്ന്ന"
+   ],
+   [
+    "rural -0.25, urban 0.88",
+    "നഗരങ്ങളിൽ പൂജ്യം ദശാംശം എട്ട് എട്ട്"
+   ],
+   [
+    "food CFPI -5.02",
+    "മൈനസ് അഞ്ച് ദശാംശം പൂജ്യം രണ്ട്"
+   ],
+   [
+    "Janjatiya Gaurav Divas: Birsa Munda 150th",
+    "ബിർസ മുണ്ടയുടെ നൂറ്റിയമ്പതാം ജന്മവാർഷികം"
+   ],
+   [
+    "held at Dediapada, Narmada, Gujarat",
+    "നർമദ ജില്ലയിലെ ദേദിയാപാഡയിൽ"
+   ],
+   [
+    "projects over Rs 9,700 crore",
+    "ഒൻപതിനായിരത്തി എഴുനൂറ് കോടി"
+   ],
+   [
+    "42 EMRS inaugurated, 50 new",
+    "നാൽപ്പത്തിരണ്ട് ഏകലവ്യ മോഡൽ റെസിഡൻഷ്യൽ"
+   ],
+   [
+    "observed since 2021",
+    "ആചരിക്കുന്നത് രണ്ടായിരത്തി ഇരുപത്തിയൊന്ന് മുതൽ"
+   ],
+   [
+    "four Labour Codes effective 21 Nov",
+    "നാല് ലേബർ കോഡുകൾ അന്ന് പ്രാബല്യത്തിൽ"
+   ],
+   [
+    "Code on Wages 2019, other three 2020",
+    "കോഡ് ഓൺ വേജസ് രണ്ടായിരത്തി പത്തൊമ്പത്"
+   ],
+   [
+    "29 central laws rationalised",
+    "ഇരുപത്തിയൊൻപത് കേന്ദ്ര തൊഴിൽ നിയമങ്ങൾ"
+   ],
+   [
+    "gratuity for fixed-term after one year",
+    "ഗ്രാറ്റുവിറ്റി കിട്ടാൻ ഇനി അഞ്ച് വർഷം വേണ്ട, ഒരു വർഷം മതി"
+   ],
+   [
+    "gig and platform workers defined first time",
+    "പ്ലാറ്റ്ഫോം തൊഴിലാളികളെയും ആദ്യമായി നിർവചിച്ചു"
+   ],
+   [
+    "aggregators 1-2% of turnover, cap 5%",
+    "വാർഷിക വിറ്റുവരവിന്റെ ഒന്ന് മുതൽ രണ്ട് ശതമാനം"
+   ],
+   [
+    "free annual health check-up 40+",
+    "നാൽപ്പത് വയസ്സ് കഴിഞ്ഞവർക്ക് വർഷത്തിൽ സൗജന്യ"
+   ],
+   [
+    "single registration, licence, return",
+    "ഒറ്റ രജിസ്ട്രേഷൻ, ഒറ്റ ലൈസൻസ്, ഒറ്റ റിട്ടേൺ"
+   ],
+   [
+    "20th G20 summit, Johannesburg",
+    "ഇരുപതാമത് ജി ട്വന്റി നേതാക്കളുടെ ഉച്ചകോടിക്ക്"
+   ],
+   [
+    "first G20 on African soil",
+    "ആദ്യമായി ജി ട്വന്റി ഉച്ചകോടി ആഫ്രിക്കൻ മണ്ണിൽ"
+   ],
+   [
+    "theme Solidarity, Equality and Sustainability",
+    "സോളിഡാരിറ്റി, ഇക്വാലിറ്റി ആൻഡ് സസ്റ്റൈനബിലിറ്റി"
+   ],
+   [
+    "COP30 at Belem, Brazil",
+    "ബെലെമിൽ ഐക്യരാഷ്ട്ര കാലാവസ്ഥാ ഉച്ചകോടി"
+   ],
+   [
+    "Belem Package by 195 Parties, 22 Nov, 29 decisions",
+    "നൂറ്റിത്തൊണ്ണൂറ്റിയഞ്ച് കക്ഷികൾ ബെലെം പാക്കേജ്"
+   ],
+   [
+    "triple adaptation finance by 2035",
+    "രണ്ടായിരത്തി മുപ്പത്തിയഞ്ചോടെ മൂന്നിരട്ടിയാക്കും"
+   ],
+   [
+    "Tropical Forests Forever Fund 5.5 billion, 53 countries",
+    "അഞ്ചര ബില്യൺ ഡോളർ, അമ്പത്തിമൂന്ന് രാജ്യങ്ങൾ"
+   ],
+   [
+    "COP30 president Andre Correa do Lago",
+    "ആന്ദ്രേ കൊറേയ ദു ലാഗോ"
+   ],
+   [
+    "Surya Kant 53rd CJI, 24 Nov",
+    "അമ്പത്തിമൂന്നാമത് ചീഫ് ജസ്റ്റിസായി"
+   ],
+   [
+    "oath by President Murmu, in Hindi",
+    "അദ്ദേഹം സത്യപ്രതിജ്ഞ ചെയ്തത് ഹിന്ദിയിൽ"
+   ],
+   [
+    "predecessor B R Gavai",
+    "മുൻഗാമി ജസ്റ്റിസ് ബി ആർ ഗവായ്"
+   ],
+   [
+    "tenure till 9 Feb 2027",
+    "രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ഫെബ്രുവരി ഒൻപത് വരെ"
+   ],
+   [
+    "born Hisar, Haryana, 10 Feb 1962",
+    "ഹരിയാനയിലെ ഹിസാറിൽ"
+   ],
+   [
+    "former CJ of Himachal Pradesh High Court",
+    "ഹിമാചൽ പ്രദേശ് ഹൈക്കോടതിയുടെ ചീഫ് ജസ്റ്റിസ്"
+   ],
+   [
+    "Mitra Shakti XI, Belagavi, 10-23 Nov",
+    "ഇന്ത്യ ശ്രീലങ്ക സംയുക്ത സൈനികാഭ്യാസം, മിത്ര ശക്തി"
+   ],
+   [
+    "Garuda 25, 8th edition, IAF and France",
+    "ഗരുഡ ട്വന്റി ഫൈവ്, എട്ടാം പതിപ്പ്"
+   ],
+   [
+    "INS Mahe, first Mahe-class ASW SWC, 24 Nov Mumbai",
+    "മാഹി ക്ലാസിലെ ആദ്യത്തെ ആന്റി സബ്മറൈൻ"
+   ],
+   [
+    "built by Cochin Shipyard, over 80% indigenous",
+    "നിർമിച്ചത് കൊച്ചിൻ ഷിപ്പ്‌യാർഡ് ലിമിറ്റഡ്"
+   ],
+   [
+    "presided by Army chief Gen Upendra Dwivedi",
+    "കരസേനാ മേധാവി ജനറൽ ഉപേന്ദ്ര ദ്വിവേദി"
+   ],
+   [
+    "Lakshya Sen Australian Open, beat Yushi Tanaka",
+    "ഇരുപത്തിയാറാം റാങ്കുകാരനായ യൂഷി തനാകയെ"
+   ],
+   [
+    "Women Kabaddi WC: India beat Chinese Taipei 35-28, Dhaka",
+    "ചൈനീസ് തായ്പേയിയെ മുപ്പത്തിയഞ്ച് ഇരുപത്തിയെട്ടിന്"
+   ],
+   [
+    "FIDE World Cup Goa, Sindarov beat Wei Yi",
+    "ജവോഖിർ സിന്ദറോവ് ചൈനയുടെ വെയ് യിയെ"
+   ],
+   [
+    "youngest World Cup champion",
+    "ഏറ്റവും പ്രായം കുറഞ്ഞ ജേതാവ്"
+   ],
+   [
+    "SA won Tests 2-0; Guwahati by 408 runs",
+    "രണ്ടാം ടെസ്റ്റ് ഗുവാഹത്തിയിൽ, നാനൂറ്റി എട്ട് റൺസിന്"
+   ],
+   [
+    "India heaviest Test defeat by runs",
+    "ഇന്ത്യയുടെ ഏറ്റവും വലിയ ടെസ്റ്റ് തോൽവി"
+   ],
+   [
+    "Constitution Day at Central Hall of Samvidhan Sadan",
+    "സംവിധാൻ സദനിലെ സെൻട്രൽ ഹാളിൽ"
+   ],
+   [
+    "Constitution in nine languages incl. Malayalam",
+    "ഭരണഘടന ഒൻപത് ഭാഷകളിൽ ഡിജിറ്റലായി"
+   ],
+   [
+    "theme Hamara Samvidhan, Hamara Swabhiman",
+    "ഹമാരാ സംവിധാൻ, ഹമാരാ സ്വാഭിമാൻ"
+   ],
+   [
+    "observed since 2015",
+    "രണ്ടായിരത്തി പതിനഞ്ചിലാണ് നവംബർ ഇരുപത്തിയാറ്"
+   ],
+   [
+    "GDP Q2 2025-26: 8.2%",
+    "യഥാർത്ഥ ജി ഡി പി വളർച്ച എട്ട് ദശാംശം രണ്ട് ശതമാനം"
+   ],
+   [
+    "Q2 2024-25 was 5.6%",
+    "ഇതേ പാദത്തിൽ അഞ്ച് ദശാംശം ആറ്"
+   ],
+   [
+    "nominal 8.7, GVA 8.1, manufacturing 9.1",
+    "മാനുഫാക്ചറിംഗ്, ഒൻപത് ദശാംശം ഒന്ന്"
+   ],
+   [
+    "real GDP Rs 48.63 lakh crore",
+    "നാൽപ്പത്തിയെട്ട് ദശാംശം ആറ് മൂന്ന് ലക്ഷം കോടി"
+   ],
+   [
+    "H1 growth 8.0%",
+    "ആദ്യ പകുതിയിൽ വളർച്ച എട്ട് ശതമാനം"
+   ],
+   [
+    "practice round",
+    "ഇനി ഇതാ അതിവേഗ റൗണ്ട്"
+   ],
+   [
+    "practice: Surya Kant earlier CJ of Himachal Pradesh HC",
+    "Himachal Pradesh High Court"
+   ],
+   [
+    "practice: Constitution Day statement question",
+    "Only 1. It is observed since 2015"
+   ],
+   [
+    "traps",
+    "പരീക്ഷയിലെ കെണികൾ"
+   ],
+   [
+    "trap: CMS-03 GTO vs BlueBird LEO",
+    "ഡിസംബറിലെ ബ്ലൂബേർഡ് എൽ വി എം ത്രീയുടെ ഏറ്റവും"
+   ],
+   [
+    "trap: real 8.2 vs nominal 8.7 vs H1 8.0",
+    "എട്ട് ദശാംശം ഏഴ് നോമിനൽ"
+   ],
+   [
+    "recap",
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ]
+  ],
+  "Extra4": [
+   [
+    "chapter opening",
+    "അധ്യായം നാൽപ്പത്തിയാറ്: എതിർവാക്ക്"
+   ],
+   [
+    "story: Varghese at the ward door, once only",
+    "ഒരിക്കൽ മാത്രം കണ്ടാൽ മതി എന്ന് മാത്രം പറയുന്നു"
+   ],
+   [
+    "story: Annie sister keeps an antonym diary for her PSC exam",
+    "പുറംചട്ടയിൽ വലിയ അക്ഷരത്തിൽ: എതിർവാക്ക് ഡയറി"
+   ],
+   [
+    "story: Varghese without his gold chain",
+    "ആ കനത്ത സ്വർണ്ണമാല ഇല്ല"
+   ],
+   [
+    "story: Raghavan asks to hear him at the door",
+    "അവനെ വാതിൽക്കൽ നിൽക്കാൻ വിട്. അകത്ത് വേണ്ട"
+   ],
+   [
+    "antonym pair: Enormous / Tiny",
+    "Enormous, വളരെ വലിയ. എതിർ Tiny"
+   ],
+   [
+    "what an antonym is",
+    "Antonym എന്നാൽ ഒരു വാക്കിന്റെ നേരെ എതിർ അർത്ഥമുള്ള വാക്ക്"
+   ],
+   [
+    "SSC form: of the given word",
+    "ഒന്ന്, Select the most appropriate ANTONYM of the given word"
+   ],
+   [
+    "SSC form: underlined word in a sentence",
+    "ഒരു വാക്യവും അതിൽ അടിവരയിട്ട വാക്കും"
+   ],
+   [
+    "SSC form: highlighted word in the given sentence",
+    "മൂന്ന്, ANTONYM of the highlighted word"
+   ],
+   [
+    "SSC form: expresses the opposite meaning",
+    "നാല്, Select the option that expresses the opposite"
+   ],
+   [
+    "SSC form: most opposite in meaning",
+    "അഞ്ച്, Choose the word that is most opposite"
+   ],
+   [
+    "sentence given: opposite of that meaning in the sentence",
+    "വാക്യം തന്നാൽ ആ വാക്യത്തിലെ അർത്ഥത്തിന്റെ എതിർ"
+   ],
+   [
+    "method step 1: meaning first, before the options",
+    "ഓപ്ഷൻ നോക്കും മുമ്പ് അർത്ഥം പറയുക"
+   ],
+   [
+    "method step 3: cut the synonym trap",
+    "സിനോനിം കെണി വെട്ടുക: Gigantic"
+   ],
+   [
+    "method step 4: cut unrelated look-alike words",
+    "ബന്ധമില്ലാത്ത, കാഴ്ചയിൽ അടുപ്പം തോന്നുന്നവ വെട്ടുക"
+   ],
+   [
+    "method step 5: same part of speech",
+    "പാർട്ട് ഓഫ് സ്പീച്ച് ഒന്നാകണം"
+   ],
+   [
+    "antonym pair: Flee / Confront",
+    "Flee, പേടിച്ച് ഓടിപ്പോവുക. എതിർ Confront"
+   ],
+   [
+    "antonym pair: Retreat / Advance",
+    "Retreat, പിന്മാറുക. എതിർ Advance"
+   ],
+   [
+    "antonym pair: Surrender / Resist",
+    "Surrender, കീഴടങ്ങുക. എതിർ Resist"
+   ],
+   [
+    "antonym pair: Imprison / Liberate",
+    "Imprison, തടവിലാക്കുക. എതിർ Liberate"
+   ],
+   [
+    "antonym pair: Capture / Release",
+    "Capture, പിടികൂടുക. എതിർ Release"
+   ],
+   [
+    "story: Varghese came to surrender",
+    "ഞാൻ കീഴടങ്ങാൻ വന്നതാ"
+   ],
+   [
+    "antonym pair: Extol / Decry",
+    "Extol, വാനോളം പുകഴ്ത്തുക. എതിർ Decry"
+   ],
+   [
+    "antonym pair: Laud / Censure",
+    "Laud, പ്രശംസിക്കുക. എതിർ Censure"
+   ],
+   [
+    "antonym pair: Applaud / Deride",
+    "Applaud, കയ്യടിച്ച് അഭിനന്ദിക്കുക. എതിർ Deride"
+   ],
+   [
+    "antonym pair: Eulogise / Vilify",
+    "Eulogise, വാഴ്ത്തിപ്പറയുക. എതിർ Vilify"
+   ],
+   [
+    "antonym pair: Acclaim / Condemn",
+    "Acclaim, ഒന്നടങ്കം വാഴ്ത്തുക. എതിർ Condemn"
+   ],
+   [
+    "antonym pair: Prosperous / Destitute",
+    "Prosperous, പണവും ഐശ്വര്യവുമുള്ള. എതിർ Destitute"
+   ],
+   [
+    "antonym pair: Affluence / Penury",
+    "Affluence, സമ്പൽസമൃദ്ധി. എതിർ Penury"
+   ],
+   [
+    "antonym pair: Surplus / Deficit",
+    "Surplus, മിച്ചം. എതിർ Deficit"
+   ],
+   [
+    "antonym pair: Thrive / Languish",
+    "Thrive, തഴച്ചുവളരുക. എതിർ Languish"
+   ],
+   [
+    "antonym pair: Ostentatious / Understated",
+    "Ostentatious, ആളുകളെ കാണിക്കാനുള്ള ആർഭാടം. എതിർ Understated"
+   ],
+   [
+    "antonym pair: Conceited / Unassuming",
+    "Conceited, സ്വയം വലിയവനെന്ന് കരുതുന്ന. എതിർ Unassuming"
+   ],
+   [
+    "antonym pair: Pompous / Unpretentious",
+    "Pompous, പൊങ്ങച്ചവും ജാഡയുമുള്ള. എതിർ Unpretentious"
+   ],
+   [
+    "antonym pair: Insolent / Deferential",
+    "Insolent, ധിക്കാരം കാട്ടുന്ന. എതിർ Deferential"
+   ],
+   [
+    "antonym pair: Intrepid / Timorous",
+    "Intrepid, ഒട്ടും ഭയമില്ലാത്ത. എതിർ Timorous"
+   ],
+   [
+    "antonym pair: Valour / Cowardice",
+    "Valour, ശൗര്യം. എതിർ Cowardice"
+   ],
+   [
+    "antonym pair: Dauntless / Faint-hearted",
+    "Dauntless, ഒന്നിനും തളർത്താനാവാത്ത. എതിർ Faint-hearted"
+   ],
+   [
+    "antonym pair: Assertive / Meek",
+    "Assertive, ഉറച്ച് കാര്യം പറയുന്ന. എതിർ Meek"
+   ],
+   [
+    "story: Varghese admits the fire threat",
+    "ആ രാത്രി ഞാൻ പറഞ്ഞ വാക്ക്... വീട്... തീ..."
+   ],
+   [
+    "story: Raghavan: that fear was my courage",
+    "ആ പേടിയായിരുന്നു എന്റെ ധൈര്യം"
+   ],
+   [
+    "antonym pair: Veracity / Falsehood",
+    "Veracity, സത്യസന്ധത. എതിർ Falsehood"
+   ],
+   [
+    "antonym pair: Authentic / Counterfeit",
+    "Authentic, യഥാർത്ഥമായ. എതിർ Counterfeit"
+   ],
+   [
+    "antonym pair: Guilty / Innocent",
+    "Guilty, കുറ്റം ചെയ്ത. എതിർ Innocent"
+   ],
+   [
+    "antonym pair: Acquit / Convict",
+    "Acquit, കുറ്റവിമുക്തനാക്കുക. എതിർ Convict"
+   ],
+   [
+    "antonym pair: Disclose / Withhold",
+    "Disclose, വെളിപ്പെടുത്തുക. എതിർ Withhold"
+   ],
+   [
+    "story: Raghavan tells Varghese that Annamma kept the box",
+    "നിന്റെ അന്നമ്മ"
+   ],
+   [
+    "story: Varghese did not know",
+    "അന്നമ്മ... അവൾ... അറിഞ്ഞിരുന്നോ?"
+   ],
+   [
+    "antonym pair: Amicable / Hostile",
+    "Amicable, സൗഹാർദ്ദപരമായ. എതിർ Hostile"
+   ],
+   [
+    "antonym pair: Harmony / Discord",
+    "Harmony, ഐക്യം. എതിർ Discord"
+   ],
+   [
+    "antonym pair: Ally / Adversary",
+    "Ally, കൂടെ നിൽക്കുന്നയാൾ. എതിർ Adversary"
+   ],
+   [
+    "antonym pair: Amity / Enmity",
+    "Amity, സൗഹൃദം. എതിർ Enmity"
+   ],
+   [
+    "antonym pair: Reconcile / Estrange",
+    "Reconcile, പിണക്കം തീർത്ത് ഒന്നിക്കുക. എതിർ Estrange"
+   ],
+   [
+    "antonym pair: Animosity / Goodwill",
+    "Animosity, കടുത്ത വിരോധം. എതിർ Goodwill"
+   ],
+   [
+    "story: Varghese walks out with George to surrender",
+    "നടന്നോ. ജീപ്പ് താഴെയുണ്ട്"
+   ],
+   [
+    "story: Joji watches from the stairs and does not stop him",
+    "ജോജി അനങ്ങിയില്ല, തടഞ്ഞില്ല"
+   ],
+   [
+    "antonym pair: Forbidden / Allowed",
+    "Forbidden, വിലക്കിയത്. എതിർ Allowed"
+   ],
+   [
+    "antonym pair: Compulsory / Optional",
+    "Compulsory, നിർബന്ധമായ. എതിർ Optional"
+   ],
+   [
+    "antonym pair: Mandatory / Voluntary",
+    "Mandatory, നിയമം കൊണ്ട് നിർബന്ധം. എതിർ Voluntary"
+   ],
+   [
+    "Sanction has two meanings: permission and penalty",
+    "Sanction. ഇതിന് രണ്ട് മുഖം"
+   ],
+   [
+    "Sanction as permission: opposite Prohibition or Refusal",
+    "എതിർ Prohibition അല്ലെങ്കിൽ Refusal"
+   ],
+   [
+    "prefix il before l",
+    "l ന് il: illegal, illiterate, illogical, illegible"
+   ],
+   [
+    "prefix ir before r",
+    "r ന് ir: irregular, irrelevant, irresponsible"
+   ],
+   [
+    "prefix im before b, m, p",
+    "impatient, impossible, immature, immoral"
+   ],
+   [
+    "prefix in",
+    "in: incapable, incompetent, incomplete"
+   ],
+   [
+    "prefix un, the commonest",
+    "ഏറ്റവും സാധാരണം un: unhappy, unfair, unable"
+   ],
+   [
+    "prefix dis",
+    "dis: dishonest, disagree, dislike"
+   ],
+   [
+    "prefix mis = wrongly",
+    "misfortune, misunderstand, misbehave"
+   ],
+   [
+    "prefix non",
+    "non-violent, non-cooperation, non-existent"
+   ],
+   [
+    "im before b, m, p is a tendency: unpopular, unpaid",
+    "unpopular, unpaid, unbelievable"
+   ],
+   [
+    "suffix pairs ful and less",
+    "merciful എതിർ merciless"
+   ],
+   [
+    "trap: inflammable means easily burns, same as flammable",
+    "Inflammable എന്നാൽ എളുപ്പം തീ പിടിക്കുന്നത്"
+   ],
+   [
+    "opposite of inflammable is non-flammable",
+    "flammable തന്നെ. എതിർ Non-flammable"
+   ],
+   [
+    "trap: invaluable means priceless; opposite worthless",
+    "priceless; എതിർ Worthless"
+   ],
+   [
+    "trap: infamous is not the opposite of famous",
+    "Infamous ഫേമസിന്റെ എതിരല്ല"
+   ],
+   [
+    "trap: disinterested means impartial",
+    "പക്ഷം പിടിക്കാത്ത, impartial"
+   ],
+   [
+    "antonym pair: Accelerate / Decelerate",
+    "Accelerate, വേഗം കൂട്ടുക. എതിർ Decelerate"
+   ],
+   [
+    "antonym pair: Inflate / Deflate",
+    "Inflate, വീർപ്പിക്കുക. എതിർ Deflate"
+   ],
+   [
+    "antonym pair: Wax / Wane",
+    "Wax, ചന്ദ്രനെപ്പോലെ വളരുക. എതിർ Wane"
+   ],
+   [
+    "antonym pair: Proliferate / Dwindle",
+    "Proliferate, വേഗത്തിൽ പെരുകുക. എതിർ Dwindle"
+   ],
+   [
+    "antonym pair: Soar / Plummet",
+    "Soar, കുതിച്ചുയരുക. എതിർ Plummet"
+   ],
+   [
+    "antonym pair: Appreciate / Depreciate",
+    "Appreciate, മൂല്യം കൂടുക. എതിർ Depreciate"
+   ],
+   [
+    "antonym pair: Magnify / Minimise",
+    "Magnify, പെരുപ്പിക്കുക. എതിർ Minimise"
+   ],
+   [
+    "antonym pair: Mammoth / Minuscule",
+    "Mammoth, ഭീമാകാരമായ. എതിർ Minuscule"
+   ],
+   [
+    "antonym pair: Colossal / Diminutive",
+    "Colossal, പടുകൂറ്റൻ. എതിർ Diminutive"
+   ],
+   [
+    "antonym pair: Periodic / Irregular",
+    "Periodic, കൃത്യ ഇടവേളകളിൽ. എതിർ Irregular"
+   ],
+   [
+    "antonym pair: Perpetual / Momentary",
+    "Perpetual, എന്നും നിലനിൽക്കുന്ന. എതിർ Momentary"
+   ],
+   [
+    "antonym pair: Systematic / Haphazard",
+    "Systematic, ചിട്ടയായ. എതിർ Haphazard"
+   ],
+   [
+    "antonym pair: Chaos / Order",
+    "Chaos, കൂട്ടക്കുഴപ്പം. എതിർ Order"
+   ],
+   [
+    "antonym pair: Frail / Hale",
+    "Frail, ദുർബലമായ. എതിർ Hale"
+   ],
+   [
+    "antonym pair: Recuperate / Deteriorate",
+    "Recuperate, സുഖം പ്രാപിക്കുക. എതിർ Deteriorate"
+   ],
+   [
+    "antonym pair: Lethal / Innocuous",
+    "Lethal, മാരകമായ. എതിർ Innocuous"
+   ],
+   [
+    "antonym pair: Chronic / Acute",
+    "Chronic, ദീർഘകാലം നീളുന്ന. എതിർ Acute"
+   ],
+   [
+    "context: the opposite changes with the sentence (light, fair, hard)",
+    "A light bag ന്റെ എതിർ heavy, a light room ന്റെ എതിർ dark"
+   ],
+   [
+    "antonym pair: Ecstasy / Agony",
+    "Ecstasy, അതിരില്ലാത്ത ആനന്ദം. എതിർ Agony"
+   ],
+   [
+    "antonym pair: Lively / Sombre",
+    "Lively, ജീവനും ഉത്സാഹവുമുള്ള. എതിർ Sombre"
+   ],
+   [
+    "antonym pair: Amusing / Boring",
+    "Amusing, രസകരമായ. എതിർ Boring"
+   ],
+   [
+    "antonym pair: Annoy / Gratify",
+    "Annoy, ശല്യപ്പെടുത്തുക. എതിർ Gratify"
+   ],
+   [
+    "antonym pair: Despair / Hope",
+    "Despair, നിരാശ. എതിർ Hope"
+   ],
+   [
+    "antonym pair: Melancholy / Merry",
+    "Melancholy, വിഷാദമുള്ള. എതിർ Merry"
+   ],
+   [
+    "practice: Valour needs a noun, Cowardice not Cowardly",
+    "ഉത്തരം Cowardice, നൗൺ"
+   ],
+   [
+    "practice: Wax as the moon growing, answer Wane",
+    "ഇവിടെ ചന്ദ്രന്റെ വളർച്ച. Wane"
+   ],
+   [
+    "practice: sharp knife, opposite Blunt; Clever is the other meaning",
+    "മൂർച്ചയുടെ എതിർ Blunt"
+   ],
+   [
+    "trap: same part of speech",
+    "നൗണിന് നൗൺ, അഡ്ജക്ടീവിന് അഡ്ജക്ടീവ്"
+   ],
+   [
+    "recap recited by Chinnu",
+    "ഒറ്റ ശ്വാസത്തിൽ ആവർത്തനം"
+   ],
+   [
+    "story: doctor: home the day after tomorrow",
+    "മറ്റന്നാൾ വീട്ടിൽ കൊണ്ടുപോകാം"
+   ],
+   [
+    "story: the unopened letters in the tin box",
+    "ഇരുപത് കൊല്ലമായി ആരും തുറക്കാത്ത കുറെ കത്തുകൾ"
+   ],
+   [
+    "story: ending line",
+    "അടച്ചുവെച്ച വാതിലാ, ഉണ്ണീ. നാളെ ഞാൻ അത് തുറക്കും"
+   ]
   ]
  },
  "pending": []

@@ -11264,6 +11264,1066 @@
      "MNRE runs PM Surya Ghar."
     ]
    }
+  ],
+  "Reasoning12": [
+   {
+    "s": "Reasoning",
+    "t": "Direction: distance and direction",
+    "q": "Starting from point A, Mohan walks 15 m towards the east. He then takes a left turn and walks 36 m. How far is he from point A and in which direction?",
+    "o": [
+     "51 m towards north-east",
+     "39 m towards north-west",
+     "39 m towards north-east",
+     "21 m towards north-east"
+    ],
+    "a": 2,
+    "e": "East 15, then facing east left is north 36; √(225 + 1296) = √1521 = 39 m, north-east.",
+    "ml": "East 15, north 36 → √1521 = 39, north-east.",
+    "w": [
+     "51 m is 15 + 36, the total distance walked, not the shortest.",
+     "North-west would need the first leg towards the west.",
+     "",
+     "21 m is 36 − 15; the legs are at right angles, so use Pythagoras."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: position from the start",
+    "q": "Rita is facing west. She walks 10 m, turns left and walks 5 m, then turns left again and walks 10 m. Where is she now with respect to her starting point?",
+    "o": [
+     "5 m towards the east",
+     "5 m towards the south",
+     "25 m towards the south",
+     "5 m towards the north"
+    ],
+    "a": 1,
+    "e": "West 10, left of west is south 5, left of south is east 10; the 10 m west and 10 m east cancel, so she is 5 m south of the start.",
+    "ml": "West 10, south 5, east 10 → 5 m south. East is her facing, not her position.",
+    "w": [
+     "East is the direction she is facing, not her position.",
+     "",
+     "25 m adds all the legs.",
+     "Facing west, a left turn is south, not north."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: two persons",
+    "q": "Two cars start from the same point. One goes 18 km towards the north and the other goes 7 km towards the south. What is the distance between the two cars?",
+    "o": [
+     "11 km",
+     "19.3 km",
+     "25 km",
+     "18 km"
+    ],
+    "a": 2,
+    "e": "Opposite directions: add the distances, 18 + 7 = 25 km.",
+    "ml": "Opposite direction → കൂട്ടണം: 18 + 7 = 25.",
+    "w": [
+     "11 km subtracts; that is for the same direction.",
+     "19.3 km uses Pythagoras, which is only for paths at right angles.",
+     "",
+     "18 km ignores the second car."
+    ],
+    "lv": "text"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: reach the start again",
+    "q": "Anita starts from point A and drives 9 km towards the north. She then takes a right turn, drives 4 km, takes a right turn and drives 14 km. She then takes a left turn and drives 8 km. How far (shortest distance) and towards which direction should she drive in order to reach point A again? (All turns are 90 degree turns only unless specified.)",
+    "o": [
+     "13 km towards south-east",
+     "17 km towards north-west",
+     "13 km towards north-east",
+     "13 km towards north-west"
+    ],
+    "a": 3,
+    "e": "North 9, east 4, south 14, east 8: she is 12 km east and 5 km south of A; √(144 + 25) = 13; to go back she drives 13 km towards north-west.",
+    "ml": "12 km east, 5 km south → 13 km south-east of A; തിരിച്ചു പോകാൻ എതിർദിശ: north-west.",
+    "w": [
+     "South-east is where she is from A; the question asks the way back.",
+     "17 km adds 12 and 5 instead of using Pythagoras.",
+     "North-east would need her to be south-west of A.",
+     ""
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: from the start vs facing",
+    "q": "Starting from his house, Deepak walks 6 km towards the south. He takes a left turn and walks 8 km, and then takes another left turn and walks 12 km. In which direction is he now with respect to his house?",
+    "o": [
+     "North-east",
+     "North",
+     "South-east",
+     "East"
+    ],
+    "a": 0,
+    "e": "South 6, left of south is east 8, left of east is north 12: north-south 12 − 6 = 6 north, east 8 → north-east (10 km).",
+    "ml": "6 north, 8 east → north-east. North is his facing.",
+    "w": [
+     "",
+     "North is the direction he is facing, not his position.",
+     "He went 12 km north after 6 km south, so he is north of the house.",
+     "He is 6 km north too, so the answer is a corner direction."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: two persons with turns",
+    "q": "P and Q start from the same point. P walks 11 m towards the north, takes a left turn and walks 5 m. Q walks 5 m towards the south, takes a left turn and walks 7 m. What is the shortest distance between P and Q?",
+    "o": [
+     "16 m",
+     "12 m",
+     "28 m",
+     "20 m"
+    ],
+    "a": 3,
+    "e": "P is 5 m west and 11 m north; facing south, left is east, so Q is 7 m east and 5 m south. Gaps 12 and 16 → √400 = 20 m.",
+    "ml": "P (5 W, 11 N), Q (7 E, 5 S) → gaps 12, 16 → 20.",
+    "w": [
+     "16 m is only the north-south gap.",
+     "12 m is only the east-west gap.",
+     "28 m adds the two gaps.",
+     ""
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: meeting point",
+    "q": "Point N is 24 m to the east of point M. Arun starts from M and walks 18 m towards the south. Varun starts from N, walks 18 m towards the south, then turns right and walks until he meets Arun. What is the shortest distance between point N and the meeting point?",
+    "o": [
+     "30 m",
+     "42 m",
+     "24 m",
+     "18 m"
+    ],
+    "a": 0,
+    "e": "They meet 18 m south of M, which is 24 m west and 18 m south of N; √(576 + 324) = √900 = 30 m.",
+    "ml": "Meeting point: N ൽ നിന്ന് 24 W, 18 S → 30 m.",
+    "w": [
+     "",
+     "42 m is the distance Varun walked, not the straight line.",
+     "24 m is the distance between M and N.",
+     "18 m is only the southward leg."
+    ],
+    "lv": "ssc"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: ranking",
+    "q": "From point O, A walks 10 m towards the north and then 24 m towards the east. B walks 16 m towards the south and then 12 m towards the west. C walks 30 m towards the west, takes a left turn and walks 7 m. Which of the following arranges them in decreasing order of their distance from O?",
+    "o": [
+     "A, C, B",
+     "C, A, B",
+     "C, B, A",
+     "B, A, C"
+    ],
+    "a": 1,
+    "e": "A: √(100 + 576) = 26 m. B: √(256 + 144) = 20 m. C: facing west, left is south: √(900 + 49) = √949 ≈ 30.8 m. Order C, A, B.",
+    "ml": "A 26, B 20, C ≈ 30.8 → C, A, B.",
+    "w": [
+     "C (about 30.8 m) is farther than A (26 m).",
+     "",
+     "B (20 m) is nearer than A (26 m).",
+     "B, A, C is the increasing order; the question asks for the decreasing order."
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: root 2 answer",
+    "q": "Ravi walks 10 m towards the north, takes a right turn and walks 4 m, takes a right turn and walks 4 m, and then takes a left turn and walks 2 m. How far is he from his starting point and in which direction?",
+    "o": [
+     "12 m towards north-east",
+     "6√2 m towards south-west",
+     "6√2 m towards north-east",
+     "6 m towards north-east"
+    ],
+    "a": 2,
+    "e": "North 10, east 4, south 4, east 2: north-south 6 north, east-west 6 east; √(36 + 36) = 6√2 m, north-east.",
+    "ml": "6 N, 6 E → 6√2 ≈ 8.49 m, north-east.",
+    "w": [
+     "12 m adds 6 and 6.",
+     "South-west is the direction of the start from him.",
+     "",
+     "6 m is only one of the two parts."
+    ],
+    "lv": "series"
+   },
+   {
+    "s": "Reasoning",
+    "t": "Direction: position and facing",
+    "q": "Kavya walks 20 m towards the west, turns left and walks 15 m, turns left again and walks 40 m, and then turns left and walks 15 m. Where is she now with respect to her starting point, and which direction is she facing?",
+    "o": [
+     "20 m to the east, facing north",
+     "20 m to the west, facing north",
+     "20 m to the east, facing south",
+     "60 m to the east, facing north"
+    ],
+    "a": 0,
+    "e": "West 20, south 15, east 40, north 15: the 15 m legs cancel and 40 − 20 = 20 m east; her last left turn from east makes her face north.",
+    "ml": "West 20, south 15, east 40, north 15 → 20 m east, facing north.",
+    "w": [
+     "",
+     "She went 40 m east after 20 m west, so she is east of the start.",
+     "Facing east, a left turn is north, not south.",
+     "60 m adds 20 and 40; west and east must be subtracted."
+    ],
+    "lv": "series"
+   }
+  ],
+  "English12": [
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "do / does + V1",
+    "q": "Select the most appropriate option to fill in the blank. Does your brother ______ in Chennai?",
+    "o": [
+     "works",
+     "work",
+     "worked",
+     "working"
+    ],
+    "a": 1,
+    "e": "After does, the main verb is always the base form V1: Does your brother work in Chennai?",
+    "ml": "does കഴിഞ്ഞ് V1 മാത്രം: work.",
+    "w": [
+     "The s is already carried by does, so works is wrong.",
+     "",
+     "After does, the past form worked cannot come.",
+     "working needs is or are, not does."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "has / have + V3",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. The children / have ate / all the mangoes / from the basket.",
+    "o": [
+     "The children",
+     "have ate",
+     "all the mangoes",
+     "from the basket"
+    ],
+    "a": 1,
+    "e": "have needs the past participle V3: have eaten. ate is only V2.",
+    "ml": "have കഴിഞ്ഞ് V3: eaten. ate V2 ആണ്.",
+    "w": [
+     "The children is a correct plural subject for have.",
+     "",
+     "all the mangoes is correct.",
+     "from the basket is correct."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Modal: must",
+    "q": "Select the most appropriate option to fill in the blank. As the contract says, the workers ______ finish the bridge before the monsoon.",
+    "o": [
+     "need",
+     "dare",
+     "must",
+     "might"
+    ],
+    "a": 2,
+    "e": "A contract rule shows necessity, so must + V1: must finish.",
+    "ml": "നിർബന്ധം കാണിക്കാൻ must + V1.",
+    "w": [
+     "need as a modal is used in negatives and questions, not in a positive like this.",
+     "dare as a modal is used in negatives and questions, and it means courage.",
+     "",
+     "might shows only a weak possibility, not a rule."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "lay / lie",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select No substitution required. The hen has lain three eggs since morning. (underlined: has lain)",
+    "o": [
+     "has laid",
+     "has lied",
+     "has layed",
+     "No substitution required"
+    ],
+    "a": 0,
+    "e": "To put an egg is lay (with an object), and its V3 is laid: has laid. lain is the V3 of lie (rest).",
+    "ml": "മുട്ട ഇടുന്നത് lay, V3 laid. lain എന്നത് lie (കിടക്കുക).",
+    "w": [
+     "",
+     "lied is the V3 of lie meaning to tell a lie.",
+     "layed is not a word; the V3 is laid.",
+     "has lain is wrong because lie takes no object and three eggs is an object."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "need not + V1",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. He need not / to worry about / the result of the test / No error",
+    "o": [
+     "He need not",
+     "to worry about",
+     "the result of the test",
+     "No error"
+    ],
+    "a": 1,
+    "e": "need not is used as a modal here, so it is followed by V1 without to: He need not worry about the result.",
+    "ml": "മോഡലായ need not കഴിഞ്ഞ് to ഇല്ല: need not worry.",
+    "w": [
+     "He need not is a correct modal form with no s.",
+     "",
+     "the result of the test is correct.",
+     "There is an error: to must be removed."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "rise / raise",
+    "q": "Select the most appropriate option to fill in the blank. The price of onions has ______ sharply this week.",
+    "o": [
+     "raised",
+     "rose",
+     "arisen",
+     "risen"
+    ],
+    "a": 3,
+    "e": "Prices go up by themselves, so the verb is rise (no object); after has, its V3 risen.",
+    "ml": "തനിയെ കൂടുന്നത് rise; has കഴിഞ്ഞ് V3 risen.",
+    "w": [
+     "raised needs an object (someone raises the price).",
+     "rose is V2 and cannot follow has.",
+     "arisen means appeared or came up (a problem has arisen), not went up.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "be used to + V-ing",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select No substitution required. After ten years in the Gulf, he is used to drive on the right side of the road. (underlined: is used to drive)",
+    "o": [
+     "used to driving",
+     "is used to driving",
+     "is use to drive",
+     "No substitution required"
+    ],
+    "a": 1,
+    "e": "be used to means accustomed, and its to is a preposition, so the ing form follows: is used to driving.",
+    "ml": "be used to (ശീലമായി) കഴിഞ്ഞ് ing: is used to driving.",
+    "w": [
+     "used to without be needs V1 for a past habit, so used to driving is wrong.",
+     "",
+     "use without d is wrong after is.",
+     "is used to drive is an error."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "would + V1 (past habit)",
+    "q": "The following sentence has been split into segments. Identify the segment that contains an error. Every evening / the old man / would sat / on the verandah.",
+    "o": [
+     "Every evening",
+     "the old man",
+     "would sat",
+     "on the verandah"
+    ],
+    "a": 2,
+    "e": "would is a modal (here a past habit) and takes V1: would sit.",
+    "ml": "would ഒരു മോഡൽ, അതിന് ശേഷം V1: would sit.",
+    "w": [
+     "Every evening is correct.",
+     "the old man is correct.",
+     "",
+     "on the verandah is correct."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "hung / hanged",
+    "q": "Select the most appropriate option to fill in the blank. Old photographs of the freedom fighters ______ on the walls of the panchayat hall.",
+    "o": [
+     "were hanged",
+     "were hunged",
+     "were hung",
+     "hanged"
+    ],
+    "a": 2,
+    "e": "For things, hang has the forms hang, hung, hung; the passive is were hung. hanged is only for putting a person to death.",
+    "ml": "സാധനങ്ങൾക്ക് hung; hanged വധശിക്ഷയ്ക്ക് മാത്രം.",
+    "w": [
+     "hanged is used only for the execution of a person.",
+     "hunged is not a word.",
+     "",
+     "hanged is the wrong form, and the photographs do not hang anything themselves, so an active verb does not fit."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Spelling of ed forms",
+    "q": "Choose the misspelt word.",
+    "o": [
+     "omitted",
+     "visited",
+     "admited",
+     "panicked"
+    ],
+    "a": 2,
+    "e": "admit is stressed on the last syllable, so the t is doubled: admitted.",
+    "ml": "admit ന്റെ അവസാന ഭാഗത്ത് ഊന്നൽ, അതുകൊണ്ട് tt: admitted.",
+    "w": [
+     "omitted is correct: omit is stressed at the end, so tt.",
+     "visited is correct: visit is stressed at the start, so no doubling.",
+     "",
+     "panicked is correct: a verb ending in c adds k."
+    ]
+   }
+  ],
+  "GA13": [
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "text",
+    "q": "In which of the following regions was the Permanent Settlement introduced in 1793?",
+    "o": [
+     "Madras and Bombay",
+     "Bengal, Bihar and Orissa",
+     "North-Western Provinces and Punjab",
+     "Awadh and Rohilkhand"
+    ],
+    "a": 1,
+    "e": "Lord Cornwallis made the Permanent Settlement with the zamindars of Bengal, Bihar and Orissa in 1793.",
+    "ml": "ശാശ്വത ഒത്തുതീർപ്പ് 1793: ബംഗാൾ, ബിഹാർ, ഒറീസ്സ.",
+    "w": [
+     "Madras and Bombay had the Ryotwari system.",
+     "",
+     "The North-Western Provinces and Punjab had the Mahalwari system.",
+     "Awadh was annexed only in 1856 and was not under the Permanent Settlement."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "text",
+    "q": "During the tenure of which Governor-General was the first passenger railway line in India opened in 1853?",
+    "o": [
+     "Lord William Bentinck",
+     "Lord Canning",
+     "Lord Dalhousie",
+     "Lord Hardinge"
+    ],
+    "a": 2,
+    "e": "The first passenger train ran from Bombay to Thane on 16 April 1853, when Lord Dalhousie (1848-1856) was Governor-General.",
+    "ml": "ആദ്യ തീവണ്ടി 1853, ഡൽഹൗസി.",
+    "w": [
+     "Bentinck left India in 1835.",
+     "Canning came only in 1856.",
+     "",
+     "Hardinge (1844-1848) was before Dalhousie."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "text",
+    "q": "The Wood Despatch of 1854 recommended the setting up of universities in India on the model of the University of:",
+    "o": [
+     "Oxford",
+     "Cambridge",
+     "Edinburgh",
+     "London"
+    ],
+    "a": 3,
+    "e": "It proposed universities at Calcutta, Bombay and Madras on the London University model; they were set up in 1857.",
+    "ml": "വുഡ്സ് ഡെസ്പാച്ച്: ലണ്ടൻ മാതൃക.",
+    "w": [
+     "Oxford was not the model named in the Despatch.",
+     "Cambridge was not the model named in the Despatch.",
+     "Edinburgh was not the model named in the Despatch.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "ssc",
+    "q": "Which of the following statements is/are correct regarding the Charter Act of 1833? 1. It made the Governor-General of Bengal the Governor-General of India. 2. It allowed the East India Company to keep its trade monopoly in tea.",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "The 1833 Act made Bentinck Governor-General of India and ended all Company trade, including tea and China.",
+    "ml": "1833: ഇന്ത്യയുടെ ഗവർണർ ജനറൽ ശരി; തേയില കുത്തകയും പോയി.",
+    "w": [
+     "",
+     "Statement 2 is wrong: the tea and China monopoly ended in 1833.",
+     "Statement 2 is wrong, so both cannot be correct.",
+     "Statement 1 is correct."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "ssc",
+    "q": "Which of the following pairs is correctly matched?",
+    "o": [
+     "Ryotwari system - Holt Mackenzie",
+     "Mahalwari system - Thomas Munro",
+     "Permanent Settlement - Lord Cornwallis",
+     "Mahalwari system - Bengal"
+    ],
+    "a": 2,
+    "e": "The Permanent Settlement of 1793 was the work of Lord Cornwallis.",
+    "ml": "ശാശ്വത ഒത്തുതീർപ്പ് - കോൺവാലിസ്.",
+    "w": [
+     "Ryotwari is linked with Thomas Munro and Alexander Read.",
+     "Mahalwari is linked with Holt Mackenzie.",
+     "",
+     "Bengal had the Permanent Settlement, not Mahalwari."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "ssc",
+    "q": "The Minute on Indian Education by Thomas Babington Macaulay was presented in the year ______.",
+    "o": [
+     "1813",
+     "1833",
+     "1854",
+     "1835"
+    ],
+    "a": 3,
+    "e": "Macaulay presented his Minute on 2 February 1835; the English Education Act followed the same year.",
+    "ml": "മെക്കാളെ മിനിറ്റ് 1835.",
+    "w": [
+     "1813 is the Charter Act that gave one lakh rupees for education.",
+     "1833 is the Charter Act that made Macaulay the law member.",
+     "1854 is the Wood Despatch.",
+     ""
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "ssc",
+    "q": "The Paika Rebellion of 1817 in Odisha was led by ______.",
+    "o": [
+     "Buddhu Bhagat",
+     "Bakshi Jagabandhu Bidyadhar",
+     "Gomdhar Konwar",
+     "Rama Nambi"
+    ],
+    "a": 1,
+    "e": "Bakshi Jagabandhu Bidyadhar, commander of the Khurda forces, led the Paikas in 1817.",
+    "ml": "പൈക കലാപം - ബക്ഷി ജഗബന്ധു.",
+    "w": [
+     "Buddhu Bhagat led the Kol uprising (1831-32).",
+     "",
+     "Gomdhar Konwar led the Ahom revolt (1828).",
+     "Rama Nambi led the Kurichya revolt in Wayanad (1812)."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "series",
+    "q": "Arrange the following revolts in chronological order. 1. Vellore Mutiny 2. Kurichya revolt 3. Paika rebellion 4. Santhal rebellion",
+    "o": [
+     "2, 1, 3, 4",
+     "1, 2, 3, 4",
+     "1, 3, 2, 4",
+     "3, 1, 2, 4"
+    ],
+    "a": 1,
+    "e": "Vellore 1806, Kurichya 1812, Paika 1817, Santhal 1855.",
+    "ml": "1806, 1812, 1817, 1855.",
+    "w": [
+     "Vellore (1806) came before Kurichya (1812).",
+     "",
+     "Kurichya (1812) came before Paika (1817).",
+     "Paika (1817) came after Vellore and Kurichya."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "series",
+    "q": "Which of the following statements is/are correct? 1. The Hindu Widows Remarriage Act was passed in 1856, when Lord Canning was Governor-General. 2. The Post Office Act of 1854 fixed postage rates according to the distance a letter travelled.",
+    "o": [
+     "Only 2",
+     "Both 1 and 2",
+     "Only 1",
+     "Neither 1 nor 2"
+    ],
+    "a": 2,
+    "e": "The Widows Remarriage Act came in 1856 under Canning; the 1854 Act fixed one rate for the whole country whatever the distance.",
+    "ml": "1 ശരി; 1854 ൽ ദൂരം നോക്കാതെ ഒരേ നിരക്ക്, അതിനാൽ 2 തെറ്റ്.",
+    "w": [
+     "Statement 2 is wrong: the rate did not depend on distance.",
+     "Statement 2 is wrong, so both cannot be correct.",
+     "",
+     "Statement 1 is correct."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "British rule up to 1857",
+    "lv": "series",
+    "q": "Which of the following pairs is NOT correctly matched?",
+    "o": [
+     "Wahabi movement - Syed Ahmed of Rae Bareli",
+     "Pagal Panthi - Karam Shah",
+     "Kol uprising - Sidhu and Kanhu",
+     "Faraizi movement - Dudu Miyan"
+    ],
+    "a": 2,
+    "e": "Sidhu and Kanhu led the Santhal rebellion of 1855-56; the Kol uprising was led by Buddhu Bhagat.",
+    "ml": "സിദ്ധു കാൻഹു സന്താൾ; കോൾ ബുദ്ധു ഭഗത്.",
+    "w": [
+     "This pair is correct.",
+     "This pair is correct.",
+     "",
+     "This pair is correct: Dudu Miyan led the Faraizis after Haji Shariatullah."
+    ]
+   }
+  ],
+  "CA6": [
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "text",
+    "q": "Who among the following took oath as the 53rd Chief Justice of India on 24 November 2025?",
+    "o": [
+     "Justice B R Gavai",
+     "Justice Surya Kant",
+     "Justice Vikram Nath",
+     "Justice Sanjiv Khanna"
+    ],
+    "a": 1,
+    "e": "President Droupadi Murmu administered the oath to Justice Surya Kant, the 53rd CJI, at Rashtrapati Bhavan.",
+    "ml": "ജസ്റ്റിസ് സൂര്യ കാന്ത്, 53-ാമത് ചീഫ് ജസ്റ്റിസ്; മുൻഗാമി ഗവായ്.",
+    "w": [
+     "He was the 52nd CJI, the predecessor of Surya Kant.",
+     "",
+     "He did not become CJI in November 2025.",
+     "He was CJI before B R Gavai, not in November 2025."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "ssc",
+    "q": "In the final of the ICC Women Cricket World Cup played on 2 November 2025 at Navi Mumbai, India defeated _____ by 52 runs.",
+    "o": [
+     "Australia",
+     "England",
+     "South Africa",
+     "New Zealand"
+    ],
+    "a": 2,
+    "e": "India (298/7) bowled out South Africa for 246 to win their first Women World Cup title.",
+    "ml": "ദക്ഷിണാഫ്രിക്കയെ 52 റൺസിന്; ഇന്ത്യയുടെ ആദ്യ കിരീടം.",
+    "w": [
+     "Australia did not play the final.",
+     "England did not play the final.",
+     "",
+     "New Zealand did not play the final."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "ssc",
+    "q": "\"CMS-03\", launched by ISRO on 2 November 2025 on board LVM3-M5, is a _____.",
+    "o": [
+     "navigation satellite",
+     "multi-band communication satellite",
+     "earth observation satellite",
+     "lunar orbiter"
+    ],
+    "a": 1,
+    "e": "CMS-03 (about 4,400 kg) is a multi-band communication satellite, the heaviest communication satellite launched to GTO from Indian soil.",
+    "ml": "മൾട്ടി ബാൻഡ് കമ്മ്യൂണിക്കേഷൻ ഉപഗ്രഹം, ജി ടി ഒ, ഏകദേശം 4400 കിലോ.",
+    "w": [
+     "CMS-03 is a communication satellite, not a navigation satellite.",
+     "",
+     "It is not an earth observation satellite.",
+     "It went to GTO around the Earth, not to the Moon."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "series",
+    "q": "Which of the following statements is/are correct regarding the four Labour Codes that came into effect on 21 November 2025? Statement 1: They rationalise 29 existing central labour laws. Statement 2: Fixed-term employees become eligible for gratuity only after five years of service.",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "The codes replace 29 central laws; gratuity for fixed-term employees now comes after one year, not five.",
+    "ml": "29 നിയമങ്ങൾ ശരി; ഗ്രാറ്റുവിറ്റി ഒരു വർഷം, അഞ്ച് അല്ല.",
+    "w": [
+     "",
+     "Statement 2 is wrong: the period was cut from five years to one year.",
+     "Statement 2 is wrong.",
+     "Statement 1 is correct."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "ssc",
+    "q": "In the Bihar Legislative Assembly election results of November 2025, which party won the largest number of seats?",
+    "o": [
+     "Janata Dal (United)",
+     "Rashtriya Janata Dal",
+     "Bharatiya Janata Party",
+     "Lok Janshakti Party (Ram Vilas)"
+    ],
+    "a": 2,
+    "e": "BJP won 89 seats, JD(U) 85, LJP (Ram Vilas) 19, RJD 25; the NDA won 202 of 243.",
+    "ml": "ബി ജെ പി 89, ഏറ്റവും വലിയ കക്ഷി; ജെ ഡി യു 85, മുഖ്യമന്ത്രി നിതീഷ്.",
+    "w": [
+     "JD(U) won 85, the party of the Chief Minister, but not the largest.",
+     "RJD won 25.",
+     "",
+     "LJP (Ram Vilas) won 19."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "series",
+    "q": "As per the estimates released by the NSO on 28 November 2025, the real GDP growth rate of India for Q2 (July-September) of 2025-26 was:",
+    "o": [
+     "8.7 percent",
+     "8.0 percent",
+     "5.6 percent",
+     "8.2 percent"
+    ],
+    "a": 3,
+    "e": "Real GDP grew 8.2% in Q2 2025-26; 8.7% was nominal GDP growth and 8.0% the first-half growth.",
+    "ml": "യഥാർത്ഥ ജി ഡി പി 8.2%; 8.7 നോമിനൽ, 8.0 ആദ്യ പകുതി, 5.6 കഴിഞ്ഞ വർഷം.",
+    "w": [
+     "8.7% is nominal GDP growth for the quarter.",
+     "8.0% is growth for the first half (April-September).",
+     "5.6% was the Q2 growth a year earlier, in 2024-25.",
+     ""
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "text",
+    "q": "The 20th G20 Leaders Summit, the first G20 summit held on African soil, took place in November 2025 in which city?",
+    "o": [
+     "Cape Town",
+     "Johannesburg",
+     "Nairobi",
+     "Durban"
+    ],
+    "a": 1,
+    "e": "The summit was held in Johannesburg under the South African presidency (theme: Solidarity, Equality and Sustainability).",
+    "ml": "ജോഹന്നാസ്ബർഗ്, ദക്ഷിണാഫ്രിക്ക; ആഫ്രിക്കയിൽ ആദ്യം.",
+    "w": [
+     "Not the 2025 summit city.",
+     "",
+     "Nairobi is in Kenya; not the host.",
+     "Not the 2025 summit city."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "ssc",
+    "q": "Who won the FIDE World Cup 2025 held in Goa, becoming the youngest-ever World Cup champion?",
+    "o": [
+     "Wei Yi",
+     "Andrey Esipenko",
+     "Javokhir Sindarov",
+     "Nodirbek Yakubboev"
+    ],
+    "a": 2,
+    "e": "Javokhir Sindarov of Uzbekistan beat Wei Yi of China in the tiebreaks of the final.",
+    "ml": "ജവോഖിർ സിന്ദറോവ്, ഉസ്ബെക്കിസ്ഥാൻ; ഫൈനലിൽ വെയ് യി.",
+    "w": [
+     "Wei Yi of China lost the final.",
+     "Esipenko finished third.",
+     "",
+     "Yakubboev lost the match for third place."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "series",
+    "q": "Consider the following pairs related to November 2025. Pair 1: Garuda 25 - air exercise of India and France. Pair 2: Mitra Shakti XI - joint military exercise of India and Sri Lanka at Belagavi. Pair 3: INS Mahe - built by Mazagon Dock Shipbuilders. Which of the pairs given above is/are correctly matched?",
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": 0,
+    "e": "Garuda 25 (IAF and French Air and Space Force) and Mitra Shakti XI (Belagavi) are correct; INS Mahe was built by Cochin Shipyard Limited.",
+    "ml": "ഗരുഡ ഫ്രാൻസ്, മിത്ര ശക്തി ശ്രീലങ്ക ശരി; മാഹി കൊച്ചിൻ ഷിപ്പ്‌യാർഡ്.",
+    "w": [
+     "",
+     "Pair 3 is wrong: INS Mahe was built by Cochin Shipyard.",
+     "Pair 3 is wrong.",
+     "Pair 3 is wrong."
+    ]
+   },
+   {
+    "s": "CA",
+    "t": "November 2025",
+    "lv": "text",
+    "q": "The Booker Prize 2025 was awarded to David Szalay for which novel?",
+    "o": [
+     "Prophet Song",
+     "Orbital",
+     "The Loneliness of Sonia and Sunny",
+     "Flesh"
+    ],
+    "a": 3,
+    "e": "Flesh by David Szalay won on 10 November 2025 in London; he is the first Hungarian-British winner.",
+    "ml": "ഫ്ലെഷ്, ഡേവിഡ് സലായ്; കിരൺ ദേശായി ചുരുക്കപ്പട്ടികയിൽ.",
+    "w": [
+     "Not the 2025 winning novel.",
+     "Not the 2025 winning novel.",
+     "Kiran Desai was shortlisted for this novel; it did not win.",
+     ""
+    ]
+   }
+  ],
+  "Extra4": [
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Antonym: prefix",
+    "q": "Select the most appropriate ANTONYM of the given word.\nLogical",
+    "o": [
+     "Rational",
+     "Sensible",
+     "Illogical",
+     "Reasonable"
+    ],
+    "a": 2,
+    "e": "Logical means based on clear reasoning; a word beginning with l takes il-, so the opposite is illogical.",
+    "ml": "Logical = യുക്തിയുള്ള. l ന് il: Illogical.",
+    "w": [
+     "Rational means based on reason; it is a synonym.",
+     "Sensible means showing good sense; it is close in meaning.",
+     "",
+     "Reasonable means fair and sensible; it is a synonym."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Antonym: friendship",
+    "q": "Select the most appropriate ANTONYM of the given word.\nAlly",
+    "o": [
+     "Adversary",
+     "Partner",
+     "Friend",
+     "Supporter"
+    ],
+    "a": 0,
+    "e": "An ally is a person or country on your side; the opposite is an adversary, an opponent.",
+    "ml": "Ally = കൂടെ നിൽക്കുന്നയാൾ; എതിർ Adversary = എതിരാളി.",
+    "w": [
+     "",
+     "A partner works with you; it is close to ally.",
+     "A friend is on your side; it is a synonym.",
+     "A supporter backs you; it is a synonym."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "text",
+    "t": "Antonym: run and stay",
+    "q": "Choose the word that is most opposite in meaning to \"Surrender\".",
+    "o": [
+     "Yield",
+     "Submit",
+     "Give up",
+     "Resist"
+    ],
+    "a": 3,
+    "e": "Surrender means to give in to an enemy or authority; to resist is to fight against it.",
+    "ml": "Surrender = കീഴടങ്ങുക; എതിർ Resist = ചെറുത്തുനിൽക്കുക.",
+    "w": [
+     "Yield means to give way; it is a synonym.",
+     "Submit means to give in; it is a synonym.",
+     "Give up means to stop trying; it is a synonym.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Antonym: rich and poor",
+    "q": "Select the most appropriate ANTONYM of the given word.\nDestitute",
+    "o": [
+     "Needy",
+     "Prosperous",
+     "Penniless",
+     "Impoverished"
+    ],
+    "a": 1,
+    "e": "Destitute means without money, food or shelter; prosperous means rich and successful.",
+    "ml": "Destitute = ഒന്നുമില്ലാത്ത; എതിർ Prosperous = ഐശ്വര്യമുള്ള.",
+    "w": [
+     "Needy means poor; it is a synonym.",
+     "",
+     "Penniless means having no money; it is a synonym.",
+     "Impoverished means made very poor; it is a synonym."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Antonym in a sentence",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nAfter the scandal, the share price of the finance company began to PLUMMET.",
+    "o": [
+     "Crash",
+     "Tumble",
+     "Soar",
+     "Slide"
+    ],
+    "a": 2,
+    "e": "Plummet means to fall suddenly and steeply; soar means to rise quickly to a great height.",
+    "ml": "Plummet = കുത്തനെ ഇടിയുക; എതിർ Soar = കുതിച്ചുയരുക.",
+    "w": [
+     "Crash means to fall suddenly; it is a synonym.",
+     "Tumble means to fall quickly; it is a synonym.",
+     "",
+     "Slide means to go down gradually; it is close to plummet."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Antonym: court words",
+    "q": "Select the option that expresses the opposite meaning of the underlined word.\nThe court may ACQUIT the accused for want of evidence.",
+    "o": [
+     "Release",
+     "Convict",
+     "Discharge",
+     "Pardon"
+    ],
+    "a": 1,
+    "e": "Acquit means to declare not guilty; convict means to declare guilty of a crime.",
+    "ml": "Acquit = കുറ്റവിമുക്തനാക്കുക; എതിർ Convict = കുറ്റക്കാരനെന്ന് വിധിക്കുക.",
+    "w": [
+     "Release means to set free; it goes with acquit.",
+     "",
+     "Discharge means to let go from a case; it is close to acquit.",
+     "Pardon means to forgive a punishment; it does not declare guilt."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "ssc",
+    "t": "Antonym: time",
+    "q": "Select the most appropriate ANTONYM of the given word.\nPerpetual",
+    "o": [
+     "Eternal",
+     "Constant",
+     "Endless",
+     "Momentary"
+    ],
+    "a": 3,
+    "e": "Perpetual means lasting for ever or without a break; momentary means lasting only a moment.",
+    "ml": "Perpetual = എന്നും നിലനിൽക്കുന്ന; എതിർ Momentary = ക്ഷണികം.",
+    "w": [
+     "Eternal means lasting for ever; it is a synonym.",
+     "Constant means never stopping; it is a synonym.",
+     "Endless means without an end; it is a synonym.",
+     ""
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Antonym in a sentence",
+    "q": "Select the most appropriate ANTONYM of the highlighted word in the given sentence.\nHe arrived at the wedding in an OSTENTATIOUS car covered with flowers and lights.",
+    "o": [
+     "Understated",
+     "Showy",
+     "Flashy",
+     "Grand"
+    ],
+    "a": 0,
+    "e": "Ostentatious means made to impress people with show and wealth; understated means simple and not showy.",
+    "ml": "Ostentatious = ആർഭാടം കാണിക്കുന്ന; എതിർ Understated = ഒതുക്കമുള്ള.",
+    "w": [
+     "",
+     "Showy means made to attract attention; it is a synonym.",
+     "Flashy means bright and showy; it is a synonym.",
+     "Grand means splendid and large; it is close in meaning."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Antonym trap: in- that is not not",
+    "q": "Select the most appropriate ANTONYM of the given word.\nInvaluable",
+    "o": [
+     "Priceless",
+     "Precious",
+     "Worthless",
+     "Costly"
+    ],
+    "a": 2,
+    "e": "Invaluable does not mean without value; it means so valuable that its worth cannot be measured (priceless). The opposite is worthless.",
+    "ml": "Invaluable = വിലമതിക്കാനാവാത്തത്ര വിലയുള്ളത്; എതിർ Worthless.",
+    "w": [
+     "Priceless has the same meaning as invaluable.",
+     "Precious means of great value; it is a synonym.",
+     "",
+     "Costly means having a high price; it is close in meaning, not opposite."
+    ]
+   },
+   {
+    "s": "English",
+    "lv": "series",
+    "t": "Antonym: two meanings",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nThe bank has finally SANCTIONED the loan for the new school building.",
+    "o": [
+     "Approved",
+     "Rejected",
+     "Granted",
+     "Cleared"
+    ],
+    "a": 1,
+    "e": "Here sanction means to give official permission or approval; the opposite is to reject. (Sanction can also mean a penalty, but not in this sentence.)",
+    "ml": "ഇവിടെ Sanctioned = അനുമതി നൽകി; എതിർ Rejected = തള്ളി.",
+    "w": [
+     "Approved means gave permission; it is a synonym here.",
+     "",
+     "Granted means gave; it is a synonym here.",
+     "Cleared means allowed to go ahead; it is a synonym here."
+    ]
+   }
   ]
  }
 }
