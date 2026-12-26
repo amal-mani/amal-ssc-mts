@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "days": [
+  {
+   "date": "2026-12-26",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "An article bought for ₹400 is sold for ₹460. What is the profit percent?",
+     "o": [
+      "15%",
+      "13%",
+      "60%",
+      "12%"
+     ],
+     "a": 0,
+     "e": "Profit = 460 − 400 = ₹60. Profit % = 60 ÷ 400 × 100 = 15%.",
+     "ml": "Profit = 60. Profit % = 60 ÷ 400 × 100 = 15%.",
+     "w": [
+      "",
+      "You divided by the selling price (60 ÷ 460). Profit % is on the cost price.",
+      "60 is the profit in rupees, not the percent.",
+      "Check: 12% of 400 is 48, not 60."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "A man sells an article at a 20% loss for ₹480. What was its cost price?",
+     "o": [
+      "₹576",
+      "₹600",
+      "₹580",
+      "₹400"
+     ],
+     "a": 1,
+     "e": "Selling at 20% loss means SP = 80% of CP. CP = 480 ÷ 0.8 = ₹600.",
+     "ml": "SP = CP-യുടെ 80%. CP = 480 ÷ 0.8 = ₹600.",
+     "w": [
+      "You added 20% of 480. The loss is on the cost price.",
+      "",
+      "You added ₹100. Use CP = SP ÷ 0.8.",
+      "₹400 would mean a profit, not a loss."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "₹1,800 is divided among A, B and C in the ratio 2 : 3 : 4. How much does C get?",
+     "o": [
+      "₹800",
+      "₹600",
+      "₹400",
+      "₹900"
+     ],
+     "a": 0,
+     "e": "Total parts = 2 + 3 + 4 = 9. One part = 1800 ÷ 9 = ₹200. C = 4 × 200 = ₹800.",
+     "ml": "9 ഭാഗം; ഒരു ഭാഗം 200. C = 4 × 200 = ₹800.",
+     "w": [
+      "",
+      "₹600 is B's share (3 parts).",
+      "₹400 is A's share (2 parts).",
+      "₹900 is half of the total."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "If 3A = 4B, then A : B = ?",
+     "o": [
+      "3 : 4",
+      "4 : 3",
+      "7 : 3",
+      "12 : 1"
+     ],
+     "a": 1,
+     "e": "3A = 4B, so A ÷ B = 4 ÷ 3. A : B = 4 : 3.",
+     "ml": "3A = 4B → A : B = 4 : 3 (cross).",
+     "w": [
+      "The ratio goes the other way: the number with A goes under B.",
+      "",
+      "7 is 3 + 4; we need A ÷ B.",
+      "12 is 3 × 4, not a ratio of A and B."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Simplification",
+     "q": "What is √1764?",
+     "o": [
+      "42",
+      "44",
+      "38",
+      "48"
+     ],
+     "a": 0,
+     "e": "1764 ends in 4, so the root ends in 2 or 8. 40² = 1600 and 45² = 2025, so it is between 40 and 45: 42. Check: 42 × 42 = 1764.",
+     "ml": "42 × 42 = 1764.",
+     "w": [
+      "",
+      "44² = 1936.",
+      "38² = 1444.",
+      "48² = 2304."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Missing number",
+     "q": "Find the missing number: 2, 6, 12, 20, 30, ?",
+     "o": [
+      "40",
+      "42",
+      "44",
+      "36"
+     ],
+     "a": 1,
+     "e": "The terms are 1×2, 2×3, 3×4, 4×5, 5×6. Next = 6 × 7 = 42. (Differences 4, 6, 8, 10, 12.)",
+     "ml": "n × (n+1): 6 × 7 = 42.",
+     "w": [
+      "40 adds 10 again; the difference grows by 2 each time.",
+      "",
+      "44 adds 14; the next difference is 12.",
+      "36 is 6²."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Missing number",
+     "q": "4 : 16 :: 7 : ?",
+     "o": [
+      "49",
+      "14",
+      "28",
+      "56"
+     ],
+     "a": 0,
+     "e": "16 is 4 × 4 (4 squared). So 7 × 7 = 49.",
+     "ml": "4² = 16, 7² = 49.",
+     "w": [
+      "",
+      "14 is 7 × 2.",
+      "28 is 7 × 4. The rule is the square.",
+      "56 is 7 × 8."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Maths operations",
+     "q": "If '×' means '+', '+' means '÷', '÷' means '−' and '−' means '×', what is 6 × 12 + 4 − 2 ÷ 5?",
+     "o": [
+      "7",
+      "9",
+      "11",
+      "5"
+     ],
+     "a": 0,
+     "e": "Change the signs: 6 + 12 ÷ 4 × 2 − 5. Do ÷ and × first: 12 ÷ 4 = 3, 3 × 2 = 6. Then 6 + 6 − 5 = 7.",
+     "ml": "ചിഹ്നം മാറ്റുക: 6 + 12 ÷ 4 × 2 − 5 = 6 + 6 − 5 = 7.",
+     "w": [
+      "",
+      "You did 12 ÷ 4 = 3 but forgot to multiply by 2.",
+      "You forgot to subtract 5 at the end.",
+      "You subtracted before dividing (BODMAS)."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Asha walks 10 m east, turns left and walks 6 m, then turns left and walks 10 m. Where is she now from the start?",
+     "o": [
+      "6 m North",
+      "6 m South",
+      "10 m West",
+      "16 m North"
+     ],
+     "a": 0,
+     "e": "East 10, then left (north) 6, then left (west) 10. The east and west cancel. She is 6 m north of the start.",
+     "ml": "കിഴക്ക് 10, വടക്ക് 6, പടിഞ്ഞാറ് 10: തുടക്കത്തിൽ നിന്ന് 6 m വടക്ക്.",
+     "w": [
+      "",
+      "Left from east is north, not south.",
+      "The 10 m east and 10 m west cancel.",
+      "16 = 10 + 6; the east-west part cancels."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one out: 121, 144, 169, 190",
+     "o": [
+      "121",
+      "144",
+      "169",
+      "190"
+     ],
+     "a": 3,
+     "e": "121 = 11², 144 = 12², 169 = 13². 190 is not a perfect square.",
+     "ml": "121, 144, 169 വർഗ്ഗ സംഖ്യകൾ; 190 അല്ല.",
+     "w": [
+      "121 is 11 × 11, a perfect square.",
+      "144 is 12 × 12, a perfect square.",
+      "169 is 13 × 13, a perfect square.",
+      ""
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "He drives very ______.",
+     "o": [
+      "careful",
+      "carefully",
+      "care",
+      "caring"
+     ],
+     "a": 1,
+     "e": "'Drives' is a verb. A verb is described by an adverb: 'carefully'.",
+     "ml": "Verb-നെ വിശദീകരിക്കാൻ adverb: carefully.",
+     "w": [
+      "'Careful' is an adjective; it describes a noun.",
+      "",
+      "'Care' is a noun or verb.",
+      "'Caring' means kind, and it is an adjective."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "The flowers smell ______.",
+     "o": [
+      "sweet",
+      "sweetly",
+      "sweetness",
+      "sweeten"
+     ],
+     "a": 0,
+     "e": "After linking verbs like smell, taste, look and feel, we use an adjective: 'smell sweet'.",
+     "ml": "smell, taste, look എന്നിവയ്ക്ക് ശേഷം adjective: sweet.",
+     "w": [
+      "",
+      "'Sweetly' is an adverb. 'Smell' here links to an adjective.",
+      "'Sweetness' is a noun.",
+      "'Sweeten' is a verb."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "I know the man ______ lives next door.",
+     "o": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "a": 0,
+     "e": "The blank is the subject of 'lives', and it is a person. Use 'who'.",
+     "ml": "'lives'-ന്റെ subject ഒരു വ്യക്തി: who.",
+     "w": [
+      "",
+      "'Whom' is an object, not a subject.",
+      "'Whose' shows possession.",
+      "'Which' is for things."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the part with the error: (A) Each of the boys / (B) have done / (C) their homework. / (D) No error",
+     "o": [
+      "Each of the boys",
+      "have done",
+      "their homework",
+      "No error"
+     ],
+     "a": 1,
+     "e": "'Each' is singular, so the verb must be singular: 'has done'.",
+     "ml": "'Each' singular ആണ്; 'has done' വേണം.",
+     "w": [
+      "'Each of the boys' is correct.",
+      "",
+      "'Their homework' is accepted here.",
+      "There is an error: 'have' should be 'has'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "She is the ______ girl in the class.",
+     "o": [
+      "tall",
+      "taller",
+      "tallest",
+      "most tall"
+     ],
+     "a": 2,
+     "e": "We compare one girl with the whole class (more than two). Use the superlative: 'the tallest'.",
+     "ml": "രണ്ടിൽ കൂടുതൽ താരതമ്യം: superlative 'tallest'.",
+     "w": [
+      "'Tall' does not compare.",
+      "'Taller' compares only two.",
+      "",
+      "'Most tall' is wrong; 'tall' takes -est."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Where was Shivaji crowned Chhatrapati in 1674?",
+     "o": [
+      "Raigad",
+      "Pune",
+      "Sinhagad",
+      "Satara"
+     ],
+     "a": 0,
+     "e": "Shivaji was crowned at Raigad Fort in 1674.",
+     "ml": "ശിവജിയുടെ കിരീടധാരണം 1674-ൽ റായ്ഗഡിൽ.",
+     "w": [
+      "",
+      "Pune was his early home, not the coronation place.",
+      "Sinhagad is a fort near Pune, famous for Tanaji.",
+      "Satara became a Maratha capital later."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who founded Sikhism?",
+     "o": [
+      "Guru Nanak",
+      "Kabir",
+      "Guru Gobind Singh",
+      "Ramananda"
+     ],
+     "a": 0,
+     "e": "Guru Nanak (1469–1539) was the first Sikh Guru and founder of Sikhism.",
+     "ml": "സിഖ് മതം സ്ഥാപിച്ചത് ഗുരു നാനാക്ക്.",
+     "w": [
+      "",
+      "Kabir was a Bhakti saint, not the founder of Sikhism.",
+      "Guru Gobind Singh was the tenth Guru; he founded the Khalsa.",
+      "Ramananda was Kabir's teacher in the Bhakti movement."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Which Mughal emperor started Din-i-Ilahi in 1582?",
+     "o": [
+      "Akbar",
+      "Jahangir",
+      "Shah Jahan",
+      "Aurangzeb"
+     ],
+     "a": 0,
+     "e": "Akbar started Din-i-Ilahi in 1582.",
+     "ml": "ദിൻ-ഇ-ഇലാഹി തുടങ്ങിയത് അക്ബർ (1582).",
+     "w": [
+      "",
+      "Jahangir is known for the chain of justice.",
+      "Shah Jahan built the Taj Mahal.",
+      "Aurangzeb was strict and did not start it."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The building of the Qutub Minar was started by:",
+     "o": [
+      "Iltutmish",
+      "Qutb-ud-din Aibak",
+      "Alauddin Khalji",
+      "Balban"
+     ],
+     "a": 1,
+     "e": "Qutb-ud-din Aibak started it; Iltutmish completed it.",
+     "ml": "ഖുതുബ് മിനാർ തുടങ്ങിയത് ഖുതുബുദ്ദീൻ ഐബക്; പൂർത്തിയാക്കിയത് ഇൽത്തുമിഷ്.",
+     "w": [
+      "Iltutmish completed it, but did not start it.",
+      "",
+      "Alauddin Khalji started the Alai Minar, not this.",
+      "Balban did not build the Qutub Minar."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who led the Arab conquest of Sindh in 712 AD?",
+     "o": [
+      "Muhammad bin Qasim",
+      "Mahmud of Ghazni",
+      "Muhammad Ghori",
+      "Timur"
+     ],
+     "a": 0,
+     "e": "Muhammad bin Qasim conquered Sindh in 712 AD.",
+     "ml": "712-ൽ സിന്ധ് കീഴടക്കിയത് മുഹമ്മദ് ബിൻ ഖാസിം.",
+     "w": [
+      "",
+      "Mahmud of Ghazni raided India from 1000 AD.",
+      "Muhammad Ghori fought the battles of Tarain (1191, 1192).",
+      "Timur invaded Delhi in 1398."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "title": "Daily mock (this week's classes)",

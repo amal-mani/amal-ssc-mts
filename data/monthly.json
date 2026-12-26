@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 25 Dec)",
+   "name": "December 2026 (till 26 Dec)",
    "items": [
     {
      "cat": "Science",
@@ -294,6 +294,27 @@
      "text": "Wipro founder Azim Premji is the recipient of the Indira Gandhi Prize for Peace, Disarmament and Development for 2026. The jury was chaired by Shivshankar Menon. The prize is given by the Indira Gandhi Memorial Trust.",
      "gk": "The Indira Gandhi Prize for Peace, Disarmament and Development was instituted in 1986.",
      "ml": "2026-ലെ ഇന്ദിരാ ഗാന്ധി സമാധാന, നിരായുധീകരണ, വികസന സമ്മാനം വിപ്രോ സ്ഥാപകൻ അസിം പ്രേംജിക്ക്."
+    },
+    {
+     "cat": "Days",
+     "title": "Good Governance Day, 25 December: Atal Bihari Vajpayee's birth anniversary",
+     "text": "Good Governance Day (Sushasan Diwas) was observed on 25 December 2026, the birth anniversary of former Prime Minister Atal Bihari Vajpayee. It was first observed in 2014. Good Governance Week ran from 18 to 25 December.",
+     "gk": "Atal Bihari Vajpayee was born on 25 December 1924 in Gwalior and was India's 10th Prime Minister. He got the Bharat Ratna in 2015.",
+     "ml": "ഡിസംബർ 25 സദ്ഭരണ ദിനം, മുൻ പ്രധാനമന്ത്രി അടൽ ബിഹാരി വാജ്പേയിയുടെ ജന്മദിനം. 2014 മുതൽ ആചരിക്കുന്നു."
+    },
+    {
+     "cat": "International",
+     "title": "Catherine Pollard: first woman to lead the UN, as caretaker Secretary-General",
+     "text": "The UN General Assembly appointed Catherine Pollard of Guyana as caretaker UN Secretary-General from 1 January to 28 February 2027. She is the first woman in the role. António Guterres's term ends on 31 December 2026.",
+     "gk": "The UN Secretary-General's normal term is 5 years. The UN headquarters is in New York.",
+     "ml": "ഗയാനയുടെ കാതറിൻ പൊള്ളാർഡ് താൽക്കാലിക UN സെക്രട്ടറി ജനറൽ (2027 ജനുവരി 1 – ഫെബ്രുവരി 28). ഈ പദവിയിലെ ആദ്യ വനിത."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Tarun Chhabra to head BSNL from 1 January 2027",
+     "text": "The Appointments Committee of the Cabinet named Tarun Chhabra, former Nokia India Country Head, as Chairman and Managing Director of BSNL for three years from 1 January 2027. He is the first private-sector executive to hold the post.",
+     "gk": "BSNL (Bharat Sanchar Nigam Limited) was formed on 1 October 2000.",
+     "ml": "നോക്കിയ ഇന്ത്യ മുൻ മേധാവി തരുൺ ഛബ്ര BSNL CMD (2027 ജനുവരി 1 മുതൽ, മൂന്ന് വർഷം). സ്വകാര്യ മേഖലയിൽ നിന്ന് ആദ്യം."
     }
    ],
    "quiz": [
@@ -638,6 +659,44 @@
       "",
       "Nandan Nilekani is linked to Aadhaar, not this prize."
      ]
+    },
+    {
+     "q": "Catherine Pollard, the first woman to lead the UN as caretaker Secretary-General, is from which country?",
+     "o": [
+      "Jamaica",
+      "Guyana",
+      "Canada",
+      "Ghana"
+     ],
+     "a": 1,
+     "e": "She is from Guyana and serves from 1 January to 28 February 2027.",
+     "t": "Current affairs",
+     "ml": "ഗയാന.",
+     "w": [
+      "Jamaica is in the Caribbean too, but she is from Guyana.",
+      "",
+      "Canada is not her country.",
+      "Ghana is in Africa; she is from Guyana."
+     ]
+    },
+    {
+     "q": "Who becomes CMD of BSNL from 1 January 2027, the first from the private sector?",
+     "o": [
+      "A. Robert J. Ravi",
+      "Tarun Chhabra",
+      "P. K. Purwar",
+      "Ajay Sood"
+     ],
+     "a": 1,
+     "e": "Tarun Chhabra, former Nokia India head, takes over for three years.",
+     "t": "Current affairs",
+     "ml": "തരുൺ ഛബ്ര.",
+     "w": [
+      "He is the CMD who is leaving.",
+      "",
+      "He was an earlier BSNL chief.",
+      "He is a scientist, not the BSNL chief."
+     ]
     }
    ],
    "sources": [
@@ -756,6 +815,14 @@
     {
      "name": "AffairsCloud, Current Affairs 24 December 2026",
      "url": "https://affairscloud.com/current-affairs-24-december-2026/"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 25 December 2026",
+     "url": "https://affairscloud.com/current-affairs-25-december-2026/"
+    },
+    {
+     "name": "BankExamsToday, Current Affairs One-Liner 24th & 25th December 2026",
+     "url": "https://currentaffairs.bankexamstoday.com/2026/12/current-affairs-one-liner-24th-25th.html"
     }
    ],
    "videos": [
