@@ -1,0 +1,3609 @@
+{
+ "updated": "2026-12-26",
+ "toons": {
+  "average": {
+   "topics": [
+    "Average"
+   ],
+   "title": "കുഞ്ഞപ്പന്റെ ആവറേജ് ചായ",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "babu",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "കുഞ്ഞപ്പൻ ചേട്ടാ, പഞ്ചായത്തിന്റെ കട സർവേ ഫോമാ. ഒരു ദിവസം ആവറേജ് എത്ര ഗ്ലാസ് ചായ വിൽക്കുമെന്ന് എഴുതണം.",
+       "act": "talk",
+       "f": "t-559808424077c455.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ആവറേജോ? മെമ്പറേ, ഞാൻ ചായ അടിക്കുന്നവനാ, കണക്കപ്പിള്ളയല്ല. ഓരോ ദിവസവും ഓരോ കച്ചവടമാ.",
+       "act": "surprised",
+       "f": "t-ba2175d70e8d52a0.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ചേട്ടാ, കണക്ക് തെറ്റിയാൽ പ്രസിഡന്റ് എന്നെയാ വിളിക്കുക. ഞാൻ വാർഡ് ഏഴിന്റെ മാനമാ കൈയിൽ പിടിച്ചിരിക്കുന്നത്.",
+       "act": "sad",
+       "f": "t-5a1819f48ee9947a.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അപ്പാ, അപ്പന്റെ ആ ചുവന്ന ബുക്കിൽ ഈ ആഴ്ചത്തെ ഗ്ലാസിന്റെ എണ്ണം എഴുതിയിട്ടുണ്ടല്ലോ. ഞാൻ ഉണ്ണിയേട്ടനെ വിളിക്കാം.",
+       "act": "laugh",
+       "f": "t-6547a2899beadec3.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "Monday 120 glasses. Tuesday 135. Wednesday 110. Thursday 150. Friday 125. Saturday 140. Sunday the shop is closed.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Mon 120, Tue 135, Wed 110",
+        "Thu 150, Fri 125, Sat 140",
+        "Sunday closed → 6 days"
+       ],
+       "clear": true,
+       "f": "t-4ed17e503c6164de.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "unni",
+      "chinnu",
+      "kunjappan"
+     ],
+     "lines": [
+      {
+       "who": "unni",
+       "t": "ഇതിന് ഒറ്റ നിയമം മതി ചേട്ടാ. ചിന്നൂ, ബോർഡിലേക്ക് നോക്ക്.",
+       "act": "talk",
+       "f": "t-91ce0b53893bc2bc.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Average is the sum of all the values divided by the number of values. Turn it around, and the sum is the average times the count.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Average = Sum ÷ Count",
+        "Sum = Average × Count"
+       ],
+       "clear": true,
+       "f": "t-e298a6a294c47a97.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Add the six days. 120 plus 135 plus 110 plus 150 plus 125 plus 140 is 780. Divide by 6 days. 780 divided by 6 is 130 glasses a day.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Sum = 120+135+110+150+125+140 = 780",
+        "Average = 780 ÷ 6 = 130"
+       ],
+       "clear": true,
+       "f": "t-ab3c42384ada2e2f.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ആറ് വലിയ നമ്പർ കൂട്ടാൻ എനിക്ക് മടിയാ. പരീക്ഷയിൽ സമയം ഓടും. വേഗമുള്ള വഴിയുണ്ടോ?",
+       "act": "think",
+       "f": "t-05381d60ac883d02.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Yes. Assume a base, say 120. Write only the differences. 0, plus 15, minus 10, plus 30, plus 5, plus 20. They add up to 60.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Assume 120",
+        "Differences: 0, +15, −10, +30, +5, +20 = 60"
+       ],
+       "clear": true,
+       "f": "t-b2446895f736dc50.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "60 divided by 6 days is 10. So the average is the base 120 plus 10, which is 130. Same answer, with small numbers only.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "60 ÷ 6 = 10",
+        "Average = 120 + 10 = 130"
+       ],
+       "f": "t-efd21eb494127547.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "നൂറ്റിമുപ്പത് ഗ്ലാസ്! മറിയേ, കേട്ടോ? നമ്മുടെ കട പഞ്ചായത്ത് ഫോമിൽ കയറി!",
+       "act": "happy",
+       "f": "t-c9a515f534453a9a.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "കയറിയതല്ല അപ്പാ, ഉണ്ണിയേട്ടൻ കയറ്റിയതാ. ഒരു ചായ അങ്ങോട്ട് കൊടുക്ക്, പഞ്ചസാര കൂട്ടി.",
+       "act": "laugh",
+       "f": "t-0413f4969131f318.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "kuttan",
+      "unni",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "kuttan",
+       "t": "ഉണ്ണിയേട്ടാ, ഒരു അത്യാവശ്യം. ജംഗ്ഷൻ ടീമിൽ എന്റെ ആവറേജ് കുറവാന്ന് പറഞ്ഞ് ക്യാപ്റ്റൻ എന്നെ പുറത്തിരുത്താൻ പോകുവാ.",
+       "act": "sad",
+       "f": "t-effa8bdc9d5237fe.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Ten innings, and my average is 32. After the eleventh innings I want my average to be 34.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "10 innings, average 32",
+        "Target: average 34 after 11 innings"
+       ],
+       "clear": true,
+       "f": "t-fc30916b8f43da0d.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അത് സിമ്പിളാ. അടുത്ത കളിയിൽ മുപ്പത്തിനാല് അടിച്ചാൽ ആവറേജ് മുപ്പത്തിനാല്. തീർന്നു.",
+       "act": "happy",
+       "f": "t-b293697799c41608.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "എടാ പൊട്ടാ, അങ്ങനെയാണേൽ ഞാൻ ഒരു ദിവസം നൂറ് മാർക്ക് വാങ്ങിയാൽ എന്റെ എല്ലാ പരീക്ഷയുടെയും ആവറേജ് നൂറാകുമോ?",
+       "act": "laugh",
+       "f": "t-b16ebc305421ab81.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "If you score only 34, your total is 354, and 354 divided by 11 is about 32.2. Not 34.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Score 34 → 320 + 34 = 354",
+        "354 ÷ 11 ≈ 32.2, not 34"
+       ],
+       "clear": true,
+       "f": "t-f5ce777bb51e5c6c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Use the sum. Runs in 10 innings are 10 times 32, which is 320. For an average of 34 in 11 innings you need 11 times 34, which is 374.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Runs now = 10 × 32 = 320",
+        "Needed = 11 × 34 = 374"
+       ],
+       "clear": true,
+       "f": "t-33f510f048a7226d.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "So the eleventh innings must give 374 minus 320, which is 54 runs.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "11th innings = 374 − 320 = 54"
+       ],
+       "f": "t-f92d16bdd6ba48c2.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Shortcut. The average must rise by 2. Each of the old 10 innings needs 2 more runs, that is 20. Add the new average 34. 34 plus 20 is 54.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Shortcut: new avg + old count × rise",
+        "34 + 10 × 2 = 54"
+       ],
+       "clear": true,
+       "f": "t-81e84127ad4b3a15.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അമ്പത്തിനാലോ! ഞാൻ ഇതുവരെ അമ്പത് കടന്നിട്ടില്ല. എന്നാലും ശ്രമിക്കും.",
+       "act": "surprised",
+       "f": "t-dfd23d80e17b6ef6.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഓർത്തോ കുട്ടാ, പഴയ കളികളിലെ കുറവ് കൂടി പുതിയ കളിയിൽ നികത്തണം. അതാണ് ഈ കണക്കിന്റെ കെണി.",
+       "act": "talk",
+       "f": "t-54b989e64cc1eaa9.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "mathai",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "mathai",
+       "t": "ഇതാര് എഴുതിയ രജിസ്റ്ററാ? ക്വിസ് പ്രാക്ടീസിൽ പന്ത്രണ്ട് പേരുടെ ആവറേജ് മുപ്പതാന്ന്! ആർക്കും അത്ര മാർക്ക് കിട്ടിയിട്ടില്ലല്ലോ!",
+       "act": "surprised",
+       "f": "t-1cc53fb940d7db56.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഞാനാ സാറേ. ഒരു പയ്യന്റെ നാൽപ്പത്തിയെട്ട് ഞാൻ എൺപത്തിനാല് എന്ന് തിരിച്ചെഴുതിപ്പോയി. അന്ന് കണ്ണട വീട്ടിലായിരുന്നു.",
+       "act": "sad",
+       "f": "t-8f8a72d3425da75b.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Twelve players, average 30. One score of 48 was written as 84. So the total carries 84 minus 48, which is 36 extra marks.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "12 players, average 30",
+        "48 written as 84",
+        "Extra = 84 − 48 = 36"
+       ],
+       "clear": true,
+       "f": "t-0344be392e7b4765.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോ മുപ്പതിൽ നിന്ന് മുപ്പത്തിയാറ് കുറച്ചാൽ പോരേ? ങേ, മൈനസ് ആറ്! ആവറേജ് പൂജ്യത്തിനും താഴെ പോയി!",
+       "act": "think",
+       "f": "t-427ff819ef4935f1.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "ഹ ഹ ഹ! കുട്ടാ, ആ മുപ്പത്തിയാറ് ഒരാളുടെ തലയിൽ അല്ല, പന്ത്രണ്ട് പേർക്കും കൂടി പങ്കിട്ട് പോയതാ.",
+       "act": "laugh",
+       "f": "t-cf999e6813b002d2.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Spread the error over all 12. 36 divided by 12 is 3. The correct average is 30 minus 3, which is 27.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Correct avg = 30 − 36 ÷ 12",
+        "= 30 − 3 = 27"
+       ],
+       "clear": true,
+       "f": "t-f8f680e4c7f970d6.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Check with the sum. 12 times 30 is 360. 360 minus 36 is 324. And 324 divided by 12 is 27.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Check: 12 × 30 = 360",
+        "360 − 36 = 324 → 324 ÷ 12 = 27"
+       ],
+       "f": "t-38aa1660fb403cbb.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഇരുപത്തിയേഴ്! സാറേ, രജിസ്റ്റർ ഞാൻ ഇപ്പോൾ തന്നെ തിരുത്താം. ഇനി കണ്ണട വെച്ചേ ഞാൻ പേന എടുക്കൂ. സത്യം.",
+       "act": "happy",
+       "f": "t-6f089c1b115bf24f.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "annie",
+      "kuttan",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "annie",
+       "t": "കുട്ടാ, നിന്റെ ക്ലാസിലെ റിസൾട്ട് പേപ്പറാണോ അത്? എനിക്ക് ഒരു പസിൽ താ.",
+       "act": "wave",
+       "f": "t-60b7e94956a0aaad.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Twenty boys, average 60. Thirty girls, average 70. What is the average of the whole class.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "20 boys, average 60",
+        "30 girls, average 70",
+        "Whole class average = ?"
+       ],
+       "clear": true,
+       "f": "t-a3b44c5b5749ee96.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇത് ഞാൻ പറയാം. അറുപതും എഴുപതും കൂട്ടി പകുതി. അറുപത്തഞ്ച്! ഇത്തവണ ഞാൻ ജയിച്ചു.",
+       "act": "happy",
+       "f": "t-5d766f0275123592.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "അങ്ങനെയല്ല കുട്ടാ. പെൺകുട്ടികളാ എണ്ണത്തിൽ കൂടുതൽ. അപ്പോ ഉത്തരം അവരുടെ ഭാഗത്തേക്ക് ചായും.",
+       "act": "talk",
+       "f": "t-98c70a6c9a7a9088.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Find each sum. Boys, 20 times 60 is 1200. Girls, 30 times 70 is 2100. Total 3300 for 50 students. 3300 divided by 50 is 66, not 65.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Boys sum = 20 × 60 = 1200",
+        "Girls sum = 30 × 70 = 2100",
+        "Average = 3300 ÷ 50 = 66, not 65"
+       ],
+       "clear": true,
+       "f": "t-31f902579f8b8a45.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഞാനും ഈ കുഴിയിൽ ഒരിക്കൽ വീണതാ. ഗ്രൂപ്പുകളുടെ എണ്ണം വ്യത്യാസമാണേൽ ആവറേജുകളുടെ ആവറേജ് എടുക്കരുത്.",
+       "act": "sad",
+       "f": "t-5dfbaaaf6e8e87f7.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "A faster way. Boys to girls is 20 to 30, that is 2 to 3. The gap of 10 is shared, and the girls pull 3 parts of 5. 10 times 3 by 5 is 6. So 60 plus 6 is 66.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Boys : Girls = 20 : 30 = 2 : 3",
+        "60 + 10 × 3/5 = 60 + 6 = 66"
+       ],
+       "clear": true,
+       "f": "t-df2f983a53554fdc.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "One more rule I love. For consecutive numbers the average is the middle number. 11, 12, 13, 14 and 15 have the average 13.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "Consecutive numbers → average = middle",
+        "11, 12, 13, 14, 15 → 13"
+       ],
+       "clear": true,
+       "f": "t-3103ff811fe8fa1f.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "For the first n natural numbers, the average is n plus 1, divided by 2. For 1 to 50, that is 51 divided by 2, which is 25.5.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "First n natural numbers: (n + 1) ÷ 2",
+        "1 to 50 → 51 ÷ 2 = 25.5"
+       ],
+       "f": "t-a50aacbcfcf39dd1.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ആനി സിസ്റ്ററേ, ഇത് പസിലല്ല, മാജിക്കാ. ഞാൻ ഇത് ക്യാപ്റ്റനെ കാണിക്കും.",
+       "act": "laugh",
+       "f": "t-c2d5e2c77d054833.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "unni",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "ഇനി പരീക്ഷയുടെ ലെവൽ. എസ് എസ് സി ഇതുപോലൊരെണ്ണം മിക്ക ഷിഫ്റ്റിലും ചോദിക്കും.",
+       "act": "talk",
+       "f": "t-faa01d35f76261c4.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "The average of 11 results is 50. The average of the first 6 is 49, and the average of the last 6 is 52. Find the sixth result.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Average of 11 results = 50",
+        "First 6 avg = 49, last 6 avg = 52",
+        "6th result = ?"
+       ],
+       "clear": true,
+       "f": "t-9bec846017940a40.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ആറും ആറും പന്ത്രണ്ട്. പക്ഷേ റിസൾട്ട് പതിനൊന്നല്ലേ ഉള്ളൂ ടീച്ചറേ? ഒരെണ്ണം എവിടുന്നു വന്നു?",
+       "act": "think",
+       "f": "t-14e608c715462bc6.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "That is the key. The sixth result sits in both groups, so it is counted twice.",
+       "en": true,
+       "act": "talk",
+       "f": "t-9a69a3d428db2417.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "First 6 sum is 6 times 49, which is 294. Last 6 sum is 6 times 52, which is 312. All 11 sum is 11 times 50, which is 550.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "First 6 sum = 6 × 49 = 294",
+        "Last 6 sum = 6 × 52 = 312",
+        "All 11 sum = 11 × 50 = 550"
+       ],
+       "clear": true,
+       "f": "t-41b7d94bb4ef49cd.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "So the sixth result is 294 plus 312 minus 550, which is 56.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "6th = 294 + 312 − 550 = 56"
+       ],
+       "clear": true,
+       "f": "t-9da3496929eec78c.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മിടുക്കൻ. രണ്ടു തവണ എണ്ണിയത് ഏതാണോ, അതാണ് ഉത്തരം. ആകെ കൂട്ടി, എല്ലാവരുടെയും ആകെ കുറച്ചാൽ മതി.",
+       "act": "happy",
+       "f": "t-555bf83dbaea778e.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "leela",
+      "babu",
+      "kunjappan"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ടീച്ചറേ, ഫോം കൊടുത്തു. പ്രസിഡന്റ് പറഞ്ഞു, വാർഡ് ഏഴിലെ കണക്കാ ഏറ്റവും വൃത്തിയെന്ന്!",
+       "act": "happy",
+       "f": "t-e12c29aa4149ffc9.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "എല്ലാം ആവറേജിന്റെ ഗുണമാ. ടീച്ചറേ, ഇന്ന് ചായ എന്റെ വക. പക്ഷേ ആവറേജ് ഗ്ലാസ് മാത്രം.",
+       "act": "laugh",
+       "f": "t-88a64b8782e5b923.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "In one breath. Average is sum by count. A wrong entry or a new member moves the average by the difference divided by the count. Never average averages of unequal groups. A value in both groups is counted twice.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Average = Sum ÷ Count",
+        "Change in average = difference ÷ count",
+        "Unequal groups → add the sums",
+        "Overlap → common value counted twice"
+       ],
+       "clear": true,
+       "f": "t-2856901ab59d927c.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "talk",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5155
+  },
+  "interest": {
+   "topics": [
+    "Simple interest",
+    "Compound interest"
+   ],
+   "title": "ബാബു മെമ്പറുടെ ഇന്ററസ്റ്റ്",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "babu",
+      "kunjappan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "കുഞ്ഞപ്പൻ ചേട്ടാ, ഒരു ചായ. മൂന്ന് കൊല്ലം മുമ്പ് കരോളിന് വാങ്ങിയ കടം ഇന്ന് ഞാൻ തീർക്കും.",
+       "act": "wave",
+       "f": "t-5bfa65bedc69ab58.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ബാബു മെമ്പർ കടം തിരിച്ചു തരാനോ? കർത്താവേ, ഇന്ന് മഴ പെയ്യും. ഇന്ററസ്റ്റും ചേർത്താ വാക്ക്, ഓർമ്മയുണ്ടല്ലോ?",
+       "act": "surprised",
+       "f": "t-fb38581ce7d1dda3.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഉണ്ട് ഉണ്ട്. അയ്യായിരം രൂപ, എട്ട് പേഴ്സന്റ് സിമ്പിൾ ഇന്ററസ്റ്റ്. ഉണ്ണീ, ഒന്ന് കൂട്ടി പറഞ്ഞേ, എത്രയാ ഞാൻ കൊടുക്കേണ്ടത്?",
+       "act": "point",
+       "f": "t-902387d97d2d301c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Simple interest is principal times rate times time, divided by 100. It is the same every year, and the amount is principal plus interest.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "SI = P × R × T / 100",
+        "Amount = P + SI"
+       ],
+       "clear": true,
+       "f": "t-417d2a92e650f7f4.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "5000 rupees at 8 percent for 3 years. 5000 by 100 is 50, times 8 is 400, times 3 is 1200 rupees of simple interest.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "P = ₹5000, R = 8%, T = 3 years",
+        "SI = 5000 × 8 × 3 / 100 = ₹1200"
+       ],
+       "f": "t-3cde5cc9b0cc790f.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "So the amount to pay back is 5000 plus 1200, which is 6200 rupees.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Amount = 5000 + 1200 = ₹6200"
+       ],
+       "f": "t-42a059eb7d5fe005.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ആറായിരത്തി ഇരുനൂറോ! ഉണ്ണീ, നീ എന്റെ ആളാണോ അതോ കുഞ്ഞപ്പന്റെ ആളാണോ?",
+       "act": "surprised",
+       "f": "t-74a812767af635cc.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "കണക്കിന് ആരുടെയും ആളില്ല, മെമ്പറേ. ഓരോ കൊല്ലവും നാനൂറ് വീതം. അത്രേയുള്ളൂ.",
+       "act": "laugh",
+       "f": "t-2ff27ab9492c98cc.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അടുത്ത തവണ ഞാൻ കോമ്പൗണ്ട് ഇന്ററസ്റ്റ് തരാം. കേൾക്കാൻ ഒരു ഗമയുണ്ട്. അത് കുറവല്ലേ, ഉണ്ണീ?",
+       "act": "think",
+       "f": "t-4e93d1bbfc8b2248.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഗമ മാത്രമല്ല മെമ്പറേ, കാശും കൂടും. ഞാൻ കാണിച്ചു തരാം.",
+       "act": "happy",
+       "f": "t-4de9f0b74ab1621b.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "chinnu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "ക്വിസിൽ ഇന്ററസ്റ്റിന്റെ ചോദ്യം ഉറപ്പാ. ചിന്നൂ, നീ പോസ്റ്റ് ഓഫീസിൽ ഇട്ട പൈസയുടെ കണക്ക് എടുത്തേ.",
+       "act": "talk",
+       "f": "t-e14726d0e6f0a935.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഇട്ടത് രണ്ടായിരത്തി നാനൂറ്. മൂന്ന് കൊല്ലം കഴിഞ്ഞ് കിട്ടിയത് രണ്ടായിരത്തി തൊള്ളായിരത്തി എഴുപത്തിയാറ്. സിമ്പിൾ ഇന്ററസ്റ്റ്. റേറ്റ് എത്രയാ?",
+       "act": "think",
+       "f": "t-035775887766b30d.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Easy. Rate is 2976 times 100, divided by 2400 times 3. That is more than 41 percent. Chechi is rich.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "R = 2976 × 100 / (2400 × 3) ✗",
+        "≈ 41%  (wrong!)"
+       ],
+       "clear": true,
+       "f": "t-a1d21b95e0812477.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "നാൽപ്പത്തിയൊന്നോ? എങ്കിൽ ഞാൻ എന്നേ കാറ് വാങ്ങിയേനെ, കുട്ടാ.",
+       "act": "laugh",
+       "f": "t-96e6db2bc4237e04.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Kuttan, 2976 is the amount, not the interest. First take away the principal. 2976 minus 2400 is 576 rupees. That is the simple interest.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "SI = Amount − P = 2976 − 2400 = ₹576"
+       ],
+       "clear": true,
+       "f": "t-70fc893d941e16b3.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Rate is interest times 100, divided by principal times time. 57600 divided by 7200 is 8. The rate is 8 percent.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "R = SI × 100 / (P × T)",
+        "R = 576 × 100 / (2400 × 3) = 8%"
+       ],
+       "f": "t-eb6e49c6a607404c.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ആമൗണ്ടും ഇന്ററസ്റ്റും ഒന്നല്ലേ? ഞാൻ വിചാരിച്ചു രണ്ടും ഇരട്ടപ്പിള്ളേരാണെന്ന്.",
+       "act": "sad",
+       "f": "t-f904abab07fac1ee.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "അല്ല. ആമൗണ്ട് എന്നാൽ പ്രിൻസിപ്പലും ഇന്ററസ്റ്റും ചേർന്നത്. ഇനി, ഒരു തുക എട്ട് കൊല്ലം കൊണ്ട് ഇരട്ടിയായാൽ റേറ്റ് എത്ര?",
+       "act": "talk",
+       "f": "t-95ca00079717ceee.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Doubles means twice. So the interest is 2 times the principal. 200 divided by 8 is 25 percent.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "Doubles → SI = 2P ?  R = 200/8 = 25% ✗"
+       ],
+       "clear": true,
+       "f": "t-d5edfdd46c1032d8.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "No, Kuttan. If the sum doubles, the amount is 2 times the principal, so the interest is only 1 times the principal. Rate is 100 divided by 8, which is 12 point 5 percent.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Doubles → Amount = 2P, so SI = P",
+        "R = 100 / T = 100 / 8 = 12.5%"
+       ],
+       "f": "t-0302b861f458f348.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "കേട്ടോടാ കുട്ടാ? ഇരട്ടിയായാൽ ഇന്ററസ്റ്റ് ഒരു പ്രിൻസിപ്പൽ മാത്രം. ഡബിൾ അല്ല.",
+       "act": "laugh",
+       "f": "t-de913a4cfe3e2c52.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ഉണ്ണീ, പുതിയ പ്ലാൻ. വാർഡ് ഫണ്ടിലേക്ക് കുഞ്ഞപ്പൻ പതിനായിരം തരട്ടെ. രണ്ട് കൊല്ലം, പത്ത് പേഴ്സന്റ് കോമ്പൗണ്ട്.",
+       "act": "wave",
+       "f": "t-be73ef27d2f83eb9.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "That is easy, member. 10 percent for 2 years is 20 percent. 20 percent of 10000 is 2000 rupees.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "10% × 2 years = 20% → ₹2000 ✗"
+       ],
+       "clear": true,
+       "f": "t-8afe1bce2a056a68.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "കണ്ടോ, കുട്ടൻ കണക്കിൽ പുലിയാ. രണ്ടായിരം. തീരുമാനമായി. ചായ എന്റെ വക.",
+       "act": "happy",
+       "f": "t-97825951ee3cb6ef.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "നിൽക്ക് മെമ്പറേ. കോമ്പൗണ്ടിൽ ഇന്ററസ്റ്റിനും ഇന്ററസ്റ്റ് വരും. ഓരോ കൊല്ലവും വേറെ വേറെ കൂട്ടി നോക്കാം.",
+       "act": "talk",
+       "f": "t-8c60c6d62224d3ae.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "In compound interest, interest is added to the principal every year. Year 1, 10 percent of 10000 is 1000, so it becomes 11000. Year 2, 10 percent of 11000 is 1100, so it becomes 12100.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Year 1: 10% of 10000 = ₹1000 → 11000",
+        "Year 2: 10% of 11000 = ₹1100 → 12100"
+       ],
+       "clear": true,
+       "f": "t-c676206399e5cddd.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Compound interest is 1000 plus 1100, which is 2100 rupees, not 2000. The extra 100 is the interest on the first year interest.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "CI = 1000 + 1100 = ₹2100"
+       ],
+       "f": "t-3c8030b41a77ce17.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "The fast way. For 2 years, add the two rates, then add their product divided by 100. 10 plus 10 plus 1 is 21 percent. 21 percent of 10000 is 2100.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "2 years: a + b + ab/100",
+        "10 + 10 + 10×10/100 = 21% → ₹2100",
+        "20% → 20 + 20 + 4 = 44%"
+       ],
+       "clear": true,
+       "f": "t-85e8866ffa622f3f.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോൾ ഇരുപതല്ല, ഇരുപത്തിയൊന്ന്. ആ ഒന്ന് എവിടുന്നാ ചാടി വന്നത്? ബസ് സ്റ്റോപ്പിൽ നിന്നോ?",
+       "act": "surprised",
+       "f": "t-31ae7e31d3c09b28.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ആദ്യ കൊല്ലത്തെ ആയിരത്തിന്റെ മേൽ പത്ത് പേഴ്സന്റ്, അതാ ആ നൂറ്. ഇരുപതിന്റെ ഓപ്ഷൻ കെണിയാ.",
+       "act": "talk",
+       "f": "t-b0fb5c888b0ee390.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "എന്നാൽ കോമ്പൗണ്ട് വേണ്ട. പഴയ സിമ്പിൾ തന്നെ മതി. ഗമയ്ക്ക് കാശ് ചെലവാ, മോനേ.",
+       "act": "laugh",
+       "f": "t-b00303baf09388ae.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "shantha",
+      "annie",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "shantha",
+       "t": "ആനി സിസ്റ്റർ വന്നിട്ടുണ്ട്, മോനേ. ഒരു കണക്കുമായിട്ടാ വരവ്. ഞാൻ ചായ എടുക്കാം.",
+       "act": "talk",
+       "f": "t-6c1e56601ced677c.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "ഉണ്ണീ, നഴ്സുമാരുടെ സൊസൈറ്റിയിൽ എണ്ണായിരം ഇടുവാ. അഞ്ച് പേഴ്സന്റ് കോമ്പൗണ്ട്, മൂന്ന് കൊല്ലം. ഒരു പസിൽ പോലെ ചെയ്യാമോ?",
+       "act": "happy",
+       "f": "t-85bab6fec4264c65.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Use the fraction. 5 percent is 1 by 20. So every year the money becomes 21 by 20 of itself. This is the multiplying factor.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "5% = 1/20 → factor = 21/20"
+       ],
+       "clear": true,
+       "f": "t-521c689f718cebe3.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Amount is 8000 times 21 by 20, three times. 8000 is 20 times 20 times 20, so all the 20s cancel. Amount is 21 times 21 times 21, which is 9261 rupees.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "A = 8000 × 21/20 × 21/20 × 21/20",
+        "8000 = 20×20×20 → A = 21×21×21 = ₹9261"
+       ],
+       "f": "t-c0ba81355ca0f5bc.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Let me check year by year. 8000, then 8400, then 8820, then 9261. It matches.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "8000 → 8400 → 8820 → 9261"
+       ],
+       "f": "t-d7887833101c2c3c.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "But the question asks compound interest, not amount. So 9261 minus 8000 is 1261 rupees. Both numbers will be in the options.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "CI = 9261 − 8000 = ₹1261"
+       ],
+       "f": "t-4f51f20b79b02daa.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "എസ് എസ് സി യുടെ പഴയ സൂത്രം. ആമൗണ്ട് ഓപ്ഷനിൽ വെച്ച് നമ്മളെ പിടിക്കും. ഞാൻ ഒരിക്കൽ അതിൽ വീണതാ.",
+       "act": "laugh",
+       "f": "t-38a1aa090c9fc5a7.mp3"
+      },
+      {
+       "who": "shantha",
+       "t": "കണക്ക് ശരിയായാൽ ചായയും ശരിയാകും. കുടിച്ചിട്ട് പോയാൽ മതി, സിസ്റ്ററേ.",
+       "act": "happy",
+       "f": "t-76708fc934589790.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "mathai",
+      "joji",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "mathai",
+       "t": "ശ്രദ്ധിക്ക്! എണ്ണായിരം രൂപ, പത്ത് പേഴ്സന്റ്, രണ്ട് കൊല്ലം. കോമ്പൗണ്ടും സിമ്പിളും തമ്മിൽ വ്യത്യാസം എത്ര?",
+       "act": "point",
+       "f": "t-2f09b1ae7823c186.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "രണ്ടും വേറെ വേറെ കണ്ടുപിടിച്ചിട്ട് കുറയ്ക്കണം. അതിന് ഒരു പേജ് മുഴുവൻ വേണം, സാറേ.",
+       "act": "think",
+       "f": "t-9e5c53ce4faff19b.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Simple interest is 8000 times 10 times 2 by 100, which is 1600. Compound interest is 21 percent of 8000, which is 1680. The difference is 80 rupees.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "SI = 8000 × 10 × 2 / 100 = ₹1600",
+        "CI = 21% of 8000 = ₹1680",
+        "CI − SI = ₹80"
+       ],
+       "clear": true,
+       "f": "t-8a1744bc02184d7c.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "The fast way. For 2 years, the difference is principal times rate by 100, times rate by 100 again. 8000 times 1 by 10 times 1 by 10 is 80 rupees.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "2 years: CI − SI = P × (R/100)²",
+        "8000 × 1/10 × 1/10 = ₹80"
+       ],
+       "clear": true,
+       "f": "t-4d101bfdc571d97f.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "ഇത് ഞാൻ പണ്ട് തെറ്റിച്ചതാ. ആയിരത്തി അറുന്നൂറ്റി എൺപത് എഴുതി. വ്യത്യാസം ചോദിച്ചത് കണ്ടില്ല.",
+       "act": "sad",
+       "f": "t-90d28b7744455335.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "ചോദ്യം മുഴുവൻ വായിക്കാത്തവൻ ക്വിസിൽ തോൽക്കും! മിടുക്കൻ, ജോജി.",
+       "act": "laugh",
+       "f": "t-bcb4c9df3a59d66a.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "babu",
+      "leela"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ഇതാ കുഞ്ഞപ്പൻ ചേട്ടാ, ആറായിരത്തി ഇരുനൂറ്. എണ്ണി നോക്ക്. ഒരു രൂപ പോലും കുറവില്ല.",
+       "act": "happy",
+       "f": "t-373da7e1712738c2.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "അയ്യായിരം ഞാൻ എടുക്കും. ആ ആയിരത്തി ഇരുനൂറ് ഈ കൊല്ലത്തെ കരോളിന് എന്റെ വക.",
+       "act": "laugh",
+       "f": "t-9c3b152f47f559eb.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മെമ്പർ ഇത്തവണ ക്വിസിന് കൂടി പേര് കൊടുക്കുന്നോ?",
+       "act": "laugh",
+       "f": "t-a6e4c78ffc59dc45.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അയ്യോ വേണ്ട ടീച്ചറേ. എന്റെ ഇന്ററസ്റ്റ് കുഞ്ഞപ്പന്റെ ചായയിൽ മാത്രം.",
+       "act": "wave",
+       "f": "t-2a3556b9ce144658.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "In one breath. Simple interest is P times R times T by 100. Amount is principal plus interest. For 2 years, compound is a plus b plus a b by 100. The difference is P times R by 100, squared.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "SI = P×R×T/100; Amount = P + SI",
+        "Doubles → SI = P → R = 100/T",
+        "CI 2 years: a + b + ab/100 (10% → 21%)",
+        "2 years: CI − SI = P × (R/100)²"
+       ],
+       "clear": true,
+       "f": "t-2135763d93a3ceff.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5079
+  },
+  "percentage": {
+   "topics": [
+    "Percentage"
+   ],
+   "title": "ചായയുടെ പെർസന്റേജ്",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "ഇന്ന് മുതൽ ചായയ്ക്ക് പന്ത്രണ്ട് രൂപ. പാലിനും പഞ്ചസാരയ്ക്കും വില കൂടി. പിന്നെ ഞാൻ എന്ത് ചെയ്യാനാ?",
+       "act": "point",
+       "clear": true,
+       "b": [
+        "Tea: ₹10 → ₹12"
+       ],
+       "f": "t-865ce65b6d3f85e0.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "എന്റെ കുഞ്ഞപ്പാ, വാർഡ് ഏഴിലെ ജനങ്ങളുടെ ചായ! ആ, രണ്ട് രൂപയല്ലേ, വെറും രണ്ട് പെർസന്റ്. ഞാൻ ക്ഷമിച്ചു.",
+       "act": "surprised",
+       "f": "t-8faaadda4ee5de7e.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "മെമ്പറേ, രണ്ട് രൂപ രണ്ട് പെർസന്റ് ആകണമെങ്കിൽ ചായയ്ക്ക് നൂറ് രൂപ വേണം. എന്റെ അപ്പൻ അത്രയ്ക്ക് ദുഷ്ടനല്ല.",
+       "act": "laugh",
+       "f": "t-5133d30e31097cc6.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ഡാ, അത് ഉണ്ണി പറയട്ടെ. ദാ, അവൻ കടയുടെ ഷട്ടർ പൊക്കുന്നു. ഉണ്ണീ, ഇങ്ങോട്ട് ഒന്ന് വന്നേ!",
+       "act": "wave",
+       "f": "t-8832baecd032bc66.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "unni",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "unni",
+       "t": "എന്താ മെമ്പറേ, രാവിലെ തന്നെ ബഹളം? ചായയുടെ പെർസന്റേജോ? ശരി, ആദ്യം മുതൽ പറയാം.",
+       "act": "wave",
+       "f": "t-de594690f3ba2840.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Percent means out of 100. So 25 percent is 25 by 100, which is one fourth.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "Percent = out of 100",
+        "25% = 25/100 = 1/4"
+       ],
+       "f": "t-ce3ed73a00b04e15.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Percentage change is the change divided by the old value, times 100. The old value is always the base.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "% change = change ÷ OLD value × 100"
+       ],
+       "f": "t-9046a495c76c73e1.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "The tea went from 10 rupees to 12 rupees. The change is 2. 2 by 10 times 100 is 20 percent. A 20 percent rise.",
+       "en": true,
+       "act": "point",
+       "clear": true,
+       "b": [
+        "change = 12 − 10 = 2",
+        "2/10 × 100 = 20%"
+       ],
+       "f": "t-619ef11a4688fb32.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഇരുപത് പെർസന്റോ! കുഞ്ഞപ്പാ, കേട്ടോ? ഇത് പകൽക്കൊള്ളയാ! അടുത്ത പഞ്ചായത്ത് യോഗത്തിൽ ഞാൻ ഇത് ഉന്നയിക്കും!",
+       "act": "surprised",
+       "f": "t-53a2af2c8c7e9e3e.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇപ്പോ ക്ഷമിച്ചെന്നല്ലേ മെമ്പർ പറഞ്ഞത്? ഒറ്റ മിനിറ്റിൽ രണ്ടിൽ നിന്ന് ഇരുപതിലേക്ക്!",
+       "act": "laugh",
+       "f": "t-303a09559ec52dda.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഇനി ഏത് സംഖ്യയുടെയും പെർസന്റ് കാണാൻ എളുപ്പ വഴി. ആദ്യം പത്ത് പെർസന്റ് കാണുക.",
+       "act": "think",
+       "f": "t-73073655b37e5726.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "10 percent means divide by 10. 1 percent means divide by 100. Build any percent from 10, 5 and 1 percent.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "10% → ÷ 10",
+        "1% → ÷ 100",
+        "x% of N = N × x/100"
+       ],
+       "f": "t-57ad806470311b3e.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "35 percent of 640. 10 percent is 64. 30 percent is 3 times 64, which is 192. 5 percent is half of 64, which is 32.",
+       "en": true,
+       "act": "point",
+       "clear": true,
+       "b": [
+        "10% of 640 = 64",
+        "30% = 3 × 64 = 192",
+        "5% = 64 ÷ 2 = 32"
+       ],
+       "f": "t-4d37eac93676d44c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Add them. 192 plus 32 is 224. So 35 percent of 640 is 224.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "35% of 640 = 192 + 32 = 224"
+       ],
+       "f": "t-c42d1b637a33fdf9.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "I know a trick too. 8 percent of 50 is the same as 50 percent of 8. Half of 8 is 4.",
+       "en": true,
+       "act": "happy",
+       "clear": true,
+       "b": [
+        "x% of y = y% of x",
+        "8% of 50 = 50% of 8 = 4"
+       ],
+       "f": "t-7d24dd07691e2a47.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഇതൊക്കെ പഠിച്ചിരുന്നെങ്കിൽ ഞാൻ ഇപ്പോ ബ്ലോക്ക് പ്രസിഡന്റ് ആയേനെ.",
+       "act": "sad",
+       "f": "t-fcbfae27f73fa6f7.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "chinnu",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "ചായക്കടയിലെ ബഹളം ഇവിടെ കേട്ടു. പെർസന്റേജിന് സ്പീഡ് വേണമെങ്കിൽ ഫ്രാക്ഷൻ ടേബിൾ പഠിക്കണം.",
+       "act": "talk",
+       "f": "t-08f5918ce7178d14.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഉണ്ണിയേട്ടന് സ്പീഡ് കണക്കിൽ മാത്രം. ബാക്കി എല്ലാത്തിലും ഒച്ചിന്റെ സ്പീഡാ.",
+       "act": "laugh",
+       "f": "t-332a6315ed612f99.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Learn by heart. One half, 50 percent. One fourth, 25. One fifth, 20. One eighth, 12.5. One third, 33 and one third. One sixth, 16 and two thirds.",
+       "en": true,
+       "act": "point",
+       "clear": true,
+       "b": [
+        "1/2 = 50%    1/4 = 25%",
+        "1/5 = 20%    1/8 = 12.5%",
+        "1/3 = 33⅓%    1/6 = 16⅔%"
+       ],
+       "f": "t-5c94ea3ca3947a6e.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "From one eighth, 3 by 8 is 37.5 percent, 5 by 8 is 62.5, and 7 by 8 is 87.5.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "1/8 = 12.5%",
+        "3/8 = 37.5%    5/8 = 62.5%",
+        "7/8 = 87.5%"
+       ],
+       "f": "t-76c2c653b3a64c3d.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അപ്പോ മുപ്പത്തിയേഴര പെർസന്റ് എന്നാൽ എട്ടിൽ മൂന്ന്, അല്ലേ?",
+       "act": "think",
+       "f": "t-e9dca391e6bed4d7.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Yes. So 37.5 percent of 480 is 3 by 8 of 480. 480 divided by 8 is 60, times 3 is 180.",
+       "en": true,
+       "act": "point",
+       "clear": true,
+       "b": [
+        "37.5% of 480 = 3/8 × 480",
+        "480 ÷ 8 = 60",
+        "60 × 3 = 180"
+       ],
+       "f": "t-6544c30ecebbaf7a.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "നൂറ്റിയെൺപത്! ഉണ്ണിയേട്ടാ, നോക്ക്, ഞാനും ഫാസ്റ്റാ.",
+       "act": "happy",
+       "f": "t-534069695ec71803.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഒച്ചിനെക്കാൾ ഫാസ്റ്റ്. സമ്മതിച്ചു.",
+       "act": "laugh",
+       "f": "t-7ffd976458cfee1c.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "market",
+     "cast": [
+      "chinnu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "chinnu",
+       "t": "ഈ ചുരിദാറിന് ഇരുപത് പെർസന്റ് വില കൂട്ടി, ഇപ്പോ ആയിരത്തി ഇരുന്നൂറ്. പഴയ വില എത്ര?",
+       "act": "surprised",
+       "clear": true,
+       "b": [
+        "Churidar: 20% up → now ₹1200",
+        "Old price = ?"
+       ],
+       "f": "t-c49ebbf9ca244eef.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അത് ഞാൻ പറയാം. ഇത് ഈസിയല്ലേ!",
+       "act": "point",
+       "f": "t-9bfd4d8f532c536c.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "20 percent of 1200 is 240. Take it away. 1200 minus 240 is 960. The old price was 960 rupees.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "20% of 1200 = 240",
+        "1200 − 240 = 960 ?"
+       ],
+       "f": "t-a89e9a58c8d0e4fc.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "കുട്ടാ, ഇതാണ് എല്ലാവരും വീഴുന്ന കെണി. കൂട്ടിയത് പഴയ വിലയുടെ മേലെയാണ്, പുതിയതിന്റെ മേലെയല്ല.",
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "960 ✗  (20% of the NEW price: wrong base)"
+       ],
+       "f": "t-dc1aa761795a6fb9.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Old price is new price times 100, by 100 plus r. 1200 times 100 by 120 is 1000 rupees.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "New = Old × (100 + r)/100",
+        "Old = New × 100/(100 + r)",
+        "Old = 1200 × 100/120 = 1000"
+       ],
+       "f": "t-78e81f23095d7956.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Check. 20 percent of 1000 is 200, and 1000 plus 200 is 1200. Correct. But 960 plus 20 percent is only 1152.",
+       "en": true,
+       "act": "happy",
+       "clear": true,
+       "b": [
+        "1000 + 20% of 1000 = 1000 + 200 = 1200 ✓",
+        "960 + 20% of 960 = 1152 ✗"
+       ],
+       "f": "t-c102c041b40f40b5.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Fastest is the multiplying factor. 20 percent up is times 6 by 5. 20 percent down is times 4 by 5. 25 percent up is times 5 by 4.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "20% up = × 120/100 = × 6/5",
+        "20% down = × 4/5",
+        "25% up = × 5/4"
+       ],
+       "f": "t-d9180d48da76a470.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Going back, turn it upside down. 1200 times 5 by 6 is 1000. Never take 20 percent off the new price.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Old = 1200 × 5/6 = 1000"
+       ],
+       "f": "t-9404c9a8160c3738.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ശരി, എനിക്ക് നാണക്കേടായി. പക്ഷേ ചേച്ചി വാങ്ങിയില്ലല്ലോ, അത് അപ്പന്റെ ലാഭം.",
+       "act": "sad",
+       "f": "t-59cafe634f41a641.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "വാങ്ങും, മോനേ. ആയിരത്തിന് തരുമോന്ന് ചോദിക്കാനാ ഈ കണക്ക്!",
+       "act": "laugh",
+       "f": "t-92db1f4fabc2fbca.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "നാട്ടുകാരേ! പഞ്ചസാര വില കഴിഞ്ഞ മാസം പത്ത് പെർസന്റ് കൂടി. ഞാൻ ഇടപെട്ട് പത്ത് പെർസന്റ് കുറപ്പിച്ചു. വില പഴയത് തന്നെ!",
+       "act": "point",
+       "clear": true,
+       "b": [
+        "Sugar: +10% then −10%",
+        "Same price?"
+       ],
+       "f": "t-335747b30af8d87b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ശരിയാ. പത്ത് കൂടി, പത്ത് കുറഞ്ഞു. മെമ്പർക്ക് ജയ്!",
+       "act": "happy",
+       "f": "t-8439f2c5ec695fa2.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ജയ് വിളിക്കാൻ വരട്ടെ. വില പറയാത്തപ്പോൾ നൂറ് എടുത്ത് നോക്കണം.",
+       "act": "think",
+       "f": "t-bc6a727871bfbcf2.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Take 100. Up 10 percent gives 110. 10 percent of 110 is 11, so down 10 percent gives 99. 1 percent less, not the same.",
+       "en": true,
+       "act": "point",
+       "clear": true,
+       "b": [
+        "100 → +10% → 110",
+        "110 → −10% → 110 − 11 = 99",
+        "Net = 1% less"
+       ],
+       "f": "t-6e10fb1ac50445a9.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "For two changes, use a plus b plus a b by 100, minus for a fall. 10 minus 10, minus 10 times 10 by 100, gives minus 1.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "Successive: a + b + ab/100",
+        "+10, −10 → 10 − 10 − 100/100 = −1%"
+       ],
+       "f": "t-6e132a291aef9a9e.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Same percent up then down is always a loss of x square by 100 percent. Discounts of 20 and 10 percent make 28, not 30.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Same x% up then down → x²/100 % loss",
+        "Discounts 20% and 10% → 20 + 10 − 200/100 = 28%"
+       ],
+       "f": "t-fd41ff99978e8de7.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അപ്പോ പഴയതിലും ഒരു പെർസന്റ് കുറവ്! അത് എന്റെ നേട്ടം. പോസ്റ്റർ അടിക്കണം!",
+       "act": "happy",
+       "f": "t-5465b10e7efd6d73.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "മെമ്പർ ഏത് കണക്ക് കേട്ടാലും അതിൽ ഒരു പോസ്റ്റർ കാണും.",
+       "act": "laugh",
+       "f": "t-006893e561a4168a.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "annie",
+      "chinnu",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "annie",
+       "t": "ഡ്യൂട്ടി കഴിഞ്ഞ് വരുന്ന വഴിയാ. ഒരു പസിൽ!",
+       "act": "wave",
+       "f": "t-d593fd51d438bddc.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "My savings are 25 percent more than Chinnu has. By what percent are hers less than mine.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "Annie = 25% more than Chinnu",
+        "Chinnu = ?% less than Annie"
+       ],
+       "f": "t-5f3e0929250f4ed7.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "എളുപ്പം! സിസ്റ്ററുടേത് ഇരുപത്തിയഞ്ച് കൂടുതൽ, എന്റേത് ഇരുപത്തിയഞ്ച് കുറവ്!",
+       "act": "happy",
+       "f": "t-938c82b9d9dfb1e5.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "അവിടെയാ കെണി, ചിന്നൂ. ഉണ്ണീ, ഒന്ന് കാണിച്ചു കൊടുക്ക്.",
+       "act": "laugh",
+       "f": "t-430f2c24f3d7c5be.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Take Chinnu as 100. Annie has 125. Now the base is 125. 25 by 125 times 100 is 20 percent less, not 25.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Chinnu = 100, Annie = 125",
+        "Less = 25/125 × 100 = 20%"
+       ],
+       "f": "t-b171624e0476dd1e.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Rule. x percent more means x by 100 plus x, times 100, percent less. 25 more is 20 less. One third more is one fourth less.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "x% more → x/(100 + x) × 100 % less",
+        "x% less → x/(100 − x) × 100 % more",
+        "25% more ↔ 20% less;  1/3 more ↔ 1/4 less"
+       ],
+       "f": "t-e8c227de8c4ae74c.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "സിസ്റ്ററുടെ പസിൽ എപ്പോഴും എന്നെത്തന്നെ പിടിക്കും.",
+       "act": "sad",
+       "f": "t-e6a5bb65898bd5bc.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "എങ്കിൽ ഒരു പരീക്ഷച്ചോദ്യം കൂടി. നമ്മുടെ ബാബു മെമ്പറുടെ ഇലക്ഷൻ തന്നെ.",
+       "act": "laugh",
+       "f": "t-6e79854c1736a0e5.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Two candidates. Babu member got 55 percent of the votes and won by 120 votes. Find the total votes.",
+       "en": true,
+       "act": "talk",
+       "clear": true,
+       "b": [
+        "2 candidates: Babu 55%, other 45%",
+        "Won by 120 votes",
+        "Total = ?"
+       ],
+       "f": "t-5c8d890e7897aa6c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "The other got 45 percent. The gap, 10 percent, is 120 votes. So 100 percent is 120 times 10, 1200 votes.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "55% − 45% = 10% = 120 votes",
+        "100% = 120 × 10 = 1200"
+       ],
+       "f": "t-13c719e4df48543b.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അറുന്നൂറ്റി അറുപത് വോട്ട് കിട്ടിയ ആളാണ് ആനക്കുഴി മുഴുവൻ വിറപ്പിക്കുന്നത്!",
+       "act": "laugh",
+       "b": [
+        "Babu = 55% of 1200 = 660"
+       ],
+       "f": "t-618172571fc2e144.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "kunjappan",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "ടീച്ചറേ, ഒരു ഓഫർ. പെർസന്റേജ് ശരിയായി പറയുന്നവർക്ക് ചായ പഴയ വിലയ്ക്ക്!",
+       "act": "happy",
+       "f": "t-3b216d4ba5481fab.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോ ബാബു മെമ്പർ എന്നും പന്ത്രണ്ട് രൂപ കൊടുക്കും.",
+       "act": "laugh",
+       "f": "t-ed6ccd3c01668e6a.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മതി, കുട്ടാ. ഇനി ഞാൻ എല്ലാം ഒറ്റ ശ്വാസത്തിൽ പറയാം. നന്നായി കേട്ടോ.",
+       "act": "talk",
+       "f": "t-2df3651f855d7c23.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Percentage change is change by old, times 100. Go back with 100 by 100 plus r. Two changes, a plus b plus a b by 100. x percent more is x by 100 plus x, times 100, percent less.",
+       "en": true,
+       "act": "point",
+       "clear": true,
+       "b": [
+        "% change = change ÷ OLD × 100;   Old = New × 100/(100 ± r)",
+        "Successive: a + b + ab/100",
+        "x% more → x/(100 + x) × 100 % less"
+       ],
+       "f": "t-0781b57d02c588c6.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 4844
+  },
+  "profitloss": {
+   "topics": [
+    "Profit and loss",
+    "Discount"
+   ],
+   "title": "ചായക്കടയിലെ പ്രോഫിറ്റും ചന്തയിലെ ഡിസ്കൗണ്ടും",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "ചായപ്പൊടിക്കും പാലിനും പഞ്ചസാരയ്ക്കും വില കേറി. ഇന്ന് മുതൽ ഒരു ഗ്ലാസ് ചായയ്ക്ക് പത്ത് രൂപ. ആരും മുഖം കറുപ്പിക്കണ്ട.",
+       "act": "talk",
+       "f": "t-0a06ee9dfd0362e9.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പാ, ഒരു ഗ്ലാസ് ഉണ്ടാക്കാൻ എത്ര ചെലവാകും? പ്രോഫിറ്റ് ഞാൻ കണക്കാക്കിത്തരാം. ഞാനിപ്പോ കണക്കിൽ പുലിയാ.",
+       "act": "point",
+       "f": "t-03968f0affaa6ddf.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "പൊടിയും പാലും ഗ്യാസും കൂട്ടി എട്ട് രൂപ. ബാക്കി രണ്ട് രൂപ എന്റെ വിയർപ്പിന്റെ കൂലി.",
+       "act": "talk",
+       "f": "t-01a79847cfa25141.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Easy. Profit is 10 minus 8, that is 2 rupees. 2 by 10 times 100, so the profit is 20 percent.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "CP = ₹8, SP = ₹10",
+        "Profit = 10 − 8 = ₹2",
+        "Kuttan: 2/10 × 100 = 20% (wrong)"
+       ],
+       "clear": true,
+       "f": "t-ceabda17f86a57aa.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "കുട്ടാ, പ്രോഫിറ്റ് രണ്ട് രൂപ, അത് ശരി. പക്ഷേ നീ ഹരിച്ചത് സെല്ലിംഗ് പ്രൈസ് കൊണ്ടാ. അവിടെയാ കുഴി.",
+       "act": "talk",
+       "f": "t-19786cc988d88154.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Profit percent is always on the cost price. Profit 2 by cost price 8, times 100, that is 25 percent, not 20.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Profit % = Profit / CP × 100",
+        "= 2/8 × 100 = 25%"
+       ],
+       "clear": true,
+       "f": "t-cfb2a65b70fbc855.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ഇരുപത്തിയഞ്ച്! എന്റെ ചായക്കച്ചവടം ഞാൻ വിചാരിച്ചതിലും കേമമാണല്ലോ.",
+       "act": "laugh",
+       "f": "t-7452f318559f1d0b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ശ്ശെ. ആദ്യത്തെ പന്തിൽ തന്നെ ഔട്ട്.",
+       "act": "sad",
+       "f": "t-2edec89e528b09a2.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Loss works the same way. Loss percent is loss by cost price, times 100. The base is always the cost price.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Loss % = Loss / CP × 100"
+       ],
+       "f": "t-4acf8a7156c75302.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "chinnu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "chinnu",
+       "t": "ഉണ്ണീ, ഒരു സംശയം. അപ്പൻ പഴയ റേഡിയോ ബാബു മെമ്പർക്ക് വിറ്റു. ഇരുപത് പെർസന്റ് പ്രോഫിറ്റ് കിട്ടിയെന്ന് വീമ്പ്. പക്ഷേ വാങ്ങിയ വില അപ്പൻ മറന്നു.",
+       "act": "talk",
+       "f": "t-fac5ba0d4afe15c4.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "The radio was sold for 540 rupees at a profit of 20 percent. Find the cost price.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "SP = ₹540, Profit = 20%",
+        "CP = ?"
+       ],
+       "clear": true,
+       "f": "t-4d489c6beb549c2b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "I know this one. 20 percent of 540 is 108. 540 minus 108 is 432 rupees.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "Kuttan: 20% of 540 = 108",
+        "540 − 108 = 432 (wrong)"
+       ],
+       "f": "t-c3c74027881ad8fe.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "എടാ, ആ ഇരുപത് പെർസന്റ് കോസ്റ്റ് പ്രൈസിന്റെ മേലാ, വിറ്റ തുകയുടെ മേലല്ല. നീ വീണ്ടും കുഴിയിൽ.",
+       "act": "laugh",
+       "f": "t-3716b451c57e236d.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Use the multiplying factor. 20 percent profit means cost price times 6 by 5. To go back, turn it upside down. 540 times 5 by 6 is 450 rupees.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "20% profit → SP = CP × 6/5",
+        "Back to CP → × 5/6",
+        "540 × 5/6 = ₹450"
+       ],
+       "clear": true,
+       "f": "t-cbb9ff61c162340f.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Check. 20 percent of 450 is 90, and 450 plus 90 is 540. Correct.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "Check: 20% of 450 = 90",
+        "450 + 90 = 540 (correct)"
+       ],
+       "f": "t-6352a53f5b936f50.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോ മുന്നോട്ട് പോകാൻ ഒരു ഫാക്ടർ. തിരിച്ചുവരാൻ അതേ ഫാക്ടർ തലകുത്തി നിർത്തിയാൽ മതി. ഇത് കൊള്ളാം.",
+       "act": "think",
+       "f": "t-92c7c97634e54346.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Learn these factors. 10 percent up, times 11 by 10. 20 up, times 6 by 5. 25 up, times 5 by 4. 10 percent down, times 9 by 10. 20 down, times 4 by 5. 25 down, times 3 by 4.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "10% up × 11/10 | 10% down × 9/10",
+        "20% up × 6/5 | 20% down × 4/5",
+        "25% up × 5/4 | 25% down × 3/4"
+       ],
+       "clear": true,
+       "f": "t-fd1e5534395ae8ee.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "market",
+     "cast": [
+      "chinnu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "chinnu",
+       "t": "പാപ്പച്ചൻ ഇളയപ്പന്റെ കടയിൽ ക്രിസ്മസ് സെയിൽ! ബോർഡിൽ ഇരുപത് പെർസന്റ് ഡിസ്കൗണ്ട്. ഈ നീല സാരി എനിക്ക് വേണം.",
+       "act": "happy",
+       "f": "t-9d9cc4006745513a.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "The printed price on the tag is the marked price, 1500 rupees. Discount is always on the marked price. 20 percent of 1500 is 300, so the selling price is 1200 rupees.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "MP = ₹1500, Discount = 20%",
+        "Discount = 20% of 1500 = ₹300",
+        "SP = 1500 − 300 = ₹1200"
+       ],
+       "clear": true,
+       "f": "t-a4fde6d3bc8533d2.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Shortcut. 20 percent off means times 4 by 5. 1500 by 5 is 300, times 4 is 1200.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Shortcut: SP = MP × 4/5",
+        "1500 × 4/5 = ₹1200"
+       ],
+       "f": "t-6769a270afea2c0c.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ചേട്ടാ, അപ്പുറത്തെ കടയിൽ ഇതിലും വലിയ ഓഫർ! ഇരുപത് പെർസന്റ്, പിന്നെ പത്ത് പെർസന്റ് എക്സ്ട്രാ.",
+       "act": "surprised",
+       "f": "t-c616df1e722f358a.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "That is 20 plus 10, a discount of 30 percent. The saree is only 1050 rupees. Chechi, take two.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "Kuttan: 20% + 10% = 30%",
+        "1500 × 70/100 = ₹1050 (wrong)"
+       ],
+       "clear": true,
+       "f": "t-35911ac60ea1e09c.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "മുപ്പത് പെർസന്റ്! ഉണ്ണീ, ഞാൻ രണ്ടെണ്ണം എടുക്കട്ടേ?",
+       "act": "happy",
+       "f": "t-84c5b580a5360aba.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "നിൽക്ക്. രണ്ടാമത്തെ ഡിസ്കൗണ്ട് കുറഞ്ഞ വിലയുടെ മേലാ, പഴയ മാർക്ക്ഡ് പ്രൈസിന്റെ മേലല്ല. എക്സ്ട്രാ എന്ന വാക്കിലാ കെണി.",
+       "act": "talk",
+       "f": "t-3548ed9cec82f3b0.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "First 20 percent off 1500 gives 1200. The extra 10 percent is on 1200, that is 120, so the price is 1080. Total discount 420, which is 28 percent of 1500.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "1500 → 20% off → 1200",
+        "1200 → 10% off → 1080",
+        "Total off = 420 = 28% of 1500"
+       ],
+       "clear": true,
+       "f": "t-428700bb2fa3f44e.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "For two discounts, add them, then subtract their product by 100. 20 plus 10 minus 200 by 100 is 28 percent, not 30.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Two discounts a and b:",
+        "a + b − ab/100",
+        "20 + 10 − 200/100 = 28%"
+       ],
+       "clear": true,
+       "f": "t-c79e3478329b23b1.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ആയിരത്തിയമ്പത് സ്വപ്നം കണ്ടിടത്ത് ആയിരത്തിയെൺപത്. മുപ്പത് രൂപ കൈവിട്ടുപോയി.",
+       "act": "sad",
+       "f": "t-ad735799037ec75a.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "സാരമില്ല, ഒരെണ്ണം മതി. ബാക്കി പൈസയ്ക്ക് കുട്ടന് ഒരു തോർത്ത്. കണ്ണീര് തുടയ്ക്കാൻ.",
+       "act": "laugh",
+       "f": "t-4c3a0e1ed9f1f953.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "chinnu",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ഉണ്ണീ, എന്റെ അളിയന്റെ കസേരക്കടയിൽ വലിയ ഓഫർ. നാൽപ്പത് പെർസന്റ് കൂട്ടി വില എഴുതും, എന്നിട്ട് ഇരുപത്തഞ്ച് പെർസന്റ് ഡിസ്കൗണ്ട്. അവൻ മുടിയുമോ?",
+       "act": "surprised",
+       "f": "t-ff6a03dd2cadc7c7.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Take one chair with cost price 600 rupees. Marked 40 percent above, the marked price is 600 times 140 by 100, that is 840 rupees.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "CP = ₹600, marked 40% above",
+        "MP = 600 × 140/100 = ₹840"
+       ],
+       "clear": true,
+       "f": "t-5f7827427be195ac.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "25 percent discount means times 3 by 4. 840 times 3 by 4 is 630. Profit 30 on 600, that is 5 percent profit.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "SP = 840 × 3/4 = ₹630",
+        "Profit = 630 − 600 = ₹30",
+        "30/600 × 100 = 5%"
+       ],
+       "f": "t-b95035f425be4b43.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അഞ്ച് പെർസന്റ് പ്രോഫിറ്റ്! അളിയൻ മുടിയില്ല. ഞാൻ വെറുതെ രണ്ട് രാത്രി ഉറക്കം കളഞ്ഞു.",
+       "act": "laugh",
+       "f": "t-b1e8f5f0eb89a509.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഇത്രയും ഗുണിക്കാൻ നേരമില്ലെങ്കിലോ? പരീക്ഷയിൽ സമയം ഓടുമല്ലോ.",
+       "act": "think",
+       "f": "t-ba3fba27cd9b8379.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Shortcut. Mark up x percent, discount d percent. Profit percent is x minus d minus x times d by 100. 40 minus 25 minus 10, that is 5 percent.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Mark-up x%, discount d%",
+        "Profit % = x − d − xd/100",
+        "40 − 25 − 1000/100 = 5%"
+       ],
+       "clear": true,
+       "f": "t-be10461b8fab4364.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "പഞ്ചായത്ത് ബജറ്റിനേക്കാൾ എളുപ്പം! അടുത്ത ഗ്രാമസഭയിൽ ഞാനിത് പ്രസംഗിക്കും.",
+       "act": "happy",
+       "f": "t-6e71c03e7e8d0184.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "മെമ്പറേ, പ്രസംഗത്തിന് മുമ്പ് കസേരയുടെ കോസ്റ്റ് പ്രൈസ് ആദ്യം ചോദിച്ചോളണം.",
+       "act": "laugh",
+       "f": "t-628c6041906cae84.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "എല്ലാരും ഇരിക്ക്. പരീക്ഷയിൽ വരുന്ന പോലെ ഒരു ചോദ്യം. കുട്ടാ, ഇത്തവണ നീ ശ്രദ്ധിക്കണം.",
+       "act": "talk",
+       "f": "t-952902251c1d825a.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "A shopkeeper marks his goods 20 percent above the cost price and allows a discount of 20 percent. Find his profit or loss percent.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Mark-up 20%, Discount 20%",
+        "Profit or loss % = ?"
+       ],
+       "clear": true,
+       "f": "t-ef5633705c9c6603.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇരുപത് കൂട്ടി, ഇരുപത് കുറച്ചു. പൂജ്യം എന്ന് പറയാൻ നാവ് ചൊറിയുന്നു. പക്ഷേ ഇന്ന് രണ്ട് തവണ വീണതാ. നിൽക്ക്, കണക്കാക്കട്ടെ.",
+       "act": "think",
+       "f": "t-5a63e23fe379d1b2.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Take cost price 500. Marked price is 500 times 6 by 5, that is 600. Selling price is 600 times 4 by 5, that is 480. Loss 20 on 500, a loss of 4 percent.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "CP = ₹500, MP = 500 × 6/5 = ₹600",
+        "SP = 600 × 4/5 = ₹480",
+        "Loss = ₹20 → 20/500 × 100 = 4%"
+       ],
+       "f": "t-93b6025ab9722c35.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മിടുക്കൻ! ഇന്ന് ആദ്യമായി കുട്ടൻ കുഴി ചാടിക്കടന്നു.",
+       "act": "happy",
+       "f": "t-b20a89a1904eb86a.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "വീണിടത്ത് നിന്ന് എഴുന്നേറ്റവനാ യഥാർത്ഥ പുലി, ടീച്ചറേ.",
+       "act": "laugh",
+       "f": "t-ac80003150086139.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Formula check. 20 minus 20 minus 400 by 100 is minus 4. The same mark up and discount always gives a loss of x squared by 100 percent.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "20 − 20 − 400/100 = −4",
+        "x up and x off → loss = x²/100 % = 4%"
+       ],
+       "clear": true,
+       "f": "t-793e315f48e46103.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "chinnu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "chinnu",
+       "t": "ചായയിൽ തുടങ്ങി, സാരിയും കസേരയും കടന്ന് ഇവിടെ എത്തി. എല്ലാം ഒറ്റ ശ്വാസത്തിൽ ഒന്ന് പറഞ്ഞുതാ, ടീച്ചറേ.",
+       "act": "talk",
+       "f": "t-a782b71345e8b6c4.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Remember. Profit and loss percent on cost price. Discount percent on marked price. Turn the factor upside down to go back. Two discounts, add them and subtract their product by 100.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Profit, Loss % on CP. Discount % on MP",
+        "SP → CP: turn the factor upside down",
+        "Two discounts: a + b − ab/100"
+       ],
+       "clear": true,
+       "f": "t-12bf8c994533373a.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇനി കുഴിയിൽ വീഴുന്നത് ചോദ്യം ഉണ്ടാക്കുന്നവർ മാത്രം!",
+       "act": "wave",
+       "f": "t-c573dd0f46021f7d.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "happy",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 4656
+  },
+  "ratio": {
+   "topics": [
+    "Ratio"
+   ],
+   "title": "കരോൾ ഫണ്ടും മൂന്ന് കെണികളും",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "കുഞ്ഞപ്പൻ ചേട്ടാ, പഞ്ചായത്തിന്റെ കരോൾ ഫണ്ട് കിട്ടി! ആയിരത്തിയിരുനൂറ് രൂപ. പാട്ടുകാർക്ക് ചായയും പഴംപൊരിയും നമ്മുടെ കടയിൽ നിന്ന്.",
+       "act": "happy",
+       "f": "t-c2339fadf5c448c6.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "ശരി മെമ്പറേ. പക്ഷേ പൈസ ചായയ്ക്കും പഴംപൊരിക്കും മൂന്നും അഞ്ചും എന്ന റേഷ്യോയിൽ വീതിക്കണം. എണ്ണയ്ക്ക് തീവിലയാ.",
+       "act": "talk",
+       "f": "t-d3110a6acd22e1b6.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അത് ഞാൻ ചെയ്യാം അപ്പാ. പത്താം ക്ലാസുകാരന് ഇതൊക്കെ നിസ്സാരം!",
+       "act": "happy",
+       "f": "t-18382cbe28bbe031.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "1200 divided by 3 is 400 for tea. 1200 divided by 5 is 240 for pazhampori. Done.",
+       "act": "point",
+       "b": [
+        "1200 ÷ 3 = 400 (tea)",
+        "1200 ÷ 5 = 240 (pazhampori)"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-93ebd9cfe85f0209.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "നാനൂറും ഇരുനൂറ്റിനാൽപ്പതും. അപ്പോ ബാക്കി അഞ്ഞൂറ്റിയറുപത് രൂപ എവിടെ? മെമ്പർ പോക്കറ്റിലിട്ടെന്ന് നാട്ടുകാർ പറയും!",
+       "act": "surprised",
+       "f": "t-9f72cc841ffa5cea.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "400 plus 240 is only 640. Oh no, 560 rupees are missing.",
+       "act": "sad",
+       "b": [
+        "400 + 240 = 640 ≠ 1200  ✗"
+       ],
+       "en": true,
+       "f": "t-82bf0668645621c9.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "എടാ, ഓടിപ്പോയി ഉണ്ണിയെ വിളിക്ക്. മെമ്പറുടെ മാനം പോകുന്നതിന് മുമ്പ്.",
+       "act": "laugh",
+       "f": "t-acdf3903fb931c8b.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "unni",
+      "kuttan",
+      "babu"
+     ],
+     "lines": [
+      {
+       "who": "unni",
+       "t": "കുട്ടാ, നീ ടോട്ടലിനെ മൂന്നുകൊണ്ടും അഞ്ചുകൊണ്ടും വെവ്വേറെ ഹരിച്ചു. അതാ തെറ്റ്. റേഷ്യോ എന്നാൽ ഒരേ വലിപ്പമുള്ള പാർട്ടുകളാ.",
+       "act": "talk",
+       "f": "t-8d2c9bd47795f18e.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "A ratio 3 is to 5 means tea gets 3 parts and pazhampori gets 5 parts, all parts the same size. So we write them as 3x and 5x.",
+       "act": "point",
+       "b": [
+        "Ratio 3 : 5",
+        "tea = 3x,  pazhampori = 5x"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-681bc486b1911fc8.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "First add the parts. 3 plus 5 is 8 parts. One part is 1200 divided by 8, which is 150.",
+       "act": "point",
+       "b": [
+        "3 + 5 = 8 parts",
+        "1 part = 1200 ÷ 8 = 150"
+       ],
+       "en": true,
+       "f": "t-d0e0b88eab30aa8d.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Tea gets 3 times 150, which is 450. Pazhampori gets 5 times 150, which is 750. Check, 450 plus 750 is 1200.",
+       "act": "talk",
+       "b": [
+        "tea = 3 × 150 = ₹450",
+        "pazhampori = 5 × 150 = ₹750",
+        "450 + 750 = 1200  ✓"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-202e0910a1d8965d.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ഹാവൂ! ഒരു പൈസ പോലും കാണാതെ പോയില്ല. എന്റെ മാനം രക്ഷപ്പെട്ടു.",
+       "act": "happy",
+       "f": "t-a641c11720aca527.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോ ടോട്ടൽ തന്നാൽ പാർട്ടുകൾ കൂട്ടണം. വ്യത്യാസം മാത്രം തന്നാലോ ചേട്ടാ?",
+       "act": "think",
+       "f": "t-496ef69f6751a68f.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Then subtract the parts. Two amounts are in the ratio 5 is to 3, and their difference is 400. The difference of parts is 5 minus 3, which is 2 parts.",
+       "act": "talk",
+       "b": [
+        "5 : 3, difference = 400",
+        "5 − 3 = 2 parts = 400"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-0c61cf7ec8f70fdb.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "So one part is 400 divided by 2, which is 200. The amounts are 5 times 200, which is 1000, and 3 times 200, which is 600.",
+       "act": "point",
+       "b": [
+        "1 part = 400 ÷ 2 = 200",
+        "5 × 200 = 1000,  3 × 200 = 600"
+       ],
+       "en": true,
+       "f": "t-7ea136dc1329a9f2.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഒരു കാര്യം കൂടി. റേഷ്യോ എടുക്കും മുമ്പ് യൂണിറ്റ് ഒന്നാക്കണം. മിനിറ്റിനെ മണിക്കൂറുമായി നേരിട്ട് വെക്കരുത്.",
+       "act": "talk",
+       "f": "t-4c3106a4f6b5d386.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "45 minutes to 2 hours is not 45 is to 2. Change 2 hours to 120 minutes. 45 is to 120, divide both by 15, and you get 3 is to 8.",
+       "act": "point",
+       "b": [
+        "45 min : 2 h  →  45 : 120",
+        "÷ 15  →  3 : 8"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-039e7f39dae65044.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "യൂണിറ്റ് ഒന്നാക്കണം, പാർട്ട് കൂട്ടണം. ഇത് പഞ്ചായത്ത് മീറ്റിങ്ങിൽ പറഞ്ഞ് ഞാൻ ഒന്ന് ഷൈൻ ചെയ്യും.",
+       "act": "laugh",
+       "f": "t-2cc332a2a1ff8954.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "chinnu",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "കരോളിന് മൂന്ന് വാർഡിന്റെ സംഘങ്ങളുണ്ട്. നക്ഷത്രവിളക്കിന് മൂവായിരത്തിയഞ്ഞൂറ് രൂപ. പാട്ടുകാരുടെ എണ്ണത്തിന്റെ റേഷ്യോയിൽ വീതിക്കണം.",
+       "act": "talk",
+       "f": "t-609ce4cef63ad7c5.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Ward 6 to ward 7 is 2 is to 3. Ward 7 to ward 8 is 4 is to 5. But teacher, I need all three together.",
+       "act": "think",
+       "b": [
+        "A : B = 2 : 3",
+        "B : C = 4 : 5",
+        "A : B : C = ?"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-e55558bf8d63c9f1.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഉണ്ണീ, നീ പറഞ്ഞുകൊടുക്ക്. ചിന്നു നോട്ടുബുക്കിൽ കുറിച്ചോട്ടെ. ഞാൻ ചായ എടുക്കട്ടെ.",
+       "act": "wave",
+       "f": "t-4690e8b2848bc026.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "B is the common term. In the first ratio B is 3, in the second B is 4. Make B the same. The LCM of 3 and 4 is 12.",
+       "act": "point",
+       "b": [
+        "Common term B: 3 and 4",
+        "LCM = 12"
+       ],
+       "en": true,
+       "f": "t-450538fb6479bb10.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Multiply the first ratio by 4, you get 8 is to 12. Multiply the second by 3, you get 12 is to 15. So A is to B is to C is 8 is to 12 is to 15.",
+       "act": "talk",
+       "b": [
+        "2 : 3  × 4  →  8 : 12",
+        "4 : 5  × 3  →  12 : 15",
+        "A : B : C = 8 : 12 : 15"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-2c3cda707a2824f1.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Now share 3500. 8 plus 12 plus 15 is 35 parts. One part is 3500 divided by 35, which is 100. So 800, 1200 and 1500 rupees.",
+       "act": "point",
+       "b": [
+        "8 + 12 + 15 = 35",
+        "1 part = 3500 ÷ 35 = 100",
+        "₹800,  ₹1200,  ₹1500"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-ef7160d744f11365.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഹായ്! രണ്ടിലും ഉള്ള കോമൺ ആളെ ഒരേ വലിപ്പമാക്കുക. ഉണ്ണിയേട്ടൻ പറഞ്ഞാൽ കണക്കിനും ഒരു ഭംഗിയാ.",
+       "act": "happy",
+       "f": "t-4ce3c4e855bb4aee.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മതി, മതി. ഇനി ബാബു മെമ്പറുടെ സമ്മാനക്കണക്ക് ബാക്കിയുണ്ട്. അതാ ശരിക്കുള്ള കെണി.",
+       "act": "laugh",
+       "f": "t-50b9f2f153cc88ec.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "chinnu",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "കരോൾ മത്സരത്തിന് സമ്മാനം ആയിരത്തിയഞ്ഞൂറ്റിയറുപത് രൂപ. പഞ്ചായത്ത് നിയമം ഞാൻ വായിക്കാം, എല്ലാരും കേൾക്ക്.",
+       "act": "talk",
+       "f": "t-69ad2789d2c4107a.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "Two times the prize of ward 6 equals three times the prize of ward 7 equals four times the prize of ward 8.",
+       "act": "point",
+       "b": [
+        "2A = 3B = 4C",
+        "total = ₹1560"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-39dbf4a7c4690d6b.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "സിമ്പിൾ! രണ്ട്, മൂന്ന്, നാല്. എട്ടാം വാർഡിന് ഏറ്റവും കൂടുതൽ. എന്റെ ഏഴാം വാർഡിന് നടുക്ക്. ന്യായം!",
+       "act": "laugh",
+       "f": "t-94d02cb4d2826269.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "No member, that is the trap. If 2A equals 3B equals 4C, the ratio is the reciprocals. 1 by 2 is to 1 by 3 is to 1 by 4.",
+       "act": "talk",
+       "b": [
+        "2 : 3 : 4  ✗",
+        "A : B : C = 1/2 : 1/3 : 1/4"
+       ],
+       "en": true,
+       "f": "t-33f14c14da42730e.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Clear the fractions. Multiply each by 12, the LCM of 2, 3 and 4. You get 6 is to 4 is to 3.",
+       "act": "point",
+       "b": [
+        "× 12 (LCM of 2, 3, 4)",
+        "A : B : C = 6 : 4 : 3"
+       ],
+       "en": true,
+       "f": "t-9502244a2a42c7e3.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Check. 2 times 6 is 12, 3 times 4 is 12, 4 times 3 is 12. All equal. Now 6 plus 4 plus 3 is 13 parts. One part is 1560 divided by 13, which is 120.",
+       "act": "talk",
+       "b": [
+        "2×6 = 3×4 = 4×3 = 12  ✓",
+        "6 + 4 + 3 = 13",
+        "1 part = 1560 ÷ 13 = 120"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-e1489fa439052d50.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Ward 6 gets 720, ward 7 gets 480, and ward 8 gets 360 rupees.",
+       "act": "point",
+       "b": [
+        "6 × 120 = ₹720",
+        "4 × 120 = ₹480",
+        "3 × 120 = ₹360"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-50152695dd7fbb50.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അയ്യോ! എന്റെ കണക്കിൽ എട്ടാം വാർഡിന് ഏറ്റവും കൂടുതൽ. ശരിക്കും അവർക്കാ ഏറ്റവും കുറവ്. അടുത്ത ഇലക്ഷനിൽ ഞാൻ തോറ്റേനെ!",
+       "act": "surprised",
+       "f": "t-4f315815b70e1acb.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഗുണിച്ചത് തുല്യമാണെങ്കിൽ നമ്പറുകൾ മറിച്ചിടണം മെമ്പറേ. ഹരിച്ചത് തുല്യമാണെങ്കിൽ അതുപോലെ തന്നെ എടുക്കാം.",
+       "act": "point",
+       "f": "t-423a3fac6b1707ed.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "If A by 3 equals B by 4 equals C by 5, the ratio is simply 3 is to 4 is to 5.",
+       "act": "talk",
+       "b": [
+        "A/3 = B/4 = C/5  →  3 : 4 : 5"
+       ],
+       "en": true,
+       "f": "t-07da6ed62ff481c9.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "shantha",
+      "annie",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "annie",
+       "t": "കുട്ടാ, ആശുപത്രിയിൽ ഒരു ഡോക്ടർ തന്ന പസിലാ. ഒരു അപ്പനും മകനും. നീ ചെയ്യുമോ?",
+       "act": "wave",
+       "f": "t-a53bc95ffbe218d8.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "The ages of a father and his son are in the ratio 4 is to 1. After 5 years the ratio will be 3 is to 1. Find their present ages.",
+       "act": "talk",
+       "b": [
+        "Now:  F : S = 4 : 1",
+        "After 5 years:  F : S = 3 : 1"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-89d13498f2913adc.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Easy, sister. Add 5 to both terms. 4 plus 5 is 9, 1 plus 5 is 6, so 9 is to 6.",
+       "act": "happy",
+       "b": [
+        "4+5 : 1+5 = 9 : 6  ✗"
+       ],
+       "en": true,
+       "f": "t-3ded385ebdb7b306.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "കുട്ടാ, വയസ്സ് കൂടുന്നത് ആളുകൾക്കാ, റേഷ്യോയിലെ നമ്പറിനല്ല. ഒന്ന് ആലോചിക്ക്. ഒരിക്കലും മാറാത്തത് എന്താ?",
+       "act": "laugh",
+       "f": "t-5c3eeef73fadfbb5.mp3"
+      },
+      {
+       "who": "shantha",
+       "t": "അപ്പനും മകനും തമ്മിലുള്ള പ്രായവ്യത്യാസം, മോനേ. അത് ഒരിക്കലും മാറില്ല.",
+       "act": "talk",
+       "f": "t-afaf5e8dfadd4f6b.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Correct. The age difference never changes. Now the difference is 4 minus 1, which is 3 parts. Later it is 3 minus 1, which is 2 parts. Make both differences 6, the LCM.",
+       "act": "point",
+       "b": [
+        "Age difference never changes",
+        "4 : 1 → diff 3,  3 : 1 → diff 2",
+        "LCM = 6"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-c5fa190e4030f3a1.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "4 is to 1 becomes 8 is to 2. 3 is to 1 becomes 9 is to 3. The father went from 8 parts to 9 parts, so 1 part is 5 years.",
+       "act": "talk",
+       "b": [
+        "now  8 : 2",
+        "after 5 years  9 : 3",
+        "9 − 8 = 1 part = 5 years"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-dcfaf70915ff7de3.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Father is 8 times 5, which is 40. Son is 2 times 5, which is 10. After 5 years they are 45 and 15, that is 3 is to 1. Correct.",
+       "act": "happy",
+       "b": [
+        "F = 8 × 5 = 40,  S = 2 × 5 = 10",
+        "45 : 15 = 3 : 1  ✓"
+       ],
+       "en": true,
+       "f": "t-8ec4528ff37b4cd3.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "വയസ്സ് റേഷ്യോയിൽ കൂട്ടരുത്, ആളിന്റെ വയസ്സിൽ കൂട്ടണം. ഇനി ഈ കെണിയിൽ ഞാൻ വീഴില്ല ആനി സിസ്റ്ററേ!",
+       "act": "laugh",
+       "f": "t-5f29387221368e9c.mp3"
+      },
+      {
+       "who": "shantha",
+       "t": "എന്നാ രണ്ടാളും വാ, ചായ കുടിച്ചിട്ട് പോകാം.",
+       "act": "happy",
+       "f": "t-7ad405015a4717dc.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "leela",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "നാനൂറ്റമ്പതിന് ചായ, എഴുന്നൂറ്റമ്പതിന് പഴംപൊരി. കരോൾ സംഘം വരുമ്പോൾ ഒന്നും കുറയില്ല.",
+       "act": "happy",
+       "f": "t-9bd0b3599e0eaa2b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പാ, ഇന്ന് മൂന്ന് കെണിയും ഞാൻ കണ്ടു. രണ്ടെണ്ണത്തിൽ ഞാൻ തന്നെ വീണു. ബാക്കി ഒന്നിൽ മെമ്പർ.",
+       "act": "laugh",
+       "f": "t-9fd9cb9f9e81f9a0.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Remember in one breath. Total given, add the parts. Difference given, subtract the parts. Common term, make it equal. Equal products, flip the numbers. For ages, the difference never changes.",
+       "act": "point",
+       "b": [
+        "Total ÷ (sum of parts) · Diff ÷ (diff of parts)",
+        "Common term → make equal (LCM)",
+        "2A = 3B = 4C → 1/2 : 1/3 : 1/4 · Ages: difference fixed"
+       ],
+       "clear": true,
+       "en": true,
+       "f": "t-ce2e6ac8d1f03182.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "കുട്ടാ, ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-dea8962c17ab8f2c.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5042
+  },
+  "speed": {
+   "topics": [
+    "Speed and trains"
+   ],
+   "title": "ബാബു മെമ്പറുടെ മിന്നൽ ജീപ്പ്",
+   "scenes": [
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "ഇതാര്, ബാബു മെമ്പറോ? ചായ കടുപ്പത്തിൽ ഒന്ന്, അല്ലേ?",
+       "act": "wave",
+       "f": "t-0b8e0cf46a5b2b54.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "കടുപ്പം മാത്രം പോരാ, വേഗവും വേണം! കോട്ടയത്ത് പോയി വാർഡിലേക്ക് ലൗഡ്സ്പീക്കർ വാങ്ങി, മിന്നൽ പോലെ തിരിച്ചെത്തി!",
+       "act": "happy",
+       "f": "t-4dab3bf12a3913f1.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "മിന്നലോ? മെമ്പറുടെ ജീപ്പ് കയറ്റം കയറുമ്പോൾ ആട് വരെ ഓവർടേക്ക് ചെയ്യും.",
+       "act": "laugh",
+       "f": "t-77d4a41dcdc23c5e.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "എടാ ചെക്കാ! കോട്ടയം ഇരുപത്തിനാല് കിലോമീറ്റർ. ഞാൻ നാൽപ്പത് മിനിറ്റിൽ എത്തി. പറ, സ്പീഡ് എത്ര?",
+       "act": "point",
+       "f": "t-3baee92ecbd6a573.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Speed is distance by time. 40 minutes is 40 by 60, that is 2 by 3 of an hour. So speed is 24 times 3 by 2, which is 36 kilometres per hour.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Speed = Distance ÷ Time",
+        "40 min = 40/60 = 2/3 h",
+        "24 ÷ 2/3 = 24 × 3/2 = 36 km/h"
+       ],
+       "clear": true,
+       "f": "t-ecb0477f88d05bd6.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "മുപ്പത്തിയാറോ? ഇതാണോ മിന്നൽ? പാൽക്കാരൻ വർക്കി സൈക്കിളിൽ ഇതിലും നേരത്തെ എത്തും!",
+       "act": "laugh",
+       "f": "t-9ea942b7d09c561b.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "പക്ഷേ സയൻസ് പുസ്തകത്തിൽ സ്പീഡ് മീറ്റർ പെർ സെക്കൻഡിലാ. വാ മെമ്പറേ, ലീല ടീച്ചറോട് ചോദിക്കാം.",
+       "act": "think",
+       "f": "t-a70b8409a40a8276.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "unni",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "ശ്വാസം മുട്ടി നിൽക്കാതെ ഇരിക്ക്. ഉണ്ണീ, ഇവന് സ്പീഡ് മാറ്റുന്ന വിദ്യ പറഞ്ഞു കൊടുക്ക്.",
+       "act": "talk",
+       "f": "t-4e9faec2fb60aac0.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Three forms. Distance is speed times time. Speed is distance by time. Time is distance by speed.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "D = S × T",
+        "S = D ÷ T",
+        "T = D ÷ S"
+       ],
+       "clear": true,
+       "f": "t-ebc26fbb84ea163c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "One kilometre is 1000 metres, one hour is 3600 seconds. So 1 kilometre per hour is 1000 by 3600, that is 5 by 18 metres per second.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "1 km/h = 1000 m ÷ 3600 s",
+        "= 5/18 m/s"
+       ],
+       "f": "t-41ff1966563e9304.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Kilometres per hour to metres per second, multiply by 5 by 18. Back to kilometres per hour, multiply by 18 by 5.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "km/h → m/s : × 5/18",
+        "m/s → km/h : × 18/5"
+       ],
+       "clear": true,
+       "f": "t-4ca261ea41bcb7ad.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Then Babu member is 36 times 5 by 18. 36 by 18 is 2, 2 times 5 is 10 metres per second.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "36 × 5/18 = 2 × 5 = 10 m/s"
+       ],
+       "f": "t-844dbf8ba39f0f64.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "മിടുക്കൻ. പരീക്ഷയിൽ വരുന്ന സ്പീഡുകൾക്ക് ഒരു ചെറിയ പട്ടികയുണ്ട്. കാണാതെ പഠിച്ചാൽ സമയം ലാഭം.",
+       "act": "happy",
+       "f": "t-df37c44c199161fe.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "18 is 5, 36 is 10, 54 is 15, 72 is 20, 90 is 25, and 108 is 30 metres per second.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "18→5, 36→10, 54→15",
+        "72→20, 90→25, 108→30",
+        "(km/h → m/s)"
+       ],
+       "clear": true,
+       "f": "t-a4775266ba13eb88.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "പതിനെട്ടിന് അഞ്ച്. പതിനെട്ട് വയസ്സായാലും അഞ്ച് മണിക്ക് മുമ്പ് വീട്ടിൽ കയറണം, അപ്പന്റെ നിയമം!",
+       "act": "laugh",
+       "f": "t-e2b46bf7530949a6.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഓർത്തോ, മീറ്ററും കിലോമീറ്ററും ഒരേ കണക്കിൽ കലർത്തരുത്. ആദ്യം യൂണിറ്റ് ഒന്നാക്കണം. അതാണ് ആദ്യത്തെ കെണി.",
+       "act": "point",
+       "f": "t-20b922762c324d38.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ശരി, സമ്മതിച്ചു. പക്ഷേ ചങ്ങനാശ്ശേരി ട്രിപ്പ് നോക്ക്. പോകുമ്പോൾ അറുപത് സ്പീഡ്, വരുമ്പോൾ നാൽപ്പത്.",
+       "act": "talk",
+       "f": "t-257107cd65401b53.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "So 60 plus 40 is 100, half is 50. My average speed is 50. Simple.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "(60 + 40) ÷ 2 = 50 ✗"
+       ],
+       "clear": true,
+       "f": "t-e77ab8a6e862d495.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "മെമ്പറേ, അതാണ് രണ്ടാമത്തെ കെണി. ദൂരം ഒന്നു തന്നെ, പക്ഷേ എടുത്ത സമയം ഒന്നല്ല.",
+       "act": "think",
+       "f": "t-24d7536984e85f1c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Average speed is total distance by total time, not the simple average of the speeds.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Average speed = Total distance ÷ Total time"
+       ],
+       "clear": true,
+       "f": "t-4c3020c8a538f960.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Take the distance as 120, it divides by both. Going takes 120 by 60, 2 hours. Coming back, 120 by 40, 3 hours.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Going: 120 ÷ 60 = 2 h",
+        "Return: 120 ÷ 40 = 3 h"
+       ],
+       "f": "t-be141ec1fdcc81ed.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Total 240 kilometres in 5 hours. Average speed is 240 by 5, which is 48, not 50.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "240 ÷ 5 = 48 km/h"
+       ],
+       "f": "t-6e0d729d53415a1d.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Short cut. Same distance at speeds x and y, average is 2 x y by x plus y. 2 times 60 times 40 is 4800, by 100 is 48.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Same distance: 2xy ÷ (x + y)",
+        "2 × 60 × 40 ÷ 100 = 48"
+       ],
+       "clear": true,
+       "f": "t-e81e956136d1aef9.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അപ്പോ എന്റെ രണ്ട് കിലോമീറ്റർ എവിടെ പോയി? ഇത് ഞാൻ പഞ്ചായത്തിൽ ഉന്നയിക്കും!",
+       "act": "surprised",
+       "f": "t-fed5907bc7bade40.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "മെമ്പറേ, അത് കയറ്റത്തിൽ ആട് കൊണ്ടുപോയതാ!",
+       "act": "laugh",
+       "f": "t-d3a7e6f72c080689.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "mathai",
+      "chinnu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "mathai",
+       "t": "നിശ്ശബ്ദം! മത്തായി സാറിന്റെ ട്രെയിൻ റൗണ്ട്. ആനക്കുഴിയിൽ റെയിൽ ഇല്ലെങ്കിലും പരീക്ഷയിൽ ട്രെയിൻ ഓടും!",
+       "act": "point",
+       "f": "t-cca1e495e3d5c171.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Question one. A train 200 metres long runs at 72 kilometres per hour. Time to pass a pole.",
+       "en": true,
+       "act": "talk",
+       "f": "t-7065be2134121d0f.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Easy, sir. 200 by 72 is about 2.8 seconds.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "200 ÷ 72 = 2.8 ✗"
+       ],
+       "clear": true,
+       "f": "t-da61f980b988a110.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "കുട്ടാ, മീറ്ററും കിലോമീറ്ററും ഒരേ തുലാസിലോ? ആദ്യത്തെ കെണിയിൽ തന്നെ വീണല്ലോ!",
+       "act": "laugh",
+       "f": "t-96dfe71b4df7bd43.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "72 is 20 metres per second. A pole needs only the train length, 200 metres. Time is 200 by 20, which is 10 seconds.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "72 × 5/18 = 20 m/s",
+        "Pole: distance = train length",
+        "200 ÷ 20 = 10 s"
+       ],
+       "clear": true,
+       "f": "t-72628665e99b0769.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "ശബാഷ്! തൂണോ, നിൽക്കുന്ന ഒരാളോ, മരമോ ആയാലും ഇതേ നിയമം. ഇനി കട്ടിയുള്ളത്.",
+       "act": "happy",
+       "f": "t-acd1ba21449a4f6b.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "Question two. A train 240 metres long at 54 kilometres per hour crosses a platform 360 metres long. Find the time.",
+       "en": true,
+       "act": "talk",
+       "f": "t-c2b26f6d8b89a632.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "I convert first. 54 is 15 metres per second. 240 by 15 is 16. Answer 16 seconds.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "54 × 5/18 = 15 m/s",
+        "240 ÷ 15 = 16 s ✗"
+       ],
+       "clear": true,
+       "f": "t-cd3fbbe0a4d42f2a.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "പ്ലാറ്റ്ഫോം എവിടെ, കുട്ടാ? വീട്ടിൽ വെച്ചിട്ടാണോ വന്നത്? അവസാനത്തെ ബോഗിയും പ്ലാറ്റ്ഫോം കടക്കണ്ടേ?",
+       "act": "laugh",
+       "f": "t-97c0312c3ea3947a.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "For a platform, add both lengths. 240 plus 360 is 600 metres. Time is 600 by 15, which is 40 seconds.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Platform: D = train + platform",
+        "240 + 360 = 600 m",
+        "600 ÷ 15 = 40 s"
+       ],
+       "clear": true,
+       "f": "t-fd66331a76fb3e02.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "ഇതാണ് മൂന്നാമത്തെ കെണി. തൂണിന് ട്രെയിനിന്റെ നീളം മാത്രം. പ്ലാറ്റ്ഫോമോ പാലമോ ആണെങ്കിൽ രണ്ട് നീളവും ചേർക്കണം.",
+       "act": "point",
+       "f": "t-dba3c62c8b588f39.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ശരി സാറേ. സാറിന്റെ ശബ്ദം കേട്ടാൽ ഏത് ട്രെയിനും പേടിച്ച് ബ്രേക്കിടും.",
+       "act": "laugh",
+       "f": "t-49d1f8ab867e817c.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "joji",
+      "unni",
+      "chinnu"
+     ],
+     "lines": [
+      {
+       "who": "joji",
+       "t": "ഉണ്ണീ, പണ്ട് ഒരു ക്വിസിൽ എന്നെ കുഴക്കിയ ചോദ്യമാ.",
+       "act": "think",
+       "f": "t-54836a1a7bbe980b.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Trains of 120 and 130 metres run at 50 and 40 kilometres per hour on parallel tracks. Time to cross each other, opposite and same direction.",
+       "en": true,
+       "act": "talk",
+       "f": "t-ecb86d3b121c73fe.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Two trains crossing, the distance is the sum of the lengths. 120 plus 130 is 250 metres.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Two trains: D = L1 + L2",
+        "120 + 130 = 250 m"
+       ],
+       "clear": true,
+       "f": "t-52fa12532627c580.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Opposite directions, add. 50 plus 40 is 90, which is 25 metres per second. 250 by 25 is 10 seconds.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Opposite: 50 + 40 = 90 km/h = 25 m/s",
+        "250 ÷ 25 = 10 s"
+       ],
+       "f": "t-ff52ecb90a336789.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "Same direction, subtract. 50 minus 40 is 10, times 5 by 18 is 25 by 9 metres per second. 250 times 9 by 25 is 90 seconds.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Same: 50 − 40 = 10 km/h = 25/9 m/s",
+        "250 × 9/25 = 90 s"
+       ],
+       "f": "t-0853491203637b99.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "തൊണ്ണൂറ് സെക്കൻഡ്! നേർക്കുനേർ ആണെങ്കിൽ പത്ത് സെക്കൻഡിൽ കഥ തീരും.",
+       "act": "surprised",
+       "f": "t-e86023f0adadfe91.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ജോജി ചേട്ടാ, എതിർ ദിശ കണ്ടാൽ പ്ലസ്. ഒരേ ദിശ കണ്ടാൽ മൈനസ്. അത്ര തന്നെ.",
+       "act": "happy",
+       "f": "t-e47caf8361d4ba7a.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ട്രെയിനിന്റെ കൂടെ ഒരാൾ നടന്നാലും ഇതേ നിയമം. അയാളുടെ നീളം പൂജ്യം.",
+       "act": "talk",
+       "f": "t-1d0ba329f289107a.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "verandah",
+     "cast": [
+      "annie",
+      "unni",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "annie",
+       "t": "ഡ്യൂട്ടി കഴിഞ്ഞുള്ള വഴിക്ക് ഒരു പസിൽ കിട്ടി. ശരിയുത്തരത്തിന് എന്റെ വക പ്ലം കേക്ക്.",
+       "act": "wave",
+       "f": "t-0e131c1ae9afe72d.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "A train crosses a pole in 15 seconds and a platform 100 metres long in 25 seconds. Find its length and speed.",
+       "en": true,
+       "act": "talk",
+       "f": "t-6e2e445da23e372e.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "നീളവും അറിയില്ല, സ്പീഡും അറിയില്ല. ഇത് ചതിയാ, ആനി സിസ്റ്ററേ!",
+       "act": "sad",
+       "f": "t-b116114f7bf7ef36.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "The extra 10 seconds are spent only on the platform. So 100 metres in 10 seconds. Speed is 10 metres per second.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "25 − 15 = 10 s for 100 m",
+        "Speed = 100 ÷ 10 = 10 m/s"
+       ],
+       "clear": true,
+       "f": "t-aaf827fa79142244.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "The pole takes 15 seconds, so length is 10 times 15, which is 150 metres. Speed is 10 times 18 by 5, which is 36 kilometres per hour.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Length = 10 × 15 = 150 m",
+        "10 × 18/5 = 36 km/h"
+       ],
+       "f": "t-92ce184019eb2f68.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Check. 150 plus 100 is 250 metres, at 10 metres per second that is 25 seconds. Correct.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "(150 + 100) ÷ 10 = 25 s ✓"
+       ],
+       "f": "t-2728ce57ce51858f.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "കേക്ക് പകുതി ഉണ്ണിക്ക്, പകുതി ചെക്ക് ചെയ്ത കുട്ടന്.",
+       "act": "laugh",
+       "f": "t-3dce67a5508f45c5.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "അപ്പോ മെമ്പറുടെ ജീപ്പിനും ഈ ട്രെയിനിനും ഒരേ സ്പീഡ്! മിന്നൽ അല്ല, ഒരു പാസഞ്ചർ വണ്ടി.",
+       "act": "laugh",
+       "f": "t-e5845a577a7188d1.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "babu",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ടീച്ചറേ, ഞാൻ തോറ്റു. ഈ പട്ടിക ജീപ്പിൽ ഒട്ടിച്ചു വെക്കും.",
+       "act": "sad",
+       "f": "t-6134862ecb5e76b7.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "അതാണ് നല്ല മെമ്പർ. ഇനി എല്ലാം ഒറ്റ ശ്വാസത്തിൽ.",
+       "act": "happy",
+       "f": "t-a42f292fb719e52e.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Times 5 by 18 for metres per second. A pole needs the train length, a platform needs both lengths. Opposite add, same subtract. Same distance, average speed is 2 x y by x plus y.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "× 5/18 → m/s; Avg = 2xy ÷ (x + y)",
+        "Pole: train; Platform: train + platform",
+        "Opposite: add speeds; Same: subtract"
+       ],
+       "clear": true,
+       "f": "t-8cfec7427da90160.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇനി ചോദ്യം കണ്ടാൽ ആദ്യം യൂണിറ്റ്, പിന്നെ ദിശ, പിന്നെ നീളം.",
+       "act": "think",
+       "f": "t-444f6d5d0a219ddf.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5078
+  },
+  "timework": {
+   "topics": [
+    "Time and work"
+   ],
+   "title": "ബാബു മെമ്പറുടെ മതിൽ",
+   "scenes": [
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ഉണ്ണീ, ഓടി വാ! വായനശാലയുടെ മതിൽ പെയിന്റ് ചെയ്യാൻ പഞ്ചായത്ത് ഫണ്ട് വന്നു. പ്രസിഡന്റ് വരുന്നതിന് മുമ്പ് തീരണം.",
+       "act": "surprised",
+       "f": "t-fb3660025be0308c.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "പേടിക്കേണ്ട മെമ്പറേ. ഞാൻ ഒറ്റയ്ക്ക് പത്ത് ദിവസം കൊണ്ട് അടിച്ചു തീർക്കും. ജോജിച്ചേട്ടൻ ഒറ്റയ്ക്കാണെങ്കിൽ പതിനഞ്ച് ദിവസം വേണമെന്നാ പറഞ്ഞത്.",
+       "act": "happy",
+       "f": "t-ebb542790fcd16e3.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "അപ്പോ നിങ്ങൾ രണ്ടുപേരും ഒന്നിച്ച് ബ്രഷ് എടുത്താലോ? എത്ര ദിവസം?",
+       "act": "think",
+       "f": "t-edff14239ed241c3.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "Easy. 10 days plus 15 days, so together 25 days.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Kuttan 10 days, Joji 15 days",
+        "10 + 15 = 25 days (wrong)"
+       ],
+       "clear": true,
+       "f": "t-aedad8318997345c.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഇതാണ് എല്ലാവരും വീഴുന്ന ആദ്യത്തെ കുഴി, കുട്ടാ. രണ്ടുപേർ ഒന്നിച്ച് പണിതാൽ സമയം കുറയും, കൂടില്ല. ദിവസങ്ങൾ കൂട്ടരുത്. പണിയാണ് കൂട്ടേണ്ടത്.",
+       "act": "talk",
+       "f": "t-1a8a4cb3fe6d588f.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Use the LCM method. The LCM of 10 and 15 is 30. Call the whole wall 30 units of work.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Total work = LCM(10, 15) = 30 units"
+       ],
+       "clear": true,
+       "f": "t-4e3a945839163a58.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Kuttan does 30 by 10, that is 3 units a day. Joji does 30 by 15, that is 2 units a day. This is their efficiency.",
+       "en": true,
+       "b": [
+        "Kuttan = 30 ÷ 10 = 3 units/day",
+        "Joji = 30 ÷ 15 = 2 units/day"
+       ],
+       "f": "t-3f48565978ecb250.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Together they do 3 plus 2, which is 5 units a day. Time is 30 by 5, which is 6 days.",
+       "en": true,
+       "b": [
+        "Together = 3 + 2 = 5 units/day",
+        "Time = 30 ÷ 5 = 6 days"
+       ],
+       "f": "t-aa4ee2165966a1c8.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Short cut for two people. Together time is a times b by a plus b. 10 times 15 is 150, by 25 is 6 days. Same answer.",
+       "en": true,
+       "b": [
+        "Together = a × b ÷ (a + b)",
+        "10 × 15 ÷ 25 = 150 ÷ 25 = 6 days"
+       ],
+       "f": "t-b8f8eae9837da8da.mp3"
+      },
+      {
+       "who": "babu",
+       "t": "ആറ് ദിവസം! അത് മതി. ബില്ല് പഞ്ചായത്തിന്, പേര് എനിക്ക്.",
+       "act": "happy",
+       "f": "t-18d453d5abfa0a19.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഒരു ചെക്ക് കൂടി. ഒന്നിച്ചുള്ള സമയം വേഗമുള്ള ആളുടെ സമയത്തേക്കാൾ എപ്പോഴും കുറവായിരിക്കും. പത്തിലും കൂടിയാൽ ഉത്തരം തെറ്റാണ്.",
+       "act": "talk",
+       "f": "t-2fe4e010150b8ef5.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "leela",
+      "chinnu",
+      "joji"
+     ],
+     "lines": [
+      {
+       "who": "leela",
+       "t": "മതിലിന്റെ കണക്ക് ഞാനും കേട്ടു. പക്ഷേ പരീക്ഷയിൽ ഒരാൾ മറ്റേയാളുടെ ഇരട്ടി വേഗത്തിൽ പണിയും എന്നൊക്കെ ആയിരിക്കും ചോദ്യം.",
+       "act": "talk",
+       "f": "t-0fd0a7dfe1012ce0.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "Remember this. Work equals efficiency times time. Efficiency is the work done in one day. If you are 2 times as efficient, you need half the time.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Work = Efficiency × Time",
+        "Efficiency = work in 1 day",
+        "2 times efficient → 1/2 the time"
+       ],
+       "clear": true,
+       "f": "t-fb5420640ccf2f62.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "അപ്പോ ജോജിച്ചേട്ടൻ പതിനഞ്ച് ദിവസം എന്ന് പറഞ്ഞത് എളിമ കൊണ്ടാണോ? ക്വിസ് ചാമ്പ്യന് ബ്രഷിലും സ്പീഡ് കാണുമല്ലോ!",
+       "act": "laugh",
+       "f": "t-b6344f1b1e4ff4d2.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "എളിമ അല്ല ചിന്നൂ. മതിലിൽ ആയതിനേക്കാൾ പെയിന്റ് എന്റെ ഷർട്ടിലാവും.",
+       "act": "laugh",
+       "f": "t-4eceb0c3ffa7ad8e.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "എങ്കിൽ ജോജീ, ഈ വർഷത്തെ എം ടി എസ് പരീക്ഷയിൽ വന്ന ഒരു ചോദ്യം ഉറക്കെ വായിക്ക്.",
+       "act": "point",
+       "f": "t-6762562c4b0dc9c6.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "S alone can complete 7 by 8 of a work in 21 days. R is 2 times as efficient as S. In how many days will R alone complete the same total work.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "S: 7/8 of work in 21 days",
+        "R = 2 times as efficient as S",
+        "R alone = ? days"
+       ],
+       "clear": true,
+       "f": "t-dedae547752242d1.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഇരട്ടി എഫിഷ്യന്റ് ആണെങ്കിൽ ഇരട്ടി ദിവസം... അല്ല അല്ല! ഇരട്ടി വേഗമുള്ളവന് പകുതി ദിവസം മതി. പിന്നെ ഈ എട്ടിൽ ഏഴ് എന്താ?",
+       "act": "think",
+       "f": "t-fd03ba64edf7f1cd.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "First make it the whole work. 7 by 8 of the work takes 21 days, so the whole work takes 21 times 8 by 7, which is 24 days for S.",
+       "en": true,
+       "b": [
+        "S whole work = 21 × 8/7 = 24 days"
+       ],
+       "f": "t-8afc94693d916ab0.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "R is 2 times as efficient, so R takes half the time. 24 by 2 is 12. The answer is 12 days.",
+       "en": true,
+       "b": [
+        "R = 24 ÷ 2 = 12 days"
+       ],
+       "f": "t-afc65554947ae93d.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇവിടെ രണ്ട് കുഴികൾ ഉണ്ട്. ഒന്ന്, ഭാഗം മാത്രം തന്നാൽ ആദ്യം മുഴുവൻ പണിയാക്കണം. രണ്ട്, ഇരട്ടി എഫിഷ്യൻസി എന്നാൽ ഇരട്ടി സമയം അല്ല, പകുതി സമയം.",
+       "act": "talk",
+       "f": "t-12824ff834d2d640.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "teashop",
+     "cast": [
+      "kunjappan",
+      "annie",
+      "kuttan"
+     ],
+     "lines": [
+      {
+       "who": "kunjappan",
+       "t": "ഈ ടാങ്ക് എന്നെ കൊല്ലും! മോട്ടർ ആറ് മണിക്കൂർ കൊണ്ട് നിറയ്ക്കും. പക്ഷേ അടിയിലെ ചോർച്ച നിറഞ്ഞ ടാങ്ക് പന്ത്രണ്ട് മണിക്കൂർ കൊണ്ട് കാലിയാക്കും.",
+       "act": "sad",
+       "f": "t-5f269b84c0518808.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "ഇതൊരു നല്ല പസിൽ ആണല്ലോ കുഞ്ഞപ്പൻ ചേട്ടാ! ആശുപത്രിയിലെ ഡ്രിപ്പ് പോലെ. ഒരു വഴി കയറുന്നു, ഒരു വഴി ഇറങ്ങുന്നു.",
+       "act": "happy",
+       "f": "t-28711a3d8ac053b8.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ഇത് എനിക്കറിയാം ആനിച്ചേച്ചി! മതിലിന്റെ അതേ ഷോർട്ട് കട്ട്. ഗുണിച്ച് കൂട്ടി ഹരിച്ചാൽ മതി.",
+       "act": "point",
+       "f": "t-86b59ce1068f957f.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "6 times 12 by 6 plus 12. That is 72 by 18, so 4 hours.",
+       "en": true,
+       "act": "happy",
+       "b": [
+        "6 × 12 ÷ (6 + 12) = 4 hours (wrong)"
+       ],
+       "clear": true,
+       "f": "t-367c1cff79f55dde.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "കുട്ടാ, ചോർച്ച ടാങ്ക് നിറയ്ക്കില്ലല്ലോ, കാലിയാക്കുകയല്ലേ? നിറയ്ക്കുന്ന പൈപ്പ് പ്ലസ്, കാലിയാക്കുന്നത് മൈനസ്. അതാണ് പൈപ്പിന്റെ കുഴി.",
+       "act": "laugh",
+       "f": "t-7d2869cd2f9f9a20.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Take the LCM of 6 and 12. That is 12 units of water. The motor fills 12 by 6, that is plus 2 units an hour. The leak empties 12 by 12, that is minus 1 unit an hour.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Tank = LCM(6, 12) = 12 units",
+        "Motor = +2 units/hour",
+        "Leak = −1 unit/hour"
+       ],
+       "clear": true,
+       "f": "t-aa9eef53d5e85e7e.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "Net filling is 2 minus 1, which is 1 unit an hour. So the tank fills in 12 by 1, which is 12 hours.",
+       "en": true,
+       "b": [
+        "Net = 2 − 1 = 1 unit/hour",
+        "Time = 12 ÷ 1 = 12 hours"
+       ],
+       "clear": true,
+       "f": "t-38d6c0df81b25539.mp3"
+      },
+      {
+       "who": "kunjappan",
+       "t": "പന്ത്രണ്ട് മണിക്കൂറോ! അപ്പോ നാളെ രാവിലത്തെ ചായയ്ക്ക് ഇന്ന് രാത്രി തന്നെ മോട്ടർ ഇടണം. അല്ലെങ്കിൽ ആദ്യം ആ ചോർച്ച അടയ്ക്കണം.",
+       "act": "surprised",
+       "f": "t-017caff2dd6b9e17.mp3"
+      },
+      {
+       "who": "annie",
+       "t": "But if both pipes fill, the short cut is right. 6 times 12 by 18 is 4 hours. Only when a pipe empties do we subtract.",
+       "en": true,
+       "b": [
+        "Both fill: 72 ÷ 18 = 4 hours",
+        "One empties: subtract its units"
+       ],
+       "f": "t-bfe5198230b7f527.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "estate",
+     "cast": [
+      "chinnu",
+      "kuttan",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "chinnu",
+       "t": "കണ്ടോ ഉണ്ണിയേട്ടാ! തോട്ടത്തിലെ കാട് വെട്ടാൻ ഇവൻ മൂന്ന് ദിവസം കൂടെ നിന്നു, പിന്നെ ക്രിക്കറ്റ് കളിക്കാൻ ഓടി. ബാക്കി ഞാൻ ഒറ്റയ്ക്ക്.",
+       "act": "sad",
+       "f": "t-b4f0d2eb8ad5f874.mp3"
+      },
+      {
+       "who": "kuttan",
+       "t": "ചേച്ചി ഒറ്റയ്ക്ക് പന്ത്രണ്ട് ദിവസം, ഞാൻ ഒറ്റയ്ക്ക് പതിനെട്ട്. മൂന്ന് ദിവസം കഴിഞ്ഞല്ലോ. പന്ത്രണ്ടിൽ നിന്ന് മൂന്ന് പോയാൽ ഒമ്പത്.",
+       "act": "happy",
+       "f": "t-3a7be98c4f5319b9.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "വീണ്ടും ദിവസം കുറയ്ക്കുന്നു! ദിവസങ്ങൾ കൂട്ടാനും കുറയ്ക്കാനും പാടില്ല, കുട്ടാ. പണിയുടെ യൂണിറ്റാണ് എണ്ണേണ്ടത്.",
+       "act": "laugh",
+       "f": "t-eb901234144256bc.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "LCM of 12 and 18 is 36 units. Chinnu does 36 by 12, that is 3 units a day. Kuttan does 36 by 18, that is 2 units a day.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Total = LCM(12, 18) = 36 units",
+        "Chinnu = 3/day, Kuttan = 2/day"
+       ],
+       "clear": true,
+       "f": "t-724b7b2d08962ad5.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "In 3 days together they did 3 times 5, which is 15 units. Work left is 36 minus 15, which is 21 units.",
+       "en": true,
+       "b": [
+        "3 days together = 3 × 5 = 15",
+        "Left = 36 − 15 = 21 units"
+       ],
+       "f": "t-6dc22fec20c7acda.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Chinnu alone finishes 21 units in 21 by 3, which is 7 more days. Not 9.",
+       "en": true,
+       "b": [
+        "Chinnu = 21 ÷ 3 = 7 more days"
+       ],
+       "f": "t-6309672468031de6.mp3"
+      },
+      {
+       "who": "chinnu",
+       "t": "ഏഴ് ദിവസം! കേട്ടോടാ? നിന്റെ കണക്ക് വിശ്വസിച്ചിരുന്നെങ്കിൽ രണ്ട് ദിവസം കൂടി ഞാൻ വെയിലത്ത് നിൽക്കേണ്ടി വരുമായിരുന്നു.",
+       "act": "laugh",
+       "f": "t-e24f237dc5820ded.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "readingroom",
+     "cast": [
+      "mathai",
+      "joji",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "mathai",
+       "t": "ഇനി പരീക്ഷയുടെ നിലവാരം! എല്ലാവരും ചെവി തുറന്നു വെച്ചോ!",
+       "act": "wave",
+       "f": "t-8a1dea7a8ddd42ae.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "M and R together can do a work in 18 days. R and P together can do it in 24 days. P and M together can do it in 36 days. In how many days can P alone do the work.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "M + R = 18 days",
+        "R + P = 24 days",
+        "P + M = 36 days"
+       ],
+       "clear": true,
+       "f": "t-07206a377af52526.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "പേടിക്കേണ്ട. മൂന്ന് പേരുണ്ടെങ്കിലും വഴി ഒന്ന് തന്നെ. എൽ സി എം എടുക്കുക.",
+       "act": "think",
+       "f": "t-047033ab0c778a02.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "LCM of 18, 24 and 36 is 72 units. So M and R do 4 units a day, R and P do 3, and P and M do 2.",
+       "en": true,
+       "act": "talk",
+       "b": [
+        "Total = LCM(18, 24, 36) = 72",
+        "M+R = 4, R+P = 3, P+M = 2"
+       ],
+       "clear": true,
+       "f": "t-32d77d3a7a76d1f1.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "Add all three. 4 plus 3 plus 2 is 9. Each person is counted twice, so M, R and P together do 9 by 2, which is 4.5 units a day.",
+       "en": true,
+       "b": [
+        "2 × (M+R+P) = 9",
+        "M+R+P = 4.5 units/day"
+       ],
+       "f": "t-cd1c405f68714009.mp3"
+      },
+      {
+       "who": "joji",
+       "t": "P alone is all three minus M and R. 4.5 minus 4 is 0.5 units a day. So P takes 72 by 0.5, which is 144 days.",
+       "en": true,
+       "b": [
+        "P = 4.5 − 4 = 0.5 unit/day",
+        "P alone = 72 ÷ 0.5 = 144 days"
+       ],
+       "f": "t-32abc0edf01792c6.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "ഇവിടത്തെ കുഴി: മൂന്നും കൂട്ടിയിട്ട് രണ്ട് കൊണ്ട് ഹരിക്കാൻ മറക്കും. അപ്പോ ഒമ്പതിൽ നിന്ന് നാല് കുറച്ച് അഞ്ച് എന്നെടുക്കും. തെറ്റിപ്പോകും.",
+       "act": "talk",
+       "f": "t-f4a53a065a799197.mp3"
+      },
+      {
+       "who": "mathai",
+       "t": "ശരി! നൂറ്റിനാൽപ്പത്തിനാല് ദിവസം. ജോജി, ഇപ്പോ ബഹളമില്ലാതെ ഉത്തരം പറയുന്നു. നല്ല മാറ്റം!",
+       "act": "laugh",
+       "f": "t-48856c74eb95e184.mp3"
+      }
+     ]
+    },
+    {
+     "bg": "junction",
+     "cast": [
+      "babu",
+      "leela",
+      "unni"
+     ],
+     "lines": [
+      {
+       "who": "babu",
+       "t": "ആറാം ദിവസം വൈകുന്നേരം മതിൽ റെഡി! പ്രസിഡന്റ് പറഞ്ഞു, വാർഡ് ഏഴ് ആണ് ഏറ്റവും സ്പീഡ്. ക്രെഡിറ്റ് മുഴുവൻ എനിക്ക് തന്നെ!",
+       "act": "happy",
+       "f": "t-62b19c98f985dea5.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ക്രെഡിറ്റ് മെമ്പർക്ക്, ബ്രഷ് കുട്ടനും ജോജിക്കും, കണക്ക് ഉണ്ണിക്ക്. മതിലിൽ ആരുടെയും പേര് എഴുതണ്ട.",
+       "act": "laugh",
+       "f": "t-f11841f1208bd8f5.mp3"
+      },
+      {
+       "who": "unni",
+       "t": "Remember. Total work is the LCM of the days. Efficiency is work per day. Add work, never add days. A leak or emptying pipe is minus.",
+       "en": true,
+       "act": "point",
+       "b": [
+        "Total work = LCM, Efficiency = work ÷ days",
+        "Add work, never add days",
+        "Leak or emptying pipe = minus"
+       ],
+       "clear": true,
+       "f": "t-9f4e60558598c0d8.mp3"
+      },
+      {
+       "who": "leela",
+       "t": "ഇനി നീ തന്നെ ചെയ്യ്. പത്ത് ചോദ്യം.",
+       "act": "point",
+       "f": "t-97424ce9a28bbea6.mp3"
+      }
+     ]
+    }
+   ],
+   "chars": 5177
+  }
+ }
+}
