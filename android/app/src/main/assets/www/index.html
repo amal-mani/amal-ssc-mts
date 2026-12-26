@@ -4039,7 +4039,7 @@ function toonPlay(slug,onDone){const T=TOON&&TOON[slug];if(!T)return false;try{L
    <svg id="tnStage" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(T.title)}"><g id="tnBg"></g>${TCBOARD}<g id="tnBoard"></g><g id="tnCast"></g></svg>
    <div id="tnBoardTxt" class="toonBoardTxt"></div><div id="tnSub" class="toonSub"></div><div class="toonBar"><span id="tnProg"></span></div>
    <div class="row" style="justify-content:center;gap:8px"><button class="btn ghost" type="button" id="tnBack">⏮</button><button class="btn" type="button" id="tnPP">⏸</button><button class="btn ghost" type="button" id="tnNext">⏭</button></div></div>`;
-  const au=new Audio(),pre=new Audio();au.preload='auto';pre.preload='auto';let i=-1,scene=-1,board=[],paused=false,tm=null,gone=false,tok=0;TS={slug,lines:L.length,play:0,end:0,err:0,fb:0,done:0};
+  const au=new Audio(),pre=new Audio();au.preload='auto';pre.preload='auto';let i=-1,scene=-1,board=[],paused=false,tm=null,wd=null,gone=false,tok=0;TS={slug,lines:L.length,play:0,end:0,err:0,fb:0,done:0};
   TP={au,stop:()=>end(true)};
   const drawCast=(l)=>{const s=T.scenes[l.si],n=s.cast.length,xs=n===1?[380]:n===2?[230,520]:[150,380,610];
     $('tnCast').innerHTML=s.cast.map((id,k)=>`<g transform="translate(${xs[k]},640)" class="tcWho${id===l.who?' tcSay':''}">${tcSVG(id,id===l.who?(l.act||'talk'):'idle')}<text y="34" font-size="22" text-anchor="middle" fill="#111" font-weight="${id===l.who?800:500}">${esc(TCNAME[id]||id)}</text></g>`).join('')};
@@ -4050,13 +4050,14 @@ function toonPlay(slug,onDone){const T=TOON&&TOON[slug];if(!T)return false;try{L
     if(l.si!==scene){scene=l.si;$('tnBg').innerHTML=tbgSVG(T.scenes[scene].bg)}
     if(l.clear)board=[];if(Array.isArray(l.b))board=board.concat(l.b.map(String));drawBoard();drawCast(l);
     $('tnSub').innerHTML=`<b>${esc(TCNAME[l.who]||'')}:</b> <span${l.en?'':' lang="ml"'}>${esc(l.t)}</span>`;$('tnProg').style.width=Math.round((i+1)/L.length*100)+'%';
-    const t=++tok;l._fb=0;try{speechSynthesis.cancel()}catch(e){}
-    au.onplaying=()=>{if(t===tok)TS.play++};au.onended=()=>{if(t!==tok)return;TS.end++;clearTimeout(tm);tm=setTimeout(next,350)};au.onerror=()=>{if(t!==tok)return;TS.err++;speakFallback(l,t)};au.src=TOON_URL+l.f;
+    const t=++tok;l._fb=0;l._on=0;try{speechSynthesis.cancel()}catch(e){}
+    clearTimeout(wd);wd=setTimeout(()=>{if(t===tok&&!paused&&!l._on){TS.stall=(TS.stall||0)+1;try{au.pause()}catch(e){}speakFallback(l,t)}},15000);
+    au.onplaying=()=>{if(t!==tok)return;if(!l._on){l._on=1;TS.play++}clearTimeout(wd);const d=isFinite(au.duration)&&au.duration>0?au.duration:30;wd=setTimeout(()=>{if(t===tok&&!paused&&!au.ended){TS.stall=(TS.stall||0)+1;next()}},(d-au.currentTime+6)*1000)};au.onended=()=>{if(t!==tok)return;TS.end++;clearTimeout(wd);clearTimeout(tm);tm=setTimeout(next,350)};au.onerror=()=>{if(t!==tok)return;clearTimeout(wd);TS.err++;speakFallback(l,t)};au.src=TOON_URL+l.f;
     const p=au.play();if(p&&p.catch)p.catch(e=>{if(e&&e.name==='AbortError')return;speakFallback(l,t)});if(L[i+1])pre.src=TOON_URL+L[i+1].f}
   function finish(){au.pause();TS.done=1;box.querySelector('.toonWrap').insertAdjacentHTML('beforeend',`<div class="note" style="margin-top:8px"><b>Cartoon over.</b> ഇനി 10 ചോദ്യം. <button class="btn" type="button" id="tnGo">Start 10 questions</button></div>`);
     $('tnGo').onclick=()=>{end(true);if(onDone)onDone()};try{(st.toonSeen=st.toonSeen||{})[slug]=dkey;save()}catch(e){}}
-  function end(){gone=true;clearTimeout(tm);try{au.pause();au.removeAttribute('src');speechSynthesis.cancel()}catch(e){}const b=$('toonRun');if(b)b.remove();TP=null}
-  $('tnX').onclick=()=>end();$('tnPP').onclick=()=>{paused=!paused;$('tnPP').textContent=paused?'▶':'⏸';if(paused){clearTimeout(tm);au.pause();try{speechSynthesis.cancel()}catch(e){}}else if(au.src&&!au.ended&&au.currentTime>0)au.play().catch(()=>next());else step(i)};
+  function end(){gone=true;clearTimeout(tm);clearTimeout(wd);try{au.pause();au.removeAttribute('src');speechSynthesis.cancel()}catch(e){}const b=$('toonRun');if(b)b.remove();TP=null}
+  $('tnX').onclick=()=>end();$('tnPP').onclick=()=>{paused=!paused;$('tnPP').textContent=paused?'▶':'⏸';if(paused){clearTimeout(tm);clearTimeout(wd);au.pause();try{speechSynthesis.cancel()}catch(e){}}else if(au.src&&!au.ended&&au.currentTime>0)au.play().catch(()=>next());else step(i)};
   $('tnNext').onclick=()=>{paused=false;$('tnPP').textContent='⏸';au.pause();step(i+1)};$('tnBack').onclick=()=>{paused=false;$('tnPP').textContent='⏸';au.pause();step(i-1)};
   step(0);return true}
 /* the mini study offers the cartoon first when the topic has one */

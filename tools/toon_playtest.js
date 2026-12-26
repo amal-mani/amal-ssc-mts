@@ -44,8 +44,8 @@ async function page() {
   await snap('end');
   const go = await ev('mtsToonTest.go()', true); await sleep(2500);
   const q = await ev('mtsToonTest.q()') || {}; await snap('questions');
-  const res = { slug: SLUG, lines: s.lines, played: s.play, ended: s.end, audio_errors: s.err, fallback_voice: s.fb, reached_end: !!s.done, questions: q.n, topic_doctor: q.fix, go, minutes: Math.round((Date.now() - t0) / 6000) / 10, page_errors: errs.slice(0, 10) };
-  const pass = res.reached_end && res.played === res.lines && res.ended === res.lines && !res.audio_errors && !res.fallback_voice && res.questions === 10 && res.topic_doctor && !errs.length;
+  const res = { slug: SLUG, lines: s.lines, played: s.play, ended: s.end, audio_errors: s.err, fallback_voice: s.fb, stalls: s.stall || 0, reached_end: !!s.done, questions: q.n, topic_doctor: q.fix, go, minutes: Math.round((Date.now() - t0) / 6000) / 10, page_errors: errs.slice(0, 10) };
+  const pass = res.reached_end && res.played === res.lines && res.ended === res.lines && !res.audio_errors && !res.fallback_voice && !res.stalls && res.questions === 10 && res.topic_doctor && !errs.length;
   res.pass = pass; log(JSON.stringify(res)); fs.writeFileSync(`${OUT}/${require('path').basename(OUT)}-result.json`, JSON.stringify(res, null, 1));
   ws.close(); process.exit(pass ? 0 : 1);
 })().catch(e => { log('FAIL: ' + e.message); process.exit(1); });
