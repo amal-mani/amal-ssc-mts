@@ -1,0 +1,30 @@
+name: Voices for the cartoon lessons
+# Reads every line of data/toons.json with free Microsoft neural voices and keeps the mp3 files in the 'toon-audio' release.
+on:
+  push:
+    branches: [main]
+    paths: ['data/toons.json', 'tools/make_toon_audio.py', 'tools/toon_names.py', '.github/workflows/toon-audio.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: toon-audio, cancel-in-progress: false }
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install --upgrade edge-tts && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Files already made
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release view toon-audio >/dev/null 2>&1 || gh release create toon-audio --title "Cartoon lesson voices" --notes "Voices of the cartoon lessons. The app plays them. Not an app version." --latest=false --prerelease
+          gh release view toon-audio --json assets --jq '.assets[].name' > have.txt || true
+      - run: python tools/make_toon_audio.py have.txt
+      - name: Upload new files, remove files no lesson uses
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          ls toonaudio/*.mp3 >/dev/null 2>&1 && find toonaudio -name '*.mp3' -print0 | xargs -0 -n 40 gh release upload toon-audio --clobber
+          gh release view toon-audio --json assets --jq '.assets[].name' | grep '\.mp3$' | { grep -vxF -f toonaudio/need.txt || true; } | while read f; do gh release delete-asset toon-audio "$f" --yes; done
