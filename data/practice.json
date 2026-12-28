@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "days": [
+  {
+   "date": "2026-12-29",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "q": "The marked price of a shirt is ₹640. It is sold for ₹544. What is the discount percent?",
+     "o": [
+      "15%",
+      "96%",
+      "18%",
+      "12%"
+     ],
+     "a": 0,
+     "e": "Discount = 640 − 544 = ₹96. Discount % = 96 ÷ 640 × 100 = 15%.",
+     "t": "Discount",
+     "ml": "Discount 96. 96 ÷ 640 × 100 = 15%.",
+     "w": [
+      "",
+      "96 is the discount in rupees, not the percent.",
+      "You divided 96 by 544. Discount % is on the marked price.",
+      "Check: 12% of 640 is 76.8, not 96."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "A man sells a radio for ₹1,440 at a 20% profit. What did he pay for it?",
+     "o": [
+      "₹1,200",
+      "₹1,152",
+      "₹1,240",
+      "₹1,180"
+     ],
+     "a": 0,
+     "e": "SP = 120% of CP. CP = 1440 ÷ 1.2 = ₹1,200.",
+     "t": "Profit and loss",
+     "ml": "CP = 1440 ÷ 1.2 = ₹1,200.",
+     "w": [
+      "",
+      "You took 20% off 1440. The profit is on the cost price.",
+      "₹1,240 is not right; use CP = SP ÷ 1.2.",
+      "₹1,180 is not right."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "An article costs ₹2,400 and is sold at a 12.5% loss. What is the selling price?",
+     "o": [
+      "₹2,100",
+      "₹2,300",
+      "₹2,112",
+      "₹2,000"
+     ],
+     "a": 0,
+     "e": "Loss = 12.5% of 2400 = ₹300. SP = 2400 − 300 = ₹2,100.",
+     "t": "Profit and loss",
+     "ml": "Loss 300. SP = 2400 − 300 = ₹2,100.",
+     "w": [
+      "",
+      "You took the loss as ₹100.",
+      "₹2,112 is a 12% loss, not 12.5%.",
+      "₹2,000 is too much loss."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "A trader buys 50 kg of rice at ₹40 per kg and sells it all at ₹46 per kg. What is his profit percent?",
+     "o": [
+      "15%",
+      "6%",
+      "12%",
+      "20%"
+     ],
+     "a": 0,
+     "e": "Profit per kg = ₹6 on a cost of ₹40. Profit % = 6 ÷ 40 × 100 = 15%.",
+     "t": "Profit and loss",
+     "ml": "ഒരു kg-ൽ 6 ലാഭം. 6 ÷ 40 × 100 = 15%.",
+     "w": [
+      "",
+      "6 is the profit in rupees per kg, not the percent.",
+      "You divided 6 by 46. Profit % is on the cost price, 40.",
+      "20% is not right."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C = ?",
+     "o": [
+      "8 : 12 : 15",
+      "2 : 3 : 5",
+      "8 : 12 : 5",
+      "6 : 12 : 15"
+     ],
+     "a": 0,
+     "e": "Make B the same: A : B = 8 : 12 and B : C = 12 : 15. So A : B : C = 8 : 12 : 15.",
+     "t": "Ratio",
+     "ml": "B ഒന്നാക്കുക: 8 : 12 : 15.",
+     "w": [
+      "",
+      "You did not make B the same in both ratios.",
+      "C must also be multiplied by 3.",
+      "A must be multiplied by 4, so it is 8."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Rahul walks 5 km north, then 3 km east, then 5 km south. Where is he now from the start?",
+     "o": [
+      "3 km East",
+      "3 km West",
+      "13 km East",
+      "5 km South"
+     ],
+     "a": 0,
+     "e": "The 5 km north and 5 km south cancel. Only the 3 km east is left.",
+     "t": "Direction",
+     "ml": "വടക്ക് 5, തെക്ക് 5 കാൻസൽ. 3 km കിഴക്ക്.",
+     "w": [
+      "",
+      "He walked east, not west.",
+      "13 is the total walk, not the distance from the start.",
+      "North and south cancel; he is level with the start."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "In the evening, Anu's shadow falls to her right. Which direction is she facing?",
+     "o": [
+      "North",
+      "South",
+      "East",
+      "West"
+     ],
+     "a": 0,
+     "e": "In the evening the sun is in the west, so the shadow falls to the east. If east is on her right, she is facing north.",
+     "t": "Direction",
+     "ml": "വൈകുന്നേരം നിഴൽ കിഴക്കോട്ട്. കിഴക്ക് വലത് എങ്കിൽ മുഖം വടക്കോട്ട്.",
+     "w": [
+      "",
+      "If she faced south, east would be on her left.",
+      "If she faced east, the shadow would be in front.",
+      "If she faced west, she would face the sun; the shadow would be behind."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Find the next number: 4, 6, 10, 18, 34, ?",
+     "o": [
+      "66",
+      "68",
+      "62",
+      "50"
+     ],
+     "a": 0,
+     "e": "Each term = previous × 2 − 2. 34 × 2 − 2 = 66.",
+     "t": "Missing number",
+     "ml": "ഓരോന്നും × 2 − 2. 34 × 2 − 2 = 66.",
+     "w": [
+      "",
+      "68 is only 34 × 2; subtract 2.",
+      "62 subtracts 6 instead of 2.",
+      "50 adds 16 again; the gaps double (2, 4, 8, 16, 32)."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "If '−' means '×', '×' means '+', '+' means '÷' and '÷' means '−', what is 15 − 2 × 24 + 6 ÷ 3?",
+     "o": [
+      "31",
+      "29",
+      "33",
+      "27"
+     ],
+     "a": 0,
+     "e": "It becomes 15 × 2 + 24 ÷ 6 − 3. 15 × 2 = 30 and 24 ÷ 6 = 4. Then 30 + 4 − 3 = 31.",
+     "t": "Maths operations",
+     "ml": "15 × 2 + 24 ÷ 6 − 3 = 30 + 4 − 3 = 31.",
+     "w": [
+      "",
+      "You subtracted 4 instead of adding it.",
+      "You added 3 instead of subtracting it.",
+      "Change every sign first, then use BODMAS."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Find the odd one out: 13, 17, 21, 23",
+     "o": [
+      "21",
+      "13",
+      "17",
+      "23"
+     ],
+     "a": 0,
+     "e": "13, 17 and 23 are prime numbers. 21 = 3 × 7 is not prime.",
+     "t": "Odd one out",
+     "ml": "21 = 3 × 7; മറ്റുള്ളവ prime.",
+     "w": [
+      "",
+      "13 is a prime number.",
+      "17 is a prime number.",
+      "23 is a prime number."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "She ______ to school every day.",
+     "o": [
+      "goes",
+      "go",
+      "going",
+      "gone"
+     ],
+     "a": 0,
+     "e": "The subject 'she' is singular and the action is a habit, so we use the simple present 'goes'.",
+     "t": "Fill in the blanks",
+     "ml": "'She' singular; daily habit: goes.",
+     "w": [
+      "",
+      "'Go' is used with I, you, we, they.",
+      "'Going' needs 'is' before it.",
+      "'Gone' needs 'has' before it."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Pick the main verb in: 'They have finished the work.'",
+     "o": [
+      "finished",
+      "have",
+      "They",
+      "work"
+     ],
+     "a": 0,
+     "e": "'Have' is the helping verb. 'Finished' is the main verb that shows the action.",
+     "t": "Fill in the blanks",
+     "ml": "'have' helping verb; main verb 'finished'.",
+     "w": [
+      "",
+      "'Have' is a helping (auxiliary) verb here.",
+      "'They' is a pronoun.",
+      "'Work' is a noun here."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Find the part with the error: (A) He did not / (B) went to / (C) the market yesterday. / (D) No error",
+     "o": [
+      "He did not",
+      "went to",
+      "the market yesterday.",
+      "No error"
+     ],
+     "a": 1,
+     "e": "After 'did not' we use the base form of the verb: 'did not go'.",
+     "t": "Error spotting",
+     "ml": "'did not'-ന് ശേഷം base form: go.",
+     "w": [
+      "'He did not' is correct.",
+      "",
+      "'the market yesterday' is correct.",
+      "There is an error: 'went' should be 'go'."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "The past participle of 'write' is:",
+     "o": [
+      "written",
+      "wrote",
+      "writed",
+      "writing"
+     ],
+     "a": 0,
+     "e": "write – wrote – written. The third form is 'written'.",
+     "t": "Fill in the blanks",
+     "ml": "write – wrote – written.",
+     "w": [
+      "",
+      "'Wrote' is the past tense (second form).",
+      "'Writed' is not a word.",
+      "'Writing' is the -ing form."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "The train ______ before we reached the station.",
+     "o": [
+      "had left",
+      "has left",
+      "leaves",
+      "leaving"
+     ],
+     "a": 0,
+     "e": "Of two past actions, the earlier one takes the past perfect: 'had left'.",
+     "t": "Fill in the blanks",
+     "ml": "ആദ്യം നടന്ന past action: had left.",
+     "w": [
+      "",
+      "'Has left' is present perfect; the time is past.",
+      "'Leaves' is present tense.",
+      "'Leaving' needs a helping verb."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Permanent Settlement of Bengal (1793) was brought in by:",
+     "o": [
+      "Lord Cornwallis",
+      "Lord Wellesley",
+      "Lord Dalhousie",
+      "Warren Hastings"
+     ],
+     "a": 0,
+     "e": "Lord Cornwallis brought in the Permanent Settlement in 1793.",
+     "t": "History",
+     "ml": "പെർമനന്റ് സെറ്റിൽമെന്റ്: കോൺവാലിസ് പ്രഭു, 1793.",
+     "w": [
+      "",
+      "Wellesley is known for the Subsidiary Alliance.",
+      "Dalhousie is known for the Doctrine of Lapse.",
+      "Warren Hastings came earlier; he did not bring this in."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who was the first Governor-General of Bengal under the Regulating Act, 1773?",
+     "o": [
+      "Warren Hastings",
+      "Lord Clive",
+      "Lord Cornwallis",
+      "William Bentinck"
+     ],
+     "a": 0,
+     "e": "Warren Hastings became the first Governor-General of Bengal in 1773.",
+     "t": "History",
+     "ml": "ആദ്യ ബംഗാൾ ഗവർണർ ജനറൽ: വാറൻ ഹേസ്റ്റിംഗ്സ്.",
+     "w": [
+      "",
+      "Clive was Governor of Bengal, not Governor-General.",
+      "Cornwallis came later, in 1786.",
+      "Bentinck became the first Governor-General of India in 1833."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Revolt of 1857 began on 10 May 1857 at:",
+     "o": [
+      "Meerut",
+      "Delhi",
+      "Kanpur",
+      "Lucknow"
+     ],
+     "a": 0,
+     "e": "The sepoys rose at Meerut on 10 May 1857 and then marched to Delhi.",
+     "t": "History",
+     "ml": "1857 കലാപം തുടങ്ങിയത് മീററ്റിൽ, മെയ് പത്ത്.",
+     "w": [
+      "",
+      "The sepoys marched to Delhi after Meerut.",
+      "Kanpur was led by Nana Sahib, later.",
+      "Lucknow was led by Begum Hazrat Mahal, later."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Battle of Wandiwash (1760) was fought between the British and the:",
+     "o": [
+      "French",
+      "Dutch",
+      "Portuguese",
+      "Marathas"
+     ],
+     "a": 0,
+     "e": "At Wandiwash in 1760, the British defeated the French. It ended French power in India.",
+     "t": "History",
+     "ml": "വാണ്ടിവാഷ് യുദ്ധം: ബ്രിട്ടീഷ്–ഫ്രഞ്ച്, 1760.",
+     "w": [
+      "",
+      "The Dutch lost to the British at Chinsurah (Bedara), 1759.",
+      "The Portuguese were not part of this battle.",
+      "The Marathas fought the Afghans at Panipat in 1761."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who was the first Governor-General of India under the Charter Act, 1833?",
+     "o": [
+      "William Bentinck",
+      "Lord Dalhousie",
+      "Lord Canning",
+      "Lord Wellesley"
+     ],
+     "a": 0,
+     "e": "The Charter Act of 1833 made Lord William Bentinck the first Governor-General of India.",
+     "t": "History",
+     "ml": "ആദ്യ ഇന്ത്യൻ ഗവർണർ ജനറൽ: വില്യം ബെന്റിങ്ക്.",
+     "w": [
+      "",
+      "Dalhousie came later, in 1848.",
+      "Canning became the first Viceroy in 1858.",
+      "Wellesley was Governor-General of Bengal earlier."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "title": "Daily mock (this week's classes)",

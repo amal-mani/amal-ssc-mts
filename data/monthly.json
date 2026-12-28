@@ -1,26 +1,11 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 28 Dec)",
+   "name": "December 2026 (till 29 Dec)",
    "items": [
-    {
-     "cat": "Environment",
-     "title": "Project Cheetah: 4 years",
-     "text": "66 cheetahs, 47 cubs born in India (Kuno, MP)."
-    },
-    {
-     "cat": "States",
-     "title": "Ladakh hill council polls",
-     "text": "71.85% turnout on 4 Dec."
-    },
-    {
-     "cat": "States",
-     "title": "First female RPF commando team",
-     "text": "Trained at NSG Academy, Manesar."
-    },
     {
      "cat": "Polity",
      "title": "132nd Amendment ratification",
@@ -234,28 +219,30 @@
      "gk": "VSSC, ISRO's rocket centre, is also in Thiruvananthapuram.",
      "ml": "ഗഗൻയാൻ ക്രൂ മൊഡ്യൂൾ കടലിൽ നേരെ പൊങ്ങിക്കിടക്കാനുള്ള സംവിധാനം തിരുവനന്തപുരത്തെ LPSC-യിൽ പരീക്ഷിച്ചു.",
      "state": "Kerala"
+    },
+    {
+     "cat": "Schemes",
+     "title": "PM Vishwakarma: 30 lakh artisans registered in three years",
+     "text": "PM Vishwakarma Yojana has registered 30 lakh artisans. 18.16 lakh got toolkits and 6.19 lakh got loans. The scheme began on 17 September 2023 for 18 traditional trades and is run by the Ministry of MSME.",
+     "ml": "പിഎം വിശ്വകർമ പദ്ധതിയിൽ മുപ്പത് ലക്ഷം കരകൗശല തൊഴിലാളികൾ. 2023 സെപ്റ്റംബർ പതിനേഴിന് തുടങ്ങി, പതിനെട്ട് തൊഴിലുകൾ.",
+     "gk": "17 September is Vishwakarma Jayanti."
+    },
+    {
+     "cat": "Science",
+     "title": "India now has 103 Ramsar sites",
+     "text": "The Environment Ministry's 2026 review says 7 new Ramsar sites were added in 2026, so India now has 103. Project Cheetah was extended to Nauradehi Wildlife Sanctuary in Madhya Pradesh.",
+     "ml": "2026-ൽ ഏഴ് പുതിയ റാംസർ സൈറ്റുകൾ; ഇന്ത്യയിൽ ഇപ്പോൾ നൂറ്റിമൂന്ന്. കേരളത്തിൽ വേമ്പനാട്, അഷ്ടമുടി, ശാസ്താംകോട്ട.",
+     "gk": "The Ramsar Convention on wetlands was signed in 1971 at Ramsar, Iran. Kerala's Ramsar sites: Vembanad-Kol, Ashtamudi and Sasthamkotta."
+    },
+    {
+     "cat": "National",
+     "title": "NFHS-6: India's fertility rate steady at 2.0",
+     "text": "The sixth National Family Health Survey (NFHS-6) shows India's total fertility rate (TFR) at 2.0, just below the replacement level of 2.1. Child marriage among women aged 20 to 24 fell from 23.3% to 20.1%.",
+     "ml": "NFHS-6: ഇന്ത്യയുടെ പ്രത്യുൽപ്പാദന നിരക്ക് 2.0, പകരം വെക്കൽ നില 2.1-ന് തൊട്ടുതാഴെ. ശൈശവ വിവാഹം കുറഞ്ഞു.",
+     "gk": "Replacement level fertility is 2.1 children per woman."
     }
    ],
    "quiz": [
-    {
-     "q": "How many States must ratify the 132nd Amendment Bill?",
-     "o": [
-      "At least 14 of 28",
-      "All 28",
-      "At least 10",
-      "At least 20"
-     ],
-     "a": 0,
-     "e": "Half the States (14 of 28) must ratify it.",
-     "t": "Current affairs",
-     "ml": "14.",
-     "w": [
-      "",
-      "Not all are needed.",
-      "Too few.",
-      "Too many."
-     ]
-    },
     {
      "q": "The Supreme Court Constitution Bench on the Election Commissioners Act is headed by:",
      "o": [
@@ -692,6 +679,44 @@
       "Sriharikota is the launch centre.",
       "Mahendragiri has an engine test centre, but this test was in Thiruvananthapuram."
      ]
+    },
+    {
+     "q": "How many Ramsar sites does India have after the 2026 additions?",
+     "o": [
+      "103",
+      "96",
+      "110",
+      "89"
+     ],
+     "a": 0,
+     "e": "Seven new sites were added in 2026, so India has 103.",
+     "t": "Current affairs",
+     "ml": "നൂറ്റിമൂന്ന്.",
+     "w": [
+      "",
+      "96 was the count before the 7 new sites.",
+      "110 is too many.",
+      "89 is an older number."
+     ]
+    },
+    {
+     "q": "According to NFHS-6, India's total fertility rate is:",
+     "o": [
+      "2.0",
+      "2.1",
+      "2.5",
+      "1.8"
+     ],
+     "a": 0,
+     "e": "TFR is 2.0, just below the replacement level of 2.1.",
+     "t": "Current affairs",
+     "ml": "2.0.",
+     "w": [
+      "",
+      "2.1 is the replacement level, not the survey value.",
+      "2.5 is too high.",
+      "1.8 is too low."
+     ]
     }
    ],
    "sources": [
@@ -826,6 +851,10 @@
     {
      "name": "Shishya, Current affairs 27 December 2026",
      "url": "https://shishya.in/current-affairs/2026-12-27"
+    },
+    {
+     "name": "Shishya, Current affairs 28 December 2026",
+     "url": "https://shishya.in/current-affairs/2026-12-28"
     }
    ],
    "videos": [

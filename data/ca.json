@@ -1,6 +1,326 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "days": [
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "cat": "National",
+     "title": "Mann Ki Baat: India grew about 8% in 2026, says PM",
+     "text": "In the 141st Mann Ki Baat on 27 December, PM Narendra Modi said India's economy grew by about 8% in 2026, in spite of world problems.",
+     "ml": "നൂറ്റിനാൽപ്പത്തിയൊന്നാം മൻ കി ബാത്തിൽ, 2026-ൽ ഇന്ത്യയുടെ വളർച്ച ഏകദേശം എട്ട് ശതമാനം എന്ന് പ്രധാനമന്ത്രി പറഞ്ഞു.",
+     "gk": "Mann Ki Baat is the PM's monthly radio talk. It began on 3 October 2014."
+    },
+    {
+     "cat": "Schemes",
+     "title": "PM Vishwakarma: 30 lakh artisans registered in three years",
+     "text": "PM Vishwakarma Yojana has registered 30 lakh artisans. 18.16 lakh got toolkits and 6.19 lakh got loans. The scheme began on 17 September 2023 for 18 traditional trades and is run by the Ministry of MSME.",
+     "ml": "പിഎം വിശ്വകർമ പദ്ധതിയിൽ മുപ്പത് ലക്ഷം കരകൗശല തൊഴിലാളികൾ. 2023 സെപ്റ്റംബർ പതിനേഴിന് തുടങ്ങി, പതിനെട്ട് തൊഴിലുകൾ.",
+     "gk": "17 September is Vishwakarma Jayanti."
+    },
+    {
+     "cat": "Schemes",
+     "title": "491 village road works approved for Uttarakhand under PMGSY",
+     "text": "The Centre approved 491 road works for Uttarakhand under the Pradhan Mantri Gram Sadak Yojana (PMGSY).",
+     "ml": "പ്രധാനമന്ത്രി ഗ്രാം സഡക് യോജനയിൽ ഉത്തരാഖണ്ഡിന് നാനൂറ്റിത്തൊണ്ണൂറ്റിയൊന്ന് റോഡ് പണികൾ അനുവദിച്ചു.",
+     "gk": "PMGSY was launched on 25 December 2000 to connect villages with all-weather roads.",
+     "state": "Uttarakhand"
+    },
+    {
+     "cat": "Science",
+     "title": "Assam study: stop feeding hoolock gibbons",
+     "text": "A study of 21 western hoolock gibbons near Barekuri in Tinsukia district, Assam, asks villagers to slowly stop feeding them. Feeding can spread disease between people and the apes, and too many bananas are bad for them.",
+     "ml": "അസമിലെ ടിൻസുകിയയിൽ ഹൂലോക്ക് ഗിബ്ബണുകൾക്ക് ഭക്ഷണം കൊടുക്കുന്നത് പതുക്കെ നിർത്തണം എന്ന് പഠനം. ഇന്ത്യയിലെ ഏക ആൾക്കുരങ്ങ് ഇതാണ്.",
+     "gk": "The hoolock gibbon is India's only ape. Assam has the Hollongapar Gibbon Sanctuary in Jorhat.",
+     "state": "Assam"
+    },
+    {
+     "cat": "Economy",
+     "title": "Coir Vikas Yojana extended till 2030-31",
+     "text": "The Coir Vikas Yojana will continue from 2026-27 to 2030-31 with Rs 459.03 crore. India's coir exports rose to Rs 6,614.40 crore in 2025-26.",
+     "ml": "കയർ വികാസ് യോജന 2030-31 വരെ നീട്ടി, 459 കോടി രൂപ. കയർ ബോർഡിന്റെ ആസ്ഥാനം കൊച്ചിയിൽ.",
+     "gk": "The Coir Board's headquarters is in Kochi, Kerala."
+    },
+    {
+     "cat": "Science",
+     "title": "India now has 103 Ramsar sites",
+     "text": "The Environment Ministry's 2026 review says 7 new Ramsar sites were added in 2026, so India now has 103. Project Cheetah was extended to Nauradehi Wildlife Sanctuary in Madhya Pradesh.",
+     "ml": "2026-ൽ ഏഴ് പുതിയ റാംസർ സൈറ്റുകൾ; ഇന്ത്യയിൽ ഇപ്പോൾ നൂറ്റിമൂന്ന്. കേരളത്തിൽ വേമ്പനാട്, അഷ്ടമുടി, ശാസ്താംകോട്ട.",
+     "gk": "The Ramsar Convention on wetlands was signed in 1971 at Ramsar, Iran. Kerala's Ramsar sites: Vembanad-Kol, Ashtamudi and Sasthamkotta."
+    },
+    {
+     "cat": "Science",
+     "title": "BARC makes over 90% of India's Lutetium-177 for cancer care",
+     "text": "BARC now meets more than 90% of India's need for Lutetium-177, used to treat some cancers. A special reactor for such isotopes has been approved at Visakhapatnam.",
+     "ml": "കാൻസർ ചികിത്സയ്ക്കുള്ള ലുട്ടീഷ്യം-177ന്റെ തൊണ്ണൂറ് ശതമാനത്തിലധികം BARC നിർമ്മിക്കുന്നു. വിശാഖപട്ടണത്ത് പുതിയ റിയാക്ടർ.",
+     "gk": "BARC (Bhabha Atomic Research Centre) is in Trombay, Mumbai."
+    },
+    {
+     "cat": "International",
+     "title": "SpaceX catches both parts of Starship after a launch",
+     "text": "In Starship's 16th test flight, SpaceX caught both the booster and the ship with the launch tower's arms. It was the first time both parts of an orbital-class rocket were caught this way. The flight also put 24 Starlink satellites in space.",
+     "ml": "സ്പേസ്എക്സ് സ്റ്റാർഷിപ്പിന്റെ ബൂസ്റ്ററും കപ്പലും ടവറിലെ കൈകൾ കൊണ്ട് പിടിച്ചു. ഇങ്ങനെ രണ്ടും പിടിക്കുന്നത് ആദ്യം."
+    },
+    {
+     "cat": "Sports",
+     "title": "Matheesha Pathirana sold for a record Rs 28 crore at IPL auction",
+     "text": "At the IPL 2027 mini auction, Mumbai Indians bought Sri Lankan bowler Matheesha Pathirana for Rs 28 crore. It beat Rishabh Pant's record of Rs 27 crore from 2025.",
+     "ml": "ഐ പി എൽ ലേലത്തിൽ മതീഷ പതിരണയെ മുംബൈ ഇന്ത്യൻസ് ഇരുപത്തിയെട്ട് കോടിക്ക് വാങ്ങി, പുതിയ റെക്കോർഡ്.",
+     "gk": "The IPL began in 2008."
+    },
+    {
+     "cat": "Sports",
+     "title": "Mission Olympic Cell gets 19 members for 2028 Olympics",
+     "text": "The Sports Ministry set up a new Mission Olympic Cell with 19 members, chaired by Hari Ranjan Rao. It will help athletes for the 2028 Los Angeles Olympics, and the 2030 Asian Games and Commonwealth Games.",
+     "ml": "പത്തൊമ്പത് അംഗങ്ങളുള്ള പുതിയ മിഷൻ ഒളിമ്പിക് സെൽ. 2028 ലോസ് ആഞ്ചലസ് ഒളിമ്പിക്സിന് തയ്യാറെടുപ്പ്.",
+     "gk": "The 2030 Commonwealth Games will be held in Ahmedabad."
+    },
+    {
+     "cat": "Economy",
+     "title": "EPFO Amnesty Scheme extended to 28 June 2027",
+     "text": "The Labour Ministry extended the Amnesty Scheme, 2026 by six months, up to 28 June 2027. It lets PF trusts without formal exemption set their papers right.",
+     "ml": "EPFO ആംനസ്റ്റി പദ്ധതി ആറ് മാസം നീട്ടി, 2027 ജൂൺ ഇരുപത്തിയെട്ട് വരെ.",
+     "gk": "EPFO was set up in 1952 under the Employees' Provident Funds Act."
+    },
+    {
+     "cat": "Important days",
+     "title": "24 December: International Day Against Cybercrime",
+     "text": "The International Day Against Cybercrime is on 24 December. It marks the day in 2024 when the UN General Assembly adopted the UN Convention against Cybercrime.",
+     "ml": "ഡിസംബർ ഇരുപത്തിനാല്, സൈബർ കുറ്റകൃത്യങ്ങൾക്കെതിരായ അന്താരാഷ്ട്ര ദിനം. ദേശീയ ഉപഭോക്തൃ ദിനവും അന്നാണ്.",
+     "gk": "National Consumer Day is also on 24 December."
+    },
+    {
+     "cat": "Schemes",
+     "title": "Seva Bhoj Yojana extended to 31 March 2027",
+     "text": "Seva Bhoj Yojana pays back the Centre's share of GST that charitable religious bodies pay on food items used for free meals. It has been extended to 31 March 2027.",
+     "ml": "സൗജന്യ ഭക്ഷണം നൽകുന്ന മത സ്ഥാപനങ്ങൾക്ക് ജി എസ് ടി തിരികെ നൽകുന്ന സേവാ ഭോജ് യോജന 2027 മാർച്ച് മുപ്പത്തിയൊന്ന് വരെ നീട്ടി."
+    },
+    {
+     "cat": "National",
+     "title": "NFHS-6: India's fertility rate steady at 2.0",
+     "text": "The sixth National Family Health Survey (NFHS-6) shows India's total fertility rate (TFR) at 2.0, just below the replacement level of 2.1. Child marriage among women aged 20 to 24 fell from 23.3% to 20.1%.",
+     "ml": "NFHS-6: ഇന്ത്യയുടെ പ്രത്യുൽപ്പാദന നിരക്ക് 2.0, പകരം വെക്കൽ നില 2.1-ന് തൊട്ടുതാഴെ. ശൈശവ വിവാഹം കുറഞ്ഞു.",
+     "gk": "Replacement level fertility is 2.1 children per woman."
+    },
+    {
+     "cat": "National",
+     "title": "MeitY seeks views on online safety rules till 31 January 2027",
+     "text": "The IT Ministry (MeitY) released a paper on online safety on 24 December 2026. It wants online platforms to remove serious unlawful content fast. People can send comments till 31 January 2027.",
+     "ml": "ഓൺലൈൻ സുരക്ഷയ്ക്കുള്ള ചർച്ചാ രേഖ ഐടി മന്ത്രാലയം പുറത്തിറക്കി. 2027 ജനുവരി മുപ്പത്തിയൊന്ന് വരെ അഭിപ്രായം പറയാം."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "PM Vishwakarma Yojana was launched on:",
+     "o": [
+      "17 September 2023",
+      "15 August 2023",
+      "2 October 2023",
+      "26 January 2024"
+     ],
+     "a": 0,
+     "e": "It began on 17 September 2023, Vishwakarma Jayanti, for 18 traditional trades.",
+     "t": "Current affairs",
+     "ml": "2023 സെപ്റ്റംബർ പതിനേഴ്.",
+     "w": [
+      "",
+      "15 August is Independence Day.",
+      "2 October is Gandhi Jayanti.",
+      "26 January is Republic Day."
+     ]
+    },
+    {
+     "q": "How many Ramsar sites does India have after the 2026 additions?",
+     "o": [
+      "103",
+      "96",
+      "110",
+      "89"
+     ],
+     "a": 0,
+     "e": "Seven new sites were added in 2026, so India has 103.",
+     "t": "Current affairs",
+     "ml": "നൂറ്റിമൂന്ന്.",
+     "w": [
+      "",
+      "96 was the count before the 7 new sites.",
+      "110 is too many.",
+      "89 is an older number."
+     ]
+    },
+    {
+     "q": "Till which year has the Coir Vikas Yojana been extended?",
+     "o": [
+      "2030-31",
+      "2027-28",
+      "2028-29",
+      "2035-36"
+     ],
+     "a": 0,
+     "e": "It runs from 2026-27 to 2030-31 with Rs 459.03 crore.",
+     "t": "Current affairs",
+     "ml": "2030-31 വരെ.",
+     "w": [
+      "",
+      "2027-28 is too short.",
+      "2028-29 is not correct.",
+      "2035-36 is too far."
+     ]
+    },
+    {
+     "q": "Who was bought for a record Rs 28 crore at the IPL 2027 mini auction?",
+     "o": [
+      "Matheesha Pathirana",
+      "Rishabh Pant",
+      "Jasprit Bumrah",
+      "Shubman Gill"
+     ],
+     "a": 0,
+     "e": "Mumbai Indians bought Matheesha Pathirana for Rs 28 crore.",
+     "t": "Current affairs",
+     "ml": "മതീഷ പതിരണ.",
+     "w": [
+      "",
+      "Rishabh Pant held the old record of Rs 27 crore.",
+      "Bumrah was not in this auction story.",
+      "Gill was not in this auction story."
+     ]
+    },
+    {
+     "q": "According to NFHS-6, India's total fertility rate is:",
+     "o": [
+      "2.0",
+      "2.1",
+      "2.5",
+      "1.8"
+     ],
+     "a": 0,
+     "e": "TFR is 2.0, just below the replacement level of 2.1.",
+     "t": "Current affairs",
+     "ml": "2.0.",
+     "w": [
+      "",
+      "2.1 is the replacement level, not the survey value.",
+      "2.5 is too high.",
+      "1.8 is too low."
+     ]
+    },
+    {
+     "q": "The International Day Against Cybercrime is observed on:",
+     "o": [
+      "24 December",
+      "1 December",
+      "10 December",
+      "2 December"
+     ],
+     "a": 0,
+     "e": "It is on 24 December, the same day as National Consumer Day.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ ഇരുപത്തിനാല്.",
+     "w": [
+      "",
+      "1 December is World AIDS Day.",
+      "10 December is Human Rights Day.",
+      "2 December is National Pollution Control Day."
+     ]
+    },
+    {
+     "q": "A study asked villagers to stop feeding hoolock gibbons in which state?",
+     "o": [
+      "Assam",
+      "Kerala",
+      "Meghalaya",
+      "Odisha"
+     ],
+     "a": 0,
+     "e": "The study was near Barekuri in Tinsukia district, Assam.",
+     "t": "Current affairs",
+     "ml": "അസമിൽ.",
+     "w": [
+      "",
+      "Kerala has no hoolock gibbons.",
+      "Meghalaya has gibbons, but this study was in Assam.",
+      "Odisha is not correct."
+     ]
+    },
+    {
+     "q": "491 road works under PMGSY were approved for which state?",
+     "o": [
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Sikkim",
+      "Assam"
+     ],
+     "a": 0,
+     "e": "The Centre approved 491 PMGSY road works for Uttarakhand.",
+     "t": "Current affairs",
+     "ml": "ഉത്തരാഖണ്ഡ്.",
+     "w": [
+      "",
+      "Himachal Pradesh is a neighbour, but not this one.",
+      "Sikkim is not correct.",
+      "Assam is not correct."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Shishya, Current affairs 28 December 2026",
+     "url": "https://shishya.in/current-affairs/2026-12-28"
+    },
+    {
+     "name": "Decode Civils CAShorts, 28 December 2026",
+     "url": "https://currentaffairs.decodecivils.com/current-affairs/2026-12-28/"
+    },
+    {
+     "name": "C4S Courses, Daily Current Affairs 24 December 2026",
+     "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-24-december-2026/"
+    },
+    {
+     "name": "Bankersadda, Daily Current Affairs Quiz 25 December 2026",
+     "url": "https://www.bankersadda.com/daily-current-affairs-quiz-25th-december-2026-for-banking-competitive-exams/"
+    }
+   ],
+   "episode": [
+    "ആനക്കുഴിയിലെ പ്രണയപരീക്ഷ. ഇന്നത്തെ പത്രം, ഡിസംബർ ഇരുപത്തിയൊമ്പത്: ബുള്ളറ്റിന്റെ വേഗത്തിൽ നടത്തം.",
+    "ചൊവ്വാഴ്ച രാവിലെ. ഉണ്ണി കവലയിൽ എത്തുമ്പോൾ ചിന്നു പത്രവുമായി കാത്തുനിൽക്കുന്നു. ഇന്നലെ പറഞ്ഞ വാക്ക് അവൾ മറന്നില്ല.",
+    "പിന്നിൽ ഒരു ഗർജ്ജനം. സാജൻ ബുള്ളറ്റുമായി. ടാങ്ക് നിറയെ പെട്രോൾ. ഉണ്ണീ, കയറിക്കോ. പത്ത് മിനിറ്റിൽ ഓഫീസിൽ എത്തിക്കാം.",
+    "ഉണ്ണി ചിന്നുവിനെ നോക്കി. പിന്നെ സാജനോട് പറഞ്ഞു. വേണ്ടടാ, ഇന്ന് ഞാൻ നടക്കുന്നു. ഡോക്ടർ പറഞ്ഞിട്ടുണ്ട്.",
+    "സാജന് കാര്യം മനസ്സിലായി. ശരി, എങ്കിൽ ഞാനും നിങ്ങളുടെ വേഗത്തിൽ. അവൻ ബുള്ളറ്റ് ഒന്നാം ഗിയറിൽ ഇട്ട് അവരുടെ ഒപ്പം ഇഴഞ്ഞു. ആനക്കുഴിയിലെ ഏറ്റവും പതുക്കെയുള്ള ബുള്ളറ്റ്.",
+    "ചിന്നു പത്രം നിവർത്തി. ആദ്യ വാർത്ത. നൂറ്റിനാൽപ്പത്തിയൊന്നാം മൻ കി ബാത്തിൽ പ്രധാനമന്ത്രി പറഞ്ഞു, 2026-ൽ ഇന്ത്യയുടെ സാമ്പത്തിക വളർച്ച ഏകദേശം എട്ട് ശതമാനം.",
+    "ചോദ്യം ഒന്ന്. മൻ കി ബാത്ത് തുടങ്ങിയത് എന്ന്? ഉണ്ണി പറഞ്ഞു. രണ്ടായിരത്തി പതിനാല് ഒക്ടോബർ മൂന്ന്. മാസത്തിൽ ഒരിക്കൽ റേഡിയോയിൽ. ഒന്ന്.",
+    "രണ്ടാം വാർത്ത. പിഎം വിശ്വകർമ പദ്ധതിക്ക് മൂന്ന് വയസ്സ്. മുപ്പത് ലക്ഷം കരകൗശല തൊഴിലാളികൾ ചേർന്നു. പതിനെട്ട് ലക്ഷത്തിലധികം പേർക്ക് പണിയായുധങ്ങൾ. ആറ് ലക്ഷത്തിലധികം പേർക്ക് വായ്പ.",
+    "ചോദ്യം രണ്ട്. പിഎം വിശ്വകർമ തുടങ്ങിയ ദിവസം? ഉണ്ണി ആലോചിച്ചു. രണ്ടായിരത്തി ഇരുപത്തിമൂന്ന് സെപ്റ്റംബർ പതിനേഴ്. വിശ്വകർമ ജയന്തി. പതിനെട്ട് തൊഴിലുകൾ, എം എസ് എം ഇ മന്ത്രാലയം. രണ്ട്.",
+    "സാജൻ ബുള്ളറ്റിൽ നിന്ന് വിളിച്ചു പറഞ്ഞു. നമ്മുടെ കുഞ്ഞപ്പൻ ചേട്ടന്റെ അനിയൻ ആശാരിയാ. അയാൾക്ക് ഇതിൽ ചേരാമല്ലോ. ഉണ്ണി പറഞ്ഞു. ശരിയാ, ആശാരിപ്പണിയും ആ പതിനെട്ടിൽ ഉണ്ട്.",
+    "മൂന്നാം വാർത്ത. പ്രധാനമന്ത്രി ഗ്രാം സഡക് യോജനയിൽ ഉത്തരാഖണ്ഡിന് നാനൂറ്റിത്തൊണ്ണൂറ്റിയൊന്ന് റോഡ് പണികൾ.",
+    "ചോദ്യം മൂന്ന്. ഗ്രാം സഡക് യോജന തുടങ്ങിയത് എന്ന്? ചിന്നു തന്നെ പറഞ്ഞു. രണ്ടായിരം ഡിസംബർ ഇരുപത്തിയഞ്ച്. വാജ്‌പേയിയുടെ ജന്മദിനത്തിൽ. ഉണ്ണി ചിരിച്ചു. ഇന്ന് ചോദ്യവും ഉത്തരവും നീ തന്നെയോ?",
+    "നാലാം വാർത്ത. അസമിലെ ടിൻസുകിയ ജില്ലയിൽ, ബാരെകുരിയിൽ ഇരുപത്തിയൊന്ന് ഹൂലോക്ക് ഗിബ്ബണുകൾ ആളുകളുടെ അടുത്ത് ജീവിക്കുന്നു. അവയ്ക്ക് ഭക്ഷണം കൊടുക്കുന്നത് പതുക്കെ നിർത്തണം എന്ന് പഠനം. രോഗം പകരാം, പഴം മാത്രം തിന്നുന്നത് നല്ലതുമല്ല.",
+    "ചോദ്യം നാല്. ഇന്ത്യയിലെ ഏക ആൾക്കുരങ്ങ് ഏത്? സാജൻ ഹോൺ അടിച്ചു. ഞാൻ! ചിന്നു പൊട്ടിച്ചിരിച്ചു. ഉണ്ണി പറഞ്ഞു. ഹൂലോക്ക് ഗിബ്ബൺ. അസമിലെ ജോർഹട്ടിൽ ഹൊല്ലോങ്ങാപ്പർ ഗിബ്ബൺ സങ്കേതം. നാല്.",
+    "അഞ്ചാം വാർത്ത നമ്മുടെ നാട്ടുകാർക്ക്. കയർ വികാസ് യോജന രണ്ടായിരത്തി മുപ്പത്-മുപ്പത്തിയൊന്ന് വരെ നീട്ടി. നാനൂറ്റിയമ്പത്തിയൊമ്പത് കോടി രൂപ. കയർ കയറ്റുമതി ആറായിരത്തി അറുനൂറ് കോടി കടന്നു.",
+    "ചോദ്യം അഞ്ച്. കയർ ബോർഡിന്റെ ആസ്ഥാനം? ഉണ്ണിക്ക് ആലോചിക്കേണ്ടി വന്നില്ല. കൊച്ചി. ചിന്നു പറഞ്ഞു, എന്റെ അമ്മച്ചി പണ്ട് കയർ പിരിച്ചിരുന്നു. ആലപ്പുഴയിൽ. അഞ്ച്.",
+    "ആറാം വാർത്ത. ഇന്ത്യയിൽ ഇപ്പോൾ നൂറ്റിമൂന്ന് റാംസർ തണ്ണീർത്തടങ്ങൾ. ഈ വർഷം ഏഴ് പുതിയവ. പ്രോജക്ട് ചീറ്റ മധ്യപ്രദേശിലെ നൗരാദേഹിയിലേക്കും.",
+    "ചോദ്യം ആറ്. കേരളത്തിലെ റാംസർ സൈറ്റുകൾ? ഉണ്ണി വിരൽ മടക്കി. വേമ്പനാട്-കോൾ, അഷ്ടമുടി, ശാസ്താംകോട്ട. റാംസർ ഉടമ്പടി ആയിരത്തി തൊള്ളായിരത്തി എഴുപത്തിയൊന്നിൽ ഇറാനിലെ റാംസറിൽ. ആറ്.",
+    "ഏഴാം വാർത്ത. കാൻസർ ചികിത്സയ്ക്കുള്ള ലുട്ടീഷ്യം-177ന്റെ തൊണ്ണൂറ് ശതമാനത്തിലധികം ഇപ്പോൾ ബാർക്ക് നിർമ്മിക്കുന്നു. വിശാഖപട്ടണത്ത് ഒരു പുതിയ റിയാക്ടറിന് അനുമതി.",
+    "ചോദ്യം ഏഴ്. ബാർക്ക് എവിടെ? ഉണ്ണി പറഞ്ഞു. മുംബൈയിലെ ട്രോംബെ. ഏഴ്.",
+    "എട്ടാം വാർത്ത ലോകത്ത് നിന്ന്. സ്പേസ്എക്സിന്റെ സ്റ്റാർഷിപ്പ്. പറന്നുയർന്ന ബൂസ്റ്ററും കപ്പലും തിരിച്ചു വന്നപ്പോൾ ലോഞ്ച് ടവറിന്റെ കൈകൾ പിടിച്ചെടുത്തു. രണ്ടും ഇങ്ങനെ പിടിക്കുന്നത് ആദ്യം.",
+    "സാജൻ പറഞ്ഞു. എന്റെ ബുള്ളറ്റ് വീഴുമ്പോൾ ആരും പിടിക്കാറില്ല. ചിന്നു പറഞ്ഞു. ആദ്യം പതുക്കെ ഓടിക്ക്, പിന്നെ വീഴില്ല.",
+    "ഒമ്പതാം വാർത്ത കളിയിൽ. ഐ പി എൽ ലേലത്തിൽ ശ്രീലങ്കൻ ബൗളർ മതീഷ പതിരണയെ മുംബൈ ഇന്ത്യൻസ് ഇരുപത്തിയെട്ട് കോടിക്ക് വാങ്ങി. റിഷഭ് പന്തിന്റെ ഇരുപത്തിയേഴ് കോടിയുടെ റെക്കോർഡ് തകർന്നു.",
+    "ചോദ്യം എട്ട്. ഐ പി എൽ തുടങ്ങിയ വർഷം? സാജൻ ഉടനെ പറഞ്ഞു, രണ്ടായിരത്തി എട്ട്. ക്രിക്കറ്റ് എനിക്ക് അറിയാം. ശരി. ചിന്നു പറഞ്ഞു, സാജന് ഒന്ന്.",
+    "പത്താം വാർത്ത. പുതിയ മിഷൻ ഒളിമ്പിക് സെൽ, പത്തൊമ്പത് അംഗങ്ങൾ. രണ്ടായിരത്തി ഇരുപത്തിയെട്ടിലെ ലോസ് ആഞ്ചലസ് ഒളിമ്പിക്സിനും രണ്ടായിരത്തി മുപ്പതിലെ ഏഷ്യൻ ഗെയിംസിനും കോമൺവെൽത്ത് ഗെയിംസിനും തയ്യാറെടുപ്പ്. രണ്ടായിരത്തി മുപ്പതിലെ കോമൺവെൽത്ത് ഗെയിംസ് അഹമ്മദാബാദിൽ.",
+    "പതിനൊന്നാം വാർത്ത. ഇ പി എഫ് ഒ ആംനസ്റ്റി പദ്ധതി ആറ് മാസം നീട്ടി, രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ജൂൺ ഇരുപത്തിയെട്ട് വരെ. ഇ പി എഫ് ഒ വന്നത് ആയിരത്തി തൊള്ളായിരത്തി അമ്പത്തിരണ്ടിൽ.",
+    "ഉണ്ണി പറഞ്ഞു. എന്റെ ശമ്പളത്തിൽ നിന്നും പി എഫ് പിടിക്കുന്നുണ്ട്. സർക്കാർ ജോലി കിട്ടിയാൽ ഇതിലും നല്ല പെൻഷൻ. ചിന്നു പതുക്കെ പറഞ്ഞു. അതിനാണല്ലോ ഈ നടത്തവും വായനയും.",
+    "പന്ത്രണ്ടാം വാർത്ത. ഡിസംബർ ഇരുപത്തിനാല്, സൈബർ കുറ്റകൃത്യങ്ങൾക്കെതിരായ അന്താരാഷ്ട്ര ദിനം. ഐക്യരാഷ്ട്രസഭ സൈബർ കുറ്റകൃത്യ ഉടമ്പടി അംഗീകരിച്ചതിന്റെ ഓർമ്മ.",
+    "ചോദ്യം ഒമ്പത്. ഡിസംബർ ഇരുപത്തിനാലിന് ഇന്ത്യയിൽ മറ്റൊരു ദിനം കൂടി ഉണ്ട്. ഏത്? ഉണ്ണി പറഞ്ഞു. ദേശീയ ഉപഭോക്തൃ ദിനം. ഒമ്പത്.",
+    "പതിമൂന്നാം വാർത്ത. സേവാ ഭോജ് യോജന രണ്ടായിരത്തി ഇരുപത്തിയേഴ് മാർച്ച് മുപ്പത്തിയൊന്ന് വരെ നീട്ടി. പള്ളികളും അമ്പലങ്ങളും ഗുരുദ്വാരകളും സൗജന്യമായി ഭക്ഷണം നൽകുമ്പോൾ, അതിനുള്ള സാധനങ്ങളുടെ കേന്ദ്ര ജി എസ് ടി തിരികെ കിട്ടും.",
+    "പതിനാലാം വാർത്ത. ആറാം ദേശീയ കുടുംബാരോഗ്യ സർവേ. ഇന്ത്യയുടെ പ്രത്യുൽപ്പാദന നിരക്ക് രണ്ട്. പകരം വെക്കൽ നില രണ്ട് പോയിന്റ് ഒന്ന്. അതിന് തൊട്ടുതാഴെ. ശൈശവ വിവാഹം കുറഞ്ഞു.",
+    "സാജൻ ചോദിച്ചു. പ്രത്യുൽപ്പാദന നിരക്ക് എന്നാൽ? ചിന്നു പറഞ്ഞു. ഒരു സ്ത്രീക്ക് ശരാശരി എത്ര കുട്ടികൾ. സാജൻ ഉണ്ണിയെ നോക്കി കണ്ണിറുക്കി. അപ്പോൾ നിങ്ങൾ രണ്ടുപേരും ചേർന്ന് രാജ്യത്തിന്റെ ശരാശരി... ചിന്നു പത്രം ചുരുട്ടി അവന്റെ ഹെൽമെറ്റിൽ ഒന്ന് കൊടുത്തു.",
+    "അവസാന വാർത്ത. ഓൺലൈൻ സുരക്ഷയെക്കുറിച്ച് ഐടി മന്ത്രാലയത്തിന്റെ ചർച്ചാ രേഖ. ഗുരുതരമായ നിയമവിരുദ്ധ കാര്യങ്ങൾ പ്ലാറ്റ്‌ഫോമുകൾ വേഗം നീക്കണം. രണ്ടായിരത്തി ഇരുപത്തിയേഴ് ജനുവരി മുപ്പത്തിയൊന്ന് വരെ ആർക്കും അഭിപ്രായം പറയാം.",
+    "ടൗൺ എത്തി. സാജൻ ബുള്ളറ്റ് രണ്ടാം ഗിയറിലാക്കി. ഇന്നത്തെ സ്കോർ? ചിന്നു എണ്ണി. ഉണ്ണി ഏഴ്, ചിന്നു ഒന്ന്, സാജൻ ഒന്ന്, ആൾക്കുരങ്ങ് ഉത്തരത്തിന് മൈനസ് ഒന്ന്. സാജൻ ചിരിച്ചു കൊണ്ട് പാഞ്ഞു പോയി.",
+    "ചിന്നു വഴി തിരിയും മുമ്പ് പറഞ്ഞു. നാളെ മുതൽ ഞാൻ ചോദ്യം മാത്രം. ഉത്തരം നീ. ഉണ്ണി തലയാട്ടി. പിന്നെ പോക്കറ്റിൽ നിന്ന് ഒരു ചെറിയ കയർ കഷ്ണം എടുത്ത് അവൾക്ക് കൊടുത്തു. അമ്മച്ചിയുടെ ആലപ്പുഴയ്ക്ക് ഓർമ്മയ്ക്ക്. ഇന്നലെ ഓഫീസിലെ പെട്ടി കെട്ടിയതിന്റെ ബാക്കി.",
+    "ചിന്നു ചിരിച്ചു. ഇത്രയും റൊമാന്റിക് ആയ കയർ ഞാൻ ആദ്യമായി കാണുന്നു.",
+    "ഇന്നത്തെ പത്രം ഇവിടെ തീരുന്നു. ഓർക്കാൻ: വളർച്ച എട്ട് ശതമാനം, മൻ കി ബാത്ത് നൂറ്റിനാൽപ്പത്തിയൊന്ന്. വിശ്വകർമ, സെപ്റ്റംബർ പതിനേഴ്, മുപ്പത് ലക്ഷം. ഉത്തരാഖണ്ഡ്, നാനൂറ്റിത്തൊണ്ണൂറ്റിയൊന്ന് റോഡ്. ഹൂലോക്ക് ഗിബ്ബൺ, അസം. കയർ ബോർഡ്, കൊച്ചി. റാംസർ നൂറ്റിമൂന്ന്. ബാർക്ക്, ട്രോംബെ. പതിരണ ഇരുപത്തിയെട്ട് കോടി. പ്രത്യുൽപ്പാദന നിരക്ക് രണ്ട്. നാളെ കാണാം."
+   ]
+  },
   {
    "date": "2026-12-28",
    "items": [
@@ -10306,275 +10626,6 @@
     {
      "name": "Ajmal IAS Academy, APSC Current Affairs 30 November",
      "url": "https://ajmaliasacademy.in/30-november-apsc-current-affairs/"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "items": [
-    {
-     "cat": "Awards",
-     "title": "IFFI 2026: Golden Peacock to \"Aquí\"",
-     "text": "The 57th International Film Festival of India ended in Goa on 28 November. The Golden Peacock for Best Film went to \"Aquí\", a Portugal–France film by Tiago Guedes.",
-     "gk": "IFFI is held in Goa. The 2026 theme was \"Stories Without Borders\"."
-    },
-    {
-     "cat": "Awards",
-     "title": "Rishab Shetty wins Best Actor at IFFI",
-     "text": "Rishab Shetty won the Silver Peacock for Best Actor (Male) for \"Kantara: A Legend – Chapter 1\". Volker Schlöndorff won Best Director for \"Visitation\".",
-     "gk": "Golden Peacock = Best Film; Silver Peacock = Best Director, Best Actor and other awards."
-    },
-    {
-     "cat": "States",
-     "title": "President reviews passing out parade at Ezhimala",
-     "text": "President Droupadi Murmu reviewed the Autumn Term 2026 passing out parade at the Indian Naval Academy, Ezhimala, on 28 November. 427 trainees passed out, including 69 women.",
-     "gk": "The Indian Naval Academy is at Ezhimala in Kannur district, Kerala.",
-     "state": "Kerala"
-    },
-    {
-     "cat": "States",
-     "title": "NDA 151st course: Rajnath Singh meets cadets",
-     "text": "Defence Minister Rajnath Singh met the cadets of the 151st course of the National Defence Academy at Khadakwasla before their passing out parade.",
-     "gk": "The National Defence Academy is at Khadakwasla, near Pune.",
-     "state": "Maharashtra"
-    },
-    {
-     "cat": "States",
-     "title": "All 14 tunnels done on Sivok–Rangpo rail line",
-     "text": "Tunnel No. 10 (5.3 km, the longest) broke through on 27 November, so all 14 tunnels of the 45 km Sivok–Rangpo line are dug. It will give Sikkim its first rail link.",
-     "gk": "About 86% of this line runs inside tunnels. Sivok is in West Bengal; Rangpo is in Sikkim.",
-     "state": "Sikkim"
-    },
-    {
-     "cat": "States",
-     "title": "Second container terminal at Kamarajar Port",
-     "text": "A second container terminal was approved at Kamarajar Port near Chennai. It adds 2 million TEUs of yearly capacity.",
-     "gk": "Kamarajar Port was earlier called Ennore Port. It is one of India's 12 major ports.",
-     "state": "Tamil Nadu"
-    },
-    {
-     "cat": "States",
-     "title": "\"Western Ghats on Wheels\" in Karnataka",
-     "text": "Karnataka started a zero-carbon mobile biodiversity museum for schoolchildren. It will visit all 31 districts of the state.",
-     "gk": "The Western Ghats are a UNESCO World Heritage Site (2012).",
-     "state": "Karnataka"
-    },
-    {
-     "cat": "States",
-     "title": "Bhupen Hazarika centenary ends",
-     "text": "PM Modi addressed the closing ceremony of Dr Bhupen Hazarika's birth centenary at Bharat Mandapam, New Delhi, on 29 November. Hazarika was born on 8 September 1926 at Sadiya, Assam.",
-     "gk": "Bhupen Hazarika: \"Sudhakantha\"; Dadasaheb Phalke Award; Bharat Ratna (2019, after death).",
-     "state": "Assam"
-    },
-    {
-     "cat": "Sports",
-     "title": "India win Women's Asian Champions Trophy",
-     "text": "India beat China 3–1 in the final at Bhopal on 28 November. It is India's fourth title, after 2016, 2023 and 2024. Deepika scored two goals.",
-     "gk": "This is a women's hockey tournament. Bhopal is the capital of Madhya Pradesh."
-    },
-    {
-     "cat": "Sports",
-     "title": "Double gold at World Junior Chess",
-     "text": "Ethan Vaz won the Open title and B. Savitha Sri won the Girls' title at the World Junior (Under-20) Chess Championship in Caracas, Venezuela.",
-     "gk": "Caracas is the capital of Venezuela."
-    },
-    {
-     "cat": "Sports",
-     "title": "Fit India Sundays on Cycle: 100th edition",
-     "text": "Union Minister Mansukh Mandaviya marked the 100th edition in Pune on 29 November. He also launched India's first \"Olympic Film\".",
-     "gk": "Fit India Movement started on 29 August 2019 (National Sports Day)."
-    },
-    {
-     "cat": "National",
-     "title": "Supreme Court: no change in election age",
-     "text": "The Supreme Court refused to hear a plea to lower the minimum age to contest elections. The petitioner withdrew the plea on 28 November.",
-     "gk": "Minimum age: 25 for Lok Sabha and State Assembly, 30 for Rajya Sabha. The 61st Amendment lowered the voting age from 21 to 18."
-    },
-    {
-     "cat": "Economy",
-     "title": "eSankhyiki State Dashboard launched",
-     "text": "The Statistics Ministry (MoSPI) launched a State Dashboard on its eSankhyiki portal. It has 283 indicators in 10 themes.",
-     "gk": "MoSPI = Ministry of Statistics and Programme Implementation."
-    },
-    {
-     "cat": "International",
-     "title": "India–Denmark Joint Commission meets",
-     "text": "S. Jaishankar and Danish Foreign Minister Lars Løkke Rasmussen held the 5th Joint Commission meeting in New Delhi on 28 November, under the Green Strategic Partnership.",
-     "gk": "Capital of Denmark: Copenhagen. Currency: Danish krone."
-    },
-    {
-     "cat": "International",
-     "title": "Direct ship service: Ranong (Thailand) to Chennai",
-     "text": "A direct container service from Ranong Port in Thailand to Chennai started on 28 November. The first ship, MV TCI Surya, carries 200 TEUs.",
-     "gk": "BIMSTEC has 7 members, including India and Thailand. Its secretariat is in Dhaka."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Which film won the Golden Peacock (Best Film) at IFFI 2026?",
-     "o": [
-      "Aquí",
-      "Visitation",
-      "The Meltdown",
-      "Hanuman Ansh"
-     ],
-     "a": 0,
-     "e": "\"Aquí\" from Portugal and France won the Golden Peacock. IFFI 2026 ended in Goa on 28 November.",
-     "t": "Current affairs",
-     "ml": "IFFI 2026-ൽ മികച്ച ചിത്രത്തിനുള്ള ഗോൾഡൻ പീകോക്ക് \"Aquí\" നേടി.",
-     "w": [
-      "",
-      "Visitation won Best Director, not Best Film.",
-      "The Meltdown won Best Actress.",
-      "Hanuman Ansh won the Best Debut Indian Director award."
-     ]
-    },
-    {
-     "q": "Where is the Indian Naval Academy, whose parade the President reviewed in November 2026?",
-     "o": [
-      "Ezhimala, Kerala",
-      "Khadakwasla, Maharashtra",
-      "Dehradun, Uttarakhand",
-      "Visakhapatnam, Andhra Pradesh"
-     ],
-     "a": 0,
-     "e": "The Indian Naval Academy is at Ezhimala in Kannur district, Kerala. 427 trainees passed out.",
-     "t": "Current affairs",
-     "ml": "ഇന്ത്യൻ നാവിക അക്കാദമി കേരളത്തിലെ കണ്ണൂർ ജില്ലയിലെ ഏഴിമലയിലാണ്.",
-     "w": [
-      "",
-      "Khadakwasla has the National Defence Academy (NDA).",
-      "Dehradun has the Indian Military Academy.",
-      "Visakhapatnam has the Eastern Naval Command."
-     ]
-    },
-    {
-     "q": "The Sivok–Rangpo rail line will give which state its first rail link?",
-     "o": [
-      "Sikkim",
-      "Meghalaya",
-      "Mizoram",
-      "Arunachal Pradesh"
-     ],
-     "a": 0,
-     "e": "All 14 tunnels of the Sivok–Rangpo line are now dug. It will give Sikkim its first rail link.",
-     "t": "Current affairs",
-     "ml": "ശിവോക്–രംഗ്പോ റെയിൽപാത സിക്കിമിന് ആദ്യ റെയിൽ ബന്ധം നൽകും.",
-     "w": [
-      "",
-      "Meghalaya is not on this line.",
-      "Mizoram got Sairang rail link in another project.",
-      "Arunachal Pradesh already has rail at Naharlagun."
-     ]
-    },
-    {
-     "q": "Kamarajar Port, which got a second container terminal, was earlier called:",
-     "o": [
-      "Ennore Port",
-      "Tuticorin Port",
-      "Paradip Port",
-      "Haldia Port"
-     ],
-     "a": 0,
-     "e": "Kamarajar Port near Chennai was earlier called Ennore Port. It is one of India's 12 major ports.",
-     "t": "Current affairs",
-     "ml": "കാമരാജർ തുറമുഖത്തിന്റെ പഴയ പേര് എണ്ണൂർ തുറമുഖം.",
-     "w": [
-      "",
-      "Tuticorin Port is now V.O. Chidambaranar Port.",
-      "Paradip Port is in Odisha.",
-      "Haldia is part of Kolkata port in West Bengal."
-     ]
-    },
-    {
-     "q": "India won the Women's Asian Champions Trophy 2026 by beating which team in the final?",
-     "o": [
-      "China",
-      "Japan",
-      "South Korea",
-      "Malaysia"
-     ],
-     "a": 0,
-     "e": "India beat China 3–1 in Bhopal. It is India's fourth title.",
-     "t": "Current affairs",
-     "ml": "ഫൈനലിൽ ഇന്ത്യ ചൈനയെ 3–1ന് തോൽപ്പിച്ചു.",
-     "w": [
-      "",
-      "Japan was not the final opponent.",
-      "South Korea was not the final opponent.",
-      "Malaysia was not the final opponent."
-     ]
-    },
-    {
-     "q": "Which Indian won the Open title at the World Junior Chess Championship 2026?",
-     "o": [
-      "Ethan Vaz",
-      "D. Gukesh",
-      "R. Praggnanandhaa",
-      "Arjun Erigaisi"
-     ],
-     "a": 0,
-     "e": "Ethan Vaz won the Open title in Caracas. B. Savitha Sri won the Girls' title.",
-     "t": "Current affairs",
-     "ml": "വേൾഡ് ജൂനിയർ ചെസ് ഓപ്പൺ കിരീടം എതാൻ വാസ് നേടി.",
-     "w": [
-      "",
-      "Gukesh is the senior World Champion, not a junior.",
-      "Praggnanandhaa is a senior player now.",
-      "Arjun Erigaisi is a senior player."
-     ]
-    },
-    {
-     "q": "What is the minimum age to become a member of the Rajya Sabha?",
-     "o": [
-      "30 years",
-      "25 years",
-      "21 years",
-      "35 years"
-     ],
-     "a": 0,
-     "e": "Rajya Sabha needs 30 years. Lok Sabha and State Assembly need 25.",
-     "t": "Current affairs",
-     "ml": "രാജ്യസഭാംഗമാകാൻ കുറഞ്ഞ പ്രായം 30 വയസ്സ്.",
-     "w": [
-      "",
-      "25 is for Lok Sabha and State Assembly.",
-      "21 was the old voting age.",
-      "35 is for President and Vice-President."
-     ]
-    },
-    {
-     "q": "Bhupen Hazarika, whose birth centenary ended in November 2026, was from which state?",
-     "o": [
-      "Assam",
-      "West Bengal",
-      "Odisha",
-      "Tripura"
-     ],
-     "a": 0,
-     "e": "Bhupen Hazarika was born at Sadiya, Assam, in 1926. He got the Bharat Ratna in 2019.",
-     "t": "Current affairs",
-     "ml": "ഭൂപൻ ഹസാരിക അസമിലെ സാദിയയിൽ ജനിച്ചു.",
-     "w": [
-      "",
-      "He sang in Bengali too, but was born in Assam.",
-      "He was not from Odisha.",
-      "He was not from Tripura."
-     ]
-    }
-   ],
-   "sources": [
-    {
-     "name": "CrackTarget, Current Affairs 29 November 2026",
-     "url": "https://cracktarget.com/current-affairs-29-november-2026/"
-    },
-    {
-     "name": "Topprs, Daily Current Affairs Notes 29 November 2026",
-     "url": "https://www.topprs.in/2026/11/daily-current-affairs-notes-29-november.html"
-    },
-    {
-     "name": "Teaching Pariksha, Current Affairs 29 November 2026",
-     "url": "https://blog.teachingpariksha.com/daily-current-affairs/29-november-2026"
     }
    ]
   }
