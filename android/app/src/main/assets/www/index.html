@@ -827,7 +827,7 @@ function act(l){
   if(l.t==='Mock')return `<button class="btn ghost" style="padding:8px 14px" data-lt="score" data-id="${l.id}">Enter score</button>`;
   return `<button class="btn ghost" style="padding:8px 14px" data-lt="done" data-id="${l.id}">Mark done</button>`;
 }
-const lockNote=l=>{if(!blockWeek()&&(mockBlock()||dmBlock()))return `<span class="how">Locked: take your compulsory mock first</span>`;const b=blockWeek();if(b)return `<span class="how">Locked: finish the revision for the week of <b>${esc(fmtDate(b))}</b> first</span>`;const p=prevL(l);return `<span class="how">Locked: pass the <b>${p?esc(p.title):''}</b> test first</span>`};
+const lockNote=l=>{if(!blockWeek()&&(mockBlock()||dmBlock())){const mb=mockBlock();return `<span class="how">Locked: take your compulsory mock first <span class="lkMockBtns" style="display:inline-flex;gap:6px;flex-wrap:wrap;margin-top:6px">${mb?`<button class="btn" type="button" style="padding:6px 12px" data-px="fm">Take compulsory mock (90 Q)</button><button class="btn ghost" type="button" style="padding:6px 12px" data-px="dm">Daily mock (20 Q)</button>`:`<button class="btn" type="button" style="padding:6px 12px" data-px="dm">Take today's mock (20 Q)</button>`}</span></span>`}const b=blockWeek();if(b)return `<span class="how">Locked: finish the revision for the week of <b>${esc(fmtDate(b))}</b> first</span>`;const p=prevL(l);return `<span class="how">Locked: pass the <b>${p?esc(p.title):''}</b> test first</span>`};
 let TOP={lessons:{},daily:[]};
 const noteLink=l=>TOP.lessons[l.id]?` · <a href="#" data-lt="notes" data-id="${l.id}">Notes and tricks</a>`:'';
 function openNotes(id){const l=findL(id),n=TOP.lessons[id];if(!l||!n)return;
