@@ -1,6 +1,818 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "days": [
+  {
+   "date": "2026-12-28",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "On a marked price of ₹500, two discounts of 10% and 20% are given one after the other. What is the selling price?",
+     "o": [
+      "₹360",
+      "₹350",
+      "₹375",
+      "₹340"
+     ],
+     "a": 0,
+     "e": "After 10%: 500 × 0.9 = 450. After 20%: 450 × 0.8 = ₹360.",
+     "ml": "500 × 0.9 = 450; 450 × 0.8 = ₹360.",
+     "w": [
+      "",
+      "You took 30% off at once. Successive discounts are not added.",
+      "₹375 is wrong; check 450 × 0.8.",
+      "₹340 takes too much off."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "An article is sold for ₹1,140 at a loss of 5%. What is its cost price?",
+     "o": [
+      "₹1,200",
+      "₹1,197",
+      "₹1,180",
+      "₹1,250"
+     ],
+     "a": 0,
+     "e": "SP = 95% of CP. CP = 1140 ÷ 0.95 = ₹1,200.",
+     "ml": "SP = CP-യുടെ 95%. CP = 1140 ÷ 0.95 = ₹1,200.",
+     "w": [
+      "",
+      "You added 5% of 1140. The loss is on the cost price.",
+      "₹1,180 is not right; use CP = SP ÷ 0.95.",
+      "₹1,250 is too high."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "By selling an article for ₹1,035, a man gains 15%. What is the cost price?",
+     "o": [
+      "₹900",
+      "₹880",
+      "₹920",
+      "₹950"
+     ],
+     "a": 0,
+     "e": "SP = 115% of CP. CP = 1035 ÷ 1.15 = ₹900.",
+     "ml": "CP = 1035 ÷ 1.15 = ₹900.",
+     "w": [
+      "",
+      "₹880 is too low.",
+      "₹920 is not right; use CP = SP ÷ 1.15.",
+      "₹950 is too high."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "A man buys 10 pens for ₹80 and sells 8 pens for ₹80. What is his profit percent?",
+     "o": [
+      "25%",
+      "20%",
+      "15%",
+      "30%"
+     ],
+     "a": 0,
+     "e": "CP of 1 pen = ₹8. SP of 1 pen = ₹10. Profit = 2 on 8 = 25%.",
+     "ml": "CP 8, SP 10. Profit 2 ÷ 8 × 100 = 25%.",
+     "w": [
+      "",
+      "You divided 2 by 10. Profit % is on the cost price.",
+      "15% is not right.",
+      "30% is not right."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "The ages of A and B are in the ratio 3 : 4. Their sum is 56 years. What is A's age?",
+     "o": [
+      "24 years",
+      "32 years",
+      "21 years",
+      "28 years"
+     ],
+     "a": 0,
+     "e": "Total parts = 7. One part = 56 ÷ 7 = 8. A = 3 × 8 = 24 years.",
+     "ml": "7 ഭാഗം, ഒന്ന് 8. A = 3 × 8 = 24.",
+     "w": [
+      "",
+      "32 is B's age (4 parts).",
+      "21 is not right; one part is 8.",
+      "28 is half of 56."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "A is to the north of B. C is to the east of B. In which direction is A from C?",
+     "o": [
+      "North-West",
+      "North-East",
+      "South-West",
+      "South-East"
+     ],
+     "a": 0,
+     "e": "Put B in the middle. A is above B, C is to the right of B. From C, A is up and to the left: North-West.",
+     "ml": "C-യിൽ നിന്ന് A, മുകളിലും ഇടത്തും: വടക്ക്-പടിഞ്ഞാറ്.",
+     "w": [
+      "",
+      "A is to the left of C, so it is West, not East.",
+      "A is above C, so it is North, not South.",
+      "A is above and to the left of C."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "In the morning, Ravi stands facing the sun. Which direction is he facing?",
+     "o": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "a": 0,
+     "e": "In the morning the sun is in the east. So he is facing east, and his shadow falls to the west.",
+     "ml": "രാവിലെ സൂര്യൻ കിഴക്ക്. അവൻ കിഴക്കോട്ട് നോക്കുന്നു.",
+     "w": [
+      "",
+      "The sun is in the west in the evening.",
+      "The sun is not in the north.",
+      "The sun is not in the south in the morning."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Missing number",
+     "q": "Find the next number: 2, 3, 7, 16, 32, ?",
+     "o": [
+      "57",
+      "48",
+      "64",
+      "52"
+     ],
+     "a": 0,
+     "e": "The gaps are 1, 4, 9, 16, so the next gap is 25. 32 + 25 = 57.",
+     "ml": "വ്യത്യാസം 1, 4, 9, 16, 25. 32 + 25 = 57.",
+     "w": [
+      "",
+      "48 adds 16 again; the gaps are squares and grow.",
+      "64 is 32 × 2; the rule is adding squares.",
+      "52 adds 20; the next square is 25."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Maths operations",
+     "q": "If '+' means '−', '−' means '+', '×' means '÷' and '÷' means '×', what is 20 + 8 × 4 − 6 ÷ 2?",
+     "o": [
+      "30",
+      "26",
+      "34",
+      "22"
+     ],
+     "a": 0,
+     "e": "It becomes 20 − 8 ÷ 4 + 6 × 2. 8 ÷ 4 = 2 and 6 × 2 = 12. Then 20 − 2 + 12 = 30.",
+     "ml": "20 − 8 ÷ 4 + 6 × 2 = 20 − 2 + 12 = 30.",
+     "w": [
+      "",
+      "Change every sign first, then do ÷ and × before + and −.",
+      "You added 2 instead of subtracting it.",
+      "You did the steps left to right without BODMAS."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one out: Lion, Tiger, Leopard, Cow",
+     "o": [
+      "Cow",
+      "Lion",
+      "Tiger",
+      "Leopard"
+     ],
+     "a": 0,
+     "e": "Lion, tiger and leopard are wild cats that eat meat. The cow is a tame animal that eats grass.",
+     "ml": "മറ്റുള്ളവ മാംസഭോജി കാട്ടുപൂച്ചകൾ; പശു അല്ല.",
+     "w": [
+      "",
+      "Lion is a wild cat.",
+      "Tiger is a wild cat.",
+      "Leopard is a wild cat."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "He ran ______ to catch the bus.",
+     "o": [
+      "fast",
+      "fastly",
+      "fasting",
+      "fastest"
+     ],
+     "a": 0,
+     "e": "'Fast' is both an adjective and an adverb. 'Fastly' is not a word.",
+     "ml": "'fast' തന്നെ adverb; 'fastly' എന്ന വാക്കില്ല.",
+     "w": [
+      "",
+      "'Fastly' is not a correct English word.",
+      "'Fasting' means not eating.",
+      "'Fastest' needs a comparison and 'the'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "Pick the adjective in the sentence: 'The tall man opened the door.'",
+     "o": [
+      "tall",
+      "man",
+      "opened",
+      "door"
+     ],
+     "a": 0,
+     "e": "'Tall' describes the noun 'man', so it is an adjective.",
+     "ml": "'tall' man-നെ വിശദീകരിക്കുന്നു: adjective.",
+     "w": [
+      "",
+      "'Man' is a noun.",
+      "'Opened' is a verb.",
+      "'Door' is a noun."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the part with the error: (A) The news / (B) are very good / (C) today. / (D) No error",
+     "o": [
+      "The news",
+      "are very good",
+      "today.",
+      "No error"
+     ],
+     "a": 1,
+     "e": "'News' is an uncountable noun and takes a singular verb: 'is very good'.",
+     "ml": "'News' singular ആണ്; 'is' വേണം.",
+     "w": [
+      "'The news' is correct.",
+      "",
+      "'today' is correct.",
+      "There is an error: 'are' should be 'is'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "The mother looked ______ at her baby.",
+     "o": [
+      "lovingly",
+      "loving",
+      "love",
+      "lovely"
+     ],
+     "a": 0,
+     "e": "'Looked at' is an action here, so we need an adverb: 'lovingly'. 'Lovely' ends in -ly but is an adjective.",
+     "ml": "ഇവിടെ adverb വേണം: lovingly. 'lovely' adjective ആണ്.",
+     "w": [
+      "",
+      "'Loving' is an adjective.",
+      "'Love' is a noun or verb.",
+      "'Lovely' looks like an adverb but is an adjective."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "This book is ______.",
+     "o": [
+      "mine",
+      "my",
+      "me",
+      "I"
+     ],
+     "a": 0,
+     "e": "With no noun after it, we use the possessive pronoun 'mine'.",
+     "ml": "പിന്നാലെ noun ഇല്ല: mine.",
+     "w": [
+      "",
+      "'My' needs a noun after it, like 'my book'.",
+      "'Me' is an object pronoun.",
+      "'I' is a subject pronoun."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Chaitanya Mahaprabhu was a Bhakti saint of which region?",
+     "o": [
+      "Bengal",
+      "Maharashtra",
+      "Punjab",
+      "Tamil Nadu"
+     ],
+     "a": 0,
+     "e": "Chaitanya Mahaprabhu spread Krishna Bhakti in Bengal and Odisha.",
+     "ml": "ചൈതന്യ മഹാപ്രഭു ബംഗാളിലെ ഭക്തി സന്യാസി.",
+     "w": [
+      "",
+      "Maharashtra had saints like Tukaram and Namdev.",
+      "Punjab had Guru Nanak.",
+      "Tamil Nadu had the Alvars and Nayanars."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Krishnadeva Raya of Vijayanagara belonged to which dynasty?",
+     "o": [
+      "Tuluva",
+      "Sangama",
+      "Saluva",
+      "Aravidu"
+     ],
+     "a": 0,
+     "e": "Krishnadeva Raya (1509–1529) was the greatest king of the Tuluva dynasty.",
+     "ml": "കൃഷ്ണദേവരായർ തുളുവ രാജവംശം.",
+     "w": [
+      "",
+      "Sangama was the first dynasty, of Harihara and Bukka.",
+      "Saluva came just before the Tuluva.",
+      "Aravidu was the last dynasty."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Pondicherry was the main base in India of which European power?",
+     "o": [
+      "French",
+      "Portuguese",
+      "Dutch",
+      "Danish"
+     ],
+     "a": 0,
+     "e": "The French made Pondicherry their main base in India.",
+     "ml": "പോണ്ടിച്ചേരി ഫ്രഞ്ചുകാരുടെ പ്രധാന കേന്ദ്രം.",
+     "w": [
+      "",
+      "The Portuguese had Goa.",
+      "The Dutch had Pulicat and later Nagapattinam.",
+      "The Danes had Tranquebar and Serampore."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who brought in the Subsidiary Alliance system?",
+     "o": [
+      "Lord Wellesley",
+      "Lord Dalhousie",
+      "Lord Cornwallis",
+      "Warren Hastings"
+     ],
+     "a": 0,
+     "e": "Lord Wellesley (Governor-General 1798–1805) brought in the Subsidiary Alliance.",
+     "ml": "സബ്സിഡിയറി അലയൻസ് കൊണ്ടുവന്നത് വെല്ലസ്ലി പ്രഭു.",
+     "w": [
+      "",
+      "Dalhousie is known for the Doctrine of Lapse.",
+      "Cornwallis is known for the Permanent Settlement.",
+      "Warren Hastings was the first Governor-General of Bengal."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "The Doctrine of Lapse is linked with:",
+     "o": [
+      "Lord Dalhousie",
+      "Lord Wellesley",
+      "Lord Canning",
+      "Lord Ripon"
+     ],
+     "a": 0,
+     "e": "Lord Dalhousie used the Doctrine of Lapse to take states like Satara and Jhansi.",
+     "ml": "ഡോക്ട്രിൻ ഓഫ് ലാപ്സ്: ഡൽഹൗസി പ്രഭു.",
+     "w": [
+      "",
+      "Wellesley is linked with the Subsidiary Alliance.",
+      "Canning was Governor-General during the 1857 Revolt.",
+      "Ripon is known for local self-government."
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "The marked price of a watch is ₹1,200. A discount of 25% is given. What is the selling price?",
+     "o": [
+      "₹900",
+      "₹950",
+      "₹300",
+      "₹875"
+     ],
+     "a": 0,
+     "e": "Discount = 25% of 1200 = ₹300. Selling price = 1200 − 300 = ₹900.",
+     "ml": "Discount 300. SP = 1200 − 300 = ₹900.",
+     "w": [
+      "",
+      "You took the discount as ₹250. 25% of 1200 is 300.",
+      "₹300 is the discount, not the selling price.",
+      "Check: 25% of 1200 = 300, so SP = 900."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "An article costs ₹750. It is sold at a 12% profit. What is the selling price?",
+     "o": [
+      "₹840",
+      "₹762",
+      "₹850",
+      "₹830"
+     ],
+     "a": 0,
+     "e": "Profit = 12% of 750 = ₹90. Selling price = 750 + 90 = ₹840.",
+     "ml": "Profit 90. SP = 750 + 90 = ₹840.",
+     "w": [
+      "",
+      "You added ₹12, not 12%.",
+      "₹850 would be a profit of ₹100.",
+      "Check: 12% of 750 is 90, not 80."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Profit and loss",
+     "q": "The selling price of 12 pens equals the cost price of 15 pens. What is the profit percent?",
+     "o": [
+      "25%",
+      "20%",
+      "30%",
+      "15%"
+     ],
+     "a": 0,
+     "e": "Let 1 pen cost ₹1. SP of 12 pens = ₹15, CP of 12 pens = ₹12. Profit = 3 on 12 = 25%.",
+     "ml": "Profit 3, CP 12. Profit % = 3 ÷ 12 × 100 = 25%.",
+     "w": [
+      "",
+      "You divided 3 by 15. Profit % is on the cost price (12).",
+      "30% is not right; profit is 3 on 12.",
+      "15 is the number of pens, not the percent."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Ratio",
+     "q": "₹2,700 is divided between A and B in the ratio 4 : 5. How much does B get?",
+     "o": [
+      "₹1,500",
+      "₹1,200",
+      "₹1,350",
+      "₹1,600"
+     ],
+     "a": 0,
+     "e": "Total parts = 4 + 5 = 9. One part = 2700 ÷ 9 = ₹300. B = 5 × 300 = ₹1,500.",
+     "ml": "9 ഭാഗം, ഒരു ഭാഗം 300. B = 5 × 300 = ₹1,500.",
+     "w": [
+      "",
+      "₹1,200 is A's share (4 parts).",
+      "₹1,350 is half of the total.",
+      "Check: one part is 300, so 5 parts = 1500."
+     ]
+    },
+    {
+     "s": "Quant",
+     "t": "Discount",
+     "q": "A shopkeeper marks goods 25% above cost and gives a 10% discount. What is his profit percent?",
+     "o": [
+      "12.5%",
+      "15%",
+      "10%",
+      "13.5%"
+     ],
+     "a": 0,
+     "e": "Let CP = ₹100. MP = ₹125. Discount 10% of 125 = 12.5, so SP = ₹112.5. Profit = 12.5%.",
+     "ml": "CP 100, MP 125, SP 112.5. Profit 12.5%.",
+     "w": [
+      "",
+      "You did 25 − 10. Discount is on the marked price, not on cost.",
+      "10% is only the discount.",
+      "Check: 10% of 125 is 12.5, so SP = 112.5."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "A man walks 6 km south, then turns left and walks 8 km. How far is he from the start?",
+     "o": [
+      "10 km",
+      "14 km",
+      "2 km",
+      "12 km"
+     ],
+     "a": 0,
+     "e": "South 6 and then east 8 make a right angle. Distance = √(6² + 8²) = √100 = 10 km.",
+     "ml": "6, 8 ലംബം. ദൂരം = √(36 + 64) = 10 km.",
+     "w": [
+      "",
+      "14 is the total walk, not the straight distance.",
+      "2 is 8 − 6; the paths are at a right angle.",
+      "12 is not right; use √(6² + 8²)."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Direction",
+     "q": "Meena faces west. She turns 90° anticlockwise. Which direction does she face now?",
+     "o": [
+      "South",
+      "North",
+      "East",
+      "West"
+     ],
+     "a": 0,
+     "e": "Anticlockwise from west goes to south.",
+     "ml": "പടിഞ്ഞാറ് നിന്ന് anticlockwise 90° = തെക്ക്.",
+     "w": [
+      "",
+      "North is a 90° clockwise turn from west.",
+      "East needs a 180° turn.",
+      "She has turned, so she is not facing west."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Missing number",
+     "q": "Find the next number: 5, 11, 23, 47, ?",
+     "o": [
+      "95",
+      "94",
+      "96",
+      "93"
+     ],
+     "a": 0,
+     "e": "Each term = previous × 2 + 1. 47 × 2 + 1 = 95.",
+     "ml": "ഓരോന്നും × 2 + 1. 47 × 2 + 1 = 95.",
+     "w": [
+      "",
+      "94 is only 47 × 2; add 1.",
+      "96 adds 2 instead of 1.",
+      "93 subtracts 1 instead of adding."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Maths operations",
+     "q": "If P means '+', Q means '−', R means '×' and S means '÷', what is 18 S 3 R 4 P 6 Q 5?",
+     "o": [
+      "25",
+      "23",
+      "27",
+      "21"
+     ],
+     "a": 0,
+     "e": "It becomes 18 ÷ 3 × 4 + 6 − 5. 18 ÷ 3 = 6, 6 × 4 = 24. Then 24 + 6 − 5 = 25.",
+     "ml": "18 ÷ 3 × 4 + 6 − 5 = 24 + 6 − 5 = 25.",
+     "w": [
+      "",
+      "You subtracted 6 and added 5 by mistake.",
+      "You added 5 instead of subtracting it.",
+      "You forgot to add 6."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "t": "Odd one out",
+     "q": "Find the odd one out: 27, 64, 125, 150",
+     "o": [
+      "150",
+      "27",
+      "64",
+      "125"
+     ],
+     "a": 0,
+     "e": "27 = 3³, 64 = 4³, 125 = 5³. 150 is not a cube.",
+     "ml": "27, 64, 125 ക്യൂബുകൾ; 150 അല്ല.",
+     "w": [
+      "",
+      "27 is 3 × 3 × 3, a cube.",
+      "64 is 4 × 4 × 4, a cube.",
+      "125 is 5 × 5 × 5, a cube."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "She speaks English ______.",
+     "o": [
+      "fluently",
+      "fluent",
+      "fluency",
+      "more fluent"
+     ],
+     "a": 0,
+     "e": "'Speaks' is a verb. A verb is described by an adverb: 'fluently'.",
+     "ml": "Verb-നെ വിശദീകരിക്കാൻ adverb: fluently.",
+     "w": [
+      "",
+      "'Fluent' is an adjective.",
+      "'Fluency' is a noun.",
+      "No comparison is made here."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "The soup tastes ______.",
+     "o": [
+      "good",
+      "well",
+      "goodly",
+      "best"
+     ],
+     "a": 0,
+     "e": "'Tastes' is a linking verb here, so we use an adjective: 'good'.",
+     "ml": "taste-ന് ശേഷം adjective: good.",
+     "w": [
+      "",
+      "'Well' is an adverb; after 'tastes' we need an adjective.",
+      "'Goodly' means large; it does not fit.",
+      "'Best' needs 'the' and a comparison."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Error spotting",
+     "q": "Find the part with the error: (A) He hardly / (B) never comes / (C) to class on time. / (D) No error",
+     "o": [
+      "He hardly",
+      "never comes",
+      "to class on time.",
+      "No error"
+     ],
+     "a": 1,
+     "e": "'Hardly' is already negative. 'Hardly never' is a double negative. Say 'hardly ever comes'.",
+     "ml": "'hardly' തന്നെ negative. 'hardly ever' വേണം.",
+     "w": [
+      "'He hardly' is correct.",
+      "",
+      "'to class on time' is correct.",
+      "There is an error: 'never' should be 'ever'."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "Pick the adverb in the sentence: 'She quickly finished her work.'",
+     "o": [
+      "quickly",
+      "finished",
+      "work",
+      "her"
+     ],
+     "a": 0,
+     "e": "'Quickly' tells how she finished. It describes the verb, so it is an adverb.",
+     "ml": "'quickly' എങ്ങനെ എന്ന് പറയുന്നു: adverb.",
+     "w": [
+      "",
+      "'Finished' is the verb.",
+      "'Work' is a noun.",
+      "'Her' is a pronoun."
+     ]
+    },
+    {
+     "s": "English",
+     "t": "Fill in the blanks",
+     "q": "Between you and ______, he is wrong.",
+     "o": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "a": 0,
+     "e": "'Between' is a preposition. After a preposition we use the object pronoun: 'me'.",
+     "ml": "Preposition-ന് ശേഷം object pronoun: me.",
+     "w": [
+      "",
+      "'I' is a subject pronoun.",
+      "'Myself' is used when the subject is also 'I'.",
+      "'Mine' shows possession."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who founded the Vijayanagara Empire in 1336?",
+     "o": [
+      "Harihara and Bukka",
+      "Krishnadeva Raya",
+      "Alauddin Hasan",
+      "Devaraya II"
+     ],
+     "a": 0,
+     "e": "Harihara I and Bukka Raya of the Sangama dynasty founded it in 1336.",
+     "ml": "വിജയനഗരം സ്ഥാപിച്ചത് ഹരിഹരനും ബുക്കനും (1336).",
+     "w": [
+      "",
+      "Krishnadeva Raya was its greatest king, later.",
+      "Alauddin Hasan founded the Bahmani kingdom.",
+      "Devaraya II was a later king."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who wrote the 'Ramcharitmanas'?",
+     "o": [
+      "Tulsidas",
+      "Surdas",
+      "Kabir",
+      "Mirabai"
+     ],
+     "a": 0,
+     "e": "Tulsidas wrote the Ramcharitmanas in Awadhi.",
+     "ml": "രാമചരിതമാനസം എഴുതിയത് തുളസീദാസ്.",
+     "w": [
+      "",
+      "Surdas wrote Sur Sagar about Krishna.",
+      "Kabir wrote dohas.",
+      "Mirabai wrote songs to Krishna."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Which Europeans were the first to reach India by sea?",
+     "o": [
+      "Portuguese",
+      "Dutch",
+      "British",
+      "French"
+     ],
+     "a": 0,
+     "e": "Vasco da Gama of Portugal reached Calicut in 1498.",
+     "ml": "കടൽ വഴി ആദ്യം വന്നത് പോർച്ചുഗീസുകാർ, 1498-ൽ കോഴിക്കോട്.",
+     "w": [
+      "",
+      "The Dutch came about a century later.",
+      "The British came after the Portuguese.",
+      "The French came last."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who defeated the Marathas in the Third Battle of Panipat (1761)?",
+     "o": [
+      "Ahmad Shah Abdali",
+      "Nadir Shah",
+      "Babur",
+      "Timur"
+     ],
+     "a": 0,
+     "e": "Ahmad Shah Abdali of Afghanistan defeated the Marathas at Panipat in 1761.",
+     "ml": "1761-ൽ പാനിപ്പത്തിൽ മറാത്തകളെ തോൽപ്പിച്ചത് അഹ്മദ് ഷാ അബ്ദാലി.",
+     "w": [
+      "",
+      "Nadir Shah invaded Delhi in 1739.",
+      "Babur won the First Battle of Panipat (1526).",
+      "Timur invaded Delhi in 1398."
+     ]
+    },
+    {
+     "s": "GA",
+     "t": "History",
+     "q": "Who built the Red Fort in Delhi?",
+     "o": [
+      "Shah Jahan",
+      "Akbar",
+      "Humayun",
+      "Aurangzeb"
+     ],
+     "a": 0,
+     "e": "Shah Jahan built the Red Fort in his new city Shahjahanabad.",
+     "ml": "ചെങ്കോട്ട പണിതത് ഷാജഹാൻ.",
+     "w": [
+      "",
+      "Akbar built the Agra Fort.",
+      "Humayun's tomb is in Delhi, but he did not build the Red Fort.",
+      "Aurangzeb built the Moti Masjid inside it."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "title": "Daily mock (this week's classes)",

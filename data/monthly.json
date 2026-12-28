@@ -1,136 +1,11 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 26 Dec)",
+   "name": "December 2026 (till 28 Dec)",
    "items": [
-    {
-     "cat": "Science",
-     "title": "RAPP-8 reaches first criticality",
-     "text": "Rawatbhata, Rajasthan. India's 4th home-made 700 MW reactor."
-    },
-    {
-     "cat": "States",
-     "title": "Northeast's first astro-tourism observatory",
-     "text": "Anini, Dibang Valley, Arunachal Pradesh."
-    },
-    {
-     "cat": "States",
-     "title": "India's first CJI museum",
-     "text": "O.P. Jindal Global University, Sonipat, Haryana."
-    },
-    {
-     "cat": "International",
-     "title": "India chairs Kimberley Process 2026",
-     "text": "Third time (2008, 2019, 2026). Theme: 3Cs."
-    },
-    {
-     "cat": "Banking",
-     "title": "RBI: ATM charge cap ₹23",
-     "text": "Daily minimum CRR cut from 99% to 90% from 1 December."
-    },
-    {
-     "cat": "Economy",
-     "title": "IIP grew 13.2% in October",
-     "text": "Manufacturing 14.3%."
-    },
-    {
-     "cat": "Sports",
-     "title": "Italy win 4th straight Davis Cup",
-     "text": "Beat Spain in Bologna."
-    },
-    {
-     "cat": "Polity",
-     "title": "Lok Sabha passes 132nd Amendment Bill",
-     "text": "363 for, 166 against. Delimitation and 33% women's reservation."
-    },
-    {
-     "cat": "Appointments",
-     "title": "Jagannath Nayak: DRDO Chairperson",
-     "text": "Earlier DG (Missiles and Strategic Systems)."
-    },
-    {
-     "cat": "States",
-     "title": "Manisha Patankar-Mhaiskar: Maharashtra Chief Secretary",
-     "text": "Second woman CS of Maharashtra."
-    },
-    {
-     "cat": "States",
-     "title": "27th Hornbill Festival",
-     "text": "Opened by President Murmu at Kisama, Nagaland."
-    },
-    {
-     "cat": "Economy",
-     "title": "GST Nov 2026: ₹2.16 lakh crore",
-     "text": "Up 27.2%."
-    },
-    {
-     "cat": "International",
-     "title": "Oxford Word of the Year: Slopaganda",
-     "text": "2025: Rage Bait."
-    },
-    {
-     "cat": "Reports",
-     "title": "India in high human development group",
-     "text": "HDI 0.700 (UNDP HDR 2026), first time."
-    },
-    {
-     "cat": "Awards",
-     "title": "K. VijayRaghavan: Royal Society Foreign Secretary",
-     "text": "First Indian in this post."
-    },
-    {
-     "cat": "States",
-     "title": "Asom Diwas, 2 December",
-     "text": "Remembers Sukapha, founder of the Ahom kingdom."
-    },
-    {
-     "cat": "States",
-     "title": "First Toda embroidery cluster",
-     "text": "Nilgiris, Tamil Nadu."
-    },
-    {
-     "cat": "Defence",
-     "title": "Navy Day, 4 December",
-     "text": "Operation Trident (1971). Theme: Surakshit Sagar, Samriddh Bharat."
-    },
-    {
-     "cat": "Polity",
-     "title": "Parliament passes 132nd Amendment",
-     "text": "Delimitation and women's reservation; passed 3 December."
-    },
-    {
-     "cat": "States",
-     "title": "Vizhinjam: fastest port to 1 million TEUs",
-     "text": "Kerala; in ten months."
-    },
-    {
-     "cat": "Sports",
-     "title": "Gagan Narang: IOA President",
-     "text": "First Olympic medallist to head the IOA."
-    },
-    {
-     "cat": "Culture",
-     "title": "Henna on UNESCO list",
-     "text": "India's total is now 17."
-    },
-    {
-     "cat": "States",
-     "title": "Tamil Nadu: Gold at IITF 2026",
-     "text": "Kerala Silver, MP Bronze."
-    },
-    {
-     "cat": "Banking",
-     "title": "RBI repo rate 6.00%",
-     "text": "Raised by 50 bps on 4 Dec; GDP forecast 7.5%."
-    },
-    {
-     "cat": "Science",
-     "title": "NVS-03 operational",
-     "text": "Restores NavIC (3 Dec)."
-    },
     {
      "cat": "Environment",
      "title": "Project Cheetah: 4 years",
@@ -315,6 +190,50 @@
      "text": "The Appointments Committee of the Cabinet named Tarun Chhabra, former Nokia India Country Head, as Chairman and Managing Director of BSNL for three years from 1 January 2027. He is the first private-sector executive to hold the post.",
      "gk": "BSNL (Bharat Sanchar Nigam Limited) was formed on 1 October 2000.",
      "ml": "നോക്കിയ ഇന്ത്യ മുൻ മേധാവി തരുൺ ഛബ്ര BSNL CMD (2027 ജനുവരി 1 മുതൽ, മൂന്ന് വർഷം). സ്വകാര്യ മേഖലയിൽ നിന്ന് ആദ്യം."
+    },
+    {
+     "cat": "International",
+     "title": "India–Qatar agreement on transfer of prisoners comes into force",
+     "text": "An India–Qatar agreement on the transfer of sentenced prisoners came into force. A prisoner can be sent to serve the rest of the sentence in his home country if he agrees, both governments approve, and at least 6 months of the sentence are left. Prisoners on death row are not covered.",
+     "gk": "Qatar's capital is Doha. Its currency is the Qatari riyal.",
+     "ml": "ഇന്ത്യ–ഖത്തർ തടവുകാരെ കൈമാറുന്ന കരാർ നിലവിൽ വന്നു. തടവുകാരന്റെ സമ്മതം വേണം, ശിക്ഷയിൽ കുറഞ്ഞത് ആറ് മാസം ബാക്കി വേണം."
+    },
+    {
+     "cat": "States",
+     "title": "GI tags for Bihar's Bathua mango and Malbhog rice",
+     "text": "Bathua mango of Samastipur and Malbhog rice of Bhagalpur and Banka, both from Bihar, got GI tags on 24 December 2026. Bihar Agricultural University, Sabour, helped with the applications.",
+     "gk": "A GI tag is given under the Geographical Indications of Goods Act, 1999. India's first GI product was Darjeeling tea.",
+     "ml": "ബിഹാറിലെ സമസ്തിപൂരിന്റെ ബത്തുവ മാമ്പഴത്തിനും ഭാഗൽപൂർ, ബാങ്ക ജില്ലകളിലെ മാൽഭോഗ് അരിക്കും ജി ഐ ടാഗ്.",
+     "state": "Bihar"
+    },
+    {
+     "cat": "Schemes",
+     "title": "50 more days of work in drought-hit areas of five states",
+     "text": "The government gave 50 extra days of guaranteed work under Viksit Bharat-G RAM G in drought-hit areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. Families there can now get 175 days of work in 2026-27.",
+     "ml": "വരൾച്ചയുള്ള അഞ്ച് സംസ്ഥാനങ്ങളിൽ തൊഴിലുറപ്പിൽ അമ്പത് ദിവസം കൂടി. ആകെ നൂറ്റിയെഴുപത്തിയഞ്ച് ദിവസം."
+    },
+    {
+     "cat": "Awards",
+     "title": "22 children get the Pradhan Mantri Rashtriya Bal Puraskar 2026",
+     "text": "President Droupadi Murmu gave the Pradhan Mantri Rashtriya Bal Puraskar 2026 to 22 children at Vigyan Bhawan, New Delhi, on 26 December. It is for children aged 5 to 18 in six fields, such as bravery, sports, science and social service.",
+     "gk": "26 December is Veer Bal Diwas, in memory of the sons of Guru Gobind Singh.",
+     "ml": "ഇരുപത്തിരണ്ട് കുട്ടികൾക്ക് പ്രധാനമന്ത്രി രാഷ്ട്രീയ ബാൽ പുരസ്കാരം. ഡിസംബർ ഇരുപത്തിയാറിന് രാഷ്ട്രപതി ദ്രൗപദി മുർമു നൽകി."
+    },
+    {
+     "cat": "Defence",
+     "title": "CRPF centre at Neemuch renamed after Lachit Borphukan",
+     "text": "The CRPF Group Centre at Neemuch in Madhya Pradesh was renamed Veer Lachit Borphukan Group Centre. Amit Shah unveiled a statue of the Ahom general there. The CRPF was formed at Neemuch in 1939.",
+     "gk": "Lachit Borphukan led the Ahoms to defeat the Mughals in the Battle of Saraighat (1671). Lachit Divas is on 24 November.",
+     "ml": "മധ്യപ്രദേശിലെ നീമുച്ചിലെ CRPF കേന്ദ്രത്തിന് ലചിത് ബോർഫുകന്റെ പേര്. CRPF രൂപീകരിച്ചത് നീമുച്ചിൽ, 1939-ൽ.",
+     "state": "Madhya Pradesh"
+    },
+    {
+     "cat": "Science",
+     "title": "Gaganyaan: crew module float system tested in Thiruvananthapuram",
+     "text": "ISRO tested the Crew Module Uprighting System on 18 December 2026 at the Liquid Propulsion Systems Centre (LPSC), Thiruvananthapuram. It keeps the Gaganyaan crew module upright and floating after it lands in the sea. Three 400-litre floats were filled with air at the same time.",
+     "gk": "VSSC, ISRO's rocket centre, is also in Thiruvananthapuram.",
+     "ml": "ഗഗൻയാൻ ക്രൂ മൊഡ്യൂൾ കടലിൽ നേരെ പൊങ്ങിക്കിടക്കാനുള്ള സംവിധാനം തിരുവനന്തപുരത്തെ LPSC-യിൽ പരീക്ഷിച്ചു.",
+     "state": "Kerala"
     }
    ],
    "quiz": [
@@ -697,6 +616,82 @@
       "He was an earlier BSNL chief.",
       "He is a scientist, not the BSNL chief."
      ]
+    },
+    {
+     "q": "Bathua mango, which got a GI tag in December 2026, is from which state?",
+     "o": [
+      "Bihar",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Odisha"
+     ],
+     "a": 0,
+     "e": "Bathua mango is from Samastipur, Bihar. Malbhog rice of Bhagalpur and Banka also got a GI tag.",
+     "t": "Current affairs",
+     "ml": "ബത്തുവ മാമ്പഴം ബിഹാറിലെ സമസ്തിപൂരിൽ നിന്ന്.",
+     "w": [
+      "",
+      "Uttar Pradesh is famous for Dasheri mango, not Bathua.",
+      "West Bengal has Himsagar mango.",
+      "Odisha is not correct."
+     ]
+    },
+    {
+     "q": "In drought-hit areas of five states, how many days of guaranteed work can families now get in 2026-27?",
+     "o": [
+      "175",
+      "150",
+      "125",
+      "200"
+     ],
+     "a": 0,
+     "e": "50 extra days were added, so the total is 175 days.",
+     "t": "Current affairs",
+     "ml": "അമ്പത് ദിവസം കൂടി; ആകെ 175.",
+     "w": [
+      "",
+      "150 was an older extra limit.",
+      "125 is the normal limit; 50 more were added.",
+      "200 is too many."
+     ]
+    },
+    {
+     "q": "The CRPF Group Centre at Neemuch was renamed after which hero?",
+     "o": [
+      "Lachit Borphukan",
+      "Rani Gaidinliu",
+      "Birsa Munda",
+      "Tanaji Malusare"
+     ],
+     "a": 0,
+     "e": "It is now the Veer Lachit Borphukan Group Centre. Lachit won the Battle of Saraighat (1671).",
+     "t": "Current affairs",
+     "ml": "ലചിത് ബോർഫുകൻ.",
+     "w": [
+      "",
+      "Rani Gaidinliu was a Naga leader.",
+      "Birsa Munda was a tribal leader of Jharkhand.",
+      "Tanaji was a Maratha general."
+     ]
+    },
+    {
+     "q": "The Gaganyaan Crew Module Uprighting System was tested at LPSC in which city?",
+     "o": [
+      "Thiruvananthapuram",
+      "Bengaluru",
+      "Sriharikota",
+      "Mahendragiri"
+     ],
+     "a": 0,
+     "e": "The test was at the Liquid Propulsion Systems Centre, Thiruvananthapuram, Kerala.",
+     "t": "Current affairs",
+     "ml": "തിരുവനന്തപുരത്തെ LPSC-യിൽ.",
+     "w": [
+      "",
+      "Bengaluru has ISRO's headquarters.",
+      "Sriharikota is the launch centre.",
+      "Mahendragiri has an engine test centre, but this test was in Thiruvananthapuram."
+     ]
     }
    ],
    "sources": [
@@ -823,6 +818,14 @@
     {
      "name": "BankExamsToday, Current Affairs One-Liner 24th & 25th December 2026",
      "url": "https://currentaffairs.bankexamstoday.com/2026/12/current-affairs-one-liner-24th-25th.html"
+    },
+    {
+     "name": "AffairsCloud, Current Affairs 26 December 2026",
+     "url": "https://affairscloud.com/current-affairs-26-december-2026/"
+    },
+    {
+     "name": "Shishya, Current affairs 27 December 2026",
+     "url": "https://shishya.in/current-affairs/2026-12-27"
     }
    ],
    "videos": [
