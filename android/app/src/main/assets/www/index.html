@@ -963,6 +963,7 @@ function answer(i){
   $('next').onclick=()=>{qi++;drawQ()};$('next').focus();
   $('sayE').onclick=()=>speak('The answer is '+q.o[q.a]+'. '+q.e);
   if(st.rd&&st.rd.listen)speak((i===-1?'':ok?'Correct. ':'Not this time. ')+'The answer is '+q.o[q.a]+'. '+q.e);
+  if(!ok&&i!==-1)try{whyAsk(q)}catch(e){}
 }
 function studyMark(on){window._qOn=!!on;try{if(window.AndroidApp&&AndroidApp.setStudying)AndroidApp.setStudying(on?Date.now()+15*60000:0)}catch(e){}}
 function drawEnd(){studyMark(0);
@@ -1583,6 +1584,35 @@ function fmPlay(){if(!fm||!fm.pausedAt)return;const d=Date.now()-fm.pausedAt;fm.
   if(fmIsP()){if(!c){c=document.createElement('div');c.id='smCover';c.setAttribute('role','dialog');c.setAttribute('aria-label','Mock paused');b.appendChild(c)}
     const m=Math.round((fm.pausedMs||0)/60000);c.innerHTML=`<div class="panel" style="max-width:440px;margin:0 auto;text-align:center"><h2>Mock paused</h2><p>The clock has stopped with <b style="white-space:nowrap">${(()=>{const L=Math.max(0,Math.round(((fm.secOn&&fm.secEnd?fm.secEnd:fm.end)-fm.pausedAt)/1000));return Math.floor(L/60)+' min '+String(L%60).padStart(2,'0')+' s'})()}</b> left. The questions are hidden until you come back.</p><p class="small">In the real exam hall you cannot pause, so try to finish without it.${m?' Paused so far: '+m+' min.':''}</p><button class="btn" type="button" id="smPlay">▶ Resume mock</button></div>`;$('smPlay').onclick=fmPlay}
   else if(c)c.remove()}catch(e){}return r}}
+/* ---------- Why did I get it wrong? (Amal, 29 Dec 2026): one tap after a wrong answer. With dyslexia many mistakes
+   come from misreading or rushing, not from not knowing; the weekly count shows which it is. ---------- */
+const WHYC=[['know',"I didn't know it"],['read','I read the question wrong'],['fast','I tapped too fast']];
+function whyWeek(){const W=st.why||{},from=new Date(Date.now()-6*864e5).toISOString().slice(0,10),c={know:0,read:0,fast:0};Object.keys(W).forEach(d=>{if(d>=from)['know','read','fast'].forEach(k=>c[k]+=W[d][k]||0)});return c}
+function whyTip(c){const n=c.know+c.read+c.fast;if(n<5)return '';const slip=c.read+c.fast;
+  return slip>c.know?`<p class="small" style="margin:6px 0 0"><b>This week ${slip} of your ${n} mistakes were reading or rushing, not knowledge.</b> Slow down: read the question twice and find words like NOT, EXCEPT or odd one out before you tap.</p>`:`<p class="small" style="margin:6px 0 0">This week most mistakes (${c.know} of ${n}) were things you did not know yet. "Fix my mistakes" brings them back so you learn them.</p>`}
+function whyAsk(q){const a=$('after');if(!a||$('whyBox'))return;const d=document.createElement('div');d.id='whyBox';d.className='note';d.style.cssText='margin-top:10px;border-left:4px solid #7c3aed';
+  d.innerHTML=`<b>Why did this go wrong?</b> <span class="small">(one tap)</span><div class="row" style="justify-content:flex-start;gap:8px;margin-top:8px;flex-wrap:wrap">${WHYC.map(w=>`<button type="button" class="chip" data-why="${w[0]}">${w[1]}</button>`).join('')}</div><div id="whyOut"></div>`;
+  a.appendChild(d);d.querySelectorAll('[data-why]').forEach(b=>b.onclick=()=>{st.why=st.why||{};const D=st.why[dkey]||(st.why[dkey]={});D[b.dataset.why]=(D[b.dataset.why]||0)+1;
+   const ks=Object.keys(st.why).sort();while(ks.length>60)delete st.why[ks.shift()];save();
+   d.querySelectorAll('[data-why]').forEach(x=>{x.disabled=true;x.setAttribute('aria-pressed',String(x===b))});
+   const c=whyWeek();$('whyOut').innerHTML=`<p class="small" style="margin:8px 0 0">Last 7 days: didn't know ${c.know} · read wrong ${c.read} · too fast ${c.fast}</p>`+whyTip(c)})}
+/* ---------- Real exam mode (Amal, 29 Dec 2026): like the exam hall. Full screen, no Pause, no Close.
+   Answers are saved on the device after every tap. If the power or the phone goes off, the clock stops
+   and starts again from the same time when the mock is opened. ---------- */
+function reOn(){return !!(st.set&&st.set.realExam)}
+function reFull(on){try{const d=document;if(on){if(!d.fullscreenElement&&d.documentElement.requestFullscreen)d.documentElement.requestFullscreen().catch(()=>{})}else if(d.fullscreenElement&&d.exitFullscreen)d.exitFullscreen().catch(()=>{})}catch(e){}}
+{const _reD=fmDraw;fmDraw=function(){const r=_reD.apply(this,arguments);try{if(fm&&fm.real){['smPause','smClose'].forEach(id=>{const x=$(id);if(x)x.hidden=true});
+  const t=document.querySelector('#simBox .simTop');if(t&&!$('reTag')){const g=document.createElement('span');g.id='reTag';g.textContent='Real exam mode';g.style.cssText='margin-left:8px;font-weight:700;font-size:.85rem';t.appendChild(g)}
+  fm.lastTick=Date.now()}}catch(e){}return r}}
+{const _reT=fmTimer;fmTimer=function(){try{if(fm&&fm.real&&!fm.pausedAt){fm.lastTick=Date.now();if(!fm._sv||Date.now()-fm._sv>5000){fm._sv=Date.now();save()}}}catch(e){}return _reT.apply(this,arguments)}}
+{const _reS=fmStart;fmStart=function(){const was=!!st.fmRun;const r=_reS.apply(this,arguments);try{if(!was&&fm&&reOn()){fm.real=true;fm.lastTick=Date.now();st.fmRun=fm;save();reFull(true);fmDraw()}}catch(e){}return r}}
+{const _reR=fmResume;fmResume=function(){try{const f=st.fmRun;if(f&&f.real&&f.end&&f.lastTick){const gap=Date.now()-f.lastTick;if(gap>15000){['end','secEnd','sessStart'].forEach(k=>{if(f[k])f[k]+=gap});f.lastTick=Date.now();save()}}}catch(e){}
+  const r=_reR.apply(this,arguments);try{if(fm&&fm.real)reFull(true)}catch(e){}return r}}
+{const _reF=fmFinish;fmFinish=function(){const r=_reF.apply(this,arguments);reFull(false);return r}}
+function reBox(){return `<div class="panel" id="reBox" style="margin-top:18px;border-top:4px solid #1e3a8a"><h2>Real exam mode</h2>
+  <label class="chip" style="cursor:pointer;white-space:normal;text-align:left"><input type="checkbox" id="reChk" ${reOn()?'checked':''}> Take full mocks like the exam hall: full screen, no Pause and no Close button.</label>
+  <p class="small" style="margin-top:8px">Your answers are saved on this phone or PC after every tap, so no internet is needed during the mock. If the power goes, the clock stops. When you open the mock again, it carries on from the same time. Before you start: sit at a table, keep your phone away, and do not get up till the session ends.</p></div>`}
+{const _reE=drawExam;drawExam=function(){const r=_reE.apply(this,arguments);try{const el=$('examBody');if(el&&!$('reBox')){el.insertAdjacentHTML('afterbegin',reBox());$('reChk').onchange=e=>{st.set=st.set||{};st.set.realExam=e.target.checked;save()}}}catch(e){}return r}}
 /* ---------- No repeats (Amal, 23 Dec 2026): a question already shown should not come back in mocks and tests ----------
    Every question shown is remembered by its text. Mocks, sectional mocks, practice and boosters pick questions never shown first,
    then the ones shown longest ago. Class questions stay in class tests, evening tests and weekly tests only. Duplicate texts across files count once.
