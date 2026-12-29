@@ -4256,6 +4256,8 @@ refreshAll();
 .lkMain .actCol,.lkMain .tick,.lkMain .btn{align-self:flex-start}
 .lkMain .btn{background:var(--lkBtnBg,#fff);color:var(--lkBtnInk,#1d4ed8)}
 .lkMain .otherDev,.lkMain .small{color:inherit}
+.lkMk{grid-column:1/-1;background:#fef3c7;color:#78350f;border:2px solid #f59e0b;border-radius:22px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.lkMk .lkTag{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em}.lkMk p{margin:4px 0 0;max-width:60ch}.lkMk .lkGo{background:#92400e;color:#fff}
 .lkSteps{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 16px 6px}
 .lkSteps .lkHd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:4px}
 .lkSteps .lkHd b{font-size:1.05rem}.lkSteps .lkHd span{color:var(--soft);font-size:.85rem;font-weight:600}
@@ -4338,7 +4340,9 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
    return '<div class="lkRow '+c+'"><span class="lkRail"><span class="lkDot">'+(x.done?TICK:x===cur?PLAY:(document.documentElement.classList.contains('lkRoad')?LOCK:''))+'</span><span class="lkLine"></span></span><span class="lkT"><b>'+E(x.l.title)+'</b><span>'+E(TNAME[x.l.t]||'')+(x.done?' · done':x===cur?' · now':'')+'</span></span></div>'}).join('');
   if(R.block){try{rows='<ul class="plan" style="margin:0">'+revRows(R.block)+'</ul>'}catch(e){rows=''}}
   if(main.indexOf('data-lk="walk"')<0)main=main.replace(/<\/div>$/,'<button type="button" class="lkAlt" data-lk="walk">🎤 Walking? Walk quiz by voice</button></div>');
-  hero.innerHTML=main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
+  var mk=[];try{mk=(typeof mkDue==='function')?mkDue():[]}catch(e){mk=[]}
+  var mkBox=mk.length?'<div class="lkMk"><div><span class="lkTag">FIRST, FIX YOUR MISTAKES</span><p><b>'+Math.min(mk.length,15)+' questions you got wrong before.</b> Do them again and read each answer. About '+Math.max(3,Math.min(mk.length,15))+' minutes. Fixing old mistakes is what makes your mock marks go up.</p></div><button type="button" class="lkGo" data-px="mkdue">Fix my mistakes</button></div>':'';
+  hero.innerHTML=mkBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
   fold(t);
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
   lk.innerHTML='<b>App look:</b>'+Object.keys(LOOKS).map(function(k){return '<button type="button" data-look="'+k+'" aria-pressed="'+(k===look())+'">'+LOOKS[k]+'</button>'}).join('');
