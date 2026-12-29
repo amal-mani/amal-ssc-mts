@@ -1603,6 +1603,16 @@ function weakTopic(){const tw=st.tw||{},from=new Date(Date.now()-6*864e5).toISOS
   let best=null;Object.entries(agg).forEach(([k,x])=>{const [sb,t]=k.split('|');if(!t||t==='Mixed'||x.a<4)return;const acc=x.c/x.a;if(acc>=0.6)return;
     if(!best||acc<best.acc||(acc===best.acc&&x.a>best.a))best={s:sb,t,a:x.a,c:x.c,acc}});return best}
 window.__weak={get:()=>{try{return weakTopic()}catch(e){return null}},start:()=>{try{const w=weakTopic();if(!w)return;const qs=bpPick(w.s==='CA'?'GA':w.s,w.t,10);if(!qs||!qs.length){alert('No questions for that topic yet.');return}goPractice();startQuiz(qs,true,{weak:w.t})}catch(e){}}};
+/* Weak topic → hear its class story again (Amal, 29 Dec 2026): the taught class that best fits the weak topic is put
+   at the top of the Audio Schedule and on the weak-topic box. Match by the topic's words in the class title; otherwise
+   the class of that subject with the lowest class-test score. */
+function weakLesson(w){try{if(!w)return null;const subj=w.s==='CA'?'GA':w.s,words=String(w.t).toLowerCase().split(/[^a-z]+/).filter(x=>x.length>3&&!['and','with','from'].includes(x));
+  const pool=SCHED.flatMap(d=>d.items.map(it=>it.l).filter(Boolean)).filter(l=>l.t===subj&&unlocked(l)&&TOP.lessons[l.id]&&TOP.lessons[l.id].story&&(st.course[l.id]||st.heard[l.id]));
+  if(!pool.length)return null;const byWord=pool.filter(l=>words.length&&words.every(x=>String(l.title).toLowerCase().includes(x.replace(/s$/,''))));
+  if(byWord.length)return byWord[0];const sc=l=>st.lq&&st.lq[l.id]!=null?+st.lq[l.id]:101;return pool.slice().sort((a,b)=>sc(a)-sc(b))[0]}catch(e){return null}}
+window.__weakL=()=>{try{const w=weakTopic(),l=weakLesson(w);return l?{id:l.id,title:l.title,t:w.t}:null}catch(e){return null}};
+{const _daW=drawAudio;drawAudio=function(){const r=_daW.apply(this,arguments);try{const box=$('auDays');const x=window.__weakL();const old=$('auWeak');if(old)old.remove();
+  if(box&&x)box.insertAdjacentHTML('beforebegin',`<div class="panel" id="auWeak" style="margin-bottom:14px;border-left:6px solid #7c3aed"><h2 style="font-size:1.05rem;margin:0 0 6px">🔁 Hear again: your weak topic</h2><p class="small" style="margin:0 0 10px">Your weak topic this week is <b>${esc(x.t)}</b>. Listen to this class story again: <b>${esc(x.title)}</b>.</p><button class="btn" style="padding:8px 14px" data-au="${esc(x.id)}">▶ Play again</button></div>`)}catch(e){}return r}}
 /* ---------- Real exam mode (Amal, 29 Dec 2026): like the exam hall. Full screen, no Pause, no Close.
    Answers are saved on the device after every tap. If the power or the phone goes off, the clock stops
    and starts again from the same time when the mock is opened. ---------- */
@@ -4393,7 +4403,7 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   var bd=(window.__app&&window.__app.dkey)||'';var bw=BW[bd];
   var bwBox=bw?'<div class="lkMk lkBw"><div><span class="lkTag">BOOST WEEK · '+E(bw[0]).toUpperCase()+'</span><p><b>Tonight, about 45 minutes:</b> 1) Fix my mistakes (15 min). 2) '+E(bw[1])+'</p><p class="small">Remember: Session 1 (Maths + Reasoning) only needs a pass. As PwD that is 20%, about 8 right answers out of 40. Session 2 (GA + English) decides your rank, and a wrong answer there costs 1 mark, so skip when unsure.</p></div><button type="button" class="lkGo" data-lk="tab:'+bw[2]+'">Open '+(bw[2]==='ca'?'Current affairs':bw[2]==='exam'?'Full mock':'Practice')+'</button></div>':'';
   var wk=window.__weak&&window.__weak.get();
-  var wkBox=wk?'<div class="lkMk lkWk"><div><span class="lkTag">YOUR WEAK TOPIC THIS WEEK</span><p><b>'+E(wk.t)+'</b>: '+wk.c+' right out of '+wk.a+' in the last 7 days. Do 10 questions on just this topic and read each answer.</p></div><button type="button" class="lkGo" data-lk="weak">Practise '+E(wk.t)+'</button></div>':'';
+  var wkBox=wk?'<div class="lkMk lkWk"><div><span class="lkTag">YOUR WEAK TOPIC THIS WEEK</span><p><b>'+E(wk.t)+'</b>: '+wk.c+' right out of '+wk.a+' in the last 7 days. Do 10 questions on just this topic and read each answer.</p></div><span style="display:flex;flex-direction:column;gap:8px">'+(function(){var x=window.__weakL&&window.__weakL();return x?'<button type="button" class="lkGo" data-au="'+E(x.id)+'">🔁 Hear the class again</button>':''})()+'<button type="button" class="lkGo" data-lk="weak">Practise '+E(wk.t)+'</button></span></div>':'';
   hero.innerHTML=mkBox+wkBox+bwBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
   fold(t);
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
