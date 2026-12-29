@@ -939,12 +939,14 @@ function drawQ(){
   if(!set.length){$('quiz').innerHTML='<p class="empty">No questions here yet. Great job!</p>';return}
   if(qi>=set.length)return drawEnd();
   studyMark(1);answered=false;const q=set[qi];
-  $('quiz').innerHTML=`<div class="qtop"><span>Question ${qi+1} of ${set.length} · ${SL(q.s)}</span><button class="speak" id="say">🔊 Read</button></div>
+  $('quiz').innerHTML=`<div class="qtop"><span>Question ${qi+1} of ${set.length} · ${SL(q.s)}</span><span class="row" style="gap:6px"><button class="speak" id="autoRd" aria-pressed="${!!(st.rd&&st.rd.listen)}">🎧 Auto read: ${st.rd&&st.rd.listen?'on':'off'}</button><button class="speak" id="say">🔊 Read</button></span></div>
   <p class="qtext">${esc(q.q)}</p>${q.img?`<div class="qimg">${q.img}</div>`:''}
   <div class="opts">${q.o.map((o,i)=>`<button class="opt" data-i="${i}"><span class="b">${'ABCD'[i]}</span><span>${q&&q.oh?o:esc(o)}</span></button>`).join('')}</div>
   <div id="after"></div>
   <div class="row" style="justify-content:flex-start;margin-top:16px"><button class="btn ghost" id="skip">I don't know, skip</button></div>`;
   $('say').onclick=()=>speak(q.q+'. Option A: '+q.o[0]+'. B: '+q.o[1]+'. C: '+q.o[2]+'. D: '+q.o[3]);
+  $('autoRd').onclick=()=>{st.rd=st.rd||{};st.rd.listen=!st.rd.listen;save();const b=$('autoRd');b.textContent='🎧 Auto read: '+(st.rd.listen?'on':'off');b.setAttribute('aria-pressed',String(st.rd.listen));if(st.rd.listen)$('say').click();else try{speechSynthesis.cancel()}catch(e){}};
+  if(st.rd&&st.rd.listen)setTimeout(()=>{const b=$('say');if(b&&!answered)b.click()},250);
   $('quiz').querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(+b.dataset.i));
   $('skip').onclick=()=>answer(-1);
 }
@@ -960,6 +962,7 @@ function answer(i){
   $('skip').outerHTML=`<button class="btn" id="next">${qi+1<set.length?'Next question':'See my score'}</button> <button class="speak" id="sayE">🔊 Read answer</button>`;
   $('next').onclick=()=>{qi++;drawQ()};$('next').focus();
   $('sayE').onclick=()=>speak('The answer is '+q.o[q.a]+'. '+q.e);
+  if(st.rd&&st.rd.listen)speak((i===-1?'':ok?'Correct. ':'Not this time. ')+'The answer is '+q.o[q.a]+'. '+q.e);
 }
 function studyMark(on){window._qOn=!!on;try{if(window.AndroidApp&&AndroidApp.setStudying)AndroidApp.setStudying(on?Date.now()+15*60000:0)}catch(e){}}
 function drawEnd(){studyMark(0);
@@ -2166,13 +2169,14 @@ function rdPanel(){const r=st.rd,opt=(k,v,l)=>`<option value="${v}" ${r[k]===v?'
     <label>Space between lines <select id="rdLs">${opt('ls','','Normal')}${opt('ls','ls1','More')}${opt('ls','ls2','Much more')}</select></label>
     <label>Background colour <select id="rdTint">${opt('tint','','None')}${opt('tint','cream','Warm cream')}${opt('tint','blue','Soft blue')}${opt('tint','green','Soft green')}</select></label></div>
    <div class="row" style="justify-content:flex-start;gap:14px;flex-wrap:wrap;margin-top:12px">
+    <label class="chip" style="cursor:pointer"><input type="checkbox" id="rdListen" ${r.listen?'checked':''}> Read every question and answer aloud for me</label>
     <label class="chip" style="cursor:pointer"><input type="checkbox" id="rdRu" ${r.ruler?'checked':''}> Reading ruler (a bar that follows your finger or mouse)</label>
     <label class="chip" style="cursor:pointer"><input type="checkbox" id="rdHl" ${r.hl?'checked':''}> Light up each word when the app reads aloud</label>
     <label class="chip" style="cursor:pointer"><input type="checkbox" id="rdSimple" ${r.simple?'checked':''}> Simple mode (only Today, Practice, Current affairs, Full mock, My day)</label></div>
    <p class="small" style="margin-top:10px">Text size: use the <b>A−</b> and <b>A+</b> buttons at the top.</p></div>`}
 function rdBind(){const u=()=>{save();rdApply()};if(!$('rdSet'))return;
   $('rdFontSel').onchange=e=>{st.rd.font=e.target.value;u()};$('rdLs').onchange=e=>{st.rd.ls=e.target.value;u()};$('rdTint').onchange=e=>{st.rd.tint=e.target.value;u()};
-  $('rdRu').onchange=e=>{st.rd.ruler=e.target.checked;u()};$('rdHl').onchange=e=>{st.rd.hl=e.target.checked;u()};$('rdSimple').onchange=e=>{st.rd.simple=e.target.checked;u()}}
+  $('rdRu').onchange=e=>{st.rd.ruler=e.target.checked;u()};if($('rdListen'))$('rdListen').onchange=e=>{st.rd.listen=e.target.checked;u()};$('rdHl').onchange=e=>{st.rd.hl=e.target.checked;u()};$('rdSimple').onchange=e=>{st.rd.simple=e.target.checked;u()}}
 
 /* ---------- 1. PwD exam rules + checklist (pwd.json, kept up to date every morning) ---------- */
 const PWD_DEF={updated:'2026-11-27',rules:[],checklist:[]};
