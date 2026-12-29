@@ -717,6 +717,4262 @@
       "2.5 is too high.",
       "1.8 is too low."
      ]
+    },
+    {
+     "q": "RAPP-8, which reached first criticality, is in which state?",
+     "o": [
+      "Rajasthan",
+      "Gujarat",
+      "Tamil Nadu",
+      "Maharashtra"
+     ],
+     "a": 0,
+     "e": "RAPP-8 is at Rawatbhata, Rajasthan.",
+     "t": "Current affairs",
+     "ml": "RAPP-8 രാജസ്ഥാനിലെ റാവത്ഭട്ടയിൽ.",
+     "w": [
+      "",
+      "Gujarat has Kakrapar.",
+      "Tamil Nadu has Kudankulam.",
+      "Maharashtra has Tarapur."
+     ]
+    },
+    {
+     "q": "The Northeast's first astro-tourism observatory opened at Anini in which state?",
+     "o": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Sikkim",
+      "Meghalaya"
+     ],
+     "a": 0,
+     "e": "Anini is in Dibang Valley, Arunachal Pradesh.",
+     "t": "Current affairs",
+     "ml": "അനിനി അരുണാചൽ പ്രദേശിൽ.",
+     "w": [
+      "",
+      "Assam is wrong.",
+      "Sikkim is wrong.",
+      "Meghalaya is wrong."
+     ]
+    },
+    {
+     "q": "Nagaland became a state on 1 December 1963. Its capital is:",
+     "o": [
+      "Kohima",
+      "Dimapur",
+      "Imphal",
+      "Aizawl"
+     ],
+     "a": 0,
+     "e": "Kohima is the capital. Nagaland was the 16th state.",
+     "t": "Current affairs",
+     "ml": "നാഗാലാൻഡ് തലസ്ഥാനം കൊഹിമ.",
+     "w": [
+      "",
+      "Dimapur is the biggest city.",
+      "Imphal is the capital of Manipur.",
+      "Aizawl is the capital of Mizoram."
+     ]
+    },
+    {
+     "q": "Who was the first Director-General of the BSF?",
+     "o": [
+      "K.F. Rustamji",
+      "Sam Manekshaw",
+      "K.P.S. Gill",
+      "Kiran Bedi"
+     ],
+     "a": 0,
+     "e": "K.F. Rustamji was the first DG when BSF was raised on 1 December 1965.",
+     "t": "Current affairs",
+     "ml": "BSF-ന്റെ ആദ്യ DG: കെ.എഫ്. റുസ്തംജി.",
+     "w": [
+      "",
+      "Manekshaw was an Army chief.",
+      "K.P.S. Gill was Punjab DGP.",
+      "Kiran Bedi was the first woman IPS officer."
+     ]
+    },
+    {
+     "q": "India's first museum on Chief Justices of India opened in which city?",
+     "o": [
+      "Sonipat",
+      "New Delhi",
+      "Bengaluru",
+      "Hyderabad"
+     ],
+     "a": 0,
+     "e": "It opened at O.P. Jindal Global University, Sonipat, Haryana.",
+     "t": "Current affairs",
+     "ml": "CJI മ്യൂസിയം സോണിപത്തിൽ.",
+     "w": [
+      "",
+      "New Delhi has the Supreme Court, not this museum.",
+      "Bengaluru is wrong.",
+      "Hyderabad is wrong."
+     ]
+    },
+    {
+     "q": "How many times has India chaired the Kimberley Process, including 2026?",
+     "o": [
+      "Three",
+      "Once",
+      "Twice",
+      "Four"
+     ],
+     "a": 0,
+     "e": "India chaired it in 2008, 2019 and 2026.",
+     "t": "Current affairs",
+     "ml": "മൂന്നാം തവണ: 2008, 2019, 2026.",
+     "w": [
+      "",
+      "2026 is not the first time.",
+      "2026 makes it three.",
+      "Four is too many."
+     ]
+    },
+    {
+     "q": "RBI capped the ATM charge after free withdrawals at:",
+     "o": [
+      "₹23",
+      "₹21",
+      "₹25",
+      "₹20"
+     ],
+     "a": 0,
+     "e": "The new cap is ₹23 per transaction.",
+     "t": "Current affairs",
+     "ml": "ATM നിരക്ക് പരമാവധി ₹23.",
+     "w": [
+      "",
+      "₹21 is not right.",
+      "₹25 is not right.",
+      "₹20 is not right."
+     ]
+    },
+    {
+     "q": "India's IIP (factory output) growth in October 2026 was:",
+     "o": [
+      "13.2%",
+      "7.9%",
+      "6.7%",
+      "14.3%"
+     ],
+     "a": 0,
+     "e": "IIP grew 13.2%. Manufacturing grew 14.3%.",
+     "t": "Current affairs",
+     "ml": "ഒക്ടോബർ IIP 13.2%.",
+     "w": [
+      "",
+      "7.9% is Q2 GDP growth.",
+      "6.7% was September's IIP.",
+      "14.3% is manufacturing only."
+     ]
+    },
+    {
+     "q": "Which country won the Davis Cup 2026, its fourth title in a row?",
+     "o": [
+      "Italy",
+      "Spain",
+      "USA",
+      "Australia"
+     ],
+     "a": 0,
+     "e": "Italy beat Spain in Bologna.",
+     "t": "Current affairs",
+     "ml": "ഡേവിസ് കപ്പ് 2026: ഇറ്റലി.",
+     "w": [
+      "",
+      "Spain lost the final.",
+      "The USA last did this in 1968–72.",
+      "Australia is wrong."
+     ]
+    },
+    {
+     "q": "The India Internet Governance Forum 2026 was held at:",
+     "o": [
+      "IIT Madras",
+      "IIT Bombay",
+      "IISc Bengaluru",
+      "IIT Delhi"
+     ],
+     "a": 0,
+     "e": "The sixth IIGF was held at IIT Madras, Chennai.",
+     "t": "Current affairs",
+     "ml": "IIGF 2026: ഐഐടി മദ്രാസ്.",
+     "w": [
+      "",
+      "IIT Bombay is wrong.",
+      "IISc is wrong.",
+      "IIT Delhi is wrong."
+     ]
+    },
+    {
+     "q": "Who was appointed DRDO Chairperson on 1 December 2026?",
+     "o": [
+      "Jagannath Nayak",
+      "Samir V. Kamat",
+      "Rajesh Kumar Singh",
+      "G. Satheesh Reddy"
+     ],
+     "a": 0,
+     "e": "Jagannath Nayak, earlier DG (Missiles and Strategic Systems), is the new Chairperson.",
+     "t": "Current affairs",
+     "ml": "DRDO ചെയർപേഴ്സൺ: ജഗന്നാഥ് നായക്.",
+     "w": [
+      "",
+      "Kamat's term ended in May 2026.",
+      "Rajesh Kumar Singh is Defence Secretary.",
+      "Satheesh Reddy was an earlier chief."
+     ]
+    },
+    {
+     "q": "Manisha Patankar-Mhaiskar became the Chief Secretary of which state?",
+     "o": [
+      "Maharashtra",
+      "Karnataka",
+      "Gujarat",
+      "Goa"
+     ],
+     "a": 0,
+     "e": "She is Maharashtra's second woman Chief Secretary.",
+     "t": "Current affairs",
+     "ml": "മഹാരാഷ്ട്ര ചീഫ് സെക്രട്ടറി.",
+     "w": [
+      "",
+      "Karnataka is wrong.",
+      "Gujarat is wrong.",
+      "Goa is wrong."
+     ]
+    },
+    {
+     "q": "The 27th Hornbill Festival was opened at Kisama by:",
+     "o": [
+      "President Droupadi Murmu",
+      "PM Narendra Modi",
+      "Vice President C.P. Radhakrishnan",
+      "Home Minister Amit Shah"
+     ],
+     "a": 0,
+     "e": "President Murmu opened it on 1 December.",
+     "t": "Current affairs",
+     "ml": "രാഷ്ട്രപതി ദ്രൗപദി മുർമു.",
+     "w": [
+      "",
+      "The PM did not open it.",
+      "The Vice President did not open it.",
+      "The Home Minister did not open it."
+     ]
+    },
+    {
+     "q": "B. Savitha Shri won the World Junior girls' chess title in which city?",
+     "o": [
+      "Caracas",
+      "Chennai",
+      "Lausanne",
+      "Baku"
+     ],
+     "a": 0,
+     "e": "The FIDE World Junior Championship 2026 was in Caracas, Venezuela.",
+     "t": "Current affairs",
+     "ml": "കാരക്കാസ്, വെനസ്വേല.",
+     "w": [
+      "",
+      "Chennai is her home city.",
+      "Lausanne has FIDE's HQ.",
+      "Baku is wrong."
+     ]
+    },
+    {
+     "q": "Which state had the most farm (stubble) fires in the 2026 season?",
+     "o": [
+      "Punjab",
+      "Haryana",
+      "Uttar Pradesh",
+      "Rajasthan"
+     ],
+     "a": 0,
+     "e": "Punjab had 7,206 of the 7,682 fires.",
+     "t": "Current affairs",
+     "ml": "പഞ്ചാബ്: 7,206.",
+     "w": [
+      "",
+      "Haryana had far fewer.",
+      "UP had far fewer.",
+      "Rajasthan had far fewer."
+     ]
+    },
+    {
+     "q": "Gross GST collection in November 2026 was about:",
+     "o": [
+      "₹2.16 lakh crore",
+      "₹1.78 lakh crore",
+      "₹31.13 lakh crore",
+      "₹2.5 lakh crore"
+     ],
+     "a": 0,
+     "e": "Gross GST was about ₹2.16 lakh crore, up 27.2%.",
+     "t": "Current affairs",
+     "ml": "₹2.16 ലക്ഷം കോടി.",
+     "w": [
+      "",
+      "₹1.78 lakh crore is net GST.",
+      "₹31.13 lakh crore is UPI value.",
+      "₹2.5 lakh crore is wrong."
+     ]
+    },
+    {
+     "q": "Oxford Word of the Year 2026 is:",
+     "o": [
+      "Slopaganda",
+      "Rage Bait",
+      "Doomerism",
+      "Microdrama"
+     ],
+     "a": 0,
+     "e": "OUP named 'Slopaganda'.",
+     "t": "Current affairs",
+     "ml": "സ്ലോപഗാണ്ട.",
+     "w": [
+      "",
+      "Rage Bait was 2025's word.",
+      "Doomerism was on the shortlist.",
+      "Microdrama was on the shortlist."
+     ]
+    },
+    {
+     "q": "The Chandrayaan-5/LUPEX mission is a joint mission of ISRO and:",
+     "o": [
+      "JAXA (Japan)",
+      "NASA (USA)",
+      "ESA (Europe)",
+      "Roscosmos (Russia)"
+     ],
+     "a": 0,
+     "e": "LUPEX is an ISRO–JAXA mission planned for 2028.",
+     "t": "Current affairs",
+     "ml": "ISRO + JAXA.",
+     "w": [
+      "",
+      "NASA is not part of it.",
+      "ESA is not part of it.",
+      "Roscosmos is not part of it."
+     ]
+    },
+    {
+     "q": "National Pollution Control Day (2 December) remembers the:",
+     "o": [
+      "Bhopal gas tragedy",
+      "Chernobyl disaster",
+      "Delhi smog of 2017",
+      "Ganga cleaning start"
+     ],
+     "a": 0,
+     "e": "It marks the Bhopal gas leak of 2–3 December 1984.",
+     "t": "Current affairs",
+     "ml": "ഭോപ്പാൽ വാതക ദുരന്തം.",
+     "w": [
+      "",
+      "Chernobyl was in 1986, in the USSR.",
+      "Not this one.",
+      "Not this one."
+     ]
+    },
+    {
+     "q": "The International Day of Persons with Disabilities is on:",
+     "o": [
+      "3 December",
+      "2 December",
+      "10 December",
+      "1 December"
+     ],
+     "a": 0,
+     "e": "3 December. India gives its National Awards for Divyangjan on this day.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 3.",
+     "w": [
+      "",
+      "2 December is Pollution Control Day.",
+      "10 December is Human Rights Day.",
+      "1 December is World AIDS Day."
+     ]
+    },
+    {
+     "q": "India's HDI value for 2025, which puts it in the 'high' group for the first time, is:",
+     "o": [
+      "0.700",
+      "0.644",
+      "0.800",
+      "0.550"
+     ],
+     "a": 0,
+     "e": "UNDP HDR 2026 gives India an HDI of 0.700.",
+     "t": "Current affairs",
+     "ml": "HDI 0.700.",
+     "w": [
+      "",
+      "0.644 is an older value.",
+      "0.800 is 'very high'.",
+      "0.550 is 'medium'."
+     ]
+    },
+    {
+     "q": "K. VijayRaghavan became the first Indian Foreign Secretary of:",
+     "o": [
+      "The Royal Society (UK)",
+      "The UN",
+      "NASA",
+      "WHO"
+     ],
+     "a": 0,
+     "e": "He is Foreign Secretary and Vice-President of the Royal Society.",
+     "t": "Current affairs",
+     "ml": "റോയൽ സൊസൈറ്റി.",
+     "w": [
+      "",
+      "Not the UN.",
+      "Not NASA.",
+      "Not WHO."
+     ]
+    },
+    {
+     "q": "Gagan Narang, set to head the IOA, is known for which sport?",
+     "o": [
+      "Shooting",
+      "Wrestling",
+      "Boxing",
+      "Badminton"
+     ],
+     "a": 0,
+     "e": "He won Olympic bronze in shooting in 2012.",
+     "t": "Current affairs",
+     "ml": "ഷൂട്ടിംഗ്.",
+     "w": [
+      "",
+      "Wrestling is wrong.",
+      "Boxing is wrong.",
+      "Badminton is wrong."
+     ]
+    },
+    {
+     "q": "Asom Diwas (2 December) remembers the founder of the Ahom kingdom:",
+     "o": [
+      "Sukapha",
+      "Lachit Borphukan",
+      "Srimanta Sankardev",
+      "Bhupen Hazarika"
+     ],
+     "a": 0,
+     "e": "Chaolung Sukapha founded the Ahom kingdom.",
+     "t": "Current affairs",
+     "ml": "സുകഫ.",
+     "w": [
+      "",
+      "Lachit was a general.",
+      "Sankardev was a saint.",
+      "Hazarika was a singer."
+     ]
+    },
+    {
+     "q": "The Toda tribe, who got the first Toda embroidery cluster, live in:",
+     "o": [
+      "Nilgiris, Tamil Nadu",
+      "Wayanad, Kerala",
+      "Bastar, Chhattisgarh",
+      "Andaman Islands"
+     ],
+     "a": 0,
+     "e": "The Toda live in the Nilgiri hills of Tamil Nadu.",
+     "t": "Current affairs",
+     "ml": "നീലഗിരി.",
+     "w": [
+      "",
+      "Wayanad is in Kerala.",
+      "Bastar has Gond tribes.",
+      "Andaman has the Jarawa and others."
+     ]
+    },
+    {
+     "q": "BRAINZ, a robotics and AI zone, will come up in which state?",
+     "o": [
+      "Karnataka",
+      "Telangana",
+      "Tamil Nadu",
+      "Maharashtra"
+     ],
+     "a": 0,
+     "e": "It is at Devanahalli, near Bengaluru.",
+     "t": "Current affairs",
+     "ml": "കർണാടക.",
+     "w": [
+      "",
+      "Telangana is wrong.",
+      "Tamil Nadu is wrong.",
+      "Maharashtra is wrong."
+     ]
+    },
+    {
+     "q": "Navy Day (4 December) marks which 1971 operation?",
+     "o": [
+      "Operation Trident",
+      "Operation Vijay",
+      "Operation Blue Star",
+      "Operation Meghdoot"
+     ],
+     "a": 0,
+     "e": "Operation Trident attacked Karachi harbour on 4 December 1971.",
+     "t": "Current affairs",
+     "ml": "ഓപ്പറേഷൻ ട്രൈഡന്റ്.",
+     "w": [
+      "",
+      "Vijay was Goa 1961 / Kargil 1999.",
+      "Blue Star was 1984.",
+      "Meghdoot was Siachen, 1984."
+     ]
+    },
+    {
+     "q": "India's first President, born on 3 December 1884, was:",
+     "o": [
+      "Rajendra Prasad",
+      "S. Radhakrishnan",
+      "Zakir Husain",
+      "V.V. Giri"
+     ],
+     "a": 0,
+     "e": "Dr Rajendra Prasad was President from 1950 to 1962.",
+     "t": "Current affairs",
+     "ml": "ഡോ. രാജേന്ദ്ര പ്രസാദ്.",
+     "w": [
+      "",
+      "Radhakrishnan was the second.",
+      "Zakir Husain was the third.",
+      "V.V. Giri was the fourth."
+     ]
+    },
+    {
+     "q": "The highest peak of the Aravalli range is:",
+     "o": [
+      "Guru Shikhar",
+      "Anamudi",
+      "Dodabetta",
+      "Kanchenjunga"
+     ],
+     "a": 0,
+     "e": "Guru Shikhar is at Mount Abu, Rajasthan.",
+     "t": "Current affairs",
+     "ml": "ഗുരു ശിഖർ.",
+     "w": [
+      "",
+      "Anamudi is in Kerala.",
+      "Dodabetta is in the Nilgiris.",
+      "Kanchenjunga is in Sikkim."
+     ]
+    },
+    {
+     "q": "How many members does the RBI Monetary Policy Committee have?",
+     "o": [
+      "6",
+      "5",
+      "7",
+      "4"
+     ],
+     "a": 0,
+     "e": "The MPC has 6 members, headed by the RBI Governor.",
+     "t": "Current affairs",
+     "ml": "6 അംഗങ്ങൾ.",
+     "w": [
+      "",
+      "5 is wrong.",
+      "7 is wrong.",
+      "4 is wrong."
+     ]
+    },
+    {
+     "q": "Which port became India's fastest to handle 1 million TEUs in a year?",
+     "o": [
+      "Vizhinjam",
+      "Kochi",
+      "Mundra",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "Vizhinjam (Kerala) did it in ten months.",
+     "t": "Current affairs",
+     "ml": "വിഴിഞ്ഞം.",
+     "w": [
+      "",
+      "Kochi is a different port.",
+      "Mundra is in Gujarat.",
+      "Chennai is in Tamil Nadu."
+     ]
+    },
+    {
+     "q": "Who was elected President of the Indian Olympic Association in December 2026?",
+     "o": [
+      "Gagan Narang",
+      "P.T. Usha",
+      "Abhinav Bindra",
+      "Anju Bobby George"
+     ],
+     "a": 0,
+     "e": "Gagan Narang was elected unopposed.",
+     "t": "Current affairs",
+     "ml": "ഗഗൻ നാരംഗ്.",
+     "w": [
+      "",
+      "P.T. Usha was the earlier President.",
+      "Bindra is not IOA President.",
+      "Anju Bobby George is Vice-President."
+     ]
+    },
+    {
+     "q": "Which state won Gold among states at IITF 2026?",
+     "o": [
+      "Tamil Nadu",
+      "Kerala",
+      "Madhya Pradesh",
+      "Tripura"
+     ],
+     "a": 0,
+     "e": "Tamil Nadu won Gold, Kerala Silver, MP Bronze.",
+     "t": "Current affairs",
+     "ml": "തമിഴ്നാട്.",
+     "w": [
+      "",
+      "Kerala won Silver.",
+      "MP won Bronze.",
+      "Tripura got a Commendation."
+     ]
+    },
+    {
+     "q": "After Henna was added, how many items does India have on UNESCO's Intangible Cultural Heritage list?",
+     "o": [
+      "17",
+      "15",
+      "16",
+      "20"
+     ],
+     "a": 0,
+     "e": "India's total is now 17.",
+     "t": "Current affairs",
+     "ml": "17.",
+     "w": [
+      "",
+      "15 is old.",
+      "16 is old.",
+      "20 is wrong."
+     ]
+    },
+    {
+     "q": "Where will the IPL 2027 auction be held?",
+     "o": [
+      "Goa",
+      "Mumbai",
+      "Bengaluru",
+      "Dubai"
+     ],
+     "a": 0,
+     "e": "It will be in Goa on 16 December 2026.",
+     "t": "Current affairs",
+     "ml": "ഗോവ.",
+     "w": [
+      "",
+      "Mumbai is wrong.",
+      "Bengaluru is wrong.",
+      "Dubai is wrong."
+     ]
+    },
+    {
+     "q": "INS Dega, the base for Rafale Marine jets, is in:",
+     "o": [
+      "Visakhapatnam",
+      "Kochi",
+      "Mumbai",
+      "Karwar"
+     ],
+     "a": 0,
+     "e": "INS Dega is in Visakhapatnam, Andhra Pradesh.",
+     "t": "Current affairs",
+     "ml": "വിശാഖപട്ടണം.",
+     "w": [
+      "",
+      "Kochi has Southern Naval Command.",
+      "Mumbai has Western Naval Command.",
+      "Karwar has INS Kadamba."
+     ]
+    },
+    {
+     "q": "Who banned sati in Bengal in 1829?",
+     "o": [
+      "Lord William Bentinck",
+      "Lord Dalhousie",
+      "Lord Curzon",
+      "Lord Ripon"
+     ],
+     "a": 0,
+     "e": "Bentinck banned sati on 4 December 1829.",
+     "t": "Current affairs",
+     "ml": "വില്യം ബെന്റിങ്ക്.",
+     "w": [
+      "",
+      "Dalhousie brought the Doctrine of Lapse.",
+      "Curzon divided Bengal in 1905.",
+      "Ripon is known for local self-government."
+     ]
+    },
+    {
+     "q": "R. Venkataraman was India's ____ President.",
+     "o": [
+      "8th",
+      "7th",
+      "9th",
+      "6th"
+     ],
+     "a": 0,
+     "e": "He was the 8th President (1987–1992).",
+     "t": "Current affairs",
+     "ml": "8-ാം രാഷ്ട്രപതി.",
+     "w": [
+      "",
+      "Zail Singh was 7th.",
+      "S.D. Sharma was 9th.",
+      "N. Sanjiva Reddy was 6th."
+     ]
+    },
+    {
+     "q": "The ADB approved $92.1 million for urban projects in which state?",
+     "o": [
+      "Nagaland",
+      "Manipur",
+      "Assam",
+      "Meghalaya"
+     ],
+     "a": 0,
+     "e": "The loan is for eight towns in Nagaland.",
+     "t": "Current affairs",
+     "ml": "നാഗാലാൻഡ്.",
+     "w": [
+      "",
+      "Manipur is wrong.",
+      "Assam is wrong.",
+      "Meghalaya is wrong."
+     ]
+    },
+    {
+     "q": "India's export target for this year, set by Piyush Goyal, is:",
+     "o": [
+      "$1 trillion",
+      "$863 billion",
+      "$500 billion",
+      "$2 trillion"
+     ],
+     "a": 0,
+     "e": "The target is $1 trillion. Last year's record was $863 billion.",
+     "t": "Current affairs",
+     "ml": "$1 ട്രില്യൺ.",
+     "w": [
+      "",
+      "$863 billion was last year.",
+      "$500 billion is too low.",
+      "$2 trillion is too high."
+     ]
+    },
+    {
+     "q": "In December 2026, the RBI raised the repo rate to:",
+     "o": [
+      "6.00%",
+      "5.50%",
+      "6.50%",
+      "5.75%"
+     ],
+     "a": 0,
+     "e": "The MPC raised it by 50 basis points to 6.00%.",
+     "t": "Current affairs",
+     "ml": "6%.",
+     "w": [
+      "",
+      "5.5% was after October.",
+      "Too high.",
+      "5.75% is the SDF rate."
+     ]
+    },
+    {
+     "q": "NVS-03, which became operational in December 2026, is part of:",
+     "o": [
+      "NavIC",
+      "GSAT",
+      "Chandrayaan",
+      "Aditya-L1"
+     ],
+     "a": 0,
+     "e": "NVS-03 restores NavIC navigation services.",
+     "t": "Current affairs",
+     "ml": "NavIC.",
+     "w": [
+      "",
+      "GSAT is for communication.",
+      "Chandrayaan is a Moon mission.",
+      "Aditya-L1 studies the Sun."
+     ]
+    },
+    {
+     "q": "Project Cheetah is run mainly at which national park?",
+     "o": [
+      "Kuno",
+      "Kanha",
+      "Bandhavgarh",
+      "Jim Corbett"
+     ],
+     "a": 0,
+     "e": "Cheetahs were brought to Kuno National Park, Madhya Pradesh.",
+     "t": "Current affairs",
+     "ml": "കുനോ.",
+     "w": [
+      "",
+      "Kanha is a tiger reserve.",
+      "Bandhavgarh is a tiger reserve.",
+      "Corbett is in Uttarakhand."
+     ]
+    },
+    {
+     "q": "The 61st DGsP/IGsP conference (Dec 2026) was held in:",
+     "o": [
+      "Tirupati",
+      "Bhubaneswar",
+      "Jaipur",
+      "Pune"
+     ],
+     "a": 0,
+     "e": "Amit Shah opened it in Tirupati, Andhra Pradesh.",
+     "t": "Current affairs",
+     "ml": "തിരുപ്പതി.",
+     "w": [
+      "",
+      "Wrong city.",
+      "Wrong city.",
+      "Wrong city."
+     ]
+    },
+    {
+     "q": "Aero India 2027 will be held at:",
+     "o": [
+      "Yelahanka, Bengaluru",
+      "Hindon, Ghaziabad",
+      "Pune",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "It is at Air Force Station Yelahanka, 8–12 February 2027.",
+     "t": "Current affairs",
+     "ml": "യെലഹങ്ക.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "The first female commando team of the RPF trained at the NSG Academy in:",
+     "o": [
+      "Manesar",
+      "Dehradun",
+      "Hyderabad",
+      "Mount Abu"
+     ],
+     "a": 0,
+     "e": "The NSG Academy is at Manesar, Haryana.",
+     "t": "Current affairs",
+     "ml": "മനേസർ.",
+     "w": [
+      "",
+      "Dehradun has the IMA.",
+      "Hyderabad has the Police Academy.",
+      "Mount Abu has the IB academy."
+     ]
+    },
+    {
+     "q": "Ladakh's hill council polls on 4 December 2026 had a turnout of:",
+     "o": [
+      "71.85%",
+      "61.85%",
+      "81.85%",
+      "51.85%"
+     ],
+     "a": 0,
+     "e": "Turnout was 71.85% despite the cold.",
+     "t": "Current affairs",
+     "ml": "71.85%.",
+     "w": [
+      "",
+      "Too low.",
+      "Too high.",
+      "Too low."
+     ]
+    },
+    {
+     "q": "BHASHINI's 'Bhashadaan' was launched for which two languages?",
+     "o": [
+      "Garhwali and Kumaoni",
+      "Tulu and Konkani",
+      "Bodo and Dogri",
+      "Santali and Ho"
+     ],
+     "a": 0,
+     "e": "Both are languages of Uttarakhand.",
+     "t": "Current affairs",
+     "ml": "ഗഢ്വാളി, കുമാവോണി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Mahaparinirvan Diwas (6 December) remembers:",
+     "o": [
+      "Dr B.R. Ambedkar",
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Sardar Patel"
+     ],
+     "a": 0,
+     "e": "Ambedkar died on 6 December 1956.",
+     "t": "Current affairs",
+     "ml": "അംബേദ്കർ.",
+     "w": [
+      "",
+      "Gandhi: 30 January.",
+      "Nehru: 27 May.",
+      "Patel: 15 December."
+     ]
+    },
+    {
+     "q": "Sri Aurobindo died on 5 December 1950 in:",
+     "o": [
+      "Pondicherry",
+      "Kolkata",
+      "Varanasi",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "He lived and died in Pondicherry (Puducherry).",
+     "t": "Current affairs",
+     "ml": "പോണ്ടിച്ചേരി.",
+     "w": [
+      "",
+      "He was born in Kolkata.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "How many States must ratify the 132nd Amendment Bill?",
+     "o": [
+      "At least 14 of 28",
+      "All 28",
+      "At least 10",
+      "At least 20"
+     ],
+     "a": 0,
+     "e": "Half the States (14 of 28) must ratify it.",
+     "t": "Current affairs",
+     "ml": "14.",
+     "w": [
+      "",
+      "Not all are needed.",
+      "Too few.",
+      "Too many."
+     ]
+    },
+    {
+     "q": "India chairs the Kimberley Process in 2026. The Kimberley Process deals with:",
+     "o": [
+      "Conflict diamonds",
+      "Climate change",
+      "Nuclear weapons",
+      "Ocean plastic"
+     ],
+     "a": 0,
+     "e": "It stops diamonds that fund wars.",
+     "t": "Current affairs",
+     "ml": "വജ്രം.",
+     "w": [
+      "",
+      "Not climate.",
+      "Not nuclear.",
+      "Not plastic."
+     ]
+    },
+    {
+     "q": "Who was elected President of Hockey India in December 2026?",
+     "o": [
+      "Ram Prakash Singh",
+      "Dilip Tirkey",
+      "Gagan Narang",
+      "Virender Sachdeva"
+     ],
+     "a": 0,
+     "e": "Ram Prakash Singh won 48–2.",
+     "t": "Current affairs",
+     "ml": "രാം പ്രകാശ് സിംഗ്.",
+     "w": [
+      "",
+      "He was the previous President.",
+      "He is IOA President.",
+      "He is IOA Vice-President."
+     ]
+    },
+    {
+     "q": "The one lakh 'Soil Health Entrepreneurs' plan was launched at:",
+     "o": [
+      "Vidisha",
+      "Bhopal",
+      "Indore",
+      "Jabalpur"
+     ],
+     "a": 0,
+     "e": "Shivraj Singh Chouhan launched it at Vidisha, Madhya Pradesh.",
+     "t": "Current affairs",
+     "ml": "വിദിശ.",
+     "w": [
+      "",
+      "Wrong city.",
+      "Wrong city.",
+      "Wrong city."
+     ]
+    },
+    {
+     "q": "World Soil Day is observed on:",
+     "o": [
+      "5 December",
+      "6 December",
+      "22 April",
+      "5 June"
+     ],
+     "a": 0,
+     "e": "5 December is World Soil Day.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 5.",
+     "w": [
+      "",
+      "6 Dec is Ambedkar's death anniversary.",
+      "22 April is Earth Day.",
+      "5 June is Environment Day."
+     ]
+    },
+    {
+     "q": "Project Himank of the BRO is based in:",
+     "o": [
+      "Leh, Ladakh",
+      "Itanagar",
+      "Gangtok",
+      "Shimla"
+     ],
+     "a": 0,
+     "e": "It marked its 42nd Raising Day at Leh.",
+     "t": "Current affairs",
+     "ml": "ലേ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "BIS has banned which two metals in gold jewellery?",
+     "o": [
+      "Rhenium and tungsten",
+      "Silver and copper",
+      "Zinc and nickel",
+      "Platinum and palladium"
+     ],
+     "a": 0,
+     "e": "Rhenium and tungsten were added to the prohibited list.",
+     "t": "Current affairs",
+     "ml": "റീനിയം, ടങ്സ്റ്റൺ.",
+     "w": [
+      "",
+      "They are used in alloys.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Dr B.R. Ambedkar was born at:",
+     "o": [
+      "Mhow, Madhya Pradesh",
+      "Nagpur",
+      "Pune",
+      "Mumbai"
+     ],
+     "a": 0,
+     "e": "He was born at Mhow on 14 April 1891.",
+     "t": "Current affairs",
+     "ml": "മൗ (മധ്യപ്രദേശ്).",
+     "w": [
+      "",
+      "Nagpur is where he took Buddhism.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Which airport became the 4th in the Hub & Spoke international flight model?",
+     "o": [
+      "Guwahati",
+      "Kochi",
+      "Lucknow",
+      "Jaipur"
+     ],
+     "a": 0,
+     "e": "Guwahati, after Varanasi, Amritsar and Ahmedabad.",
+     "t": "Current affairs",
+     "ml": "ഗുവാഹത്തി.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Who won the Syed Mushtaq Ali Trophy 2026?",
+     "o": [
+      "Baroda",
+      "Andhra",
+      "Mumbai",
+      "Kerala"
+     ],
+     "a": 0,
+     "e": "Baroda beat Andhra by seven wickets.",
+     "t": "Current affairs",
+     "ml": "ബറോഡ.",
+     "w": [
+      "",
+      "Andhra lost the final.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Chhattisgarh's first organic chamomile shipment went to:",
+     "o": [
+      "Hamburg, Germany",
+      "London, UK",
+      "Dubai, UAE",
+      "Tokyo, Japan"
+     ],
+     "a": 0,
+     "e": "It went from Raipur to Hamburg.",
+     "t": "Current affairs",
+     "ml": "ഹാംബർഗ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "In the Ladakh hill council polls (Dec 2026), Congress won how many of 100 seats?",
+     "o": [
+      "50",
+      "20",
+      "23",
+      "70"
+     ],
+     "a": 0,
+     "e": "Congress won 50; BJP won 20.",
+     "t": "Current affairs",
+     "ml": "50.",
+     "w": [
+      "",
+      "That is BJP.",
+      "That is Independents.",
+      "Too high."
+     ]
+    },
+    {
+     "q": "The theme of The India Biennale'26 is:",
+     "o": [
+      "Tat Tvam Asi",
+      "Vasudhaiva Kutumbakam",
+      "Satyameva Jayate",
+      "Atmanirbhar Bharat"
+     ],
+     "a": 0,
+     "e": "Tat Tvam Asi means 'You Are That'.",
+     "t": "Current affairs",
+     "ml": "തത് ത്വം അസി.",
+     "w": [
+      "",
+      "G20 theme.",
+      "National motto.",
+      "A mission name."
+     ]
+    },
+    {
+     "q": "ICAO, created after the 1944 Chicago Convention, has its headquarters in:",
+     "o": [
+      "Montreal",
+      "Geneva",
+      "Chicago",
+      "Paris"
+     ],
+     "a": 0,
+     "e": "ICAO is headquartered in Montreal, Canada.",
+     "t": "Current affairs",
+     "ml": "മോൺട്രിയൽ.",
+     "w": [
+      "",
+      "Geneva has WHO.",
+      "Chicago is where it was signed.",
+      "Paris has UNESCO."
+     ]
+    },
+    {
+     "q": "Indian Oil's 500 KTPA green ammonia plant will be at:",
+     "o": [
+      "Nagapattinam",
+      "Paradip",
+      "Panipat",
+      "Haldia"
+     ],
+     "a": 0,
+     "e": "It will be at Nagapattinam, Tamil Nadu.",
+     "t": "Current affairs",
+     "ml": "നാഗപട്ടണം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Who became ONGC Chairman on 7 December 2026?",
+     "o": [
+      "Sunil Kumar",
+      "Arun Kumar Singh",
+      "A.S. Sahney",
+      "Sanjay Malhotra"
+     ],
+     "a": 0,
+     "e": "Sunil Kumar succeeded Arun Kumar Singh.",
+     "t": "Current affairs",
+     "ml": "സുനിൽ കുമാർ.",
+     "w": [
+      "",
+      "Previous Chairman.",
+      "IOC Chairman.",
+      "RBI Governor."
+     ]
+    },
+    {
+     "q": "AMCA, for which prototypes will be built by a Bharat Forge-led team, is a:",
+     "o": [
+      "Fighter aircraft",
+      "Missile",
+      "Submarine",
+      "Tank"
+     ],
+     "a": 0,
+     "e": "AMCA = Advanced Medium Combat Aircraft.",
+     "t": "Current affairs",
+     "ml": "യുദ്ധവിമാനം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "SRIJAN, the missile start-up village, is in:",
+     "o": [
+      "Hyderabad",
+      "Bengaluru",
+      "Pune",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "It is at DRDO's Abdul Kalam Missile Complex, Hyderabad.",
+     "t": "Current affairs",
+     "ml": "ഹൈദരാബാദ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "China's Tianwen-2 collected samples from asteroid:",
+     "o": [
+      "Kamo'oalewa",
+      "Bennu",
+      "Ryugu",
+      "Ceres"
+     ],
+     "a": 0,
+     "e": "Kamo'oalewa (2016 HO3).",
+     "t": "Current affairs",
+     "ml": "കാമോഓലേവ.",
+     "w": [
+      "",
+      "OSIRIS-REx went to Bennu.",
+      "Hayabusa2 went to Ryugu.",
+      "Ceres is a dwarf planet."
+     ]
+    },
+    {
+     "q": "Indian Navy Submarine Day is observed on:",
+     "o": [
+      "8 December",
+      "4 December",
+      "15 January",
+      "7 December"
+     ],
+     "a": 0,
+     "e": "8 December: INS Kalvari was commissioned in 1967.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 8.",
+     "w": [
+      "",
+      "Navy Day.",
+      "Army Day.",
+      "Flag Day."
+     ]
+    },
+    {
+     "q": "The SAARC secretariat is in:",
+     "o": [
+      "Kathmandu",
+      "Dhaka",
+      "New Delhi",
+      "Colombo"
+     ],
+     "a": 0,
+     "e": "SAARC was founded in Dhaka (1985); its secretariat is in Kathmandu.",
+     "t": "Current affairs",
+     "ml": "കാഠ്മണ്ഡു.",
+     "w": [
+      "",
+      "Founded here.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "In November 2026, electric vehicles were more than what share of vehicle retail sales?",
+     "o": [
+      "10%",
+      "1%",
+      "25%",
+      "50%"
+     ],
+     "a": 0,
+     "e": "EVs crossed 10% of retail sales.",
+     "t": "Current affairs",
+     "ml": "10%.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Asia's first Telecom Manufacturing Zone will be at:",
+     "o": [
+      "Gwalior",
+      "Noida",
+      "Chennai",
+      "Pune"
+     ],
+     "a": 0,
+     "e": "It will come up at Gwalior, Madhya Pradesh.",
+     "t": "Current affairs",
+     "ml": "ഗ്വാളിയോർ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "SEBI and which company launched a WhatsApp 'Scam Alert'?",
+     "o": [
+      "Meta",
+      "Google",
+      "Microsoft",
+      "Reliance Jio"
+     ],
+     "a": 0,
+     "e": "SEBI and Meta launched it.",
+     "t": "Current affairs",
+     "ml": "മെറ്റ.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Prashasan Gaon Ki Ore 2026 will be held during:",
+     "o": [
+      "Good Governance Week (18–25 Dec)",
+      "Navy Week",
+      "Vigilance Week",
+      "Hindi Week"
+     ],
+     "a": 0,
+     "e": "It runs 18–25 December, in Good Governance Week.",
+     "t": "Current affairs",
+     "ml": "സദ്ഭരണ വാരം.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Diving Support Craft A21 was built by:",
+     "o": [
+      "Titagarh Rail Systems",
+      "Cochin Shipyard",
+      "Mazagon Dock",
+      "GRSE"
+     ],
+     "a": 0,
+     "e": "Titagarh Rail Systems is building all five.",
+     "t": "Current affairs",
+     "ml": "ടിറ്റാഗഡ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Who was named ISSF Woman Pistol Shooter of the Year 2026?",
+     "o": [
+      "Esha Singh",
+      "Manu Bhaker",
+      "Rahi Sarnobat",
+      "Heena Sidhu"
+     ],
+     "a": 0,
+     "e": "Esha Singh, 21, won it.",
+     "t": "Current affairs",
+     "ml": "ഈഷ സിംഗ്.",
+     "w": [
+      "",
+      "Wrong.",
+      "Wrong.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "The Constituent Assembly of India first met on:",
+     "o": [
+      "9 December 1946",
+      "26 November 1949",
+      "26 January 1950",
+      "15 August 1947"
+     ],
+     "a": 0,
+     "e": "It first met on 9 December 1946.",
+     "t": "Current affairs",
+     "ml": "1946 ഡിസംബർ 9.",
+     "w": [
+      "",
+      "Constitution adopted.",
+      "Came into force.",
+      "Independence."
+     ]
+    },
+    {
+     "q": "Who led India's team at the UN Water Conference 2026?",
+     "o": [
+      "C.R. Paatil",
+      "S. Jaishankar",
+      "Bhupender Yadav",
+      "Hardeep Puri"
+     ],
+     "a": 0,
+     "e": "Jal Shakti Minister C.R. Paatil.",
+     "t": "Current affairs",
+     "ml": "സി.ആർ. പാട്ടീൽ.",
+     "w": [
+      "",
+      "External Affairs.",
+      "Environment.",
+      "Petroleum."
+     ]
+    },
+    {
+     "q": "A ₹125 coin was notified for which freedom fighter?",
+     "o": [
+      "Potti Sriramulu",
+      "Bhagat Singh",
+      "Alluri Sitarama Raju",
+      "Birsa Munda"
+     ],
+     "a": 0,
+     "e": "The ₹125 silver coin marks Potti Sriramulu's 125th birth anniversary.",
+     "t": "Current affairs",
+     "ml": "പൊട്ടി ശ്രീരാമുലു.",
+     "w": [
+      "",
+      "Not in this news.",
+      "Not in this news.",
+      "Not in this news."
+     ]
+    },
+    {
+     "q": "The new coral Blastomussa angularis was found in:",
+     "o": [
+      "Lakshadweep",
+      "Andaman",
+      "Gulf of Mannar",
+      "Gulf of Kutch"
+     ],
+     "a": 0,
+     "e": "ZSI found it at Bangaram Island, Lakshadweep.",
+     "t": "Current affairs",
+     "ml": "ലക്ഷദ്വീപിലെ ബംഗാരം ദ്വീപിൽ.",
+     "w": [
+      "",
+      "Wrong island group.",
+      "Coral area, but not this news.",
+      "Coral area, but not this news."
+     ]
+    },
+    {
+     "q": "What is the IUCN status of the snow leopard?",
+     "o": [
+      "Vulnerable",
+      "Endangered",
+      "Critically Endangered",
+      "Least Concern"
+     ],
+     "a": 0,
+     "e": "The 2026 IUCN check keeps the snow leopard as Vulnerable.",
+     "t": "Current affairs",
+     "ml": "Vulnerable.",
+     "w": [
+      "",
+      "One step worse than its status.",
+      "Much worse than its status.",
+      "Far better than its status."
+     ]
+    },
+    {
+     "q": "Who was elected Hockey India President for 2026–2030?",
+     "o": [
+      "R.P. Singh",
+      "Dilip Tirkey",
+      "P.R. Sreejesh",
+      "Harmanpreet Singh"
+     ],
+     "a": 0,
+     "e": "R.P. Singh was elected. He took over from Dilip Tirkey.",
+     "t": "Current affairs",
+     "ml": "ആർ പി സിങ്.",
+     "w": [
+      "",
+      "He was the President before.",
+      "Former goalkeeper, not elected.",
+      "Present player, not elected."
+     ]
+    },
+    {
+     "q": "The RBI proposed a new wilful defaulter limit of:",
+     "o": [
+      "₹50 lakh",
+      "₹25 lakh",
+      "₹1 crore",
+      "₹10 lakh"
+     ],
+     "a": 0,
+     "e": "The limit goes from ₹25 lakh to ₹50 lakh.",
+     "t": "Current affairs",
+     "ml": "50 ലക്ഷം.",
+     "w": [
+      "",
+      "That is the old limit.",
+      "That is the large defaulter limit.",
+      "Too low."
+     ]
+    },
+    {
+     "q": "Which IIT plans a campus in Nepal?",
+     "o": [
+      "IIT Kanpur",
+      "IIT Madras",
+      "IIT Delhi",
+      "IIT Bombay"
+     ],
+     "a": 0,
+     "e": "IIT Kanpur sent the plan for Nepal.",
+     "t": "Current affairs",
+     "ml": "IIT കാൺപൂർ.",
+     "w": [
+      "",
+      "Its campus is in Zanzibar.",
+      "Its campus is in Abu Dhabi.",
+      "Not in this news."
+     ]
+    },
+    {
+     "q": "Heather Knight, who retired, captained which team?",
+     "o": [
+      "England women",
+      "Australia women",
+      "New Zealand women",
+      "India women"
+     ],
+     "a": 0,
+     "e": "She was England's captain and won the 2017 World Cup.",
+     "t": "Current affairs",
+     "ml": "ഇംഗ്ലണ്ട്.",
+     "w": [
+      "",
+      "Wrong country.",
+      "Wrong country.",
+      "Wrong country."
+     ]
+    },
+    {
+     "q": "The new MSP for milling copra (2027) per quintal is:",
+     "o": [
+      "₹12,428",
+      "₹12,917",
+      "₹8,285",
+      "₹2,441"
+     ],
+     "a": 0,
+     "e": "Milling copra: ₹12,428. Ball copra: ₹12,917.",
+     "t": "Current affairs",
+     "ml": "12,428 രൂപ.",
+     "w": [
+      "",
+      "That is ball copra.",
+      "That is the cost, not MSP.",
+      "That is paddy MSP."
+     ]
+    },
+    {
+     "q": "Who will be India's next Foreign Secretary?",
+     "o": [
+      "Pavan Kapoor",
+      "Vikram Misri",
+      "Ajit Doval",
+      "S. Jaishankar"
+     ],
+     "a": 0,
+     "e": "Pavan Kapoor takes over on 30 December 2026.",
+     "t": "Current affairs",
+     "ml": "പവൻ കപൂർ.",
+     "w": [
+      "",
+      "He is the present one.",
+      "He is the NSA.",
+      "He is the minister."
+     ]
+    },
+    {
+     "q": "Who tops Forbes' 2026 Most Powerful Women list?",
+     "o": [
+      "Sanae Takaichi",
+      "Ursula von der Leyen",
+      "Giorgia Meloni",
+      "Nirmala Sitharaman"
+     ],
+     "a": 0,
+     "e": "Japan's PM Sanae Takaichi is first.",
+     "t": "Current affairs",
+     "ml": "സനായെ തകായിച്ചി.",
+     "w": [
+      "",
+      "She is 2nd.",
+      "She is 3rd.",
+      "She is 25th."
+     ]
+    },
+    {
+     "q": "Where are the 8th Khelo India Youth Games held?",
+     "o": [
+      "Telangana",
+      "Bihar",
+      "Kerala",
+      "Odisha"
+     ],
+     "a": 0,
+     "e": "Six cities in Telangana host the games.",
+     "t": "Current affairs",
+     "ml": "തെലങ്കാന.",
+     "w": [
+      "",
+      "Not this year.",
+      "Not this year.",
+      "Not this year."
+     ]
+    },
+    {
+     "q": "Matsya 6000 is part of which mission?",
+     "o": [
+      "Samudrayaan",
+      "Gaganyaan",
+      "Chandrayaan",
+      "Deep Ocean Cable"
+     ],
+     "a": 0,
+     "e": "Matsya 6000 is the deep-sea vehicle of Samudrayaan.",
+     "t": "Current affairs",
+     "ml": "സമുദ്രയാൻ.",
+     "w": [
+      "",
+      "That is for space.",
+      "That is for the Moon.",
+      "Not a mission name."
+     ]
+    },
+    {
+     "q": "India's rank in the IIAS Governance Index 2026:",
+     "o": [
+      "52nd",
+      "32nd",
+      "98th",
+      "10th"
+     ],
+     "a": 0,
+     "e": "India is 52nd of 164. Denmark is first.",
+     "t": "Current affairs",
+     "ml": "52.",
+     "w": [
+      "",
+      "That is the USA.",
+      "That is China.",
+      "That is India's Asia-Pacific rank."
+     ]
+    },
+    {
+     "q": "FATF's headquarters is in:",
+     "o": [
+      "Paris",
+      "Geneva",
+      "New York",
+      "Vienna"
+     ],
+     "a": 0,
+     "e": "FATF is based in Paris.",
+     "t": "Current affairs",
+     "ml": "പാരിസ്.",
+     "w": [
+      "",
+      "Many UN offices, not FATF.",
+      "UN headquarters.",
+      "Not FATF."
+     ]
+    },
+    {
+     "q": "'SHER' is the name of a fully Indian-made:",
+     "o": [
+      "AK-203 rifle",
+      "Tank",
+      "Missile",
+      "Drone"
+     ],
+     "a": 0,
+     "e": "SHER is the fully Indian AK-203 rifle made at Amethi.",
+     "t": "Current affairs",
+     "ml": "AK-203 തോക്ക്.",
+     "w": [
+      "",
+      "Not a tank.",
+      "Not a missile.",
+      "Not a drone."
+     ]
+    },
+    {
+     "q": "Dholavira, named a Best Tourism Village 2026, is in:",
+     "o": [
+      "Gujarat",
+      "Rajasthan",
+      "Haryana",
+      "Punjab"
+     ],
+     "a": 0,
+     "e": "Dholavira is in Kutch, Gujarat.",
+     "t": "Current affairs",
+     "ml": "ഗുജറാത്ത്.",
+     "w": [
+      "",
+      "Wrong state.",
+      "Rakhigarhi is here, not Dholavira.",
+      "Wrong state."
+     ]
+    },
+    {
+     "q": "Mithun is the state animal of Nagaland and:",
+     "o": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Meghalaya",
+      "Sikkim"
+     ],
+     "a": 0,
+     "e": "Mithun is the state animal of Nagaland and Arunachal Pradesh.",
+     "t": "Current affairs",
+     "ml": "അരുണാചൽ പ്രദേശ്.",
+     "w": [
+      "",
+      "Its animal is the one-horned rhino.",
+      "Wrong state.",
+      "Wrong state."
+     ]
+    },
+    {
+     "q": "Kyasanur Forest Disease is also called:",
+     "o": [
+      "Monkey fever",
+      "Bird flu",
+      "Swine flu",
+      "Rat fever"
+     ],
+     "a": 0,
+     "e": "KFD is called monkey fever. Ticks spread it.",
+     "t": "Current affairs",
+     "ml": "കുരങ്ങുപനി.",
+     "w": [
+      "",
+      "That is H5N1.",
+      "That is H1N1.",
+      "That is leptospirosis."
+     ]
+    },
+    {
+     "q": "On 12 December 1911, India's capital was announced to move to:",
+     "o": [
+      "Delhi",
+      "Shimla",
+      "Bombay",
+      "Calcutta"
+     ],
+     "a": 0,
+     "e": "At the Delhi Durbar, the capital was moved from Calcutta to Delhi.",
+     "t": "Current affairs",
+     "ml": "ഡൽഹി.",
+     "w": [
+      "",
+      "Summer capital only.",
+      "Never the capital.",
+      "The old capital."
+     ]
+    },
+    {
+     "q": "National Energy Conservation Day is on:",
+     "o": [
+      "14 December",
+      "10 December",
+      "5 June",
+      "22 April"
+     ],
+     "a": 0,
+     "e": "It is on 14 December.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 14.",
+     "w": [
+      "",
+      "Human Rights Day.",
+      "World Environment Day.",
+      "Earth Day."
+     ]
+    },
+    {
+     "q": "Kerala's K-DISC portal that won a Silver Award tracks:",
+     "o": [
+      "Blood bags",
+      "Ration cards",
+      "School buses",
+      "Land records"
+     ],
+     "a": 0,
+     "e": "It is a blood bag traceability portal.",
+     "t": "Current affairs",
+     "ml": "രക്ത ബാഗുകൾ.",
+     "w": [
+      "",
+      "Not this portal.",
+      "Not this portal.",
+      "Not this portal."
+     ]
+    },
+    {
+     "q": "India finished CEPA trade talks with which country on 12 December 2026?",
+     "o": [
+      "Canada",
+      "Czech Republic",
+      "Belgium",
+      "USA"
+     ],
+     "a": 0,
+     "e": "Modi and Mark Carney announced it in Ottawa.",
+     "t": "Current affairs",
+     "ml": "കാനഡ.",
+     "w": [
+      "",
+      "Ties raised to Strategic Partnership, not CEPA.",
+      "Not this news.",
+      "Not this news."
+     ]
+    },
+    {
+     "q": "The India–Bangladesh Ganga Water Treaty was signed in:",
+     "o": [
+      "1996",
+      "1971",
+      "1977",
+      "2011"
+     ],
+     "a": 0,
+     "e": "It was signed on 12 December 1996 and ended after 30 years.",
+     "t": "Current affairs",
+     "ml": "1996.",
+     "w": [
+      "",
+      "That is Bangladesh's birth year.",
+      "An earlier short deal.",
+      "Not the year."
+     ]
+    },
+    {
+     "q": "Where is the Air Force Academy?",
+     "o": [
+      "Dundigal, Hyderabad",
+      "Dehradun",
+      "Pune",
+      "Ezhimala"
+     ],
+     "a": 0,
+     "e": "The Air Force Academy is at Dundigal, Hyderabad.",
+     "t": "Current affairs",
+     "ml": "ദുണ്ടിഗൽ, ഹൈദരാബാദ്.",
+     "w": [
+      "",
+      "IMA is there.",
+      "NDA is at Khadakwasla, Pune.",
+      "Indian Naval Academy, Kerala."
+     ]
+    },
+    {
+     "q": "The theme of Kashi Tamil Sangamam 5.0 was about learning:",
+     "o": [
+      "Thirukkural",
+      "Silappatikaram",
+      "Ramayana",
+      "Gita"
+     ],
+     "a": 0,
+     "e": "The theme was 'Thirukkural Payilvom'.",
+     "t": "Current affairs",
+     "ml": "തിരുക്കുറൾ.",
+     "w": [
+      "",
+      "A Tamil epic, but not the theme.",
+      "Not the theme.",
+      "Not the theme."
+     ]
+    },
+    {
+     "q": "Guru Tegh Bahadur was the ___ Sikh Guru.",
+     "o": [
+      "Ninth",
+      "Tenth",
+      "Fifth",
+      "First"
+     ],
+     "a": 0,
+     "e": "Guru Tegh Bahadur was the ninth Guru. He was killed in 1675.",
+     "t": "Current affairs",
+     "ml": "ഒൻപതാമത്തെ.",
+     "w": [
+      "",
+      "Guru Gobind Singh.",
+      "Guru Arjan Dev.",
+      "Guru Nanak."
+     ]
+    },
+    {
+     "q": "Alang, a big ship-recycling yard, is in:",
+     "o": [
+      "Gujarat",
+      "Maharashtra",
+      "Kerala",
+      "Odisha"
+     ],
+     "a": 0,
+     "e": "Alang is in Bhavnagar district, Gujarat.",
+     "t": "Current affairs",
+     "ml": "ഗുജറാത്ത്.",
+     "w": [
+      "",
+      "Wrong state.",
+      "Wrong state.",
+      "Wrong state."
+     ]
+    },
+    {
+     "q": "Anthony Joshua is a famous:",
+     "o": [
+      "Boxer",
+      "Footballer",
+      "Tennis player",
+      "Wrestler"
+     ],
+     "a": 0,
+     "e": "He won a heavyweight boxing title.",
+     "t": "Current affairs",
+     "ml": "ബോക്സർ.",
+     "w": [
+      "",
+      "Wrong sport.",
+      "Wrong sport.",
+      "Wrong sport."
+     ]
+    },
+    {
+     "q": "Which State became the first to own a Doppler weather radar?",
+     "o": [
+      "Nagaland",
+      "Assam",
+      "Kerala",
+      "Sikkim"
+     ],
+     "a": 0,
+     "e": "Nagaland's X-Band radar is at Jotsoma, Kohima district.",
+     "t": "Current affairs",
+     "ml": "നാഗാലാൻഡ്.",
+     "w": [
+      "",
+      "Not this news.",
+      "Not this news.",
+      "Not this news."
+     ]
+    },
+    {
+     "q": "The EPFO's new portal lets employers reply online to:",
+     "o": [
+      "Non-compliance alerts",
+      "Pension claims",
+      "Tax notices",
+      "Bank loan requests"
+     ],
+     "a": 0,
+     "e": "It is the Non-Compliance Alert Response Portal.",
+     "t": "Current affairs",
+     "ml": "PF അലർട്ടുകൾക്ക് മറുപടി.",
+     "w": [
+      "",
+      "That is a different service.",
+      "EPFO does not handle tax.",
+      "EPFO does not give loans."
+     ]
+    },
+    {
+     "q": "The RBI's 2026 AI guidance (RAAI) is based on the report of which committee?",
+     "o": [
+      "FREE-AI Committee",
+      "Malhotra Committee",
+      "Nachiket Mor Committee",
+      "Rangarajan Committee"
+     ],
+     "a": 0,
+     "e": "The FREE-AI Committee was led by Dr Pushpak Bhattacharyya.",
+     "t": "Current affairs",
+     "ml": "FREE-AI കമ്മിറ്റി.",
+     "w": [
+      "",
+      "That was on insurance (1993).",
+      "That was on financial inclusion.",
+      "That was on poverty and other topics."
+     ]
+    },
+    {
+     "q": "Up to how much can a Rural Co-operative Bank now give one person as a housing loan (from April 2027)?",
+     "o": [
+      "₹3 crore",
+      "₹1 crore",
+      "₹75 lakh",
+      "₹5 crore"
+     ],
+     "a": 0,
+     "e": "The top limit is ₹3 crore, for banks with very large deposits.",
+     "t": "Current affairs",
+     "ml": "3 കോടി.",
+     "w": [
+      "",
+      "Too low.",
+      "That was near the old level.",
+      "Too high."
+     ]
+    },
+    {
+     "q": "Which university gave its jackfruit-seed chocolate technology to a Kozhikode company?",
+     "o": [
+      "KUFOS",
+      "CUSAT",
+      "Kerala Agricultural University",
+      "University of Calicut"
+     ],
+     "a": 0,
+     "e": "It was KUFOS's first research technology transfer.",
+     "t": "Current affairs",
+     "ml": "കുഫോസ്.",
+     "w": [
+      "",
+      "Not this news.",
+      "Not this news.",
+      "Not this news."
+     ]
+    },
+    {
+     "q": "Celosia tanjorensis, a new plant species, was found near which temple?",
+     "o": [
+      "Brihadeeswarar Temple",
+      "Meenakshi Temple",
+      "Sabarimala",
+      "Konark Sun Temple"
+     ],
+     "a": 0,
+     "e": "It was found in Thanjavur, Tamil Nadu.",
+     "t": "Current affairs",
+     "ml": "ബൃഹദീശ്വര ക്ഷേത്രം.",
+     "w": [
+      "",
+      "That is in Madurai.",
+      "That is in Kerala.",
+      "That is in Odisha."
+     ]
+    },
+    {
+     "q": "Voyager 1, which sent data again after 24 days, was launched in:",
+     "o": [
+      "1977",
+      "1969",
+      "1990",
+      "1957"
+     ],
+     "a": 0,
+     "e": "Voyager 1 was launched in 1977.",
+     "t": "Current affairs",
+     "ml": "1977.",
+     "w": [
+      "",
+      "Moon landing year.",
+      "Hubble launch year.",
+      "Sputnik year."
+     ]
+    },
+    {
+     "q": "UNICEF was set up in which year?",
+     "o": [
+      "1946",
+      "1945",
+      "1948",
+      "1950"
+     ],
+     "a": 0,
+     "e": "UNICEF was set up on 11 December 1946 and is now 80 years old.",
+     "t": "Current affairs",
+     "ml": "1946.",
+     "w": [
+      "",
+      "UN founded.",
+      "WHO founded.",
+      "Wrong."
+     ]
+    },
+    {
+     "q": "Where is the 21st G20 Leaders' Summit being held?",
+     "o": [
+      "Miami, USA",
+      "Johannesburg, South Africa",
+      "New Delhi, India",
+      "Rio de Janeiro, Brazil"
+     ],
+     "a": 0,
+     "e": "It opened on 14 December 2026 at Doral, Miami.",
+     "t": "Current affairs",
+     "ml": "മയാമി.",
+     "w": [
+      "",
+      "That was the 2025 summit.",
+      "That was the 2023 summit.",
+      "That was the 2024 summit."
+     ]
+    },
+    {
+     "q": "Which country was not invited to the G20 summit in Miami?",
+     "o": [
+      "South Africa",
+      "India",
+      "China",
+      "Brazil"
+     ],
+     "a": 0,
+     "e": "South Africa, the 2025 host, was not invited by the US.",
+     "t": "Current affairs",
+     "ml": "ദക്ഷിണാഫ്രിക്ക.",
+     "w": [
+      "",
+      "India attends.",
+      "China attends.",
+      "Brazil attends."
+     ]
+    },
+    {
+     "q": "The 'Trade Watch Quarterly' is released by:",
+     "o": [
+      "NITI Aayog",
+      "RBI",
+      "Ministry of Finance",
+      "SEBI"
+     ],
+     "a": 0,
+     "e": "NITI Aayog released its 10th Trade Watch Quarterly.",
+     "t": "Current affairs",
+     "ml": "നീതി ആയോഗ്.",
+     "w": [
+      "",
+      "Not this report.",
+      "Not this report.",
+      "Not this report."
+     ]
+    },
+    {
+     "q": "National Energy Conservation Day is observed on:",
+     "o": [
+      "14 December",
+      "5 June",
+      "22 April",
+      "11 May"
+     ],
+     "a": 0,
+     "e": "The National Energy Conservation Awards are given on this day.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 14.",
+     "w": [
+      "",
+      "Environment Day.",
+      "Earth Day.",
+      "Technology Day."
+     ]
+    },
+    {
+     "q": "The National Energy Conservation Awards are organised by:",
+     "o": [
+      "Bureau of Energy Efficiency",
+      "NTPC",
+      "ISRO",
+      "Coal India"
+     ],
+     "a": 0,
+     "e": "BEE comes under the Ministry of Power.",
+     "t": "Current affairs",
+     "ml": "BEE.",
+     "w": [
+      "",
+      "Not the organiser.",
+      "Not related.",
+      "Not the organiser."
+     ]
+    },
+    {
+     "q": "PM-KUSUM is a scheme for:",
+     "o": [
+      "Solar power for farmers",
+      "Free gas for women",
+      "Housing for the poor",
+      "Skill training"
+     ],
+     "a": 0,
+     "e": "A 4.90 MW plant under PM-KUSUM opened at Kuppam.",
+     "t": "Current affairs",
+     "ml": "കർഷകർക്ക് സോളാർ.",
+     "w": [
+      "",
+      "That is Ujjwala.",
+      "That is PMAY.",
+      "That is PMKVY."
+     ]
+    },
+    {
+     "q": "Sardar Vallabhbhai Patel died on:",
+     "o": [
+      "15 December 1950",
+      "30 January 1948",
+      "31 October 1950",
+      "27 May 1964"
+     ],
+     "a": 0,
+     "e": "His death anniversary is on 15 December.",
+     "t": "Current affairs",
+     "ml": "1950 ഡിസംബർ 15.",
+     "w": [
+      "",
+      "Gandhiji's death.",
+      "That is his birthday month and day.",
+      "Nehru's death."
+     ]
+    },
+    {
+     "q": "Vijay Diwas (16 December) marks India's victory in the war of:",
+     "o": [
+      "1971",
+      "1965",
+      "1962",
+      "1999"
+     ],
+     "a": 0,
+     "e": "Pakistan surrendered in Dhaka on 16 December 1971.",
+     "t": "Current affairs",
+     "ml": "1971.",
+     "w": [
+      "",
+      "Different war.",
+      "Different war.",
+      "Kargil, Vijay Diwas is 26 July."
+     ]
+    },
+    {
+     "q": "Under the India-US interim trade deal (Dec 2026), what US tariff will eligible Indian goods face?",
+     "o": [
+      "17%",
+      "25%",
+      "50%",
+      "10%"
+     ],
+     "a": 0,
+     "e": "17%, instead of the 25% proposed without a deal.",
+     "t": "Current affairs",
+     "ml": "പതിനേഴ് ശതമാനം.",
+     "w": [
+      "",
+      "That was the rate proposed without a deal.",
+      "That was the rate in August 2025.",
+      "That was the Section 301 duty from July 2026."
+     ]
+    },
+    {
+     "q": "Who signed the India-US interim trade deal for India?",
+     "o": [
+      "Piyush Goyal",
+      "Nirmala Sitharaman",
+      "S. Jaishankar",
+      "Ashwini Vaishnaw"
+     ],
+     "a": 0,
+     "e": "Commerce Minister Piyush Goyal signed it with USTR Jamieson Greer.",
+     "t": "Current affairs",
+     "ml": "പീയൂഷ് ഗോയൽ.",
+     "w": [
+      "",
+      "She is Finance Minister.",
+      "He is External Affairs Minister.",
+      "He is Railways Minister."
+     ]
+    },
+    {
+     "q": "India's CPI retail inflation for November 2026 was",
+     "o": [
+      "6.17%",
+      "4.00%",
+      "11.92%",
+      "2.10%"
+     ],
+     "a": 0,
+     "e": "6.17%, a 25-month high.",
+     "t": "Current affairs",
+     "ml": "6.17 ശതമാനം.",
+     "w": [
+      "",
+      "That is the RBI's target.",
+      "That was the WPI figure.",
+      "Too low."
+     ]
+    },
+    {
+     "q": "Dholavira, named a Best Tourism Village 2026, is in which state?",
+     "o": [
+      "Gujarat",
+      "Rajasthan",
+      "Haryana",
+      "Punjab"
+     ],
+     "a": 0,
+     "e": "Dholavira is in Kutch, Gujarat.",
+     "t": "Current affairs",
+     "ml": "ഗുജറാത്ത്.",
+     "w": [
+      "",
+      "Kalibangan is in Rajasthan.",
+      "Rakhigarhi is in Haryana.",
+      "Ropar is in Punjab."
+     ]
+    },
+    {
+     "q": "Where did India win both FIH Youth Hockey5s World Cup titles?",
+     "o": [
+      "Cairo",
+      "Muscat",
+      "Lausanne",
+      "Kuala Lumpur"
+     ],
+     "a": 0,
+     "e": "Cairo, Egypt.",
+     "t": "Current affairs",
+     "ml": "കെയ്റോ.",
+     "w": [
+      "",
+      "Muscat hosted the 2024 edition.",
+      "Lausanne is the FIH headquarters.",
+      "Not the venue."
+     ]
+    },
+    {
+     "q": "Paul Martin, who died in December 2026, was a former Prime Minister of",
+     "o": [
+      "Canada",
+      "Australia",
+      "UK",
+      "New Zealand"
+     ],
+     "a": 0,
+     "e": "He was Canada's 21st Prime Minister and is called the Father of the G20.",
+     "t": "Current affairs",
+     "ml": "കാനഡ.",
+     "w": [
+      "",
+      "Not Australia.",
+      "Not the UK.",
+      "Not New Zealand."
+     ]
+    },
+    {
+     "q": "Who became the 38th Commandant of the National Defence College, New Delhi?",
+     "o": [
+      "Vice Admiral C.R. Praveen Nair",
+      "Lt Gen Upendra Dwivedi",
+      "Air Marshal A.P. Singh",
+      "Admiral Dinesh K. Tripathi"
+     ],
+     "a": 0,
+     "e": "Vice Admiral C.R. Praveen Nair.",
+     "t": "Current affairs",
+     "ml": "വൈസ് അഡ്മിറൽ സി ആർ പ്രവീൺ നായർ.",
+     "w": [
+      "",
+      "He is the Army Chief.",
+      "He is the Air Chief.",
+      "He is the Navy Chief."
+     ]
+    },
+    {
+     "q": "Where did India and the European Union sign their Free Trade Agreement on 16 December 2026?",
+     "o": [
+      "Brussels",
+      "Paris",
+      "Geneva",
+      "Strasbourg"
+     ],
+     "a": 0,
+     "e": "The FTA was signed in Brussels, Belgium, in the presence of PM Modi, Ursula von der Leyen and Antonio Costa.",
+     "t": "Current affairs",
+     "ml": "ബ്രസൽസ്, ബെൽജിയം.",
+     "w": [
+      "",
+      "Paris is the capital of France, not the signing venue.",
+      "Geneva was not the venue.",
+      "Strasbourg was not the venue."
+     ]
+    },
+    {
+     "q": "Who is the Prime Minister of Belgium with whom India upgraded ties to a Strategic Partnership in December 2026?",
+     "o": [
+      "Charles Michel",
+      "Alexander De Croo",
+      "Bart De Wever",
+      "Mark Rutte"
+     ],
+     "a": 2,
+     "e": "PM Modi and Belgian PM Bart De Wever agreed on the Strategic Partnership in Brussels on 16 December 2026.",
+     "t": "Current affairs",
+     "ml": "ബാർട്ട് ഡി വെവർ.",
+     "w": [
+      "He is not the Belgian PM named in the report.",
+      "He is not the Belgian PM named in the report.",
+      "",
+      "Not the Belgian PM named in the report."
+     ]
+    },
+    {
+     "q": "India will become which number non-EU country associated with Horizon Europe from 1 January 2027?",
+     "o": [
+      "20th",
+      "22nd",
+      "24th",
+      "25th"
+     ],
+     "a": 3,
+     "e": "India becomes the 25th non-EU associated country; Horizon Europe has a EUR 93.5 billion budget for 2021-2027.",
+     "t": "Current affairs",
+     "ml": "ഇരുപത്തിയഞ്ചാമത്തെ.",
+     "w": [
+      "Wrong number; India is the 25th.",
+      "Wrong number; India is the 25th.",
+      "Wrong number; India is the 25th.",
+      ""
+     ]
+    },
+    {
+     "q": "The ACITI partnership, whose first leaders' summit Modi chaired in Miami, involves India and which two countries?",
+     "o": [
+      "USA and Japan",
+      "Australia and Canada",
+      "UK and France",
+      "Australia and Japan"
+     ],
+     "a": 1,
+     "e": "ACITI is the Australia-Canada-India Technology and Innovation Partnership, launched in Johannesburg in November 2025.",
+     "t": "Current affairs",
+     "ml": "ഓസ്ട്രേലിയ, കാനഡ.",
+     "w": [
+      "Neither country is part of ACITI.",
+      "",
+      "UK and France are not in ACITI.",
+      "Japan is not in ACITI."
+     ]
+    },
+    {
+     "q": "Ophiorrhiza pemae, one of two new plant species found in Arunachal Pradesh's Changlang district (Dec 2026), is named after whom?",
+     "o": [
+      "Kiren Rijiju",
+      "Chowna Mein",
+      "Pema Khandu",
+      "Nabam Tuki"
+     ],
+     "a": 2,
+     "e": "It is named after Arunachal Pradesh Chief Minister Pema Khandu. Ophiorrhiza belongs to the Rubiaceae (coffee) family.",
+     "t": "Current affairs",
+     "ml": "മുഖ്യമന്ത്രി പേമ ഖണ്ഡു.",
+     "w": [
+      "Kiren Rijiju is a Union Minister from Arunachal Pradesh, not the person honoured.",
+      "Chowna Mein is the Deputy Chief Minister, not the person honoured.",
+      "",
+      "Nabam Tuki is a former Chief Minister, not the person honoured."
+     ]
+    },
+    {
+     "q": "Jayanthi Kumaresh, chosen for the Sangita Kalanidhi 2026 by the Music Academy, Chennai, is an exponent of which instrument?",
+     "o": [
+      "Saraswati veena",
+      "Violin",
+      "Mridangam",
+      "Flute"
+     ],
+     "a": 0,
+     "e": "Jayanthi Kumaresh is a Saraswati veena exponent; the veena gets the honour after 34 years (last: K.P. Sivanandam, 1992).",
+     "t": "Current affairs",
+     "ml": "സരസ്വതി വീണ.",
+     "w": [
+      "",
+      "Not her instrument.",
+      "Not her instrument.",
+      "Not her instrument."
+     ]
+    },
+    {
+     "q": "How many medals did India win on Day 1 of the Track Asia Cup 2026 cycling event in New Delhi?",
+     "o": [
+      "10",
+      "12",
+      "18",
+      "28"
+     ],
+     "a": 2,
+     "e": "India won 18 medals (6 gold, 6 silver, 6 bronze) on 16 December 2026.",
+     "t": "Current affairs",
+     "ml": "പതിനെട്ട് മെഡൽ, ആറ് സ്വർണം.",
+     "w": [
+      "10 was the total number of gold medals on Day 1.",
+      "12 is the number of nations taking part.",
+      "",
+      "28 was the total number of medals awarded on Day 1."
+     ]
+    },
+    {
+     "q": "Justice Ravi Ranjan has been appointed Chairperson of which body?",
+     "o": [
+      "National Green Tribunal",
+      "National Sports Tribunal",
+      "Press Council of India",
+      "Law Commission of India"
+     ],
+     "a": 1,
+     "e": "He heads the National Sports Tribunal for five years under the National Sports Governance Act, 2025.",
+     "t": "Current affairs",
+     "ml": "ദേശീയ കായിക ട്രൈബ്യൂണൽ.",
+     "w": [
+      "Not the body he was appointed to.",
+      "",
+      "Not the body he was appointed to.",
+      "Not the body he was appointed to."
+     ]
+    },
+    {
+     "q": "From 17 December 2026, what is India's windfall tax on diesel exports?",
+     "o": [
+      "Rs 8 per litre",
+      "Rs 0.50 per litre",
+      "Rs 7.50 per litre",
+      "Nil"
+     ],
+     "a": 1,
+     "e": "It was cut from Rs 8 to Rs 0.50 per litre; the ATF export levy was removed.",
+     "t": "Current affairs",
+     "ml": "ലിറ്ററിന് അമ്പത് പൈസ.",
+     "w": [
+      "That was the rate before the cut.",
+      "",
+      "That was the old ATF export levy, now removed.",
+      "Nil applies to ATF and petrol exports, not diesel."
+     ]
+    },
+    {
+     "q": "The third Vande Bharat Express pair flagged off on 17 December 2026 runs between:",
+     "o": [
+      "Jammu Tawi and Srinagar",
+      "Katra and Srinagar",
+      "New Delhi and Katra",
+      "Jammu Tawi and Banihal"
+     ],
+     "a": 0,
+     "e": "Ashwini Vaishnaw flagged off the third Jammu Tawi–Srinagar pair, with a halt at Udhampur.",
+     "t": "Current affairs",
+     "ml": "ജമ്മു താവി, ശ്രീനഗർ.",
+     "w": [
+      "",
+      "The earlier pairs were extended from Katra to Jammu Tawi in April 2026.",
+      "This is not the route of the new pair.",
+      "Banihal is not the end point of the new pair."
+     ]
+    },
+    {
+     "q": "In December 2026 the Supreme Court banned construction in which zone of the Ganga?",
+     "o": [
+      "The 10-year floodplain",
+      "The 25-year floodplain",
+      "The entire 100-year floodplain",
+      "Only the riverbed"
+     ],
+     "a": 2,
+     "e": "The bench of Justices Pardiwala and Viswanathan barred construction in the entire 100-year floodplain zone.",
+     "t": "Current affairs",
+     "ml": "നൂറ് വർഷ വെള്ളപ്പൊക്ക സമതലം മുഴുവൻ.",
+     "w": [
+      "The order is not about a 10-year zone.",
+      "The ban covers the whole 100-year zone, not just the 25-year zone.",
+      "",
+      "The ban is wider than the riverbed."
+     ]
+    },
+    {
+     "q": "Where will the Coast Guard's new pollution control vessel 'Samudra Prachet' be based?",
+     "o": [
+      "Goa",
+      "Mumbai",
+      "Kochi",
+      "Chennai"
+     ],
+     "a": 3,
+     "e": "Built by Goa Shipyard Ltd with over 70% indigenous content, it is based at Chennai.",
+     "t": "Current affairs",
+     "ml": "ചെന്നൈ.",
+     "w": [
+      "Goa is where it was built and inducted, not its base.",
+      "It is not based at Mumbai.",
+      "It is not based at Kochi.",
+      ""
+     ]
+    },
+    {
+     "q": "Under the Kerala Witness Protection Scheme, what is the yearly spending limit per witness for Category A?",
+     "o": [
+      "Rs 5 lakh",
+      "Rs 2.5 lakh",
+      "Rs 1 lakh",
+      "Rs 10 lakh"
+     ],
+     "a": 0,
+     "e": "Category A (threat to life) gets up to Rs 5 lakh a year; B Rs 2.5 lakh; C Rs 1 lakh.",
+     "t": "Current affairs",
+     "ml": "അഞ്ച് ലക്ഷം രൂപ.",
+     "w": [
+      "",
+      "That is the limit for Category B.",
+      "That is the limit for Category C.",
+      "No category has a Rs 10 lakh limit."
+     ]
+    },
+    {
+     "q": "Sara Duterte, convicted in an impeachment trial on 17 December 2026, was Vice President of:",
+     "o": [
+      "Indonesia",
+      "Philippines",
+      "Thailand",
+      "Malaysia"
+     ],
+     "a": 1,
+     "e": "The Philippine Senate convicted her, 15 of 20 senator-judges voting to convict.",
+     "t": "Current affairs",
+     "ml": "ഫിലിപ്പീൻസ്.",
+     "w": [
+      "She is not from Indonesia.",
+      "",
+      "She is not from Thailand.",
+      "She is not from Malaysia."
+     ]
+    },
+    {
+     "q": "India's men assured their first World Squash Team Championship medal by beating which team in the quarter-final?",
+     "o": [
+      "Germany",
+      "France",
+      "Switzerland",
+      "Spain"
+     ],
+     "a": 2,
+     "e": "India beat Switzerland 2-0 at Cheongju on 17 December 2026.",
+     "t": "Current affairs",
+     "ml": "സ്വിറ്റ്സർലൻഡ്.",
+     "w": [
+      "India beat Germany in the pre-quarter-final.",
+      "France was the semi-final opponent.",
+      "",
+      "India beat Spain in the pool stage."
+     ]
+    },
+    {
+     "q": "Under the revised financial powers released on 17 December 2026, the Secretary, Department of Military Affairs, can approve buying up to:",
+     "o": [
+      "Rs 100 crore",
+      "Rs 500 crore",
+      "Rs 1.25 lakh crore",
+      "Rs 1,000 crore"
+     ],
+     "a": 3,
+     "e": "Up to Rs 1,000 crore for ammunition, fuel, naval and aviation stores; effective 21 December 2026.",
+     "t": "Current affairs",
+     "ml": "ആയിരം കോടി രൂപ.",
+     "w": [
+      "This is lower than the new limit.",
+      "This is lower than the new limit.",
+      "That is the total revenue-route buying it should ease, not one officer's limit.",
+      ""
+     ]
+    },
+    {
+     "q": "INS Amini, commissioned on 18 December 2026, is named after an island in which Union Territory?",
+     "o": [
+      "Andaman and Nicobar Islands",
+      "Lakshadweep",
+      "Puducherry",
+      "Daman and Diu"
+     ],
+     "a": 1,
+     "e": "It is named after Amini Island in Lakshadweep; it is an Anti-Submarine Warfare Shallow Water Craft built by GRSE.",
+     "t": "Current affairs",
+     "ml": "ലക്ഷദ്വീപിലെ അമിനി ദ്വീപ്.",
+     "w": [
+      "Amini is not in the Andaman and Nicobar group.",
+      "",
+      "Puducherry was where the President opened the science exhibition, not the ship's name.",
+      "Daman and Diu has no Amini island."
+     ]
+    },
+    {
+     "q": "What are India's SAF blending targets for international flights in 2027, 2028 and 2030?",
+     "o": [
+      "2%, 5%, 10%",
+      "5%, 10%, 20%",
+      "1%, 2%, 5%",
+      "1%, 3%, 6%"
+     ],
+     "a": 2,
+     "e": "1% in 2027, 2% in 2028 and 5% in 2030.",
+     "t": "Current affairs",
+     "ml": "ഒന്ന്, രണ്ട്, അഞ്ച് ശതമാനം.",
+     "w": [
+      "These figures are too high; 2027 starts at 1%.",
+      "These are not the SAF targets.",
+      "",
+      "2028 and 2030 targets are 2% and 5%, not 3% and 6%."
+     ]
+    },
+    {
+     "q": "Where was the 53rd Rashtriya Bal Vigyanik Pradarshini inaugurated by President Droupadi Murmu?",
+     "o": [
+      "Puducherry",
+      "Bhubaneswar",
+      "Hyderabad",
+      "Thiruvananthapuram"
+     ],
+     "a": 0,
+     "e": "At the Old Port ground, Puducherry, on 18 December 2026; organised by NCERT.",
+     "t": "Current affairs",
+     "ml": "പുതുച്ചേരി.",
+     "w": [
+      "",
+      "Not held in Bhubaneswar.",
+      "Hyderabad was her next stop, not the venue.",
+      "Thiruvananthapuram hosted IFFK, not this exhibition."
+     ]
+    },
+    {
+     "q": "Under the Fugitive Economic Offenders Act, a warrant must exist for an offence involving at least how much money?",
+     "o": [
+      "₹10 crore",
+      "₹50 crore",
+      "₹500 crore",
+      "₹100 crore"
+     ],
+     "a": 3,
+     "e": "₹100 crore or more; Mehul Choksi was declared under Section 12 by a Mumbai PMLA court.",
+     "t": "Current affairs",
+     "ml": "നൂറ് കോടി രൂപ.",
+     "w": [
+      "Too low; the threshold is ₹100 crore.",
+      "Too low; the threshold is ₹100 crore.",
+      "Too high; the threshold is ₹100 crore.",
+      ""
+     ]
+    },
+    {
+     "q": "Which body administers the Atal Pension Yojana, which crossed 10 crore enrolments in December 2026?",
+     "o": [
+      "EPFO",
+      "PFRDA",
+      "LIC",
+      "NABARD"
+     ],
+     "a": 1,
+     "e": "The Pension Fund Regulatory and Development Authority (PFRDA).",
+     "t": "Current affairs",
+     "ml": "പി എഫ് ആർ ഡി എ.",
+     "w": [
+      "EPFO runs provident fund schemes, not APY.",
+      "",
+      "LIC is an insurer, not the APY administrator.",
+      "NABARD is a rural development bank."
+     ]
+    },
+    {
+     "q": "According to a CMFRI study (Dec 2026), juvenile fishing of five species causes Kerala an annual loss of about:",
+     "o": [
+      "₹36 crore",
+      "₹3,600 crore",
+      "₹360 crore",
+      "₹760 crore"
+     ],
+     "a": 2,
+     "e": "₹360 crore a year, from threadfin bream, lizard fish, squid, oil sardine and grouper.",
+     "t": "Current affairs",
+     "ml": "മുന്നൂറ്റി അറുപത് കോടി രൂപ.",
+     "w": [
+      "Ten times too small.",
+      "Ten times too large.",
+      "",
+      "76 is the number of predatory species affected, not the loss."
+     ]
+    },
+    {
+     "q": "The UK plans to replace the House of Lords with which elected chamber?",
+     "o": [
+      "House of Regions",
+      "National Assembly of Britain",
+      "People's Council",
+      "Senate of the Nations and Regions"
+     ],
+     "a": 3,
+     "e": "PM Andy Burnham announced an elected Senate of the Nations and Regions, from the next election expected by 2029.",
+     "t": "Current affairs",
+     "ml": "സെനറ്റ് ഓഫ് ദി നേഷൻസ് ആൻഡ് റീജിയൻസ്.",
+     "w": [
+      "Not the announced name.",
+      "Not the announced name.",
+      "Not the announced name.",
+      ""
+     ]
+    },
+    {
+     "q": "India's men's team won its first medal, a bronze, at the 2026 World Squash Team Championships held in:",
+     "o": [
+      "Cheongju, South Korea",
+      "Hong Kong, China",
+      "Chennai, India",
+      "Cairo, Egypt"
+     ],
+     "a": 0,
+     "e": "Cheongju, South Korea; India lost 1-2 to France in the semifinal.",
+     "t": "Current affairs",
+     "ml": "ദക്ഷിണ കൊറിയയിലെ ചിയോങ്ജു.",
+     "w": [
+      "",
+      "Hong Kong hosted the 2024 edition, where India came fifth.",
+      "Not held in India.",
+      "Not held in Egypt."
+     ]
+    },
+    {
+     "q": "Goa was liberated from Portuguese rule on 19 December 1961 through which military operation?",
+     "o": [
+      "Operation Polo",
+      "Operation Vijay",
+      "Operation Meghdoot",
+      "Operation Blue Star"
+     ],
+     "a": 1,
+     "e": "Operation Vijay freed Goa, Daman and Diu on 19 December 1961; Goa marked its 65th Liberation Day on 19 December 2026.",
+     "t": "Current affairs",
+     "ml": "ഓപ്പറേഷൻ വിജയ്.",
+     "w": [
+      "Operation Polo (1948) integrated Hyderabad, not Goa.",
+      "",
+      "Operation Meghdoot (1984) was in the Siachen Glacier.",
+      "Operation Blue Star (1984) was at the Golden Temple, Amritsar."
+     ]
+    },
+    {
+     "q": "Who scored an unbeaten 172 as India beat Sri Lanka by nine wickets in the third ODI at Ahmedabad on 19 December 2026?",
+     "o": [
+      "Virat Kohli",
+      "Rohit Sharma",
+      "KL Rahul",
+      "Shubman Gill"
+     ],
+     "a": 3,
+     "e": "Captain Shubman Gill made 172* and Virat Kohli 107* as India chased 312 to win the series 2-1.",
+     "t": "Current affairs",
+     "ml": "ശുഭ്മാൻ ഗിൽ (172*).",
+     "w": [
+      "Kohli made the other unbeaten century, 107*, not 172.",
+      "Rohit Sharma was not one of the two unbeaten centurions.",
+      "KL Rahul was not one of the two unbeaten centurions.",
+      ""
+     ]
+    },
+    {
+     "q": "Which film won the Suvarna Chakoram (best film) at the 31st IFFK?",
+     "o": [
+      "Gugu's World",
+      "Selvi",
+      "I Am Mario",
+      "Chevittorma"
+     ],
+     "a": 0,
+     "e": "The Brazilian film Gugu's World, directed by Allan Deberton, won the Suvarna Chakoram (Golden Crow Pheasant).",
+     "t": "Current affairs",
+     "ml": "ഗുഗുസ് വേൾഡ് (ബ്രസീൽ).",
+     "w": [
+      "",
+      "Selvi won the Rajata Chakoram for its director Sailesh Rathnakumar.",
+      "I Am Mario won the best debut director award.",
+      "Chevittorma won the audience poll award."
+     ]
+    },
+    {
+     "q": "The Ministry of Ayush has declared which date as Siddha Day every year?",
+     "o": [
+      "3 January",
+      "23 September",
+      "21 December",
+      "10 April"
+     ],
+     "a": 2,
+     "e": "21 December was notified as Siddha Day; the 10th Siddha Day is in Chennai with the theme 'Siddha for One Health'.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 21.",
+     "w": [
+      "3 January was the date of the 9th Siddha Day celebration in 2026, not the newly notified annual date.",
+      "23 September is Ayurveda Day.",
+      "",
+      "10 April is World Homoeopathy Day."
+     ]
+    },
+    {
+     "q": "For how many years is the India–US Memorandum of Arrangement on Mutual Submarine Rescue Support, signed at the Pentagon?",
+     "o": [
+      "5 years",
+      "15 years",
+      "10 years",
+      "20 years"
+     ],
+     "a": 2,
+     "e": "It is a 10-year arrangement signed by Rear Admiral Andrew Miller and Commodore Amit Sood.",
+     "t": "Current affairs",
+     "ml": "10 വർഷം.",
+     "w": [
+      "The arrangement is longer than 5 years.",
+      "It is for 10 years, not 15.",
+      "",
+      "It is for 10 years, not 20."
+     ]
+    },
+    {
+     "q": "Pillar 1 of Semicon 2.0, launched by Ashwini Vaishnaw in December 2026, deals with which area?",
+     "o": [
+      "Chip design",
+      "Fabrication plants",
+      "Packaging and testing",
+      "Rare earth mining"
+     ],
+     "a": 0,
+     "e": "Pillar 1 is Design; it aims for an Indian fabless company in the world's top five within ten years.",
+     "t": "Current affairs",
+     "ml": "ഡിസൈൻ.",
+     "w": [
+      "",
+      "Pillar 1 is about design, not fabs.",
+      "Pillar 1 is about design, not packaging.",
+      "Rare earth mining is not part of this pillar."
+     ]
+    },
+    {
+     "q": "Minakshi Hooda is ranked world No. 1 by World Boxing in which women's weight category?",
+     "o": [
+      "51 kg",
+      "57 kg",
+      "54 kg",
+      "48 kg"
+     ],
+     "a": 3,
+     "e": "Minakshi Hooda tops the 48 kg rankings; Jaismine Lamboria tops 57 kg.",
+     "t": "Current affairs",
+     "ml": "48 കിലോ.",
+     "w": [
+      "Nikhat Zareen is India's boxer in 51 kg, ranked 9th.",
+      "57 kg is Jaismine Lamboria's category.",
+      "Preeti Pawar is India's 54 kg boxer, ranked 5th.",
+      ""
+     ]
+    },
+    {
+     "q": "Which sport will be the first competition of the Los Angeles 2028 Olympics, starting on 10 July 2028 in New York?",
+     "o": [
+      "Swimming",
+      "Football",
+      "Athletics",
+      "Archery"
+     ],
+     "a": 1,
+     "e": "Football starts first, at New York Stadium in Queens, four days before the 14 July opening ceremony.",
+     "t": "Current affairs",
+     "ml": "ഫുട്ബോൾ.",
+     "w": [
+      "Swimming is not the opening competition.",
+      "",
+      "Athletics is not the opening competition.",
+      "Archery is not the opening competition."
+     ]
+    },
+    {
+     "q": "Under which Article of the Constitution does the President summon Parliament, with no more than six months between two sessions?",
+     "o": [
+      "Article 85",
+      "Article 74",
+      "Article 123",
+      "Article 352"
+     ],
+     "a": 0,
+     "e": "Article 85 lets the President summon Parliament; the gap between sessions cannot exceed six months. The Winter Session runs from 21 to 30 December 2026.",
+     "t": "Current affairs",
+     "ml": "അനുച്ഛേദം 85.",
+     "w": [
+      "",
+      "Article 74 is about the Council of Ministers aiding and advising the President.",
+      "Article 123 is the President's power to issue ordinances.",
+      "Article 352 deals with a National Emergency."
+     ]
+    },
+    {
+     "q": "At the BRICS Sherpas' meeting in Jaipur on 20 December 2026, India handed over the BRICS chairship for 2027 to which country?",
+     "o": [
+      "Brazil",
+      "Russia",
+      "China",
+      "South Africa"
+     ],
+     "a": 2,
+     "e": "India's BRICS Sherpa Rudrendra Tandon handed the gavel to China, the 2027 Chair, at the 4th Sherpa meeting in Jaipur.",
+     "t": "Current affairs",
+     "ml": "ചൈന.",
+     "w": [
+      "Brazil is not the 2027 Chair; China is.",
+      "Russia hosted the first BRIC summit (Yekaterinburg, 2009) but is not the 2027 Chair.",
+      "",
+      "South Africa is a member but not the 2027 Chair."
+     ]
+    },
+    {
+     "q": "Which state ranked first among North Eastern and Himalayan States in NITI Aayog's Fiscal Health Index, with a score of 59.5?",
+     "o": [
+      "Assam",
+      "Sikkim",
+      "Mizoram",
+      "Arunachal Pradesh"
+     ],
+     "a": 3,
+     "e": "Arunachal Pradesh topped the group with 59.5, scoring 97.6 in quality of expenditure.",
+     "t": "Current affairs",
+     "ml": "അരുണാചൽ പ്രദേശ്.",
+     "w": [
+      "Assam was not reported as the topper.",
+      "Sikkim was not reported as the topper.",
+      "Mizoram was not reported as the topper.",
+      ""
+     ]
+    },
+    {
+     "q": "The HTT-40 basic trainer 'Ankur', to be inducted into the IAF on 22 December 2026, is built by:",
+     "o": [
+      "DRDO",
+      "Hindustan Aeronautics Limited",
+      "Bharat Electronics Limited",
+      "Tata Advanced Systems"
+     ],
+     "a": 1,
+     "e": "Ankur is an indigenous aircraft from HAL; 70 were ordered in March 2023 for over Rs 6,800 crore.",
+     "t": "Current affairs",
+     "ml": "ഹിന്ദുസ്ഥാൻ എയറോനോട്ടിക്സ് ലിമിറ്റഡ് (HAL).",
+     "w": [
+      "DRDO is a research body; HAL builds the HTT-40.",
+      "",
+      "BEL makes defence electronics, not this aircraft.",
+      "Tata Advanced Systems is not the maker of the HTT-40."
+     ]
+    },
+    {
+     "q": "Sashastra Seema Bal, which marked its Raising Day on 20 December, guards India's borders with:",
+     "o": [
+      "Pakistan and China",
+      "Nepal and Bhutan",
+      "Bangladesh and Myanmar",
+      "Sri Lanka and Maldives"
+     ],
+     "a": 1,
+     "e": "SSB, set up in 1963 as the Special Service Bureau, guards the Nepal and Bhutan borders under the Ministry of Home Affairs.",
+     "t": "Current affairs",
+     "ml": "നേപ്പാൾ, ഭൂട്ടാൻ.",
+     "w": [
+      "These borders are guarded mainly by BSF and ITBP.",
+      "",
+      "These are guarded by BSF and Assam Rifles.",
+      "These are sea boundaries, not SSB land borders."
+     ]
+    },
+    {
+     "q": "The Punalur Suspension Bridge, marking its 150th year, is built across which river?",
+     "o": [
+      "Periyar",
+      "Bharathapuzha",
+      "Kallada",
+      "Pamba"
+     ],
+     "a": 2,
+     "e": "The bridge in Kollam district spans the Kallada river; it was completed in 1877 to a design by Albert Henry.",
+     "t": "Current affairs",
+     "ml": "കല്ലടയാറ്.",
+     "w": [
+      "Periyar flows through central Kerala, not Punalur.",
+      "Bharathapuzha flows through Palakkad and Malappuram.",
+      "",
+      "Pamba flows past Sabarimala, not Punalur."
+     ]
+    },
+    {
+     "q": "International Human Solidarity Day is observed every year on:",
+     "o": [
+      "20 December",
+      "10 December",
+      "18 December",
+      "21 December"
+     ],
+     "a": 0,
+     "e": "The UN General Assembly proclaimed 20 December as International Human Solidarity Day in 2005.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 20.",
+     "w": [
+      "",
+      "10 December is Human Rights Day.",
+      "18 December is International Migrants Day.",
+      "21 December has been declared Siddha Day."
+     ]
+    },
+    {
+     "q": "In the final of the ACC U-19 Women's T20 Asia Cup in Dubai on 20 December 2026, India beat which team by 65 runs?",
+     "o": [
+      "Bangladesh",
+      "Pakistan",
+      "Nepal",
+      "Sri Lanka"
+     ],
+     "a": 3,
+     "e": "India (172/4) beat Sri Lanka (107/9) by 65 runs; Bhavika Ahire was captain.",
+     "t": "Current affairs",
+     "ml": "ശ്രീലങ്ക.",
+     "w": [
+      "India beat Bangladesh by 55 runs in the semi-final, not the final.",
+      "Pakistan did not play the final.",
+      "Nepal did not play the final.",
+      ""
+     ]
+    },
+    {
+     "q": "On 21 December 2026, the first batch of Supplementary Demands for Grants for 2026-27 sought additional expenditure of about how much?",
+     "o": [
+      "₹1.57 lakh crore",
+      "₹1.10 lakh crore",
+      "₹47,274 crore",
+      "₹21,770 crore"
+     ],
+     "a": 0,
+     "e": "FM Nirmala Sitharaman sought ₹1.57 lakh crore; over ₹1.10 lakh crore is net cash outgo. Supplementary grants come under Article 115.",
+     "t": "Current affairs",
+     "ml": "₹1.57 ലക്ഷം കോടി.",
+     "w": [
+      "",
+      "₹1.10 lakh crore is only the net cash outgo part.",
+      "₹47,274 crore is the part met from savings and extra receipts.",
+      "₹21,770 crore is for fertiliser subsidies and other items."
+     ]
+    },
+    {
+     "q": "With which two appointments does the Supreme Court reach its full strength of 38 judges on 22 December 2026?",
+     "o": [
+      "Surya Kant and K M Nataraj",
+      "Ashwani Kumar Mishra and K M Nataraj",
+      "Ashwani Kumar Mishra and Surya Kant",
+      "Piyush Goyal and K M Nataraj"
+     ],
+     "a": 1,
+     "e": "Punjab and Haryana HC Chief Justice Ashwani Kumar Mishra and senior advocate K M Nataraj take oath; the strength was raised from 34 to 38 in May 2026.",
+     "t": "Current affairs",
+     "ml": "അശ്വനി കുമാർ മിശ്രയും കെ എം നടരാജും.",
+     "w": [
+      "Surya Kant is the Chief Justice who heads the Collegium, not a new appointee.",
+      "",
+      "Surya Kant is already Chief Justice, not one of the two new judges.",
+      "Piyush Goyal is the Commerce Minister, not a judge."
+     ]
+    },
+    {
+     "q": "ICGS Aparajit, commissioned on 21 December 2026, completes which class of Fast Patrol Vessels?",
+     "o": [
+      "Kalvari class",
+      "Vikrant class",
+      "Adamya class",
+      "Arnala class"
+     ],
+     "a": 2,
+     "e": "Aparajit, built at Goa Shipyard and based at Haldia, completes the eight-vessel Adamya-class series begun in 2022.",
+     "t": "Current affairs",
+     "ml": "അദമ്യ ക്ലാസ്.",
+     "w": [
+      "Kalvari class are Navy submarines, not Coast Guard patrol vessels.",
+      "Vikrant is the Navy's aircraft carrier class.",
+      "",
+      "Arnala is not the class that Aparajit completes; it is the Adamya class."
+     ]
+    },
+    {
+     "q": "The US Congress passed the Eastern Mediterranean Gateway Act in support of which corridor?",
+     "o": [
+      "International North-South Transport Corridor",
+      "China-Pakistan Economic Corridor",
+      "Belt and Road Initiative",
+      "India-Middle East-Europe Economic Corridor"
+     ],
+     "a": 3,
+     "e": "The Act supports IMEC, announced at the G20 Summit in New Delhi in September 2023.",
+     "t": "Current affairs",
+     "ml": "ഇന്ത്യ മിഡിൽ ഈസ്റ്റ് യൂറോപ്പ് സാമ്പത്തിക ഇടനാഴി (IMEC).",
+     "w": [
+      "INSTC links India with Russia via Iran; the Act is about IMEC.",
+      "CPEC is a China-Pakistan project, not the subject of this Act.",
+      "IMEC is described as an alternative to China's Belt and Road Initiative.",
+      ""
+     ]
+    },
+    {
+     "q": "Under which scheme will the Centre supply 25,000 tonnes of Christmas rice to Kerala at ₹23.90 per kg?",
+     "o": [
+      "PM-KISAN",
+      "Anna Bhadratha scheme",
+      "Open Market Sale Scheme",
+      "Annapurna scheme"
+     ],
+     "a": 1,
+     "e": "The rice comes under the Anna Bhadratha scheme after the Centre turned down extra rice under the OMSS; it will be sold through ration shops, Supplyco and Maveli stores.",
+     "t": "Current affairs",
+     "ml": "അന്ന ഭദ്രത പദ്ധതി.",
+     "w": [
+      "PM-KISAN is income support for farmers, not rice supply.",
+      "",
+      "The Centre turned down Kerala's request under the Open Market Sale Scheme.",
+      "Annapurna is not the scheme named for this supply."
+     ]
+    },
+    {
+     "q": "Which atoll, the largest in the Chagos Archipelago, hosts a joint US-UK military base?",
+     "o": [
+      "Male",
+      "Minicoy",
+      "Diego Garcia",
+      "Port Louis"
+     ],
+     "a": 2,
+     "e": "Diego Garcia is the largest and southernmost atoll of the Chagos Archipelago; the Maldives renewed its claim over Chagos.",
+     "t": "Current affairs",
+     "ml": "ഡീഗോ ഗാർഷ്യ.",
+     "w": [
+      "Male is in the Maldives, not in the Chagos Archipelago.",
+      "Minicoy is part of Lakshadweep, India.",
+      "",
+      "Port Louis is in Mauritius, not in Chagos."
+     ]
+    },
+    {
+     "q": "On 21 December 2026, India handed over 12,000 HPV diagnostic and testing kits to which country?",
+     "o": [
+      "Somalia",
+      "Kenya",
+      "Sudan",
+      "Ethiopia"
+     ],
+     "a": 0,
+     "e": "Ambassador Dr Adarsh Swaika handed the kits to Somalia's DG of Health in Mogadishu. HPV causes cervical cancer (WHO).",
+     "t": "Current affairs",
+     "ml": "സൊമാലിയ.",
+     "w": [
+      "",
+      "Kenya did not receive these kits.",
+      "Sudan did not receive these kits.",
+      "Ethiopia did not receive these kits."
+     ]
+    },
+    {
+     "q": "Which day is observed on 21 December as declared by the UN General Assembly in a resolution co-sponsored by India?",
+     "o": [
+      "International Day of Yoga",
+      "International Human Solidarity Day",
+      "Siddha Day",
+      "World Meditation Day"
+     ],
+     "a": 3,
+     "e": "World Meditation Day is observed on 21 December; it was first observed in 2024. International Day of Yoga is on 21 June.",
+     "t": "Current affairs",
+     "ml": "ലോക ധ്യാന ദിനം.",
+     "w": [
+      "International Day of Yoga is on 21 June.",
+      "Human Solidarity Day is on 20 December.",
+      "Siddha Day (21 December) was declared by India's Ministry of Ayush, not the UN General Assembly.",
+      ""
+     ]
+    },
+    {
+     "q": "National Mathematics Day, observed on 22 December, marks the birth anniversary of which mathematician?",
+     "o": [
+      "Srinivasa Ramanujan",
+      "Aryabhata",
+      "C. V. Raman",
+      "P. C. Mahalanobis"
+     ],
+     "a": 0,
+     "e": "Ramanujan was born on 22 December 1887 in Erode; the day was declared in 2011.",
+     "t": "Current affairs",
+     "ml": "ശ്രീനിവാസ രാമാനുജൻ.",
+     "w": [
+      "",
+      "Aryabhata was an ancient astronomer-mathematician; the day is not linked to him.",
+      "C. V. Raman was a physicist; 22 December is not linked to him.",
+      "Mahalanobis was a statistician; 22 December is not his birth anniversary."
+     ]
+    },
+    {
+     "q": "Which state won the Khelo India Youth Games 2026, its fourth consecutive title?",
+     "o": [
+      "Haryana",
+      "Maharashtra",
+      "Rajasthan",
+      "Telangana"
+     ],
+     "a": 1,
+     "e": "Maharashtra won 143 medals (58 gold) at the 8th KIYG in Hyderabad.",
+     "t": "Current affairs",
+     "ml": "മഹാരാഷ്ട്ര.",
+     "w": [
+      "Haryana finished second with 49 gold.",
+      "",
+      "Rajasthan finished third with 22 gold.",
+      "Telangana was the host state, not the champion."
+     ]
+    },
+    {
+     "q": "Catherine Pollard, recommended by the UN Security Council as interim UN Secretary-General, is a diplomat from which country?",
+     "o": [
+      "Jamaica",
+      "Norway",
+      "Guyana",
+      "Portugal"
+     ],
+     "a": 2,
+     "e": "Pollard is Guyanese; her interim term is 1 January to 28 February 2027.",
+     "t": "Current affairs",
+     "ml": "ഗയാന.",
+     "w": [
+      "She is not from Jamaica.",
+      "Norway was the country of the first Secretary-General, Trygve Lie.",
+      "",
+      "Portugal is the country of outgoing Secretary-General António Guterres."
+     ]
+    },
+    {
+     "q": "The Navy's two indigenous 'Shakti' Electronic Warfare systems will be supplied under a ₹440 crore contract with which company?",
+     "o": [
+      "HAL",
+      "Mazagon Dock Shipbuilders",
+      "Garden Reach Shipbuilders",
+      "Bharat Electronics Limited"
+     ],
+     "a": 3,
+     "e": "The contract was signed with BEL, Hyderabad, on 22 December 2026.",
+     "t": "Current affairs",
+     "ml": "ബി ഇ എൽ (ഭാരത് ഇലക്ട്രോണിക്സ്).",
+     "w": [
+      "HAL makes aircraft and was not the contracted firm.",
+      "Mazagon Dock builds ships, not these EW systems.",
+      "GRSE is a shipyard, not the EW system supplier.",
+      ""
+     ]
+    },
+    {
+     "q": "SEBI has reduced the minimum application size in SME IPOs to:",
+     "o": [
+      "Rs. 2 lakh",
+      "Rs. 1 lakh",
+      "Rs. 50,000",
+      "Rs. 25,000"
+     ],
+     "a": 1,
+     "e": "It is now Rs. 1 lakh (four lots of Rs. 25,000), down from Rs. 2 lakh.",
+     "t": "Current affairs",
+     "ml": "₹1 ലക്ഷം.",
+     "w": [
+      "Rs. 2 lakh was the old minimum.",
+      "",
+      "Rs. 50,000 is the fine per instance for non-cooperation by listed firms.",
+      "Rs. 25,000 is the size of one lot."
+     ]
+    },
+    {
+     "q": "By what percentage did India's installed power generation capacity grow between 2014 and October 2026, as per the Ministry of Power?",
+     "o": [
+      "55 percent",
+      "46 percent",
+      "126 percent",
+      "271 percent"
+     ],
+     "a": 2,
+     "e": "Capacity rose from 249 GW to over 563 GW, a 126 percent rise.",
+     "t": "Current affairs",
+     "ml": "126 ശതമാനം.",
+     "w": [
+      "55 percent is the rise in per capita power consumption.",
+      "46 percent is the rise in fish production under PMMSY.",
+      "",
+      "271 is the peak demand in GW met this year, not a percentage."
+     ]
+    },
+    {
+     "q": "The Kerala High Court has ordered a complete halt to spot bookings at Sabarimala from which date?",
+     "o": [
+      "30 December",
+      "18 December",
+      "31 December",
+      "25 December"
+     ],
+     "a": 3,
+     "e": "Spot bookings stop from 25 December; daily bookings capped at 90,000.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ 25.",
+     "w": [
+      "30 December is when the temple reopens for Makaravilakku.",
+      "18 December was one of the heavy-rush days cited.",
+      "31 December is the date of the Kerala PSC notification.",
+      ""
+     ]
+    },
+    {
+     "q": "'The Dragon Letter', shortlisted for the 99th Academy Awards in the Live Action Short Film category, was made by a filmmaker from:",
+     "o": [
+      "Ladakh",
+      "Sikkim",
+      "Assam",
+      "Kerala"
+     ],
+     "a": 0,
+     "e": "It was written and directed by Ladakhi filmmaker Stanzin Jigmet.",
+     "t": "Current affairs",
+     "ml": "ലഡാക്ക്.",
+     "w": [
+      "",
+      "The filmmaker is not from Sikkim.",
+      "The filmmaker is not from Assam.",
+      "The filmmaker is not from Kerala."
+     ]
+    },
+    {
+     "q": "National Farmers' Day (Kisan Diwas), observed on 23 December, marks the birth anniversary of which former Prime Minister?",
+     "o": [
+      "Lal Bahadur Shastri",
+      "Morarji Desai",
+      "Chaudhary Charan Singh",
+      "V. P. Singh"
+     ],
+     "a": 2,
+     "e": "Charan Singh was born on 23 December 1902 in Noorpur (UP); the day was declared in 2001. 2026 marked his 124th birth anniversary.",
+     "t": "Current affairs",
+     "ml": "ചൗധരി ചരൺ സിംഗ്.",
+     "w": [
+      "Kisan Diwas is not linked to Lal Bahadur Shastri; it marks Charan Singh.",
+      "Morarji Desai's birth anniversary is not 23 December.",
+      "",
+      "V. P. Singh's birth anniversary is not observed as Kisan Diwas."
+     ]
+    },
+    {
+     "q": "Who delivered the 39th Intelligence Bureau Centenary Endowment Lecture at Vigyan Bhawan on 23 December 2026?",
+     "o": [
+      "C. P. Radhakrishnan",
+      "Om Birla",
+      "Mahesh Dixit",
+      "Bandi Sanjay Kumar"
+     ],
+     "a": 0,
+     "e": "Vice President C. P. Radhakrishnan spoke on 'Atmanirbhar Bharat: Strength, Security and Justice'. The IB was founded in 1887.",
+     "t": "Current affairs",
+     "ml": "ഉപരാഷ്ട്രപതി സി.പി. രാധാകൃഷ്ണൻ.",
+     "w": [
+      "",
+      "Om Birla paid tributes to Charan Singh in Samvidhan Sadan that day; he did not give the IB lecture.",
+      "Mahesh Dixit is the IB Director; he attended, the Vice President spoke.",
+      "Bandi Sanjay Kumar, MoS Home, attended the lecture but did not deliver it."
+     ]
+    },
+    {
+     "q": "As told to the Lok Sabha on 23 December 2026, how many supercomputers have been deployed under the National Supercomputing Mission?",
+     "o": [
+      "25",
+      "34",
+      "50",
+      "43"
+     ],
+     "a": 3,
+     "e": "43 supercomputers with about 100 petaflops; 7 more will take capacity above 125 petaflops. The mission began in April 2015.",
+     "t": "Current affairs",
+     "ml": "43 സൂപ്പർ കമ്പ്യൂട്ടറുകൾ (~100 പെറ്റാഫ്ലോപ്സ്).",
+     "w": [
+      "25 is not the figure; 43 systems are deployed.",
+      "34 is not the figure; 43 systems are deployed.",
+      "50 would be reached only with the 7 systems still being installed; 43 are deployed now.",
+      ""
+     ]
+    },
+    {
+     "q": "PM Surya Ghar: Muft Bijli Yojana crossed which milestone of beneficiary households, as announced on 23 December 2026?",
+     "o": [
+      "50 lakh",
+      "75 lakh",
+      "1 crore",
+      "25 lakh"
+     ],
+     "a": 1,
+     "e": "75.13 lakh households and about 22 GW of rooftop solar; the target is 1 crore homes.",
+     "t": "Current affairs",
+     "ml": "75 ലക്ഷം വീടുകൾ.",
+     "w": [
+      "50 lakh was crossed earlier; the new milestone is 75 lakh.",
+      "",
+      "1 crore is the target, not yet reached.",
+      "25 lakh is far below the 75.13 lakh reached."
+     ]
+    },
+    {
+     "q": "The National Anti-Doping (Amendment) Bill, 2026, passed by the Rajya Sabha on 23 December 2026, amends the National Anti-Doping Act of which year?",
+     "o": [
+      "2019",
+      "2022",
+      "2015",
+      "2010"
+     ],
+     "a": 1,
+     "e": "It amends the National Anti-Doping Act, 2022; supplying prohibited drugs can bring up to 5 years' jail and a Rs 2 lakh fine.",
+     "t": "Current affairs",
+     "ml": "2022-ലെ ദേശീയ ഉത്തേജക വിരുദ്ധ നിയമം.",
+     "w": [
+      "There is no 2019 National Anti-Doping Act.",
+      "",
+      "There is no 2015 National Anti-Doping Act.",
+      "There is no 2010 National Anti-Doping Act."
+     ]
+    },
+    {
+     "q": "Who has been appointed Chairman and Managing Director of BSNL for three years?",
+     "o": [
+      "Vivek Aggarwal",
+      "Mahesh Dixit",
+      "Jitin Prasada",
+      "Tarun Chhabra"
+     ],
+     "a": 3,
+     "e": "Former Nokia India head Tarun Chhabra was appointed by a DoT order dated 22 December 2026. BSNL was set up on 1 October 2000.",
+     "t": "Current affairs",
+     "ml": "തരുൺ ഛാബ്ര.",
+     "w": [
+      "Vivek Aggarwal is the Culture Secretary.",
+      "Mahesh Dixit is the Director of the Intelligence Bureau.",
+      "Jitin Prasada is a Minister of State (MeitY).",
+      ""
+     ]
+    },
+    {
+     "q": "According to the Commerce Ministry's Year-End Review 2026, India's total exports in April-September 2026 reached a record of about:",
+     "o": [
+      "US$ 479 billion",
+      "US$ 259.5 billion",
+      "US$ 862.8 billion",
+      "US$ 219.8 billion"
+     ],
+     "a": 0,
+     "e": "Total exports were US$ 479.0 billion, up 14.5%; merchandise US$ 259.5 billion and services US$ 219.8 billion.",
+     "t": "Current affairs",
+     "ml": "479 ബില്യൺ ഡോളർ.",
+     "w": [
+      "",
+      "US$ 259.5 billion is merchandise exports only.",
+      "US$ 862.8 billion is total exports for the full year 2025-26.",
+      "US$ 219.8 billion is services exports only."
+     ]
+    },
+    {
+     "q": "How much did the Kerala Cabinet sanction on 23 December 2026 for December's social security pensions?",
+     "o": [
+      "Rs 43.03 crore",
+      "Rs 1,200 crore",
+      "Rs 1,902.83 crore",
+      "Rs 75,021 crore"
+     ],
+     "a": 2,
+     "e": "CM V. D. Satheesan announced Rs 1,902.83 crore for social security pensions and Rs 43.03 crore for the Pravasi Welfare Pension Fund.",
+     "t": "Current affairs",
+     "ml": "₹1,902.83 കോടി.",
+     "w": [
+      "Rs 43.03 crore went to the Pravasi Welfare Pension Fund.",
+      "Rs 1,200 crore is not the figure announced.",
+      "",
+      "Rs 75,021 crore is the outlay of PM Surya Ghar, not Kerala's pension amount."
+     ]
+    },
+    {
+     "q": "National Consumer Day, observed on 24 December, marks the assent to which law?",
+     "o": [
+      "Consumer Protection Act, 1986",
+      "Consumer Protection Act, 2019",
+      "Competition Act, 2002",
+      "Legal Metrology Act, 2009"
+     ],
+     "a": 0,
+     "e": "The Consumer Protection Act, 1986 got the President's assent on 24 December 1986. 2026 marked its 40 years.",
+     "t": "Current affairs",
+     "ml": "1986-ലെ ഉപഭോക്തൃ സംരക്ഷണ നിയമം.",
+     "w": [
+      "",
+      "The 2019 Act replaced it, but 24 December marks the 1986 Act.",
+      "The Competition Act is about markets, not this day.",
+      "This law is about weights and measures."
+     ]
+    },
+    {
+     "q": "Asia's first Telecom Manufacturing Zone is coming up in which city?",
+     "o": [
+      "Indore",
+      "Gwalior",
+      "Noida",
+      "Chennai"
+     ],
+     "a": 1,
+     "e": "Amit Shah laid its foundation in Gwalior, Madhya Pradesh, on 24 December 2026.",
+     "t": "Current affairs",
+     "ml": "ഗ്വാളിയോർ (മധ്യപ്രദേശ്).",
+     "w": [
+      "Indore is in MP too, but the zone is in Gwalior.",
+      "",
+      "Noida is a phone hub, but this zone is in Gwalior.",
+      "Chennai is not the site of this zone."
+     ]
+    },
+    {
+     "q": "The HTT-40 'Ankur' basic trainer aircraft inducted by the IAF is built by:",
+     "o": [
+      "HAL",
+      "BEL",
+      "DRDO",
+      "Tata Advanced Systems"
+     ],
+     "a": 0,
+     "e": "HAL built the HTT-40 with about 60% indigenous content. It was inducted on 22 December 2026 at Tambaram.",
+     "t": "Current affairs",
+     "ml": "HAL.",
+     "w": [
+      "",
+      "BEL makes electronics and radars, not this aircraft.",
+      "DRDO designs systems, but HAL built this trainer.",
+      "Tata Advanced Systems did not build the HTT-40."
+     ]
+    },
+    {
+     "q": "Karnataka's first marine wildlife sanctuary, Apsarakonda–Mugali, is in which district?",
+     "o": [
+      "Udupi",
+      "Dakshina Kannada",
+      "Uttara Kannada",
+      "Kodagu"
+     ],
+     "a": 2,
+     "e": "It is in Honnavar taluk of Uttara Kannada district.",
+     "t": "Current affairs",
+     "ml": "ഉത്തര കന്നഡ.",
+     "w": [
+      "Udupi is a coastal district, but the sanctuary is in Uttara Kannada.",
+      "Dakshina Kannada (Mangaluru) is further south.",
+      "",
+      "Kodagu has no sea coast."
+     ]
+    },
+    {
+     "q": "The Banking Corporate Governance Reforms Bill, 2026 allows foreign investment in public sector banks up to a maximum of:",
+     "o": [
+      "20%",
+      "26%",
+      "49%",
+      "74%"
+     ],
+     "a": 2,
+     "e": "The limit goes from 20% to a maximum of 49%. Government ownership and control will continue.",
+     "t": "Current affairs",
+     "ml": "49%.",
+     "w": [
+      "20% is the old limit.",
+      "26% is not the number in this Bill.",
+      "",
+      "74% is the limit for private banks, not this Bill."
+     ]
+    },
+    {
+     "q": "Which State won the Khelo India Youth Games 2026, held in Telangana?",
+     "o": [
+      "Haryana",
+      "Maharashtra",
+      "Rajasthan",
+      "Telangana"
+     ],
+     "a": 1,
+     "e": "Maharashtra won its fourth title in a row with 143 medals (58 gold).",
+     "t": "Current affairs",
+     "ml": "മഹാരാഷ്ട്ര.",
+     "w": [
+      "Haryana came second.",
+      "",
+      "Rajasthan came third.",
+      "Telangana was the host, not the winner."
+     ]
+    },
+    {
+     "q": "Good Governance Day on 25 December marks the birth anniversary of:",
+     "o": [
+      "Atal Bihari Vajpayee",
+      "Sardar Patel",
+      "Rajiv Gandhi",
+      "Lal Bahadur Shastri"
+     ],
+     "a": 0,
+     "e": "Good Governance Day honours Atal Bihari Vajpayee, born 25 December 1924. It began in 2014.",
+     "t": "Current affairs",
+     "ml": "അടൽ ബിഹാരി വാജ്പേയി.",
+     "w": [
+      "",
+      "Sardar Patel's birthday (31 October) is National Unity Day.",
+      "Rajiv Gandhi's birthday (20 August) is Sadbhavana Diwas.",
+      "Shastri was born on 2 October."
+     ]
+    },
+    {
+     "q": "After adding five diseases, how many diseases does the National Policy for Rare Diseases cover?",
+     "o": [
+      "63",
+      "65",
+      "68",
+      "72"
+     ],
+     "a": 2,
+     "e": "63 + 5 = 68 diseases.",
+     "t": "Current affairs",
+     "ml": "63 + 5 = 68.",
+     "w": [
+      "63 was the number before the five were added.",
+      "65 is 63 + 2; five were added.",
+      "",
+      "72 is too many."
+     ]
+    },
+    {
+     "q": "The Shakti electronic warfare systems for the Indian Navy will be supplied by:",
+     "o": [
+      "HAL",
+      "BEL",
+      "BDL",
+      "L&T"
+     ],
+     "a": 1,
+     "e": "The Ministry of Defence signed a Rs 440 crore contract with BEL. DLRL of DRDO developed it.",
+     "t": "Current affairs",
+     "ml": "BEL.",
+     "w": [
+      "HAL makes aircraft.",
+      "",
+      "BDL makes missiles.",
+      "L&T did not get this contract."
+     ]
+    },
+    {
+     "q": "At the Asian Youth Archery Championships 2026, India topped the table with how many medals?",
+     "o": [
+      "10",
+      "17",
+      "19",
+      "21"
+     ],
+     "a": 2,
+     "e": "India won 19 medals: 10 gold, 7 silver and 2 bronze.",
+     "t": "Current affairs",
+     "ml": "19 മെഡൽ.",
+     "w": [
+      "10 is the number of gold medals only.",
+      "17 is gold + silver only.",
+      "",
+      "21 is not the number."
+     ]
+    },
+    {
+     "q": "The fossil turtle Gokakelys eos was found in which State?",
+     "o": [
+      "Gujarat",
+      "Maharashtra",
+      "Karnataka",
+      "Madhya Pradesh"
+     ],
+     "a": 2,
+     "e": "It was found near Upparhatti in Belagavi district, Karnataka.",
+     "t": "Current affairs",
+     "ml": "കർണാടക.",
+     "w": [
+      "Gujarat hosts the Drone Summit, not this fossil.",
+      "Maharashtra is next door, but the site is in Karnataka.",
+      "",
+      "Madhya Pradesh is not the site."
+     ]
+    },
+    {
+     "q": "Which State will host the Global Drone Summit in January 2027?",
+     "o": [
+      "Gujarat",
+      "Telangana",
+      "Tamil Nadu",
+      "Uttar Pradesh"
+     ],
+     "a": 0,
+     "e": "Gujarat was selected to host it.",
+     "t": "Current affairs",
+     "ml": "ഗുജറാത്ത്.",
+     "w": [
+      "",
+      "Telangana hosted the Khelo India Youth Games.",
+      "Tamil Nadu is not the host.",
+      "Uttar Pradesh is not the host."
+     ]
+    },
+    {
+     "q": "Which institutions were the top higher education institutions in NITI Aayog's December 2026 research report?",
+     "o": [
+      "IIT Bombay and IISc Bengaluru",
+      "IIT Madras and IIT Delhi",
+      "JNU and DU",
+      "IIT Kanpur and NIT Trichy"
+     ],
+     "a": 0,
+     "e": "IIT Bombay and IISc Bengaluru were the top higher education institutions in the report.",
+     "t": "Current affairs",
+     "ml": "IIT Bombay-യും IISc Bengaluru-വും മുന്നിൽ.",
+     "w": [
+      "",
+      "IIT Madras tops many other rankings, but not this report.",
+      "These are universities in Delhi, not the toppers here.",
+      "These were not named at the top."
+     ]
+    },
+    {
+     "q": "Under the India–Qatar prisoner transfer agreement, how much of the sentence must be left?",
+     "o": [
+      "At least 6 months",
+      "At least 1 year",
+      "At least 3 months",
+      "At least 2 years"
+     ],
+     "a": 0,
+     "e": "At least 6 months of the sentence must be left, and the prisoner must agree.",
+     "t": "Current affairs",
+     "ml": "കുറഞ്ഞത് ആറ് മാസം ശിക്ഷ ബാക്കി വേണം.",
+     "w": [
+      "",
+      "One year is too long; the rule is 6 months.",
+      "Three months is too short; the rule is 6 months.",
+      "Two years is not the rule."
+     ]
+    },
+    {
+     "q": "Amarda, named a Model Solar Village under PM Surya Ghar, is in which state?",
+     "o": [
+      "Odisha",
+      "Jharkhand",
+      "West Bengal",
+      "Chhattisgarh"
+     ],
+     "a": 0,
+     "e": "Amarda is in Mayurbhanj district of Odisha.",
+     "t": "Current affairs",
+     "ml": "അമർദ ഒഡീഷയിലെ മയൂർഭഞ്ച് ജില്ലയിൽ.",
+     "w": [
+      "",
+      "Jharkhand is a neighbour of Odisha, but Amarda is in Odisha.",
+      "West Bengal is a neighbour, but not this one.",
+      "Chhattisgarh is not correct."
+     ]
+    },
+    {
+     "q": "Under the RBI's 2026 payment rules, what is the limit for one offline payment?",
+     "o": [
+      "Rs 500",
+      "Rs 200",
+      "Rs 1,000",
+      "Rs 2,000"
+     ],
+     "a": 0,
+     "e": "One offline payment can be up to Rs 500. Rs 2,000 is the total limit per instrument.",
+     "t": "Current affairs",
+     "ml": "ഒരു ഓഫ്‌ലൈൻ പേയ്മെന്റ് 500 രൂപ വരെ.",
+     "w": [
+      "",
+      "Rs 200 was an older limit.",
+      "Rs 1,000 is not the limit.",
+      "Rs 2,000 is the total, not one payment."
+     ]
+    },
+    {
+     "q": "India's first indigenous 10-qubit quantum processor was unveiled in which city?",
+     "o": [
+      "Vijayawada",
+      "Bengaluru",
+      "Hyderabad",
+      "Pune"
+     ],
+     "a": 0,
+     "e": "It was unveiled at an event in Vijayawada, Andhra Pradesh.",
+     "t": "Current affairs",
+     "ml": "വിജയവാഡയിൽ പുറത്തിറക്കി.",
+     "w": [
+      "",
+      "Bengaluru is a tech city, but not this one.",
+      "Hyderabad is in Telangana.",
+      "Pune is in Maharashtra."
+     ]
+    },
+    {
+     "q": "Swan Defence will build four cargo ships for a company from which country?",
+     "o": [
+      "Norway",
+      "Sweden",
+      "Germany",
+      "Japan"
+     ],
+     "a": 0,
+     "e": "The order is from Wilson ASA of Norway.",
+     "t": "Current affairs",
+     "ml": "നോർവേയിലെ വിൽസൺ കമ്പനി.",
+     "w": [
+      "",
+      "Sweden is a neighbour of Norway, but not this one.",
+      "Germany is not correct.",
+      "Japan is not correct."
+     ]
+    },
+    {
+     "q": "How many children got the Pradhan Mantri Rashtriya Bal Puraskar 2026?",
+     "o": [
+      "22",
+      "17",
+      "25",
+      "19"
+     ],
+     "a": 0,
+     "e": "President Droupadi Murmu gave the award to 22 children on 26 December 2026.",
+     "t": "Current affairs",
+     "ml": "ഇരുപത്തിരണ്ട് കുട്ടികൾ.",
+     "w": [
+      "",
+      "17 is not correct.",
+      "25 is not correct.",
+      "19 is not correct."
+     ]
+    },
+    {
+     "q": "India now buys crude oil from how many countries?",
+     "o": [
+      "41",
+      "27",
+      "35",
+      "50"
+     ],
+     "a": 0,
+     "e": "India buys crude oil from 41 countries, up from 27 in 2014.",
+     "t": "Current affairs",
+     "ml": "നാൽപ്പത്തിയൊന്ന് രാജ്യങ്ങൾ.",
+     "w": [
+      "",
+      "27 was the number in 2014.",
+      "35 is not correct.",
+      "50 is too many."
+     ]
+    },
+    {
+     "q": "The International Day of Epidemic Preparedness is observed on:",
+     "o": [
+      "27 December",
+      "1 December",
+      "7 April",
+      "10 December"
+     ],
+     "a": 0,
+     "e": "It is observed on 27 December. It was first observed in 2020.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ ഇരുപത്തിയേഴ്.",
+     "w": [
+      "",
+      "1 December is World AIDS Day.",
+      "7 April is World Health Day.",
+      "10 December is Human Rights Day."
+     ]
+    },
+    {
+     "q": "Kavach, being put on Indian railway lines, is a:",
+     "o": [
+      "Train safety system",
+      "Ticket booking app",
+      "Station cleaning drive",
+      "Freight corridor"
+     ],
+     "a": 0,
+     "e": "Kavach is India's own train safety system. It brakes on its own if needed.",
+     "t": "Current affairs",
+     "ml": "കവച് ട്രെയിൻ സുരക്ഷാ സംവിധാനം.",
+     "w": [
+      "",
+      "Tickets are booked on the IRCTC app.",
+      "That is not Kavach.",
+      "Freight corridors are separate goods lines."
+     ]
+    },
+    {
+     "q": "The four Vedas were recently translated into which language in 12 volumes?",
+     "o": [
+      "Gujarati",
+      "Marathi",
+      "Tamil",
+      "Bengali"
+     ],
+     "a": 0,
+     "e": "The Gujarati translation was released at Gandhinagar on 26 December 2026.",
+     "t": "Current affairs",
+     "ml": "ഗുജറാത്തി.",
+     "w": [
+      "",
+      "Marathi is not correct.",
+      "Tamil is not correct.",
+      "Bengali is not correct."
+     ]
+    },
+    {
+     "q": "Sri Vijaya Puram, where the Andaman Island Tourism Festival began, was earlier called:",
+     "o": [
+      "Port Blair",
+      "Car Nicobar",
+      "Havelock",
+      "Diglipur"
+     ],
+     "a": 0,
+     "e": "Port Blair was renamed Sri Vijaya Puram in 2024.",
+     "t": "Current affairs",
+     "ml": "പോർട്ട് ബ്ലെയർ.",
+     "w": [
+      "",
+      "Car Nicobar is an island in the Nicobar group.",
+      "Havelock is now called Swaraj Dweep.",
+      "Diglipur is a town in North Andaman."
+     ]
+    },
+    {
+     "q": "PM Vishwakarma Yojana was launched on:",
+     "o": [
+      "17 September 2023",
+      "15 August 2023",
+      "2 October 2023",
+      "26 January 2024"
+     ],
+     "a": 0,
+     "e": "It began on 17 September 2023, Vishwakarma Jayanti, for 18 traditional trades.",
+     "t": "Current affairs",
+     "ml": "2023 സെപ്റ്റംബർ പതിനേഴ്.",
+     "w": [
+      "",
+      "15 August is Independence Day.",
+      "2 October is Gandhi Jayanti.",
+      "26 January is Republic Day."
+     ]
+    },
+    {
+     "q": "Till which year has the Coir Vikas Yojana been extended?",
+     "o": [
+      "2030-31",
+      "2027-28",
+      "2028-29",
+      "2035-36"
+     ],
+     "a": 0,
+     "e": "It runs from 2026-27 to 2030-31 with Rs 459.03 crore.",
+     "t": "Current affairs",
+     "ml": "2030-31 വരെ.",
+     "w": [
+      "",
+      "2027-28 is too short.",
+      "2028-29 is not correct.",
+      "2035-36 is too far."
+     ]
+    },
+    {
+     "q": "Who was bought for a record Rs 28 crore at the IPL 2027 mini auction?",
+     "o": [
+      "Matheesha Pathirana",
+      "Rishabh Pant",
+      "Jasprit Bumrah",
+      "Shubman Gill"
+     ],
+     "a": 0,
+     "e": "Mumbai Indians bought Matheesha Pathirana for Rs 28 crore.",
+     "t": "Current affairs",
+     "ml": "മതീഷ പതിരണ.",
+     "w": [
+      "",
+      "Rishabh Pant held the old record of Rs 27 crore.",
+      "Bumrah was not in this auction story.",
+      "Gill was not in this auction story."
+     ]
+    },
+    {
+     "q": "The International Day Against Cybercrime is observed on:",
+     "o": [
+      "24 December",
+      "1 December",
+      "10 December",
+      "2 December"
+     ],
+     "a": 0,
+     "e": "It is on 24 December, the same day as National Consumer Day.",
+     "t": "Current affairs",
+     "ml": "ഡിസംബർ ഇരുപത്തിനാല്.",
+     "w": [
+      "",
+      "1 December is World AIDS Day.",
+      "10 December is Human Rights Day.",
+      "2 December is National Pollution Control Day."
+     ]
+    },
+    {
+     "q": "A study asked villagers to stop feeding hoolock gibbons in which state?",
+     "o": [
+      "Assam",
+      "Kerala",
+      "Meghalaya",
+      "Odisha"
+     ],
+     "a": 0,
+     "e": "The study was near Barekuri in Tinsukia district, Assam.",
+     "t": "Current affairs",
+     "ml": "അസമിൽ.",
+     "w": [
+      "",
+      "Kerala has no hoolock gibbons.",
+      "Meghalaya has gibbons, but this study was in Assam.",
+      "Odisha is not correct."
+     ]
+    },
+    {
+     "q": "491 road works under PMGSY were approved for which state?",
+     "o": [
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Sikkim",
+      "Assam"
+     ],
+     "a": 0,
+     "e": "The Centre approved 491 PMGSY road works for Uttarakhand.",
+     "t": "Current affairs",
+     "ml": "ഉത്തരാഖണ്ഡ്.",
+     "w": [
+      "",
+      "Himachal Pradesh is a neighbour, but not this one.",
+      "Sikkim is not correct.",
+      "Assam is not correct."
+     ]
     }
    ],
    "sources": [
@@ -1286,6 +5542,815 @@
       "Japan was not the final opponent.",
       "South Korea was not the final opponent.",
       "Malaysia was not the final opponent."
+     ]
+    },
+    {
+     "q": "National Milk Day is celebrated on the birth anniversary of whom?",
+     "o": [
+      "M. S. Swaminathan",
+      "Verghese Kurien",
+      "Norman Borlaug",
+      "C. Subramaniam"
+     ],
+     "a": 1,
+     "e": "National Milk Day (26 November) marks the birth anniversary of Dr Verghese Kurien, Father of the White Revolution.",
+     "t": "Current affairs"
+    },
+    {
+     "q": "Lachit Borphukan defeated the Mughals in which battle?",
+     "o": [
+      "Battle of Plassey",
+      "Battle of Haldighati",
+      "Battle of Saraighat",
+      "Battle of Talikota"
+     ],
+     "a": 2,
+     "e": "Ahom commander Lachit Borphukan won the Battle of Saraighat in 1671.",
+     "t": "Current affairs"
+    },
+    {
+     "q": "Under which Article can Parliament change the name of a state?",
+     "o": [
+      "Article 1",
+      "Article 3",
+      "Article 21",
+      "Article 370"
+     ],
+     "a": 1,
+     "e": "Article 3 lets Parliament form new states and change the names or borders of states. West Bengal's 'Paschim Banga' proposal needs this approval.",
+     "t": "Current affairs"
+    },
+    {
+     "q": "The BepiColombo mission entered the orbit of which planet in November 2026?",
+     "o": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+     ],
+     "a": 2,
+     "e": "BepiColombo, by ESA and JAXA, entered Mercury's orbit on 21 November 2026.",
+     "t": "Current affairs"
+    },
+    {
+     "q": "Where was the JWALA MK-1 counter-drone missile system test-fired?",
+     "o": [
+      "Sriharikota",
+      "Pokhran",
+      "Chandipur",
+      "Balasore"
+     ],
+     "a": 1,
+     "e": "It was test-fired at Pokhran, Rajasthan, on 23 November 2026.",
+     "t": "Current affairs"
+    },
+    {
+     "q": "Which country will host the FIFA Women's World Cup 2035?",
+     "o": [
+      "United Kingdom",
+      "Brazil",
+      "Australia",
+      "Spain"
+     ],
+     "a": 0,
+     "e": "FIFA chose the United Kingdom (England, Scotland, Wales, Northern Ireland) for 2035.",
+     "t": "Current affairs"
+    },
+    {
+     "t": "Current affairs",
+     "q": "Which became Kerala's first e-waste-free district?",
+     "o": [
+      "Wayanad",
+      "Idukki",
+      "Kasaragod",
+      "Pathanamthitta"
+     ],
+     "a": 0,
+     "e": "Wayanad finished a three-month drive to collect and safely process e-waste.",
+     "ml": "കേരളത്തിലെ ആദ്യത്തെ ഇ-മാലിന്യ രഹിത ജില്ല വയനാട്."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Kerala's 'Avalkkoppam' initiative fights:",
+     "o": [
+      "Domestic and cyber violence against women",
+      "Plastic waste",
+      "Child labour",
+      "Road accidents"
+     ],
+     "a": 0,
+     "e": "Avalkkoppam ('With Her') by Kerala's Women and Child Development Department targets domestic and cyber violence.",
+     "ml": "'അവൾക്കൊപ്പം' – സ്ത്രീകൾക്കെതിരായ ഗാർഹിക, സൈബർ അതിക്രമങ്ങൾ തടയാൻ."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Who won Miss Universe 2026 (75th edition)?",
+     "o": [
+      "Jennifer Barreto",
+      "Melissa Núñez",
+      "Clara Vegas",
+      "Harnaaz Sandhu"
+     ],
+     "a": 0,
+     "e": "Jennifer Barreto of Puerto Rico won in San Juan.",
+     "ml": "2026 മിസ് യൂണിവേഴ്സ്: ജെന്നിഫർ ബാരെറ്റോ (പോർട്ടോ റിക്കോ)."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Exercise Harimau Shakti is between India and:",
+     "o": [
+      "Malaysia",
+      "Nepal",
+      "Indonesia",
+      "Thailand"
+     ],
+     "a": 0,
+     "e": "Harimau Shakti is the India–Malaysia army exercise; the 2026 edition was at Ipoh.",
+     "ml": "ഹരിമൗ ശക്തി – ഇന്ത്യ, മലേഷ്യ സൈനിക അഭ്യാസം."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Australia signed a security treaty on 25 November 2026 with:",
+     "o": [
+      "Solomon Islands",
+      "Fiji",
+      "Papua New Guinea",
+      "New Zealand"
+     ],
+     "a": 0,
+     "e": "Australia became the Solomon Islands' main security partner.",
+     "ml": "ഓസ്ട്രേലിയ സോളമൻ ദ്വീപുകളുമായി സുരക്ഷാ കരാർ ഒപ്പുവെച്ചു."
+    },
+    {
+     "t": "Current affairs",
+     "q": "The International Day for the Elimination of Violence against Women is on:",
+     "o": [
+      "25 November",
+      "10 December",
+      "8 March",
+      "2 October"
+     ],
+     "a": 0,
+     "e": "25 November; it starts 16 Days of Activism till 10 December.",
+     "ml": "നവംബർ 25 – സ്ത്രീകൾക്കെതിരായ അതിക്രമ നിർമാർജന ദിനം."
+    },
+    {
+     "t": "Current affairs",
+     "q": "Lonar Lake, added to a world geological heritage list, is in:",
+     "o": [
+      "Maharashtra",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Karnataka"
+     ],
+     "a": 0,
+     "e": "Lonar crater lake is in Buldhana district, Maharashtra.",
+     "ml": "ലോണാർ തടാകം മഹാരാഷ്ട്രയിലെ ബുൽധാനയിൽ."
+    },
+    {
+     "t": "Current affairs",
+     "q": "On which date is Constitution Day (Samvidhan Divas) observed in India?",
+     "o": [
+      "26 January",
+      "26 November",
+      "15 August",
+      "2 October"
+     ],
+     "a": 1,
+     "e": "The Constitution was adopted on 26 November 1949. So Constitution Day is 26 November.",
+     "ml": "ഭരണഘടനാ ദിനം നവംബർ 26.",
+     "w": [
+      "26 January is Republic Day, when the Constitution came into force.",
+      "",
+      "15 August is Independence Day.",
+      "2 October is Gandhi Jayanti."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "Where will the new greenfield airport for Silchar be built?",
+     "o": [
+      "Agartala (Tripura)",
+      "Dibrugarh (Assam)",
+      "Doloo, Cachar (Assam)",
+      "Imphal (Manipur)"
+     ],
+     "a": 2,
+     "e": "The airport will be at Doloo in Cachar district, Assam. It costs ₹2,014 crore.",
+     "ml": "സിൽചറിനായി ദോലൂ (കച്ചാർ, അസം) വിമാനത്താവളം.",
+     "w": [
+      "Agartala is in Tripura.",
+      "Dibrugarh is in Assam but far from Silchar.",
+      "",
+      "Imphal is in Manipur; Silchar is in Assam."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "Exercise Surya Kiran is a joint military exercise between India and which country?",
+     "o": [
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh",
+      "Bhutan"
+     ],
+     "a": 1,
+     "e": "Surya Kiran is the India–Nepal army exercise. The 20th edition is at Saljhandi, Nepal.",
+     "ml": "സൂര്യ കിരൺ: ഇന്ത്യ–നേപ്പാൾ സൈനിക അഭ്യാസം.",
+     "w": [
+      "Mitra Shakti is the India–Sri Lanka exercise.",
+      "",
+      "Sampriti is the India–Bangladesh exercise.",
+      "Bhutan was not part of this exercise."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "Which city will host the 2028 Thomas and Uber Cup badminton finals?",
+     "o": [
+      "Bengaluru",
+      "New Delhi",
+      "Lucknow",
+      "Hyderabad"
+     ],
+     "a": 1,
+     "e": "The BWF gave New Delhi the 2028 Thomas and Uber Cup. India last hosted them in 2014.",
+     "ml": "2028 തോമസ്–ഊബർ കപ്പ് ന്യൂഡൽഹിയിൽ.",
+     "w": [
+      "Bengaluru was not named as the host.",
+      "",
+      "Lucknow hosts other badminton events, not this one.",
+      "Hyderabad was not named as the host."
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "INS Ashank, delivered to the Navy, was built by which shipyard?",
+     "o": [
+      "Cochin Shipyard",
+      "Mazagon Dock, Mumbai",
+      "Goa Shipyard",
+      "GRSE, Kolkata"
+     ],
+     "a": 3,
+     "e": "GRSE built INS Ashank. It is GRSE's 120th warship.",
+     "ml": "INS അശാങ്ക് നിർമ്മിച്ചത് GRSE, കൊൽക്കത്ത.",
+     "w": [
+      "Cochin Shipyard built other Arnala-class ships, not INS Ashank.",
+      "Mazagon Dock builds submarines and destroyers; not this ship.",
+      "Goa Shipyard did not build this ship.",
+      ""
+     ]
+    },
+    {
+     "t": "Current affairs",
+     "q": "The 5th Kashi Tamil Sangamam (2026) has which theme?",
+     "o": [
+      "Silk",
+      "Millets",
+      "Thirukkural",
+      "Yoga"
+     ],
+     "a": 2,
+     "e": "The theme is learning the Thirukkural. It runs in Varanasi from 28 November to 12 December.",
+     "ml": "കാശി തമിഴ് സംഗമം: തിരുക്കുറൾ.",
+     "w": [
+      "Silk was not the theme.",
+      "Millets were not the theme.",
+      "",
+      "Yoga was not the theme."
+     ]
+    },
+    {
+     "q": "The Constitution of India was adopted on which date?",
+     "o": [
+      "26 January 1950",
+      "15 August 1947",
+      "26 November 1949",
+      "2 October 1949"
+     ],
+     "a": 2,
+     "e": "Constitution Day is on 26 November. On that day in 1949, the Constituent Assembly adopted the Constitution. It came into force later, on 26 January 1950.",
+     "t": "Current affairs",
+     "ml": "1949 നവംബർ 26-നാണ് ഭരണഘടന അംഗീകരിച്ചത്. അതുകൊണ്ടാണ് നവംബർ 26 ഭരണഘടനാ ദിനം.",
+     "w": [
+      "That is when it came into force (Republic Day), not when it was adopted.",
+      "That is Independence Day.",
+      "",
+      "That is Gandhi Jayanti, not linked to the Constitution."
+     ]
+    },
+    {
+     "q": "National Milk Day (26 November) honours whom?",
+     "o": [
+      "M.S. Swaminathan",
+      "Verghese Kurien",
+      "Norman Borlaug",
+      "C. Subramaniam"
+     ],
+     "a": 1,
+     "e": "National Milk Day is on Verghese Kurien's birth anniversary. He is the Father of the White Revolution.",
+     "t": "Current affairs",
+     "ml": "ദേശീയ ക്ഷീര ദിനം വർഗീസ് കുര്യന്റെ ജന്മദിനമാണ്. അദ്ദേഹം ധവള വിപ്ലവത്തിന്റെ പിതാവാണ്.",
+     "w": [
+      "He is linked to the Green Revolution in India, not milk.",
+      "",
+      "He was the father of the Green Revolution worldwide.",
+      "He was a minister linked to the Green Revolution, not milk."
+     ]
+    },
+    {
+     "q": "A new greenfield airport has been approved at Doloo, near which city?",
+     "o": [
+      "Silchar",
+      "Guwahati",
+      "Imphal",
+      "Agartala"
+     ],
+     "a": 0,
+     "e": "The airport will be at Doloo near Silchar in Assam. It will cost ₹2,014 crore.",
+     "t": "Current affairs",
+     "ml": "അസമിലെ സിൽചറിനടുത്തുള്ള ഡോലൂവിലാണ് പുതിയ വിമാനത്താവളം.",
+     "w": [
+      "",
+      "Guwahati is in Assam, but the new airport is near Silchar.",
+      "Imphal is in Manipur.",
+      "Agartala is in Tripura."
+     ]
+    },
+    {
+     "q": "Who won Miss Universe 2026?",
+     "o": [
+      "Fátima Bosch",
+      "Jennifer Barreto",
+      "Melissa Núñez",
+      "Kaziah Liz Mejo"
+     ],
+     "a": 1,
+     "e": "Jennifer Barreto of Puerto Rico won Miss Universe 2026. She is the first married woman and mother to win.",
+     "t": "Current affairs",
+     "ml": "പ്യൂർട്ടോ റിക്കോയുടെ ജെന്നിഫർ ബാരെറ്റോ ആണ് മിസ് യൂണിവേഴ്സ് 2026.",
+     "w": [
+      "She was Miss Universe 2025. She crowned the new winner.",
+      "",
+      "She was the 1st runner-up.",
+      "She was India's contestant, from Kerala."
+     ]
+    },
+    {
+     "q": "Exercise SURYAKIRAN is held between India and which country?",
+     "o": [
+      "Bhutan",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+     ],
+     "a": 2,
+     "e": "SURYAKIRAN is the India–Nepal army exercise. The 20th edition is at Saljhandi, Nepal.",
+     "t": "Current affairs",
+     "ml": "സൂര്യകിരൺ ഇന്ത്യയും നേപ്പാളും തമ്മിലുള്ള സൈനിക അഭ്യാസമാണ്.",
+     "w": [
+      "The India–Bhutan exercise is not SURYAKIRAN.",
+      "India–Sri Lanka army exercise is Mitra Shakti.",
+      "",
+      "India–Bangladesh army exercise is Sampriti."
+     ]
+    },
+    {
+     "q": "The Thomas Cup and Uber Cup are linked to which sport?",
+     "o": [
+      "Tennis",
+      "Table tennis",
+      "Hockey",
+      "Badminton"
+     ],
+     "a": 3,
+     "e": "The Thomas Cup (men) and Uber Cup (women) are world team championships in badminton. New Delhi will host them in 2028.",
+     "t": "Current affairs",
+     "ml": "തോമസ് കപ്പും ഊബർ കപ്പും ബാഡ്മിന്റൺ ടൂർണമെന്റുകളാണ്.",
+     "w": [
+      "Tennis team cups are the Davis Cup and Billie Jean King Cup.",
+      "Table tennis has the Swaythling Cup.",
+      "Hockey has the World Cup and Champions Trophy.",
+      ""
+     ]
+    },
+    {
+     "q": "India will host the ITU Plenipotentiary Conference in which year?",
+     "o": [
+      "2030",
+      "2027",
+      "2028",
+      "2035"
+     ],
+     "a": 0,
+     "e": "India's bid to host PP-30 in 2030 was accepted at the Doha meeting.",
+     "t": "Current affairs",
+     "ml": "2030-ൽ ITU കോൺഫറൻസ് ഇന്ത്യ നടത്തും.",
+     "w": [
+      "",
+      "2027–2030 is India's term on the ITU Council, not the conference year.",
+      "No conference is set for 2028.",
+      "The year is 2030."
+     ]
+    },
+    {
+     "q": "IORA stands for ____.",
+     "o": [
+      "Indian Ocean Rim Association",
+      "Indian Ocean Regional Alliance",
+      "International Ocean Rim Agency",
+      "Indian Oil Reserve Association"
+     ],
+     "a": 0,
+     "e": "IORA is the Indian Ocean Rim Association. India hosted its 25th Council of Ministers.",
+     "t": "Current affairs",
+     "ml": "IORA = ഇന്ത്യൻ ഓഷ്യൻ റിം അസോസിയേഷൻ.",
+     "w": [
+      "",
+      "The word is Association, not Alliance.",
+      "It is not an 'International Agency'.",
+      "It is not about oil reserves."
+     ]
+    },
+    {
+     "q": "RBI cut the minimum daily CRR maintenance from 99% to ____.",
+     "o": [
+      "90%",
+      "95%",
+      "80%",
+      "85%"
+     ],
+     "a": 0,
+     "e": "The minimum daily CRR maintenance was cut from 99% to 90%. The CRR rate did not change.",
+     "t": "Current affairs",
+     "ml": "ദിവസേനയുള്ള CRR പരിപാലനം 99%-ൽ നിന്ന് 90% ആക്കി.",
+     "w": [
+      "",
+      "The new figure is 90%, not 95%.",
+      "The new figure is 90%, not 80%.",
+      "The new figure is 90%, not 85%."
+     ]
+    },
+    {
+     "q": "Who was the first Speaker of the Lok Sabha?",
+     "o": [
+      "G.V. Mavalankar",
+      "Om Birla",
+      "Sardar Hukam Singh",
+      "M.A. Ayyangar"
+     ],
+     "a": 0,
+     "e": "G.V. Mavalankar was the first Lok Sabha Speaker, from 1952 to 1956.",
+     "t": "Current affairs",
+     "ml": "ആദ്യ ലോക്സഭാ സ്പീക്കർ ജി.വി. മാവ്ലങ്കർ.",
+     "w": [
+      "",
+      "Om Birla is the present Speaker.",
+      "Hukam Singh was a later Speaker.",
+      "M.A. Ayyangar became Speaker after Mavalankar."
+     ]
+    },
+    {
+     "q": "Kashi Tamil Sangamam 5.0 has which theme?",
+     "o": [
+      "Thirukkural",
+      "Silappatikaram",
+      "Tolkappiyam",
+      "Sangam poetry"
+     ],
+     "a": 0,
+     "e": "The 5th Kashi Tamil Sangamam celebrates the Thirukkural.",
+     "t": "Current affairs",
+     "ml": "കാശി തമിഴ് സംഗമം 5.0-ന്റെ വിഷയം തിരുക്കുറൾ.",
+     "w": [
+      "",
+      "Silappatikaram is a Tamil epic, but not this theme.",
+      "Tolkappiyam is a Tamil grammar book.",
+      "Sangam poetry is not the theme."
+     ]
+    },
+    {
+     "q": "Rishabh Pant passed which player for the most sixes in WTC history?",
+     "o": [
+      "Ben Stokes",
+      "Rohit Sharma",
+      "Joe Root",
+      "Travis Head"
+     ],
+     "a": 0,
+     "e": "Pant hit his 89th WTC six and passed Ben Stokes, who has 88.",
+     "t": "Current affairs",
+     "ml": "ബെൻ സ്റ്റോക്സിനെ പിന്നിലാക്കി പന്ത്.",
+     "w": [
+      "",
+      "Rohit Sharma is not the record he passed.",
+      "Joe Root is not the record he passed.",
+      "Travis Head is not the record he passed."
+     ]
+    },
+    {
+     "q": "Which film won the Golden Peacock (Best Film) at IFFI 2026?",
+     "o": [
+      "Aquí",
+      "Visitation",
+      "The Meltdown",
+      "Hanuman Ansh"
+     ],
+     "a": 0,
+     "e": "\"Aquí\" from Portugal and France won the Golden Peacock. IFFI 2026 ended in Goa on 28 November.",
+     "t": "Current affairs",
+     "ml": "IFFI 2026-ൽ മികച്ച ചിത്രത്തിനുള്ള ഗോൾഡൻ പീകോക്ക് \"Aquí\" നേടി.",
+     "w": [
+      "",
+      "Visitation won Best Director, not Best Film.",
+      "The Meltdown won Best Actress.",
+      "Hanuman Ansh won the Best Debut Indian Director award."
+     ]
+    },
+    {
+     "q": "Where is the Indian Naval Academy, whose parade the President reviewed in November 2026?",
+     "o": [
+      "Ezhimala, Kerala",
+      "Khadakwasla, Maharashtra",
+      "Dehradun, Uttarakhand",
+      "Visakhapatnam, Andhra Pradesh"
+     ],
+     "a": 0,
+     "e": "The Indian Naval Academy is at Ezhimala in Kannur district, Kerala. 427 trainees passed out.",
+     "t": "Current affairs",
+     "ml": "ഇന്ത്യൻ നാവിക അക്കാദമി കേരളത്തിലെ കണ്ണൂർ ജില്ലയിലെ ഏഴിമലയിലാണ്.",
+     "w": [
+      "",
+      "Khadakwasla has the National Defence Academy (NDA).",
+      "Dehradun has the Indian Military Academy.",
+      "Visakhapatnam has the Eastern Naval Command."
+     ]
+    },
+    {
+     "q": "Kamarajar Port, which got a second container terminal, was earlier called:",
+     "o": [
+      "Ennore Port",
+      "Tuticorin Port",
+      "Paradip Port",
+      "Haldia Port"
+     ],
+     "a": 0,
+     "e": "Kamarajar Port near Chennai was earlier called Ennore Port. It is one of India's 12 major ports.",
+     "t": "Current affairs",
+     "ml": "കാമരാജർ തുറമുഖത്തിന്റെ പഴയ പേര് എണ്ണൂർ തുറമുഖം.",
+     "w": [
+      "",
+      "Tuticorin Port is now V.O. Chidambaranar Port.",
+      "Paradip Port is in Odisha.",
+      "Haldia is part of Kolkata port in West Bengal."
+     ]
+    },
+    {
+     "q": "Which Indian won the Open title at the World Junior Chess Championship 2026?",
+     "o": [
+      "Ethan Vaz",
+      "D. Gukesh",
+      "R. Praggnanandhaa",
+      "Arjun Erigaisi"
+     ],
+     "a": 0,
+     "e": "Ethan Vaz won the Open title in Caracas. B. Savitha Sri won the Girls' title.",
+     "t": "Current affairs",
+     "ml": "വേൾഡ് ജൂനിയർ ചെസ് ഓപ്പൺ കിരീടം എതാൻ വാസ് നേടി.",
+     "w": [
+      "",
+      "Gukesh is the senior World Champion, not a junior.",
+      "Praggnanandhaa is a senior player now.",
+      "Arjun Erigaisi is a senior player."
+     ]
+    },
+    {
+     "q": "What is the minimum age to become a member of the Rajya Sabha?",
+     "o": [
+      "30 years",
+      "25 years",
+      "21 years",
+      "35 years"
+     ],
+     "a": 0,
+     "e": "Rajya Sabha needs 30 years. Lok Sabha and State Assembly need 25.",
+     "t": "Current affairs",
+     "ml": "രാജ്യസഭാംഗമാകാൻ കുറഞ്ഞ പ്രായം 30 വയസ്സ്.",
+     "w": [
+      "",
+      "25 is for Lok Sabha and State Assembly.",
+      "21 was the old voting age.",
+      "35 is for President and Vice-President."
+     ]
+    },
+    {
+     "q": "Bhupen Hazarika, whose birth centenary ended in November 2026, was from which state?",
+     "o": [
+      "Assam",
+      "West Bengal",
+      "Odisha",
+      "Tripura"
+     ],
+     "a": 0,
+     "e": "Bhupen Hazarika was born at Sadiya, Assam, in 1926. He got the Bharat Ratna in 2019.",
+     "t": "Current affairs",
+     "ml": "ഭൂപൻ ഹസാരിക അസമിലെ സാദിയയിൽ ജനിച്ചു.",
+     "w": [
+      "",
+      "He sang in Bengali too, but was born in Assam.",
+      "He was not from Odisha.",
+      "He was not from Tripura."
+     ]
+    },
+    {
+     "q": "India's real GDP growth in July–September 2026 (Q2 of 2026-27) was:",
+     "o": [
+      "7.9%",
+      "6.5%",
+      "8.4%",
+      "12.5%"
+     ],
+     "a": 0,
+     "e": "MoSPI said real GDP grew 7.9%. Nominal GDP grew 12.5%.",
+     "t": "Current affairs",
+     "ml": "2026-27 രണ്ടാം പാദത്തിൽ GDP വളർച്ച 7.9%.",
+     "w": [
+      "",
+      "6.5% is not right.",
+      "8.4% is not right.",
+      "12.5% is nominal GDP, not real GDP."
+     ]
+    },
+    {
+     "q": "Census 2027 house-to-house counting started on 1 December 2026 in which state?",
+     "o": [
+      "Goa",
+      "Kerala",
+      "Sikkim",
+      "Punjab"
+     ],
+     "a": 0,
+     "e": "Phase II counting in Goa runs from 1 December 2026 to 4 January 2027.",
+     "t": "Current affairs",
+     "ml": "Census 2027 ജനസംഖ്യാ കണക്കെടുപ്പ് ഗോവയിൽ ഡിസംബർ 1-ന് തുടങ്ങി.",
+     "w": [
+      "",
+      "Kerala was not named for this date.",
+      "Sikkim was not named for this date.",
+      "Punjab was not named for this date."
+     ]
+    },
+    {
+     "q": "Which city will be Assam's first horn-free city?",
+     "o": [
+      "Kokrajhar",
+      "Guwahati",
+      "Dibrugarh",
+      "Jorhat"
+     ],
+     "a": 0,
+     "e": "The Kokrajhar district administration will start the drive in January 2027.",
+     "t": "Current affairs",
+     "ml": "അസമിലെ ആദ്യ ഹോൺ-രഹിത നഗരം കൊക്രാജർ.",
+     "w": [
+      "",
+      "Guwahati is the biggest city, but not this one.",
+      "Dibrugarh is not this one.",
+      "Jorhat is not this one."
+     ]
+    },
+    {
+     "q": "Who got the first Bhupen Hazarika memorial award of the Assam government?",
+     "o": [
+      "Usha Mangeshkar",
+      "Asha Bhosle",
+      "Zubeen Garg",
+      "Anuradha Paudwal"
+     ],
+     "a": 0,
+     "e": "Singer Usha Mangeshkar is the first recipient.",
+     "t": "Current affairs",
+     "ml": "ആദ്യ ഭൂപൻ ഹസാരിക സ്മാരക പുരസ്കാരം ഉഷ മങ്കേഷ്കർക്ക്.",
+     "w": [
+      "",
+      "Asha Bhosle is her sister, but she did not get it.",
+      "Zubeen Garg did not get it.",
+      "Anuradha Paudwal did not get it."
+     ]
+    },
+    {
+     "q": "The Vadnagar Archaeological Museum, first Indian museum to win a Red Dot 'Best of the Best' award, is in which state?",
+     "o": [
+      "Gujarat",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Bihar"
+     ],
+     "a": 0,
+     "e": "Vadnagar is in Mehsana district, Gujarat.",
+     "t": "Current affairs",
+     "ml": "വഡ്‌നഗർ ഗുജറാത്തിലാണ്.",
+     "w": [
+      "",
+      "Rajasthan is wrong.",
+      "Madhya Pradesh is wrong.",
+      "Bihar has Nalanda, not Vadnagar."
+     ]
+    },
+    {
+     "q": "ISRO's Mission ANTARIKSH facility is linked to which ISRO centre?",
+     "o": [
+      "Human Space Flight Centre, Bengaluru",
+      "Satish Dhawan Space Centre, Sriharikota",
+      "Vikram Sarabhai Space Centre, Thiruvananthapuram",
+      "Space Applications Centre, Ahmedabad"
+     ],
+     "a": 0,
+     "e": "HSFC in Bengaluru invited companies to run this Earth-based training facility.",
+     "t": "Current affairs",
+     "ml": "മിഷൻ അന്തരിക്ഷ് — HSFC, ബെംഗളൂരു.",
+     "w": [
+      "",
+      "Sriharikota is the launch site.",
+      "VSSC makes rockets.",
+      "SAC Ahmedabad makes satellite payloads."
+     ]
+    },
+    {
+     "q": "What is the number of Tele-MANAS, the free mental health helpline?",
+     "o": [
+      "14416",
+      "1098",
+      "112",
+      "1930"
+     ],
+     "a": 0,
+     "e": "Tele-MANAS number is 14416. It works 24x7.",
+     "t": "Current affairs",
+     "ml": "ടെലി-മനസ് നമ്പർ 14416.",
+     "w": [
+      "",
+      "1098 is Childline.",
+      "112 is the emergency number.",
+      "1930 is the cyber crime helpline."
+     ]
+    },
+    {
+     "q": "India's installed power capacity target for 2035-36, given at the Power Ministers' Conference, is:",
+     "o": [
+      "1,297 GW",
+      "563 GW",
+      "500 GW",
+      "1,000 GW"
+     ],
+     "a": 0,
+     "e": "Installed capacity now is 563 GW. The target is 1,297 GW by 2035-36.",
+     "t": "Current affairs",
+     "ml": "2035-36 ലക്ഷ്യം 1,297 GW.",
+     "w": [
+      "",
+      "563 GW is today's capacity.",
+      "500 GW is the 2030 non-fossil target.",
+      "1,000 GW is not right."
+     ]
+    },
+    {
+     "q": "World AIDS Day is observed on:",
+     "o": [
+      "1 December",
+      "1 November",
+      "10 December",
+      "3 December"
+     ],
+     "a": 0,
+     "e": "World AIDS Day is on 1 December. 2026 theme: \"Ending AIDS Starts with Access\".",
+     "t": "Current affairs",
+     "ml": "ലോക എയ്ഡ്സ് ദിനം ഡിസംബർ 1.",
+     "w": [
+      "",
+      "1 November is Kerala Piravi.",
+      "10 December is Human Rights Day.",
+      "3 December is the International Day of Persons with Disabilities."
+     ]
+    },
+    {
+     "q": "Sir B.N. Rau, who died on 30 November 1953, is known for:",
+     "o": [
+      "Making the first draft of the Constitution",
+      "Inventing the crescograph",
+      "Founding the Bose Institute",
+      "Writing the national anthem"
+     ],
+     "a": 0,
+     "e": "B.N. Rau was the constitutional adviser and made the first draft in 1948.",
+     "t": "Current affairs",
+     "ml": "ബി.എൻ. റാവു ഭരണഘടനയുടെ ആദ്യ കരട് തയ്യാറാക്കി.",
+     "w": [
+      "",
+      "J.C. Bose invented the crescograph.",
+      "J.C. Bose founded the Bose Institute.",
+      "Tagore wrote the national anthem."
      ]
     }
    ],
