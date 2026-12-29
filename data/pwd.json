@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-29",
  "rules": [
   {
    "title": "Extra time: 20 minutes per hour",
@@ -79,5 +79,12 @@
    "name": "Careers360: SSC mandates original PwD documents (July 2025)",
    "url": "https://news.careers360.com/ssc-mandates-original-disability-documents-at-exam-centre-for-availing-compensatory-time-scribe-facility"
   }
- ]
+ ],
+ "cutoff": {
+  "category": "PwBD-Others",
+  "region": "Kerala (KKR)",
+  "marks": 113.93,
+  "year": "MTS 2024 final, age 18–25 (18–27: 115.02)",
+  "src": "https://www.sscadda.com/wp-content/uploads/multisite/sites/2/2025/03/12205527/Write-up-Final-Result-MTS-2024_12325.pdf"
+ }
 }
