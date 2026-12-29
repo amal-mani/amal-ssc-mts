@@ -819,7 +819,13 @@ function revRows(date){const s=wkStatus(date);const ls=weekLessons(date);
    weekly test or mock from before the break; those older classes stay open to catch up, in their own order. */
 let _sDate=null;const sDate=id=>{if(!_sDate){_sDate={};try{SCHED.forEach(d=>d.items.forEach(it=>{if(it.l&&!_sDate[it.l.id])_sDate[it.l.id]=d.date}))}catch(e){_sDate=null;return null}}return _sDate[id]||null};
 const afterBreak=(l,p)=>{const a=sDate(l.id),b=sDate(p.id);return !!(a&&b&&a>=PLAN_FROM&&b<PLAN_FROM)};
-const unlocked=l=>{if(!TESTED.includes(l.t))return true;if(!st.course[l.id]&&(blockWeek()||mockBlock()||dmBlock()))return false;const p=prevL(l);return !p||!!st.course[p.id]||afterBreak(l,p)};
+/* Amal, 29 Dec 2026: listen to a whole day's classes (or two days' together), then pass the evening test.
+   A class is open when the class before it is passed, or when every class of its subject from two or more
+   schedule days back is passed. So today's and yesterday's classes can all be heard before testing. */
+const dayIx=d=>{try{return SCHED.findIndex(x=>x.date===d)}catch(e){return -1}};
+const unlocked=l=>{if(!TESTED.includes(l.t))return true;if(!st.course[l.id]&&(blockWeek()||mockBlock()||dmBlock()))return false;const p=prevL(l);if(!p||!!st.course[p.id]||afterBreak(l,p))return true;
+  try{const a=TRACKS[l.t],i=a.indexOf(l);let f=null;for(let j=0;j<i;j++){const x=a[j];if(!st.course[x.id]&&!(j>0&&afterBreak(x,a[j-1])&&false)){f=x;break}}
+   if(!f)return true;const il=dayIx(sDate(l.id)),fi=dayIx(sDate(f.id));return il>=0&&fi>=0&&il-fi<=1}catch(e){return false}};
 function act(l){
   if(st.course[l.id])return `<button class="tick" aria-pressed="true" data-lt="${TESTED.includes(l.t)?'test':'undo'}" data-id="${l.id}" title="${TESTED.includes(l.t)?'Passed. Tap to take the test again':'Done. Tap to undo'}">${st.lq[l.id]!=null?st.lq[l.id]+'%':'✓'}</button>`;
   if(!unlocked(l))return (TESTED.includes(l.t)&&(!prevL(l)||st.course[prevL(l).id]))?`<span class="actCol"><span class="small" style="white-space:nowrap">Locked</span><a href="#" class="small otherDev" data-lt="other" data-id="${l.id}">Passed on your other device?</a></span>`:`<span class="small" style="white-space:nowrap">Locked</span>`;
@@ -2773,7 +2779,7 @@ function evRow(day){const ids=evIds(day);if(!ids.length)return '';const n=evQs(d
   return `<li style="--c:#7c3aed"><span class="t">Evening test</span><span class="what">Evening test: today's ${ids.length} class${ids.length>1?'es':''}<span class="how">${n} questions from what these classes taught. Do it in the evening after listening.${b!=null?` · <b>Best ${b}%</b>`:''}</span></span><button class="btn${b!=null?' ghost':''}" style="padding:8px 14px" data-ev="${day.date}">📝 ${b!=null?'Again':'Start'}</button></li>`}
 function startEvening(date){const day=SCHED.find(d=>d.date===date);const qs=day?evQs(day):[];if(!qs.length)return;goPractice();startQuiz(qs,true,{evening:date})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ev]');if(!b)return;e.preventDefault();startEvening(b.dataset.ev)});
-{const _evEnd=drawEnd;drawEnd=function(){const c=qctx;const r=_evEnd.apply(this,arguments);try{if(c&&c.evening&&set.length){const pct=Math.round(score.c/set.length*100);st.ev=st.ev||{};st.ev[c.evening]=Math.max(pct,st.ev[c.evening]||0);save();try{drawAudio()}catch(e){}}}catch(e){}return r}}
+{const _evEnd=drawEnd;drawEnd=function(){const c=qctx;const r=_evEnd.apply(this,arguments);try{if(c&&c.evening&&set.length){const pct=Math.round(score.c/set.length*100);st.ev=st.ev||{};st.ev[c.evening]=Math.max(pct,st.ev[c.evening]||0);save();if(pct>=PASS){const day=SCHED.find(d=>d.date===c.evening);(day?evIds(day):[]).forEach(id=>{if(!st.course[id]){st.course[id]=true;(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey);st.passed[id]=st.passed[id]||dkey;if(st.lq[id]==null)st.lq[id]=pct}});save()}try{drawAudio()}catch(e){}}}catch(e){}return r}}
 function drawAudio(){if(!$('auDays'))return;auSync();
   if(auWk==null)auWk=schedWeekStart();const start=Math.min(Math.max(0,auWk),Math.floor((SCHED.length-1)/7)*7);auWk=start;
   {const bw=blockWeek();$('auBanner').innerHTML=bw?`<h2 style="font-size:1.05rem;color:#b91c1c">Revision needed before new classes</h2><ul class="plan" style="margin-bottom:22px">${revRows(bw)}</ul>`:''}
