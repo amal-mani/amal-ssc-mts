@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "q": "A watch with a marked price of ₹1,250 is sold at a discount of 16%. What is the selling price?",
+     "o": [
+      "₹1,050",
+      "₹1,234",
+      "₹1,100",
+      "₹200"
+     ],
+     "a": 0,
+     "e": "Discount = 16% of 1250 = ₹200. SP = 1250 − 200 = ₹1,050.",
+     "t": "Discount",
+     "ml": "Discount 200. SP = 1250 − 200 = ₹1,050.",
+     "w": [
+      "",
+      "You took off only ₹16.",
+      "₹1,100 is a 12% discount.",
+      "₹200 is the discount, not the selling price."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "A shopkeeper buys a fan for ₹1,600 and sells it for ₹1,880. What is his profit percent?",
+     "o": [
+      "17.5%",
+      "28%",
+      "15%",
+      "14.9%"
+     ],
+     "a": 0,
+     "e": "Profit = 1880 − 1600 = ₹280. Profit % = 280 ÷ 1600 × 100 = 17.5%.",
+     "t": "Profit and loss",
+     "ml": "Profit 280. 280 ÷ 1600 × 100 = 17.5%.",
+     "w": [
+      "",
+      "28% uses ₹1,000 as the base.",
+      "15% of 1600 is 240, not 280.",
+      "You divided by the selling price. Profit % is on the cost price."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "By selling a chair for ₹855, a man loses 5%. What was the cost price?",
+     "o": [
+      "₹900",
+      "₹812.25",
+      "₹860",
+      "₹950"
+     ],
+     "a": 0,
+     "e": "SP = 95% of CP. CP = 855 ÷ 0.95 = ₹900.",
+     "t": "Profit and loss",
+     "ml": "CP = 855 ÷ 0.95 = ₹900.",
+     "w": [
+      "",
+      "₹812.25 is 5% less than 855; the loss is on the cost price.",
+      "₹860 just adds ₹5.",
+      "₹950 would give a 10% loss."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "If the cost price of 15 pens equals the selling price of 12 pens, what is the profit percent?",
+     "o": [
+      "25%",
+      "20%",
+      "3%",
+      "15%"
+     ],
+     "a": 0,
+     "e": "Let CP of 1 pen = ₹1. SP of 12 pens = ₹15, so SP of 1 pen = 15/12 = 1.25. Profit = 25%.",
+     "t": "Profit and loss",
+     "ml": "12 പേനയുടെ SP = 15 പേനയുടെ CP. Profit = 3/12 = 25%.",
+     "w": [
+      "",
+      "20% divides 3 by 15; divide by 12 (the pens sold).",
+      "3 is the number of pens, not a percent.",
+      "15% is not right."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "Two successive discounts of 20% and 10% equal one single discount of:",
+     "o": [
+      "28%",
+      "30%",
+      "25%",
+      "32%"
+     ],
+     "a": 0,
+     "e": "Single discount = 20 + 10 − (20 × 10)/100 = 30 − 2 = 28%.",
+     "t": "Discount",
+     "ml": "20 + 10 − 2 = 28%.",
+     "w": [
+      "",
+      "You only added 20 and 10.",
+      "25% is not right.",
+      "32% is not right."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Meena faces north. She turns 90° clockwise, then 180° anticlockwise. Which direction does she face now?",
+     "o": [
+      "West",
+      "East",
+      "South",
+      "North"
+     ],
+     "a": 0,
+     "e": "North → 90° clockwise = East → 180° = West.",
+     "t": "Direction",
+     "ml": "North → East → West.",
+     "w": [
+      "",
+      "East is after the first turn only.",
+      "South is not right.",
+      "North would need a full turn."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Ravi walks 8 km east, then 6 km north. How far is he from the start, in a straight line?",
+     "o": [
+      "10 km",
+      "14 km",
+      "2 km",
+      "12 km"
+     ],
+     "a": 0,
+     "e": "Distance = √(8² + 6²) = √100 = 10 km.",
+     "t": "Direction",
+     "ml": "√(64 + 36) = 10 km.",
+     "w": [
+      "",
+      "14 km is the path he walked, not the straight distance.",
+      "2 km is 8 − 6.",
+      "12 km is not right."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Pointing to a man, Asha says, 'He is the son of my grandfather's only son.' How is the man related to Asha?",
+     "o": [
+      "Brother",
+      "Father",
+      "Cousin",
+      "Uncle"
+     ],
+     "a": 0,
+     "e": "Her grandfather's only son is her father. The son of her father is her brother.",
+     "t": "Blood relation",
+     "ml": "Grandfather-ന്റെ ഏക മകൻ = അച്ഛൻ. അച്ഛന്റെ മകൻ = സഹോദരൻ.",
+     "w": [
+      "",
+      "The grandfather's only son is the father; the man is the father's son.",
+      "There is only one son, so there is no uncle and no cousin.",
+      "No uncle: the grandfather has only one son."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "A is the mother of B. B is the sister of C. C is the father of D. How is A related to D?",
+     "o": [
+      "Grandmother",
+      "Mother",
+      "Aunt",
+      "Sister"
+     ],
+     "a": 0,
+     "e": "A is the mother of B and C. C is D's father, so A is D's grandmother.",
+     "t": "Blood relation",
+     "ml": "A = C-യുടെ അമ്മ. C = D-യുടെ അച്ഛൻ. A = D-യുടെ മുത്തശ്ശി.",
+     "w": [
+      "",
+      "A is C's mother, not D's.",
+      "B is D's aunt, not A.",
+      "Sister is not right."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Rahul's mother is the only daughter of Kiran's father. How is Kiran related to Rahul's mother? (Kiran is a man.)",
+     "o": [
+      "Brother",
+      "Father",
+      "Husband",
+      "Son"
+     ],
+     "a": 0,
+     "e": "Kiran's father's only daughter is Kiran's sister. So Kiran is the brother of Rahul's mother.",
+     "t": "Blood relation",
+     "ml": "Kiran-ന്റെ അച്ഛന്റെ ഏക മകൾ = Kiran-ന്റെ സഹോദരി.",
+     "w": [
+      "",
+      "Kiran's father is her father, not Kiran.",
+      "Nothing says husband.",
+      "Son is not right."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the correct form: Neither of the boys ______ his homework.",
+     "o": [
+      "has done",
+      "have done",
+      "are doing",
+      "were done"
+     ],
+     "a": 0,
+     "e": "'Neither of' takes a singular verb: has done.",
+     "t": "Verbs",
+     "ml": "Neither of + singular verb.",
+     "w": [
+      "",
+      "'Have' is plural; neither is singular.",
+      "'Are doing' is plural.",
+      "'Were done' is passive and plural."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Pick the transitive verb: 'The baby slept. The girl kicked the ball.'",
+     "o": [
+      "kicked",
+      "slept",
+      "the",
+      "ball"
+     ],
+     "a": 0,
+     "e": "'Kicked' has an object (the ball), so it is transitive. 'Slept' has no object.",
+     "t": "Verbs",
+     "ml": "Object ഉള്ള verb = transitive.",
+     "w": [
+      "",
+      "'Slept' has no object; it is intransitive.",
+      "'The' is an article.",
+      "'Ball' is a noun."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Fill in the blank: I ______ here since 2020.",
+     "o": [
+      "have lived",
+      "live",
+      "am living",
+      "lived"
+     ],
+     "a": 0,
+     "e": "'Since' with a time that continues to now takes the present perfect: have lived.",
+     "t": "Verbs",
+     "ml": "since + present perfect.",
+     "w": [
+      "",
+      "Simple present does not go with 'since 2020'.",
+      "Use the present perfect, not the continuous, with 'since' here.",
+      "Simple past does not go with 'since'."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the word opposite in meaning to GENEROUS.",
+     "o": [
+      "Selfish",
+      "Kind",
+      "Giving",
+      "Large"
+     ],
+     "a": 0,
+     "e": "Generous means happy to give; the opposite is selfish.",
+     "t": "Antonyms",
+     "ml": "Generous = ഉദാരമായ. Opposite = Selfish.",
+     "w": [
+      "",
+      "Kind is close in meaning.",
+      "Giving is close in meaning.",
+      "Large is not the opposite."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the word opposite in meaning to VICTORY.",
+     "o": [
+      "Defeat",
+      "Success",
+      "Triumph",
+      "Win"
+     ],
+     "a": 0,
+     "e": "Victory means winning; the opposite is defeat.",
+     "t": "Antonyms",
+     "ml": "Victory = വിജയം. Opposite = Defeat.",
+     "w": [
+      "",
+      "Success is a synonym.",
+      "Triumph is a synonym.",
+      "Win is a synonym."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who was the Governor-General of India during the Revolt of 1857?",
+     "o": [
+      "Lord Canning",
+      "Lord Dalhousie",
+      "Lord Curzon",
+      "Lord Ripon"
+     ],
+     "a": 0,
+     "e": "Lord Canning was Governor-General in 1857 and became the first Viceroy in 1858.",
+     "t": "History",
+     "ml": "Lord Canning.",
+     "w": [
+      "",
+      "Dalhousie left in 1856.",
+      "Curzon came in 1899.",
+      "Ripon came in 1880."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Doctrine of Lapse was brought in by:",
+     "o": [
+      "Lord Dalhousie",
+      "Lord Wellesley",
+      "Lord Cornwallis",
+      "Lord Hastings"
+     ],
+     "a": 0,
+     "e": "Lord Dalhousie used the Doctrine of Lapse to take Satara, Jhansi and Nagpur.",
+     "t": "History",
+     "ml": "Doctrine of Lapse = Dalhousie.",
+     "w": [
+      "",
+      "Wellesley brought the Subsidiary Alliance.",
+      "Cornwallis brought the Permanent Settlement.",
+      "Not Hastings."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Subsidiary Alliance system was started by:",
+     "o": [
+      "Lord Wellesley",
+      "Lord Dalhousie",
+      "Lord Canning",
+      "Lord William Bentinck"
+     ],
+     "a": 0,
+     "e": "Lord Wellesley started the Subsidiary Alliance in 1798.",
+     "t": "History",
+     "ml": "Subsidiary Alliance = Wellesley.",
+     "w": [
+      "",
+      "Dalhousie is linked with the Doctrine of Lapse.",
+      "Canning was Governor-General in 1857.",
+      "Bentinck banned Sati in 1829."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who founded the Asiatic Society of Bengal in 1784?",
+     "o": [
+      "William Jones",
+      "Warren Hastings",
+      "James Prinsep",
+      "Max Müller"
+     ],
+     "a": 0,
+     "e": "Sir William Jones founded the Asiatic Society in Calcutta in 1784.",
+     "t": "History",
+     "ml": "Asiatic Society 1784, William Jones.",
+     "w": [
+      "",
+      "Warren Hastings was Governor-General then, but did not found it.",
+      "James Prinsep read the Brahmi script later.",
+      "Max Müller was a later scholar."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who banned Sati in 1829?",
+     "o": [
+      "Lord William Bentinck",
+      "Lord Dalhousie",
+      "Lord Ripon",
+      "Lord Lytton"
+     ],
+     "a": 0,
+     "e": "Lord William Bentinck banned Sati in 1829, with support from Raja Ram Mohan Roy.",
+     "t": "History",
+     "ml": "Sati നിരോധനം 1829, Bentinck.",
+     "w": [
+      "",
+      "Dalhousie is linked with the Doctrine of Lapse.",
+      "Ripon came much later.",
+      "Lytton came much later."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "title": "Daily mock (this week's classes)",

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 29 Dec)",
+   "name": "December 2026 (till 30 Dec)",
    "items": [
     {
      "cat": "Polity",
@@ -240,6 +240,27 @@
      "text": "The sixth National Family Health Survey (NFHS-6) shows India's total fertility rate (TFR) at 2.0, just below the replacement level of 2.1. Child marriage among women aged 20 to 24 fell from 23.3% to 20.1%.",
      "ml": "NFHS-6: ഇന്ത്യയുടെ പ്രത്യുൽപ്പാദന നിരക്ക് 2.0, പകരം വെക്കൽ നില 2.1-ന് തൊട്ടുതാഴെ. ശൈശവ വിവാഹം കുറഞ്ഞു.",
      "gk": "Replacement level fertility is 2.1 children per woman."
+    },
+    {
+     "cat": "Awards",
+     "title": "President gives the 7th National Water Awards; Bhakra Dam first in Dam Safety",
+     "text": "President Droupadi Murmu gave the 7th National Water Awards (2025) to 69 winners at Vigyan Bhawan, New Delhi, on 28 December 2026. Uttar Pradesh was first in the Best State (water resource management) list, Haryana second and Gujarat third. Bhakra Dam on the Sutlej came first in Dam Safety.",
+     "ml": "ഏഴാം ദേശീയ ജല പുരസ്കാരങ്ങൾ രാഷ്ട്രപതി നൽകി. മികച്ച സംസ്ഥാനം ഉത്തർപ്രദേശ്. ഡാം സുരക്ഷയിൽ ഒന്നാമത് സത്‌ലജിലെ ഭക്ര ഡാം.",
+     "gk": "The National Water Awards are given by the Ministry of Jal Shakti. They began in 2018."
+    },
+    {
+     "cat": "Sports",
+     "title": "Pranav Venkatesh is World Rapid Chess Champion",
+     "text": "Grandmaster Pranav Venkatesh won the 2026 FIDE World Rapid Championship (Open) in Istanbul, Türkiye, with 10 points from 13 rounds, without a loss. He is the second Indian after Viswanathan Anand to win the Open World Rapid title.",
+     "ml": "പ്രണവ് വെങ്കിടേഷ് ലോക റാപ്പിഡ് ചെസ് ചാമ്പ്യൻ. ആനന്ദിന് ശേഷം രണ്ടാമത്തെ ഇന്ത്യക്കാരൻ.",
+     "gk": "Viswanathan Anand was India's first Grandmaster (1988). FIDE's headquarters is in Lausanne, Switzerland."
+    },
+    {
+     "cat": "Economy",
+     "title": "Factory output (IIP) grew 2.8% in November 2026",
+     "text": "India's Index of Industrial Production (IIP) grew 2.8% in November 2026 over a year ago. Manufacturing grew 2.8% and electricity 9.8%, but mining fell 4.7%.",
+     "ml": "നവംബറിൽ വ്യവസായ ഉൽപ്പാദന സൂചിക 2.8 ശതമാനം വളർന്നു. വൈദ്യുതി 9.8 ശതമാനം, ഖനനം 4.7 ശതമാനം കുറഞ്ഞു.",
+     "gk": "The IIP is released every month by the National Statistics Office (NSO), Ministry of Statistics and Programme Implementation."
     }
    ],
    "quiz": [
@@ -4973,6 +4994,44 @@
       "Sikkim is not correct.",
       "Assam is not correct."
      ]
+    },
+    {
+     "q": "Which dam came first in Dam Safety at the 7th National Water Awards?",
+     "o": [
+      "Bhakra Dam",
+      "Hirakud Dam",
+      "Tehri Dam",
+      "Sardar Sarovar Dam"
+     ],
+     "a": 0,
+     "e": "Bhakra Dam on the Sutlej came first; Hirakud (Odisha) was behind it.",
+     "t": "Current affairs",
+     "ml": "ഭക്ര ഡാം, സത്‌ലജ് നദി.",
+     "w": [
+      "",
+      "Hirakud came after Bhakra.",
+      "Tehri was not named first.",
+      "Sardar Sarovar was not named first."
+     ]
+    },
+    {
+     "q": "Who won the 2026 FIDE World Rapid Chess Championship (Open)?",
+     "o": [
+      "Pranav Venkatesh",
+      "D. Gukesh",
+      "R. Praggnanandhaa",
+      "Arjun Erigaisi"
+     ],
+     "a": 0,
+     "e": "Pranav Venkatesh won in Istanbul, the second Indian after Anand.",
+     "t": "Sports",
+     "ml": "പ്രണവ് വെങ്കിടേഷ്.",
+     "w": [
+      "",
+      "Gukesh did not win this.",
+      "Praggnanandhaa did not win this.",
+      "Arjun Erigaisi did not win this."
+     ]
     }
    ],
    "sources": [
@@ -5111,6 +5170,14 @@
     {
      "name": "Shishya, Current affairs 28 December 2026",
      "url": "https://shishya.in/current-affairs/2026-12-28"
+    },
+    {
+     "name": "HP General Studies, Daily current affairs 29 December 2026",
+     "url": "https://hpgeneralstudies.com/daily-current-affairs-29-december-2026/"
+    },
+    {
+     "name": "JKAD World, Daily Current Affairs 29th Dec 2026",
+     "url": "https://jkadworld.com/next-exam/daily-current-affairs-29th-dec-2026/"
     }
    ],
    "videos": [

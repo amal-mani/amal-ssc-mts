@@ -1,6 +1,326 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "cat": "Awards",
+     "title": "President gives the 7th National Water Awards; Bhakra Dam first in Dam Safety",
+     "text": "President Droupadi Murmu gave the 7th National Water Awards (2025) to 69 winners at Vigyan Bhawan, New Delhi, on 28 December 2026. Uttar Pradesh was first in the Best State (water resource management) list, Haryana second and Gujarat third. Bhakra Dam on the Sutlej came first in Dam Safety.",
+     "ml": "ഏഴാം ദേശീയ ജല പുരസ്കാരങ്ങൾ രാഷ്ട്രപതി നൽകി. മികച്ച സംസ്ഥാനം ഉത്തർപ്രദേശ്. ഡാം സുരക്ഷയിൽ ഒന്നാമത് സത്‌ലജിലെ ഭക്ര ഡാം.",
+     "gk": "The National Water Awards are given by the Ministry of Jal Shakti. They began in 2018."
+    },
+    {
+     "cat": "States",
+     "title": "Tamil Nadu tops Jal Jeevan Mission awards",
+     "text": "In the same awards, Tamil Nadu came first under the Jal Jeevan Mission, with Lakshadweep second and Haryana third. Andhra Pradesh was first in Jal Sanchay Jan Bhagidari.",
+     "ml": "ജൽ ജീവൻ മിഷനിൽ തമിഴ്നാട് ഒന്നാമത്. ജൽ സഞ്ചയ് ജൻ ഭാഗീദാരിയിൽ ആന്ധ്രപ്രദേശ്.",
+     "gk": "Jal Jeevan Mission (2019) aims to give a tap water connection to every rural home.",
+     "state": "Tamil Nadu"
+    },
+    {
+     "cat": "Economy",
+     "title": "Factory output (IIP) grew 2.8% in November 2026",
+     "text": "India's Index of Industrial Production (IIP) grew 2.8% in November 2026 over a year ago. Manufacturing grew 2.8% and electricity 9.8%, but mining fell 4.7%.",
+     "ml": "നവംബറിൽ വ്യവസായ ഉൽപ്പാദന സൂചിക 2.8 ശതമാനം വളർന്നു. വൈദ്യുതി 9.8 ശതമാനം, ഖനനം 4.7 ശതമാനം കുറഞ്ഞു.",
+     "gk": "The IIP is released every month by the National Statistics Office (NSO), Ministry of Statistics and Programme Implementation."
+    },
+    {
+     "cat": "Economy",
+     "title": "Parliament clears three GST Amendment Bills",
+     "text": "Three Bills changing the Central, Integrated and Union Territory GST laws were passed by the Lok Sabha on 24 December and returned by the Rajya Sabha on 28 December. Tax officers lose the power to arrest, and the limit for prosecution rises to Rs 5 crore.",
+     "ml": "മൂന്ന് ജിഎസ്ടി ഭേദഗതി ബില്ലുകൾ പാർലമെന്റ് പാസാക്കി. അഞ്ച് കോടി രൂപ വരെ പ്രോസിക്യൂഷൻ ഇല്ല.",
+     "gk": "GST began on 1 July 2017. Article 279A of the Constitution sets up the GST Council."
+    },
+    {
+     "cat": "National",
+     "title": "Rajya Sabha passes Railways (Amendment) Bill, 2026",
+     "text": "Railway Minister Ashwini Vaishnaw moved the Railways (Amendment) Bill, 2026 in the Rajya Sabha on 28 December, and it was passed by voice vote the same day. It changes the Railways Act, 1989, with stricter penalties for stone-pelting and theft, and a legal framework for high-speed rail.",
+     "ml": "റെയിൽവേ ഭേദഗതി ബിൽ രാജ്യസഭ പാസാക്കി. കല്ലേറിനും മോഷണത്തിനും കടുത്ത ശിക്ഷ. ഹൈ സ്പീഡ് റെയിലിന് നിയമ ചട്ടക്കൂട്.",
+     "gk": "India's first passenger train ran from Bombay to Thane on 16 April 1853."
+    },
+    {
+     "cat": "National",
+     "title": "Meeting on Mahanadi water sharing",
+     "text": "Union Home Minister Amit Shah held a meeting on Mahanadi water sharing on 28 December with the Chief Ministers of Odisha and Chhattisgarh. No final formula was announced; the Mahanadi Water Disputes Tribunal will decide.",
+     "ml": "മഹാനദി ജലം പങ്കിടലിനെക്കുറിച്ച് ഒഡീഷ, ഛത്തീസ്ഗഡ് മുഖ്യമന്ത്രിമാരുമായി ചർച്ച. ഹിരാക്കുഡ് ഡാം മഹാനദിയിലാണ്.",
+     "gk": "Article 262 deals with disputes over inter-state river waters. Hirakud Dam is on the Mahanadi in Odisha.",
+     "state": "Odisha"
+    },
+    {
+     "cat": "Science",
+     "title": "New springtail named after hero Jaswant Singh Rawat",
+     "text": "The Zoological Survey of India has described a new springtail, Willowsia jaswanti, about 2 mm long, from Tawang in Arunachal Pradesh. It is named after Rifleman Jaswant Singh Rawat, Maha Vir Chakra, hero of the 1962 Battle of Nuranang.",
+     "ml": "അരുണാചലിലെ തവാങ്ങിൽ പുതിയ ചെറുജീവി, വില്ലോസിയ ജസ്വന്തി. 1962-ലെ വീരൻ ജസ്വന്ത് സിംഗ് റാവത്തിന്റെ പേര്.",
+     "gk": "The Zoological Survey of India (1916) has its headquarters in Kolkata.",
+     "state": "Arunachal Pradesh"
+    },
+    {
+     "cat": "International",
+     "title": "New Delhi to host WTTC Global Summit 2027",
+     "text": "New Delhi will host the World Travel & Tourism Council (WTTC) Global Summit from 15 to 17 September 2027. India last hosted it in 2005.",
+     "ml": "ലോക യാത്രാ ടൂറിസം കൗൺസിലിന്റെ 2027 ഉച്ചകോടി ന്യൂഡൽഹിയിൽ, സെപ്റ്റംബർ 15 മുതൽ 17 വരെ.",
+     "gk": "World Tourism Day is on 27 September."
+    },
+    {
+     "cat": "States",
+     "title": "Karnataka passes State Symbols Bill, 2026",
+     "text": "The Karnataka legislature passed the Karnataka State Symbols Bill, 2026, to give legal protection to the state's flag, emblem and song.",
+     "ml": "സംസ്ഥാന പതാക, ചിഹ്നം, ഗാനം എന്നിവയ്ക്ക് നിയമ സംരക്ഷണം നൽകാൻ കർണാടക ബിൽ പാസാക്കി.",
+     "gk": "Karnataka was formed as Mysore State on 1 November 1956 and renamed Karnataka in 1973.",
+     "state": "Karnataka"
+    },
+    {
+     "cat": "International",
+     "title": "Lancang-Mekong leaders adopt Guilin Declaration",
+     "text": "The 5th Lancang-Mekong Cooperation Leaders' Meeting adopted the Guilin Declaration on 28 December, on water resources, clean air and cross-border crime. Vietnam takes over as co-chair with China after Thailand.",
+     "ml": "ലാൻകാങ്-മെക്കോങ് സഹകരണ യോഗം ഗുയിലിൻ പ്രഖ്യാപനം അംഗീകരിച്ചു. വിയറ്റ്നാം സഹ അധ്യക്ഷൻ.",
+     "gk": "The Mekong river is called the Lancang in China. India's own group with these countries is Mekong-Ganga Cooperation (2000)."
+    },
+    {
+     "cat": "Sports",
+     "title": "Pranav Venkatesh is World Rapid Chess Champion",
+     "text": "Grandmaster Pranav Venkatesh won the 2026 FIDE World Rapid Championship (Open) in Istanbul, Türkiye, with 10 points from 13 rounds, without a loss. He is the second Indian after Viswanathan Anand to win the Open World Rapid title.",
+     "ml": "പ്രണവ് വെങ്കിടേഷ് ലോക റാപ്പിഡ് ചെസ് ചാമ്പ്യൻ. ആനന്ദിന് ശേഷം രണ്ടാമത്തെ ഇന്ത്യക്കാരൻ.",
+     "gk": "Viswanathan Anand was India's first Grandmaster (1988). FIDE's headquarters is in Lausanne, Switzerland."
+    },
+    {
+     "cat": "Sports",
+     "title": "India beat Sri Lanka 3-0 in T20 series",
+     "text": "India beat Sri Lanka by 17 runs in the third T20I at Pune on 27 December and won the series 3-0. India made 259 for 6 and Sri Lanka 242.",
+     "ml": "പൂനെയിൽ മൂന്നാം ടി20യിൽ ഇന്ത്യ ശ്രീലങ്കയെ 17 റൺസിന് തോൽപ്പിച്ചു. പരമ്പര 3-0.",
+     "gk": "Pune's international cricket ground is the Maharashtra Cricket Association Stadium at Gahunje."
+    },
+    {
+     "cat": "Sports",
+     "title": "Shafali Verma: first woman to 1,000 T20I runs in a year",
+     "text": "Shafali Verma became the first woman to score 1,000 T20I runs in a calendar year. She reached 1,052 runs in 2026.",
+     "ml": "ഒരു വർഷം ആയിരം ടി20 റൺസ് നേടുന്ന ആദ്യ വനിത ഷഫാലി വർമ. 2026-ൽ 1052 റൺസ്.",
+     "gk": "Shafali Verma is from Haryana (Rohtak)."
+    },
+    {
+     "cat": "Sports",
+     "title": "Himanta Biswa Sarma re-elected BAI president",
+     "text": "Assam Chief Minister Himanta Biswa Sarma was re-elected president of the Badminton Association of India (BAI) for a third term in a row, for 2026–2030.",
+     "ml": "ബാഡ്മിന്റൺ അസോസിയേഷൻ ഓഫ് ഇന്ത്യ പ്രസിഡന്റായി ഹിമന്ത ബിശ്വ ശർമ മൂന്നാം തവണയും.",
+     "gk": "The BAI was formed in 1934. Its headquarters is in New Delhi."
+    },
+    {
+     "cat": "National",
+     "title": "Pariksha Pe Charcha 2027: registration open",
+     "text": "Registration has opened on the MyGov portal for the 10th edition of Pariksha Pe Charcha. The last date is 12 January 2027. Students can talk to the Prime Minister about handling exam stress.",
+     "ml": "പരീക്ഷാ പേ ചർച്ച 2027, പത്താം പതിപ്പ്. MyGov വഴി ജനുവരി 12 വരെ രജിസ്റ്റർ ചെയ്യാം.",
+     "gk": "Pariksha Pe Charcha began in 2018 at Talkatora Stadium, New Delhi."
+    },
+    {
+     "cat": "Environment",
+     "title": "Srinagar: most December snow in 23 years",
+     "text": "Srinagar Airfield got 43.5 cm of snow in three days, the most December snowfall in 23 years. Gulmarg was at minus 12.5°C, and about 500 people stuck at Sonamarg were moved to safety.",
+     "ml": "ശ്രീനഗറിൽ 23 വർഷത്തിനിടയിലെ ഏറ്റവും കൂടിയ ഡിസംബർ മഞ്ഞ്, 43.5 സെന്റിമീറ്റർ. ഗുൽമാർഗിൽ മൈനസ് 12.5.",
+     "gk": "Srinagar is on the Jhelum river, by Dal Lake.",
+     "state": "Jammu and Kashmir"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which dam came first in Dam Safety at the 7th National Water Awards?",
+     "o": [
+      "Bhakra Dam",
+      "Hirakud Dam",
+      "Tehri Dam",
+      "Sardar Sarovar Dam"
+     ],
+     "a": 0,
+     "e": "Bhakra Dam on the Sutlej came first; Hirakud (Odisha) was behind it.",
+     "t": "Current affairs",
+     "ml": "ഭക്ര ഡാം, സത്‌ലജ് നദി.",
+     "w": [
+      "",
+      "Hirakud came after Bhakra.",
+      "Tehri was not named first.",
+      "Sardar Sarovar was not named first."
+     ]
+    },
+    {
+     "q": "Which State was first in the Best State (water resource management) list of the 7th National Water Awards?",
+     "o": [
+      "Uttar Pradesh",
+      "Haryana",
+      "Gujarat",
+      "Tamil Nadu"
+     ],
+     "a": 0,
+     "e": "Uttar Pradesh was first, Haryana second and Gujarat third.",
+     "t": "Current affairs",
+     "ml": "ഉത്തർപ്രദേശ്.",
+     "w": [
+      "",
+      "Haryana was second.",
+      "Gujarat was third.",
+      "Tamil Nadu topped Jal Jeevan Mission, a different list."
+     ]
+    },
+    {
+     "q": "By how much did India's IIP grow in November 2026?",
+     "o": [
+      "2.8%",
+      "9.8%",
+      "4.7%",
+      "13.2%"
+     ],
+     "a": 0,
+     "e": "IIP grew 2.8%. 9.8% was electricity; mining fell 4.7%.",
+     "t": "Current affairs",
+     "ml": "2.8 ശതമാനം.",
+     "w": [
+      "",
+      "9.8% was electricity only.",
+      "Mining fell 4.7%.",
+      "13.2% was an older month."
+     ]
+    },
+    {
+     "q": "Which Article of the Constitution sets up the GST Council?",
+     "o": [
+      "Article 279A",
+      "Article 262",
+      "Article 142",
+      "Article 109"
+     ],
+     "a": 0,
+     "e": "Article 279A sets up the GST Council.",
+     "t": "Polity",
+     "ml": "ആർട്ടിക്കിൾ 279A.",
+     "w": [
+      "",
+      "Article 262 is about inter-state river waters.",
+      "Article 142 gives the Supreme Court power to do complete justice.",
+      "Article 109 is about Money Bills."
+     ]
+    },
+    {
+     "q": "Willowsia jaswanti, a new springtail, was found in which State?",
+     "o": [
+      "Arunachal Pradesh",
+      "Sikkim",
+      "Assam",
+      "Ladakh"
+     ],
+     "a": 0,
+     "e": "It was found in Tawang, Arunachal Pradesh, and named after Jaswant Singh Rawat.",
+     "t": "Current affairs",
+     "ml": "അരുണാചൽ പ്രദേശ്, തവാങ്.",
+     "w": [
+      "",
+      "Not Sikkim.",
+      "Not Assam.",
+      "Not Ladakh."
+     ]
+    },
+    {
+     "q": "Who won the 2026 FIDE World Rapid Chess Championship (Open)?",
+     "o": [
+      "Pranav Venkatesh",
+      "D. Gukesh",
+      "R. Praggnanandhaa",
+      "Arjun Erigaisi"
+     ],
+     "a": 0,
+     "e": "Pranav Venkatesh won in Istanbul, the second Indian after Anand.",
+     "t": "Sports",
+     "ml": "പ്രണവ് വെങ്കിടേഷ്.",
+     "w": [
+      "",
+      "Gukesh did not win this.",
+      "Praggnanandhaa did not win this.",
+      "Arjun Erigaisi did not win this."
+     ]
+    },
+    {
+     "q": "Which city will host the WTTC Global Summit in September 2027?",
+     "o": [
+      "New Delhi",
+      "Mumbai",
+      "Goa",
+      "Jaipur"
+     ],
+     "a": 0,
+     "e": "New Delhi, 15–17 September 2027. India last hosted it in 2005.",
+     "t": "Current affairs",
+     "ml": "ന്യൂഡൽഹി.",
+     "w": [
+      "",
+      "Not Mumbai.",
+      "Not Goa.",
+      "Not Jaipur."
+     ]
+    },
+    {
+     "q": "Himanta Biswa Sarma has been re-elected president of which sports body?",
+     "o": [
+      "Badminton Association of India",
+      "Hockey India",
+      "All India Football Federation",
+      "Table Tennis Federation of India"
+     ],
+     "a": 0,
+     "e": "He was re-elected BAI president for a third term, 2026–2030.",
+     "t": "Sports",
+     "ml": "ബാഡ്മിന്റൺ അസോസിയേഷൻ.",
+     "w": [
+      "",
+      "Not hockey.",
+      "Not football.",
+      "Not table tennis."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "HP General Studies, Daily current affairs 29 December 2026",
+     "url": "https://hpgeneralstudies.com/daily-current-affairs-29-december-2026/"
+    },
+    {
+     "name": "JKAD World, Daily Current Affairs 29th Dec 2026",
+     "url": "https://jkadworld.com/next-exam/daily-current-affairs-29th-dec-2026/"
+    },
+    {
+     "name": "PIB, 7th National Water Awards winners (14 Dec 2026)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349455"
+    }
+   ],
+   "episode": [
+    "ആനക്കുഴിയിലെ പ്രണയപരീക്ഷ. ഇന്നത്തെ പത്രം, ഡിസംബർ മുപ്പത്: ചോദ്യം ചിന്നുവിന്റേത്, ഉത്തരം ഉണ്ണിയുടേത്.",
+    "ബുധനാഴ്ച രാവിലെ. നല്ല തണുപ്പ്. ഉണ്ണി കവലയിൽ എത്തുമ്പോൾ ചിന്നു കൈയ്യിൽ പത്രം. കഴുത്തിൽ ഇന്നലത്തെ ആ കയർ കഷ്ണം, ഒരു മാല പോലെ കെട്ടിയിരിക്കുന്നു.",
+    "ഉണ്ണി ചിരി അടക്കി. ചിന്നു ഗൗരവത്തിൽ പറഞ്ഞു. ഇന്നലെ പറഞ്ഞത് ഓർമ്മയുണ്ടല്ലോ. ഇന്ന് ഞാൻ ചോദ്യം മാത്രം. ഉത്തരം മുഴുവൻ നീ.",
+    "ദൂരെ നിന്ന് ബുള്ളറ്റിന്റെ ശബ്ദം വന്നില്ല. പകരം ഒരു സൈക്കിൾ ബെൽ. സാജൻ, ഒരു പഴയ സൈക്കിളിൽ. ബുള്ളറ്റ് വർക്ക്ഷോപ്പിൽ. ഇന്നലെ ഒന്നാം ഗിയറിൽ ഓടിച്ചതിന്റെ ഫലം.",
+    "ആദ്യ വാർത്ത. ഏഴാം ദേശീയ ജല പുരസ്കാരങ്ങൾ രാഷ്ട്രപതി ദ്രൗപദി മുർമു വിജ്ഞാൻ ഭവനിൽ നൽകി. അറുപത്തിയൊമ്പത് വിജയികൾ.",
+    "ചിന്നു: ചോദ്യം ഒന്ന്. മികച്ച സംസ്ഥാനം? ഉണ്ണി: ഉത്തർപ്രദേശ്. രണ്ടാമത് ഹരിയാന, മൂന്നാമത് ഗുജറാത്ത്. ജൽ ശക്തി മന്ത്രാലയം, രണ്ടായിരത്തി പതിനെട്ടിൽ തുടങ്ങി. ഒന്ന്.",
+    "ചോദ്യം രണ്ട്. ഡാം സുരക്ഷയിൽ ഒന്നാമത്? ഉണ്ണി: ഭക്ര ഡാം, സത്‌ലജ് നദിയിൽ. ജൽ ജീവൻ മിഷനിൽ തമിഴ്നാട്. സാജൻ സൈക്കിൾ ചവിട്ടി കിതച്ചു. നമ്മുടെ മുല്ലപ്പെരിയാറിന് എന്താ ഒന്നും ഇല്ലാത്തത്? ചിന്നു: ചോദ്യം ചോദിക്കുന്നത് ഞാനാ.",
+    "മൂന്നാം വാർത്ത. നവംബറിൽ വ്യവസായ ഉൽപ്പാദന സൂചിക രണ്ട് ദശാംശം എട്ട് ശതമാനം വളർന്നു. വൈദ്യുതി ഒമ്പത് ദശാംശം എട്ട്. ഖനനം നാല് ദശാംശം ഏഴ് കുറഞ്ഞു.",
+    "ചോദ്യം മൂന്ന്. ഐ ഐ പി പുറത്തിറക്കുന്നത് ആര്? ഉണ്ണി: നാഷണൽ സ്റ്റാറ്റിസ്റ്റിക്സ് ഓഫീസ്, സ്റ്റാറ്റിസ്റ്റിക്സ് മന്ത്രാലയം. മൂന്ന്.",
+    "നാലാം വാർത്ത. മൂന്ന് ജി എസ് ടി ഭേദഗതി ബില്ലുകൾ പാർലമെന്റ് പാസാക്കി. ലോക്സഭ ഡിസംബർ ഇരുപത്തിനാലിന്, രാജ്യസഭ ഇരുപത്തിയെട്ടിന് മടക്കി. ഉദ്യോഗസ്ഥർക്ക് അറസ്റ്റ് അധികാരം ഇല്ല. അഞ്ച് കോടി വരെ പ്രോസിക്യൂഷൻ ഇല്ല.",
+    "ചോദ്യം നാല്. ജി എസ് ടി കൗൺസിൽ ഏത് ആർട്ടിക്കിൾ? ഉണ്ണി ഒന്ന് നിന്നു. ഇരുനൂറ്റി എഴുപത്തിയൊമ്പത് എ. ജി എസ് ടി തുടങ്ങിയത് രണ്ടായിരത്തി പതിനേഴ് ജൂലൈ ഒന്ന്. നാല്.",
+    "അഞ്ചാം വാർത്ത. റെയിൽവേ ഭേദഗതി ബിൽ രാജ്യസഭ ശബ്ദവോട്ടോടെ പാസാക്കി. കല്ലേറിനും മോഷണത്തിനും കടുത്ത ശിക്ഷ. ഹൈ സ്പീഡ് റെയിലിന് നിയമം.",
+    "ചോദ്യം അഞ്ച്. ഇന്ത്യയിലെ ആദ്യ യാത്രാ ട്രെയിൻ? ഉണ്ണി: ആയിരത്തി എണ്ണൂറ്റി അമ്പത്തിമൂന്ന് ഏപ്രിൽ പതിനാറ്, ബോംബെ മുതൽ താനെ വരെ. സാജൻ: അന്നും ട്രെയിൻ എന്റെ സൈക്കിളിനേക്കാൾ വേഗത്തിൽ ആയിരുന്നു. അഞ്ച്.",
+    "ആറാം വാർത്ത. മഹാനദി ജലം പങ്കിടാൻ ഒഡീഷ, ഛത്തീസ്ഗഡ് മുഖ്യമന്ത്രിമാരുമായി ചർച്ച. അന്തിമ തീരുമാനം ആയില്ല. ട്രൈബ്യൂണൽ തീരുമാനിക്കും.",
+    "ചോദ്യം ആറ്. നദീജല തർക്കം ഏത് ആർട്ടിക്കിൾ? ഉണ്ണി: ഇരുനൂറ്റി അറുപത്തിരണ്ട്. ഹിരാക്കുഡ് ഡാം മഹാനദിയിൽ, ഒഡീഷയിൽ. ചിന്നു കണ്ണ് ചുരുക്കി. ഇന്ന് നീ നല്ല ഫോമിലാണല്ലോ. ആറ്.",
+    "ഏഴാം വാർത്ത. അരുണാചലിലെ തവാങ്ങിൽ രണ്ട് മില്ലിമീറ്റർ മാത്രമുള്ള പുതിയ ഒരു ചെറുജീവി. വില്ലോസിയ ജസ്വന്തി. ആയിരത്തി തൊള്ളായിരത്തി അറുപത്തിരണ്ടിലെ നൂറാനാങ് യുദ്ധത്തിലെ വീരൻ ജസ്വന്ത് സിംഗ് റാവത്തിന്റെ പേര്.",
+    "ചോദ്യം ഏഴ്. സുവോളജിക്കൽ സർവേ ഓഫ് ഇന്ത്യയുടെ ആസ്ഥാനം? ഉണ്ണി: കൊൽക്കത്ത. ആയിരത്തി തൊള്ളായിരത്തി പതിനാറ്. ഏഴ്.",
+    "എട്ടാം വാർത്ത. ലോക യാത്രാ ടൂറിസം കൗൺസിലിന്റെ ഉച്ചകോടി രണ്ടായിരത്തി ഇരുപത്തിയേഴ് സെപ്റ്റംബറിൽ ന്യൂഡൽഹിയിൽ. ഇന്ത്യ അവസാനം നടത്തിയത് രണ്ടായിരത്തി അഞ്ചിൽ. കർണാടക സംസ്ഥാന ചിഹ്നങ്ങൾക്ക് നിയമ സംരക്ഷണം നൽകുന്ന ബിൽ പാസാക്കി.",
+    "സാജൻ ഇടപെട്ടു. ചിന്നൂ, ഞാനും ഒരു ചോദ്യം ചോദിക്കട്ടെ? ചിന്നു: ഒന്ന് മാത്രം. സാജൻ: ലോക ടൂറിസം ദിനം? ഉണ്ണി: സെപ്റ്റംബർ ഇരുപത്തിയേഴ്. സാജൻ: അയ്യോ, ഞാൻ ഉത്തരം അറിയാതെയാ ചോദിച്ചത്.",
+    "ഒമ്പതാം വാർത്ത, കളിക്കളത്തിൽ നിന്ന്. പ്രണവ് വെങ്കിടേഷ് ഇസ്താംബൂളിൽ ലോക റാപ്പിഡ് ചെസ് ചാമ്പ്യൻ. പതിമൂന്ന് റൗണ്ടിൽ പത്ത് പോയിന്റ്, ഒരു തോൽവി പോലും ഇല്ലാതെ. ആനന്ദിന് ശേഷം രണ്ടാമത്തെ ഇന്ത്യക്കാരൻ.",
+    "ചോദ്യം എട്ട്. ഇന്ത്യയുടെ ആദ്യ ഗ്രാൻഡ്മാസ്റ്റർ? ഉണ്ണി: വിശ്വനാഥൻ ആനന്ദ്, ആയിരത്തി തൊള്ളായിരത്തി എൺപത്തിയെട്ട്. എട്ട്.",
+    "പിന്നെ ക്രിക്കറ്റ്. പൂനെയിൽ ഇന്ത്യ ശ്രീലങ്കയെ പതിനേഴ് റൺസിന് തോൽപ്പിച്ചു, പരമ്പര മൂന്ന്-പൂജ്യം. ഷഫാലി വർമ ഒരു വർഷം ആയിരം ടി ട്വന്റി റൺസ് നേടുന്ന ആദ്യ വനിത. ആയിരത്തി അമ്പത്തിരണ്ട്.",
+    "ബാഡ്മിന്റൺ അസോസിയേഷൻ പ്രസിഡന്റായി ഹിമന്ത ബിശ്വ ശർമ മൂന്നാം തവണ. പരീക്ഷാ പേ ചർച്ചയുടെ പത്താം പതിപ്പിന് ജനുവരി പന്ത്രണ്ട് വരെ രജിസ്റ്റർ ചെയ്യാം.",
+    "അവസാന വാർത്ത. ശ്രീനഗറിൽ ഇരുപത്തിമൂന്ന് വർഷത്തിനിടയിലെ ഏറ്റവും കൂടിയ ഡിസംബർ മഞ്ഞ്, നാൽപ്പത്തിമൂന്നര സെന്റിമീറ്റർ. ഗുൽമാർഗിൽ മൈനസ് പന്ത്രണ്ടര ഡിഗ്രി.",
+    "ചിന്നു കൈകൾ തിരുമ്മി. ഇവിടെ തന്നെ ഇത്ര തണുപ്പ്. അവിടെ എങ്ങനെ ആളുകൾ ജീവിക്കും? ഉണ്ണി ഒന്നും പറയാതെ തന്റെ മഫ്ലർ ഊരി അവളുടെ കഴുത്തിൽ ചുറ്റി. കയർ മാലയുടെ മുകളിലൂടെ.",
+    "സാജൻ സൈക്കിളിൽ നിന്ന് വിളിച്ചു. ഇന്നത്തെ സ്കോർ? ചിന്നു എണ്ണി. ഉണ്ണി എട്ടിൽ എട്ട്. ചോദ്യം ചോദിച്ച എനിക്ക് മുഴുവൻ മാർക്ക്. പിന്നെ ഉത്തരം അറിയാതെ ചോദ്യം ചോദിച്ച സാജന് പൂജ്യം.",
+    "ടൗൺ എത്തി. ചിന്നു മഫ്ലർ തിരിച്ചു കൊടുക്കാൻ നോക്കി. ഉണ്ണി പറഞ്ഞു. വേണ്ട, നാളെ തിരിച്ചു തന്നാൽ മതി. അപ്പോൾ നാളെയും കാണാനുള്ള ഒരു കാരണം ആയല്ലോ.",
+    "ഇന്നത്തെ പത്രം ഇവിടെ തീരുന്നു. ഓർക്കാൻ: ജല പുരസ്കാരം, ഉത്തർപ്രദേശ് ഒന്നാമത്, ഭക്ര ഡാം. ഐ ഐ പി രണ്ട് ദശാംശം എട്ട്. ജി എസ് ടി കൗൺസിൽ, ഇരുനൂറ്റി എഴുപത്തിയൊമ്പത് എ. നദീജലം, ഇരുനൂറ്റി അറുപത്തിരണ്ട്. വില്ലോസിയ ജസ്വന്തി, തവാങ്. ഡബ്ല്യു ടി ടി സി, ന്യൂഡൽഹി. പ്രണവ് വെങ്കിടേഷ്. ഷഫാലി ആയിരത്തി അമ്പത്തിരണ്ട്. ശ്രീനഗർ മഞ്ഞ്. നാളെ കാണാം."
+   ]
+  },
   {
    "date": "2026-12-29",
    "items": [

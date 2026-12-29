@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -29333,6 +29333,236 @@
    "id": "bk-20261229-r155",
    "added": "2026-12-29",
    "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "What is the chemical formula of methane?",
+   "o": [
+    "CH₄",
+    "C₂H₆",
+    "CO₂",
+    "CH₃OH"
+   ],
+   "e": "Methane has one carbon and four hydrogen atoms: CH₄. It is the main part of natural gas (CNG).",
+   "ml": "Methane = CH₄.",
+   "w": [
+    "",
+    "C₂H₆ is ethane.",
+    "CO₂ is carbon dioxide.",
+    "CH₃OH is methanol."
+   ],
+   "a": 0,
+   "id": "bk-20261230-1",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: chemical formulas (methane was asked))"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Under which Article of the Constitution is the Finance Commission set up?",
+   "o": [
+    "Article 280",
+    "Article 324",
+    "Article 312",
+    "Article 148"
+   ],
+   "e": "Article 280 provides for the Finance Commission, set up every five years.",
+   "ml": "Finance Commission = Article 280.",
+   "w": [
+    "",
+    "Article 324 is the Election Commission.",
+    "Article 312 is the All India Services.",
+    "Article 148 is the CAG."
+   ],
+   "a": 0,
+   "id": "bk-20261230-2",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: Constitution articles)"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "How many rings are there on the Olympic flag?",
+   "o": [
+    "Five",
+    "Four",
+    "Six",
+    "Seven"
+   ],
+   "e": "The Olympic flag has five rings, one for each of the five inhabited continents taken together.",
+   "ml": "Olympic flag-ൽ 5 rings.",
+   "w": [
+    "",
+    "Four is one too few.",
+    "Six is one too many.",
+    "Seven is not right."
+   ],
+   "a": 0,
+   "id": "bk-20261230-3",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: Olympics)"
+  },
+  {
+   "s": "GA",
+   "t": "Art and culture",
+   "q": "Ustad Bismillah Khan is famous for playing which instrument?",
+   "o": [
+    "Shehnai",
+    "Sitar",
+    "Tabla",
+    "Sarod"
+   ],
+   "e": "Ustad Bismillah Khan was a shehnai player. He received the Bharat Ratna in 2001.",
+   "ml": "Bismillah Khan = Shehnai.",
+   "w": [
+    "",
+    "Sitar: Pandit Ravi Shankar.",
+    "Tabla: Zakir Hussain.",
+    "Sarod: Amjad Ali Khan."
+   ],
+   "a": 0,
+   "id": "bk-20261230-4",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: music and musicians)"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the word closest in meaning to ENORMOUS.",
+   "o": [
+    "Huge",
+    "Tiny",
+    "Normal",
+    "Narrow"
+   ],
+   "e": "Enormous means very big; huge means the same.",
+   "ml": "Enormous = Huge (വളരെ വലുത്).",
+   "w": [
+    "",
+    "Tiny is the opposite.",
+    "Normal is not the same.",
+    "Narrow is about width, not size."
+   ],
+   "a": 0,
+   "id": "bk-20261230-5",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: synonyms)"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "What does the idiom 'once in a blue moon' mean?",
+   "o": [
+    "Very rarely",
+    "Every night",
+    "Very quickly",
+    "In the dark"
+   ],
+   "e": "'Once in a blue moon' means something that happens very rarely.",
+   "ml": "വളരെ അപൂർവ്വമായി.",
+   "w": [
+    "",
+    "It is not about nights.",
+    "It is not about speed.",
+    "It is not about darkness."
+   ],
+   "a": 0,
+   "id": "bk-20261230-6",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: idioms)"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Which spelling of the word meaning 'a place to stay' is correct?",
+   "o": [
+    "Accommodation",
+    "Acommodation",
+    "Accomodation",
+    "Acomodation"
+   ],
+   "e": "The correct spelling is 'accommodation': double c and double m.",
+   "ml": "Accommodation: cc, mm.",
+   "w": [
+    "",
+    "It needs two c's.",
+    "It needs two m's.",
+    "It needs two c's and two m's."
+   ],
+   "a": 0,
+   "id": "bk-20261230-7",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: spelling)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Mirror image",
+   "q": "A clock shows 4:15. What time will its mirror image show?",
+   "o": [
+    "7:45",
+    "8:45",
+    "4:45",
+    "7:15"
+   ],
+   "e": "Mirror time = 11:60 − 4:15 = 7:45.",
+   "ml": "11:60 − 4:15 = 7:45.",
+   "w": [
+    "",
+    "8:45 is 12:60 − 4:15; use 11:60.",
+    "4:45 only flips the minutes.",
+    "7:15 forgets to change the minutes."
+   ],
+   "a": 0,
+   "id": "bk-20261230-8",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: mirror images (3–4 questions were asked))"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Sutlej : Bhakra Dam :: Mahanadi : ?",
+   "o": [
+    "Hirakud Dam",
+    "Tehri Dam",
+    "Sardar Sarovar Dam",
+    "Idukki Dam"
+   ],
+   "e": "Bhakra Dam is on the Sutlej; Hirakud Dam is on the Mahanadi.",
+   "ml": "Mahanadi-യിലെ dam = Hirakud.",
+   "w": [
+    "",
+    "Tehri is on the Bhagirathi.",
+    "Sardar Sarovar is on the Narmada.",
+    "Idukki is on the Periyar."
+   ],
+   "a": 0,
+   "id": "bk-20261230-9",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: analogy)"
+  },
+  {
+   "s": "Quant",
+   "t": "Percentage",
+   "q": "What is 25% of 360?",
+   "o": [
+    "90",
+    "72",
+    "120",
+    "85"
+   ],
+   "e": "25% is one quarter. 360 ÷ 4 = 90.",
+   "ml": "25% = 1/4. 360 ÷ 4 = 90.",
+   "w": [
+    "",
+    "72 is 20% of 360.",
+    "120 is one third.",
+    "85 is not right."
+   ],
+   "a": 0,
+   "id": "bk-20261230-10",
+   "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: basic percentage)"
   }
  ],
  "vocab": [
