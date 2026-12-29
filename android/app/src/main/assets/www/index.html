@@ -1596,6 +1596,13 @@ function whyAsk(q){const a=$('after');if(!a||$('whyBox'))return;const d=document
    const ks=Object.keys(st.why).sort();while(ks.length>60)delete st.why[ks.shift()];save();
    d.querySelectorAll('[data-why]').forEach(x=>{x.disabled=true;x.setAttribute('aria-pressed',String(x===b))});
    const c=whyWeek();$('whyOut').innerHTML=`<p class="small" style="margin:8px 0 0">Last 7 days: didn't know ${c.know} · read wrong ${c.read} · too fast ${c.fast}</p>`+whyTip(c)})}
+/* ---------- Weak topic of the week (Amal, 29 Dec 2026): after mocks and practice, the topic with the lowest score
+   in the last 7 days gets its own 10-question practice on the Today page the next day. ---------- */
+function weakTopic(){const tw=st.tw||{},from=new Date(Date.now()-6*864e5).toISOString().slice(0,10),agg={};
+  Object.keys(tw).forEach(d=>{if(d<from)return;Object.entries(tw[d]).forEach(([k,x])=>{const A=agg[k]||(agg[k]={a:0,c:0});A.a+=x.a||0;A.c+=x.c||0})});
+  let best=null;Object.entries(agg).forEach(([k,x])=>{const [sb,t]=k.split('|');if(!t||t==='Mixed'||x.a<4)return;const acc=x.c/x.a;if(acc>=0.6)return;
+    if(!best||acc<best.acc||(acc===best.acc&&x.a>best.a))best={s:sb,t,a:x.a,c:x.c,acc}});return best}
+window.__weak={get:()=>{try{return weakTopic()}catch(e){return null}},start:()=>{try{const w=weakTopic();if(!w)return;const qs=bpPick(w.s==='CA'?'GA':w.s,w.t,10);if(!qs||!qs.length){alert('No questions for that topic yet.');return}goPractice();startQuiz(qs,true,{weak:w.t})}catch(e){}}};
 /* ---------- Real exam mode (Amal, 29 Dec 2026): like the exam hall. Full screen, no Pause, no Close.
    Answers are saved on the device after every tap. If the power or the phone goes off, the clock stops
    and starts again from the same time when the mock is opened. ---------- */
@@ -4291,7 +4298,7 @@ refreshAll();
 .lkMain .btn{background:var(--lkBtnBg,#fff);color:var(--lkBtnInk,#1d4ed8)}
 .lkMain .otherDev,.lkMain .small{color:inherit}
 .lkMk{grid-column:1/-1;background:#fef3c7;color:#78350f;border:2px solid #f59e0b;border-radius:22px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
-.lkMk .lkTag{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em}.lkMk p{margin:4px 0 0;max-width:60ch}.lkMk .lkGo{background:#92400e;color:#fff}.lkBw{background:#ecfdf5;color:#064e3b;border-color:#10b981}.lkBw .lkGo{background:#065f46}.lkMk .small{color:inherit;margin-top:6px}
+.lkMk .lkTag{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em}.lkMk p{margin:4px 0 0;max-width:60ch}.lkMk .lkGo{background:#92400e;color:#fff}.lkWk{background:#f5f3ff;color:#3b0764;border-color:#8b5cf6}.lkWk .lkGo{background:#5b21b6}.lkBw{background:#ecfdf5;color:#064e3b;border-color:#10b981}.lkBw .lkGo{background:#065f46}.lkMk .small{color:inherit;margin-top:6px}
 .lkSteps{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 16px 6px}
 .lkSteps .lkHd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:4px}
 .lkSteps .lkHd b{font-size:1.05rem}.lkSteps .lkHd span{color:var(--soft);font-size:.85rem;font-weight:600}
@@ -4385,7 +4392,9 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
    '2027-01-04':['Look back','Fix my mistakes from Sunday\'s mock. Compare Sunday\'s Session 2 marks with your last mock.','practice']};
   var bd=(window.__app&&window.__app.dkey)||'';var bw=BW[bd];
   var bwBox=bw?'<div class="lkMk lkBw"><div><span class="lkTag">BOOST WEEK · '+E(bw[0]).toUpperCase()+'</span><p><b>Tonight, about 45 minutes:</b> 1) Fix my mistakes (15 min). 2) '+E(bw[1])+'</p><p class="small">Remember: Session 1 (Maths + Reasoning) only needs a pass. As PwD that is 20%, about 8 right answers out of 40. Session 2 (GA + English) decides your rank, and a wrong answer there costs 1 mark, so skip when unsure.</p></div><button type="button" class="lkGo" data-lk="tab:'+bw[2]+'">Open '+(bw[2]==='ca'?'Current affairs':bw[2]==='exam'?'Full mock':'Practice')+'</button></div>':'';
-  hero.innerHTML=mkBox+bwBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
+  var wk=window.__weak&&window.__weak.get();
+  var wkBox=wk?'<div class="lkMk lkWk"><div><span class="lkTag">YOUR WEAK TOPIC THIS WEEK</span><p><b>'+E(wk.t)+'</b>: '+wk.c+' right out of '+wk.a+' in the last 7 days. Do 10 questions on just this topic and read each answer.</p></div><button type="button" class="lkGo" data-lk="weak">Practise '+E(wk.t)+'</button></div>':'';
+  hero.innerHTML=mkBox+wkBox+bwBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
   fold(t);
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
   lk.innerHTML='<b>App look:</b>'+Object.keys(LOOKS).map(function(k){return '<button type="button" data-look="'+k+'" aria-pressed="'+(k===look())+'">'+LOOKS[k]+'</button>'}).join('');
@@ -4407,6 +4416,7 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   var goTab=function(t){var nb=document.querySelector('nav button[data-tab='+t+']');if(nb)nb.click();window.scrollTo(0,0)};
   if(k.dataset.lk==='audio'){goTab('audio');return}
   if(k.dataset.lk.indexOf('tab:')===0){goTab(k.dataset.lk.slice(4));return}
+  if(k.dataset.lk==='weak'){if(window.__weak)window.__weak.start();return}
   if(k.dataset.lk==='walk'){if(window.__wqStart)window.__wqStart('mix');return}
   if(k.dataset.lk==='tired'){var f=document.querySelector('#feelBox [data-fb=tired]');if(f)f.click();else{var nb=document.querySelector('nav button[data-tab=practice]');if(nb)nb.click()}}
  });
