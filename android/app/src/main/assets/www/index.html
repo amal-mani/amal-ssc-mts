@@ -833,7 +833,7 @@ function act(l){
   if(l.t==='Mock')return `<button class="btn ghost" style="padding:8px 14px" data-lt="score" data-id="${l.id}">Enter score</button>`;
   return `<button class="btn ghost" style="padding:8px 14px" data-lt="done" data-id="${l.id}">Mark done</button>`;
 }
-const lockNote=l=>{if(!blockWeek()&&(mockBlock()||dmBlock())){const mb=mockBlock();return `<span class="how">Locked: take your compulsory mock first <span class="lkMockBtns" style="display:inline-flex;gap:6px;flex-wrap:wrap;margin-top:6px">${mb?`<button class="btn" type="button" style="padding:6px 12px" data-px="fm">Take compulsory mock (90 Q)</button><button class="btn ghost" type="button" style="padding:6px 12px" data-px="dm">Daily mock (20 Q)</button>`:`<button class="btn" type="button" style="padding:6px 12px" data-px="dm">Take today's mock (20 Q)</button>`}</span></span>`}const b=blockWeek();if(b)return `<span class="how">Locked: finish the revision for the week of <b>${esc(fmtDate(b))}</b> first</span>`;const p=prevL(l);return `<span class="how">Locked: pass the <b>${p?esc(p.title):''}</b> test first</span>`};
+const lockNote=l=>{if(!blockWeek()&&(mockBlock()||dmBlock())){const mb=mockBlock();return `<span class="how">Locked: take your compulsory mock first <span class="lkMockBtns" style="display:inline-flex;gap:6px;flex-wrap:wrap;margin-top:6px">${mb?`<button class="btn" type="button" style="padding:6px 12px" data-px="fm">Take compulsory mock (90 Q)</button><button class="btn ghost" type="button" style="padding:6px 12px" data-px="dm">Daily mock (20 Q)</button>`:`<button class="btn" type="button" style="padding:6px 12px" data-px="dm">Take today's mock (20 Q)</button>`}</span></span>`}const b=blockWeek();if(b)return `<span class="how">Locked: finish the revision for the week of <b>${esc(fmtDate(b))}</b> first</span>`;const p=prevL(l);let d='';try{d=p?sDate(p.id):''}catch(e){}const dd=d&&SCHED.find(x=>x.date===d);const ev=dd&&evIds(dd).length;return `<span class="how">Locked: pass the <b>${p?esc(p.title):''}</b> test first${ev?` <button class="btn" type="button" style="padding:6px 12px;margin-top:6px" data-ev="${d}">📝 Take the evening test of ${esc(fmtDate(d))}</button> (60% opens the next classes)`:''}</span>`};
 let TOP={lessons:{},daily:[]};
 const noteLink=l=>TOP.lessons[l.id]?` · <a href="#" data-lt="notes" data-id="${l.id}">Notes and tricks</a>`:'';
 function openNotes(id){const l=findL(id),n=TOP.lessons[id];if(!l||!n)return;
@@ -3872,7 +3872,7 @@ function wqHear(){return new Promise(res=>{if(!WQ.on)return res({t:'',err:'stop'
   wqStatus('Tap A, B, C or D');})}
 /* "A", "option B", "see", "number 3", "first"… → 0-3; also "repeat", "skip", "stop" */
 function wqParse(t){const L={a:0,ay:0,eh:0,hey:0,first:0,one:0,'1':0,won:0,b:1,bee:1,be:1,bi:1,second:1,two:1,'2':1,to:1,too:1,c:2,see:2,sea:2,si:2,she:2,third:2,three:2,'3':2,tree:2,d:3,dee:3,di:3,fourth:3,four:3,'4':3,for:3,dey:3};
-  for(const alt of String(t||'').toLowerCase().split('|')){const w=alt.replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean);if(!w.length)continue;const s=w.join(' ');
+  for(const alt of String(t||'').replace(/ബീ|ബി/g,' b ').replace(/സീ|സി/g,' c ').replace(/ഡീ|ഡി/g,' d ').replace(/ഏ|എ/g,' a ').toLowerCase().split('|')){const w=alt.replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean);if(!w.length)continue;const s=w.join(' ');
     if(/\b(stop|quit|exit|finish)\b/.test(s))return 'stop';if(/\b(repeat|again|once more|what)\b/.test(s))return 'repeat';if(/\b(skip|pass|next|don't know|dont know|no idea)\b/.test(s))return 'skip';
     const k=w.filter(x=>!['option','answer','is','it','number','letter','my','i','think','say','ok','okay','the','its','that'].includes(x));if(k.length&&k.length<=2&&k[0] in L)return L[k[0]];
     if(w.length<=3)for(const x of w)if(x in L&&x.length<=2)return L[x]}
@@ -3933,9 +3933,14 @@ window.__wqStart=wqStart;
    The story itself is not changed. If the app is not open at that moment, a button waits on the Today page. */
 function miniList(id){return shuffle(Q.filter(q=>q.lesson===id&&!(st.hiddenQ||[]).includes(q.id))).slice(0,3).map(shufO)}
 function miniStart(id){const l=findL(id);const list=miniList(id);if(!l||!list.length){st.miniQ=(st.miniQ||[]).filter(x=>x!==id);save();return}
-  wqStart('mini',{id,list,who:['Chinnu','Sajan','Josootty mash'],intro:`The class is over. Chinnu, Sajan and Josootty mash have three quick questions for you from ${l.title}.`})}
-function miniKick(){const q=st.miniQ||[];if(!q.length||WQ.on)return;if(document.visibilityState==='visible')miniStart(q[q.length-1])}
-window.__mini={list:()=>(st.miniQ||[]).map(id=>{const l=findL(id);return l?{id,title:l.title}:null}).filter(Boolean),start:id=>miniStart(id)};
+  /* 29 Dec evening: on the road the voice answers failed (traffic noise), so the 3 questions are now tapped on screen, whenever Amal is free. */
+  try{goPractice()}catch(e){}startQuiz(list,true,{mini:id})}
+function miniKick(){}
+function miniIds(){st.miniDone=st.miniDone||{};const out=[];(st.miniQ||[]).forEach(id=>{if(!out.includes(id))out.push(id)});
+  Object.keys(st.heard||{}).forEach(id=>{const l=findL(id);if(l&&TESTED.includes(l.t)&&!st.course[id]&&!out.includes(id))out.push(id)});
+  return out.filter(id=>!st.miniDone[id]&&findL(id)&&Q.some(q=>q.lesson===id))}
+{const _mqE=drawEnd;drawEnd=function(){const c=qctx;const r=_mqE.apply(this,arguments);try{if(c&&c.mini){st.miniDone=st.miniDone||{};st.miniDone[c.mini]=dkey;st.miniQ=(st.miniQ||[]).filter(x=>x!==c.mini);save()}}catch(e){}return r}}
+window.__mini={list:()=>miniIds().map(id=>({id,title:findL(id).title})),start:id=>miniStart(id)};
 
 /* Looks (25 Dec 2026): share what the Today hero needs, and redraw it when the plan changes */
 window.__app={get dkey(){return dkey},get st(){return st},examDays,dayUrl,TNAME,TESTED,lockNote,slotsFor,lessonFor,act,blockWeek,revRows,
@@ -4419,7 +4424,7 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   var bwBox=bw?'<div class="lkMk lkBw"><div><span class="lkTag">BOOST WEEK · '+E(bw[0]).toUpperCase()+'</span><p><b>Tonight, about 45 minutes:</b> 1) Fix my mistakes (15 min). 2) '+E(bw[1])+'</p><p class="small">Remember: Session 1 (Maths + Reasoning) only needs a pass. As PwD that is 20%, about 8 right answers out of 40. Session 2 (GA + English) decides your rank, and a wrong answer there costs 1 mark, so skip when unsure.</p></div><button type="button" class="lkGo" data-lk="tab:'+bw[2]+'">Open '+(bw[2]==='ca'?'Current affairs':bw[2]==='exam'?'Full mock':'Practice')+'</button></div>':'';
   var wk=window.__weak&&window.__weak.get();
   var wkBox=wk?'<div class="lkMk lkWk"><div><span class="lkTag">YOUR WEAK TOPIC THIS WEEK</span><p><b>'+E(wk.t)+'</b>: '+wk.c+' right out of '+wk.a+' in the last 7 days. Do 10 questions on just this topic and read each answer.</p></div><span style="display:flex;flex-direction:column;gap:8px">'+(function(){var x=window.__weakL&&window.__weakL();return x?'<button type="button" class="lkGo" data-au="'+E(x.id)+'">🔁 Hear the class again</button>':''})()+'<button type="button" class="lkGo" data-lk="weak">Practise '+E(wk.t)+'</button></span></div>':'';
-  var mq=window.__mini?window.__mini.list():[];var mqBox=mq.length?'<div class="lkMk lkMq"><div><span class="lkTag">3 QUICK QUESTIONS FROM THE CLASS YOU HEARD</span><p><b>'+E(mq[mq.length-1].title)+'</b>: Chinnu, Sajan and Josootty mash ask 3 questions. Say A, B, C or D.</p></div><button type="button" class="lkGo" data-mini="'+E(mq[mq.length-1].id)+'">🎤 Start</button></div>':'';
+  var mq=window.__mini?window.__mini.list():[];var mqBox=mq.length?'<div class="lkMk lkMq"><div><span class="lkTag">3 QUICK QUESTIONS FROM THE CLASS YOU HEARD</span><p><b>'+E(mq[mq.length-1].title)+'</b>: Chinnu, Sajan and Josootty mash ask 3 questions. Tap the answer on the screen, when you are free (no need to speak).'+(mq.length>1?' '+(mq.length-1)+' more class'+(mq.length>2?'es':'')+' waiting.':'')+'</p></div><button type="button" class="lkGo" data-mini="'+E(mq[mq.length-1].id)+'">✍️ Start</button></div>':'';
   hero.innerHTML=mqBox+mkBox+wkBox+bwBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
   fold(t);
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
