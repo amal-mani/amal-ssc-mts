@@ -4261,7 +4261,7 @@ refreshAll();
 .lkMain .btn{background:var(--lkBtnBg,#fff);color:var(--lkBtnInk,#1d4ed8)}
 .lkMain .otherDev,.lkMain .small{color:inherit}
 .lkMk{grid-column:1/-1;background:#fef3c7;color:#78350f;border:2px solid #f59e0b;border-radius:22px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
-.lkMk .lkTag{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em}.lkMk p{margin:4px 0 0;max-width:60ch}.lkMk .lkGo{background:#92400e;color:#fff}
+.lkMk .lkTag{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em}.lkMk p{margin:4px 0 0;max-width:60ch}.lkMk .lkGo{background:#92400e;color:#fff}.lkBw{background:#ecfdf5;color:#064e3b;border-color:#10b981}.lkBw .lkGo{background:#065f46}.lkMk .small{color:inherit;margin-top:6px}
 .lkSteps{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 16px 6px}
 .lkSteps .lkHd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:4px}
 .lkSteps .lkHd b{font-size:1.05rem}.lkSteps .lkHd span{color:var(--soft);font-size:.85rem;font-weight:600}
@@ -4346,7 +4346,16 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   if(main.indexOf('data-lk="walk"')<0)main=main.replace(/<\/div>$/,'<button type="button" class="lkAlt" data-lk="walk">🎤 Walking? Walk quiz by voice</button></div>');
   var mk=[];try{mk=(typeof mkDue==='function')?mkDue():[]}catch(e){mk=[]}
   var mkBox=mk.length?'<div class="lkMk"><div><span class="lkTag">FIRST, FIX YOUR MISTAKES</span><p><b>'+Math.min(mk.length,15)+' questions you got wrong before.</b> Do them again and read each answer. About '+Math.max(3,Math.min(mk.length,15))+' minutes. Fixing old mistakes is what makes your mock marks go up.</p></div><button type="button" class="lkGo" data-px="mkdue">Fix my mistakes</button></div>':'';
-  hero.innerHTML=mkBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
+  var BW={'2026-12-29':['GA day','Practice: 15 GA questions with 🎧 Auto read on. Say each answer out loud before you tap.','practice'],
+   '2026-12-30':['English day','Practice: 15 English questions (fill in the blanks, error spotting). Auto read on.','practice'],
+   '2026-12-31':['Maths: one topic only','Practice: 10 Profit, loss and discount questions. Listen to the steps and say them out loud. Leave other maths for now.','practice'],
+   '2027-01-01':['Reasoning day','Practice: 15 Reasoning questions (direction, missing number, odd one out).','practice'],
+   '2027-01-02':['Current affairs day','Current affairs: do the December quiz. Hear the news again in Bus mode.','ca'],
+   '2027-01-03':['Sunday full mock','Full mock with PwD time (60 minutes a session). Rested, not after work. In Session 2, skip any question you are not sure of.','exam'],
+   '2027-01-04':['Look back','Fix my mistakes from Sunday\'s mock. Compare Sunday\'s Session 2 marks with your last mock.','practice']};
+  var bd=(window.__app&&window.__app.dkey)||'';var bw=BW[bd];
+  var bwBox=bw?'<div class="lkMk lkBw"><div><span class="lkTag">BOOST WEEK · '+E(bw[0]).toUpperCase()+'</span><p><b>Tonight, about 45 minutes:</b> 1) Fix my mistakes (15 min). 2) '+E(bw[1])+'</p><p class="small">Remember: Session 1 (Maths + Reasoning) only needs a pass. As PwD that is 20%, about 8 right answers out of 40. Session 2 (GA + English) decides your rank, and a wrong answer there costs 1 mark, so skip when unsure.</p></div><button type="button" class="lkGo" data-lk="tab:'+bw[2]+'">Open '+(bw[2]==='ca'?'Current affairs':bw[2]==='exam'?'Full mock':'Practice')+'</button></div>':'';
+  hero.innerHTML=mkBox+bwBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
   fold(t);
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
   lk.innerHTML='<b>App look:</b>'+Object.keys(LOOKS).map(function(k){return '<button type="button" data-look="'+k+'" aria-pressed="'+(k===look())+'">'+LOOKS[k]+'</button>'}).join('');
@@ -4365,9 +4374,11 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
  document.addEventListener('click',function(e){
   var b=e.target.closest&&e.target.closest('[data-look]');if(b){setLook(b.dataset.look);return}
   var k=e.target.closest&&e.target.closest('[data-lk]');if(!k)return;
-  if(k.dataset.lk==='audio'){try{go('audio')}catch(x){}window.scrollTo(0,0)}
+  var goTab=function(t){var nb=document.querySelector('nav button[data-tab='+t+']');if(nb)nb.click();window.scrollTo(0,0)};
+  if(k.dataset.lk==='audio'){goTab('audio');return}
+  if(k.dataset.lk.indexOf('tab:')===0){goTab(k.dataset.lk.slice(4));return}
   if(k.dataset.lk==='walk'){if(window.__wqStart)window.__wqStart('mix');return}
-  if(k.dataset.lk==='tired'){var f=document.querySelector('#feelBox [data-fb=tired]');if(f)f.click();else{try{go('practice')}catch(x){}}}
+  if(k.dataset.lk==='tired'){var f=document.querySelector('#feelBox [data-fb=tired]');if(f)f.click();else{var nb=document.querySelector('nav button[data-tab=practice]');if(nb)nb.click()}}
  });
  function start(){
   draw();
