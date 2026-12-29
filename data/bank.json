@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-29",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -25768,6 +25768,3571 @@
    ],
    "id": "bk-20261210-65",
    "added": "2026-12-10"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 4, 8, 16, 32, 64, ?",
+   "o": [
+    "96",
+    "126",
+    "128",
+    "130"
+   ],
+   "a": 2,
+   "e": "Each number is 2 times the one before. 64 × 2 = 128.",
+   "ml": "ഓരോന്നും × 2. ഉത്തരം 128.",
+   "w": [
+    "Adding the last two numbers is not the rule; it is multiplying.",
+    "You subtracted 2; just multiply by 2.",
+    "",
+    "You added 2; just multiply by 2."
+   ],
+   "id": "bk-20261229-r1",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 36, 48, 60, 72, 84, ?",
+   "o": [
+    "108",
+    "96",
+    "86",
+    "97"
+   ],
+   "a": 1,
+   "e": "Each number goes up by 12. 84 + 12 = 96.",
+   "ml": "ഓരോന്നും 12 കൂടുന്നു. ഉത്തരം 96.",
+   "w": [
+    "You added 12 twice.",
+    "",
+    "Check the gap between each pair of numbers.",
+    "You added 13. The gap is always 12."
+   ],
+   "id": "bk-20261229-r2",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 26, 38, 50, 62, 74, ?",
+   "o": [
+    "86",
+    "98",
+    "76",
+    "87"
+   ],
+   "a": 0,
+   "e": "Each number goes up by 12. 74 + 12 = 86.",
+   "ml": "ഓരോന്നും 12 കൂടുന്നു. ഉത്തരം 86.",
+   "w": [
+    "",
+    "You added 12 twice.",
+    "Check the gap between each pair of numbers.",
+    "You added 13. The gap is always 12."
+   ],
+   "id": "bk-20261229-r3",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 6, 13, 27, 55, 111, ?",
+   "o": [
+    "166",
+    "225",
+    "222",
+    "223"
+   ],
+   "a": 3,
+   "e": "Each number = previous × 2 + 1. 111 × 2 + 1 = 223.",
+   "ml": "ഓരോന്നും × 2 + 1. ഉത്തരം 223.",
+   "w": [
+    "Adding the last two numbers is not the rule.",
+    "Check the add or subtract step again.",
+    "You only doubled it; remember to add 1.",
+    ""
+   ],
+   "id": "bk-20261229-r4",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 9, 19, 39, 79, 159, ?",
+   "o": [
+    "318",
+    "321",
+    "319",
+    "238"
+   ],
+   "a": 2,
+   "e": "Each number = previous × 2 + 1. 159 × 2 + 1 = 319.",
+   "ml": "ഓരോന്നും × 2 + 1. ഉത്തരം 319.",
+   "w": [
+    "You only doubled it; remember to add 1.",
+    "Check the add or subtract step again.",
+    "",
+    "Adding the last two numbers is not the rule."
+   ],
+   "id": "bk-20261229-r5",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 10, 11, 15, 22, 32, ?",
+   "o": [
+    "45",
+    "48",
+    "42",
+    "64"
+   ],
+   "a": 0,
+   "e": "The gaps are 1, 4, 7, 10. They grow by 3, so the next gap is 13. 32 + 13 = 45.",
+   "ml": "വ്യത്യാസം 3 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 13. ഉത്തരം 45.",
+   "w": [
+    "",
+    "The next gap is 13, not 16.",
+    "You used the last gap again (10); it must grow by 3.",
+    "Doubling is not the rule here; look at the gaps."
+   ],
+   "id": "bk-20261229-r6",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 11, 13, 17, 23, 31, ?",
+   "o": [
+    "43",
+    "39",
+    "41",
+    "62"
+   ],
+   "a": 2,
+   "e": "The gaps are 2, 4, 6, 8. They grow by 2, so the next gap is 10. 31 + 10 = 41.",
+   "ml": "വ്യത്യാസം 2 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 10. ഉത്തരം 41.",
+   "w": [
+    "The next gap is 10, not 12.",
+    "You used the last gap again (8); it must grow by 2.",
+    "",
+    "Doubling is not the rule here; look at the gaps."
+   ],
+   "id": "bk-20261229-r7",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 19, 25, 31, 37, 43, ?",
+   "o": [
+    "55",
+    "49",
+    "45",
+    "50"
+   ],
+   "a": 1,
+   "e": "Each number goes up by 6. 43 + 6 = 49.",
+   "ml": "ഓരോന്നും 6 കൂടുന്നു. ഉത്തരം 49.",
+   "w": [
+    "You added 6 twice.",
+    "",
+    "Check the gap between each pair of numbers.",
+    "You added 7. The gap is always 6."
+   ],
+   "id": "bk-20261229-r8",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 13, 26, 39, 52, 65, ?",
+   "o": [
+    "79",
+    "78",
+    "67",
+    "91"
+   ],
+   "a": 1,
+   "e": "Each number goes up by 13. 65 + 13 = 78.",
+   "ml": "ഓരോന്നും 13 കൂടുന്നു. ഉത്തരം 78.",
+   "w": [
+    "You added 14. The gap is always 13.",
+    "",
+    "Check the gap between each pair of numbers.",
+    "You added 13 twice."
+   ],
+   "id": "bk-20261229-r9",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 50, 65, 82, 101, 122, ?",
+   "o": [
+    "143",
+    "157",
+    "147",
+    "145"
+   ],
+   "a": 3,
+   "e": "The numbers are squares plus 1: 7², 8², ... Next is 12² + 1 = 145.",
+   "ml": "Square-കൾ ആണ് നിയമം. ഉത്തരം 145.",
+   "w": [
+    "The gaps grow by 2 each time; check the last gap again.",
+    "That is not the next square.",
+    "The gaps grow by 2 each time; check the last gap again.",
+    ""
+   ],
+   "id": "bk-20261229-r10",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 83, 102, 123, 146, 171, ?",
+   "o": [
+    "212",
+    "198",
+    "200",
+    "196"
+   ],
+   "a": 1,
+   "e": "The numbers are squares plus 2: 9², 10², ... Next is 14² + 2 = 198.",
+   "ml": "Square-കൾ ആണ് നിയമം. ഉത്തരം 198.",
+   "w": [
+    "That is not the next square.",
+    "",
+    "The gaps grow by 2 each time; check the last gap again.",
+    "The gaps grow by 2 each time; check the last gap again."
+   ],
+   "id": "bk-20261229-r11",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 6, 12, 24, 48, 96, ?",
+   "o": [
+    "194",
+    "190",
+    "192",
+    "144"
+   ],
+   "a": 2,
+   "e": "Each number is 2 times the one before. 96 × 2 = 192.",
+   "ml": "ഓരോന്നും × 2. ഉത്തരം 192.",
+   "w": [
+    "You added 2; just multiply by 2.",
+    "You subtracted 2; just multiply by 2.",
+    "",
+    "Adding the last two numbers is not the rule; it is multiplying."
+   ],
+   "id": "bk-20261229-r12",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 33, 40, 47, 54, 61, ?",
+   "o": [
+    "68",
+    "75",
+    "63",
+    "69"
+   ],
+   "a": 0,
+   "e": "Each number goes up by 7. 61 + 7 = 68.",
+   "ml": "ഓരോന്നും 7 കൂടുന്നു. ഉത്തരം 68.",
+   "w": [
+    "",
+    "You added 7 twice.",
+    "Check the gap between each pair of numbers.",
+    "You added 8. The gap is always 7."
+   ],
+   "id": "bk-20261229-r13",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 2, 4, 8, 16, 32, ?",
+   "o": [
+    "66",
+    "48",
+    "62",
+    "64"
+   ],
+   "a": 3,
+   "e": "Each number is 2 times the one before. 32 × 2 = 64.",
+   "ml": "ഓരോന്നും × 2. ഉത്തരം 64.",
+   "w": [
+    "You added 2; just multiply by 2.",
+    "Adding the last two numbers is not the rule; it is multiplying.",
+    "You subtracted 2; just multiply by 2.",
+    ""
+   ],
+   "id": "bk-20261229-r14",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 10, 17, 26, 37, 50, ?",
+   "o": [
+    "73",
+    "67",
+    "63",
+    "65"
+   ],
+   "a": 3,
+   "e": "The numbers are squares plus 1: 3², 4², ... Next is 8² + 1 = 65.",
+   "ml": "Square-കൾ ആണ് നിയമം. ഉത്തരം 65.",
+   "w": [
+    "That is not the next square.",
+    "The gaps grow by 2 each time; check the last gap again.",
+    "The gaps grow by 2 each time; check the last gap again.",
+    ""
+   ],
+   "id": "bk-20261229-r15",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 4, 11, 25, 53, 109, ?",
+   "o": [
+    "218",
+    "227",
+    "221",
+    "162"
+   ],
+   "a": 2,
+   "e": "Each number = previous × 2 + 3. 109 × 2 + 3 = 221.",
+   "ml": "ഓരോന്നും × 2 + 3. ഉത്തരം 221.",
+   "w": [
+    "You only doubled it; remember to add 3.",
+    "Check the add or subtract step again.",
+    "",
+    "Adding the last two numbers is not the rule."
+   ],
+   "id": "bk-20261229-r16",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 5, 12, 26, 54, 110, ?",
+   "o": [
+    "164",
+    "222",
+    "220",
+    "226"
+   ],
+   "a": 1,
+   "e": "Each number = previous × 2 + 2. 110 × 2 + 2 = 222.",
+   "ml": "ഓരോന്നും × 2 + 2. ഉത്തരം 222.",
+   "w": [
+    "Adding the last two numbers is not the rule.",
+    "",
+    "You only doubled it; remember to add 2.",
+    "Check the add or subtract step again."
+   ],
+   "id": "bk-20261229-r17",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 3, 5, 8, 12, 17, ?",
+   "o": [
+    "22",
+    "23",
+    "34",
+    "24"
+   ],
+   "a": 1,
+   "e": "The gaps are 2, 3, 4, 5. They grow by 1, so the next gap is 6. 17 + 6 = 23.",
+   "ml": "വ്യത്യാസം 1 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 6. ഉത്തരം 23.",
+   "w": [
+    "You used the last gap again (5); it must grow by 1.",
+    "",
+    "Doubling is not the rule here; look at the gaps.",
+    "The next gap is 6, not 7."
+   ],
+   "id": "bk-20261229-r18",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 5, 15, 45, 135, 405, ?",
+   "o": [
+    "1215",
+    "1212",
+    "540",
+    "1218"
+   ],
+   "a": 0,
+   "e": "Each number is 3 times the one before. 405 × 3 = 1215.",
+   "ml": "ഓരോന്നും × 3. ഉത്തരം 1215.",
+   "w": [
+    "",
+    "You subtracted 3; just multiply by 3.",
+    "Adding the last two numbers is not the rule; it is multiplying.",
+    "You added 3; just multiply by 3."
+   ],
+   "id": "bk-20261229-r19",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 14, 18, 22, 26, 30, ?",
+   "o": [
+    "32",
+    "38",
+    "34",
+    "35"
+   ],
+   "a": 2,
+   "e": "Each number goes up by 4. 30 + 4 = 34.",
+   "ml": "ഓരോന്നും 4 കൂടുന്നു. ഉത്തരം 34.",
+   "w": [
+    "Check the gap between each pair of numbers.",
+    "You added 4 twice.",
+    "",
+    "You added 5. The gap is always 4."
+   ],
+   "id": "bk-20261229-r20",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 11, 15, 20, 26, 33, ?",
+   "o": [
+    "42",
+    "41",
+    "40",
+    "66"
+   ],
+   "a": 1,
+   "e": "The gaps are 4, 5, 6, 7. They grow by 1, so the next gap is 8. 33 + 8 = 41.",
+   "ml": "വ്യത്യാസം 1 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 8. ഉത്തരം 41.",
+   "w": [
+    "The next gap is 8, not 9.",
+    "",
+    "You used the last gap again (7); it must grow by 1.",
+    "Doubling is not the rule here; look at the gaps."
+   ],
+   "id": "bk-20261229-r21",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 2, 5, 10, 17, 26, ?",
+   "o": [
+    "35",
+    "37",
+    "39",
+    "52"
+   ],
+   "a": 1,
+   "e": "The gaps are 3, 5, 7, 9. They grow by 2, so the next gap is 11. 26 + 11 = 37.",
+   "ml": "വ്യത്യാസം 2 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 11. ഉത്തരം 37.",
+   "w": [
+    "You used the last gap again (9); it must grow by 2.",
+    "",
+    "The next gap is 11, not 13.",
+    "Doubling is not the rule here; look at the gaps."
+   ],
+   "id": "bk-20261229-r22",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 2, 3, 7, 14, 24, ?",
+   "o": [
+    "40",
+    "34",
+    "48",
+    "37"
+   ],
+   "a": 3,
+   "e": "The gaps are 1, 4, 7, 10. They grow by 3, so the next gap is 13. 24 + 13 = 37.",
+   "ml": "വ്യത്യാസം 3 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 13. ഉത്തരം 37.",
+   "w": [
+    "The next gap is 13, not 16.",
+    "You used the last gap again (10); it must grow by 3.",
+    "Doubling is not the rule here; look at the gaps.",
+    ""
+   ],
+   "id": "bk-20261229-r23",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 6, 14, 30, 62, 126, ?",
+   "o": [
+    "252",
+    "188",
+    "258",
+    "254"
+   ],
+   "a": 3,
+   "e": "Each number = previous × 2 + 2. 126 × 2 + 2 = 254.",
+   "ml": "ഓരോന്നും × 2 + 2. ഉത്തരം 254.",
+   "w": [
+    "You only doubled it; remember to add 2.",
+    "Adding the last two numbers is not the rule.",
+    "Check the add or subtract step again.",
+    ""
+   ],
+   "id": "bk-20261229-r24",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 2, 7, 17, 37, 77, ?",
+   "o": [
+    "154",
+    "157",
+    "163",
+    "114"
+   ],
+   "a": 1,
+   "e": "Each number = previous × 2 + 3. 77 × 2 + 3 = 157.",
+   "ml": "ഓരോന്നും × 2 + 3. ഉത്തരം 157.",
+   "w": [
+    "You only doubled it; remember to add 3.",
+    "",
+    "Check the add or subtract step again.",
+    "Adding the last two numbers is not the rule."
+   ],
+   "id": "bk-20261229-r25",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 2, 6, 14, 30, 62, ?",
+   "o": [
+    "130",
+    "124",
+    "126",
+    "92"
+   ],
+   "a": 2,
+   "e": "Each number = previous × 2 + 2. 62 × 2 + 2 = 126.",
+   "ml": "ഓരോന്നും × 2 + 2. ഉത്തരം 126.",
+   "w": [
+    "Check the add or subtract step again.",
+    "You only doubled it; remember to add 2.",
+    "",
+    "Adding the last two numbers is not the rule."
+   ],
+   "id": "bk-20261229-r26",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 4, 7, 13, 25, 49, ?",
+   "o": [
+    "98",
+    "97",
+    "99",
+    "74"
+   ],
+   "a": 1,
+   "e": "Each number = previous × 2 − 1. 49 × 2 − 1 = 97.",
+   "ml": "ഓരോന്നും × 2 − 1. ഉത്തരം 97.",
+   "w": [
+    "You only doubled it; remember to subtract 1.",
+    "",
+    "Check the add or subtract step again.",
+    "Adding the last two numbers is not the rule."
+   ],
+   "id": "bk-20261229-r27",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 10, 13, 16, 19, 22, ?",
+   "o": [
+    "26",
+    "28",
+    "24",
+    "25"
+   ],
+   "a": 3,
+   "e": "Each number goes up by 3. 22 + 3 = 25.",
+   "ml": "ഓരോന്നും 3 കൂടുന്നു. ഉത്തരം 25.",
+   "w": [
+    "You added 4. The gap is always 3.",
+    "You added 3 twice.",
+    "Check the gap between each pair of numbers.",
+    ""
+   ],
+   "id": "bk-20261229-r28",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 12, 15, 21, 30, 42, ?",
+   "o": [
+    "60",
+    "84",
+    "57",
+    "54"
+   ],
+   "a": 2,
+   "e": "The gaps are 3, 6, 9, 12. They grow by 3, so the next gap is 15. 42 + 15 = 57.",
+   "ml": "വ്യത്യാസം 3 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 15. ഉത്തരം 57.",
+   "w": [
+    "The next gap is 15, not 18.",
+    "Doubling is not the rule here; look at the gaps.",
+    "",
+    "You used the last gap again (12); it must grow by 3."
+   ],
+   "id": "bk-20261229-r29",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Number series",
+   "q": "Find the next number: 19, 22, 27, 34, 43, ?",
+   "o": [
+    "56",
+    "54",
+    "86",
+    "52"
+   ],
+   "a": 1,
+   "e": "The gaps are 3, 5, 7, 9. They grow by 2, so the next gap is 11. 43 + 11 = 54.",
+   "ml": "വ്യത്യാസം 2 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം 11. ഉത്തരം 54.",
+   "w": [
+    "The next gap is 11, not 13.",
+    "",
+    "Doubling is not the rule here; look at the gaps.",
+    "You used the last gap again (9); it must grow by 2."
+   ],
+   "id": "bk-20261229-r30",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: Z, X, V, T, R, ?",
+   "o": [
+    "P",
+    "T",
+    "Q",
+    "O"
+   ],
+   "a": 0,
+   "e": "Each letter moves 2 places back (Z → X). R moved 2 places back is P. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം P.",
+   "w": [
+    "",
+    "You moved the wrong way.",
+    "You moved 1 places; the move is 2.",
+    "You moved 3 places; the move is 2."
+   ],
+   "id": "bk-20261229-r31",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: B, D, F, H, J, ?",
+   "o": [
+    "M",
+    "H",
+    "L",
+    "K"
+   ],
+   "a": 2,
+   "e": "Each letter moves 2 places forward (B → D). J moved 2 places forward is L. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം L.",
+   "w": [
+    "You moved 3 places; the move is 2.",
+    "You moved the wrong way.",
+    "",
+    "You moved 1 places; the move is 2."
+   ],
+   "id": "bk-20261229-r32",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: A, E, I, M, Q, ?",
+   "o": [
+    "V",
+    "M",
+    "T",
+    "U"
+   ],
+   "a": 3,
+   "e": "Each letter moves 4 places forward (A → E). Q moved 4 places forward is U. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 4 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം U.",
+   "w": [
+    "You moved 5 places; the move is 4.",
+    "You moved the wrong way.",
+    "You moved 3 places; the move is 4.",
+    ""
+   ],
+   "id": "bk-20261229-r33",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: F, H, J, L, N, ?",
+   "o": [
+    "O",
+    "P",
+    "Q",
+    "L"
+   ],
+   "a": 1,
+   "e": "Each letter moves 2 places forward (F → H). N moved 2 places forward is P. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം P.",
+   "w": [
+    "You moved 1 places; the move is 2.",
+    "",
+    "You moved 3 places; the move is 2.",
+    "You moved the wrong way."
+   ],
+   "id": "bk-20261229-r34",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: V, S, P, M, J, ?",
+   "o": [
+    "G",
+    "F",
+    "M",
+    "H"
+   ],
+   "a": 0,
+   "e": "Each letter moves 3 places back (V → S). J moved 3 places back is G. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം G.",
+   "w": [
+    "",
+    "You moved 4 places; the move is 3.",
+    "You moved the wrong way.",
+    "You moved 2 places; the move is 3."
+   ],
+   "id": "bk-20261229-r35",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: T, Q, N, K, H, ?",
+   "o": [
+    "F",
+    "D",
+    "E",
+    "K"
+   ],
+   "a": 2,
+   "e": "Each letter moves 3 places back (T → Q). H moved 3 places back is E. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം E.",
+   "w": [
+    "You moved 2 places; the move is 3.",
+    "You moved 4 places; the move is 3.",
+    "",
+    "You moved the wrong way."
+   ],
+   "id": "bk-20261229-r36",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: A, C, E, G, I, ?",
+   "o": [
+    "G",
+    "K",
+    "J",
+    "L"
+   ],
+   "a": 1,
+   "e": "Each letter moves 2 places forward (A → C). I moved 2 places forward is K. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം K.",
+   "w": [
+    "You moved the wrong way.",
+    "",
+    "You moved 1 places; the move is 2.",
+    "You moved 3 places; the move is 2."
+   ],
+   "id": "bk-20261229-r37",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: D, H, L, P, T, ?",
+   "o": [
+    "W",
+    "P",
+    "Y",
+    "X"
+   ],
+   "a": 3,
+   "e": "Each letter moves 4 places forward (D → H). T moved 4 places forward is X. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 4 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം X.",
+   "w": [
+    "You moved 3 places; the move is 4.",
+    "You moved the wrong way.",
+    "You moved 5 places; the move is 4.",
+    ""
+   ],
+   "id": "bk-20261229-r38",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: F, I, L, O, R, ?",
+   "o": [
+    "O",
+    "U",
+    "T",
+    "V"
+   ],
+   "a": 1,
+   "e": "Each letter moves 3 places forward (F → I). R moved 3 places forward is U. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം U.",
+   "w": [
+    "You moved the wrong way.",
+    "",
+    "You moved 2 places; the move is 3.",
+    "You moved 4 places; the move is 3."
+   ],
+   "id": "bk-20261229-r39",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: H, J, L, N, P, ?",
+   "o": [
+    "Q",
+    "S",
+    "N",
+    "R"
+   ],
+   "a": 3,
+   "e": "Each letter moves 2 places forward (H → J). P moved 2 places forward is R. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം R.",
+   "w": [
+    "You moved 1 places; the move is 2.",
+    "You moved 3 places; the move is 2.",
+    "You moved the wrong way.",
+    ""
+   ],
+   "id": "bk-20261229-r40",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: J, M, P, S, V, ?",
+   "o": [
+    "Z",
+    "S",
+    "Y",
+    "X"
+   ],
+   "a": 2,
+   "e": "Each letter moves 3 places forward (J → M). V moved 3 places forward is Y. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം Y.",
+   "w": [
+    "You moved 4 places; the move is 3.",
+    "You moved the wrong way.",
+    "",
+    "You moved 2 places; the move is 3."
+   ],
+   "id": "bk-20261229-r41",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: S, P, M, J, G, ?",
+   "o": [
+    "E",
+    "C",
+    "D",
+    "J"
+   ],
+   "a": 2,
+   "e": "Each letter moves 3 places back (S → P). G moved 3 places back is D. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം D.",
+   "w": [
+    "You moved 2 places; the move is 3.",
+    "You moved 4 places; the move is 3.",
+    "",
+    "You moved the wrong way."
+   ],
+   "id": "bk-20261229-r42",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: G, J, M, P, S, ?",
+   "o": [
+    "W",
+    "U",
+    "P",
+    "V"
+   ],
+   "a": 3,
+   "e": "Each letter moves 3 places forward (G → J). S moved 3 places forward is V. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം V.",
+   "w": [
+    "You moved 4 places; the move is 3.",
+    "You moved 2 places; the move is 3.",
+    "You moved the wrong way.",
+    ""
+   ],
+   "id": "bk-20261229-r43",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: L, N, P, R, T, ?",
+   "o": [
+    "U",
+    "R",
+    "V",
+    "W"
+   ],
+   "a": 2,
+   "e": "Each letter moves 2 places forward (L → N). T moved 2 places forward is V. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം V.",
+   "w": [
+    "You moved 1 places; the move is 2.",
+    "You moved the wrong way.",
+    "",
+    "You moved 3 places; the move is 2."
+   ],
+   "id": "bk-20261229-r44",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Letter series",
+   "q": "Find the next letter: M, O, Q, S, U, ?",
+   "o": [
+    "V",
+    "X",
+    "W",
+    "S"
+   ],
+   "a": 2,
+   "e": "Each letter moves 2 places forward (M → O). U moved 2 places forward is W. Tip: EJOTY gives E=5, J=10, O=15, T=20, Y=25.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം W.",
+   "w": [
+    "You moved 1 places; the move is 2.",
+    "You moved 3 places; the move is 2.",
+    "",
+    "You moved the wrong way."
+   ],
+   "id": "bk-20261229-r45",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If GOAT is written as IQCV, how is VAN written in that code?",
+   "o": [
+    "XCP",
+    "TYL",
+    "PCX",
+    "YDQ"
+   ],
+   "a": 0,
+   "e": "Each letter moves 2 places forward (G → I). Do the same to VAN: XCP.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം XCP.",
+   "w": [
+    "",
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    "You moved one place too many; the move is 2."
+   ],
+   "id": "bk-20261229-r46",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If COIN is written as FRLQ, how is BELL written in that code?",
+   "o": [
+    "FIPP",
+    "YBII",
+    "OOHE",
+    "EHOO"
+   ],
+   "a": 3,
+   "e": "Each letter moves 3 places forward (C → F). Do the same to BELL: EHOO.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം EHOO.",
+   "w": [
+    "You moved one place too many; the move is 3.",
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    ""
+   ],
+   "id": "bk-20261229-r47",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "In a code, HAND is written as DNAH. How is COIN written?",
+   "o": [
+    "DPJO",
+    "COIN",
+    "OINC",
+    "NIOC"
+   ],
+   "a": 3,
+   "e": "The word is written backwards: HAND → DNAH. So COIN → NIOC.",
+   "ml": "വാക്ക് തിരിച്ച് എഴുതുന്നു. ഉത്തരം NIOC.",
+   "w": [
+    "The letters do not change; only their order is reversed.",
+    "That is the word as it is; it must be reversed.",
+    "Moving one letter is not the rule; reverse the whole word.",
+    ""
+   ],
+   "id": "bk-20261229-r48",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "In a code, SHIP is written as PIHS. How is TREE written?",
+   "o": [
+    "TREE",
+    "REET",
+    "EERT",
+    "USFF"
+   ],
+   "a": 2,
+   "e": "The word is written backwards: SHIP → PIHS. So TREE → EERT.",
+   "ml": "വാക്ക് തിരിച്ച് എഴുതുന്നു. ഉത്തരം EERT.",
+   "w": [
+    "That is the word as it is; it must be reversed.",
+    "Moving one letter is not the rule; reverse the whole word.",
+    "",
+    "The letters do not change; only their order is reversed."
+   ],
+   "id": "bk-20261229-r49",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "In a code, CAKE is written as EKAC. How is MILK written?",
+   "o": [
+    "NJML",
+    "ILKM",
+    "MILK",
+    "KLIM"
+   ],
+   "a": 3,
+   "e": "The word is written backwards: CAKE → EKAC. So MILK → KLIM.",
+   "ml": "വാക്ക് തിരിച്ച് എഴുതുന്നു. ഉത്തരം KLIM.",
+   "w": [
+    "The letters do not change; only their order is reversed.",
+    "Moving one letter is not the rule; reverse the whole word.",
+    "That is the word as it is; it must be reversed.",
+    ""
+   ],
+   "id": "bk-20261229-r50",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If BELL is written as DGNN, how is LION written in that code?",
+   "o": [
+    "NKQP",
+    "OLRQ",
+    "JGML",
+    "PQKN"
+   ],
+   "a": 0,
+   "e": "Each letter moves 2 places forward (B → D). Do the same to LION: NKQP.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം NKQP.",
+   "w": [
+    "",
+    "You moved one place too many; the move is 2.",
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move."
+   ],
+   "id": "bk-20261229-r51",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If FAN is written as DYL, how is NEST written in that code?",
+   "o": [
+    "KBPQ",
+    "PGUV",
+    "RQCL",
+    "LCQR"
+   ],
+   "a": 3,
+   "e": "Each letter moves 2 places back (F → D). Do the same to NEST: LCQR.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം LCQR.",
+   "w": [
+    "You moved one place too many; the move is 2.",
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    ""
+   ],
+   "id": "bk-20261229-r52",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If DESK is written as EFTL, how is KITE written in that code?",
+   "o": [
+    "FUJL",
+    "JHSD",
+    "LJUF",
+    "MKVG"
+   ],
+   "a": 2,
+   "e": "Each letter moves 1 place forward (D → E). Do the same to KITE: LJUF.",
+   "ml": "ഓരോ അക്ഷരവും 1 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം LJUF.",
+   "w": [
+    "You also reversed the word; only the letters move.",
+    "You moved the letters the wrong way.",
+    "",
+    "You moved one place too many; the move is 1."
+   ],
+   "id": "bk-20261229-r53",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If MILK is written as OKNM, how is JAR written in that code?",
+   "o": [
+    "TCL",
+    "HYP",
+    "LCT",
+    "MDU"
+   ],
+   "a": 2,
+   "e": "Each letter moves 2 places forward (M → O). Do the same to JAR: LCT.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം LCT.",
+   "w": [
+    "You also reversed the word; only the letters move.",
+    "You moved the letters the wrong way.",
+    "",
+    "You moved one place too many; the move is 2."
+   ],
+   "id": "bk-20261229-r54",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If NEST is written as LCQR, how is FISH written in that code?",
+   "o": [
+    "CFPE",
+    "HKUJ",
+    "FQGD",
+    "DGQF"
+   ],
+   "a": 3,
+   "e": "Each letter moves 2 places back (N → L). Do the same to FISH: DGQF.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം DGQF.",
+   "w": [
+    "You moved one place too many; the move is 2.",
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    ""
+   ],
+   "id": "bk-20261229-r55",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If LION is written as NKQP, how is MOON written in that code?",
+   "o": [
+    "KMML",
+    "PQQO",
+    "OQQP",
+    "PRRQ"
+   ],
+   "a": 2,
+   "e": "Each letter moves 2 places forward (L → N). Do the same to MOON: OQQP.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം OQQP.",
+   "w": [
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    "",
+    "You moved one place too many; the move is 2."
+   ],
+   "id": "bk-20261229-r56",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If WIND is written as UGLB, how is LION written in that code?",
+   "o": [
+    "NKQP",
+    "JGML",
+    "LMGJ",
+    "IFLK"
+   ],
+   "a": 1,
+   "e": "Each letter moves 2 places back (W → U). Do the same to LION: JGML.",
+   "ml": "ഓരോ അക്ഷരവും 2 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം JGML.",
+   "w": [
+    "You moved the letters the wrong way.",
+    "",
+    "You also reversed the word; only the letters move.",
+    "You moved one place too many; the move is 2."
+   ],
+   "id": "bk-20261229-r57",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "In a code, HEN is written as NEH. How is CUP written?",
+   "o": [
+    "CUP",
+    "DVQ",
+    "PUC",
+    "UPC"
+   ],
+   "a": 2,
+   "e": "The word is written backwards: HEN → NEH. So CUP → PUC.",
+   "ml": "വാക്ക് തിരിച്ച് എഴുതുന്നു. ഉത്തരം PUC.",
+   "w": [
+    "That is the word as it is; it must be reversed.",
+    "The letters do not change; only their order is reversed.",
+    "",
+    "Moving one letter is not the rule; reverse the whole word."
+   ],
+   "id": "bk-20261229-r58",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If BELL is written as EHOO, how is DOG written in that code?",
+   "o": [
+    "HSK",
+    "ALD",
+    "JRG",
+    "GRJ"
+   ],
+   "a": 3,
+   "e": "Each letter moves 3 places forward (B → E). Do the same to DOG: GRJ.",
+   "ml": "ഓരോ അക്ഷരവും 3 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം GRJ.",
+   "w": [
+    "You moved one place too many; the move is 3.",
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    ""
+   ],
+   "id": "bk-20261229-r59",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "In a code, HAND is written as DNAH. How is FAN written?",
+   "o": [
+    "FAN",
+    "ANF",
+    "NAF",
+    "GBO"
+   ],
+   "a": 2,
+   "e": "The word is written backwards: HAND → DNAH. So FAN → NAF.",
+   "ml": "വാക്ക് തിരിച്ച് എഴുതുന്നു. ഉത്തരം NAF.",
+   "w": [
+    "That is the word as it is; it must be reversed.",
+    "Moving one letter is not the rule; reverse the whole word.",
+    "",
+    "The letters do not change; only their order is reversed."
+   ],
+   "id": "bk-20261229-r60",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If BAT is written as CBU, how is CUP written in that code?",
+   "o": [
+    "BTO",
+    "QVD",
+    "DVQ",
+    "EWR"
+   ],
+   "a": 2,
+   "e": "Each letter moves 1 place forward (B → C). Do the same to CUP: DVQ.",
+   "ml": "ഓരോ അക്ഷരവും 1 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം DVQ.",
+   "w": [
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    "",
+    "You moved one place too many; the move is 1."
+   ],
+   "id": "bk-20261229-r61",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If VAN is written as UZM, how is MILK written in that code?",
+   "o": [
+    "NJML",
+    "JKHL",
+    "KGJI",
+    "LHKJ"
+   ],
+   "a": 3,
+   "e": "Each letter moves 1 place back (V → U). Do the same to MILK: LHKJ.",
+   "ml": "ഓരോ അക്ഷരവും 1 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം LHKJ.",
+   "w": [
+    "You moved the letters the wrong way.",
+    "You also reversed the word; only the letters move.",
+    "You moved one place too many; the move is 1.",
+    ""
+   ],
+   "id": "bk-20261229-r62",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If SHIP is written as RGHO, how is FAN written in that code?",
+   "o": [
+    "GBO",
+    "EZM",
+    "MZE",
+    "DYL"
+   ],
+   "a": 1,
+   "e": "Each letter moves 1 place back (S → R). Do the same to FAN: EZM.",
+   "ml": "ഓരോ അക്ഷരവും 1 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം EZM.",
+   "w": [
+    "You moved the letters the wrong way.",
+    "",
+    "You also reversed the word; only the letters move.",
+    "You moved one place too many; the move is 1."
+   ],
+   "id": "bk-20261229-r63",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If FISH is written as EHRG, how is TREE written in that code?",
+   "o": [
+    "USFF",
+    "SQDD",
+    "DDQS",
+    "RPCC"
+   ],
+   "a": 1,
+   "e": "Each letter moves 1 place back (F → E). Do the same to TREE: SQDD.",
+   "ml": "ഓരോ അക്ഷരവും 1 സ്ഥാനം പിന്നോട്ട്. ഉത്തരം SQDD.",
+   "w": [
+    "You moved the letters the wrong way.",
+    "",
+    "You also reversed the word; only the letters move.",
+    "You moved one place too many; the move is 1."
+   ],
+   "id": "bk-20261229-r64",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If TREE is written as USFF, how is MOON written in that code?",
+   "o": [
+    "LNNM",
+    "OQQP",
+    "NPPO",
+    "OPPN"
+   ],
+   "a": 2,
+   "e": "Each letter moves 1 place forward (T → U). Do the same to MOON: NPPO.",
+   "ml": "ഓരോ അക്ഷരവും 1 സ്ഥാനം മുന്നോട്ട്. ഉത്തരം NPPO.",
+   "w": [
+    "You moved the letters the wrong way.",
+    "You moved one place too many; the move is 1.",
+    "",
+    "You also reversed the word; only the letters move."
+   ],
+   "id": "bk-20261229-r65",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "8 : 33 :: 14 : ?",
+   "o": [
+    "58",
+    "39",
+    "57",
+    "43"
+   ],
+   "a": 2,
+   "e": "Rule: × 4 + 1. 8 → 33. So 14 → 57.",
+   "ml": "നിയമം: × 4 + 1. ഉത്തരം 57.",
+   "w": [
+    "Close, but check the rule on the first pair again.",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "",
+    "Use the same rule as the first pair."
+   ],
+   "id": "bk-20261229-r66",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "4 : 64 :: 9 : ?",
+   "o": [
+    "730",
+    "729",
+    "720",
+    "69"
+   ],
+   "a": 1,
+   "e": "Rule: cube (x × x × x). 4 → 64. So 9 → 729.",
+   "ml": "നിയമം: cube (x × x × x). ഉത്തരം 729.",
+   "w": [
+    "Close, but check the rule on the first pair again.",
+    "",
+    "Use the same rule as the first pair.",
+    "Adding the difference is not the rule; use the rule of the first pair."
+   ],
+   "id": "bk-20261229-r67",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "14 : 44 :: 8 : ?",
+   "o": [
+    "27",
+    "18",
+    "38",
+    "26"
+   ],
+   "a": 3,
+   "e": "Rule: × 3 + 2. 14 → 44. So 8 → 26.",
+   "ml": "നിയമം: × 3 + 2. ഉത്തരം 26.",
+   "w": [
+    "Close, but check the rule on the first pair again.",
+    "Use the same rule as the first pair.",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    ""
+   ],
+   "id": "bk-20261229-r68",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "5 : 11 :: 3 : ?",
+   "o": [
+    "7",
+    "8",
+    "4",
+    "9"
+   ],
+   "a": 0,
+   "e": "Rule: × 2 + 1. 5 → 11. So 3 → 7.",
+   "ml": "നിയമം: × 2 + 1. ഉത്തരം 7.",
+   "w": [
+    "",
+    "Close, but check the rule on the first pair again.",
+    "Use the same rule as the first pair.",
+    "Adding the difference is not the rule; use the rule of the first pair."
+   ],
+   "id": "bk-20261229-r69",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "12 : 144 :: 14 : ?",
+   "o": [
+    "196",
+    "197",
+    "146",
+    "182"
+   ],
+   "a": 0,
+   "e": "Rule: square (x × x). 12 → 144. So 14 → 196.",
+   "ml": "നിയമം: square (x × x). ഉത്തരം 196.",
+   "w": [
+    "",
+    "Close, but check the rule on the first pair again.",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "Use the same rule as the first pair."
+   ],
+   "id": "bk-20261229-r70",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "8 : 64 :: 13 : ?",
+   "o": [
+    "169",
+    "156",
+    "170",
+    "69"
+   ],
+   "a": 0,
+   "e": "Rule: square (x × x). 8 → 64. So 13 → 169.",
+   "ml": "നിയമം: square (x × x). ഉത്തരം 169.",
+   "w": [
+    "",
+    "Use the same rule as the first pair.",
+    "Close, but check the rule on the first pair again.",
+    "Adding the difference is not the rule; use the rule of the first pair."
+   ],
+   "id": "bk-20261229-r71",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "8 : 17 :: 3 : ?",
+   "o": [
+    "4",
+    "8",
+    "12",
+    "7"
+   ],
+   "a": 3,
+   "e": "Rule: × 2 + 1. 8 → 17. So 3 → 7.",
+   "ml": "നിയമം: × 2 + 1. ഉത്തരം 7.",
+   "w": [
+    "Use the same rule as the first pair.",
+    "Close, but check the rule on the first pair again.",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    ""
+   ],
+   "id": "bk-20261229-r72",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "2 : 8 :: 4 : ?",
+   "o": [
+    "65",
+    "64",
+    "10",
+    "60"
+   ],
+   "a": 1,
+   "e": "Rule: cube (x × x × x). 2 → 8. So 4 → 64.",
+   "ml": "നിയമം: cube (x × x × x). ഉത്തരം 64.",
+   "w": [
+    "Close, but check the rule on the first pair again.",
+    "",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "Use the same rule as the first pair."
+   ],
+   "id": "bk-20261229-r73",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "4 : 7 :: 7 : ?",
+   "o": [
+    "14",
+    "6",
+    "13",
+    "10"
+   ],
+   "a": 2,
+   "e": "Rule: × 2 − 1. 4 → 7. So 7 → 13.",
+   "ml": "നിയമം: × 2 − 1. ഉത്തരം 13.",
+   "w": [
+    "Close, but check the rule on the first pair again.",
+    "Use the same rule as the first pair.",
+    "",
+    "Adding the difference is not the rule; use the rule of the first pair."
+   ],
+   "id": "bk-20261229-r74",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "4 : 15 :: 7 : ?",
+   "o": [
+    "18",
+    "27",
+    "20",
+    "28"
+   ],
+   "a": 1,
+   "e": "Rule: × 4 − 1. 4 → 15. So 7 → 27.",
+   "ml": "നിയമം: × 4 − 1. ഉത്തരം 27.",
+   "w": [
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "",
+    "Use the same rule as the first pair.",
+    "Close, but check the rule on the first pair again."
+   ],
+   "id": "bk-20261229-r75",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "3 : 27 :: 7 : ?",
+   "o": [
+    "31",
+    "344",
+    "336",
+    "343"
+   ],
+   "a": 3,
+   "e": "Rule: cube (x × x × x). 3 → 27. So 7 → 343.",
+   "ml": "നിയമം: cube (x × x × x). ഉത്തരം 343.",
+   "w": [
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "Close, but check the rule on the first pair again.",
+    "Use the same rule as the first pair.",
+    ""
+   ],
+   "id": "bk-20261229-r76",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "12 : 38 :: 7 : ?",
+   "o": [
+    "23",
+    "33",
+    "16",
+    "24"
+   ],
+   "a": 0,
+   "e": "Rule: × 3 + 2. 12 → 38. So 7 → 23.",
+   "ml": "നിയമം: × 3 + 2. ഉത്തരം 23.",
+   "w": [
+    "",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "Use the same rule as the first pair.",
+    "Close, but check the rule on the first pair again."
+   ],
+   "id": "bk-20261229-r77",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "6 : 36 :: 3 : ?",
+   "o": [
+    "9",
+    "10",
+    "33",
+    "6"
+   ],
+   "a": 0,
+   "e": "Rule: square (x × x). 6 → 36. So 3 → 9.",
+   "ml": "നിയമം: square (x × x). ഉത്തരം 9.",
+   "w": [
+    "",
+    "Close, but check the rule on the first pair again.",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "Use the same rule as the first pair."
+   ],
+   "id": "bk-20261229-r78",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "6 : 216 :: 7 : ?",
+   "o": [
+    "336",
+    "344",
+    "343",
+    "217"
+   ],
+   "a": 2,
+   "e": "Rule: cube (x × x × x). 6 → 216. So 7 → 343.",
+   "ml": "നിയമം: cube (x × x × x). ഉത്തരം 343.",
+   "w": [
+    "Use the same rule as the first pair.",
+    "Close, but check the rule on the first pair again.",
+    "",
+    "Adding the difference is not the rule; use the rule of the first pair."
+   ],
+   "id": "bk-20261229-r79",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "6 : 36 :: 7 : ?",
+   "o": [
+    "49",
+    "37",
+    "50",
+    "42"
+   ],
+   "a": 0,
+   "e": "Rule: square (x × x). 6 → 36. So 7 → 49.",
+   "ml": "നിയമം: square (x × x). ഉത്തരം 49.",
+   "w": [
+    "",
+    "Adding the difference is not the rule; use the rule of the first pair.",
+    "Close, but check the rule on the first pair again.",
+    "Use the same rule as the first pair."
+   ],
+   "id": "bk-20261229-r80",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 143, 104, 39, 106",
+   "o": [
+    "106",
+    "104",
+    "39",
+    "143"
+   ],
+   "a": 0,
+   "e": "The others are multiples of 13. 106 is not in the 13 times table.",
+   "ml": "മറ്റുള്ളവ multiples of 13. 106 അല്ല.",
+   "w": [
+    "",
+    "104 fits the rule (multiples of 13).",
+    "39 fits the rule (multiples of 13).",
+    "143 fits the rule (multiples of 13)."
+   ],
+   "id": "bk-20261229-r81",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 36, 63, 54, 113",
+   "o": [
+    "54",
+    "36",
+    "113",
+    "63"
+   ],
+   "a": 2,
+   "e": "The others are multiples of 9. 113 is not in the 9 times table.",
+   "ml": "മറ്റുള്ളവ multiples of 9. 113 അല്ല.",
+   "w": [
+    "54 fits the rule (multiples of 9).",
+    "36 fits the rule (multiples of 9).",
+    "",
+    "63 fits the rule (multiples of 9)."
+   ],
+   "id": "bk-20261229-r82",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 121, 169, 16, 165",
+   "o": [
+    "121",
+    "16",
+    "169",
+    "165"
+   ],
+   "a": 3,
+   "e": "The others are perfect squares. 165 is not a perfect square.",
+   "ml": "മറ്റുള്ളവ perfect squares. 165 അല്ല.",
+   "w": [
+    "121 fits the rule (perfect squares).",
+    "16 fits the rule (perfect squares).",
+    "169 fits the rule (perfect squares).",
+    ""
+   ],
+   "id": "bk-20261229-r83",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 104, 126, 130, 78",
+   "o": [
+    "78",
+    "104",
+    "126",
+    "130"
+   ],
+   "a": 2,
+   "e": "The others are multiples of 13. 126 is not in the 13 times table.",
+   "ml": "മറ്റുള്ളവ multiples of 13. 126 അല്ല.",
+   "w": [
+    "78 fits the rule (multiples of 13).",
+    "104 fits the rule (multiples of 13).",
+    "",
+    "130 fits the rule (multiples of 13)."
+   ],
+   "id": "bk-20261229-r84",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 79, 43, 19, 91",
+   "o": [
+    "43",
+    "91",
+    "19",
+    "79"
+   ],
+   "a": 1,
+   "e": "The others are prime numbers. 91 can be divided by 7, so it is not prime.",
+   "ml": "മറ്റുള്ളവ prime numbers. 91 അല്ല.",
+   "w": [
+    "43 fits the rule (prime numbers).",
+    "",
+    "19 fits the rule (prime numbers).",
+    "79 fits the rule (prime numbers)."
+   ],
+   "id": "bk-20261229-r85",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 196, 38, 144, 36",
+   "o": [
+    "38",
+    "36",
+    "144",
+    "196"
+   ],
+   "a": 0,
+   "e": "The others are perfect squares. 38 is not a perfect square.",
+   "ml": "മറ്റുള്ളവ perfect squares. 38 അല്ല.",
+   "w": [
+    "",
+    "36 fits the rule (perfect squares).",
+    "144 fits the rule (perfect squares).",
+    "196 fits the rule (perfect squares)."
+   ],
+   "id": "bk-20261229-r86",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 73, 47, 87, 71",
+   "o": [
+    "47",
+    "73",
+    "87",
+    "71"
+   ],
+   "a": 2,
+   "e": "The others are prime numbers. 87 can be divided by 3, so it is not prime.",
+   "ml": "മറ്റുള്ളവ prime numbers. 87 അല്ല.",
+   "w": [
+    "47 fits the rule (prime numbers).",
+    "73 fits the rule (prime numbers).",
+    "",
+    "71 fits the rule (prime numbers)."
+   ],
+   "id": "bk-20261229-r87",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 63, 31, 89, 41",
+   "o": [
+    "89",
+    "63",
+    "41",
+    "31"
+   ],
+   "a": 1,
+   "e": "The others are prime numbers. 63 can be divided by 3, so it is not prime.",
+   "ml": "മറ്റുള്ളവ prime numbers. 63 അല്ല.",
+   "w": [
+    "89 fits the rule (prime numbers).",
+    "",
+    "41 fits the rule (prime numbers).",
+    "31 fits the rule (prime numbers)."
+   ],
+   "id": "bk-20261229-r88",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 42, 143, 65, 130",
+   "o": [
+    "130",
+    "143",
+    "42",
+    "65"
+   ],
+   "a": 2,
+   "e": "The others are multiples of 13. 42 is not in the 13 times table.",
+   "ml": "മറ്റുള്ളവ multiples of 13. 42 അല്ല.",
+   "w": [
+    "130 fits the rule (multiples of 13).",
+    "143 fits the rule (multiples of 13).",
+    "",
+    "65 fits the rule (multiples of 13)."
+   ],
+   "id": "bk-20261229-r89",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 63, 36, 122, 99",
+   "o": [
+    "122",
+    "63",
+    "36",
+    "99"
+   ],
+   "a": 0,
+   "e": "The others are multiples of 9. 122 is not in the 9 times table.",
+   "ml": "മറ്റുള്ളവ multiples of 9. 122 അല്ല.",
+   "w": [
+    "",
+    "63 fits the rule (multiples of 9).",
+    "36 fits the rule (multiples of 9).",
+    "99 fits the rule (multiples of 9)."
+   ],
+   "id": "bk-20261229-r90",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 47, 31, 23, 81",
+   "o": [
+    "23",
+    "81",
+    "31",
+    "47"
+   ],
+   "a": 1,
+   "e": "The others are prime numbers. 81 can be divided by 3, so it is not prime.",
+   "ml": "മറ്റുള്ളവ prime numbers. 81 അല്ല.",
+   "w": [
+    "23 fits the rule (prime numbers).",
+    "",
+    "31 fits the rule (prime numbers).",
+    "47 fits the rule (prime numbers)."
+   ],
+   "id": "bk-20261229-r91",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 25, 49, 161, 169",
+   "o": [
+    "25",
+    "169",
+    "161",
+    "49"
+   ],
+   "a": 2,
+   "e": "The others are perfect squares. 161 is not a perfect square.",
+   "ml": "മറ്റുള്ളവ perfect squares. 161 അല്ല.",
+   "w": [
+    "25 fits the rule (perfect squares).",
+    "169 fits the rule (perfect squares).",
+    "",
+    "49 fits the rule (perfect squares)."
+   ],
+   "id": "bk-20261229-r92",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 91, 100, 121, 225",
+   "o": [
+    "100",
+    "91",
+    "225",
+    "121"
+   ],
+   "a": 1,
+   "e": "The others are perfect squares. 91 is not a perfect square.",
+   "ml": "മറ്റുള്ളവ perfect squares. 91 അല്ല.",
+   "w": [
+    "100 fits the rule (perfect squares).",
+    "",
+    "225 fits the rule (perfect squares).",
+    "121 fits the rule (perfect squares)."
+   ],
+   "id": "bk-20261229-r93",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 36, 64, 225, 87",
+   "o": [
+    "225",
+    "36",
+    "64",
+    "87"
+   ],
+   "a": 3,
+   "e": "The others are perfect squares. 87 is not a perfect square.",
+   "ml": "മറ്റുള്ളവ perfect squares. 87 അല്ല.",
+   "w": [
+    "225 fits the rule (perfect squares).",
+    "36 fits the rule (perfect squares).",
+    "64 fits the rule (perfect squares).",
+    ""
+   ],
+   "id": "bk-20261229-r94",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Odd one out",
+   "q": "Find the odd one out: 67, 19, 13, 33",
+   "o": [
+    "13",
+    "19",
+    "33",
+    "67"
+   ],
+   "a": 2,
+   "e": "The others are prime numbers. 33 can be divided by 3, so it is not prime.",
+   "ml": "മറ്റുള്ളവ prime numbers. 33 അല്ല.",
+   "w": [
+    "13 fits the rule (prime numbers).",
+    "19 fits the rule (prime numbers).",
+    "",
+    "67 fits the rule (prime numbers)."
+   ],
+   "id": "bk-20261229-r95",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Joseph walks 5 km South, then turns left and walks 12 km. How far and in which direction is Joseph from the start?",
+   "o": [
+    "15 km South-East",
+    "13 km South-East",
+    "17 km South-East",
+    "13 km North-West"
+   ],
+   "a": 1,
+   "e": "Draw it: start at the middle, North is up. Joseph ends 12 km East and 5 km South of the start. Distance = √(12² + 5²) = 13 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 13 km South-East.",
+   "w": [
+    "Check the distance with the drawing again.",
+    "",
+    "17 km is the total walk, not the straight distance from the start.",
+    "Left and right got swapped. Turn as if you are the person walking."
+   ],
+   "id": "bk-20261229-r96",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Kiran walks 8 km East, then turns right and walks 6 km. How far and in which direction is Kiran from the start?",
+   "o": [
+    "14 km South-East",
+    "10 km South-East",
+    "12 km South-East",
+    "10 km North-West"
+   ],
+   "a": 1,
+   "e": "Draw it: start at the middle, North is up. Kiran ends 8 km East and 6 km South of the start. Distance = √(8² + 6²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km South-East.",
+   "w": [
+    "14 km is the total walk, not the straight distance from the start.",
+    "",
+    "Check the distance with the drawing again.",
+    "Left and right got swapped. Turn as if you are the person walking."
+   ],
+   "id": "bk-20261229-r97",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Anu walks 5 km North, then turns right and walks 12 km. How far and in which direction is Anu from the start?",
+   "o": [
+    "13 km North-East",
+    "15 km North-East",
+    "13 km South-West",
+    "17 km North-East"
+   ],
+   "a": 0,
+   "e": "Draw it: start at the middle, North is up. Anu ends 12 km East and 5 km North of the start. Distance = √(12² + 5²) = 13 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 13 km North-East.",
+   "w": [
+    "",
+    "Check the distance with the drawing again.",
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "17 km is the total walk, not the straight distance from the start."
+   ],
+   "id": "bk-20261229-r98",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Biju walks 8 km East, then turns right and walks 6 km. How far and in which direction is Biju from the start?",
+   "o": [
+    "12 km South-East",
+    "10 km North-West",
+    "14 km South-East",
+    "10 km South-East"
+   ],
+   "a": 3,
+   "e": "Draw it: start at the middle, North is up. Biju ends 8 km East and 6 km South of the start. Distance = √(8² + 6²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km South-East.",
+   "w": [
+    "Check the distance with the drawing again.",
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "14 km is the total walk, not the straight distance from the start.",
+    ""
+   ],
+   "id": "bk-20261229-r99",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Ravi walks 8 km South, then turns right and walks 6 km. How far and in which direction is Ravi from the start?",
+   "o": [
+    "10 km North-East",
+    "12 km South-West",
+    "14 km South-West",
+    "10 km South-West"
+   ],
+   "a": 3,
+   "e": "Draw it: start at the middle, North is up. Ravi ends 6 km West and 8 km South of the start. Distance = √(6² + 8²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km South-West.",
+   "w": [
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "Check the distance with the drawing again.",
+    "14 km is the total walk, not the straight distance from the start.",
+    ""
+   ],
+   "id": "bk-20261229-r100",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Biju walks 5 km North, then turns left and walks 12 km. How far and in which direction is Biju from the start?",
+   "o": [
+    "17 km North-West",
+    "13 km North-West",
+    "13 km South-East",
+    "15 km North-West"
+   ],
+   "a": 1,
+   "e": "Draw it: start at the middle, North is up. Biju ends 12 km West and 5 km North of the start. Distance = √(12² + 5²) = 13 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 13 km North-West.",
+   "w": [
+    "17 km is the total walk, not the straight distance from the start.",
+    "",
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "Check the distance with the drawing again."
+   ],
+   "id": "bk-20261229-r101",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Joseph walks 5 km East, then turns right and walks 5 km, then turns right and walks 5 km. How far and in which direction is Joseph from the start?",
+   "o": [
+    "7 km South",
+    "5 km South",
+    "15 km South",
+    "5 km North"
+   ],
+   "a": 1,
+   "e": "Draw it: the paths in opposite directions cancel. Joseph ends 5 km South of the start.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 5 km South.",
+   "w": [
+    "Check the distance with the drawing again.",
+    "",
+    "15 km is the total walk, not the straight distance from the start.",
+    "Left and right got swapped. Turn as if you are the person walking."
+   ],
+   "id": "bk-20261229-r102",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Joseph walks 8 km North, then turns right and walks 6 km. How far and in which direction is Joseph from the start?",
+   "o": [
+    "10 km North-East",
+    "10 km South-West",
+    "12 km North-East",
+    "14 km North-East"
+   ],
+   "a": 0,
+   "e": "Draw it: start at the middle, North is up. Joseph ends 6 km East and 8 km North of the start. Distance = √(6² + 8²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km North-East.",
+   "w": [
+    "",
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "Check the distance with the drawing again.",
+    "14 km is the total walk, not the straight distance from the start."
+   ],
+   "id": "bk-20261229-r103",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Latha walks 7 km South, then turns left and walks 3 km, then turns left and walks 7 km. How far and in which direction is Latha from the start?",
+   "o": [
+    "3 km East",
+    "3 km West",
+    "17 km East",
+    "5 km East"
+   ],
+   "a": 0,
+   "e": "Draw it: the paths in opposite directions cancel. Latha ends 3 km East of the start.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 3 km East.",
+   "w": [
+    "",
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "17 km is the total walk, not the straight distance from the start.",
+    "Check the distance with the drawing again."
+   ],
+   "id": "bk-20261229-r104",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Anil walks 6 km West, then turns left and walks 8 km. How far and in which direction is Anil from the start?",
+   "o": [
+    "10 km North-East",
+    "10 km South-West",
+    "14 km South-West",
+    "12 km South-West"
+   ],
+   "a": 1,
+   "e": "Draw it: start at the middle, North is up. Anil ends 6 km West and 8 km South of the start. Distance = √(6² + 8²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km South-West.",
+   "w": [
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "",
+    "14 km is the total walk, not the straight distance from the start.",
+    "Check the distance with the drawing again."
+   ],
+   "id": "bk-20261229-r105",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Ravi walks 5 km East, then turns right and walks 12 km. How far and in which direction is Ravi from the start?",
+   "o": [
+    "13 km South-East",
+    "15 km South-East",
+    "17 km South-East",
+    "13 km North-West"
+   ],
+   "a": 0,
+   "e": "Draw it: start at the middle, North is up. Ravi ends 5 km East and 12 km South of the start. Distance = √(5² + 12²) = 13 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 13 km South-East.",
+   "w": [
+    "",
+    "Check the distance with the drawing again.",
+    "17 km is the total walk, not the straight distance from the start.",
+    "Left and right got swapped. Turn as if you are the person walking."
+   ],
+   "id": "bk-20261229-r106",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Ravi walks 5 km West, then turns right and walks 12 km. How far and in which direction is Ravi from the start?",
+   "o": [
+    "17 km North-West",
+    "13 km North-West",
+    "13 km South-East",
+    "15 km North-West"
+   ],
+   "a": 1,
+   "e": "Draw it: start at the middle, North is up. Ravi ends 5 km West and 12 km North of the start. Distance = √(5² + 12²) = 13 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 13 km North-West.",
+   "w": [
+    "17 km is the total walk, not the straight distance from the start.",
+    "",
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "Check the distance with the drawing again."
+   ],
+   "id": "bk-20261229-r107",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Biju walks 6 km East, then turns left and walks 8 km. How far and in which direction is Biju from the start?",
+   "o": [
+    "14 km North-East",
+    "12 km North-East",
+    "10 km North-East",
+    "10 km South-West"
+   ],
+   "a": 2,
+   "e": "Draw it: start at the middle, North is up. Biju ends 6 km East and 8 km North of the start. Distance = √(6² + 8²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km North-East.",
+   "w": [
+    "14 km is the total walk, not the straight distance from the start.",
+    "Check the distance with the drawing again.",
+    "",
+    "Left and right got swapped. Turn as if you are the person walking."
+   ],
+   "id": "bk-20261229-r108",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Latha walks 8 km East, then turns left and walks 6 km. How far and in which direction is Latha from the start?",
+   "o": [
+    "10 km North-East",
+    "12 km North-East",
+    "14 km North-East",
+    "10 km South-West"
+   ],
+   "a": 0,
+   "e": "Draw it: start at the middle, North is up. Latha ends 8 km East and 6 km North of the start. Distance = √(8² + 6²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km North-East.",
+   "w": [
+    "",
+    "Check the distance with the drawing again.",
+    "14 km is the total walk, not the straight distance from the start.",
+    "Left and right got swapped. Turn as if you are the person walking."
+   ],
+   "id": "bk-20261229-r109",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Sita walks 6 km North, then turns right and walks 8 km. How far and in which direction is Sita from the start?",
+   "o": [
+    "14 km North-East",
+    "10 km South-West",
+    "12 km North-East",
+    "10 km North-East"
+   ],
+   "a": 3,
+   "e": "Draw it: start at the middle, North is up. Sita ends 8 km East and 6 km North of the start. Distance = √(8² + 6²) = 10 km.",
+   "ml": "ചിത്രം വരച്ച് നോക്കുക. ഉത്തരം 10 km North-East.",
+   "w": [
+    "14 km is the total walk, not the straight distance from the start.",
+    "Left and right got swapped. Turn as if you are the person walking.",
+    "Check the distance with the drawing again.",
+    ""
+   ],
+   "id": "bk-20261229-r110",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '−', '−' means '+', '×' means '÷', '÷' means '×', what is 14 ÷ 7 + 8 − 12?",
+   "o": [
+    "104",
+    "102",
+    "107",
+    "100"
+   ],
+   "a": 1,
+   "e": "Change the signs first: 14 × 7 − 8 + 12. Then do ÷ and × before + and − (BODMAS). Answer: 102.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 14 × 7 − 8 + 12. പിന്നെ BODMAS. ഉത്തരം 102.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r111",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '×', '−' means '÷', '×' means '+', '÷' means '−', what is 23 × 8 + 2 × 16?",
+   "o": [
+    "57",
+    "216",
+    "55",
+    "78"
+   ],
+   "a": 2,
+   "e": "Change the signs first: 23 + 8 × 2 + 16. Then do ÷ and × before + and − (BODMAS). Answer: 55.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 23 + 8 × 2 + 16. പിന്നെ BODMAS. ഉത്തരം 55.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "You used the signs as they are. Change every sign first.",
+    "",
+    "You worked left to right. Do ÷ and × first (BODMAS)."
+   ],
+   "id": "bk-20261229-r112",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '×', '−' means '÷', '×' means '+', '÷' means '−', what is 6 × 5 + 18 ÷ 14?",
+   "o": [
+    "84",
+    "80",
+    "82",
+    "184"
+   ],
+   "a": 2,
+   "e": "Change the signs first: 6 + 5 × 18 − 14. Then do ÷ and × before + and − (BODMAS). Answer: 82.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 6 + 5 × 18 − 14. പിന്നെ BODMAS. ഉത്തരം 82.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "",
+    "You worked left to right. Do ÷ and × first (BODMAS)."
+   ],
+   "id": "bk-20261229-r113",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '−', '−' means '÷', '×' means '+', '÷' means '×', what is 29 × 20 + 12 × 3?",
+   "o": [
+    "40",
+    "616",
+    "42",
+    "38"
+   ],
+   "a": 0,
+   "e": "Change the signs first: 29 + 20 − 12 + 3. Then do ÷ and × before + and − (BODMAS). Answer: 40.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 29 + 20 − 12 + 3. പിന്നെ BODMAS. ഉത്തരം 40.",
+   "w": [
+    "",
+    "You used the signs as they are. Change every sign first.",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r114",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '÷', '−' means '×', '×' means '+', '÷' means '−', what is 11 × 13 ÷ 10 × 27?",
+   "o": [
+    "41",
+    "46",
+    "43",
+    "39"
+   ],
+   "a": 0,
+   "e": "Change the signs first: 11 + 13 − 10 + 27. Then do ÷ and × before + and − (BODMAS). Answer: 41.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 11 + 13 − 10 + 27. പിന്നെ BODMAS. ഉത്തരം 41.",
+   "w": [
+    "",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r115",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '÷', '−' means '×', '×' means '+', '÷' means '−', what is 14 × 19 ÷ 7 × 30?",
+   "o": [
+    "54",
+    "58",
+    "1140",
+    "56"
+   ],
+   "a": 3,
+   "e": "Change the signs first: 14 + 19 − 7 + 30. Then do ÷ and × before + and − (BODMAS). Answer: 56.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 14 + 19 − 7 + 30. പിന്നെ BODMAS. ഉത്തരം 56.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "You used the signs as they are. Change every sign first.",
+    ""
+   ],
+   "id": "bk-20261229-r116",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '−', '−' means '+', '×' means '÷', '÷' means '×', what is 8 − 18 + 6 − 10?",
+   "o": [
+    "30",
+    "35",
+    "28",
+    "32"
+   ],
+   "a": 0,
+   "e": "Change the signs first: 8 + 18 − 6 + 10. Then do ÷ and × before + and − (BODMAS). Answer: 30.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 8 + 18 − 6 + 10. പിന്നെ BODMAS. ഉത്തരം 30.",
+   "w": [
+    "",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r117",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '×', '−' means '÷', '×' means '+', '÷' means '−', what is 13 × 13 − 13 + 9?",
+   "o": [
+    "24",
+    "165",
+    "22",
+    "18"
+   ],
+   "a": 2,
+   "e": "Change the signs first: 13 + 13 ÷ 13 × 9. Then do ÷ and × before + and − (BODMAS). Answer: 22.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 13 + 13 ÷ 13 × 9. പിന്നെ BODMAS. ഉത്തരം 22.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "You used the signs as they are. Change every sign first.",
+    "",
+    "You worked left to right. Do ÷ and × first (BODMAS)."
+   ],
+   "id": "bk-20261229-r118",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '÷', '−' means '+', '×' means '−', '÷' means '×', what is 6 − 4 − 26 − 21?",
+   "o": [
+    "57",
+    "62",
+    "55",
+    "59"
+   ],
+   "a": 0,
+   "e": "Change the signs first: 6 + 4 + 26 + 21. Then do ÷ and × before + and − (BODMAS). Answer: 57.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 6 + 4 + 26 + 21. പിന്നെ BODMAS. ഉത്തരം 57.",
+   "w": [
+    "",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r119",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '÷', '−' means '×', '×' means '−', '÷' means '+', what is 7 + 7 ÷ 28 ÷ 28?",
+   "o": [
+    "62",
+    "55",
+    "57",
+    "59"
+   ],
+   "a": 2,
+   "e": "Change the signs first: 7 ÷ 7 + 28 + 28. Then do ÷ and × before + and − (BODMAS). Answer: 57.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 7 ÷ 7 + 28 + 28. പിന്നെ BODMAS. ഉത്തരം 57.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r120",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '÷', '−' means '+', '×' means '−', '÷' means '×', what is 30 × 18 − 21 × 26?",
+   "o": [
+    "9",
+    "12",
+    "7",
+    "5"
+   ],
+   "a": 2,
+   "e": "Change the signs first: 30 − 18 + 21 − 26. Then do ÷ and × before + and − (BODMAS). Answer: 7.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 30 − 18 + 21 − 26. പിന്നെ BODMAS. ഉത്തരം 7.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r121",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '−', '−' means '÷', '×' means '+', '÷' means '×', what is 24 ÷ 3 × 25 × 18?",
+   "o": [
+    "115",
+    "117",
+    "113",
+    "3600"
+   ],
+   "a": 0,
+   "e": "Change the signs first: 24 × 3 + 25 + 18. Then do ÷ and × before + and − (BODMAS). Answer: 115.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 24 × 3 + 25 + 18. പിന്നെ BODMAS. ഉത്തരം 115.",
+   "w": [
+    "",
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "You used the signs as they are. Change every sign first."
+   ],
+   "id": "bk-20261229-r122",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '×', '−' means '+', '×' means '÷', '÷' means '−', what is 16 + 20 × 16 + 7?",
+   "o": [
+    "142",
+    "140",
+    "138",
+    "343"
+   ],
+   "a": 1,
+   "e": "Change the signs first: 16 × 20 ÷ 16 × 7. Then do ÷ and × before + and − (BODMAS). Answer: 140.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 16 × 20 ÷ 16 × 7. പിന്നെ BODMAS. ഉത്തരം 140.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "",
+    "Check each step again after changing the signs.",
+    "You used the signs as they are. Change every sign first."
+   ],
+   "id": "bk-20261229-r123",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '−', '−' means '+', '×' means '÷', '÷' means '×', what is 23 + 12 − 27 + 16?",
+   "o": [
+    "27",
+    "20",
+    "22",
+    "24"
+   ],
+   "a": 2,
+   "e": "Change the signs first: 23 − 12 + 27 − 16. Then do ÷ and × before + and − (BODMAS). Answer: 22.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 23 − 12 + 27 − 16. പിന്നെ BODMAS. ഉത്തരം 22.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "Check each step again after changing the signs.",
+    "",
+    "You used the signs as they are. Change every sign first."
+   ],
+   "id": "bk-20261229-r124",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Maths operations",
+   "q": "If '+' means '÷', '−' means '+', '×' means '−', '÷' means '×', what is 15 − 23 − 8 ÷ 12?",
+   "o": [
+    "136",
+    "134",
+    "552",
+    "132"
+   ],
+   "a": 1,
+   "e": "Change the signs first: 15 + 23 + 8 × 12. Then do ÷ and × before + and − (BODMAS). Answer: 134.",
+   "ml": "ആദ്യം ചിഹ്നം മാറ്റുക: 15 + 23 + 8 × 12. പിന്നെ BODMAS. ഉത്തരം 134.",
+   "w": [
+    "Check each step again after changing the signs.",
+    "",
+    "You worked left to right. Do ÷ and × first (BODMAS).",
+    "Check each step again after changing the signs."
+   ],
+   "id": "bk-20261229-r125",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Sita is 20th from the left and 14th from the right. How many people are in the row?",
+   "o": [
+    "7",
+    "35",
+    "33",
+    "34"
+   ],
+   "a": 2,
+   "e": "Total = left position + right position − 1 = 20 + 14 − 1 = 33. Subtract 1 because Sita is counted twice.",
+   "ml": "ആകെ = 20 + 14 − 1 = 33.",
+   "w": [
+    "Add the two positions; do not subtract them.",
+    "Subtract 1, do not add 1.",
+    "",
+    "You forgot to subtract 1; Sita was counted twice."
+   ],
+   "id": "bk-20261229-r126",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Fathima is 25th from the left and 5th from the right. How many people are in the row?",
+   "o": [
+    "29",
+    "31",
+    "21",
+    "30"
+   ],
+   "a": 0,
+   "e": "Total = left position + right position − 1 = 25 + 5 − 1 = 29. Subtract 1 because Fathima is counted twice.",
+   "ml": "ആകെ = 25 + 5 − 1 = 29.",
+   "w": [
+    "",
+    "Subtract 1, do not add 1.",
+    "Add the two positions; do not subtract them.",
+    "You forgot to subtract 1; Fathima was counted twice."
+   ],
+   "id": "bk-20261229-r127",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Joseph is 12th from the left and 25th from the right. How many people are in the row?",
+   "o": [
+    "37",
+    "14",
+    "36",
+    "38"
+   ],
+   "a": 2,
+   "e": "Total = left position + right position − 1 = 12 + 25 − 1 = 36. Subtract 1 because Joseph is counted twice.",
+   "ml": "ആകെ = 12 + 25 − 1 = 36.",
+   "w": [
+    "You forgot to subtract 1; Joseph was counted twice.",
+    "Add the two positions; do not subtract them.",
+    "",
+    "Subtract 1, do not add 1."
+   ],
+   "id": "bk-20261229-r128",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Meera is 19th from the left and 25th from the right. How many people are in the row?",
+   "o": [
+    "45",
+    "44",
+    "7",
+    "43"
+   ],
+   "a": 3,
+   "e": "Total = left position + right position − 1 = 19 + 25 − 1 = 43. Subtract 1 because Meera is counted twice.",
+   "ml": "ആകെ = 19 + 25 − 1 = 43.",
+   "w": [
+    "Subtract 1, do not add 1.",
+    "You forgot to subtract 1; Meera was counted twice.",
+    "Add the two positions; do not subtract them.",
+    ""
+   ],
+   "id": "bk-20261229-r129",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Anu is 21th from the left and 9th from the right. How many people are in the row?",
+   "o": [
+    "29",
+    "30",
+    "31",
+    "13"
+   ],
+   "a": 0,
+   "e": "Total = left position + right position − 1 = 21 + 9 − 1 = 29. Subtract 1 because Anu is counted twice.",
+   "ml": "ആകെ = 21 + 9 − 1 = 29.",
+   "w": [
+    "",
+    "You forgot to subtract 1; Anu was counted twice.",
+    "Subtract 1, do not add 1.",
+    "Add the two positions; do not subtract them."
+   ],
+   "id": "bk-20261229-r130",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Fathima is 22th from the left and 25th from the right. How many people are in the row?",
+   "o": [
+    "48",
+    "4",
+    "46",
+    "47"
+   ],
+   "a": 2,
+   "e": "Total = left position + right position − 1 = 22 + 25 − 1 = 46. Subtract 1 because Fathima is counted twice.",
+   "ml": "ആകെ = 22 + 25 − 1 = 46.",
+   "w": [
+    "Subtract 1, do not add 1.",
+    "Add the two positions; do not subtract them.",
+    "",
+    "You forgot to subtract 1; Fathima was counted twice."
+   ],
+   "id": "bk-20261229-r131",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Kiran is 15th from the left and 8th from the right. How many people are in the row?",
+   "o": [
+    "8",
+    "23",
+    "24",
+    "22"
+   ],
+   "a": 3,
+   "e": "Total = left position + right position − 1 = 15 + 8 − 1 = 22. Subtract 1 because Kiran is counted twice.",
+   "ml": "ആകെ = 15 + 8 − 1 = 22.",
+   "w": [
+    "Add the two positions; do not subtract them.",
+    "You forgot to subtract 1; Kiran was counted twice.",
+    "Subtract 1, do not add 1.",
+    ""
+   ],
+   "id": "bk-20261229-r132",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Ravi is 20th from the left and 5th from the right. How many people are in the row?",
+   "o": [
+    "16",
+    "25",
+    "26",
+    "24"
+   ],
+   "a": 3,
+   "e": "Total = left position + right position − 1 = 20 + 5 − 1 = 24. Subtract 1 because Ravi is counted twice.",
+   "ml": "ആകെ = 20 + 5 − 1 = 24.",
+   "w": [
+    "Add the two positions; do not subtract them.",
+    "You forgot to subtract 1; Ravi was counted twice.",
+    "Subtract 1, do not add 1.",
+    ""
+   ],
+   "id": "bk-20261229-r133",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Kiran is 11th from the left and 11th from the right. How many people are in the row?",
+   "o": [
+    "23",
+    "21",
+    "1",
+    "22"
+   ],
+   "a": 1,
+   "e": "Total = left position + right position − 1 = 11 + 11 − 1 = 21. Subtract 1 because Kiran is counted twice.",
+   "ml": "ആകെ = 11 + 11 − 1 = 21.",
+   "w": [
+    "Subtract 1, do not add 1.",
+    "",
+    "Add the two positions; do not subtract them.",
+    "You forgot to subtract 1; Kiran was counted twice."
+   ],
+   "id": "bk-20261229-r134",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Ranking",
+   "q": "In a row, Latha is 12th from the left and 8th from the right. How many people are in the row?",
+   "o": [
+    "21",
+    "5",
+    "20",
+    "19"
+   ],
+   "a": 3,
+   "e": "Total = left position + right position − 1 = 12 + 8 − 1 = 19. Subtract 1 because Latha is counted twice.",
+   "ml": "ആകെ = 12 + 8 − 1 = 19.",
+   "w": [
+    "Subtract 1, do not add 1.",
+    "Add the two positions; do not subtract them.",
+    "You forgot to subtract 1; Latha was counted twice.",
+    ""
+   ],
+   "id": "bk-20261229-r135",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes third? Simple, Siren, Sincere, Silent",
+   "o": [
+    "Silent",
+    "Sincere",
+    "Simple",
+    "Siren"
+   ],
+   "a": 1,
+   "e": "Compare letter by letter. The order is: Silent, Simple, Sincere, Siren. The third word is Sincere.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Silent, Simple, Sincere, Siren. ഉത്തരം Sincere.",
+   "w": [
+    "Silent is number 1 in the order.",
+    "",
+    "Simple is number 2 in the order.",
+    "Siren is number 4 in the order."
+   ],
+   "id": "bk-20261229-r136",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes third? Gallery, Gasket, Garden, Garlic",
+   "o": [
+    "Gallery",
+    "Garlic",
+    "Garden",
+    "Gasket"
+   ],
+   "a": 1,
+   "e": "Compare letter by letter. The order is: Gallery, Garden, Garlic, Gasket. The third word is Garlic.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Gallery, Garden, Garlic, Gasket. ഉത്തരം Garlic.",
+   "w": [
+    "Gallery is number 1 in the order.",
+    "",
+    "Garden is number 2 in the order.",
+    "Gasket is number 4 in the order."
+   ],
+   "id": "bk-20261229-r137",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes third? Market, Marine, Matter, Marker",
+   "o": [
+    "Marker",
+    "Matter",
+    "Marine",
+    "Market"
+   ],
+   "a": 3,
+   "e": "Compare letter by letter. The order is: Marine, Marker, Market, Matter. The third word is Market.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Marine, Marker, Market, Matter. ഉത്തരം Market.",
+   "w": [
+    "Marker is number 2 in the order.",
+    "Matter is number 4 in the order.",
+    "Marine is number 1 in the order.",
+    ""
+   ],
+   "id": "bk-20261229-r138",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes fourth? Painter, Paddle, Parcel, Panel",
+   "o": [
+    "Panel",
+    "Painter",
+    "Paddle",
+    "Parcel"
+   ],
+   "a": 3,
+   "e": "Compare letter by letter. The order is: Paddle, Painter, Panel, Parcel. The fourth word is Parcel.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Paddle, Painter, Panel, Parcel. ഉത്തരം Parcel.",
+   "w": [
+    "Panel is number 3 in the order.",
+    "Painter is number 2 in the order.",
+    "Paddle is number 1 in the order.",
+    ""
+   ],
+   "id": "bk-20261229-r139",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes third? Margin, Marker, Matter, Marble",
+   "o": [
+    "Marker",
+    "Matter",
+    "Margin",
+    "Marble"
+   ],
+   "a": 0,
+   "e": "Compare letter by letter. The order is: Marble, Margin, Marker, Matter. The third word is Marker.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Marble, Margin, Marker, Matter. ഉത്തരം Marker.",
+   "w": [
+    "",
+    "Matter is number 4 in the order.",
+    "Margin is number 2 in the order.",
+    "Marble is number 1 in the order."
+   ],
+   "id": "bk-20261229-r140",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes second? Sister, Siren, Silent, Signal",
+   "o": [
+    "Sister",
+    "Siren",
+    "Silent",
+    "Signal"
+   ],
+   "a": 2,
+   "e": "Compare letter by letter. The order is: Signal, Silent, Siren, Sister. The second word is Silent.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Signal, Silent, Siren, Sister. ഉത്തരം Silent.",
+   "w": [
+    "Sister is number 4 in the order.",
+    "Siren is number 3 in the order.",
+    "",
+    "Signal is number 1 in the order."
+   ],
+   "id": "bk-20261229-r141",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes third? Paddle, Parcel, Palace, Parade",
+   "o": [
+    "Paddle",
+    "Parcel",
+    "Parade",
+    "Palace"
+   ],
+   "a": 2,
+   "e": "Compare letter by letter. The order is: Paddle, Palace, Parade, Parcel. The third word is Parade.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Paddle, Palace, Parade, Parcel. ഉത്തരം Parade.",
+   "w": [
+    "Paddle is number 1 in the order.",
+    "Parcel is number 4 in the order.",
+    "",
+    "Palace is number 2 in the order."
+   ],
+   "id": "bk-20261229-r142",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes fourth? Garlic, Gateway, Gamble, Gasket",
+   "o": [
+    "Garlic",
+    "Gamble",
+    "Gasket",
+    "Gateway"
+   ],
+   "a": 3,
+   "e": "Compare letter by letter. The order is: Gamble, Garlic, Gasket, Gateway. The fourth word is Gateway.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Gamble, Garlic, Gasket, Gateway. ഉത്തരം Gateway.",
+   "w": [
+    "Garlic is number 2 in the order.",
+    "Gamble is number 1 in the order.",
+    "Gasket is number 3 in the order.",
+    ""
+   ],
+   "id": "bk-20261229-r143",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes fourth? Siren, Silent, Simple, Silver",
+   "o": [
+    "Siren",
+    "Simple",
+    "Silent",
+    "Silver"
+   ],
+   "a": 0,
+   "e": "Compare letter by letter. The order is: Silent, Silver, Simple, Siren. The fourth word is Siren.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Silent, Silver, Simple, Siren. ഉത്തരം Siren.",
+   "w": [
+    "",
+    "Simple is number 3 in the order.",
+    "Silent is number 1 in the order.",
+    "Silver is number 2 in the order."
+   ],
+   "id": "bk-20261229-r144",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Dictionary order",
+   "q": "Arrange in dictionary order. Which word comes third? Parcel, Painter, Panel, Palace",
+   "o": [
+    "Parcel",
+    "Palace",
+    "Painter",
+    "Panel"
+   ],
+   "a": 3,
+   "e": "Compare letter by letter. The order is: Painter, Palace, Panel, Parcel. The third word is Panel.",
+   "ml": "അക്ഷരം അക്ഷരമായി നോക്കുക: Painter, Palace, Panel, Parcel. ഉത്തരം Panel.",
+   "w": [
+    "Parcel is number 4 in the order.",
+    "Palace is number 2 in the order.",
+    "Painter is number 1 in the order.",
+    ""
+   ],
+   "id": "bk-20261229-r145",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Clock",
+   "q": "What is the angle between the hour hand and the minute hand at 9:00?",
+   "o": [
+    "270°",
+    "120°",
+    "95°",
+    "90°"
+   ],
+   "a": 3,
+   "e": "Angle = |30 × hours − 5.5 × minutes| = |30 × 9 − 5.5 × 0| = 270°. Take 360 − that, as it is more than 180: 90°.",
+   "ml": "|30 × 9 − 5.5 × 0| = 90°.",
+   "w": [
+    "The hour hand also moves as minutes pass; use 5.5, not 6.",
+    "Use the formula |30H − 5.5M| step by step.",
+    "Use the formula |30H − 5.5M| step by step.",
+    ""
+   ],
+   "id": "bk-20261229-r146",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Clock",
+   "q": "What is the angle between the hour hand and the minute hand at 8:00?",
+   "o": [
+    "240°",
+    "120°",
+    "150°",
+    "125°"
+   ],
+   "a": 1,
+   "e": "Angle = |30 × hours − 5.5 × minutes| = |30 × 8 − 5.5 × 0| = 240°. Take 360 − that, as it is more than 180: 120°.",
+   "ml": "|30 × 8 − 5.5 × 0| = 120°.",
+   "w": [
+    "The hour hand also moves as minutes pass; use 5.5, not 6.",
+    "",
+    "Use the formula |30H − 5.5M| step by step.",
+    "Use the formula |30H − 5.5M| step by step."
+   ],
+   "id": "bk-20261229-r147",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Clock",
+   "q": "What is the angle between the hour hand and the minute hand at 5:40?",
+   "o": [
+    "70°",
+    "75°",
+    "100°",
+    "90°"
+   ],
+   "a": 0,
+   "e": "Angle = |30 × hours − 5.5 × minutes| = |30 × 5 − 5.5 × 40| = 70°.",
+   "ml": "|30 × 5 − 5.5 × 40| = 70°.",
+   "w": [
+    "",
+    "Use the formula |30H − 5.5M| step by step.",
+    "Use the formula |30H − 5.5M| step by step.",
+    "The hour hand also moves as minutes pass; use 5.5, not 6."
+   ],
+   "id": "bk-20261229-r148",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Clock",
+   "q": "What is the angle between the hour hand and the minute hand at 7:40?",
+   "o": [
+    "10°",
+    "15°",
+    "30°",
+    "40°"
+   ],
+   "a": 0,
+   "e": "Angle = |30 × hours − 5.5 × minutes| = |30 × 7 − 5.5 × 40| = 10°.",
+   "ml": "|30 × 7 − 5.5 × 40| = 10°.",
+   "w": [
+    "",
+    "Use the formula |30H − 5.5M| step by step.",
+    "The hour hand also moves as minutes pass; use 5.5, not 6.",
+    "Use the formula |30H − 5.5M| step by step."
+   ],
+   "id": "bk-20261229-r149",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Clock",
+   "q": "What is the angle between the hour hand and the minute hand at 1:30?",
+   "o": [
+    "140°",
+    "135°",
+    "165°",
+    "150°"
+   ],
+   "a": 1,
+   "e": "Angle = |30 × hours − 5.5 × minutes| = |30 × 1 − 5.5 × 30| = 135°.",
+   "ml": "|30 × 1 − 5.5 × 30| = 135°.",
+   "w": [
+    "Use the formula |30H − 5.5M| step by step.",
+    "",
+    "Use the formula |30H − 5.5M| step by step.",
+    "The hour hand also moves as minutes pass; use 5.5, not 6."
+   ],
+   "id": "bk-20261229-r150",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Calendar",
+   "q": "If 1 April is a Thursday, what day is the first day of the next month?",
+   "o": [
+    "Sunday",
+    "Thursday",
+    "Saturday",
+    "Friday"
+   ],
+   "a": 2,
+   "e": "April has 30 days. 30 = 4 weeks + 2 days. So move 2 days on from Thursday: Saturday.",
+   "ml": "30 ദിവസം = 4 ആഴ്ച + 2. 2 ദിവസം മുന്നോട്ട്: Saturday.",
+   "w": [
+    "You moved one day too many.",
+    "A month is not a full number of weeks; there are extra days.",
+    "",
+    "Count the extra days again; you moved one day short."
+   ],
+   "id": "bk-20261229-r151",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Calendar",
+   "q": "If 1 October is a Tuesday, what day is the first day of the next month?",
+   "o": [
+    "Saturday",
+    "Tuesday",
+    "Friday",
+    "Thursday"
+   ],
+   "a": 2,
+   "e": "October has 31 days. 31 = 4 weeks + 3 days. So move 3 days on from Tuesday: Friday.",
+   "ml": "31 ദിവസം = 4 ആഴ്ച + 3. 3 ദിവസം മുന്നോട്ട്: Friday.",
+   "w": [
+    "You moved one day too many.",
+    "A month is not a full number of weeks; there are extra days.",
+    "",
+    "Count the extra days again; you moved one day short."
+   ],
+   "id": "bk-20261229-r152",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Calendar",
+   "q": "If 1 January is a Friday, what day is the first day of the next month?",
+   "o": [
+    "Monday",
+    "Tuesday",
+    "Friday",
+    "Sunday"
+   ],
+   "a": 0,
+   "e": "January has 31 days. 31 = 4 weeks + 3 days. So move 3 days on from Friday: Monday.",
+   "ml": "31 ദിവസം = 4 ആഴ്ച + 3. 3 ദിവസം മുന്നോട്ട്: Monday.",
+   "w": [
+    "",
+    "You moved one day too many.",
+    "A month is not a full number of weeks; there are extra days.",
+    "Count the extra days again; you moved one day short."
+   ],
+   "id": "bk-20261229-r153",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Calendar",
+   "q": "If 1 July is a Tuesday, what day is the first day of the next month?",
+   "o": [
+    "Friday",
+    "Thursday",
+    "Saturday",
+    "Tuesday"
+   ],
+   "a": 0,
+   "e": "July has 31 days. 31 = 4 weeks + 3 days. So move 3 days on from Tuesday: Friday.",
+   "ml": "31 ദിവസം = 4 ആഴ്ച + 3. 3 ദിവസം മുന്നോട്ട്: Friday.",
+   "w": [
+    "",
+    "Count the extra days again; you moved one day short.",
+    "You moved one day too many.",
+    "A month is not a full number of weeks; there are extra days."
+   ],
+   "id": "bk-20261229-r154",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Calendar",
+   "q": "If 1 June is a Sunday, what day is the first day of the next month?",
+   "o": [
+    "Sunday",
+    "Tuesday",
+    "Wednesday",
+    "Monday"
+   ],
+   "a": 1,
+   "e": "June has 30 days. 30 = 4 weeks + 2 days. So move 2 days on from Sunday: Tuesday.",
+   "ml": "30 ദിവസം = 4 ആഴ്ച + 2. 2 ദിവസം മുന്നോട്ട്: Tuesday.",
+   "w": [
+    "A month is not a full number of weeks; there are extra days.",
+    "",
+    "You moved one day too many.",
+    "Count the extra days again; you moved one day short."
+   ],
+   "id": "bk-20261229-r155",
+   "added": "2026-12-29",
+   "src": "Reasoning boost (app-made, answers checked)"
   }
  ],
  "vocab": [
