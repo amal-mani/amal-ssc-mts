@@ -2686,11 +2686,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-px=listen]
 /* ================= AUDIO SCHEDULE (13 Dec 2026): the story classes day by day, same days, order and rules as My schedule.
    Played to the end (its last part "ഈ ക്ലാസ് കഴിഞ്ഞു") = heard: the class is passed, so the same class in My schedule is ticked. ============ */
 st.heard=st.heard||{};let auWk=null;
-const auEnd=id=>Object.assign(lsItem('','ഈ ക്ലാസ് കഴിഞ്ഞു. ഇത് പാസായി.'),{mark:id});
+const auEnd=id=>Object.assign(lsItem('','ഈ ക്ലാസ് കഴിഞ്ഞു.'),{mark:id});
 function auPassed(id){if(id&&String(id).startsWith('news:')){const d=String(id).slice(5);st.heardNews=st.heardNews||{};if(st.heardNews[d])return false;st.heardNews[d]=dkey;save();try{drawAudio()}catch(e){}return true}
   if(!id||!findL(id))return false;let ch=false;
   if(!st.heard[id]){st.heard[id]=dkey;ch=true}
-  if(!st.course[id]){st.course[id]=true;(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey);ch=true}
+  const _L=findL(id),_tested=_L&&TESTED.includes(_L.t);
+  if(!st.course[id]&&!_tested){st.course[id]=true;(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey);ch=true}
+  if(ch&&_tested&&st.heard[id]===dkey){st.miniQ=(st.miniQ||[]).filter(x=>x!==id).concat(id).slice(-6);setTimeout(()=>{try{miniKick()}catch(e){}},1500)}
   if(ch){save();try{refreshAll()}catch(e){}try{drawAudio()}catch(e){}}return ch}
 function auSync(){try{if(window.AndroidApp&&AndroidApp.heardIds)String(AndroidApp.heardIds()||'').split(',').filter(Boolean).forEach(auPassed)}catch(e){}}
 function auChunks(t){t=String(t||'').replace(/\s+/g,' ').trim();if(t.length<=1400)return t?[t]:[];const out=[];let cur='';
@@ -2768,7 +2770,7 @@ function auPlay(ids){const P=auPack();const nw=ids.filter(x=>String(x).startsWit
   const L=nw.concat(ls.flatMap(l=>auItems(l,P)));if(!L.length)return;lsPlay({name:'🎧 Audio Schedule',list:L},0)}
 function auRow(l,date){const n=TOP.lessons[l.id],has=!!(n&&n.story),h=st.heard[l.id],d=!!st.course[l.id];
   if(l.t==='Mock')return `<li style="--c:${COL[l.t]}"><span class="t">Mock</span><span class="what">Compulsory weekly mock: ${esc(l.title)}<span class="how">Take the app's 90-question full mock (it unlocks the next classes), or do the Falcon mock in 90 minutes and enter your score.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="fm">Full mock</button>${act(l)}</span></li>`;
-  const how=!unlocked(l)?lockNote(l):!has?'<span class="how">Audio story is being written. It will be here before this day.</span>':`<span class="how">${auMin(l)} min story${h?` · <b>Heard ${esc(fmtDate(h))} ✓</b>`:d?' · Passed ✓':' · plays to the end = passed'}</span>`;
+  const how=!unlocked(l)?lockNote(l):!has?'<span class="how">Audio story is being written. It will be here before this day.</span>':`<span class="how">${auMin(l)} min story${h?` · <b>Heard ${esc(fmtDate(h))} ✓</b>`:d?' · Passed ✓':TESTED.includes(l.t)?' · after listening, pass the evening test':' · plays to the end = passed'}</span>`;
   const btn=has&&unlocked(l)?`<button class="btn${d?' ghost':''}" style="padding:8px 14px" data-au="${l.id}">${d?'▶ Again':'▶ Play'}</button>`:`<span class="small" style="white-space:nowrap">${!unlocked(l)?'Locked':'Soon'}</span>`;
   const np=unlocked(l)?pyqFor(l.id).length:0,pq=np?`<button class="btn ghost" style="padding:4px 10px;font-size:.8rem;margin-top:6px;display:block" data-pyq="${l.id}">📝 Past MTS questions (${np})</button>`:'';
   return `<li style="--c:${COL[l.t]}"><span class="t">${esc(TNAME[l.t])}</span><span class="what">${esc(l.title)}${how}${pq}</span>${btn}</li>`}
@@ -3888,15 +3890,15 @@ document.addEventListener('click',e=>{const o=e.target.closest&&e.target.closest
 function wqPick(set){let L=[];try{L=qqPack(80)}catch(e){}
   const keep=set==='gk'?['GA','CA']:set==='eng'?['English']:set==='all'?['GA','CA','English','Reasoning','Quant']:['GA','CA','English','Reasoning'];
   return L.filter(q=>keep.includes(q.s)&&q.q.length<=200).slice(0,20)}
-async function wqStart(set){if(WQ.on)return;WQ.set=set||'mix';WQ.list=wqPick(WQ.set);
+async function wqStart(set,custom){if(WQ.on)return;WQ.set=set||'mix';WQ.list=custom&&custom.list?custom.list:wqPick(WQ.set);WQ.custom=custom||null;
   if(!WQ.list.length){alert('Questions are still loading. Try again in a moment.');return}
   WQ.on=true;WQ.i=0;WQ.ok=0;WQ.n=0;keepOn(true);
   let b=$('wqBox');if(!b){b=document.createElement('div');b.id='wqBox';b.setAttribute('role','dialog');b.setAttribute('aria-label','Walk quiz');document.body.appendChild(b)}
   wqDraw();
   if(wqPhone()&&!wqVoice())wqStatus('This phone has no voice typing. Tap the answers instead.');
-  await wqSay(wqVoice()?'Walk quiz. Twenty questions. After each question, say A, B, C, or D.':'Walk quiz. Twenty questions. Tap A, B, C, or D.');
+  await wqSay(WQ.custom&&WQ.custom.intro?WQ.custom.intro+(wqVoice()?' After each question, say A, B, C, or D.':' Tap A, B, C, or D.'):wqVoice()?'Walk quiz. Twenty questions. After each question, say A, B, C, or D.':'Walk quiz. Twenty questions. Tap A, B, C, or D.');
   while(WQ.on&&WQ.i<WQ.list.length){const q=WQ.list[WQ.i];wqDraw();
-    const read=()=>wqSay(`Question ${WQ.i+1}. ${wqSpoken(q.q)}. `+q.o.map((o,k)=>`${'ABCD'[k]}: ${wqSpoken(o)}.`).join(' '));
+    const read=()=>wqSay(`${WQ.custom&&WQ.custom.who?WQ.custom.who[WQ.i%WQ.custom.who.length]+' asks. ':''}Question ${WQ.i+1}. ${wqSpoken(q.q)}. `+q.o.map((o,k)=>`${'ABCD'[k]}: ${wqSpoken(o)}.`).join(' '));
     await read();let ans=null,miss=0;
     while(WQ.on&&ans===null){let r;if(WQ.tapped!=null){r={k:WQ.tapped};WQ.tapped=null}else r=await wqHear();if(!WQ.on)break;
       let v=r.k!=null?r.k:wqParse(r.t);
@@ -3913,7 +3915,7 @@ async function wqStart(set){if(WQ.on)return;WQ.set=set||'mix';WQ.list=wqPick(WQ.
     wqStatus(right?'✓ Right':'✗ Answer: '+'ABCD'[q.a]);
     await wqSay(right?`Right! ${wqSpoken(e1)}`:`${ans<0?'Skipped.':'Not quite.'} The answer is ${'ABCD'[q.a]}, ${wqSpoken(q.o[q.a])}. ${wqSpoken(e1)}`);
     WQ.i++}
-  if(WQ.on){await wqSay(`Done. You got ${WQ.ok} out of ${WQ.n} right. Well done for studying on your walk.`);wqStop(true)}}
+  if(WQ.on){await wqSay(WQ.custom?`You got ${WQ.ok} out of ${WQ.n}. ${WQ.ok===WQ.n?'Super! You remember this class.':'The ones you missed will come back in Fix my mistakes. Take the evening test tonight.'}`:`Done. You got ${WQ.ok} out of ${WQ.n} right. Well done for studying on your walk.`);if(WQ.custom&&WQ.custom.id){st.miniQ=(st.miniQ||[]).filter(x=>x!==WQ.custom.id);save()}wqStop(true)}}
 function wqStop(finished){WQ.on=false;try{if(window.AndroidApp){AndroidApp.voiceStop&&AndroidApp.voiceStop();AndroidApp.ttsStop&&AndroidApp.ttsStop()}}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}
   if(WQ.wait)WQ.wait('stop');keepOn(false);const b=$('wqBox');if(b){if(WQ.n){b.hidden=false;b.innerHTML=`<div class="wqCard"><h2>Walk quiz done</h2><p class="result">${WQ.ok} / ${WQ.n}</p><p>Your answers are saved like practice. Wrong ones go to My mistakes.</p><button class="btn" type="button" id="wqClose">Close</button></div>`;$('wqClose').onclick=()=>{b.hidden=true}}else b.hidden=true}
   try{wqPanel()}catch(e){}}
@@ -3927,6 +3929,13 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
 {const _dAw=drawAudio;drawAudio=function(){const r=_dAw.apply(this,arguments);try{wqPanel()}catch(e){}return r}}
 setTimeout(()=>{try{wqPanel()}catch(e){}},1500);
 window.__wqStart=wqStart;
+/* After a class story plays to the end (Amal, 29 Dec 2026): the serial's people ask 3 questions from that class, by voice.
+   The story itself is not changed. If the app is not open at that moment, a button waits on the Today page. */
+function miniList(id){return shuffle(Q.filter(q=>q.lesson===id&&!(st.hiddenQ||[]).includes(q.id))).slice(0,3).map(shufO)}
+function miniStart(id){const l=findL(id);const list=miniList(id);if(!l||!list.length){st.miniQ=(st.miniQ||[]).filter(x=>x!==id);save();return}
+  wqStart('mini',{id,list,who:['Chinnu','Sajan','Josootty mash'],intro:`The class is over. Chinnu, Sajan and Josootty mash have three quick questions for you from ${l.title}.`})}
+function miniKick(){const q=st.miniQ||[];if(!q.length||WQ.on)return;if(document.visibilityState==='visible')miniStart(q[q.length-1])}
+window.__mini={list:()=>(st.miniQ||[]).map(id=>{const l=findL(id);return l?{id,title:l.title}:null}).filter(Boolean),start:id=>miniStart(id)};
 
 /* Looks (25 Dec 2026): share what the Today hero needs, and redraw it when the plan changes */
 window.__app={get dkey(){return dkey},get st(){return st},examDays,dayUrl,TNAME,TESTED,lockNote,slotsFor,lessonFor,act,blockWeek,revRows,
@@ -4314,7 +4323,7 @@ refreshAll();
 .lkMain .btn{background:var(--lkBtnBg,#fff);color:var(--lkBtnInk,#1d4ed8)}
 .lkMain .otherDev,.lkMain .small{color:inherit}
 .lkMk{grid-column:1/-1;background:#fef3c7;color:#78350f;border:2px solid #f59e0b;border-radius:22px;padding:16px 20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
-.lkMk .lkTag{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em}.lkMk p{margin:4px 0 0;max-width:60ch}.lkMk .lkGo{background:#92400e;color:#fff}.lkWk{background:#f5f3ff;color:#3b0764;border-color:#8b5cf6}.lkWk .lkGo{background:#5b21b6}.lkBw{background:#ecfdf5;color:#064e3b;border-color:#10b981}.lkBw .lkGo{background:#065f46}.lkMk .small{color:inherit;margin-top:6px}
+.lkMk .lkTag{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em}.lkMk p{margin:4px 0 0;max-width:60ch}.lkMk .lkGo{background:#92400e;color:#fff}.lkWk{background:#f5f3ff;color:#3b0764;border-color:#8b5cf6}.lkWk .lkGo{background:#5b21b6}.lkMq{background:#eff6ff;color:#1e3a8a;border-color:#3b82f6}.lkMq .lkGo{background:#1d4ed8}.lkBw{background:#ecfdf5;color:#064e3b;border-color:#10b981}.lkBw .lkGo{background:#065f46}.lkMk .small{color:inherit;margin-top:6px}
 .lkSteps{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 16px 6px}
 .lkSteps .lkHd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:4px}
 .lkSteps .lkHd b{font-size:1.05rem}.lkSteps .lkHd span{color:var(--soft);font-size:.85rem;font-weight:600}
@@ -4410,7 +4419,8 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   var bwBox=bw?'<div class="lkMk lkBw"><div><span class="lkTag">BOOST WEEK · '+E(bw[0]).toUpperCase()+'</span><p><b>Tonight, about 45 minutes:</b> 1) Fix my mistakes (15 min). 2) '+E(bw[1])+'</p><p class="small">Remember: Session 1 (Maths + Reasoning) only needs a pass. As PwD that is 20%, about 8 right answers out of 40. Session 2 (GA + English) decides your rank, and a wrong answer there costs 1 mark, so skip when unsure.</p></div><button type="button" class="lkGo" data-lk="tab:'+bw[2]+'">Open '+(bw[2]==='ca'?'Current affairs':bw[2]==='exam'?'Full mock':'Practice')+'</button></div>':'';
   var wk=window.__weak&&window.__weak.get();
   var wkBox=wk?'<div class="lkMk lkWk"><div><span class="lkTag">YOUR WEAK TOPIC THIS WEEK</span><p><b>'+E(wk.t)+'</b>: '+wk.c+' right out of '+wk.a+' in the last 7 days. Do 10 questions on just this topic and read each answer.</p></div><span style="display:flex;flex-direction:column;gap:8px">'+(function(){var x=window.__weakL&&window.__weakL();return x?'<button type="button" class="lkGo" data-au="'+E(x.id)+'">🔁 Hear the class again</button>':''})()+'<button type="button" class="lkGo" data-lk="weak">Practise '+E(wk.t)+'</button></span></div>':'';
-  hero.innerHTML=mkBox+wkBox+bwBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
+  var mq=window.__mini?window.__mini.list():[];var mqBox=mq.length?'<div class="lkMk lkMq"><div><span class="lkTag">3 QUICK QUESTIONS FROM THE CLASS YOU HEARD</span><p><b>'+E(mq[mq.length-1].title)+'</b>: Chinnu, Sajan and Josootty mash ask 3 questions. Say A, B, C or D.</p></div><button type="button" class="lkGo" data-mini="'+E(mq[mq.length-1].id)+'">🎤 Start</button></div>':'';
+  hero.innerHTML=mqBox+mkBox+wkBox+bwBox+main+(rows?'<div class="lkSteps"><div class="lkHd"><b>'+(R.block?'This week\'s revision':look()==='road'?'Today\'s road':'Tonight\'s steps')+'</b><span>'+(R.block?'':nd+' of '+n+' done')+'</span></div>'+rows+'</div>':'');
   fold(t);
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
   lk.innerHTML='<b>App look:</b>'+Object.keys(LOOKS).map(function(k){return '<button type="button" data-look="'+k+'" aria-pressed="'+(k===look())+'">'+LOOKS[k]+'</button>'}).join('');
@@ -4427,6 +4437,7 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   var lk=q('lkLook');if(lk&&mo.nextElementSibling!==lk)mo.insertAdjacentElement('afterend',lk);
  }
  document.addEventListener('click',function(e){
+  var mqb=e.target.closest&&e.target.closest('[data-mini]');if(mqb){if(window.__mini)window.__mini.start(mqb.dataset.mini);return}
   var b=e.target.closest&&e.target.closest('[data-look]');if(b){setLook(b.dataset.look);return}
   var k=e.target.closest&&e.target.closest('[data-lk]');if(!k)return;
   var goTab=function(t){var nb=document.querySelector('nav button[data-tab='+t+']');if(nb)nb.click();window.scrollTo(0,0)};
