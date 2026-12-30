@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -29562,6 +29562,236 @@
    "a": 0,
    "id": "bk-20261230-10",
    "added": "2026-12-30",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: basic percentage)"
+  },
+  {
+   "s": "GA",
+   "t": "Chemistry",
+   "q": "What is the chemical formula of baking soda?",
+   "o": [
+    "NaHCO₃",
+    "Na₂CO₃",
+    "NaCl",
+    "CaCO₃"
+   ],
+   "e": "Baking soda is sodium bicarbonate, NaHCO₃.",
+   "ml": "Baking soda = NaHCO₃.",
+   "w": [
+    "",
+    "Na₂CO₃ is washing soda.",
+    "NaCl is common salt.",
+    "CaCO₃ is limestone/chalk."
+   ],
+   "a": 0,
+   "id": "bk-20261231-1",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: chemical formulas)"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Which Article of the Constitution deals with the Election Commission of India?",
+   "o": [
+    "Article 324",
+    "Article 280",
+    "Article 356",
+    "Article 370"
+   ],
+   "e": "Article 324 gives the Election Commission control of elections.",
+   "ml": "Election Commission = Article 324.",
+   "w": [
+    "",
+    "Article 280 is the Finance Commission.",
+    "Article 356 is President's Rule.",
+    "Article 370 was about Jammu and Kashmir."
+   ],
+   "a": 0,
+   "id": "bk-20261231-2",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: Constitution articles)"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "Where were the 2024 Summer Olympics held?",
+   "o": [
+    "Paris",
+    "Tokyo",
+    "Los Angeles",
+    "London"
+   ],
+   "e": "The 2024 Olympics were held in Paris, France. Tokyo hosted 2020 (held in 2021); Los Angeles hosts 2028.",
+   "ml": "2024 Olympics = Paris.",
+   "w": [
+    "",
+    "Tokyo hosted the 2020 Games.",
+    "Los Angeles hosts 2028.",
+    "London hosted 2012."
+   ],
+   "a": 0,
+   "id": "bk-20261231-3",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: Olympics)"
+  },
+  {
+   "s": "GA",
+   "t": "Art and culture",
+   "q": "Pandit Hariprasad Chaurasia is famous for playing the:",
+   "o": [
+    "Flute",
+    "Santoor",
+    "Veena",
+    "Violin"
+   ],
+   "e": "Hariprasad Chaurasia is a famous bansuri (flute) player.",
+   "ml": "Hariprasad Chaurasia = Flute.",
+   "w": [
+    "",
+    "Santoor: Shivkumar Sharma.",
+    "Veena is not his instrument.",
+    "Violin: L. Subramaniam."
+   ],
+   "a": 0,
+   "id": "bk-20261231-4",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: music and musicians)"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "One word for 'a place where bees are kept':",
+   "o": [
+    "Apiary",
+    "Aviary",
+    "Aquarium",
+    "Kennel"
+   ],
+   "e": "An apiary is a place where bees are kept.",
+   "ml": "തേനീച്ച വളർത്തുന്ന സ്ഥലം = Apiary.",
+   "w": [
+    "",
+    "An aviary is for birds.",
+    "An aquarium is for fish.",
+    "A kennel is for dogs."
+   ],
+   "a": 0,
+   "id": "bk-20261231-5",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: one word substitution)"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "What does 'a piece of cake' mean?",
+   "o": [
+    "Very easy",
+    "Very sweet",
+    "A small part",
+    "A gift"
+   ],
+   "e": "'A piece of cake' means something very easy to do.",
+   "ml": "വളരെ എളുപ്പം.",
+   "w": [
+    "",
+    "It is not about taste.",
+    "It is not about size.",
+    "It is not about gifts."
+   ],
+   "a": 0,
+   "id": "bk-20261231-6",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: idioms)"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Choose the word closest in meaning to RAPID.",
+   "o": [
+    "Quick",
+    "Slow",
+    "Heavy",
+    "Quiet"
+   ],
+   "e": "Rapid means fast; quick means the same.",
+   "ml": "Rapid = Quick (വേഗം).",
+   "w": [
+    "",
+    "Slow is the opposite.",
+    "Heavy is about weight.",
+    "Quiet is about sound."
+   ],
+   "a": 0,
+   "id": "bk-20261231-7",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: synonyms)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Mirror image",
+   "q": "A clock shows 2:20. What time will its mirror image show?",
+   "o": [
+    "9:40",
+    "10:40",
+    "2:40",
+    "9:20"
+   ],
+   "e": "Mirror time = 11:60 − 2:20 = 9:40.",
+   "ml": "11:60 − 2:20 = 9:40.",
+   "w": [
+    "",
+    "10:40 uses 12:60; use 11:60.",
+    "2:40 only changes the minutes.",
+    "9:20 forgets to change the minutes."
+   ],
+   "a": 0,
+   "id": "bk-20261231-8",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: mirror images (3–4 questions were asked))"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Coding-decoding",
+   "q": "If LAMP is written as NCOR, how is BOOK written?",
+   "o": [
+    "DQQM",
+    "CPPL",
+    "DPPM",
+    "ZMMI"
+   ],
+   "e": "Each letter moves two steps forward: B→D, O→Q, O→Q, K→M. So BOOK = DQQM.",
+   "ml": "ഓരോ letter-ഉം +2: BOOK → DQQM.",
+   "w": [
+    "",
+    "That moves each letter only one step.",
+    "The O's should also move two steps, to Q.",
+    "That moves each letter back, not forward."
+   ],
+   "a": 0,
+   "id": "bk-20261231-9",
+   "added": "2026-12-31",
+   "src": "Daily new question (topic from MTS 2026 exam analysis: coding-decoding)"
+  },
+  {
+   "s": "Quant",
+   "t": "Percentage",
+   "q": "What is 40% of 250?",
+   "o": [
+    "100",
+    "90",
+    "110",
+    "125"
+   ],
+   "e": "40% of 250 = 0.4 × 250 = 100.",
+   "ml": "250 × 40 ÷ 100 = 100.",
+   "w": [
+    "",
+    "90 is 36%.",
+    "110 is 44%.",
+    "125 is 50%."
+   ],
+   "a": 0,
+   "id": "bk-20261231-10",
+   "added": "2026-12-31",
    "src": "Daily new question (topic from MTS 2026 exam analysis: basic percentage)"
   }
  ],

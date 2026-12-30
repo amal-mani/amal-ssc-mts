@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "days": [
+  {
+   "date": "2026-12-31",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "q": "A trader sells a bag for ₹1,320 and gains 10%. What was the cost price?",
+     "o": [
+      "₹1,200",
+      "₹1,188",
+      "₹1,452",
+      "₹1,210"
+     ],
+     "a": 0,
+     "e": "SP = 110% of CP. CP = 1320 ÷ 1.1 = ₹1,200.",
+     "t": "Profit and loss",
+     "ml": "CP = 1320 ÷ 1.1 = ₹1,200.",
+     "w": [
+      "",
+      "₹1,188 takes 10% off the selling price; the gain is on cost.",
+      "₹1,452 adds 10% to the selling price.",
+      "₹1,210 is not right."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "The marked price of a shirt is ₹800. After a discount it is sold for ₹680. What is the discount percent?",
+     "o": [
+      "15%",
+      "12%",
+      "120%",
+      "17.6%"
+     ],
+     "a": 0,
+     "e": "Discount = 800 − 680 = ₹120. 120 ÷ 800 × 100 = 15%.",
+     "t": "Discount",
+     "ml": "Discount 120. 120 ÷ 800 × 100 = 15%.",
+     "w": [
+      "",
+      "12% is not right.",
+      "120 is the discount in rupees, not percent.",
+      "You divided by 680; discount % is on the marked price."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "An article bought for ₹450 is sold at a loss of 12%. What is the selling price?",
+     "o": [
+      "₹396",
+      "₹504",
+      "₹438",
+      "₹54"
+     ],
+     "a": 0,
+     "e": "Loss = 12% of 450 = ₹54. SP = 450 − 54 = ₹396.",
+     "t": "Profit and loss",
+     "ml": "Loss 54. SP = 450 − 54 = ₹396.",
+     "w": [
+      "",
+      "₹504 is a 12% gain.",
+      "₹438 takes off only ₹12.",
+      "₹54 is the loss, not the selling price."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "A shop marks goods 25% above cost price and gives a 10% discount. What is the profit percent?",
+     "o": [
+      "12.5%",
+      "15%",
+      "35%",
+      "10%"
+     ],
+     "a": 0,
+     "e": "Let CP = 100. MP = 125. SP = 125 × 0.9 = 112.5. Profit = 12.5%.",
+     "t": "Discount",
+     "ml": "CP 100 → MP 125 → SP 112.5. Profit 12.5%.",
+     "w": [
+      "",
+      "15% just subtracts 10 from 25.",
+      "35% adds them.",
+      "10% is the discount, not the profit."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "A man buys 10 apples for ₹50 and sells 8 apples for ₹56. What is his profit percent?",
+     "o": [
+      "40%",
+      "12%",
+      "6%",
+      "20%"
+     ],
+     "a": 0,
+     "e": "CP of 1 apple = ₹5. SP of 1 apple = 56 ÷ 8 = ₹7. Profit = 2 ÷ 5 × 100 = 40%.",
+     "t": "Profit and loss",
+     "ml": "1 apple: CP 5, SP 7. Profit 40%.",
+     "w": [
+      "",
+      "12% is not right.",
+      "₹6 is not the profit per apple.",
+      "20% is not right."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Introducing a woman, Arun says, 'She is the wife of my father's only son.' How is the woman related to Arun?",
+     "o": [
+      "Wife",
+      "Mother",
+      "Sister",
+      "Daughter-in-law"
+     ],
+     "a": 0,
+     "e": "His father's only son is Arun himself. So the woman is Arun's wife.",
+     "t": "Blood relation",
+     "ml": "Father-ന്റെ ഏക മകൻ = Arun തന്നെ. അതിനാൽ wife.",
+     "w": [
+      "",
+      "The mother would be the father's wife.",
+      "A sister is not the son's wife.",
+      "Daughter-in-law would be his son's wife."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "P is the brother of Q. R is the father of P. S is the sister of R. How is S related to Q?",
+     "o": [
+      "Aunt",
+      "Mother",
+      "Sister",
+      "Grandmother"
+     ],
+     "a": 0,
+     "e": "R is the father of P and Q. S is R's sister, so S is Q's aunt (father's sister).",
+     "t": "Blood relation",
+     "ml": "S = അച്ഛന്റെ സഹോദരി = aunt.",
+     "w": [
+      "",
+      "The mother would be R's wife.",
+      "S is the father's sister, not Q's sister.",
+      "Grandmother is one level too high."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "X's father is Y's son. Y has only one child. How is X related to Y?",
+     "o": [
+      "Grandchild",
+      "Son",
+      "Brother",
+      "Nephew"
+     ],
+     "a": 0,
+     "e": "Y's only child is X's father, so X is Y's grandchild.",
+     "t": "Blood relation",
+     "ml": "Y-യുടെ മകൻ = X-ന്റെ അച്ഛൻ. X = Y-യുടെ grandchild.",
+     "w": [
+      "",
+      "X's father is the son, not X.",
+      "Brother is not right.",
+      "Nephew is not right; Y has only one child."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Sita walks 10 m south, turns left and walks 6 m, then turns left again and walks 10 m. In which direction is she from the start?",
+     "o": [
+      "East",
+      "West",
+      "North",
+      "South"
+     ],
+     "a": 0,
+     "e": "South 10 → left is East 6 → left is North 10. She is 6 m east of the start.",
+     "t": "Direction",
+     "ml": "South → East → North. Start-ൽ നിന്ന് 6 m East.",
+     "w": [
+      "",
+      "Turning left from south faces east, not west.",
+      "She came back north to the same level, so not north.",
+      "She came back up, so not south."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "If south-east becomes north, north-east becomes west, and so on, what will west become?",
+     "o": [
+      "South-east",
+      "North-west",
+      "South",
+      "North-east"
+     ],
+     "a": 0,
+     "e": "South-east → north is a turn of 135° anticlockwise. West turned 135° anticlockwise is south-east.",
+     "t": "Direction",
+     "ml": "എല്ലാ ദിശയും 135° anticlockwise. West → South-east.",
+     "w": [
+      "",
+      "North-west is the wrong way round.",
+      "South is only a 90° turn.",
+      "North-east is not right."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the correct sentence about working at one place for five years.",
+     "o": [
+      "He has been working here for five years.",
+      "He is working here for five years.",
+      "He work here since five years.",
+      "He has working here for five years."
+     ],
+     "a": 0,
+     "e": "With 'for five years' up to now, use the present perfect continuous: has been working.",
+     "t": "Verbs",
+     "ml": "for + period → has been working.",
+     "w": [
+      "",
+      "Present continuous does not go with 'for five years' up to now.",
+      "'Work' needs -s, and 'since' does not go with a period.",
+      "'Has working' is missing 'been'."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Pick the past participle of 'begin'.",
+     "o": [
+      "begun",
+      "began",
+      "beginned",
+      "begins"
+     ],
+     "a": 0,
+     "e": "begin – began – begun. The past participle is 'begun'.",
+     "t": "Verbs",
+     "ml": "begin – began – begun.",
+     "w": [
+      "",
+      "'Began' is the simple past.",
+      "'Beginned' is not a word.",
+      "'Begins' is present tense."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the correct verb: The news ______ very good today.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have"
+     ],
+     "a": 0,
+     "e": "'News' is singular, so it takes 'is'.",
+     "t": "Verbs",
+     "ml": "News = singular → is.",
+     "w": [
+      "",
+      "'Are' is plural.",
+      "'Were' is plural and past.",
+      "'Have' is not the right verb here."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the word opposite in meaning to EXPAND.",
+     "o": [
+      "Shrink",
+      "Grow",
+      "Stretch",
+      "Spread"
+     ],
+     "a": 0,
+     "e": "Expand means become bigger; the opposite is shrink.",
+     "t": "Antonyms",
+     "ml": "Expand = വലുതാകുക. Opposite = Shrink.",
+     "w": [
+      "",
+      "Grow is a synonym.",
+      "Stretch is close in meaning.",
+      "Spread is close in meaning."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the word opposite in meaning to HUMBLE.",
+     "o": [
+      "Proud",
+      "Modest",
+      "Simple",
+      "Polite"
+     ],
+     "a": 0,
+     "e": "Humble means not proud; the opposite is proud.",
+     "t": "Antonyms",
+     "ml": "Humble = വിനയമുള്ള. Opposite = Proud.",
+     "w": [
+      "",
+      "Modest is a synonym.",
+      "Simple is close in meaning.",
+      "Polite is not the opposite."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who led the Revolt of 1857 in Lucknow?",
+     "o": [
+      "Begum Hazrat Mahal",
+      "Rani Lakshmibai",
+      "Kunwar Singh",
+      "Tantia Tope"
+     ],
+     "a": 0,
+     "e": "Begum Hazrat Mahal led the revolt in Lucknow (Awadh).",
+     "t": "History",
+     "ml": "Lucknow = Begum Hazrat Mahal.",
+     "w": [
+      "",
+      "Rani Lakshmibai led at Jhansi.",
+      "Kunwar Singh led in Bihar (Jagdishpur).",
+      "Tantia Tope fought around Kanpur and Gwalior."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who was the last Mughal emperor, sent to Rangoon after 1857?",
+     "o": [
+      "Bahadur Shah Zafar",
+      "Akbar II",
+      "Shah Alam II",
+      "Aurangzeb"
+     ],
+     "a": 0,
+     "e": "Bahadur Shah Zafar was exiled to Rangoon (Yangon) and died there in 1862.",
+     "t": "History",
+     "ml": "Bahadur Shah Zafar, Rangoon.",
+     "w": [
+      "",
+      "Akbar II ruled before him.",
+      "Shah Alam II was earlier.",
+      "Aurangzeb died in 1707."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Revolt of 1857 started at Meerut. Which soldier is remembered for attacking officers at Barrackpore earlier, in March 1857?",
+     "o": [
+      "Mangal Pandey",
+      "Bakht Khan",
+      "Nana Sahib",
+      "Maulvi Ahmadullah"
+     ],
+     "a": 0,
+     "e": "Mangal Pandey attacked British officers at Barrackpore on 29 March 1857.",
+     "t": "History",
+     "ml": "Mangal Pandey, Barrackpore.",
+     "w": [
+      "",
+      "Bakht Khan led in Delhi.",
+      "Nana Sahib led at Kanpur.",
+      "Maulvi Ahmadullah led in Faizabad/Lucknow."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "After the Revolt of 1857, the rule of the East India Company ended by the:",
+     "o": [
+      "Government of India Act, 1858",
+      "Regulating Act, 1773",
+      "Charter Act, 1833",
+      "Pitt's India Act, 1784"
+     ],
+     "a": 0,
+     "e": "The Government of India Act, 1858 moved power from the Company to the British Crown.",
+     "t": "History",
+     "ml": "1858 Act: Company → Crown.",
+     "w": [
+      "",
+      "The Regulating Act was the first control over the Company.",
+      "The Charter Act 1833 made the Governor-General of India.",
+      "Pitt's India Act set up the Board of Control."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who wrote 'Hindu Patriot' and supported the Indigo cultivators' cause?",
+     "o": [
+      "Harish Chandra Mukherjee",
+      "Raja Ram Mohan Roy",
+      "Bal Gangadhar Tilak",
+      "Dinabandhu Mitra"
+     ],
+     "a": 0,
+     "e": "Harish Chandra Mukherjee edited 'Hindu Patriot' and backed the indigo farmers. Dinabandhu Mitra wrote the play 'Neel Darpan'.",
+     "t": "History",
+     "ml": "Hindu Patriot = Harish Chandra Mukherjee.",
+     "w": [
+      "",
+      "Ram Mohan Roy ran Sambad Kaumudi.",
+      "Tilak ran Kesari and Maratha.",
+      "Dinabandhu Mitra wrote Neel Darpan, a play."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "title": "Daily mock (this week's classes)",

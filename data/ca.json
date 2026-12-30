@@ -1,6 +1,311 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "days": [
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "cat": "Defence",
+     "title": "DRDO tests advanced Pinaka long-range guided rocket",
+     "text": "DRDO flight-tested an advanced Pinaka Long Range Guided Rocket on 29 December 2026 from the Integrated Test Range, Chandipur, Odisha. It reached its full range and hit the target, fired from an existing Pinaka launcher.",
+     "ml": "ഒഡീഷയിലെ ചാന്ദിപ്പൂരിൽ ഡിആർഡിഒ പിനാക ദീർഘദൂര റോക്കറ്റ് പരീക്ഷിച്ചു. ലക്ഷ്യം കൃത്യമായി തകർത്തു.",
+     "gk": "Pinaka is an Indian multi-barrel rocket launcher, named after Lord Shiva's bow. The rocket was designed by ARDE, Pune.",
+     "state": "Odisha"
+    },
+    {
+     "cat": "National",
+     "title": "Census 2027: house listing done in 35 States/UTs",
+     "text": "The house listing phase of Census 2027 is complete in 35 States and Union Territories, except Manipur. It is India's first digital census, with a budget of ₹11,718.24 crore and about 34 lakh enumerators and supervisors.",
+     "ml": "സെൻസസ് 2027: മണിപ്പൂർ ഒഴികെ 35 സംസ്ഥാനങ്ങളിൽ വീട് പട്ടിക പൂർത്തിയായി. ഇന്ത്യയിലെ ആദ്യ ഡിജിറ്റൽ സെൻസസ്.",
+     "gk": "It is the 16th census and the 8th since Independence, done under the Census Act, 1948. The last census was in 2011."
+    },
+    {
+     "cat": "Economy",
+     "title": "Rajya Sabha passes GI Amendment Bill, 2026",
+     "text": "The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026 on 29 December. A GI tag will now stay for good, with no 10-year renewal, and words like 'style' or 'type' cannot be used to copy a GI product.",
+     "ml": "ഭൗമസൂചിക (GI) ഭേദഗതി ബിൽ രാജ്യസഭ പാസാക്കി. ഇനി 10 വർഷം കൂടുമ്പോൾ പുതുക്കേണ്ട.",
+     "gk": "The GI Registry is in Chennai. India's first GI tag was Darjeeling Tea (2004–05). Kerala has GI tags like Aranmula Kannadi and Alleppey Coir."
+    },
+    {
+     "cat": "Sports",
+     "title": "Parliament passes National Anti-Doping (Amendment) Bill",
+     "text": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026 on 29 December. Coaches and suppliers who help athletes dope can get up to 10 years in jail and a ₹5 lakh fine in serious cases.",
+     "ml": "ഉത്തേജക മരുന്ന് നൽകുന്ന കോച്ചുമാർക്കും വിതരണക്കാർക്കും 10 വർഷം വരെ തടവ്. ദേശീയ ഉത്തേജക വിരുദ്ധ ഭേദഗതി ബിൽ പാസായി.",
+     "gk": "NADA (National Anti-Doping Agency) was set up in 2005. WADA (World Anti-Doping Agency) is headquartered in Montreal, Canada."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Sunil Kumar Singh is the new CBDT Chairman",
+     "text": "The Centre appointed Sunil Kumar Singh, a 1991-batch IRS officer, as Chairman of the Central Board of Direct Taxes (CBDT). He succeeds Ravi Agrawal.",
+     "ml": "സുനിൽ കുമാർ സിംഗ് പുതിയ CBDT ചെയർമാൻ.",
+     "gk": "CBDT was set up in 1964 under the Department of Revenue, Ministry of Finance. It handles income tax."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Pavan Kapoor takes charge as Foreign Secretary",
+     "text": "Senior diplomat Pavan Kapoor took charge as India's Foreign Secretary on 30 December 2026. He succeeds Vikram Misri and is a 1990-batch Indian Foreign Service officer.",
+     "ml": "പവൻ കപൂർ പുതിയ വിദേശകാര്യ സെക്രട്ടറി. വിക്രം മിസ്രിയുടെ പിൻഗാമി.",
+     "gk": "The Foreign Secretary is the top civil servant of the Ministry of External Affairs."
+    },
+    {
+     "cat": "States",
+     "title": "Rashtrapati Udyan opens in Dehradun",
+     "text": "President Droupadi Murmu opened the Rashtrapati Udyan at Rashtrapati Niketan, Dehradun, on 29 December 2026. The 132-acre park has nine theme gardens, a butterfly park and a Miyawaki forest. It opens to the public on 1 January 2027 with a ₹20 ticket.",
+     "ml": "ഡെറാഡൂണിൽ 132 ഏക്കറിലുള്ള രാഷ്ട്രപതി ഉദ്യാൻ രാഷ്ട്രപതി ഉദ്ഘാടനം ചെയ്തു. ജനുവരി 1 മുതൽ പൊതുജനങ്ങൾക്ക്.",
+     "gk": "Dehradun is the capital of Uttarakhand. The Miyawaki method grows a dense small forest quickly; it is named after Japanese botanist Akira Miyawaki.",
+     "state": "Uttarakhand"
+    },
+    {
+     "cat": "Defence",
+     "title": "Coast Guard patrol vessels Parakram and Prashast launched",
+     "text": "Parakram and Prashast, the first two of 14 Fast Patrol Vessels for the Indian Coast Guard, were launched at Mazagon Dock Shipbuilders, Mumbai, on 29 December 2026. Each is 55 m long and can go faster than 33 knots.",
+     "ml": "കോസ്റ്റ് ഗാർഡിനായി 14 അതിവേഗ പട്രോൾ കപ്പലുകളിൽ ആദ്യ രണ്ടെണ്ണം, പരാക്രം, പ്രശസ്ത്, മുംബൈയിൽ നീറ്റിലിറക്കി.",
+     "gk": "The Indian Coast Guard was set up on 1 February 1977 under the Ministry of Defence. Its headquarters is in New Delhi.",
+     "state": "Maharashtra"
+    },
+    {
+     "cat": "Reports",
+     "title": "Sikkim tops Scheduled Tribes Human Development Index",
+     "text": "In the Scheduled Tribes Human Development Index, Sikkim ranks first (0.89), Mizoram second (0.88) and Manipur third (0.87). Madhya Pradesh is lowest (0.66). The report was made by the Institute for Human Development for the Ministry of Tribal Affairs.",
+     "ml": "പട്ടികവർഗ മാനവ വികസന സൂചികയിൽ സിക്കിം ഒന്നാമത് (0.89). മധ്യപ്രദേശ് ഏറ്റവും താഴെ.",
+     "gk": "Scheduled Tribes are notified under Article 342 of the Constitution. Sikkim became a State on 16 May 1975.",
+     "state": "Sikkim"
+    },
+    {
+     "cat": "Science",
+     "title": "Gaganyaan: orbital module finishes environment tests",
+     "text": "ISRO finished environment tests on the Gaganyaan G1 orbital module on 27 December 2026 at the U R Rao Satellite Centre, Bengaluru. The module has more than 450 sensors. G1 is uncrewed and will carry the humanoid robot Vyommitra.",
+     "ml": "ഗഗൻയാൻ G1 ഓർബിറ്റൽ മൊഡ്യൂളിന്റെ പരിശോധനകൾ ബെംഗളൂരുവിൽ പൂർത്തിയായി. വ്യോമമിത്ര എന്ന റോബോട്ട് യാത്ര ചെയ്യും.",
+     "gk": "Vyommitra is a female-looking humanoid robot made by ISRO. The first crewed flight, H1, is planned by 2028."
+    },
+    {
+     "cat": "Economy",
+     "title": "Small exporters get more freight help under LIFT",
+     "text": "Under the LIFT scheme of the Export Promotion Mission, freight reimbursement for Micro and Small Enterprises has been raised from 30% to 40%. Medium enterprises stay at 30%. The limit is ₹20 lakh per exporter code in a year.",
+     "ml": "ചെറുകിട കയറ്റുമതിക്കാർക്ക് ചരക്കുകൂലിയുടെ 40% വരെ തിരികെ ലഭിക്കും (മുമ്പ് 30%).",
+     "gk": "The DGFT (Directorate General of Foreign Trade) runs the scheme. It works under the Ministry of Commerce and Industry."
+    },
+    {
+     "cat": "National",
+     "title": "Parliament passes Railways (Amendment) Bill, 2026",
+     "text": "Parliament has passed the Railways (Amendment) Bill, 2026, moved by Railway Minister Ashwini Vaishnaw. It gives rules for building, running and certifying new systems such as high-speed rail. The Commissioner of Railway Safety will certify bullet train projects.",
+     "ml": "റെയിൽവേ ഭേദഗതി ബിൽ പാർലമെന്റ് പാസാക്കി. ബുള്ളറ്റ് ട്രെയിൻ പദ്ധതികൾക്ക് റെയിൽവേ സുരക്ഷാ കമ്മീഷണർ അനുമതി നൽകും.",
+     "gk": "India's first bullet train project runs between Mumbai and Ahmedabad."
+    },
+    {
+     "cat": "National",
+     "title": "BIS standard to trace milk from farm",
+     "text": "The Bureau of Indian Standards (BIS) has brought in IS 20328:2026, a standard for a system to trace milk from the farm to the consumer.",
+     "ml": "പാൽ ഫാമിൽ നിന്ന് ഉപഭോക്താവിലേക്ക് എത്തുന്ന വഴി കണ്ടെത്താൻ BIS പുതിയ മാനദണ്ഡം IS 20328:2026 കൊണ്ടുവന്നു.",
+     "gk": "India is the world's largest milk producer. National Milk Day is 26 November, the birthday of Dr Verghese Kurien, born in Kozhikode, Kerala.",
+     "state": "Kerala"
+    },
+    {
+     "cat": "Sports",
+     "title": "World Rapid chess: Pranav beat Carlsen to the title; Lei Tingjie wins women's crown",
+     "text": "Pranav Venkatesh won the Open World Rapid title with 10/13 (7 wins, 6 draws), ahead of Magnus Carlsen (9.5). He was seeded 45th. Lei Tingjie of China won the women's World Rapid title.",
+     "ml": "ലോക റാപ്പിഡ് ചെസിൽ പ്രണവ് കാൾസനെ പിന്നിലാക്കി. വനിതാ കിരീടം ചൈനയുടെ ലെയ് ടിങ്ജിക്ക്.",
+     "gk": "FIDE was founded in 1924 in Paris and is now headquartered in Lausanne, Switzerland."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "From where did DRDO test the advanced Pinaka Long Range Guided Rocket on 29 December 2026?",
+     "o": [
+      "Chandipur, Odisha",
+      "Sriharikota, Andhra Pradesh",
+      "Pokhran, Rajasthan",
+      "Thumba, Kerala"
+     ],
+     "a": 0,
+     "e": "It was tested from the Integrated Test Range, Chandipur, Odisha.",
+     "t": "Current affairs",
+     "ml": "ചാന്ദിപ്പൂർ, ഒഡീഷ.",
+     "w": [
+      "",
+      "Sriharikota launches satellites.",
+      "Pokhran is a firing range but not this test.",
+      "Thumba is ISRO's sounding rocket station."
+     ]
+    },
+    {
+     "q": "Census 2027 will be India's:",
+     "o": [
+      "16th census",
+      "15th census",
+      "8th census",
+      "12th census"
+     ],
+     "a": 0,
+     "e": "It is the 16th census, and the 8th since Independence.",
+     "t": "Current affairs",
+     "ml": "16-ാമത്തെ സെൻസസ്.",
+     "w": [
+      "",
+      "The 15th was in 2011.",
+      "8th is the count since Independence only.",
+      "12th is not right."
+     ]
+    },
+    {
+     "q": "Where is India's Geographical Indications (GI) Registry?",
+     "o": [
+      "Chennai",
+      "Mumbai",
+      "New Delhi",
+      "Kolkata"
+     ],
+     "a": 0,
+     "e": "The GI Registry is in Chennai.",
+     "t": "Static GK",
+     "ml": "ചെന്നൈ.",
+     "w": [
+      "",
+      "Not Mumbai.",
+      "Not New Delhi.",
+      "Not Kolkata."
+     ]
+    },
+    {
+     "q": "Who is the new Chairman of the CBDT?",
+     "o": [
+      "Sunil Kumar Singh",
+      "Ravi Agrawal",
+      "Pavan Kapoor",
+      "Vikram Misri"
+     ],
+     "a": 0,
+     "e": "Sunil Kumar Singh succeeds Ravi Agrawal.",
+     "t": "Current affairs",
+     "ml": "സുനിൽ കുമാർ സിംഗ്.",
+     "w": [
+      "",
+      "Ravi Agrawal is the one he replaced.",
+      "Pavan Kapoor is the new Foreign Secretary.",
+      "Vikram Misri was the previous Foreign Secretary."
+     ]
+    },
+    {
+     "q": "Rashtrapati Udyan, opened on 29 December 2026, is in which city?",
+     "o": [
+      "Dehradun",
+      "Shimla",
+      "Hyderabad",
+      "Mussoorie"
+     ],
+     "a": 0,
+     "e": "It is at Rashtrapati Niketan, Dehradun, Uttarakhand.",
+     "t": "Current affairs",
+     "ml": "ഡെറാഡൂൺ.",
+     "w": [
+      "",
+      "Shimla has the President's Retreat at Mashobra.",
+      "Hyderabad has Rashtrapati Nilayam.",
+      "Not Mussoorie."
+     ]
+    },
+    {
+     "q": "Which State tops the Scheduled Tribes Human Development Index?",
+     "o": [
+      "Sikkim",
+      "Mizoram",
+      "Manipur",
+      "Madhya Pradesh"
+     ],
+     "a": 0,
+     "e": "Sikkim is first with 0.89; Madhya Pradesh is lowest.",
+     "t": "Current affairs",
+     "ml": "സിക്കിം.",
+     "w": [
+      "",
+      "Mizoram is second.",
+      "Manipur is third.",
+      "Madhya Pradesh is lowest."
+     ]
+    },
+    {
+     "q": "Parakram and Prashast, launched on 29 December 2026, are vessels of the:",
+     "o": [
+      "Indian Coast Guard",
+      "Indian Navy",
+      "Border Security Force",
+      "Indian Army"
+     ],
+     "a": 0,
+     "e": "They are Fast Patrol Vessels for the Indian Coast Guard, built by Mazagon Dock, Mumbai.",
+     "t": "Defence",
+     "ml": "കോസ്റ്റ് ഗാർഡ്.",
+     "w": [
+      "",
+      "Not the Navy.",
+      "Not the BSF.",
+      "Not the Army."
+     ]
+    },
+    {
+     "q": "Where is the World Anti-Doping Agency (WADA) headquartered?",
+     "o": [
+      "Montreal",
+      "Lausanne",
+      "Geneva",
+      "Paris"
+     ],
+     "a": 0,
+     "e": "WADA is in Montreal, Canada. India's NADA was set up in 2005.",
+     "t": "Static GK",
+     "ml": "മോൺട്രിയൽ, കാനഡ.",
+     "w": [
+      "",
+      "Lausanne has the IOC and FIDE.",
+      "Geneva has WHO.",
+      "Paris has UNESCO."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Testkart, Daily Current Affairs 30 December 2026",
+     "url": "https://testkart.in/current-affairs/daily/2026-12-30"
+    },
+    {
+     "name": "Bankers Adda, Daily Current Affairs 30 December 2026",
+     "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-30th-december-2026/"
+    },
+    {
+     "name": "Insights on India, Current Affairs 30 December 2026",
+     "url": "https://www.insightsonindia.com/2026/12/30/upsc-current-affairs-30-december-2026/"
+    }
+   ],
+   "episode": [
+    "ആനക്കുഴിയിലെ പ്രണയപരീക്ഷ. ഇന്നത്തെ പത്രം, ഡിസംബർ മുപ്പത്തിയൊന്ന്, ഈ വർഷത്തെ അവസാന ദിവസം.",
+    "രാവിലെ കവലയിൽ ചിന്നു ആദ്യം എത്തി. കൈയ്യിൽ ഇന്നലത്തെ മഫ്ലർ, നന്നായി മടക്കി. പക്ഷേ ഉണ്ണി വന്നപ്പോൾ അവൾ അത് തിരിച്ചു കൊടുത്തില്ല. പകരം സ്വന്തം കഴുത്തിൽ ഒന്നുകൂടി ചുറ്റി.",
+    "ഉണ്ണി ചോദിച്ചു. മഫ്ലർ? ചിന്നു: ഇന്ന് വർഷത്തിന്റെ അവസാന ദിവസം. നാളെ പുതിയ വർഷം. നാളെ തരാം. ഉണ്ണിക്ക് കാര്യം മനസ്സിലായി. നാളെയും കാണാനുള്ള കാരണം.",
+    "ബുള്ളറ്റിന്റെ ശബ്ദം. സാജന്റെ ബുള്ളറ്റ് വർക്ക്ഷോപ്പിൽ നിന്ന് തിരിച്ചെത്തി. ഇന്ന് മൂന്നാം ഗിയർ വരെ, സാജൻ അഭിമാനത്തോടെ പറഞ്ഞു.",
+    "ആദ്യ വാർത്ത. ഡി ആർ ഡി ഒ ഒഡീഷയിലെ ചാന്ദിപ്പൂരിൽ നിന്ന് പിനാക ദീർഘദൂര റോക്കറ്റ് പരീക്ഷിച്ചു. ലക്ഷ്യം കൃത്യം.",
+    "ചിന്നു: ചോദ്യം ഒന്ന്. പിനാക എന്ന പേര് എവിടെ നിന്ന്? ഉണ്ണി: ശിവന്റെ വില്ല്. സാജൻ: എന്റെ ബുള്ളറ്റിനും ഒരു പേര് വേണം. ചിന്നു: വർക്ക്ഷോപ്പ്. ഒന്ന്.",
+    "രണ്ടാം വാർത്ത. സെൻസസ് രണ്ടായിരത്തി ഇരുപത്തിയേഴ്. മണിപ്പൂർ ഒഴികെ മുപ്പത്തിയഞ്ച് സംസ്ഥാനങ്ങളിൽ വീട് പട്ടിക തീർന്നു. ഇന്ത്യയിലെ ആദ്യ ഡിജിറ്റൽ സെൻസസ്.",
+    "ചോദ്യം രണ്ട്. ഇത് എത്രാമത്തെ സെൻസസ്? ഉണ്ണി: പതിനാറാമത്. സ്വാതന്ത്ര്യത്തിന് ശേഷം എട്ടാമത്. സെൻസസ് നിയമം ആയിരത്തി തൊള്ളായിരത്തി നാൽപ്പത്തിയെട്ട്. രണ്ട്.",
+    "സാജൻ: സെൻസസുകാർ നമ്മുടെ വീട്ടിൽ വന്നാൽ ഉണ്ണിയുടെ വീട്ടിൽ എത്ര പേർ എന്ന് ചോദിക്കും. അടുത്ത സെൻസസിൽ ഒരാൾ കൂടും. ചിന്നു മുഖം തിരിച്ചു. പക്ഷേ ചിരി ഒളിപ്പിക്കാൻ കഴിഞ്ഞില്ല.",
+    "മൂന്നാം വാർത്ത. ഭൗമസൂചിക ഭേദഗതി ബിൽ രാജ്യസഭ പാസാക്കി. ജി ഐ ടാഗ് ഇനി സ്ഥിരം. പത്ത് വർഷം കൂടുമ്പോൾ പുതുക്കേണ്ട.",
+    "ചോദ്യം മൂന്ന്. ജി ഐ രജിസ്ട്രി എവിടെ? ഉണ്ണി: ചെന്നൈ. ആദ്യ ജി ഐ ടാഗ് ഡാർജിലിംഗ് ചായ. നമ്മുടെ ആറന്മുള കണ്ണാടിക്കും ആലപ്പുഴ കയറിനും ഉണ്ട്. ചിന്നു കഴുത്തിലെ കയർ മാല തൊട്ടു. ഇതിനും ജി ഐ ടാഗ് വേണം. മൂന്ന്.",
+    "നാലാം വാർത്ത. ഉത്തേജക മരുന്ന് നൽകുന്ന കോച്ചുമാർക്ക് പത്ത് വർഷം വരെ തടവ്. ദേശീയ ഉത്തേജക വിരുദ്ധ ഭേദഗതി ബിൽ പാർലമെന്റ് പാസാക്കി.",
+    "ചോദ്യം നാല്. വാഡയുടെ ആസ്ഥാനം? ഉണ്ണി: മോൺട്രിയൽ, കാനഡ. നാഡ രണ്ടായിരത്തി അഞ്ച്. നാല്.",
+    "അഞ്ചാം വാർത്ത, നിയമനങ്ങൾ. സുനിൽ കുമാർ സിംഗ് പുതിയ സി ബി ഡി ടി ചെയർമാൻ. പവൻ കപൂർ പുതിയ വിദേശകാര്യ സെക്രട്ടറി, വിക്രം മിസ്രിയുടെ പിൻഗാമി.",
+    "ചോദ്യം അഞ്ച്. സി ബി ഡി ടി എന്ന് തുടങ്ങി? ഉണ്ണി: ആയിരത്തി തൊള്ളായിരത്തി അറുപത്തിനാല്, ധനമന്ത്രാലയം. അഞ്ച്.",
+    "ആറാം വാർത്ത. ഡെറാഡൂണിൽ നൂറ്റിമുപ്പത്തിരണ്ട് ഏക്കറിൽ രാഷ്ട്രപതി ഉദ്യാൻ. ശലഭ ഉദ്യാനം, മിയാവാക്കി വനം. ജനുവരി ഒന്ന് മുതൽ ഇരുപത് രൂപ ടിക്കറ്റ്.",
+    "ചിന്നു പതുക്കെ പറഞ്ഞു. ഇരുപത് രൂപയ്ക്ക് ശലഭങ്ങളെ കാണാം. ഉണ്ണി: ഇവിടെ ഫ്രീ ആയി ഒരെണ്ണം ഉണ്ടല്ലോ. സാജൻ ബുള്ളറ്റ് നിർത്തി. ദൈവമേ, ഉണ്ണി കവിത പറയുന്നു. വർഷാവസാനം അത്ഭുതങ്ങൾ.",
+    "ഏഴാം വാർത്ത. കോസ്റ്റ് ഗാർഡിനായി പരാക്രം, പ്രശസ്ത് എന്ന രണ്ട് അതിവേഗ പട്രോൾ കപ്പലുകൾ മുംബൈയിലെ മസഗോൺ ഡോക്കിൽ നീറ്റിലിറക്കി. പതിനാലെണ്ണത്തിൽ ആദ്യ രണ്ടെണ്ണം.",
+    "ചോദ്യം ആറ്. കോസ്റ്റ് ഗാർഡ് രൂപീകരിച്ചത്? ഉണ്ണി: ആയിരത്തി തൊള്ളായിരത്തി എഴുപത്തിയേഴ് ഫെബ്രുവരി ഒന്ന്. ആറ്.",
+    "എട്ടാം വാർത്ത. പട്ടികവർഗ മാനവ വികസന സൂചികയിൽ സിക്കിം ഒന്നാമത്, പൂജ്യം ദശാംശം എട്ട് ഒമ്പത്. മിസോറാം, മണിപ്പൂർ പിന്നാലെ. മധ്യപ്രദേശ് ഏറ്റവും താഴെ.",
+    "ചോദ്യം ഏഴ്. പട്ടികവർഗ ആർട്ടിക്കിൾ? ഉണ്ണി: മുന്നൂറ്റി നാൽപ്പത്തിരണ്ട്. സിക്കിം സംസ്ഥാനമായത് ആയിരത്തി തൊള്ളായിരത്തി എഴുപത്തിയഞ്ച് മെയ് പതിനാറ്. ഏഴ്.",
+    "ഒമ്പതാം വാർത്ത. ഗഗൻയാൻ ജി വൺ ഓർബിറ്റൽ മൊഡ്യൂളിന്റെ പരിശോധനകൾ ബെംഗളൂരുവിൽ പൂർത്തിയായി. നാനൂറ്റി അമ്പതിലധികം സെൻസറുകൾ. വ്യോമമിത്ര എന്ന റോബോട്ട് ആദ്യം പോകും.",
+    "പിന്നെ കയറ്റുമതി. ചെറുകിട കയറ്റുമതിക്കാർക്ക് ചരക്കുകൂലിയുടെ നാൽപ്പത് ശതമാനം തിരികെ. റെയിൽവേ ഭേദഗതി ബിൽ പാർലമെന്റ് പാസാക്കി; ബുള്ളറ്റ് ട്രെയിനിന് റെയിൽവേ സുരക്ഷാ കമ്മീഷണറുടെ അനുമതി.",
+    "അവസാന വാർത്ത. പാൽ ഫാമിൽ നിന്ന് വീട്ടിൽ എത്തുന്ന വഴി കണ്ടെത്താൻ ബി ഐ എസ് പുതിയ മാനദണ്ഡം. ചോദ്യം എട്ട്. ദേശീയ ക്ഷീര ദിനം? ഉണ്ണി: നവംബർ ഇരുപത്തിയാറ്, വർഗീസ് കുര്യന്റെ ജന്മദിനം. അദ്ദേഹം ജനിച്ചത് നമ്മുടെ കോഴിക്കോട്. എട്ട്.",
+    "ടൗൺ എത്തി. ചിന്നു എണ്ണി. ഇന്നും എട്ടിൽ എട്ട്. രണ്ട് ദിവസം തുടർച്ചയായി. ഉണ്ണി പറഞ്ഞു. പരീക്ഷയ്ക്ക് ഇനി ഭയമില്ല. ചിന്നു പറഞ്ഞു. പരീക്ഷ ജയിച്ചാൽ മാത്രം പോരാ, ഞാൻ ചോദിക്കുന്ന ഒരു ചോദ്യത്തിനു കൂടി ഉത്തരം വേണം.",
+    "ഏത് ചോദ്യം? ചിന്നു ചിരിച്ചു. അത് പുതിയ വർഷത്തിൽ. ഇപ്പോൾ ഹാപ്പി ന്യൂ ഇയർ മുൻകൂട്ടി. സാജൻ ബുള്ളറ്റിൽ നിന്ന് വിളിച്ചുപറഞ്ഞു. ആ ചോദ്യത്തിന് ഉത്തരം ഞാൻ പറഞ്ഞു തരാം! രണ്ടുപേരും ഒരുമിച്ച് പറഞ്ഞു. വേണ്ട!",
+    "ഇന്നത്തെ പത്രം ഇവിടെ തീരുന്നു. ഓർക്കാൻ: പിനാക, ചാന്ദിപ്പൂർ. സെൻസസ് പതിനാറാമത്, ആദ്യ ഡിജിറ്റൽ. ജി ഐ രജിസ്ട്രി ചെന്നൈ. വാഡ മോൺട്രിയൽ. സി ബി ഡി ടി സുനിൽ കുമാർ സിംഗ്. വിദേശകാര്യ സെക്രട്ടറി പവൻ കപൂർ. രാഷ്ട്രപതി ഉദ്യാൻ ഡെറാഡൂൺ. പരാക്രം, പ്രശസ്ത്. സിക്കിം ഒന്നാമത്. നാളെ പുതിയ വർഷത്തിൽ കാണാം."
+   ]
+  },
   {
    "date": "2026-12-30",
    "items": [

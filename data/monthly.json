@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
    "month": "2026-12",
-   "name": "December 2026 (till 30 Dec)",
+   "name": "December 2026 (till 31 Dec)",
    "items": [
     {
      "cat": "Polity",
@@ -261,6 +261,28 @@
      "text": "India's Index of Industrial Production (IIP) grew 2.8% in November 2026 over a year ago. Manufacturing grew 2.8% and electricity 9.8%, but mining fell 4.7%.",
      "ml": "നവംബറിൽ വ്യവസായ ഉൽപ്പാദന സൂചിക 2.8 ശതമാനം വളർന്നു. വൈദ്യുതി 9.8 ശതമാനം, ഖനനം 4.7 ശതമാനം കുറഞ്ഞു.",
      "gk": "The IIP is released every month by the National Statistics Office (NSO), Ministry of Statistics and Programme Implementation."
+    },
+    {
+     "cat": "Defence",
+     "title": "DRDO tests advanced Pinaka long-range guided rocket",
+     "text": "DRDO flight-tested an advanced Pinaka Long Range Guided Rocket on 29 December 2026 from the Integrated Test Range, Chandipur, Odisha. It reached its full range and hit the target, fired from an existing Pinaka launcher.",
+     "ml": "ഒഡീഷയിലെ ചാന്ദിപ്പൂരിൽ ഡിആർഡിഒ പിനാക ദീർഘദൂര റോക്കറ്റ് പരീക്ഷിച്ചു. ലക്ഷ്യം കൃത്യമായി തകർത്തു.",
+     "gk": "Pinaka is an Indian multi-barrel rocket launcher, named after Lord Shiva's bow. The rocket was designed by ARDE, Pune.",
+     "state": "Odisha"
+    },
+    {
+     "cat": "Economy",
+     "title": "Small exporters get more freight help under LIFT",
+     "text": "Under the LIFT scheme of the Export Promotion Mission, freight reimbursement for Micro and Small Enterprises has been raised from 30% to 40%. Medium enterprises stay at 30%. The limit is ₹20 lakh per exporter code in a year.",
+     "ml": "ചെറുകിട കയറ്റുമതിക്കാർക്ക് ചരക്കുകൂലിയുടെ 40% വരെ തിരികെ ലഭിക്കും (മുമ്പ് 30%).",
+     "gk": "The DGFT (Directorate General of Foreign Trade) runs the scheme. It works under the Ministry of Commerce and Industry."
+    },
+    {
+     "cat": "Economy",
+     "title": "Rajya Sabha passes GI Amendment Bill, 2026",
+     "text": "The Rajya Sabha passed the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026 on 29 December. A GI tag will now stay for good, with no 10-year renewal, and words like 'style' or 'type' cannot be used to copy a GI product.",
+     "ml": "ഭൗമസൂചിക (GI) ഭേദഗതി ബിൽ രാജ്യസഭ പാസാക്കി. ഇനി 10 വർഷം കൂടുമ്പോൾ പുതുക്കേണ്ട.",
+     "gk": "The GI Registry is in Chennai. India's first GI tag was Darjeeling Tea (2004–05). Kerala has GI tags like Aranmula Kannadi and Alleppey Coir."
     }
    ],
    "quiz": [
@@ -5032,6 +5054,44 @@
       "Praggnanandhaa did not win this.",
       "Arjun Erigaisi did not win this."
      ]
+    },
+    {
+     "q": "From where did DRDO test the advanced Pinaka Long Range Guided Rocket on 29 December 2026?",
+     "o": [
+      "Chandipur, Odisha",
+      "Sriharikota, Andhra Pradesh",
+      "Pokhran, Rajasthan",
+      "Thumba, Kerala"
+     ],
+     "a": 0,
+     "e": "It was tested from the Integrated Test Range, Chandipur, Odisha.",
+     "t": "Current affairs",
+     "ml": "ചാന്ദിപ്പൂർ, ഒഡീഷ.",
+     "w": [
+      "",
+      "Sriharikota launches satellites.",
+      "Pokhran is a firing range but not this test.",
+      "Thumba is ISRO's sounding rocket station."
+     ]
+    },
+    {
+     "q": "Which State tops the Scheduled Tribes Human Development Index?",
+     "o": [
+      "Sikkim",
+      "Mizoram",
+      "Manipur",
+      "Madhya Pradesh"
+     ],
+     "a": 0,
+     "e": "Sikkim is first with 0.89; Madhya Pradesh is lowest.",
+     "t": "Current affairs",
+     "ml": "സിക്കിം.",
+     "w": [
+      "",
+      "Mizoram is second.",
+      "Manipur is third.",
+      "Madhya Pradesh is lowest."
+     ]
     }
    ],
    "sources": [
@@ -5178,6 +5238,14 @@
     {
      "name": "JKAD World, Daily Current Affairs 29th Dec 2026",
      "url": "https://jkadworld.com/next-exam/daily-current-affairs-29th-dec-2026/"
+    },
+    {
+     "name": "Testkart, Daily Current Affairs 30 December 2026",
+     "url": "https://testkart.in/current-affairs/daily/2026-12-30"
+    },
+    {
+     "name": "Bankers Adda, Daily Current Affairs 30 December 2026",
+     "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-30th-december-2026/"
     }
    ],
    "videos": [
