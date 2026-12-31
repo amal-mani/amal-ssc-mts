@@ -62,6 +62,21 @@ if lq:
     for k, v in lq.get('quizzes', {}).items():
         for i, q in enumerate(v): chk(q, f'lessonquiz {k} q{i}')
 for n in ('topics.json', 'updates.json', 'schedule.json', 'mocks.json'): load(n)
+kq = load('kpsc_pyq.json')
+if kq:
+    KP = kq.get('papers') or {}
+    for k, v in KP.items():
+        if not (v.get('date') and v.get('code') and str(v.get('qp', '')).startswith('https://') and str(v.get('key', '')).startswith('https://')): E.append(f'kpsc paper {k}: needs date, code, paper and key links')
+    seenk = set()
+    for q in kq.get('qs') or []:
+        w = f'kpsc {q.get("p")} {q.get("n")}'
+        if q.get('p') not in KP: E.append(w + ': unknown paper')
+        if (q.get('p'), q.get('n')) in seenk: E.append(w + ': repeated')
+        seenk.add((q.get('p'), q.get('n')))
+        o = q.get('o')
+        if not (isinstance(o, list) and len(o) == 4 and len(set(o)) == 4 and all(str(x).strip() for x in o)): E.append(w + ': needs 4 different options')
+        if q.get('a') not in (0, 1, 2, 3): E.append(w + ': bad answer index')
+        if not str(q.get('q', '')).strip(): E.append(w + ': empty question')
 pq = load('pyq.json')
 if pq:
     papers = pq.get('papers', {}); seenq = set()
