@@ -1890,6 +1890,27 @@
    "subject": "Mock",
    "title": "MTS Mock 10",
    "falconDay": 100
+  },
+  {
+   "date": "2027-01-11",
+   "id": "Extra25",
+   "subject": "Extra",
+   "title": "India's plans and goals 1947 to 2047: Five Year Plans, NITI Aayog, Viksit Bharat @2047",
+   "falconDay": "0"
+  },
+  {
+   "date": "2027-01-16",
+   "id": "Extra26",
+   "subject": "Extra",
+   "title": "Central ministries: what each one does and which schemes it runs",
+   "falconDay": "0"
+  },
+  {
+   "date": "2027-01-22",
+   "id": "Extra27",
+   "subject": "Extra",
+   "title": "Laws for daily life: rights on arrest, FIR, RTI, consumer complaints, wages and workplace rights",
+   "falconDay": "0"
   }
  ]
 }
