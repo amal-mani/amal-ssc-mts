@@ -90,6 +90,19 @@ if pq:
         seenq.add(k)
     for k, v in papers.items():
         if not (v.get('date') and v.get('slot') and (str(v.get('src', '')).startswith('https://') or v.get('own'))): E.append(f'pyq paper {k}: needs date, slot and source link')
+cq = load('chsl_pyq.json')
+if cq:
+    papers = cq.get('papers', {}); seenq = set()
+    sch = load('schedule.json') or {}; lids = {l.get('id') for l in sch.get('lessons', [])}
+    for q in cq.get('qs', []):
+        w = f'chsl {q.get("p")} {q.get("n")}'; chk(q, w, True)
+        if q.get('p') not in papers: E.append(f'{w}: paper not listed')
+        if any(x not in lids for x in q.get('l', [])): E.append(f'{w}: class id not in schedule: {q.get("l")}')
+        k = (q.get('p'), q.get('n'))
+        if k in seenq: E.append(f'{w}: duplicate')
+        seenq.add(k)
+    for k, v in papers.items():
+        if not (v.get('date') and str(v.get('src', '')).startswith('https://')): E.append(f'chsl paper {k}: needs date and source link')
 im = load('indiamap.json')
 if im:
     S = im.get('states', {}); cells = set()

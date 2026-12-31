@@ -2714,6 +2714,18 @@ getData('pyq.json').then(r=>r.json()).then(d=>{PYQP=(d&&d.papers)||{};
   PYQ=((d&&d.qs)||[]).filter(q=>q&&Array.isArray(q.o)&&q.o.length===4&&Array.isArray(q.l)&&q.l.length).map(q=>{const p=PYQP[q.p]||{};const src=`SSC MTS ${String(p.date||'').slice(0,4)} · ${pyqDate(p.date)} · ${p.slot||''} shift · ${q.n}`;
     return{id:'pyq-'+q.p+'-'+String(q.n).replace(/\s+/g,''),s:String(q.s),pyq:q.l.map(String),src,short:!!q.short,q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||'')+' (Real question: '+src+'.'+(q.short?' Long question shortened; options as in the paper.':'')+')'}});
   try{drawAudio()}catch(e){}try{drawPX()}catch(e){}}).catch(()=>{});
+/* ---------- Real SSC CHSL Tier-1 questions (chsl_pyq.json): extra practice, same 4 subjects as MTS but harder ---------- */
+let CHQ=[],CHP={};
+function drawCH(){const host=$('pyqMap');if(!host)return;let el=$('chBox');if(!el){el=document.createElement('div');el.id='chBox';host.parentNode.insertBefore(el,host.nextSibling)}
+  if(!CHQ.length){el.innerHTML='';return}
+  const yrs=[...new Set(Object.values(CHP).map(p=>String(p.date||'').slice(0,4)).filter(Boolean))].sort().join(', ');
+  const sub=['GA','English','Quant','Reasoning'].map(x=>[x,CHQ.filter(q=>q.s===x).length]).filter(x=>x[1]);
+  el.innerHTML=`<div class="panel" style="margin:20px 0;border-top:4px solid #7c3aed"><h2>Extra: past CHSL questions</h2><p class="small" style="margin-top:-6px">${CHQ.length} real questions from ${Object.keys(CHP).length} SSC CHSL papers (${yrs}). CHSL is a 12th-level exam with the same four subjects, a little harder than MTS. Good extra practice after your MTS work.</p><div class="chips" style="margin:0">${sub.map(([x,n])=>`<button class="chip" data-chs="${x}">${esc(SL(x))} (${n})</button>`).join('')}<button class="chip" data-chs="all">10 mixed</button></div></div>`}
+getData('chsl_pyq.json').then(r=>r.json()).then(d=>{CHP=(d&&d.papers)||{};
+  CHQ=((d&&d.qs)||[]).filter(q=>q&&Array.isArray(q.o)&&q.o.length===4&&CHP[q.p]).map(q=>{const p=CHP[q.p];const src=`SSC CHSL ${String(p.date||'').slice(0,4)} · ${pyqDate(p.date)} · ${p.slot||''} shift · ${q.n}`;
+    return{id:'ch-'+q.p+'-'+String(q.n).replace(/\s+/g,''),s:String(q.s),pyq:(q.l||[]).map(String),src,q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||'')+' (Real question: '+src+'.)'}});
+  try{drawCH()}catch(e){}}).catch(()=>{});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-chs]');if(!t)return;e.preventDefault();const x=t.dataset.chs;const L=x==='all'?CHQ:CHQ.filter(q=>q.s===x);if(!L.length)return;goPractice();startQuiz(shuffle(L.slice()).slice(0,10),true,null)});
 /* ---------- Kerala PSC past papers (kpsc_pyq.json): official question booklets + final answer keys, 31 Dec 2026 ---------- */
 let KPP={},KPQ=[];
 function kpList(pid){return KPQ.filter(q=>q.kp===pid)}
@@ -2765,7 +2777,7 @@ function drawPX(){const el=$('pyqMap');if(!el)return;let h='';
       ${mapMode==='quiz'?`<div class="chips" style="margin:0"><button class="chip" data-mkind="all" aria-pressed="${mapKind==='all'}">All</button>${Object.keys(MK).map(k=>`<button class="chip" data-mkind="${k}" aria-pressed="${mapKind===k}">${MK[k][0]}</button>`).join('')}</div>`:''}${body}</div>`}
   el.innerHTML=h}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-pyq],[data-pxs],[data-pxl],[data-mst],[data-mmode],[data-mkind],[data-mnext]');if(!t)return;
-  if(t.dataset.pyq){e.preventDefault();startPYQ(pyqFor(t.dataset.pyq),true);return}
+  if(t.dataset.pyq){e.preventDefault();startPYQ(shuffle(pyqFor(t.dataset.pyq).slice()).slice(0,20),true);return}
   if(t.dataset.pxl){e.preventDefault();startPYQ(pyqFor(t.dataset.pxl),false);return}
   if(t.dataset.pxs){const s=t.dataset.pxs;startPYQ(s==='all'?PYQ:PYQ.filter(q=>q.s===s),false);return}
   if(!IMAP)return;
