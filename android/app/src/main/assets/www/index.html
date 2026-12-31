@@ -2739,9 +2739,13 @@ getData('indiamap.json').then(r=>r.json()).then(d=>{if(d&&d.states&&Array.isArra
 const MK={park:['National parks','national park'],dam:['Dams','dam'],river:['Rivers','river'],lake:['Lakes','lake'],capital:['Capitals','capital']};
 function mapAsk(p){return p.k==='river'?`Where does it rise? <b>${esc(p.n)}</b> (river)`:p.k==='capital'?`Whose capital is it? <b>${esc(p.n)}</b>`:`Where is it? <b>${esc(p.n)}</b> (${MK[p.k][1]})`}
 function mapNext(){const P=IMAP.places.filter(p=>mapKind==='all'||p.k===mapKind);const F=P.filter(p=>!mapLast.includes(p.n));const L=F.length?F:P;mapQ=L[Math.floor(Math.random()*L.length)];mapLast=[mapQ.n].concat(mapLast).slice(0,15);mapAns=null}
+/* topics SSC asked most in the Feb 2026 MTS papers (from pyq.json class links) */
+function pxTop(){const R=PYQ.filter(q=>/^SSC MTS 2026/.test(q.src));if(!R.length)return'';const c={};R.forEach(q=>{const id=q.pyq[0];c[id]=(c[id]||0)+1});
+  const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,14);
+  return `<p style="margin:16px 0 4px;font-weight:700;font-size:1.05rem">What SSC asked in Feb 2026</p><p class="small" style="margin:0 0 6px">From ${R.length} real questions of the Feb 2026 shifts. Tap a class for 10 of its real questions.</p><div class="chips" style="margin:0">${top.map(([id,n])=>`<button class="chip" data-pxl="${esc(id)}">${esc(((findL(id)||{}).title)||id)} (${n})</button>`).join('')}</div>`}
 function drawPX(){const el=$('pyqMap');if(!el)return;let h='';
   if(PYQ.length){const np=Object.keys(PYQP).length;const sub=['GA','English','Quant','Reasoning'].map(s=>[s,PYQ.filter(q=>q.s===s).length]).filter(x=>x[1]);
-    h+=`<div class="panel" style="margin-bottom:20px;border-top:4px solid #1d4ed8"><h2>Past MTS questions</h2><p class="small" style="margin-top:-6px">${PYQ.length} real questions from ${np} papers of SSC MTS ${[...new Set(Object.values(PYQP).map(p=>String(p.date||'').slice(0,4)).filter(Boolean))].sort().join(' and ')}. Each class that has some also shows a 📝 button in Audio Schedule.</p><div class="chips" style="margin:0">${sub.map(([s,n])=>`<button class="chip" data-pxs="${s}">${esc(SL(s))} (${n})</button>`).join('')}<button class="chip" data-pxs="all">10 mixed</button></div></div>`}
+    h+=`<div class="panel" style="margin-bottom:20px;border-top:4px solid #1d4ed8"><h2>Past MTS questions</h2><p class="small" style="margin-top:-6px">${PYQ.length} real questions from ${np} papers of SSC MTS ${[...new Set(Object.values(PYQP).map(p=>String(p.date||'').slice(0,4)).filter(Boolean))].sort().join(', ')}. Each class that has some also shows a 📝 button in Audio Schedule.</p><div class="chips" style="margin:0">${sub.map(([s,n])=>`<button class="chip" data-pxs="${s}">${esc(SL(s))} (${n})</button>`).join('')}<button class="chip" data-pxs="all">10 mixed</button></div>${pxTop()}</div>`}
   if(IMAP){const P=IMAP.places,cnt=k=>P.filter(p=>p.k===k).length,S=IMAP.states;
     if(mapMode==='quiz'&&(!mapQ||(mapKind!=='all'&&mapQ.k!==mapKind)))mapNext();
     const cols=Math.max(...Object.values(S).map(v=>v.x))+1,rows=Math.max(...Object.values(S).map(v=>v.y))+1;
@@ -2760,8 +2764,9 @@ function drawPX(){const el=$('pyqMap');if(!el)return;let h='';
       <div class="chips" style="margin:0 0 6px"><button class="chip" data-mmode="quiz" aria-pressed="${mapMode==='quiz'}">Quiz me</button><button class="chip" data-mmode="learn" aria-pressed="${mapMode==='learn'}">Learn by state</button></div>
       ${mapMode==='quiz'?`<div class="chips" style="margin:0"><button class="chip" data-mkind="all" aria-pressed="${mapKind==='all'}">All</button>${Object.keys(MK).map(k=>`<button class="chip" data-mkind="${k}" aria-pressed="${mapKind===k}">${MK[k][0]}</button>`).join('')}</div>`:''}${body}</div>`}
   el.innerHTML=h}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-pyq],[data-pxs],[data-mst],[data-mmode],[data-mkind],[data-mnext]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-pyq],[data-pxs],[data-pxl],[data-mst],[data-mmode],[data-mkind],[data-mnext]');if(!t)return;
   if(t.dataset.pyq){e.preventDefault();startPYQ(pyqFor(t.dataset.pyq),true);return}
+  if(t.dataset.pxl){e.preventDefault();startPYQ(pyqFor(t.dataset.pxl),false);return}
   if(t.dataset.pxs){const s=t.dataset.pxs;startPYQ(s==='all'?PYQ:PYQ.filter(q=>q.s===s),false);return}
   if(!IMAP)return;
   if(t.dataset.mmode){mapMode=t.dataset.mmode;drawPX();return}
