@@ -935,6 +935,10 @@ show();
 
 /* practice */
 let pick='Mixed',set=[],qi=0,score={c:0,w:0,sk:0},answered=false,qctx=null;
+/* reading comprehension: question first, then the passage (read the question, then look for the answer) */
+function qHtml(q){const m=/^Read the passage[^\n]*\n\n([\s\S]+)\n\nQ: ([\s\S]+)$/.exec(String(q.q));
+  if(!m)return `<p class="qtext">${esc(q.q)}</p>`;
+  return `<p class="qtext"><b>Question first:</b> ${esc(m[2])}</p><p class="small" style="margin:6px 0 2px">Now find the answer in the passage:</p><p class="qtext" style="border-left:4px solid var(--line);padding-left:10px">${esc(m[1])}</p>`}
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 $('secs').innerHTML=['Mixed'].concat(SECS).map(s=>`<button class="chip" data-s="${s}" aria-pressed="${s===pick}">${SL(s)}</button>`).join('');
 $('secs').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{pick=b.dataset.s;$('secs').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));startQuiz()});
@@ -947,7 +951,7 @@ function drawQ(){
   if(qi>=set.length)return drawEnd();
   studyMark(1);answered=false;const q=set[qi];
   $('quiz').innerHTML=`<div class="qtop"><span>Question ${qi+1} of ${set.length} · ${SL(q.s)}</span><span class="row" style="gap:6px"><button class="speak" id="autoRd" aria-pressed="${!!(st.rd&&st.rd.listen)}">🎧 Auto read: ${st.rd&&st.rd.listen?'on':'off'}</button><button class="speak" id="say">🔊 Read</button></span></div>
-  <p class="qtext">${esc(q.q)}</p>${q.img?`<div class="qimg">${q.img}</div>`:''}
+  ${qHtml(q)}${q.img?`<div class="qimg">${q.img}</div>`:''}
   <div class="opts">${q.o.map((o,i)=>`<button class="opt" data-i="${i}"><span class="b">${'ABCD'[i]}</span><span>${q&&q.oh?o:esc(o)}</span></button>`).join('')}</div>
   <div id="after"></div>
   <div class="row" style="justify-content:flex-start;margin-top:16px"><button class="btn ghost" id="skip">I don't know, skip</button></div>`;
@@ -1309,6 +1313,7 @@ const _refreshAll=refreshAll;refreshAll=function(){Object.keys(st.course).forEac
 function dmGo(){const days=(typeof DM!=='undefined'&&DM&&DM.days)||[];const last=days[0];let qs=last?Q.filter(q=>q.mock===last.date):[];
   if(!qs.length)qs=fresh('Quant',5).concat(fresh('Reasoning',5),fresh('English',5),fresh('GA',5));
   {const ca=qs.filter(q=>q.s==='CA'),ot=qs.filter(q=>q.s!=='CA').slice(0,Math.max(0,8-ca.length)),R=['Quant','Reasoning','English','GA'].flatMap(s=>realPick(s,3));if(R.length)qs=ca.concat(ot,R).slice(0,Math.max(20,ca.length+ot.length))}
+  try{window.__dmReal=qs.filter(q=>q.real).length+'/'+qs.length}catch(e){}
   goPractice();startQuiz(qs,true,{dm:1})}
 try{const b=$('dmBtn');if(b)b.onclick=dmGo}catch(e){}
 setTimeout(()=>{try{const b=$('dmBtn');if(b&&b.disabled){b.disabled=false;$('dmInfo').textContent="Today's mock file did not load (check your internet). Tap Start for a 20-question mock from your question bank. It still counts as today's mock."}}catch(e){}},8000);
@@ -1526,7 +1531,7 @@ function fmDraw(){const b=$('simBox'),sess=fm.sessions[fm.si],ps=fm.parts.map((p
   const neg=sess===2;
   b.innerHTML=`<div class="simTop"><b>${esc(fm.title)}</b><span>${fm.kind==='full'?'Session '+sess+' of 2 · ':''}${neg?'+3 / −1':'+3 / no negative'}</span><span class="simT">⏱ <b id="simTime">--:--</b></span></div>
   <div class="simTabs">${ps.map(x=>`<button class="chip" data-sp="${x.i}" aria-pressed="${x.i===pi}">${esc(PNAME[x.p.s])}</button>`).join('')}</div>
-  <div class="simMain"><div class="simQ"><p class="small">Question ${qi2+1} of ${P.qs.length} · ${esc(PNAME[P.s])}</p><p class="qtext">${esc(q.q)}</p>${q.img?`<div class="qimg">${q.img}</div>`:''}
+  <div class="simMain"><div class="simQ"><p class="small">Question ${qi2+1} of ${P.qs.length} · ${esc(PNAME[P.s])}</p>${qHtml(q)}${q.img?`<div class="qimg">${q.img}</div>`:''}
    <div class="opts">${q.o.map((o,j)=>`<button class="opt${fm.ans[k]===j?' sel':''}" data-j="${j}"><span class="b">${'ABCD'[j]}</span><span>${q.oh?o:esc(o)}</span></button>`).join('')}</div>
    <div class="row" style="justify-content:flex-start;margin-top:14px"><button class="btn" id="smNext">Save &amp; next</button><button class="btn ghost" id="smMark">${fm.mark[k]?'Unmark':'Mark for review'} &amp; next</button><button class="btn ghost" id="smClr">Clear</button>
    <label class="gs"><input type="checkbox" id="smGuess" ${fm.guess[k]?'checked':''}> I'm guessing</label><button class="speak" id="smSay">🔊</button></div></div>
@@ -3219,7 +3224,7 @@ function calm(next,label,cycles){if(st.calmOff||navigator.webdriver){try{next&&n
   $('calmSkip').onclick=done;$('calmOff').onchange=e=>{st.calmOff=e.target.checked;save()};step()}
 try{const _gOF=openFocus;openFocus=function(){const a=arguments,self=this;calm(()=>_gOF.apply(self,a),'Calm start: your brain learns better when the body is calm')}}catch(e){}
 try{const _gFM=fmStart;fmStart=function(kind,subj){if(st.fmRun)return _gFM(kind,subj);calm(()=>_gFM(kind,subj),'Calm start before the test. Same breathing works in the exam hall.')}}catch(e){}
-try{const _gDM=dmGo;dmGo=function(){calm(_gDM,'Calm start before today\'s mock')};const db=$('dmBtn');if(db)db.onclick=dmGo}catch(e){}
+try{const _gDM=dmGo;window._gDMtest=_gDM;dmGo=function(){calm(_gDM,'Calm start before today\'s mock')};const db=$('dmBtn');if(db)db.onclick=dmGo}catch(e){}
 
 /* ---------- 7. "I'm stuck" button inside mocks ---------- */
 try{const _gFD=fmDraw;fmDraw=function(){_gFD.apply(this,arguments);try{const r=document.querySelector('#simBox .simQ .row');if(r&&!$('smStuck')){r.insertAdjacentHTML('beforeend','<button class="btn ghost" id="smStuck" type="button">😮‍💨 I\'m stuck</button>');

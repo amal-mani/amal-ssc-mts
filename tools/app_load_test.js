@@ -23,7 +23,7 @@ try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.query
  const lr=document.querySelector('#pyqMap [data-mmode=learn]');if(lr){lr.click();const k=document.querySelector('#pyqMap [data-mst=KL]');if(k){k.click();R.mapLearnKL=(document.querySelector('#pyqMap h3')||{}).textContent||''}}
  const px=document.querySelector('#pyqMap [data-pxs=GA]');if(px){px.click();R.pyqQuiz=!!document.querySelector('#quiz .qtop')&&/Real past question/.test(document.getElementById('quiz').textContent)}
  R.pyqBtns=document.querySelectorAll('#auDays [data-pyq]').length;
- {const m=buildMock('full');R.fmReal=m.parts.map(p=>p.s+':'+p.qs.filter(q=>q.real).length+'/'+p.qs.length).join(',');const qp=qqPack(40);R.qqReal=qp.filter(x=>/^pyq-/.test(x.id)).length+'/'+qp.length;const wd=SCHED.find(x=>x.items.some(i=>i.weekly));if(wd){const w=weeklyQs(wd.date);R.wkReal=w.filter(q=>q.real).length+'/'+w.length}}
+ {const m=buildMock('full');R.fmReal=m.parts.map(p=>p.s+':'+p.qs.filter(q=>q.real).length+'/'+p.qs.length).join(',');const qp=qqPack(40);try{const rq=rcQs(1)[0];R.rcFirst=!rq||/Question first/.test(qHtml(rq))}catch(e){R.rcFirst=String(e)}R.qqReal=qp.filter(x=>/^pyq-/.test(x.id)).length+'/'+qp.length;const wd=SCHED.find(x=>x.items.some(i=>i.weekly));if(wd){const w=weeklyQs(wd.date);R.wkReal=w.filter(q=>q.real).length+'/'+w.length}}
 }catch(e){R.pxErr=String(e)}
 // on a plan day, the day's first class must be open (not Locked) even for a fresh start: R.auFirst = id of first class + whether it can play
 {const f=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'))[0];if(f){R.auFirst=f.id;R.auFirstOpen=unlocked(f);R.auDayLocked=(SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'&&!unlocked(l)).map(l=>l.id)}
@@ -56,7 +56,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(!R){P.push(day+': app did not finish loading');continue}
   if(R.err)P.push(day+': '+R.err);if(R.weekErrors)P.push(day+': timetable error: '+R.schedErr);
   if(R.pxErr)P.push(day+': map or past questions error: '+R.pxErr);
-  if(!R.pyqN)P.push(day+': past MTS questions did not load');if(R.pyqN&&!/Quant:[1-9]/.test(R.fmReal||''))P.push(day+': full mock has no real SSC questions '+(R.fmReal||R.pxErr));if(R.pyqN&&!/^[1-9]/.test(R.qqReal||''))P.push(day+': pop-up quiz has no real SSC questions');if(!R.mapN||R.mapTiles<30)P.push(day+': India map did not draw');
+  if(!R.pyqN)P.push(day+': past MTS questions did not load');if(R.pyqN&&!/Quant:[1-9]/.test(R.fmReal||''))P.push(day+': full mock has no real SSC questions '+(R.fmReal||R.pxErr));if(R.rcFirst!==true)P.push(day+': reading comprehension does not show the question first '+R.rcFirst);if(R.pyqN&&!/^[1-9]/.test(R.qqReal||''))P.push(day+': pop-up quiz has no real SSC questions');if(!R.mapN||R.mapTiles<30)P.push(day+': India map did not draw');
   if(!R.mapAnswered)P.push(day+': India map quiz did not take an answer');if(R.mapLearnKL!=='Kerala')P.push(day+': India map learn mode did not show Kerala');
   if(!R.pyqQuiz)P.push(day+': past MTS questions quiz did not start');
   if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
