@@ -856,11 +856,12 @@ function drawTricks(){
 function refreshAll(){try{drawTricks()}catch(e){}try{drawPlan();drawCourse();drawSched();drawStats()}catch(e){}}
 function goPractice(){const b=document.querySelector('nav button[data-tab=practice]');if(b)b.click();setTimeout(()=>{try{$('quiz').scrollIntoView({block:'start'})}catch(e){}},30)}
 function startLessonTest(id){const l=findL(id);const qs=LQ[id];
-  if(qs&&qs.length){goPractice();startQuiz(shuffle(Q.filter(q=>q.lesson===id)).slice(0,5),true,{lesson:id})}
+  if(qs&&qs.length){goPractice();startQuiz(shuffle(Q.filter(q=>q.lesson===id)).slice(0,5).concat(realPick(null,3,[id])),true,{lesson:id})}
   else openScore(id,'test')}
 function weeklyQs(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)return[];
   const cur=[],prev=[];SCHED.slice(0,i).forEach((d,k)=>d.items.forEach(it=>{if(it.l&&LQ[it.l.id])(k>=i-6?cur:prev).push(...Q.filter(q=>q.lesson===it.l.id))}));
-  return shuffle(cur).slice(0,15).concat(shuffle(prev).slice(0,10))}
+  const ids=[];SCHED.slice(Math.max(0,i-6),i).forEach(d=>d.items.forEach(it=>{if(it.l)ids.push(it.l.id)}));
+  const R=realPick(null,10,ids);return R.concat(shuffle(cur).slice(0,15-Math.min(5,R.length)),shuffle(prev).slice(0,10-Math.max(0,R.length-5)))}
 function startWeekly(date){const qs=weeklyQs(date);if(!qs.length){openScore(null,'info','No lesson tests in this week yet. Do the week\'s lessons and their tests first.');return}
   goPractice();startQuiz(qs,true,{weekly:date})}
 function openWkOther(date){const box=$('scoreBox');$('sbTitle').textContent='Weekly test on your other device';
@@ -1307,6 +1308,7 @@ const _refreshAll=refreshAll;refreshAll=function(){Object.keys(st.course).forEac
 /* today's mock: always counts as done when finished; works even if the mock file has not loaded */
 function dmGo(){const days=(typeof DM!=='undefined'&&DM&&DM.days)||[];const last=days[0];let qs=last?Q.filter(q=>q.mock===last.date):[];
   if(!qs.length)qs=fresh('Quant',5).concat(fresh('Reasoning',5),fresh('English',5),fresh('GA',5));
+  {const ca=qs.filter(q=>q.s==='CA'),ot=qs.filter(q=>q.s!=='CA').slice(0,Math.max(0,8-ca.length)),R=['Quant','Reasoning','English','GA'].flatMap(s=>realPick(s,3));if(R.length)qs=ca.concat(ot,R).slice(0,Math.max(20,ca.length+ot.length))}
   goPractice();startQuiz(qs,true,{dm:1})}
 try{const b=$('dmBtn');if(b)b.onclick=dmGo}catch(e){}
 setTimeout(()=>{try{const b=$('dmBtn');if(b&&b.disabled){b.disabled=false;$('dmInfo').textContent="Today's mock file did not load (check your internet). Tap Start for a 20-question mock from your question bank. It still counts as today's mock."}}catch(e){}},8000);
@@ -1511,7 +1513,7 @@ const FULL=[{s:'Quant',sess:1,n:20},{s:'Reasoning',sess:1,n:20},{s:'GA',sess:2,n
 const PNAME={Quant:'Numerical & Mathematical Ability',Reasoning:'Reasoning & Problem Solving',GA:'General Awareness',English:'English Language',CA:'Current Affairs (last 6 months)'};
 let fm=null,fmTick=null;
 function buildMock(kind,subj){const parts=kind==='full'?FULL:kind==='s1'?FULL.slice(0,2):[{s:subj,sess:['GA','English','CA'].includes(subj)?2:1,n:['GA','English','CA'].includes(subj)?25:20}];
-  const P=parts.map(p=>({s:p.s,sess:p.sess,qs:((typeof bpSet==='function'&&bpSet(p.s))||fresh(p.s,p.n)).slice(0,p.n).map(q=>({id:q.id,s:q.s,t:topicOf(q),q:q.q,o:q.o,a:q.a,e:q.e,ml:q.ml,gen:q.gen,w:q.w||undefined,img:q.img||undefined,oh:q.oh||undefined}))}));
+  const P=parts.map(p=>({s:p.s,sess:p.sess,qs:shuffle(withReal(((typeof bpSet==='function'&&bpSet(p.s))||fresh(p.s,p.n)),p.s==='CA'?null:p.s,p.s==='CA'?0:Math.round(p.n*.7)).slice(0,p.n)).map(q=>({id:q.id,s:q.s,t:topicOf(q),q:q.q,o:q.o,a:q.a,e:q.e,ml:q.ml,gen:q.gen,w:q.w||undefined,img:q.img||undefined,oh:q.oh||undefined,real:q.real||undefined}))}));
   const sessions=[...new Set(P.map(p=>p.sess))],per=st.set.extra?60:45,mins=kind==='full'||kind==='s1'?per:Math.round(P[0].qs.length*(per/(P[0].sess===1?40:50)));
   return{kind,title:kind==='full'?'App full mock '+(st.fmHist.filter(r=>r.kind==='full').length+1):kind==='s1'?'Session 1 test '+(st.fmHist.filter(r=>r.kind==='s1').length+1):SL(subj)+' sectional mock',parts:P,sessions,si:0,mins,ans:{},mark:{},guess:{},vis:{},cur:{p:P.findIndex(p=>p.sess===sessions[0]),i:0},end:null,start:Date.now(),used:{}}}
 function fmStart(kind,subj){if(st.fmRun){fmResume();return}fm=buildMock(kind,subj);if(fm.parts.some(p=>!p.qs.length)){alert('Questions are still loading. Try again in a moment.');fm=null;return}st.fmRun=fm;fmSession();}
@@ -1655,7 +1657,8 @@ function freshFirst(list){const d=dupSet(),u=new Set();return list.filter(q=>!d.
 {const _dq=drawQ;drawQ=function(){const r=_dq.apply(this,arguments);try{if(set&&set[qi])markShown(set[qi])}catch(e){}return r}}
 {const _fd=fmDraw;fmDraw=function(){const r=_fd.apply(this,arguments);try{if(fm&&fm.parts[fm.cur.p])markShown(fm.parts[fm.cur.p].qs[fm.cur.i])}catch(e){}return r}}
 {const _wq=weeklyQs;weeklyQs=function(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)return[];const cur=[],prev=[];SCHED.slice(0,i).forEach((d,k)=>d.items.forEach(it=>{if(it.l&&LQ[it.l.id])(k>=i-6?cur:prev).push(...Q.filter(q=>q.lesson===it.l.id))}));
-  return freshFirst(cur).slice(0,15).concat(freshFirst(prev).slice(0,10))}}
+  const ids=[];SCHED.slice(Math.max(0,i-6),i).forEach(d=>d.items.forEach(it=>{if(it.l)ids.push(it.l.id)}));const R=realPick(null,10,ids);
+  return R.concat(freshFirst(cur).slice(0,15-Math.min(5,R.length)),freshFirst(prev).slice(0,10-Math.max(0,R.length-5)))}}
 {const _eq=evQs;evQs=function(day){return freshFirst(_eq(day))}}
 
 /* ---------- GA and English mix that changes from mock to mock (Amal, 23 Dec 2026): SSC keeps no fixed pattern ---------- */
@@ -2128,6 +2131,7 @@ function qqPack(n){n=n||40;const by={},seen=new Set();
   by.CA=ca.slice(0,30).concat(shuffle(ca.slice(30))).slice(0,n);
   for(const s of ['Quant','Reasoning','English']){let L=[];try{L=fresh(s,n)}catch(e){}by[s]=shuffle(L.filter(qqShort)).sort((a,b)=>seenN(a)-seenN(b))}
   by.GA=shuffle(Q.filter(q=>q.s==='GA'&&qqShort(q))).sort((a,b)=>seenN(a)-seenN(b));
+  for(const s of ['Quant','Reasoning','English','GA']){const R=realPick(s,n,null,qqShort);if(R.length)by[s]=R.concat(by[s]||[])}
   const out=[];for(let r=0;out.length<n&&r<n;r++)for(const s of QQ_SUBJ){const L=by[s]||[];while(L.length){const q=L.shift();if(!seen.has(q.q)){seen.add(q.q);out.push(qqItem(q));break}}if(out.length>=n)break}
   return out}
 function qqCfg(){const c=st.qq;return{on:!!c.on,from:c.from||'10:00',to:c.to||'17:00',every:+c.every||60,days:(c.days||[]).map(Number),sound:c.sound!==false}}
@@ -2709,6 +2713,12 @@ const auMin=l=>{const n=TOP.lessons[l.id];return n&&n.story?Math.max(1,Math.roun
 let PYQ=[],PYQP={},IMAP=null,mapMode='quiz',mapKind='all',mapQ=null,mapSel=null,mapAns=null,mapSc={c:0,n:0},mapLast=[];
 const pyqDate=s=>{if(!s)return'';const[y,m,d]=String(s).split('-');return +d+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y};
 const pyqFor=id=>PYQ.filter(q=>q.pyq.includes(id));
+/* real SSC MTS questions mixed into every mock: least-seen first, from given lessons when asked */
+function realPick(s,n,ids,ok){let P=[];try{P=PYQ}catch(e){return[]}if(!P.length||n<=0)return[];
+  let L=P.filter(q=>(!s||q.s===s)&&(!ids||q.pyq.some(x=>ids.includes(x)))&&(!ok||ok(q)));
+  L=shuffle(L.slice()).sort((a,b)=>{try{return seenN(a)-seenN(b)}catch(e){return 0}});
+  return L.slice(0,n).map(q=>{const r=shufO(Object.assign({},q));r.t=r.t||((findL(q.pyq[0])||{}).title)||undefined;r.real=1;return r})}
+function withReal(list,s,n,ids){const R=realPick(s,n,ids),k=new Set(R.map(q=>q.q));return R.concat((list||[]).filter(q=>!k.has(q.q)))}
 function startPYQ(list,keep){if(!list.length)return;const L=list.map(q=>Object.assign({},q,{t:q.t||((findL(q.pyq[0])||{}).title)||undefined}));goPractice();startQuiz(keep?L:shuffle(L).slice(0,10),true,null)}
 getData('pyq.json').then(r=>r.json()).then(d=>{PYQP=(d&&d.papers)||{};
   PYQ=((d&&d.qs)||[]).filter(q=>q&&Array.isArray(q.o)&&q.o.length===4&&Array.isArray(q.l)&&q.l.length).map(q=>{const p=PYQP[q.p]||{};const src=`SSC MTS ${String(p.date||'').slice(0,4)} · ${pyqDate(p.date)} · ${p.slot||''} shift · ${q.n}`;
@@ -2802,7 +2812,7 @@ function auRow(l,date){const n=TOP.lessons[l.id],has=!!(n&&n.story),h=st.heard[l
   if(l.t==='Mock')return `<li style="--c:${COL[l.t]}"><span class="t">Mock</span><span class="what">Compulsory weekly mock: ${esc(l.title)}<span class="how">Take the app's 90-question full mock (it unlocks the next classes), or do the Falcon mock in 90 minutes and enter your score.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-px="fm">Full mock</button>${act(l)}</span></li>`;
   const how=!unlocked(l)?lockNote(l):!has?'<span class="how">Audio story is being written. It will be here before this day.</span>':`<span class="how">${auMin(l)} min story${h?` · <b>Heard ${esc(fmtDate(h))} ✓</b>`:d?' · Passed ✓':TESTED.includes(l.t)?' · after listening, pass the evening test':' · plays to the end = passed'}</span>`;
   const btn=has&&unlocked(l)?`<button class="btn${d?' ghost':''}" style="padding:8px 14px" data-au="${l.id}">${d?'▶ Again':'▶ Play'}</button>`:`<span class="small" style="white-space:nowrap">${!unlocked(l)?'Locked':'Soon'}</span>`;
-  const np=unlocked(l)?pyqFor(l.id).length:0,pq=np?`<button class="btn ghost" style="padding:4px 10px;font-size:.8rem;margin-top:6px;display:block" data-pyq="${l.id}">📝 Past MTS questions (${np})</button>`:'';
+  const np=unlocked(l)?pyqFor(l.id).length:0,pq=np?`<button class="btn ghost" style="padding:4px 10px;font-size:.8rem;margin-top:6px;display:block" data-pyq="${l.id}">🔥 SSC asked ${np} real questions on this · practise</button>`:'';
   return `<li style="--c:${COL[l.t]}"><span class="t">${esc(TNAME[l.t])}</span><span class="what">${esc(l.title)}${how}${pq}</span>${btn}</li>`}
 /* Evening test: after a day's audio classes, one test made of the class tests of that day's classes (Amal, 15 Dec 2026) */
 function evIds(day){return day.items.filter(it=>it.l&&it.l.t!=='Mock'&&LQ[it.l.id]&&unlocked(it.l)).map(it=>it.l.id)}

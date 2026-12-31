@@ -23,6 +23,7 @@ try{R.pyqN=PYQ.length;R.mapN=IMAP?IMAP.places.length:0;R.mapTiles=document.query
  const lr=document.querySelector('#pyqMap [data-mmode=learn]');if(lr){lr.click();const k=document.querySelector('#pyqMap [data-mst=KL]');if(k){k.click();R.mapLearnKL=(document.querySelector('#pyqMap h3')||{}).textContent||''}}
  const px=document.querySelector('#pyqMap [data-pxs=GA]');if(px){px.click();R.pyqQuiz=!!document.querySelector('#quiz .qtop')&&/Real past question/.test(document.getElementById('quiz').textContent)}
  R.pyqBtns=document.querySelectorAll('#auDays [data-pyq]').length;
+ {const m=buildMock('full');R.fmReal=m.parts.map(p=>p.s+':'+p.qs.filter(q=>q.real).length+'/'+p.qs.length).join(',');const qp=qqPack(40);R.qqReal=qp.filter(x=>/^pyq-/.test(x.id)).length+'/'+qp.length;const wd=SCHED.find(x=>x.items.some(i=>i.weekly));if(wd){const w=weeklyQs(wd.date);R.wkReal=w.filter(q=>q.real).length+'/'+w.length}}
 }catch(e){R.pxErr=String(e)}
 // on a plan day, the day's first class must be open (not Locked) even for a fresh start: R.auFirst = id of first class + whether it can play
 {const f=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'))[0];if(f){R.auFirst=f.id;R.auFirstOpen=unlocked(f);R.auDayLocked=(SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l=>l&&l.t!=='Mock'&&!unlocked(l)).map(l=>l.id)}
@@ -55,7 +56,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(!R){P.push(day+': app did not finish loading');continue}
   if(R.err)P.push(day+': '+R.err);if(R.weekErrors)P.push(day+': timetable error: '+R.schedErr);
   if(R.pxErr)P.push(day+': map or past questions error: '+R.pxErr);
-  if(!R.pyqN)P.push(day+': past MTS questions did not load');if(!R.mapN||R.mapTiles<30)P.push(day+': India map did not draw');
+  if(!R.pyqN)P.push(day+': past MTS questions did not load');if(R.pyqN&&!/Quant:[1-9]/.test(R.fmReal||''))P.push(day+': full mock has no real SSC questions '+(R.fmReal||R.pxErr));if(R.pyqN&&!/^[1-9]/.test(R.qqReal||''))P.push(day+': pop-up quiz has no real SSC questions');if(!R.mapN||R.mapTiles<30)P.push(day+': India map did not draw');
   if(!R.mapAnswered)P.push(day+': India map quiz did not take an answer');if(R.mapLearnKL!=='Kerala')P.push(day+': India map learn mode did not show Kerala');
   if(!R.pyqQuiz)P.push(day+': past MTS questions quiz did not start');
   if(R.auWeekErrors)P.push(day+': Audio Schedule error: '+R.auErr);if(!R.auRows)P.push(day+': Audio Schedule shows no rows');
@@ -68,7 +69,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not marked right (heard; passed only for untested classes; 3 questions queued for tested ones)');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
   if(miss.length)P.push(day+': classes in schedule.json missing in the app: '+miss.join(','));
-  console.log(day,'today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| news rows',R.newsRows,'list',R.newsPlay,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.sm?'| study mark '+(R.studyOn?'on':'MISSING')+'/'+(R.studyOff?'off':'MISSING'):'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
+  console.log(day,'real:',R.fmReal,'qq',R.qqReal,'wk',R.wkReal,'| today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| news rows',R.newsRows,'list',R.newsPlay,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.sm?'| study mark '+(R.studyOn?'on':'MISSING')+'/'+(R.studyOff?'off':'MISSING'):'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
  const probe=JSON.parse(JSON.stringify(sched));const fresh=[...new Set(probe.lessons.map(l=>l.date))].sort().filter(d=>d>='2027-01-04'&&d<='2027-02-20'&&![0,4].includes(new Date(d+'T12:00:00').getDay()))
