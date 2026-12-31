@@ -72,8 +72,9 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   console.log(day,'real:',R.fmReal,'qq',R.qqReal,'wk',R.wkReal,'| today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| news rows',R.newsRows,'list',R.newsPlay,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.sm?'| study mark '+(R.studyOn?'on':'MISSING')+'/'+(R.studyOff?'off':'MISSING'):'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
- const probe=JSON.parse(JSON.stringify(sched));const fresh=[...new Set(probe.lessons.map(l=>l.date))].sort().filter(d=>d>='2027-01-04'&&d<='2027-02-20'&&![0,4].includes(new Date(d+'T12:00:00').getDay()))
-  .find(d=>probe.lessons.filter(l=>l.date===d).length<5);
+ const probe=JSON.parse(JSON.stringify(sched));const fdays=[...new Set(probe.lessons.map(l=>l.date))].sort().filter(d=>d>='2027-01-04'&&d<='2027-02-20'&&![0,4].includes(new Date(d+'T12:00:00').getDay()))
+  
+ let fresh=fdays.find(d=>probe.lessons.filter(l=>l.date===d).length<5);if(!fresh){/* timetable full: free the slot of the newest Extra class and add the test class there */const last=probe.lessons.filter(l=>/^Extra\d+$/.test(l.id)).sort((x,y)=>+y.id.slice(5)-+x.id.slice(5))[0];fresh=last.date;probe.lessons=probe.lessons.filter(l=>l!==last)}
  probe.lessons.push({date:fresh,id:'Extra'+n,subject:'Extra',title:'Test class added by the gap check',falconDay:0});
  const {R,errs}=await run(fresh,probe);
  if(!R||!R.extra.includes('Extra'+n)||!R.today.includes('Extra'+n))P.push('a class added only to schedule.json did not show up on '+fresh);
