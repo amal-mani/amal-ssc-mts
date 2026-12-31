@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "note": "Dates come from the official sites or from news pages that quote the official notice. Always read the official notice before you apply. Besides SSC, Railway and Kerala PSC, the app also tracks central bodies like CSIR and ISRO.",
  "items": [
+  {
+   "id": "kpsc-2026-12-30",
+   "body": "Kerala PSC",
+   "name": "Kerala PSC: 43 notifications (Gazette 30 Dec 2026)",
+   "level": "Different posts. Some need 10th or Plus Two, many need a degree. Check each post.",
+   "status": "open",
+   "start": "2026-12-30",
+   "end": "2027-02-03",
+   "endTime": "12 midnight",
+   "exam": "",
+   "text": "Kerala PSC has opened applications for the posts in the 30 December 2026 gazette. Last date is Wednesday 3 February 2027, up to 12 midnight. General posts near your level: Fire and Rescue Officer (Trainee), statewide (Cat. 266/2026), and Lascar Gr. II / Gate Keeper Gr. II in the Printing Department, district-wise (Cat. 276/2026 is Kottayam). Woman Police Constable posts are in this gazette too. Fire and Rescue Officer has a physical test after the written test. You apply through your One Time Registration (OTR) profile on the Thulasi site. Kerala PSC takes no fee.",
+   "who": "Read the tag next to each post. 'Open to all' posts are general recruitment. NCA and special posts are only for one community.",
+   "fee": "No fee",
+   "pwd": "Differently abled people are not eligible for Lascar Gr. II / Gate Keeper Gr. II (Printing) or for fire and police posts. The notice of each post says it.",
+   "posts": [
+    [
+     "266/2026",
+     "Fire and Rescue Officer (Trainee), statewide",
+     "Fire and Rescue Services",
+     "Open to all",
+     "en"
+    ],
+    [
+     "276/2026",
+     "Lascar Gr. II / Gate Keeper Gr. II (Kottayam)",
+     "Printing",
+     "Open to all",
+     "en"
+    ]
+   ],
+   "apply": "https://thulasi.psc.kerala.gov.in/thulasi/",
+   "notice": "https://www.keralapsc.gov.in/notifications",
+   "src": "https://thesupernotes.com/kerala-psc-notifications-latest/",
+   "lang": "Kerala PSC: general posts (clerk, attender, police) have each question in English and Malayalam side by side. Technical posts are usually English only. The exact medium is in the exam programme."
+  },
   {
    "id": "kpsc-2026-12-16",
    "body": "Kerala PSC",
