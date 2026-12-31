@@ -2,6 +2,26 @@
  "updated": "2026-12-31",
  "note": "Real Kerala PSC question papers, taken from the official question booklets (set A) on keralapsc.gov.in. Answers are from Kerala PSC's own final answer keys. Questions the PSC deleted are left out. The questions were in Malayalam; they are written here in simple English, except the Malayalam-language questions. Facts like 'present minister' were right on the exam date, not now.",
  "papers": {
+  "kp-pc-2026": {
+   "code": "58/2026",
+   "post": "Police Constable (Trainee), Armed Police Battalion / Woman Police Constable",
+   "dept": "Kerala Police",
+   "date": "2026-06-20",
+   "cat": "034/2025 etc.",
+   "qp": "https://www.keralapsc.gov.in/sites/default/files/2026-06/58-26-M%20%28Set-A%29.pdf",
+   "key": "https://www.keralapsc.gov.in/sites/default/files/2026-07/finalkey_malayalam_.pdf",
+   "n": 99
+  },
+  "kp-fr-2026": {
+   "code": "063/2026",
+   "post": "Fire and Rescue Officer (Trainee)",
+   "dept": "Kerala Fire and Rescue Services",
+   "date": "2026-07-04",
+   "cat": "",
+   "qp": "https://www.keralapsc.gov.in/sites/default/files/2026-07/63-2026-M.pdf",
+   "key": "https://www.keralapsc.gov.in/sites/default/files/2026-08/final_answer_key__malayalam.pdf",
+   "n": 92
+  },
   "kp-pc-2024": {
    "code": "066/2024",
    "post": "Police Constable (Trainee), Armed Police Battalion",
@@ -34,6 +54,2680 @@
   }
  },
  "qs": [
+  {
+   "n": 1,
+   "s": "GA",
+   "q": "Who started the 'Great Leap Forward' in China?",
+   "o": [
+    "Sun Yat-sen",
+    "Chiang Kai-shek",
+    "Mao Zedong",
+    "Deng Xiaoping"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 2,
+   "s": "GA",
+   "q": "Who painted 'The Relief of Lucknow', linked with the 1857 revolt?",
+   "o": [
+    "Thomas Jones Barker",
+    "Henry Lawrence",
+    "Joseph Noel Paton",
+    "Colin Campbell"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 3,
+   "s": "GA",
+   "q": "Which region of Kerala was under direct British rule?",
+   "o": [
+    "Kochi",
+    "Kollam",
+    "Travancore",
+    "Malabar"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 4,
+   "s": "GA",
+   "q": "Who drafted the Pakistan Resolution, linked with the partition of India?",
+   "o": [
+    "Muhammad Ali Jinnah",
+    "Sikandar Hayat Khan",
+    "Muhammad Iqbal",
+    "Rahmat Ali"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 5,
+   "s": "GA",
+   "q": "In which year was the Chinese Communist Party formed?",
+   "o": [
+    "1912",
+    "1911",
+    "1921",
+    "1913"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 6,
+   "s": "GA",
+   "q": "Where was India's tricolour placed that set a Guinness record as the world's largest tricolour flag?",
+   "o": [
+    "Gujarat",
+    "Lakshadweep",
+    "Andaman and Nicobar",
+    "Goa"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 7,
+   "s": "GA",
+   "q": "What is the aim of the Smart City Mission?",
+   "o": [
+    "A clean and sustainable environment",
+    "Information technology work",
+    "Coordinating international exports and imports",
+    "All of the above"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 8,
+   "s": "GA",
+   "q": "A crop grown in the kharif season in North India and the rabi season in South India:",
+   "o": [
+    "Mustard",
+    "Groundnut",
+    "Tur (pigeon pea)",
+    "Pulses"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 9,
+   "s": "GA",
+   "q": "What is the average density of the Earth's continental crust?",
+   "o": [
+    "2.7 g/cm³",
+    "3.0 g/cm³",
+    "3.4 g/cm³",
+    "5.0 g/cm³"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 10,
+   "s": "GA",
+   "q": "What type of plate boundary is the Indian plate boundary in the Himalayas?",
+   "o": [
+    "Ocean–continent convergence",
+    "Transform boundary",
+    "Divergent boundary",
+    "Continent–continent convergence"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 11,
+   "s": "GA",
+   "q": "Which of these is NOT an OPEC member?",
+   "o": [
+    "United States of America",
+    "Nigeria",
+    "Angola",
+    "Iran"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 12,
+   "s": "GA",
+   "q": "The words Akal, Trikal and Jalkal are linked with which natural disaster?",
+   "o": [
+    "Drought",
+    "Flood",
+    "Landslide",
+    "Earthquake"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 13,
+   "s": "GA",
+   "q": "The 1991 economic reforms were carried out as two kinds of policy. Which are they?\ni. Structural reform measures\nii. Stabilisation measures\niii. Labour reform measures\niv. Planning measures",
+   "o": [
+    "i, iii only",
+    "ii, iv only",
+    "i, ii only",
+    "i, ii, iii, iv (all)"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 14,
+   "s": "GA",
+   "q": "Which sentence about the Green Revolution is correct?",
+   "o": [
+    "Its first phase was from the mid-1950s to the mid-1960s",
+    "Its first phase was from the mid-1960s to the mid-1970s",
+    "Its first phase was from the mid-1970s to the mid-1980s",
+    "Its first phase was from the mid-1980s to the mid-1990s"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 15,
+   "s": "GA",
+   "q": "After Independence, Nehru and other leaders chose an economy for India. What was its main feature?",
+   "o": [
+    "Only the public sector mattered",
+    "Only the private sector mattered",
+    "Equal share for the public and private sectors",
+    "A strong public sector, with the private sector taking part"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 16,
+   "s": "GA",
+   "q": "Which were common features of India's Five-Year Plans?\ni. Economic growth, self-reliance\nii. Social justice, modernisation\niii. Industrialisation, commercialisation",
+   "o": [
+    "i, ii only",
+    "i, iii only",
+    "ii, iii only",
+    "i, ii, iii (all)"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 17,
+   "s": "GA",
+   "q": "Which women-centred anti-poverty scheme of Kerala is called 'the bank of poor women'?",
+   "o": [
+    "Sthreesakthi",
+    "Janasree",
+    "Kudumbashree",
+    "Mahila Samriddhi"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 18,
+   "s": "GA",
+   "q": "What were the aims of the note ban (demonetisation) of 8 November 2016?\ni. To control black money\nii. To fight corruption\niii. To fight terrorism",
+   "o": [
+    "i, ii only",
+    "i, iii only",
+    "ii, iii only",
+    "i, ii, iii (all)"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 19,
+   "s": "GA",
+   "q": "Indian Constitution Day is on:",
+   "o": [
+    "26 November",
+    "26 December",
+    "26 January",
+    "None of these"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 20,
+   "s": "GA",
+   "q": "i. The legislature controls the executive.\nii. The head of state has only nominal powers.\niii. The head of government is the Prime Minister.\niv. The President is both head of government and head of state.\nWhich of these is NOT part of the parliamentary system?",
+   "o": [
+    "i and ii",
+    "iii and i",
+    "iv only",
+    "i only"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 21,
+   "s": "GA",
+   "q": "The right to freedom of religion is in which Articles?",
+   "o": [
+    "Articles 19–22",
+    "Articles 25–28",
+    "Articles 23–24",
+    "Articles 29–30"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 22,
+   "s": "GA",
+   "q": "The 42nd Amendment (1976) added a new Part (IV-A) with Fundamental Duties in Article 51A. How many Fundamental Duties are there now?",
+   "o": [
+    "11",
+    "13",
+    "12",
+    "18"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 23,
+   "s": "GA",
+   "q": "What is the make-up of the Election Commission of India?",
+   "o": [
+    "Chief Election Commissioner and four other commissioners",
+    "Chief Election Commissioner and three other commissioners",
+    "Chief Election Commissioner and two other commissioners",
+    "Chief Election Commissioner and five other commissioners"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 24,
+   "s": "GA",
+   "q": "Which amendment is called the 'mini-Constitution'?",
+   "o": [
+    "42nd Amendment (1976)",
+    "44th Amendment (1978)",
+    "61st Amendment (1989)",
+    "None of these"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 25,
+   "s": "GA",
+   "q": "Which Part of the Indian Constitution deals with citizenship?",
+   "o": [
+    "Part 1",
+    "Part 2",
+    "Part 3",
+    "Part 4"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 26,
+   "s": "GA",
+   "q": "The ideas of liberty, equality and fraternity came into the Indian Constitution from:",
+   "o": [
+    "America",
+    "Britain",
+    "Germany",
+    "France"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 27,
+   "s": "GA",
+   "q": "Who became the youngest municipal chairperson in the local body elections of December 2025?",
+   "o": [
+    "Diya Binu Pulikkakandam",
+    "Nikhitha Joby",
+    "Sneha P.",
+    "Reshma Mariyam"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 28,
+   "s": "GA",
+   "q": "What is the duty (or duties) of the State Election Commission?\n1. Election of Lok Sabha members\n2. Election of Rajya Sabha members\n3. Election of Assembly members\n4. Election of members of Panchayati Raj bodies",
+   "o": [
+    "1 & 2",
+    "1 & 3",
+    "3",
+    "4"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 29,
+   "s": "GA",
+   "q": "Which constitutional amendment added the Fundamental Duties?",
+   "o": [
+    "44",
+    "42",
+    "50",
+    "52"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 30,
+   "s": "GA",
+   "q": "Which statement about the Governor is WRONG?",
+   "o": [
+    "The Governor's official home is the Lok Bhavan",
+    "The President of India appoints the Governor",
+    "The Prime Minister of India appoints the Governor",
+    "The Governor is the executive head of the state"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 31,
+   "s": "GA",
+   "q": "The 'Snehapoorvam' scheme of the Kerala Social Security Mission is meant to:",
+   "o": [
+    "Give aid to old couples",
+    "Give aid to widows",
+    "Give aid to people with hearing loss",
+    "Give aid to students who have lost one or both parents"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 32,
+   "s": "GA",
+   "q": "Which of these is an example of a lifestyle disease?\ni. Dementia ii. Acromegaly iii. Obesity iv. Addison's disease",
+   "o": [
+    "i & ii",
+    "iii",
+    "ii & iii",
+    "iv"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 33,
+   "s": "GA",
+   "q": "Which main elements help nerve impulses pass through a nerve cell?\ni. Sodium ii. Manganese iii. Potassium iv. Magnesium",
+   "o": [
+    "i & ii",
+    "ii & iii",
+    "i & iii",
+    "ii & iv"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 34,
+   "s": "GA",
+   "q": "True ribs are:\ni. pairs 1 to 7\nii. pairs 8 to 10\niii. pairs 11 to 12\niv. pairs 10 to 12",
+   "o": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 35,
+   "s": "GA",
+   "q": "Which is more correct about the yellow spot of the human eye?\ni. It has very few cone cells.\nii. It has many cone cells; rod cells are absent or few.\niii. It has many rod cells; cone cells are absent or few.\niv. It has many rod cells.",
+   "o": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 36,
+   "s": "GA",
+   "q": "What is called the 'lungs of the Earth'?\ni. The Himalayan region ii. The Alps iii. Coniferous forests iv. The Amazon rainforest",
+   "o": [
+    "i",
+    "ii",
+    "iii",
+    "iv"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 37,
+   "s": "GA",
+   "q": "The aid scheme for non-tribal sickle cell patients in Kerala is:\ni. Samaswasam scheme I ii. Samaswasam scheme II iii. Samaswasam scheme III iv. Samaswasam scheme IV",
+   "o": [
+    "ii",
+    "i",
+    "iv",
+    "iii"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 38,
+   "s": "GA",
+   "q": "What is the main use of the INSAT-3DS satellite (as asked: launched 17 February 2025)?",
+   "o": [
+    "Military communication",
+    "Navigation",
+    "Solar research",
+    "Weather watching"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 39,
+   "s": "GA",
+   "q": "When a lorry and a bike crash, which gets more acceleration?",
+   "o": [
+    "Lorry",
+    "Bike",
+    "Both the same",
+    "Neither"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 40,
+   "s": "GA",
+   "q": "Where must the Sun be for a person to see a rainbow?",
+   "o": [
+    "In front of the person",
+    "Behind the person",
+    "Above the person",
+    "Below the person"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 41,
+   "s": "GA",
+   "q": "In a vessel of water, water rises 4 cm in a capillary tube. How high will it rise in a tube of half the diameter?",
+   "o": [
+    "8 cm",
+    "4 cm",
+    "2 cm",
+    "12 cm"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 42,
+   "s": "GA",
+   "q": "Diamond and graphite are ______ of carbon.",
+   "o": [
+    "Isomers",
+    "Isotopes",
+    "Allotropes",
+    "Isobars"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 43,
+   "s": "GA",
+   "q": "How many ammonia molecules are in 67.2 litres of ammonia gas at standard temperature and pressure?",
+   "o": [
+    "17",
+    "67.2",
+    "6.022 × 10²³",
+    "18.066 × 10²³"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 44,
+   "s": "GA",
+   "q": "A table of pressure and volume of a fixed mass of gas at constant temperature: 2 bar – 50 L, 1 bar – 100 L, 5 bar – 20 L. Which gas law does it show?",
+   "o": [
+    "Boyle's law",
+    "Charles's law",
+    "Avogadro's law",
+    "Gay-Lussac's law"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 45,
+   "s": "GA",
+   "q": "The pH of acid rain is:",
+   "o": [
+    "Between 6.5 and 8.5",
+    "Between 12.5 and 14",
+    "Between 7.35 and 7.45",
+    "Between 4 and 5"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 46,
+   "s": "GA",
+   "q": "Which are works of the novelist and cartoonist O.V. Vijayan?\n1. Pravachakante Vazhi 2. Gurusagaram 3. Ushnamekhala 4. Ohari",
+   "o": [
+    "1, 4",
+    "2, 4",
+    "1, 2",
+    "2, 3"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 47,
+   "s": "GA",
+   "q": "In which film was playback singing first used in Malayalam?",
+   "o": [
+    "Neelakuyil",
+    "Nirmala",
+    "Balan",
+    "Jnanambika"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 48,
+   "s": "GA",
+   "q": "Which of these actors have won the Dadasaheb Phalke Award?\n1. Mohanlal 2. Prem Nazir 3. Kamal Haasan 4. Rajinikanth",
+   "o": [
+    "1, 3",
+    "2, 3",
+    "1, 4",
+    "2, 4"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 49,
+   "s": "GA",
+   "q": "Which Malayali player got a place in the Indian women's football team in 2025?",
+   "o": [
+    "P. Malavika",
+    "Deepthi",
+    "Asha Sobhana",
+    "Nikhila"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 50,
+   "s": "GA",
+   "q": "Which plays belong to the 'Thanathu Nataka' (theatre of roots) movement?\n1. Kali 2. Daivathar 3. Avanavan Kadamba 4. Kanyaka",
+   "o": [
+    "1, 4",
+    "2, 4",
+    "1, 2, 3",
+    "None of these"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 51,
+   "s": "Maths",
+   "q": "If 4ˣ = 256, what is x?",
+   "o": [
+    "6",
+    "5",
+    "8",
+    "4"
+   ],
+   "a": 3,
+   "e": "4⁴ = 256, so x = 4.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 52,
+   "s": "Maths",
+   "q": "20 people do a job in 30 days. How many more people are needed to finish it in 25 days?",
+   "o": [
+    "10",
+    "4",
+    "8",
+    "9"
+   ],
+   "a": 1,
+   "e": "Work = 20 × 30 = 600 person-days. 600 ÷ 25 = 24 people, so 4 more.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 53,
+   "s": "Maths",
+   "q": "The average age of 20 people is 25. When 3 more join, the average rises by 2 years. What is the total age of the 3 new people?",
+   "o": [
+    "127",
+    "125",
+    "121",
+    "131"
+   ],
+   "a": 2,
+   "e": "Old total 20 × 25 = 500. New total 23 × 27 = 621. The 3 new people: 621 − 500 = 121.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 54,
+   "s": "Maths",
+   "q": "Which is the smallest fraction?",
+   "o": [
+    "7/9",
+    "7/15",
+    "7/12",
+    "7/8"
+   ],
+   "a": 1,
+   "e": "Same top number: the biggest bottom number gives the smallest fraction, 7/15.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 55,
+   "s": "Maths",
+   "q": "16⅔% of 20 = ?",
+   "o": [
+    "10/3",
+    "100/3",
+    "50/3",
+    "52/3"
+   ],
+   "a": 0,
+   "e": "16⅔% = 1/6. 20 ÷ 6 = 10/3.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 56,
+   "s": "Maths",
+   "q": "14 + 6 ÷ 2 × 4 − 3 = ?",
+   "o": [
+    "37",
+    "17",
+    "23",
+    "4"
+   ],
+   "a": 2,
+   "e": "6 ÷ 2 = 3; 3 × 4 = 12; 14 + 12 − 3 = 23.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 57,
+   "s": "Reasoning",
+   "q": "Find the matching relation: 563 : 7 :: 196 : ___",
+   "o": [
+    "10",
+    "14",
+    "13",
+    "8"
+   ],
+   "a": 3,
+   "e": "5 + 6 + 3 = 14, 14 ÷ 2 = 7. So 1 + 9 + 6 = 16, 16 ÷ 2 = 8.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 58,
+   "s": "Maths",
+   "q": "At 3:15, what is the angle between the hour hand and the minute hand?",
+   "o": [
+    "0°",
+    "90°",
+    "4.5°",
+    "7.5°"
+   ],
+   "a": 3,
+   "e": "At 3:15 the hour hand has moved 15 × 0.5 = 7.5° past 3, where the minute hand is.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 59,
+   "s": "Reasoning",
+   "q": "Find the odd one out.",
+   "o": [
+    "399",
+    "625",
+    "529",
+    "324"
+   ],
+   "a": 0,
+   "e": "625, 529 and 324 are squares (25², 23², 18²); 399 is not.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 60,
+   "s": "Reasoning",
+   "q": "If DELHI is coded as EFMIJ, how is KOLLAM coded?",
+   "o": [
+    "JNMMBN",
+    "LPMMBN",
+    "JNKKBM",
+    "LNMMBM"
+   ],
+   "a": 1,
+   "e": "Each letter moves one step forward: K→L, O→P, L→M, L→M, A→B, M→N, so LPMMBN.",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 61,
+   "s": "English",
+   "q": "What is the right ending of the sentence? 'If I had known you were here, ...'",
+   "o": [
+    "I would have meet you.",
+    "I would meet you.",
+    "I would have met you.",
+    "I would have been met you."
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 62,
+   "s": "English",
+   "q": "'My uncle offered me a gift' can be rewritten without a change in meaning as:",
+   "o": [
+    "A gift was offered to me by my uncle",
+    "I am offered a gift by my uncle",
+    "A gift is offered to me by my uncle",
+    "A gift offered to me by my uncle"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 63,
+   "s": "English",
+   "q": "Which one of the following is incorrect?",
+   "o": [
+    "I have visited Singapore",
+    "I visited Singapore in 1996",
+    "I have staying Singapore for ten years",
+    "I have been staying in Singapore since 2010"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 64,
+   "s": "English",
+   "q": "Which definition matches the word 'Fuddy-Duddy'?",
+   "o": [
+    "A person who has old-fashioned ideas and habits",
+    "Cleverly amusing in tone",
+    "Someone who speaks frequently",
+    "Modern and up to the minute"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 65,
+   "s": "English",
+   "q": "The idiom 'Hit the nail on the head' means:",
+   "o": [
+    "To bring some variety in it",
+    "To do or say exactly the right thing",
+    "Miss an opportunity",
+    "Face a tough situation"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 66,
+   "s": "English",
+   "q": "Mr. Raju asked his brother, \"Who are your guests?\" Rewrite in indirect speech.",
+   "o": [
+    "Mr. Raju asked his brother that who were his guests.",
+    "Mr. Raju asked his brother who were his guests.",
+    "Mr. Raju asked his brother who his guests were.",
+    "Mr. Raju asked his brother that who his guests were."
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 67,
+   "s": "English",
+   "q": "One of the following words is misspelt. Identify it.",
+   "o": [
+    "squeamish",
+    "subaltern",
+    "honorific",
+    "nocturnel"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 68,
+   "s": "English",
+   "q": "Antonym of 'repudiate':",
+   "o": [
+    "Reject",
+    "Accept",
+    "Request",
+    "Repugnant"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 69,
+   "s": "English",
+   "q": "What is the meaning of the foreign word 'sine die'?",
+   "o": [
+    "for an indefinite period",
+    "informal talk",
+    "wonderful event",
+    "bad intention"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 70,
+   "s": "English",
+   "q": "The furniture ______ brought from Italy.",
+   "o": [
+    "were",
+    "are",
+    "was",
+    "have"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 71,
+   "s": "Malayalam",
+   "q": "Malayalam: ‘ശീകരം’ എന്ന വാക്കിനു സമാനമായ പദം (word with the same meaning)",
+   "o": [
+    "ഐശ്വര്യം",
+    "തണുപ്പ്",
+    "ജലകണം",
+    "മഞ്ഞ്"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 72,
+   "s": "Malayalam",
+   "q": "Malayalam: ‘അമ്പ്’ എന്ന വാക്കിന്റെ പര്യായം അല്ലാത്ത പദം (NOT a word for 'arrow')",
+   "o": [
+    "വിശിഖം",
+    "അജിരം",
+    "ഇഷു",
+    "ശരം"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 73,
+   "s": "Malayalam",
+   "q": "Malayalam: ‘അണിയം’ എന്ന പദത്തിന്റെ വിപരീതപദം (opposite)",
+   "o": [
+    "അമരം",
+    "നിരണിയം",
+    "ആയം",
+    "അവേദ്യം"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 74,
+   "s": "Malayalam",
+   "q": "Malayalam: ശരിയായ പദങ്ങൾ കണ്ടെത്തുക (correct spellings)\n1. കൂപമണ്ഡൂകം 2. ആജാനുബാഹു 3. കൃത്യനിഷ്പ 4. തപസ്വി",
+   "o": [
+    "2, 3, 4 ശരി, 1 തെറ്റ്",
+    "1, 2, 4 ശരി, 3 തെറ്റ്",
+    "1, 2, 3 ശരി, 4 തെറ്റ്",
+    "3, 4 തെറ്റ്, 1, 2 ശരി"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 76,
+   "s": "Malayalam",
+   "q": "Malayalam: ശരിയായ വാക്യം ഏത്? (correct sentence)",
+   "o": [
+    "ഓരോ വാക്യവും ശ്രദ്ധാപൂർവ്വം വായിച്ച് തെറ്റ് തിരുത്തണം.",
+    "കാലാവധി കഴിഞ്ഞാൽ ഉത്തര കടലാസ് വീണ്ടും പുനഃപരിശോധിക്കയില്ല.",
+    "അപേക്ഷകൾ അവരവരുടെ സ്വന്തം കൈപ്പടയിൽ എഴുതി അയയ്ക്കണം.",
+    "അറിഞ്ഞുകൊണ്ട് തെറ്റു ചെയ്തിട്ട് പശ്ചാത്തപിക്കുന്നതിൽ കാര്യമില്ല."
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 77,
+   "s": "Malayalam",
+   "q": "'Strike breaker' – the matching Malayalam word:",
+   "o": [
+    "നേതാവ്",
+    "കരിങ്കാലി",
+    "സമരനായകൻ",
+    "വക്താവ്"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 78,
+   "s": "Malayalam",
+   "q": "Malayalam: ‘മൂസ്സത്’ എന്ന വാക്കിന്റെ സ്ത്രീലിംഗം (feminine form)",
+   "o": [
+    "മനയമ്മ",
+    "ഇല്ലടമ്മ",
+    "കെട്ടിലമ്മ",
+    "നങ്ങ"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 79,
+   "s": "Malayalam",
+   "q": "Malayalam: ‘നന്ദികേടു കാണിക്കുക’ എന്ന അർത്ഥത്തിലുള്ള ശൈലി (idiom for 'show ingratitude')",
+   "o": [
+    "വായിൽ മണ്ണടിക്കുക",
+    "ഉണ്ട ചോറ്റിൽ കല്ലിടുക",
+    "ഇലയിട്ടു ചവിട്ടുക",
+    "ഊഴിയം നടത്തുക"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 80,
+   "s": "Malayalam",
+   "q": "Malayalam: ഇ + തരം ചേർത്തെഴുതിയാൽ (join the words)",
+   "o": [
+    "ഇതരം",
+    "ഈത്തരം",
+    "ഇത്തരം",
+    "ഈതരം"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 81,
+   "s": "Law",
+   "q": "How many chapters are there in the Bharatiya Nyaya Sanhita (BNS)?",
+   "o": [
+    "18",
+    "20",
+    "22",
+    "24"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 82,
+   "s": "Law",
+   "q": "Which section of the BNS deals with 'organised crime'?",
+   "o": [
+    "Section 90",
+    "Section 98",
+    "Section 102",
+    "Section 111"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 83,
+   "s": "Law",
+   "q": "What punishment has the BNS added for small offences, in place of jail?",
+   "o": [
+    "Fine",
+    "Compensation",
+    "Community service",
+    "None of these"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 84,
+   "s": "Law",
+   "q": "Under the Bharatiya Nagarik Suraksha Sanhita (BNSS), what is a cognizable offence?",
+   "o": [
+    "An offence where arrest can be made without a court order",
+    "An offence where a court order is a must before arrest",
+    "An offence punished only with a fine",
+    "A bailable offence"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 85,
+   "s": "Law",
+   "q": "Under the BNSS, in which court is an application for anticipatory bail filed?",
+   "o": [
+    "Munsiff court",
+    "Magistrate court",
+    "Chief Judicial Magistrate court",
+    "Sessions court"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 86,
+   "s": "Law",
+   "q": "Under BNSS Section 2(1)(h), to whom is a complaint made?",
+   "o": [
+    "Magistrate",
+    "Police",
+    "Collector",
+    "District Judge"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 87,
+   "s": "Law",
+   "q": "How many sections does the Bharatiya Sakshya Adhiniyam, 2023 (BSA) have?",
+   "o": [
+    "290",
+    "280",
+    "198",
+    "170"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 88,
+   "s": "Law",
+   "q": "What does Section 39 of the BSA deal with?",
+   "o": [
+    "Confession",
+    "Recording statements",
+    "Opinions of experts",
+    "Primary evidence"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 89,
+   "s": "Law",
+   "q": "Which BSA section deals with the dying declaration?",
+   "o": [
+    "26(a)",
+    "26(g)",
+    "28(c)",
+    "26(f)"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 90,
+   "s": "Law",
+   "q": "What does Section 29 of the Kerala Police Act, 2011 deal with?",
+   "o": [
+    "Duty to investigate crime",
+    "Duties and responsibilities",
+    "Keeping information secret",
+    "Conduct of officers towards the public"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 91,
+   "s": "Law",
+   "q": "Which section of the Kerala Police Act, 2011 deals with keeping and disposing of property seized by the police?",
+   "o": [
+    "Section 55",
+    "Section 60",
+    "Section 61",
+    "Section 65"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 92,
+   "s": "Law",
+   "q": "Under Section 118(a) of the Kerala Police Act, what punishment can a person get for causing trouble in a public place while drunk?",
+   "o": [
+    "3 years' jail and ₹10,000 fine",
+    "3 years' jail and ₹20,000 fine",
+    "3 years' jail only",
+    "₹50,000 fine"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 93,
+   "s": "Law",
+   "q": "Under the NDPS Act, what applies to repeat offenders?",
+   "o": [
+    "Enhanced punishment",
+    "Strict punishment",
+    "More serious punishment",
+    "All of the above"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 94,
+   "s": "Law",
+   "q": "Under the IT Act, misusing another person's password counts as:",
+   "o": [
+    "Defamation",
+    "Identity theft",
+    "Trespass",
+    "Public nuisance"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 95,
+   "s": "Law",
+   "q": "Which section of the NDPS Act makes an attempt to commit an offence punishable?",
+   "o": [
+    "Section 25",
+    "Section 27",
+    "Section 28",
+    "Section 37"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 96,
+   "s": "Law",
+   "q": "Which section of the IT Act deals with online sexual abuse of children?",
+   "o": [
+    "Section 66D",
+    "Section 66E",
+    "Section 67",
+    "Section 67B"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 97,
+   "s": "Law",
+   "q": "Which statement about 'abetment of an offence' under Section 16 of the POCSO Act is correct?",
+   "o": [
+    "It applies only if the offence is done directly",
+    "It includes inciting, conspiring in, or knowingly helping an offence",
+    "The abettor always gets a lighter punishment than the offender",
+    "Abetment exists only if the offence is fully carried out"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 98,
+   "s": "Law",
+   "q": "Under the POCSO Act, breaking a child's privacy includes:",
+   "o": [
+    "Publishing the child's name",
+    "Publishing the address",
+    "Publishing a photo",
+    "All of the above"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 99,
+   "s": "Law",
+   "q": "Under the RTI Act, the definition of 'information' includes:",
+   "o": [
+    "Records",
+    "E-mails",
+    "Electronic records",
+    "All of the above"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 100,
+   "s": "Law",
+   "q": "Under the RTI Act, what must be done about 'third party information'?",
+   "o": [
+    "Consult the third party",
+    "Disclose it at once",
+    "Reject the application",
+    "Seek the court's permission"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-pc-2026"
+  },
+  {
+   "n": 1,
+   "s": "GA",
+   "q": "Who brought free and compulsory education to Travancore?",
+   "o": [
+    "Swathi Thirunal",
+    "Gowri Lakshmi Bai",
+    "Gowri Parvathi Bai",
+    "Umayamma Rani"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 2,
+   "s": "GA",
+   "q": "Which place did Lord Dalhousie call 'a cherry that will drop into our mouth one day'?",
+   "o": [
+    "Jhansi",
+    "Awadh",
+    "Kanpur",
+    "Nepal"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 3,
+   "s": "GA",
+   "q": "Which country hosts the G-7 summit of 2026?",
+   "o": [
+    "India",
+    "Belgium",
+    "England",
+    "France"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 4,
+   "s": "GA",
+   "q": "Who called for Direct Action Day?",
+   "o": [
+    "Gandhiji",
+    "Subhas Chandra Bose",
+    "Muhammad Ali Jinnah",
+    "Chandrashekhar Azad"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 5,
+   "s": "GA",
+   "q": "Who started the magazine 'Shivayogavilasam'?",
+   "o": [
+    "Vaikunda Swamikal",
+    "Sree Narayana Guru",
+    "Ayyankali",
+    "Vagbhatananda"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 6,
+   "s": "GA",
+   "q": "Where was the Congress session held that declared Poorna Swaraj the final goal?",
+   "o": [
+    "Lahore",
+    "Nagpur",
+    "Bombay",
+    "Calcutta"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 7,
+   "s": "GA",
+   "q": "Which statement about mixed tides is correct?\n(i) A day with only one high tide and one low tide is called a mixed tide.\n(ii) Tides that differ in height are called mixed tides.\n(iii) A day with only two high and two low tides is called a mixed tide.\n(iv) A day with three high and three low tides is called a mixed tide.",
+   "o": [
+    "(i) & (iii) only",
+    "(iii) & (iv) only",
+    "(ii) only",
+    "All of the above"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 8,
+   "s": "GA",
+   "q": "Which greenhouse gas is present in the largest amount in the atmosphere (of the options)?",
+   "o": [
+    "Methane",
+    "Nitrous oxide",
+    "Carbon dioxide",
+    "Carbon monoxide"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 9,
+   "s": "GA",
+   "q": "Which months are linked with the kharif crop season?",
+   "o": [
+    "April–June",
+    "June–September",
+    "October–March",
+    "December–February"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 10,
+   "s": "GA",
+   "q": "Which statements are correct?\n(i) The belt where streams from the Himalayas disappear is called Bhabar.\n(ii) That belt is called Khadar.\n(iii) That belt is called Bangar.\n(iv) The belt with old alluvium deposits is called Bhangar.",
+   "o": [
+    "(i) & (iii)",
+    "(ii) only",
+    "(i) & (iv)",
+    "(iii) only"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 11,
+   "s": "GA",
+   "q": "Which is the second highest peak of the Indian peninsular plateau?",
+   "o": [
+    "Anamudi",
+    "Nallamala",
+    "Doddabetta",
+    "Mahendragiri"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 12,
+   "s": "GA",
+   "q": "Which wildlife sanctuary of Kerala was declared a butterfly sanctuary?",
+   "o": [
+    "Aralam",
+    "Periyar",
+    "Silent Valley",
+    "Choolannur"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 13,
+   "s": "GA",
+   "q": "What does 'occupational structure' mean?",
+   "o": [
+    "Total number of workers in the country",
+    "Number of people working in agriculture",
+    "Distribution of the population across different kinds of work",
+    "Ratio between the number of workers and the population"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 14,
+   "s": "GA",
+   "q": "Which Five-Year Plan gave importance to the growth of heavy industries?",
+   "o": [
+    "First Plan",
+    "Second Plan",
+    "Third Plan",
+    "Fourth Plan"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 15,
+   "s": "GA",
+   "q": "Who was the first Chief Executive Officer of NITI Aayog?",
+   "o": [
+    "Sindhushree Khullar",
+    "B.V.R. Subrahmanyam",
+    "Sanjay Malhotra",
+    "Nirmala Sitharaman"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 16,
+   "s": "GA",
+   "q": "The idea of 'jail cost of living' for fixing the poverty line is linked with:",
+   "o": [
+    "V.K.R.V. Rao",
+    "Dadabhai Naoroji",
+    "R.C. Desai",
+    "William Digby"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 17,
+   "s": "GA",
+   "q": "Joining the home economy with the world economy is called:",
+   "o": [
+    "Internationalisation",
+    "Privatisation",
+    "Globalisation",
+    "Liberalisation"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 18,
+   "s": "GA",
+   "q": "What is the RBI's mobile app for economic and financial data called?",
+   "o": [
+    "RBIDIGITAL",
+    "ECORBI",
+    "FINRBI",
+    "RBIDATA"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 19,
+   "s": "GA",
+   "q": "About India:\n(i) There is only single citizenship.\n(ii) Citizenship can be got by adding territory.\n(iii) Citizenship is in Part IV of the Constitution.\nWhich is/are correct?",
+   "o": [
+    "(i) only",
+    "(i), (iii)",
+    "(i), (ii)",
+    "All of the above"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 20,
+   "s": "GA",
+   "q": "Which is correct about the Directive Principles?\n(i) They cover Articles 36 to 51\n(ii) Articles 30 to 46\n(iii) Articles 35 to 53\n(iv) Articles 39 to 51",
+   "o": [
+    "(iii), (iv) correct",
+    "(iii) only correct",
+    "(i) only correct",
+    "(ii), (iii) correct"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 21,
+   "s": "GA",
+   "q": "Match the lists. a) Union List b) State List c) Concurrent List — 1. Ports 2. Adulteration 3. Animal husbandry",
+   "o": [
+    "a-2, b-3, c-1",
+    "a-1, b-3, c-2",
+    "a-3, b-2, c-1",
+    "a-2, b-1, c-3"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 22,
+   "s": "GA",
+   "q": "Which statements about the 44th Amendment are NOT correct?\n(i) It removed the right to property from the Fundamental Rights\n(ii) The right to property is now in Article 300(B)\n(iii) It changed Article 22(4) to add more safeguards on preventive detention\n(iv) In Article 352 it replaced 'internal disturbance' with 'armed rebellion'",
+   "o": [
+    "(i), (iii)",
+    "(ii) only",
+    "(ii), (iii), (iv)",
+    "(i), (iv)"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 23,
+   "s": "GA",
+   "q": "Which is NOT part of the three-tier panchayat system?",
+   "o": [
+    "Grama Panchayat",
+    "Block Panchayat",
+    "District Council",
+    "District Panchayat"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 24,
+   "s": "GA",
+   "q": "Which Articles deal with cultural and educational rights?",
+   "o": [
+    "Articles 25 to 28",
+    "Articles 29 to 30",
+    "Articles 31 to 32",
+    "Articles 23 to 24"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 25,
+   "s": "GA",
+   "q": "Which statement is NOT correct?",
+   "o": [
+    "The Constituent Assembly was formed on the Cripps Mission's proposals",
+    "Seats were given at one per ten lakh people",
+    "The Assembly first met on 9 December 1946",
+    "Dr. Rajendra Prasad was its permanent chairman"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 26,
+   "s": "GA",
+   "q": "Which of these are Central Services?\n(i) Indian Police Service (ii) Indian Administrative Service (iii) Indian Railway Service (iv) Indian Revenue Service",
+   "o": [
+    "(ii), (iii), (iv)",
+    "(iii), (iv)",
+    "(i), (ii), (iii)",
+    "(iv) only"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 27,
+   "s": "GA",
+   "q": "Which Chief Election Commissioner(s) of India were born after 1947?\n(i) N. Gopalaswami (ii) Gyanesh Kumar (iii) T.N. Seshan (iv) Sukumar Sen",
+   "o": [
+    "(i), (iv)",
+    "(ii) only",
+    "(iii) only",
+    "(i), (ii), (iii), (iv)"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 28,
+   "s": "GA",
+   "q": "Which statements about the Kerala State Women's Commission are correct?\n(i) It was set up under Section 5 of the Kerala Women's Commission Act, 1990.\n(ii) The term of the chairperson and members is five years.\n(iii) The quorum for a meeting is four.\n(iv) 'Sthree Sakthi' is its publication.",
+   "o": [
+    "(i) only",
+    "(ii), (iii) only",
+    "(i), (ii), (iii) only",
+    "(i), (ii), (iii), (iv) (all)"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 29,
+   "s": "GA",
+   "q": "Which statements about the Kerala State Disaster Management Authority are correct?\n(i) It was formed under the Disaster Management Act, 2005.\n(ii) Its vice-chairman is the Chief Secretary.\n(iii) 'Surakshitha Keralam' is its motto.",
+   "o": [
+    "(i), (ii) only",
+    "(i), (iii) only",
+    "(ii), (iii) only",
+    "(i) only"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 30,
+   "s": "GA",
+   "q": "Which statements about the Kerala Conservation of Paddy Land and Wetland Act, 2008 are correct?\n(i) Section 11 bans changing wetlands.\n(ii) Section 8 deals with forming the local-level monitoring committee.\n(iii) The Kerala State Wetland Authority was formed under this Act.",
+   "o": [
+    "(ii) only",
+    "(i) only",
+    "(ii), (iii) only",
+    "(iii) only"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 31,
+   "s": "GA",
+   "q": "Which statements about Kerala schemes are WRONG?\n(i) 'K-Smart' is a web portal of the Social Justice Department to bring government services to the doorstep.\n(ii) 'Snehayanam' is a Forest Department scheme to bring health services to tribal people.\n(iii) 'Mandahasam' is a Social Justice Department scheme giving free dentures to senior citizens.",
+   "o": [
+    "(ii), (iii) only",
+    "(iii) only",
+    "(i), (ii) only",
+    "(ii) only"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 32,
+   "s": "GA",
+   "q": "Which is correct about the human body?\n(i) Ligaments join muscles to bones\n(ii) Melanin is the pigment that gives skin its colour\n(iii) Radial muscles hold the eye lens in place\n(iv) The vagus nerve is a spinal nerve",
+   "o": [
+    "(i) & (iii)",
+    "(iv) only",
+    "(ii) only",
+    "(ii) & (iii)"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 33,
+   "s": "GA",
+   "q": "Match: (a) Leprosy (b) Athlete's foot (c) Measles (d) Filariasis — (i) worms (ii) virus (iii) fungus (iv) bacteria",
+   "o": [
+    "a-(ii), b-(iv), c-(i), d-(iii)",
+    "a-(iv), b-(iii), c-(ii), d-(i)",
+    "a-(i), b-(iii), c-(iv), d-(ii)",
+    "a-(i), b-(ii), c-(iii), d-(iv)"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 34,
+   "s": "GA",
+   "q": "Low calcium in the body:\n(i) affects bones and teeth\n(ii) harms nerve function\n(iii) affects muscle function\n(iv) harms blood clotting",
+   "o": [
+    "(i) only",
+    "(ii) & (iii)",
+    "(i), (ii) & (iii)",
+    "(i), (ii), (iii) & (iv)"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 35,
+   "s": "GA",
+   "q": "Which white blood cell is found in the smallest amount in blood?",
+   "o": [
+    "Neutrophil",
+    "Eosinophil",
+    "Basophil",
+    "Lymphocyte"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 36,
+   "s": "GA",
+   "q": "Which is NOT a main cause of loss of biodiversity?\n(i) Co-extinction (ii) Invasion of alien species (iii) Over-exploitation (iv) Natural selection",
+   "o": [
+    "(i) & (ii)",
+    "(ii) & (iii)",
+    "(iii) & (iv)",
+    "(iv) only"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 37,
+   "s": "GA",
+   "q": "Which is the Kerala government's care scheme for bedridden patients?",
+   "o": [
+    "Aswasakiranam",
+    "Abhayakiranam",
+    "Snehasparsham",
+    "Arogyakiranam"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 39,
+   "s": "GA",
+   "q": "What mainly heats food in a microwave oven?",
+   "o": [
+    "Excitation of electrons in the food",
+    "Vibration of water molecules",
+    "Reflection of light",
+    "Heat conduction"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 40,
+   "s": "GA",
+   "q": "Friction mainly depends on:",
+   "o": [
+    "The area of the surfaces",
+    "The nature of the surfaces",
+    "The shape of the object",
+    "The speed of the object"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 41,
+   "s": "GA",
+   "q": "Gravitational waves (reported in 2025) are usually produced by:",
+   "o": [
+    "Formation of sunspots",
+    "Explosion of neutron stars",
+    "Merging of black holes",
+    "Movement of comets"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 42,
+   "s": "GA",
+   "q": "Which element does NOT show allotropy?",
+   "o": [
+    "Carbon",
+    "Sulphur",
+    "Phosphorus",
+    "Nitrogen"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 43,
+   "s": "GA",
+   "q": "Which of these are NOT tribasic acids?\n(i) Oxalic acid (ii) Sulphuric acid (iii) Phosphoric acid (iv) Carbonic acid",
+   "o": [
+    "(i), (ii), (iv)",
+    "(i), (iii), (iv)",
+    "(i), (ii), (iii)",
+    "(ii), (iii), (iv)"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 46,
+   "s": "GA",
+   "q": "Which statements about Mamankam are correct?\n(i) Its origin shows Brahmins began to gain influence in Kerala's political life.\n(ii) It was held every 12 years.\n(iii) After the Kulasekhara dynasty ended, it was led by the Valluvakonathiri, ruler of Valluvanad.\n(iv) It was held at Thirunavaya on the banks of the Bharathapuzha.",
+   "o": [
+    "Only (i) & (iv)",
+    "Only (i), (ii) & (iii)",
+    "All are correct",
+    "Only (ii), (iii) & (iv)"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 47,
+   "s": "GA",
+   "q": "In R. Rajasree's novel 'Athreyakam', by what name is the character like Shikhandi of the Mahabharata shown?",
+   "o": [
+    "Vipulan",
+    "Iravan",
+    "Niramitran",
+    "Dhrishyan"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 48,
+   "s": "GA",
+   "q": "Which statement does NOT fit the folk art Yakshagana?\n(i) It is also called Bayalata.\n(ii) It is a ritual art form.\n(iii) It is popular in Kasaragod district.\n(iv) Parthi Subba is the father of Yakshagana.",
+   "o": [
+    "(i) & (ii)",
+    "(ii) only",
+    "(i), (iii) & (iv)",
+    "(iv) only"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 49,
+   "s": "GA",
+   "q": "What is the new name of the National Rural Employment Guarantee scheme?",
+   "o": [
+    "National Rural Employment Programme",
+    "Prime Minister's Employment Generation Programme",
+    "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin)",
+    "Sampoorna Grameen Rozgar Yojana"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 50,
+   "s": "GA",
+   "q": "Where did Keeleri Kunhikannan set up India's first circus school in 1901?",
+   "o": [
+    "Bellary",
+    "Kannur",
+    "Thalassery",
+    "Adyar"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 51,
+   "s": "Maths",
+   "q": "The interior angles of a polygon add up to 2700°. How many sides does it have?",
+   "o": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "a": 2,
+   "e": "(n − 2) × 180 = 2700, so n − 2 = 15 and n = 17.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 52,
+   "s": "Maths",
+   "q": "A school has 2401 students. If they stand with rows equal to columns, how many rows are there?",
+   "o": [
+    "47",
+    "41",
+    "45",
+    "49"
+   ],
+   "a": 3,
+   "e": "Rows = columns, so rows = √2401 = 49.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 53,
+   "s": "Maths",
+   "q": "Traffic lights at three crossings change every 48, 60 and 72 seconds. If they change together at 7 am, when will they next change together?",
+   "o": [
+    "7:30 am",
+    "7:24 am",
+    "7:12 am",
+    "None of these"
+   ],
+   "a": 2,
+   "e": "LCM of 48, 60 and 72 is 720 seconds = 12 minutes, so 7:12 am.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 54,
+   "s": "Maths",
+   "q": "A flower vase costs ₹120. If the shop sells it at a 10% loss, what is the selling price?",
+   "o": [
+    "₹141",
+    "₹95",
+    "₹108",
+    "₹216"
+   ],
+   "a": 2,
+   "e": "10% of 120 = 12; 120 − 12 = ₹108.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 56,
+   "s": "Reasoning",
+   "q": "In a code, GO = 32 and SHE = 49. What is the code for SOME?",
+   "o": [
+    "56",
+    "58",
+    "62",
+    "None of these"
+   ],
+   "a": 0,
+   "e": "Reverse alphabet values (A=26 … Z=1): G 20 + O 12 = 32; S 8 + H 19 + E 22 = 49; SOME = 8 + 12 + 14 + 22 = 56.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 57,
+   "s": "Reasoning",
+   "q": "A is B's son. C is A's wife. E is C's daughter. How is E related to B?",
+   "o": [
+    "Grandson",
+    "Granddaughter",
+    "Son",
+    "Daughter"
+   ],
+   "a": 1,
+   "e": "A is B's son; E is A and C's daughter, so E is B's granddaughter.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 58,
+   "s": "Reasoning",
+   "q": "What comes next? 10, 18, 45, 109, ___",
+   "o": [
+    "218",
+    "234",
+    "327",
+    "None of these"
+   ],
+   "a": 1,
+   "e": "Differences are 8, 27, 64 (2³, 3³, 4³); next is 5³ = 125, so 109 + 125 = 234.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 59,
+   "s": "Reasoning",
+   "q": "A baby was born on Friday, 29 July 2016. On which day will the 4th birthday fall?",
+   "o": [
+    "Friday",
+    "Sunday",
+    "Wednesday",
+    "Monday"
+   ],
+   "a": 2,
+   "e": "From 29 Jul 2016 to 29 Jul 2020 is 1461 days (one leap day). 1461 ÷ 7 leaves 5; Friday + 5 = Wednesday.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 60,
+   "s": "Reasoning",
+   "q": "If × means +, ÷ means −, − means × and + means ÷, what is 13 × 5 − 20 + 10 ÷ 9?",
+   "o": [
+    "26",
+    "14",
+    "37",
+    "55"
+   ],
+   "a": 1,
+   "e": "Becomes 13 + 5 × 20 ÷ 10 − 9 = 13 + 10 − 9 = 14.",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 61,
+   "s": "English",
+   "q": "If I saw a snake under my sofa, I _____ away.",
+   "o": [
+    "Would ran",
+    "Would run",
+    "Would have ran",
+    "Would have been run"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 62,
+   "s": "English",
+   "q": "One of the following words is misspelt. Identify the word.",
+   "o": [
+    "valetudinarian",
+    "acquaintance",
+    "occurance",
+    "bureaucracy"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 63,
+   "s": "English",
+   "q": "\"Ulysses was braver than any other Greek hero\" can be written without a change in meaning as",
+   "o": [
+    "No other Greek hero was as brave as Ulysses",
+    "Very few Greek heroes were brave like Ulysses",
+    "Ulysses was not the bravest of all other Greek heroes",
+    "Some other Greek heroes were braver than Ulysses"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 64,
+   "s": "English",
+   "q": "The foreign expression \"carte blanche\" means",
+   "o": [
+    "Complete freedom",
+    "Bad intention",
+    "High goals",
+    "Real purpose"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 65,
+   "s": "English",
+   "q": "Antonym of Gregarious",
+   "o": [
+    "reserved",
+    "surrender",
+    "celebrate",
+    "ancient"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 66,
+   "s": "English",
+   "q": "Change into indirect speech: The man said to the people at the bus stop, \"Don't you believe me?\"",
+   "o": [
+    "The man asked the people at the bus stop whether they did not believe him",
+    "The man asked the people at the bus stop that you did not believe him",
+    "The man said to the people at the bus stop that they don't believe him",
+    "The man asked the people at the bus stop if they do not believe him"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 67,
+   "s": "English",
+   "q": "Add an appropriate tag. Let's have a break now, _____?",
+   "o": [
+    "Have us?",
+    "Shall we?",
+    "Shall not we?",
+    "Haven't we?"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 68,
+   "s": "English",
+   "q": "Rewrite in passive voice: Make one more attempt.",
+   "o": [
+    "One more attempt must made by me",
+    "Let one more attempt being made",
+    "One more attempt being made by me",
+    "Let one more attempt be made"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 69,
+   "s": "English",
+   "q": "The head office has ______ his request for transfer.",
+   "o": [
+    "turned down",
+    "set off",
+    "put on",
+    "get about"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 70,
+   "s": "English",
+   "q": "The meaning of the idiom 'cut corners' is",
+   "o": [
+    "Reveal a secret",
+    "To do something in the easiest way",
+    "Miss an opportunity",
+    "Take on a risk"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 71,
+   "s": "Malayalam",
+   "q": "Malayalam: തന്നിരിക്കുന്നവയിൽ ശരിയായവ മാത്രം (correct masculine–feminine pairs)\n(i) കവി-കവയിത്രി\n(ii) നിരൂപകൻ-നിരൂപിക\n(iii) അദ്ധ്യാപകൻ-അദ്ധ്യാപിക\n(iv) അവതാരകൻ-അവതാരിക",
+   "o": [
+    "(ii), (iii) എന്നിവ",
+    "(ii), (iv) എന്നിവ",
+    "(i), (iii) എന്നിവ",
+    "(i), (iv) എന്നിവ"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 72,
+   "s": "Malayalam",
+   "q": "Malayalam: ചുവപ്പ് എന്ന പദത്തിന് സമാനാർത്ഥം വരുന്ന ജോഡി (pair meaning 'red')",
+   "o": [
+    "കരണം, ചരണം",
+    "ശോണം, അരുണം",
+    "ഹരിണം, രുചിരം",
+    "ധരണം, സരണം"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 73,
+   "s": "Malayalam",
+   "q": "Malayalam: ശരിയായ പ്രസ്താവന അല്ലാത്തത് ഏത്? (which sentence is NOT correct)",
+   "o": [
+    "അരുതായ്മകളെ തീർച്ചയായും എതിർക്കുക തന്നെ വേണം",
+    "ഏകദേശം നൂറുപേർ വരിനിൽക്കുന്നുണ്ട്.",
+    "മലയാള ഭാഷയ്ക്ക് വള്ളത്തോൾ നൽകിയ സംഭാവന മഹത്താണ്.",
+    "ഇതിലേതുമില്ല."
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 74,
+   "s": "Malayalam",
+   "q": "Malayalam: ഒറ്റപ്പദങ്ങളിൽ ശരിയായവ (correct one-word forms)\n(i) വിഭജിക്കാൻ കഴിയാത്തത് - അഭിവാജ്യം\n(ii) ഋഷിയെ സംബന്ധിച്ചത് - ആർഷം\n(iii) ആത്മാവിനെ സംബന്ധിച്ചത് - ആത്മികം\n(iv) വൈദ്യം പഠിച്ചവൻ - വൈദികൻ",
+   "o": [
+    "(i), (iii) എന്നിവ",
+    "(i), (iv) എന്നിവ",
+    "(ii), (iii) എന്നിവ",
+    "(ii), (iv) എന്നിവ"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 75,
+   "s": "Malayalam",
+   "q": "Malayalam: എളുപ്പത്തിൽ തകരാത്തതും ദീർഘകാലം നിലനിൽക്കുന്നതുമായ ഒന്നിനെ സൂചിപ്പിക്കുന്ന വാക്ക് (word for 'unbreakable, lasting')",
+   "o": [
+    "അഭംഗുരം",
+    "അഭങ്കുരം",
+    "അഭംഘുരം",
+    "അഭംഖുരം"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 76,
+   "s": "Malayalam",
+   "q": "Malayalam: ശരിയായ ജോഡി (correct word joins)\n(i) കവിൾ + തടം = കവിൾതടം\n(ii) പുതു + കലം = പുതുക്കലം\n(iii) കട + കോൽ = കടങ്കോൽ\n(iv) എരി + തീ = എരിതീ",
+   "o": [
+    "(i), (iii) എന്നിവ",
+    "(ii), (iv) എന്നിവ",
+    "(iii), (iv) എന്നിവ",
+    "(i), (ii) എന്നിവ"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 77,
+   "s": "Malayalam",
+   "q": "Malayalam: കേവലക്രിയയോട് ചേർന്ന് നിൽക്കാത്തത് (NOT a simple verb)",
+   "o": [
+    "കളിക്കുന്നു",
+    "ഇരിക്കുന്നു",
+    "ചിരിക്കുന്നു",
+    "ഓടിക്കുന്നു"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 78,
+   "s": "Malayalam",
+   "q": "Malayalam: വിനയെച്ചത്തിന് ഉദാഹരണം (example of a verbal participle)",
+   "o": [
+    "അറിഞ്ഞ കാര്യം",
+    "എടുത്ത പണം",
+    "പറഞ്ഞുകേട്ടു",
+    "കൊടുത്ത വസ്തു"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 79,
+   "s": "Malayalam",
+   "q": "Malayalam: ‘പീനം’ എന്ന വാക്കിന്റെ വിപരീതപദം (opposite)",
+   "o": [
+    "പുഷ്ടി",
+    "സ്ഥൗല്യം",
+    "സപീനം",
+    "ശുഷ്കം"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 80,
+   "s": "Malayalam",
+   "q": "Malayalam: കപ്പൽമുളകിന്റെ പര്യായം (other names for chilli)\n(i) കൊല്ലമുളക് (ii) ഉപ്പേരിമുളക് (iii) വറ്റൽമുളക് (iv) പറങ്കിമുളക്",
+   "o": [
+    "തന്നിരിക്കുന്നവയെല്ലാം (all)",
+    "(ii), (iii) എന്നിവ",
+    "(i), (iii), (iv) എന്നിവ",
+    "(iii), (iv) എന്നിവ"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 81,
+   "s": "Fire & first aid",
+   "q": "When a solid turns straight into a gas on heating, without becoming liquid, it is called:",
+   "o": [
+    "Sublimation",
+    "Centrifugation",
+    "Conduction",
+    "Distillation"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 82,
+   "s": "Fire & first aid",
+   "q": "The boiling point of water is:",
+   "o": [
+    "0°C",
+    "101.4°C",
+    "100°C",
+    "10°C"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 83,
+   "s": "Fire & first aid",
+   "q": "What is the atomic number of chlorine?",
+   "o": [
+    "17",
+    "16",
+    "15",
+    "11"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 84,
+   "s": "Fire & first aid",
+   "q": "A main raw chemical for making nitrogen fertilisers is:",
+   "o": [
+    "Chlorine",
+    "Ammonia",
+    "Propane",
+    "Butane"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 85,
+   "s": "Fire & first aid",
+   "q": "What is the UN number of LPG?",
+   "o": [
+    "1076",
+    "1094",
+    "1086",
+    "1075"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 86,
+   "s": "Fire & first aid",
+   "q": "The base unit of temperature is:",
+   "o": [
+    "Kelvin",
+    "Mole",
+    "Candela",
+    "Ampere"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 89,
+   "s": "Fire & first aid",
+   "q": "What does PASS stand for (using an extinguisher)?",
+   "o": [
+    "Pull Aim Squeeze Sweep",
+    "Push Aim Squeeze Sweep",
+    "Pull Alert Squeeze Sweep",
+    "Push Alert Squeeze Sweep"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 90,
+   "s": "Fire & first aid",
+   "q": "Who is called the father of first aid?",
+   "o": [
+    "Henry Dunant",
+    "Robert Wood Johnson",
+    "Friedrich Esmarch",
+    "Robert Hooke"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 91,
+   "s": "Fire & first aid",
+   "q": "What is a wound with bruising called?",
+   "o": [
+    "Lacerated wound",
+    "Contused wound",
+    "Incised wound",
+    "Penetrating wound"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 92,
+   "s": "Fire & first aid",
+   "q": "How can bleeding from a cut artery be recognised?",
+   "o": [
+    "Bleeding goes on steadily",
+    "Blood spurts out with force",
+    "Blood oozes out slowly",
+    "Blood comes now and then"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 93,
+   "s": "Fire & first aid",
+   "q": "A fracture where the broken bone pierces internal organs is a:",
+   "o": [
+    "Simple fracture",
+    "Greenstick fracture",
+    "Complicated fracture",
+    "Closed fracture"
+   ],
+   "a": 2,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 95,
+   "s": "Fire & first aid",
+   "q": "Which device can analyse the heart rhythm and give an electric shock if needed?",
+   "o": [
+    "AED",
+    "ECG",
+    "MRI",
+    "USG"
+   ],
+   "a": 0,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 96,
+   "s": "Fire & first aid",
+   "q": "What is the chest compression to ventilation ratio in adult CPR?",
+   "o": [
+    "15:1",
+    "30:1",
+    "15:2",
+    "30:2"
+   ],
+   "a": 3,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 97,
+   "s": "Fire & first aid",
+   "q": "A burn with blisters on the skin is a:",
+   "o": [
+    "First-degree burn",
+    "Second-degree burn",
+    "Third-degree burn",
+    "Fourth-degree burn"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 98,
+   "s": "Fire & first aid",
+   "q": "Breathing trouble caused by food stuck in the throat is called:",
+   "o": [
+    "Dysphagia",
+    "Choking",
+    "Drowning",
+    "Asphyxia"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
+  {
+   "n": 99,
+   "s": "Fire & first aid",
+   "q": "Under Section 66 of the IT Act, 2000, what punishment can a person get for doing an act in Section 43 dishonestly or fraudulently?",
+   "o": [
+    "Up to 1 year's jail or ₹1 lakh fine or both",
+    "Up to 3 years' jail or ₹5 lakh fine or both",
+    "Up to 5 years' jail or ₹10 lakh fine or both",
+    "Up to 7 years' jail or ₹10 lakh fine or both"
+   ],
+   "a": 1,
+   "e": "",
+   "p": "kp-fr-2026"
+  },
   {
    "n": 1,
    "s": "GA",
