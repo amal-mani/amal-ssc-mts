@@ -977,7 +977,7 @@ function answer(i){
   if(!ok&&i!==-1)try{whyAsk(q)}catch(e){}
 }
 function studyMark(on){window._qOn=!!on;try{if(window.AndroidApp&&AndroidApp.setStudying)AndroidApp.setStudying(on?Date.now()+15*60000:0)}catch(e){}}
-function drawEnd(){studyMark(0);
+function drawEnd(){studyMark(0);try{if(window.__onQuizEnd)window.__onQuizEnd(Object.assign({},score))}catch(e){}
   if(qctx){const pct=Math.round(score.c/set.length*100);
     if(qctx.lesson){const l=findL(qctx.lesson);const best=Math.max(pct,st.lq[l.id]||0);st.lq[l.id]=best;let msg;
       try{const bw=blockWeek();if(bw&&weekLessons(bw).some(x=>x.id===l.id)){if(!st.revFail)st.revFail={};const key=bw+'|'+l.id;if(pct>=PASS){st.rev[key]=true;delete st.revFail[key]}else if(!st.rev[key])st.revFail[key]=true;save()}}catch(e){}
@@ -2717,6 +2717,7 @@ function auItems(l,P){const n=TOP.lessons[l.id];if(!n||!n.story)return[];
   L[0].text=L[0].text||'ഇന്നത്തെ ക്ലാസ്.';return L.concat([auEnd(l.id)])}
 const auMin=l=>{const n=TOP.lessons[l.id];return n&&n.story?Math.max(1,Math.round(n.story.length/13.5/60)):0};
 /* ---------- Real past MTS questions (pyq.json) and India map practice (indiamap.json) ---------- */
+window.__pyq=()=>PYQ;window.__save=()=>save();window.__fixList=()=>fixList();window.__shufO=q=>shufO(q);
 let PYQ=[],PYQP={},IMAP=null,mapMode='quiz',mapKind='all',mapQ=null,mapSel=null,mapAns=null,mapSc={c:0,n:0},mapLast=[];
 const pyqDate=s=>{if(!s)return'';const[y,m,d]=String(s).split('-');return +d+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y};
 const pyqFor=id=>PYQ.filter(q=>q.pyq.includes(id));
@@ -4422,7 +4423,7 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
  function q(id){return document.getElementById(id)}
  function look(){try{var v=localStorage.getItem(K);return LOOKS[v]?v:'simple'}catch(e){return 'simple'}}
  function apply(){var v=look(),h=document.documentElement;h.classList.toggle('lkNight',v==='night');h.classList.toggle('lkRoad',v==='road');
-  var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',v==='night'?'#0d0a03':'#1d4ed8')}
+  var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',v==='night'?'#0d0a03':'#0f1f3d')}
  apply();
  function setLook(v){try{localStorage.setItem(K,v)}catch(e){}apply();draw()}
  function E(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -4477,7 +4478,7 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
   var lk=q('lkLook');if(!lk){lk=document.createElement('div');lk.id='lkLook';var mo=q('lkMore');if(mo)mo.insertAdjacentElement('afterend',lk);else t.appendChild(lk)}
   lk.innerHTML='<b>App look:</b>'+Object.keys(LOOKS).map(function(k){return '<button type="button" data-look="'+k+'" aria-pressed="'+(k===look())+'">'+LOOKS[k]+'</button>'}).join('');
  }
- var KEEP={feelBox:1,lkHero:1,lkMore:1,lkLook:1};
+ var KEEP={feelBox:1,lkHero:1,coachBox:1,lkMore:1,lkLook:1};
  function fold(t){
   var mo=q('lkMore');
   if(!mo){mo=document.createElement('details');mo.id='lkMore';var open=false;try{open=localStorage.getItem('amalMoreOpen')==='1'}catch(e){}mo.open=open;
@@ -4507,6 +4508,108 @@ html.lkNight img,html.lkNight video,html.lkNight iframe,html.lkNight canvas{filt
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(start,300)});else setTimeout(start,300);
  window.__looks={draw:draw,setLook:setLook,look:look};
+})();
+</script>
+
+<style id="coachCss">
+/* Look E (1 Jan 2027): navy header and dark class card on the Simple look */
+html:not(.lkRoad):not(.lkNight){--lkHeroBg:#1b2a47;--lkBtnInk:#0f1f3d}
+html:not(.lkRoad):not(.lkNight) #today .hello{background:#0f1f3d}
+html:not(.lkRoad):not(.lkNight) .topbar{background:#0f1f3d!important}
+#coachBar{margin:12px 0 0;display:flex;align-items:center;gap:10px;color:#dbe5ff;font-size:.9rem;font-weight:600}
+#coachBar i{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.2);overflow:hidden}#coachBar i b{display:block;height:8px;background:#f47b20;border-radius:99px}
+#coachBox{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin:0 0 14px}
+.chCard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.chCard .chTag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.05em;padding:2px 8px;border-radius:6px;background:#fde7ef;color:#9d174d}
+.chCard h3{margin:6px 0 2px;font-size:1.1rem}.chCard p{margin:2px 0 8px;color:var(--soft)}
+.chCard ol{margin:6px 0 8px;padding-left:22px}.chCard ol li{margin:2px 0}
+.chGo{min-height:48px;border:0;border-radius:999px;background:#c2570c;color:#fff;font-weight:800;padding:0 20px;font-size:1rem}
+.chGo[disabled]{background:#94a3b8}
+.chRow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.chSel{min-height:44px;border-radius:12px;border:1px solid var(--line);padding:0 10px;background:var(--card);color:var(--ink);font:inherit}
+.chEx{background:var(--card2);border-radius:12px;padding:8px 12px;margin:6px 0 10px;font-size:.95rem}
+</style>
+<script>
+/* Coach (1 Jan 2027): daily 5 spelling, one method per maths topic, SSC repeated questions, report for Claude, 8 PM note text.
+   Marks stay on this phone. Progress is in st.coachSp (day -> {n,c}) and st.coachRp (repeated set rounds). */
+(function(){
+ var METHOD={
+  'Percentage':{s:['Write the % as a fraction: x% = x/100.','Find 10% first (move the decimal one place left).','Build the answer from 10%, 5% (half of 10%) and 1%.','Check: is the answer smaller than the number when % is below 100?'],ex:'18% of 450 → 10% = 45, 5% = 22.5, 1% = 4.5 × 3 = 13.5 → 45 + 22.5 + 13.5 = 81'},
+  'Profit and loss':{s:['Write CP and SP.','Profit = SP − CP (or Loss = CP − SP).','Profit % = Profit ÷ CP × 100. Always divide by CP.','SP from CP: SP = CP × (100 + P%) ÷ 100.'],ex:'CP 400, SP 460 → Profit 60 → 60 ÷ 400 × 100 = 15%'},
+  'Discount':{s:['Write MP (marked price).','Discount is always on MP: Discount = MP × D% ÷ 100.','SP = MP − Discount.','Two discounts one after another: apply the second on the new price.'],ex:'MP 800, 15% off → 120 off → SP 680'},
+  'Simple interest':{s:['Write P, R, T (T in years).','SI = P × R × T ÷ 100.','Amount = P + SI.','To find R: R = SI × 100 ÷ (P × T).'],ex:'P 5000, R 8%, T 3 → 5000 × 8 × 3 ÷ 100 = 1200'},
+  'Compound interest':{s:['Write P, R, T.','Year 1: interest = P × R ÷ 100. Add it to P.','Year 2: interest on the new amount. Repeat for each year.','CI = final Amount − P.'],ex:'P 1000, 10%, 2 yrs → 1100 → 1210 → CI 210'},
+  'Ratio':{s:['Add the ratio parts.','One part = total ÷ sum of parts.','Each share = its part × one part.','Check: the shares add up to the total.'],ex:'Share 600 in 2 : 3 → 5 parts → 1 part 120 → 240 and 360'},
+  'Average':{s:['Sum = Average × Count.','Average = Sum ÷ Count.','One number added or removed: find the new sum, then divide by the new count.'],ex:'5 numbers, average 20 → sum 100. Add 40 → 140 ÷ 6 = 23.33'},
+  'Time and work':{s:['Take total work = LCM of the days.','Work per day of each = total ÷ their days.','Together per day = add them.','Days together = total ÷ together per day.'],ex:'A 10 days, B 15 days → total 30 → A 3, B 2 per day → 5 → 30 ÷ 5 = 6 days'},
+  'Speed and trains':{s:['Speed = Distance ÷ Time.','km/h to m/s: × 5 ÷ 18.','Train passing a pole: distance = train length.','Train passing a platform: distance = train + platform.'],ex:'72 km/h = 72 × 5 ÷ 18 = 20 m/s. 200 m train passes a pole in 200 ÷ 20 = 10 s'},
+  'HCF and LCM':{s:['Break both numbers into prime factors.','HCF = common factors with the lowest powers.','LCM = all factors with the highest powers.','Check: HCF × LCM = product of the two numbers.'],ex:'12 = 2²×3, 18 = 2×3² → HCF 6, LCM 36 → 6 × 36 = 216 = 12 × 18'},
+  'Simplification':{s:['Brackets first.','Then "of".','Then ÷ and × from left to right.','Then + and − from left to right.'],ex:'8 + 12 ÷ 4 × 2 = 8 + 3 × 2 = 8 + 6 = 14'},
+  'Number system':{s:['Divisible by 3 or 9: add the digits.','By 4: last two digits. By 8: last three digits.','By 11: (odd-place sum) − (even-place sum) is 0 or 11.','Remainder questions: divide, remainder = number − divisor × quotient.'],ex:'2 7 3 9 → (2+3) − (7+9) = −11 → divisible by 11'}
+ };
+ var E=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+ function A(){return window.__app||{}}
+ function norm(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+ function P(){try{return (window.__pyq&&window.__pyq())||[]}catch(e){return[]}}
+ function prep(q){var r;try{r=window.__shufO(Object.assign({},q))}catch(e){r=Object.assign({},q)}r.real=1;try{r.t=r.t||((findL((q.pyq||[])[0])||{}).title)}catch(e){}return r}
+ function bySeen(L){try{L=shuffle(L.slice())}catch(e){}return L.sort(function(a,b){try{return seenN(a)-seenN(b)}catch(e){return 0}})}
+ function spellQs(){return P().filter(function(q){return q.s==='English'&&/spel/i.test(q.q)})}
+ var REP=null;
+ function repeated(){if(REP)return REP;var g={},all=P();if(!all.length)return[];all.forEach(function(q){var k=norm(q.q);(g[k]=g[k]||{q:q,p:{}}).p[String(q.id).split('-')[1]]=1});
+  REP=Object.keys(g).map(function(k){return{q:g[k].q,n:Object.keys(g[k].p).length}}).filter(function(x){return x.n>=2}).sort(function(a,b){return b.n-a.n});return REP}
+ function run(list,tag){if(!list.length)return;window.__coachRun=tag;try{startQuiz(list,true,{coach:tag})}catch(e){return}try{goPractice()}catch(e){}}
+ function st(){return A().st||{}}
+ function weakQuant(){try{return weakTopics().filter(function(w){return w.s==='Quant'&&METHOD[w.t]})[0]}catch(e){return null}}
+ var mTopic=null;
+ function methodCard(){var w=weakQuant(),names=Object.keys(METHOD);if(!mTopic)mTopic=w?w.t:names[(new Date().getDate())%names.length];var m=METHOD[mTopic];
+  return '<div class="chCard"><span class="chTag">MATHS · ONE METHOD</span><h3>'+E(mTopic)+'</h3><p>'+(w&&w.t===mTopic?'Your weakest maths topic now. ':'')+'Same steps every time, till they feel easy.</p><ol>'+m.s.map(function(x){return '<li>'+E(x)+'</li>'}).join('')+'</ol><div class="chEx"><b>Example:</b> '+E(m.ex)+'</div>'+
+   '<div class="chRow"><select class="chSel" id="chMTopic" aria-label="Maths topic">'+names.map(function(n){return '<option'+(n===mTopic?' selected':'')+'>'+E(n)+'</option>'}).join('')+'</select><button type="button" class="chGo" data-ch="method">Practise 5 with these steps</button></div></div>'}
+ function spellCard(){var d=(A().dkey)||'',S=st().coachSp||{},t=S[d];
+  return '<div class="chCard"><span class="chTag">DAILY 5 · SPELLING</span><h3>5 real SSC spelling questions</h3><p>SSC asked spelling in more than 50 shifts. Say each word aloud letter by letter before you tap.</p><div class="chRow"><span>'+(t?'Done today: '+t.c+' of '+t.n+' right ✓':'Not done today')+'</span><button type="button" class="chGo" data-ch="spell">'+(t?'Do 5 more':'Start 5')+'</button></div></div>'}
+ function repCard(){var R=repeated(),rp=st().coachRp||{};
+  return '<div class="chCard"><span class="chTag">REAL SSC · ASKED AGAIN</span><h3>'+R.length+' questions SSC asked in 2 or more shifts</h3><p>These came back in later exams. Learn them fully.'+(rp.best!=null?' Your best: '+rp.best+'%.':'')+'</p><div class="chRow"><span>'+(rp.n?rp.n+' round'+(rp.n>1?'s':'')+' done':'Not tried yet')+'</span><button type="button" class="chGo" data-ch="rep">Practise 10</button></div></div>'}
+ function reportCard(){return '<div class="chCard"><span class="chTag">FOR CLAUDE</span><h3>Send my report to Claude</h3><p>Your marks stay on this phone. Tap this, choose the Claude app, and send it. Claude will tell you what to study next.</p><div class="chRow"><span></span><button type="button" class="chGo" data-ch="report">Send report</button></div></div>'}
+ function report(){var s=st(),d=A().dkey||'',o=['My MTS study report ('+d+')'];
+  try{var f=(s.fmHist||[]).slice(0,3);if(f.length)o.push('Last mocks: '+f.map(function(r){return (r.title||'mock')+' '+r.score+'/'+r.max+' ('+r.date+')'}).join('; '))}catch(e){}
+  try{var w=weakTopics().slice(0,6);if(w.length)o.push('Weak topics: '+w.map(function(x){return x.s+' '+x.t+' '+Math.round(x.acc*100)+'% of '+x.a}).join('; '))}catch(e){}
+  try{var fx=window.__fixList().filter(function(f){return !f.done});if(fx.length)o.push('Fixing now: '+fx.map(function(f){return f.t+' ('+f.stage+')'}).join('; '))}catch(e){}
+  try{var c=Object.keys(s.course||{}).length;o.push('Classes done: '+c)}catch(e){}
+  try{var sp=s.coachSp||{},k=Object.keys(sp).sort().slice(-7);if(k.length)o.push('Spelling last days: '+k.map(function(x){return x.slice(5)+' '+sp[x].c+'/'+sp[x].n}).join(', '))}catch(e){}
+  try{var rp=s.coachRp;if(rp&&rp.n)o.push('Repeated-questions set: '+rp.n+' rounds, best '+rp.best+'%')}catch(e){}
+  try{var ex=examDays();if(ex!==''&&ex>=0)o.push('Days to exam: '+ex)}catch(e){}
+  return o.join('\n')}
+ function share(t){try{if(window.AndroidApp&&AndroidApp.share){AndroidApp.share(t);return}}catch(e){}
+  try{if(navigator.share){navigator.share({text:t});return}}catch(e){}
+  try{navigator.clipboard.writeText(t);alert('Report copied. Paste it in the Claude chat.')}catch(e){prompt('Copy this and paste it in the Claude chat:',t)}}
+ function coachText(){var o=[];try{var w=weakTopics().slice(0,2);if(w.length)o.push('Weak: '+w.map(function(x){return x.t}).join(', ')+'.')}catch(e){}
+  var d=A().dkey||'';if(!(st().coachSp||{})[d])o.push('Do 5 spelling questions.');o.unshift('Tonight: listen to one class and do its short test.');return o.join(' ')}
+ function bar(){var t=document.getElementById('today');if(!t)return;var h=t.querySelector(':scope > .hello');if(!h)return;
+  var rows=document.querySelectorAll('#lkHero .lkRow'),n=0,dn=0;Array.prototype.forEach.call(rows,function(r){n++;if(r.classList.contains('done'))dn++});
+  var b=document.getElementById('coachBar');if(!n){if(b)b.remove();return}
+  if(!b){b=document.createElement('div');b.id='coachBar';h.appendChild(b)}b.innerHTML='<i><b style="width:'+Math.round(dn/n*100)+'%"></b></i><span>'+dn+' of '+n+' done today</span>'}
+ function draw(){var t=document.getElementById('today'),h=document.getElementById('lkHero');if(!t||!h||!A().st)return;
+  var b=document.getElementById('coachBox');if(!b){b=document.createElement('div');b.id='coachBox'}
+  if(h.nextElementSibling!==b)h.insertAdjacentElement('afterend',b);
+  var ready=repeated().length>0;b.innerHTML=spellCard()+methodCard()+(ready?repCard():'')+reportCard();bar();if(!ready)setTimeout(draw,2500);
+  try{if(window.AndroidApp&&AndroidApp.setCoach)AndroidApp.setCoach(coachText())}catch(e){}}
+ document.addEventListener('change',function(e){if(e.target&&e.target.id==='chMTopic'){mTopic=e.target.value;draw()}});
+ document.addEventListener('click',function(e){var x=e.target.closest&&e.target.closest('[data-ch]');if(!x)return;var k=x.getAttribute('data-ch');
+  if(k==='spell')run(bySeen(spellQs()).slice(0,5).map(prep),'spell');
+  else if(k==='rep')run(bySeen(repeated().map(function(r){return r.q})).slice(0,10).map(function(q){var r=prep(q),n=(repeated().find(function(z){return z.q===q})||{}).n;r.src=(r.src||'')+' · asked in '+n+' shifts';return r}),'rep');
+  else if(k==='method'){var l=null;try{l=fixLesson('Quant',mTopic)}catch(e){}var L=l?P().filter(function(q){return q.s==='Quant'&&(q.pyq||[]).indexOf(l.id)>=0}):[];
+   var list=bySeen(L).slice(0,5).map(prep);if(list.length<5){try{list=list.concat(fresh('Quant',5-list.length,mTopic))}catch(e){}}run(list,'method')}
+  else if(k==='report')share(report())});
+ /* after a coach quiz ends, keep its score (hook called at the start of drawEnd) */
+ function hookEnd(){window.__onQuizEnd=function(sc){var tag=window.__coachRun;window.__coachRun=null;if(!tag)return;
+   var s=st(),n=sc.c+sc.w+sc.sk,d=A().dkey;
+   if(tag==='spell'){s.coachSp=s.coachSp||{};var t=s.coachSp[d]||{n:0,c:0};t.n+=n;t.c+=sc.c;s.coachSp[d]=t}
+   if(tag==='rep'){var r=s.coachRp||{n:0,best:null},p=n?Math.round(sc.c/n*100):0;r.n++;r.best=r.best==null?p:Math.max(r.best,p);s.coachRp=r}
+   try{window.__save()}catch(e){}}}
+ hookEnd();
+ function start(){draw();document.addEventListener('visibilitychange',function(){if(!document.hidden)setTimeout(draw,50)});setInterval(draw,60000);
+  var h=document.getElementById('lkHero');if(h&&window.MutationObserver)new MutationObserver(function(){setTimeout(bar,0)}).observe(h,{childList:true})}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(start,600)});else setTimeout(start,600);
+ window.__coach={draw:draw,report:report,repeated:repeated,spellQs:spellQs,METHOD:METHOD};
 })();
 </script>
 

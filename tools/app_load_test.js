@@ -32,6 +32,10 @@ const aid=((SCHED.find(x=>x.date===dkey)||{items:[]}).items.map(i=>i.l).filter(l
 if(aid){auPlay([aid]);const k=LS.list.findIndex(x=>x.mark===aid);R.auList=LS.list.length;R.auBefore=!!st.course[aid];LS.i=k;lsBar();R.auPassed=k>0&&!R.auBefore&&!!st.heard[aid]&&(TESTED.includes(findL(aid).t)?!st.course[aid]&&(st.miniQ||[]).includes(aid):!!st.course[aid]);R.auId=aid;lsCmd('stop')}
 try{pxBox('<p>check</p>');const pb=document.getElementById('pxBox');R.popOk=!!pb&&!pb.closest('section[hidden]')&&!pb.closest('[hidden]');pxClose()}catch(e){R.popOk=false}
 try{R.dayFn=typeof dayCheck==='function'&&dayNow()===dkey;const SP=Storage.prototype,so=SP.setItem;SP.setItem=function(k,v){if(k==='amalMts')throw new Error('full');return so.call(this,k,v)};save();SP.setItem=so;R.saveWarn=!!document.getElementById('saveWarn')}catch(e){R.saveErr=String(e)}
+try{if(window.__coach){window.__coach.draw();R.coachCards=document.querySelectorAll('#coachBox .chCard').length;R.coachRep=window.__coach.repeated().length;R.coachSp=window.__coach.spellQs().length;R.coachDbg=(function(){try{return typeof PYQ+':'+PYQ.length}catch(e){return String(e)}})();R.coachRpt=window.__coach.report().split(String.fromCharCode(10)).length;
+ const b=document.querySelector('#coachBox [data-ch=spell]');if(b){b.click();R.coachQuiz=/of 5/.test((document.querySelector('#quiz .qtop')||{}).textContent||'')}
+ const m=document.querySelector('#coachBox [data-ch=method]');if(m){m.click();R.coachMethod=/of 5/.test((document.querySelector('#quiz .qtop')||{}).textContent||'')}
+ window.__coachRun='spell';window.__onQuizEnd({c:4,w:1,sk:0});R.coachSaved=!!(st.coachSp&&st.coachSp[dkey]&&st.coachSp[dkey].c===4);}else R.coachCards=-1}catch(e){R.coachErr=String(e)}
 }catch(e){R.err=String(e)}document.title='R:'+JSON.stringify(R)},1500);
 `+html.slice(end);
 function run(day,seed){return new Promise(res=>{const errs=[];const vc=new VirtualConsole();
@@ -56,6 +60,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(!R){P.push(day+': app did not finish loading');continue}
   if(R.err)P.push(day+': '+R.err);if(R.weekErrors)P.push(day+': timetable error: '+R.schedErr);
   if(R.pxErr)P.push(day+': map or past questions error: '+R.pxErr);
+  if(!(R.coachCards>=3)||R.coachQuiz!==true||R.coachMethod!==true||!(R.coachRep>=20)||!(R.coachSp>=60)||R.coachSaved!==true)P.push(day+': coach cards broken '+JSON.stringify([R.coachDbg,R.coachCards,R.coachQuiz,R.coachMethod,R.coachRep,R.coachSp,R.coachErr]));
   if(!R.pyqN)P.push(day+': past MTS questions did not load');if(R.pyqN&&!/Quant:[1-9]/.test(R.fmReal||''))P.push(day+': full mock has no real SSC questions '+(R.fmReal||R.pxErr));if(R.rcFirst!==true)P.push(day+': reading comprehension does not show the question first '+R.rcFirst);if(R.pyqN&&!/^[1-9]/.test(R.qqReal||''))P.push(day+': pop-up quiz has no real SSC questions');if(!R.mapN||R.mapTiles<30)P.push(day+': India map did not draw');
   if(!R.mapAnswered)P.push(day+': India map quiz did not take an answer');if(R.mapLearnKL!=='Kerala')P.push(day+': India map learn mode did not show Kerala');
   if(!R.pyqQuiz)P.push(day+': past MTS questions quiz did not start');
@@ -69,7 +74,7 @@ function run(day,seed){return new Promise(res=>{const errs=[];const vc=new Virtu
   if(R.auId&&!R.auPassed)P.push(day+': Audio Schedule: '+R.auId+' played to its end was not marked right (heard; passed only for untested classes; 3 questions queued for tested ones)');
   const miss=sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)&&l.date>='2026-12-14').map(l=>l.id).filter(i=>!R.extra.includes(i));
   if(miss.length)P.push(day+': classes in schedule.json missing in the app: '+miss.join(','));
-  console.log(day,'real:',R.fmReal,'qq',R.qqReal,'wk',R.wkReal,'| today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| news rows',R.newsRows,'list',R.newsPlay,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.sm?'| study mark '+(R.studyOn?'on':'MISSING')+'/'+(R.studyOff?'off':'MISSING'):'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
+  console.log(day,'coach',R.coachCards,R.coachRep,R.coachSp,R.coachQuiz,R.coachMethod,'rpt',R.coachRpt,'real:',R.fmReal,'qq',R.qqReal,'wk',R.wkReal,'| today:',R.today.join(' '),'| past Qs',R.pyqN,'buttons',R.pyqBtns,'| map',R.mapN,'| news rows',R.newsRows,'list',R.newsPlay,'| evening tests',R.evBtns,R.evQuiz?'started '+R.evN+' Qs':'',R.sm?'| study mark '+(R.studyOn?'on':'MISSING')+'/'+(R.studyOff?'off':'MISSING'):'',R.auId?'| audio '+R.auId+' '+R.auList+' parts, passed '+R.auPassed:'');}
  // a class added later only to schedule.json must appear on its day
  const n=Math.max(...sched.lessons.filter(l=>/^Extra\d+$/.test(l.id)).map(l=>+l.id.slice(5)))+1;
  const probe=JSON.parse(JSON.stringify(sched));const fdays=[...new Set(probe.lessons.map(l=>l.date))].sort().filter(d=>d>='2027-01-04'&&d<='2027-02-20'&&![0,4].includes(new Date(d+'T12:00:00').getDay()))

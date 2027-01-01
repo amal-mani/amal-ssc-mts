@@ -202,6 +202,21 @@ public class MainActivity extends Activity {
     }
 
     class AppBridge {
+        /** what the 8 PM "you have not studied today" note should list: today's left work and weak topics */
+        /** "Send my report to Claude": the Android share sheet, so he can pick the Claude app */
+        @JavascriptInterface
+        public void share(String text) {
+            runOnUiThread(() -> {
+                try {
+                    Intent it = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text);
+                    startActivity(Intent.createChooser(it, "Send report to"));
+                } catch (Exception e) { }
+            });
+        }
+        @JavascriptInterface
+        public void setCoach(String text) {
+            getSharedPreferences(Alarms.PREFS, MODE_PRIVATE).edit().putString("coach", text == null ? "" : text).apply();
+        }
         @JavascriptInterface
         public void listen(String json, String name, int start, float rate) {
             askBackground(false);
@@ -374,7 +389,7 @@ public class MainActivity extends Activity {
     }
 
     /** coming back to the app also finishes or refreshes the natural-voice download */
-    @Override protected void onResume() { super.onResume(); AudioPack.sync(this); }
+    @Override protected void onResume() { super.onResume(); AudioPack.sync(this); Alarms.markOpened(this); }
 
     @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
     @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }

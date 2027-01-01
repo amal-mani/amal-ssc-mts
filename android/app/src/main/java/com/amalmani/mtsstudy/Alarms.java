@@ -46,6 +46,7 @@ public class Alarms extends BroadcastReceiver {
             if (b != null) schedule(c, am, i, b);
         }
         scheduleDayQ(c, am);
+        scheduleNudge(c, am);
         StudyBreak.schedule(c);
     }
 
@@ -67,6 +68,47 @@ public class Alarms extends BroadcastReceiver {
                 else am.set(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), dayQPi(c, k));
             } catch (Exception e) { }
         }
+    }
+
+    static int today() { return (int) ((System.currentTimeMillis() + 19800000L) / 86400000L); }
+
+    /** the app was opened today (MainActivity.onResume) */
+    static void markOpened(Context c) {
+        c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putInt("lastOpen", today()).apply();
+    }
+
+    static PendingIntent nudgePi(Context c) {
+        return PendingIntent.getBroadcast(c, 160, new Intent(c, Alarms.class).setAction("com.amalmani.mtsstudy.NUDGE"),
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+    }
+
+    /** 8 PM every day: if the app was not opened today, remind him what is left */
+    static void scheduleNudge(Context c, AlarmManager am) {
+        Calendar t = Calendar.getInstance();
+        t.set(Calendar.HOUR_OF_DAY, 20); t.set(Calendar.MINUTE, 0); t.set(Calendar.SECOND, 0); t.set(Calendar.MILLISECOND, 0);
+        if (t.getTimeInMillis() <= System.currentTimeMillis() + 1000) t.add(Calendar.DAY_OF_MONTH, 1);
+        try {
+            if (Build.VERSION.SDK_INT >= 23) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), nudgePi(c));
+            else am.set(AlarmManager.RTC_WAKEUP, t.getTimeInMillis(), nudgePi(c));
+        } catch (Exception e) { }
+    }
+
+    static boolean nudge(Context c) {
+        android.content.SharedPreferences sp = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        if (sp.getInt("lastOpen", -1) == today()) return false;  // he studied today: stay quiet
+        NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
+        Sound.channel(nm, CHANNEL, "Study routine", "Wake-up, daily mock and study reminders (the app plays the alarm sound itself)");
+        Intent open = new Intent(c, MainActivity.class).putExtra("hash", "today")
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        PendingIntent tap = PendingIntent.getActivity(c, 161, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        String coach = sp.getString("coach", "");
+        String text = "You have not opened the app today. " + (coach.isEmpty() ? "Do today's class and the short test." : coach);
+        Notification.Builder nb = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(c, CHANNEL) : new Notification.Builder(c);
+        nb.setSmallIcon(android.R.drawable.ic_lock_idle_alarm).setContentTitle("MTS Study: today is not done yet 📚")
+                .setContentText(text).setStyle(new Notification.BigTextStyle().bigText(text))
+                .setContentIntent(tap).setAutoCancel(true).setCategory(Notification.CATEGORY_REMINDER);
+        try { if (nm != null) nm.notify(160, nb.build()); } catch (SecurityException e) { }
+        return true;
     }
 
     static void dayQ(Context c) {
@@ -167,6 +209,13 @@ public class Alarms extends BroadcastReceiver {
             return;
         }
         if (action.equals(StudyBreak.ACTION)) { StudyBreak.fire(c); return; }
+        if (action.equals("com.amalmani.mtsstudy.NUDGE")) {
+            boolean shown = nudge(c);
+            AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
+            if (am != null) scheduleNudge(c, am);
+            if (shown) Sound.play(c, false, 4000, goAsync());
+            return;
+        }
         if (action.equals("com.amalmani.mtsstudy.DAYQ")) {
             dayQ(c);
             AlarmManager am = (AlarmManager) c.getSystemService(Context.ALARM_SERVICE);
