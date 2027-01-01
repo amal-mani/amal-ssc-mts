@@ -1037,6 +1037,7 @@ function drawCA(){
   const day=CA.days[caSel];
   $('caItems').innerHTML=day.items.map((it,i)=>`<div class="fc" style="--c:#be185d" data-i="${i}"><span class="k">${esc(it.cat)}</span><span class="f">${esc(it.title)}</span><span class="ex">${esc(it.text)}</span>${it.gk?`<span class="ex"><span class="mark">GK</span> ${esc(it.gk)}</span>`:''}<span class="row" style="justify-content:flex-start;margin-top:auto"><button class="speak">▶ Play from here</button></span></div>`).join('');
   $('caItems').querySelectorAll('.fc').forEach(el=>{const it=day.items[+el.dataset.i];el.querySelector('.speak').onclick=()=>caPlayFrom(caSel,+el.dataset.i)});
+  if(day.kerala&&Array.isArray(day.kerala.items)&&day.kerala.items.length)$('caItems').insertAdjacentHTML('beforeend',`<h3 style="grid-column:1/-1;margin:18px 0 4px">This week in Kerala (${esc(day.kerala.week||'')})</h3><p class="small" style="grid-column:1/-1;margin:0 0 6px">For Kerala PSC and SSC state GK. The story version plays in Bus mode.</p>`+day.kerala.items.map(it=>`<div class="fc kfc" style="--c:#0f766e"><span class="k">Kerala</span><span class="f">${esc(it.title)}</span><span class="ex">${esc(it.text)}</span></div>`).join(''));
   $('caQuiz').disabled=!(day.quiz&&day.quiz.length);
   $('caSrc').innerHTML=(day.sources||[]).length?'Sources: '+day.sources.map(x=>`<a href="${esc(su(x.url))}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', '):'';
 }

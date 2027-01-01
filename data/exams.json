@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Dates come from the official sites or from news pages that quote the official notice. Always read the official notice before you apply. Besides SSC, Railway and Kerala PSC, the app also tracks central bodies like CSIR and ISRO.",
  "items": [
   {
@@ -481,6 +481,41 @@
    "lang": "Kerala PSC: general posts (clerk, attender, police) have each question in English and Malayalam side by side. Technical posts are usually English only. The exact medium is in the exam programme."
   },
   {
+   "id": "csir-cbri-mts-03-2026",
+   "body": "CSIR",
+   "name": "CSIR-CBRI (Roorkee): 1 MTS post (Advt CSIR-CBRI-03/2026)",
+   "level": "10th pass",
+   "status": "open",
+   "start": "",
+   "end": "2027-01-14",
+   "exam": "",
+   "text": "CSIR Central Building Research Institute, Roorkee, wants 1 Multi-Tasking Staff. 10th pass; 12th is desirable. Age 18 to 25 as on the last date, 14 January 2027, with age relaxation as per rules. Read the official PDF before you apply.",
+   "who": "10th pass. Age 18 to 25 as on 14 January 2027.",
+   "fee": "",
+   "pwd": "Age relaxation: PwD candidates get 10 years extra (General), 13 years (OBC), 15 years (SC/ST) in central government Group C and MTS posts, as per central government rules. OBC gets 3 years and SC/ST 5 years. Check the exact relaxation in the notice.",
+   "apply": "https://cbri.res.in/wp-content/uploads/2026/12/MTS-Final-advt.-.pdf",
+   "notice": "https://cbri.res.in/wp-content/uploads/2026/12/MTS-Final-advt.-.pdf",
+   "src": "https://www.freejobalert.com/articles/csir-cbri-multi-tasking-staff-recruitment-2026-3090192"
+  },
+  {
+   "id": "rrb-groupd-10-2026",
+   "body": "Railway",
+   "name": "RRB Group D Level 1 (CEN 10/2026)",
+   "level": "10th pass or ITI",
+   "status": "soon",
+   "start": "2027-01-05",
+   "end": "2027-02-03",
+   "exam": "Not announced yet",
+   "text": "About 35,600 Level 1 posts (from an indicative notice). Applications open 5 January to 3 February 2027 on rrbapply.gov.in. Before you apply, make sure the name and date of birth on your Aadhaar match your 10th certificate, and that Aadhaar has a recent photo. Read the full official CEN when it comes out.",
+   "who": "10th pass or ITI (reported). Age 18 to 36 as on 1 January 2027 (reported). Check the official CEN.",
+   "fee": "",
+   "pwd": "Age relaxation: PwD candidates get 10 years extra (General), 13 years (OBC), 15 years (SC/ST) in Railway posts too, as per central government rules. OBC gets 3 years and SC/ST 5 years. Check the exact relaxation in the notice.",
+   "apply": "https://www.rrbapply.gov.in",
+   "notice": "https://www.rrbapply.gov.in",
+   "src": "https://news.careers360.com/rrb-group-d-recruitment-2026-level-notice-35000-vacancies-registration-deadline-aadhaar-selection-rrbapply-gov-in",
+   "lang": "RRB exams can be taken in English, Hindi or a regional language such as Malayalam. You choose when you apply."
+  },
+  {
    "id": "ssc-mts-2026",
    "body": "SSC",
    "name": "SSC MTS & Havaldar 2026",
@@ -556,19 +591,19 @@
   {
    "id": "rrb-ntpc-ug-2026",
    "body": "Railway",
-   "name": "RRB NTPC Undergraduate (CEN 07/2026)",
+   "name": "RRB NTPC Undergraduate (CEN 07/2026): exam now, 2 to 11 January",
    "level": "12th pass",
    "status": "closed",
    "start": "2026-10-15",
    "end": "2026-11-13",
-   "exam": "Not announced yet",
-   "text": "About 1,688 posts for 12th pass. Applications were open 15 October to 13 November 2026. The correction window was 16 to 25 November. Now closed.",
+   "exam": "CBT 1: 2, 4, 5, 6, 7, 8, 9 and 11 January 2027",
+   "text": "About 1,688 posts for 12th pass. CBT 1 runs on 2, 4, 5, 6, 7, 8, 9 and 11 January 2027, three shifts a day. The city slip comes about 8 to 10 days before your date, and the admit card about 4 days before. Log in at rrb.digialm.com with your registration number and date of birth. Check your own date, shift and centre on the admit card.",
    "who": "12th pass.",
    "fee": "",
-   "pwd": "",
-   "apply": "https://www.rrbapply.gov.in",
+   "pwd": "Age relaxation: PwD candidates get 10 years extra (General), 13 years (OBC), 15 years (SC/ST) in Railway posts too, as per central government rules. OBC gets 3 years and SC/ST 5 years. Check the exact relaxation in the notice.",
+   "apply": "https://rrb.digialm.com",
    "notice": "https://www.rrbapply.gov.in",
-   "src": "https://www.rrbapply.gov.in",
+   "src": "https://testbook.com/news/rrb-ntpc-ug-city-intimation-slip-cen-07-2026-out/",
    "lang": "RRB exams can be taken in English, Hindi or a regional language such as Malayalam. You choose when you apply."
   },
   {

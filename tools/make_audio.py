@@ -105,6 +105,11 @@ def build():
         for x in news:
             add('news', x['title'], part(x['title'] + '.', 250), part(x.get('ml') or x['text'], 300),
                 part('Remember: ' + x['gk']) if x.get('gk') else None)
+    # weekly Kerala episode (Amal, 1 Jan 2027): the week's Kerala news as a serial part, for Kerala PSC and SSC state GK
+    ker = day.get('kerala') if fresh else None
+    if ker and ker.get('episode'):
+        add('castory', 'This week in Kerala (' + str(ker.get('week', '')) + ')', part('This week in Kerala.', 500),
+            *[part(t, 600) for t in ker['episode'] if str(t).strip()])
     for i, x in enumerate(news[:10]):
         add('newsquiz', 'News quiz ' + str(i + 1),
             part('News quiz. ' + x['title'] + '. What do you remember about this?', 2500),
