@@ -810,12 +810,15 @@ function weekLessons(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)retu
 function wkStatus(date){if((st.wk[date]||0)>=PASS)return'pass';if(st.wkTry[date])return'fail';if(date<dkey)return'missed';return'open'}
 function blockWeek(){let sc;try{sc=SCHED}catch(e){return null}for(const d of sc){if(d.date>dkey)break;if(d.date<PLAN_FROM||!d.items.some(it=>it.weekly))continue;const s=wkStatus(d.date);
   if((s==='fail')||(s==='missed'))if(weekLessons(d.date).some(l=>LQ[l.id]))return d.date}return null}
+function revWeekOf(id){try{for(const d of SCHED){if(d.date>dkey)break;if(!d.items.some(it=>it.weekly))continue;const s=wkStatus(d.date);if((s==='fail'||s==='missed')&&!st.rev[d.date+'|'+id]&&weekLessons(d.date).some(x=>x.id===id))return d.date}}catch(e){}return null}
+function revAudio(){try{const P=auPack(),seen=new Set(),out=[];for(const d of SCHED){if(d.date>dkey)break;if(!d.items.some(it=>it.weekly))continue;const s=wkStatus(d.date);if(s!=='fail')continue;weekLessons(d.date).forEach(l=>{if(!st.rev[d.date+'|'+l.id]&&!seen.has(l.id)&&TOP.lessons[l.id]&&TOP.lessons[l.id].story){seen.add(l.id);out.push(...auItems(l,P))}})}return out}catch(e){return[]}}
+const REV_PASS=80; /* revision check: 4 of 5 right (Amal, 1 Jan 2027: works full time, short checks) */
 function revListen(l,txt){const has=TOP&&TOP.lessons&&TOP.lessons[l.id]&&TOP.lessons[l.id].story;return has?`<a href="#" data-lt="aud" data-id="${l.id}">🔊 ${txt} (in the app)</a>`:`<a href="${dayUrl(l.day)}" target="_blank" rel="noopener">${txt}: Day ${l.day} video ↗</a>`}
 function revRows(date){const s=wkStatus(date);const ls=weekLessons(date);
-  if(s==='missed')return `<li style="--c:#a16207"><span class="t">Missed</span><span class="what">Weekly test of ${esc(fmtDate(date))} was not taken<span class="how">Take it now. New classes stay locked until you pass it.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">Start</button><a href="#" class="small otherDev" data-lt="wkother" data-date="${date}">Took it on your other device?</a></span></li>`;
+  if(s==='missed')return `<li style="--c:#a16207"><span class="t">Missed</span><span class="what">Weekly test of ${esc(fmtDate(date))} was not taken<span class="how">Take it when you can. New classes stay open.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">Start</button><a href="#" class="small otherDev" data-lt="wkother" data-date="${date}">Took it on your other device?</a></span></li>`;
   const done=ls.filter(l=>st.rev[date+'|'+l.id]).length,all=done===ls.length;
-  return `<li style="--c:#b91c1c"><span class="t">Revision</span><span class="what">Week of ${esc(fmtDate(date))}: weekly test ${st.wk[date]||0}%, below ${PASS}%<span class="how">For each class below, do its short test. Pass it (${PASS}%) and the class ticks itself. If you don't pass, listen to that audio class again, then tick it. When all are ticked, retake the weekly test. New classes are locked until you pass.</span></span><span class="small" style="white-space:nowrap">${done}/${ls.length}</span></li>`
-   +ls.map(l=>{const r=!!st.rev[date+'|'+l.id];return `<li style="--c:${COL[l.t]}"><span class="t">${TNAME[l.t]}</span><span class="what">${esc(l.title)}<span class="how">${r?'Done.':(st.revFail&&st.revFail[date+'|'+l.id])?`<b>Test not passed:</b> ${revListen(l,'▶ listen to this class again')}, then tick it ○`:`<a href="#" data-lt="test" data-id="${l.id}">▶ Do its short test</a> · or ${revListen(l,'listen to the class')}`}${noteLink(l)}</span></span><button class="tick" aria-pressed="${r}" data-lt="rew" data-id="${l.id}" data-date="${date}" aria-label="Rewatched">${r?'✓':''}</button></li>`}).join('')
+  return `<li style="--c:#b91c1c"><span class="t">Revision</span><span class="what">Week of ${esc(fmtDate(date))}: weekly test ${st.wk[date]||0}%, below ${PASS}%<span class="how">For each class below, do its 5-question check. 4 right and the class ticks itself. If not, listen to that class again (it is also in your walking audio), then tick it. When all are ticked, retake the weekly test. New classes stay open; if the retake fails, only the classes you got wrong come back.</span></span><span class="actCol"><span class="small" style="white-space:nowrap">${done}/${ls.length}</span>${done<ls.length?'<button class="btn" style="padding:8px 14px" data-lt="revall">🔊 Play the ones left</button>':''}</span></li>`
+   +ls.map(l=>{const r=!!st.rev[date+'|'+l.id];return `<li style="--c:${COL[l.t]}"><span class="t">${TNAME[l.t]}</span><span class="what">${esc(l.title)}<span class="how">${r?'Done.':(st.revFail&&st.revFail[date+'|'+l.id])?`<b>Test not passed:</b> ${revListen(l,'▶ listen to this class again')}, then tick it ○`:`<a href="#" data-lt="test" data-id="${l.id}">▶ Do its 5-question check</a> · or ${revListen(l,'listen to the class')}`}${noteLink(l)}</span></span><button class="tick" aria-pressed="${r}" data-lt="rew" data-id="${l.id}" data-date="${date}" aria-label="Rewatched">${r?'✓':''}</button></li>`}).join('')
    +`<li style="--c:#a16207"><span class="t">Retake</span><span class="what">Weekly test of ${esc(fmtDate(date))}<span class="how">${all?'Ready: all classes done.':'Unlocks when all classes above are ticked.'}</span></span><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}" ${all?'':'disabled'}>Retake</button></li>`}
 /* 13 Dec 2026: the plan restarts on PLAN_FROM (14 Dec) after the leave. A class planned from that day on is not held back by a class,
    weekly test or mock from before the break; those older classes stay open to catch up, in their own order. */
@@ -825,7 +828,7 @@ const afterBreak=(l,p)=>{const a=sDate(l.id),b=sDate(p.id);return !!(a&&b&&a>=PL
    A class is open when the class before it is passed, or when every class of its subject from two or more
    schedule days back is passed. So today's and yesterday's classes can all be heard before testing. */
 const dayIx=d=>{try{return SCHED.findIndex(x=>x.date===d)}catch(e){return -1}};
-const unlocked=l=>{if(!TESTED.includes(l.t))return true;if(!st.course[l.id]&&(blockWeek()||mockBlock()||dmBlock()))return false;const p=prevL(l);if(!p||!!st.course[p.id]||afterBreak(l,p))return true;
+const unlocked=l=>{if(!TESTED.includes(l.t))return true;if(!st.course[l.id]&&(mockBlock()||dmBlock()))return false;const p=prevL(l);if(!p||!!st.course[p.id]||afterBreak(l,p))return true;
   try{const a=TRACKS[l.t],i=a.indexOf(l);let f=null;for(let j=0;j<i;j++){const x=a[j];if(!st.course[x.id]&&!(j>0&&afterBreak(x,a[j-1])&&false)){f=x;break}}
    if(!f)return true;const il=dayIx(sDate(l.id)),fi=dayIx(sDate(f.id));return il>=0&&fi>=0&&il-fi<=1}catch(e){return false}};
 function act(l){
@@ -835,7 +838,7 @@ function act(l){
   if(l.t==='Mock')return `<button class="btn ghost" style="padding:8px 14px" data-lt="score" data-id="${l.id}">Enter score</button>`;
   return `<button class="btn ghost" style="padding:8px 14px" data-lt="done" data-id="${l.id}">Mark done</button>`;
 }
-const lockNote=l=>{if(!blockWeek()&&(mockBlock()||dmBlock())){const mb=mockBlock();return `<span class="how">Locked: take your compulsory mock first <span class="lkMockBtns" style="display:inline-flex;gap:6px;flex-wrap:wrap;margin-top:6px">${mb?`<button class="btn" type="button" style="padding:6px 12px" data-px="fm">Take compulsory mock (90 Q)</button><button class="btn ghost" type="button" style="padding:6px 12px" data-px="dm">Daily mock (20 Q)</button>`:`<button class="btn" type="button" style="padding:6px 12px" data-px="dm">Take today's mock (20 Q)</button>`}</span></span>`}const b=blockWeek();if(b)return `<span class="how">Locked: finish the revision for the week of <b>${esc(fmtDate(b))}</b> first</span>`;const p=prevL(l);let d='';try{d=p?sDate(p.id):''}catch(e){}const dd=d&&SCHED.find(x=>x.date===d);const ev=dd&&evIds(dd).length;return `<span class="how">Locked: pass the <b>${p?esc(p.title):''}</b> test first${ev?` <button class="btn" type="button" style="padding:6px 12px;margin-top:6px" data-ev="${d}">📝 Take the evening test of ${esc(fmtDate(d))}</button> (60% opens the next classes)`:''}</span>`};
+const lockNote=l=>{if(!blockWeek()&&(mockBlock()||dmBlock())){const mb=mockBlock();return `<span class="how">Locked: take your compulsory mock first <span class="lkMockBtns" style="display:inline-flex;gap:6px;flex-wrap:wrap;margin-top:6px">${mb?`<button class="btn" type="button" style="padding:6px 12px" data-px="fm">Take compulsory mock (90 Q)</button><button class="btn ghost" type="button" style="padding:6px 12px" data-px="dm">Daily mock (20 Q)</button>`:`<button class="btn" type="button" style="padding:6px 12px" data-px="dm">Take today's mock (20 Q)</button>`}</span></span>`}const p=prevL(l);let d='';try{d=p?sDate(p.id):''}catch(e){}const dd=d&&SCHED.find(x=>x.date===d);const ev=dd&&evIds(dd).length;return `<span class="how">Locked: pass the <b>${p?esc(p.title):''}</b> test first${ev?` <button class="btn" type="button" style="padding:6px 12px;margin-top:6px" data-ev="${d}">📝 Take the evening test of ${esc(fmtDate(d))}</button> (60% opens the next classes)`:''}</span>`};
 let TOP={lessons:{},daily:[]};
 const noteLink=l=>TOP.lessons[l.id]?` · <a href="#" data-lt="notes" data-id="${l.id}">Notes and tricks</a>`:'';
 function openNotes(id){const l=findL(id),n=TOP.lessons[id];if(!l||!n)return;
@@ -858,7 +861,9 @@ function drawTricks(){
 function refreshAll(){try{drawTricks()}catch(e){}try{drawPlan();drawCourse();drawSched();drawStats()}catch(e){}}
 function goPractice(){const b=document.querySelector('nav button[data-tab=practice]');if(b)b.click();setTimeout(()=>{try{$('quiz').scrollIntoView({block:'start'})}catch(e){}},30)}
 function startLessonTest(id){const l=findL(id);const qs=LQ[id];
-  if(qs&&qs.length){goPractice();startQuiz(shuffle(Q.filter(q=>q.lesson===id)).slice(0,5).concat(realPick(null,3,[id])),true,{lesson:id})}
+  if(qs&&qs.length){goPractice();const rv=revWeekOf(id);
+    if(rv){const a=shuffle(Q.filter(q=>q.lesson===id)).slice(0,3),b=realPick(null,5-a.length,[id]);let L=a.concat(b);if(L.length<5)L=L.concat(shuffle(Q.filter(q=>q.lesson===id)).filter(q=>!L.includes(q)).slice(0,5-L.length));startQuiz(L.slice(0,5),true,{lesson:id,rev:rv})}
+    else startQuiz(shuffle(Q.filter(q=>q.lesson===id)).slice(0,5).concat(realPick(null,3,[id])),true,{lesson:id})}
   else openScore(id,'test')}
 function weeklyQs(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)return[];
   const cur=[],prev=[];SCHED.slice(0,i).forEach((d,k)=>d.items.forEach(it=>{if(it.l&&LQ[it.l.id])(k>=i-6?cur:prev).push(...Q.filter(q=>q.lesson===it.l.id))}));
@@ -876,6 +881,7 @@ function openScore(id,kind,msg){const l=id&&findL(id);const box=$('scoreBox');
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lt]');if(!b||b.disabled)return;if(b.tagName==='A')e.preventDefault();const id=b.dataset.id,k=b.dataset.lt;
   if(k==='test')startLessonTest(id);else if(k==='score')openScore(id,'score');else if(k==='other')openScore(id,'other');else if(k==='wkother')openWkOther(b.dataset.date);else if(k==='weekly')startWeekly(b.dataset.date);
   else if(k==='notes'){e.preventDefault();openNotes(id)}
+  else if(k==='revall'){e.preventDefault();const L=revAudio();if(L.length)lsPlay({name:'🎧 Revision classes',list:L},0)}
   else if(k==='aud'){e.preventDefault();try{const l=findL(id),L=l?auItems(l,auPack()):[];if(L.length)lsPlay({name:'🎧 Revision: '+l.title,list:L},0);else openNotes(id)}catch(err){openNotes(id)}}
   else if(k==='rew'){e.preventDefault();const key=b.dataset.date+'|'+id;if(st.rev[key])delete st.rev[key];else st.rev[key]=true;save();refreshAll()}
   else if(k==='done'){(st.course[id]=true,(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey));st.today.ids[id]=(findL(id)||{}).t;save();refreshAll()}else if(k==='undo'){delete st.course[id];delete st.lq[id];save();refreshAll()}});
@@ -965,7 +971,7 @@ function drawQ(){
   $('skip').onclick=()=>answer(-1);
 }
 function answer(i){
-  if(answered)return;answered=true;const q=set[qi];const ok=i===q.a;
+  if(answered)return;answered=true;const q=set[qi];const ok=i===q.a;q._w=!ok;
   const btns=$('quiz').querySelectorAll('.opt');
   btns.forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('right');else if(k===i)b.classList.add('wrong')});
   if(i===-1){score.sk++;if(!st.mistakes.includes(q.id))st.mistakes.push(q.id);mkWrong(q.id)}
@@ -980,16 +986,17 @@ function answer(i){
   if(!ok&&i!==-1)try{whyAsk(q)}catch(e){}
 }
 function studyMark(on){window._qOn=!!on;try{if(window.AndroidApp&&AndroidApp.setStudying)AndroidApp.setStudying(on?Date.now()+15*60000:0)}catch(e){}}
+window.__quiz=()=>({set,qi,qctx,score}); /* read-only view for the app tests */
 function drawEnd(){studyMark(0);try{if(window.__onQuizEnd)window.__onQuizEnd(Object.assign({},score))}catch(e){}
   if(qctx){const pct=Math.round(score.c/set.length*100);
     if(qctx.lesson){const l=findL(qctx.lesson);const best=Math.max(pct,st.lq[l.id]||0);st.lq[l.id]=best;let msg;
-      try{const bw=blockWeek();if(bw&&weekLessons(bw).some(x=>x.id===l.id)){if(!st.revFail)st.revFail={};const key=bw+'|'+l.id;if(pct>=PASS){st.rev[key]=true;delete st.revFail[key]}else if(!st.rev[key])st.revFail[key]=true;save()}}catch(e){}
+      try{const bw=qctx.rev||revWeekOf(l.id)||blockWeek();if(bw&&weekLessons(bw).some(x=>x.id===l.id)){if(!st.revFail)st.revFail={};const key=bw+'|'+l.id,rp=qctx.rev?REV_PASS:PASS;if(pct>=rp){st.rev[key]=true;delete st.revFail[key]}else if(!st.rev[key])st.revFail[key]=true;save()}}catch(e){}
       if(pct>=PASS){(st.course[l.id]=true,(st.doneOn=st.doneOn||{})[l.id]=(st.doneOn[l.id]||dkey));st.today.ids[l.id]=l.t;const a=TRACKS[l.t],nx=a[a.indexOf(l)+1];msg=`<p class="result" style="color:#15803d">Passed: ${pct}%</p><p>Well done! ${nx?`Next class unlocked: <b>${esc(nx.title)}</b> (Falcon Day ${nx.day}).`:'You finished this subject!'}</p>`}
       else msg=`<p class="result" style="color:#b91c1c">${pct}%: not yet</p><p>You need ${PASS}% to unlock the next class. Read the explanations, <a href="${dayUrl(l.day)}" target="_blank" rel="noopener">watch Day ${l.day} again ↗</a>, then retry.</p>`;
       save();refreshAll();
       $('quiz').innerHTML=`<p class="small">${esc(TNAME[l.t])} test: ${esc(l.title)}</p>${msg}<p class="small">${score.c} of ${set.length} correct</p><div class="row" style="justify-content:flex-start"><button class="btn${pct>=PASS?' ghost':''}" data-lt="test" data-id="${l.id}">Retry test</button><button class="btn${pct>=PASS?'':' ghost'}" id="toSched">Back to my schedule</button></div>`;
       $('toSched').onclick=()=>document.querySelector('nav button[data-tab=sched]').click();return}
-    if(qctx.weekly){const wd=qctx.weekly;st.wkTry[wd]=true;st.wk[wd]=Math.max(pct,st.wk[wd]||0);if(pct<PASS){Object.keys(st.rev).forEach(k=>{if(k.startsWith(wd+'|'))delete st.rev[k]});if(st.revFail)Object.keys(st.revFail).forEach(k=>{if(k.startsWith(wd+'|'))delete st.revFail[k]})}save();refreshAll();
+    if(qctx.weekly){const wd=qctx.weekly;st.wkTry[wd]=true;st.wk[wd]=Math.max(pct,st.wk[wd]||0);if(pct<PASS){const wk=new Set(weekLessons(wd).map(x=>x.id)),bad=new Set();set.forEach(q=>{if(!q._w)return;[q.lesson].concat(q.pyq||[]).forEach(x=>{if(x&&wk.has(x))bad.add(x)})});bad.forEach(x=>{delete st.rev[wd+'|'+x];if(st.revFail)delete st.revFail[wd+'|'+x]})}save();refreshAll();
       $('quiz').innerHTML=`<p class="small">Weekly test</p><p class="result">${pct}%</p><p>${score.c} of ${set.length} correct. ${pct>=PASS?'Passed! Great revision. Your next classes are unlocked.':'Below '+PASS+'%. This week\'s classes are now in your revision list on Today and Schedule. Do each class\'s short test: passing it ticks the class. If you don\'t pass, listen to that class again and tick it. Then retake this test on any day.'}</p><div class="row" style="justify-content:flex-start"><button class="btn" id="toSched">Back to my schedule</button></div>`;
       $('toSched').onclick=()=>document.querySelector('nav button[data-tab=sched]').click();return}}
   const marks=score.c*2-score.w*.5;const att=score.c+score.w;
@@ -1091,7 +1098,7 @@ $('sbClose').onclick=()=>{$('scoreBox').hidden=true};
 $('sbForm').onsubmit=e=>{e.preventDefault();const box=$('scoreBox'),id=box.dataset.id,kind=box.dataset.kind,l=findL(id);const sc=+$('sbS').value,mx=+$('sbM').value;
   if(!(mx>0)||sc<0||sc>mx){$('sbText').textContent='Please check the score.';return}
   const pct=Math.round(sc/mx*100);
-  if(kind==='wkother'){const wd=id;st.wkTry[wd]=true;st.wk[wd]=Math.max(pct,st.wk[wd]||0);if(pct<PASS){Object.keys(st.rev).forEach(k=>{if(k.startsWith(wd+'|'))delete st.rev[k]});if(st.revFail)Object.keys(st.revFail).forEach(k=>{if(k.startsWith(wd+'|'))delete st.revFail[k]})}save();refreshAll();
+  if(kind==='wkother'){const wd=id;st.wkTry[wd]=true;st.wk[wd]=Math.max(pct,st.wk[wd]||0);save();refreshAll();
     $('sbForm').hidden=true;$('sbText').textContent=pct>=PASS?`Saved: ${pct}%. Passed, so your new classes are open again.`:`Saved: ${pct}%. You need ${PASS}%. This week's classes are now in your revision list.`;return}
   if(kind==='score'){(st.course[id]=true,(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey));st.today.ids[id]=l.t;st.lq[id]=pct;st.myMocks.push({date:dkey,name:'Falcon '+l.title,type:mx===150?'Full mock':'Sectional',score:sc,max:mx,attempt:'first',source:'Falcon'});save();box.hidden=true;refreshAll();try{drawMocks()}catch(e){}return}
   st.lq[id]=Math.max(pct,st.lq[id]||0);if(pct>=PASS){(st.course[id]=true,(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey));st.today.ids[id]=l.t}save();refreshAll();
@@ -2649,6 +2656,7 @@ function lsQuizQ(q,n){const opts=q.o.map((o,i)=>'Option '+lsAB[i]+': '+o).join('
   return lsQ('Question '+n,String(q.q).replace(/_+/g,' blank ').replace(/[\s:.?]+$/,'')+'? '+opts+'. Think now.','The answer is '+lsAB[q.a]+': '+q.o[q.a]+'. '+(q.e||''),7000)}
 function lsAudioQs(pool,n){return shuffle(pool.filter(q=>(q.s==='GA'||q.s==='English')&&Array.isArray(q.o)&&q.o.length===4&&String(q.q).length<260&&!/\n/.test(q.q))).slice(0,n)}
 function lsLists(){const out=[];
+  try{const r=revAudio();if(r.length)out.push({k:'rev',name:'Revision classes to listen again',list:r})}catch(e){}
   try{const d=CA&&CA.days&&CA.days[0];if(d)out.push({k:'today',name:'Latest news ('+fmtDate(d.date)+')',list:d.items.map(x=>lsItem(x.title,x.text+(x.gk?' Remember: '+x.gk:'')))})}catch(e){}
   try{(MON.months||[]).forEach((m,i)=>{if(i<6)out.push({k:'m'+i,name:m.name,list:m.items.map(x=>lsItem(x.title,x.text+(x.gk?' Remember: '+x.gk:'')))})});
     if((MON.months||[]).length)out.push({k:'all',name:'All 6 months of news',list:MON.months.flatMap(m=>m.items.map(x=>lsItem(m.name.split(' (')[0]+': '+x.title,x.text)))})}catch(e){}
