@@ -770,6 +770,7 @@ $('bigger').onclick=()=>{st.fs=Math.min(26,st.fs+2);setFs();save()};
 $('smaller').onclick=()=>{st.fs=Math.max(14,st.fs-2);setFs();save()};
 $('bigger2').onclick=$('bigger').onclick;$('smaller2').onclick=$('smaller').onclick;
 
+function hush(){try{if(window.AndroidTTS&&AndroidTTS.stop)AndroidTTS.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}const b=document.getElementById('nbRead');if(b)b.textContent='🔊 Read'}
 function speak(t){if(window.AndroidTTS){try{AndroidTTS.speak(String(t))}catch(e){}return}try{const u=new SpeechSynthesisUtterance(t);u.lang='en-IN';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 
 /* tabs */
@@ -809,11 +810,12 @@ function weekLessons(date){const i=SCHED.findIndex(x=>x.date===date);if(i<0)retu
 function wkStatus(date){if((st.wk[date]||0)>=PASS)return'pass';if(st.wkTry[date])return'fail';if(date<dkey)return'missed';return'open'}
 function blockWeek(){let sc;try{sc=SCHED}catch(e){return null}for(const d of sc){if(d.date>dkey)break;if(d.date<PLAN_FROM||!d.items.some(it=>it.weekly))continue;const s=wkStatus(d.date);
   if((s==='fail')||(s==='missed'))if(weekLessons(d.date).some(l=>LQ[l.id]))return d.date}return null}
+function revListen(l,txt){const has=TOP&&TOP.lessons&&TOP.lessons[l.id]&&TOP.lessons[l.id].story;return has?`<a href="#" data-lt="aud" data-id="${l.id}">🔊 ${txt} (in the app)</a>`:`<a href="${dayUrl(l.day)}" target="_blank" rel="noopener">${txt}: Day ${l.day} video ↗</a>`}
 function revRows(date){const s=wkStatus(date);const ls=weekLessons(date);
   if(s==='missed')return `<li style="--c:#a16207"><span class="t">Missed</span><span class="what">Weekly test of ${esc(fmtDate(date))} was not taken<span class="how">Take it now. New classes stay locked until you pass it.</span></span><span class="actCol"><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}">Start</button><a href="#" class="small otherDev" data-lt="wkother" data-date="${date}">Took it on your other device?</a></span></li>`;
   const done=ls.filter(l=>st.rev[date+'|'+l.id]).length,all=done===ls.length;
   return `<li style="--c:#b91c1c"><span class="t">Revision</span><span class="what">Week of ${esc(fmtDate(date))}: weekly test ${st.wk[date]||0}%, below ${PASS}%<span class="how">For each class below, do its short test. Pass it (${PASS}%) and the class ticks itself. If you don't pass, listen to that audio class again, then tick it. When all are ticked, retake the weekly test. New classes are locked until you pass.</span></span><span class="small" style="white-space:nowrap">${done}/${ls.length}</span></li>`
-   +ls.map(l=>{const r=!!st.rev[date+'|'+l.id];return `<li style="--c:${COL[l.t]}"><span class="t">${TNAME[l.t]}</span><span class="what">${esc(l.title)}<span class="how">${r?'Done.':(st.revFail&&st.revFail[date+'|'+l.id])?`<b>Test not passed:</b> <a href="${dayUrl(l.day)}" target="_blank" rel="noopener">▶ listen to Day ${l.day} again ↗</a>, then tick it`:`<a href="#" data-lt="test" data-id="${l.id}">▶ Do its short test</a> · or <a href="${dayUrl(l.day)}" target="_blank" rel="noopener">listen to Day ${l.day} ↗</a>`}${noteLink(l)}</span></span><button class="tick" aria-pressed="${r}" data-lt="rew" data-id="${l.id}" data-date="${date}" aria-label="Rewatched">${r?'✓':''}</button></li>`}).join('')
+   +ls.map(l=>{const r=!!st.rev[date+'|'+l.id];return `<li style="--c:${COL[l.t]}"><span class="t">${TNAME[l.t]}</span><span class="what">${esc(l.title)}<span class="how">${r?'Done.':(st.revFail&&st.revFail[date+'|'+l.id])?`<b>Test not passed:</b> ${revListen(l,'▶ listen to this class again')}, then tick it ○`:`<a href="#" data-lt="test" data-id="${l.id}">▶ Do its short test</a> · or ${revListen(l,'listen to the class')}`}${noteLink(l)}</span></span><button class="tick" aria-pressed="${r}" data-lt="rew" data-id="${l.id}" data-date="${date}" aria-label="Rewatched">${r?'✓':''}</button></li>`}).join('')
    +`<li style="--c:#a16207"><span class="t">Retake</span><span class="what">Weekly test of ${esc(fmtDate(date))}<span class="how">${all?'Ready: all classes done.':'Unlocks when all classes above are ticked.'}</span></span><button class="btn" style="padding:8px 14px" data-lt="weekly" data-date="${date}" ${all?'':'disabled'}>Retake</button></li>`}
 /* 13 Dec 2026: the plan restarts on PLAN_FROM (14 Dec) after the leave. A class planned from that day on is not held back by a class,
    weekly test or mock from before the break; those older classes stay open to catch up, in their own order. */
@@ -839,7 +841,7 @@ const noteLink=l=>TOP.lessons[l.id]?` · <a href="#" data-lt="notes" data-id="${
 function openNotes(id){const l=findL(id),n=TOP.lessons[id];if(!l||!n)return;
   $('nbSub').textContent=TNAME[l.t]+' · Falcon Day '+l.day;$('nbTitle').textContent=l.title;
   $('nbBody').innerHTML=`<h3 style="margin:6px 0">Key points</h3><ul class="nb">${(n.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><h3 style="margin:14px 0 6px">Memory tricks</h3><ul class="nb">${(n.tricks||[]).map(x=>`<li><span class="mark">Trick</span> ${esc(x)}</li>`).join('')}</ul>`;
-  $('nbRead').onclick=()=>speak(l.title+'. Key points. '+(n.points||[]).join(' ')+' Memory tricks. '+(n.tricks||[]).join(' '));
+  $('nbRead').textContent='🔊 Read';$('nbRead').onclick=()=>{const b=$('nbRead');if(b.textContent.indexOf('Stop')>=0){hush();return}speak(l.title+'. Key points. '+(n.points||[]).join(' ')+' Memory tricks. '+(n.tricks||[]).join(' '));b.textContent='⏹ Stop reading';try{const w=setInterval(()=>{let on=true;try{on=!window.AndroidTTS&&speechSynthesis.speaking}catch(e){}if(!on&&!window.AndroidTTS){clearInterval(w);if(b.textContent.indexOf('Stop')>=0)b.textContent='🔊 Read'}},1000)}catch(e){}};
   $('noteBox').hidden=false}
 let trSel=0;
 function drawTricks(){
@@ -874,6 +876,7 @@ function openScore(id,kind,msg){const l=id&&findL(id);const box=$('scoreBox');
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lt]');if(!b||b.disabled)return;if(b.tagName==='A')e.preventDefault();const id=b.dataset.id,k=b.dataset.lt;
   if(k==='test')startLessonTest(id);else if(k==='score')openScore(id,'score');else if(k==='other')openScore(id,'other');else if(k==='wkother')openWkOther(b.dataset.date);else if(k==='weekly')startWeekly(b.dataset.date);
   else if(k==='notes'){e.preventDefault();openNotes(id)}
+  else if(k==='aud'){e.preventDefault();try{const l=findL(id),L=l?auItems(l,auPack()):[];if(L.length)lsPlay({name:'🎧 Revision: '+l.title,list:L},0);else openNotes(id)}catch(err){openNotes(id)}}
   else if(k==='rew'){e.preventDefault();const key=b.dataset.date+'|'+id;if(st.rev[key])delete st.rev[key];else st.rev[key]=true;save();refreshAll()}
   else if(k==='done'){(st.course[id]=true,(st.doneOn=st.doneOn||{})[id]=(st.doneOn[id]||dkey));st.today.ids[id]=(findL(id)||{}).t;save();refreshAll()}else if(k==='undo'){delete st.course[id];delete st.lq[id];save();refreshAll()}});
 function lessonFor(slot,taken){
@@ -1116,7 +1119,7 @@ getData('lessonquiz.json').then(r=>r.json()).then(d=>{LQ=d.quizzes||{};
   Object.entries(LQ).forEach(([id,qs])=>{const l=findL(id);if(!l||!Array.isArray(qs))return;qs.forEach((q,i)=>{if(Array.isArray(q.o)&&q.o.length===4)Q.push({id:'lq-'+id+'-'+i,s:l.t,lesson:id,q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||''),t:q.t?String(q.t):undefined,ml:q.ml?String(q.ml):undefined,w:Array.isArray(q.w)&&q.w.length===4?q.w.map(x=>x?String(x):null):undefined})})});
   refreshAll()}).catch(()=>{});
 getData('topics.json').then(r=>r.json()).then(d=>{TOP={lessons:(d&&d.lessons)||{},daily:Array.isArray(d&&d.daily)?d.daily:[]};refreshAll()}).catch(()=>{try{drawTricks()}catch(e){}});
-$('nbClose').onclick=()=>{$('noteBox').hidden=true};
+$('nbClose').onclick=()=>{hush();$('noteBox').hidden=true};
 /* daily mock written fresh each day */
 let DM=null;
 getData('practice.json').then(r=>r.json()).then(d=>{DM=d;(d.days||[]).forEach(day=>(day.q||[]).forEach((q,i)=>{if(Array.isArray(q.o)&&q.o.length===4&&SECS.includes(q.s))Q.push({id:'dm-'+day.date+'-'+i,s:q.s,mock:day.date,q:String(q.q),o:q.o.map(String),a:+q.a,e:String(q.e||''),t:q.t?String(q.t):undefined,ml:q.ml?String(q.ml):undefined,w:Array.isArray(q.w)&&q.w.length===4?q.w.map(x=>x?String(x):null):undefined})}));
@@ -2671,7 +2674,7 @@ function lsLists(){const out=[];
 function lsBar(){let b=$('lsBar');if(!LS.list.length){if(b)b.hidden=true;return}
   if(!b){b=document.createElement('div');b.id='lsBar';document.body.appendChild(b)}b.hidden=false;
   b.innerHTML=`<span class="lst">🎧 <b>${esc(LS.name)}</b><br><span class="small">${LS.i+1} of ${LS.list.length}: ${esc((LS.list[LS.i]||{}).title||'')}</span></span>
-   <span class="lsb"><button aria-label="Back" data-ls="prev">⏮</button><button aria-label="${LS.playing?'Pause':'Play'}" data-ls="toggle">${LS.playing?'⏸':'▶'}</button><button aria-label="Next" data-ls="next">⏭</button><button aria-label="Speed" data-ls="speed">${LS.rate}×</button><button aria-label="Stop" data-ls="stop">✕</button></span>`;
+   <span class="lsb"><button aria-label="Back" data-ls="prev">⏮</button><button aria-label="${LS.playing?'Pause':'Play'}" data-ls="toggle">${LS.playing?'⏸':'▶'}</button><button aria-label="Next" data-ls="next">⏭</button><button aria-label="Speed" data-ls="speed">${LS.rate}×</button><button aria-label="Stop" data-ls="stop" style="width:auto;padding:0 12px;font-weight:800">⏹ Stop</button></span>`;
   b.querySelectorAll('[data-ls]').forEach(x=>x.onclick=()=>lsCmd(x.dataset.ls))}
 function lsWebSpeak(){LS.ansDone=0;try{speechSynthesis.cancel()}catch(e){}if(!LS.playing||!LS.list[LS.i])return;const it=LS.list[LS.i],u=new SpeechSynthesisUtterance(it.title+'. '+it.text);u.lang='en-IN';u.rate=LS.rate;
   const my=LS.i;u.onend=()=>{if(!LS.playing||LS.i!==my)return;if(it.ans&&!LS.ansDone){LS.ansDone=1;setTimeout(()=>{if(!LS.playing||LS.i!==my)return;const a=new SpeechSynthesisUtterance(it.ans);a.lang='en-IN';a.rate=LS.rate;a.onend=u.onend;try{speechSynthesis.speak(a)}catch(e){}},it.gap||6000);return}LS.ansDone=0;if(LS.i+1<LS.list.length){LS.i++;lsWebSpeak()}else{LS.playing=false}lsBar()};try{speechSynthesis.speak(u)}catch(e){}lsBar()}

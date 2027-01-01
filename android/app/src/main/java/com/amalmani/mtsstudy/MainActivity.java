@@ -199,6 +199,11 @@ public class MainActivity extends Activity {
         public void speak(String text) {
             if (tts != null) tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "mts");
         }
+        /** the Stop button in Notes and tricks, and closing the notes */
+        @JavascriptInterface
+        public void stop() {
+            if (tts != null) tts.stop();
+        }
     }
 
     class AppBridge {
