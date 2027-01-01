@@ -22,6 +22,8 @@ public class Updater extends BroadcastReceiver {
 
     /** a downloaded update waiting to be installed when the app leaves the screen (auto-update) */
     static volatile File readyFile = null;
+    /** the link readyFile came from, so an older downloaded version is never installed over a newer one */
+    static volatile String readyUrl = null;
     private static volatile boolean busy = false;
 
     /** true when Android lets this app update itself with no tap: Android 12+ and the app itself installed the last version */
@@ -35,14 +37,21 @@ public class Updater extends BroadcastReceiver {
 
     /** auto-update: download now in the background; MainActivity installs it when the app goes off the screen */
     static void later(Activity a, String url) {
-        if (busy || readyFile != null) return;
+        if (busy) return;
+        if (readyFile != null && url.equals(readyUrl) && readyFile.exists()) return;
+        readyFile = null; readyUrl = null;
         busy = true;
         new Thread(() -> {
-            try { readyFile = fetch(a, url, null); } catch (Exception e) { readyFile = null; } finally { busy = false; }
+            try { File f = fetchRetry(a, url, null); readyUrl = url; readyFile = f; } catch (Exception e) { readyFile = null; readyUrl = null; } finally { busy = false; }
         }).start();
     }
 
-    private static File fetch(Context a, String url, Progress p) throws Exception {
+    /** one retry: a mobile connection often drops once during a 10 MB download */
+    private static File fetchRetry(Context a, String url, Progress p) throws Exception {
+        try { return fetch(a, url, p); } catch (Exception e) { Thread.sleep(3000); return fetch(a, url, p); }
+    }
+
+    private static synchronized File fetch(Context a, String url, Progress p) throws Exception {
         if (!url.startsWith("https://github.com/amal-mani/amal-ssc-mts/releases/")) throw new Exception("bad link");
         File f = new File(a.getCacheDir(), "update.apk");
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
@@ -73,7 +82,8 @@ public class Updater extends BroadcastReceiver {
             }
         }
         if (total > 0 && tmp.length() != total) throw new Exception("download cut");
-        tmp.renameTo(f);
+        if (f.exists()) f.delete();
+        if (!tmp.renameTo(f)) throw new Exception("could not save the download");
         return f;
     }
 
@@ -99,8 +109,11 @@ public class Updater extends BroadcastReceiver {
     static void run(Activity a, String url, Progress p) {
         new Thread(() -> {
             try {
-                if (readyFile != null && readyFile.exists()) { p.on(100, "installing"); install(a, readyFile); readyFile = null; return; }
-                File f0 = fetch(a, url, p);
+                /* the background download may still be running: wait for it instead of downloading twice into the same file */
+                for (int w = 0; busy && w < 600; w++) { if (w % 10 == 0) p.on(0, "waiting"); Thread.sleep(500); }
+                if (readyFile != null && readyFile.exists() && url.equals(readyUrl)) { File r = readyFile; readyFile = null; readyUrl = null; p.on(100, "installing"); install(a, r); return; }
+                readyFile = null; readyUrl = null;
+                File f0 = fetchRetry(a, url, p);
                 p.on(100, "installing");
                 install(a, f0);
             } catch (Exception e) {

@@ -1765,7 +1765,8 @@ function autoUpd(){try{if(!UPD||!UPD.url||Date.now()-_autoTried<30*60000)return;
   if(window.AndroidApp&&AndroidApp.updateLater){if(AndroidApp.silentOk&&AndroidApp.silentOk()){_autoTried=Date.now();AndroidApp.updateLater(UPD.url);const el=$('updBar');if(el&&!el.dataset.busy){const sp=el.querySelector('span');if(sp)sp.innerHTML=`<b>v1.${UPD.n} is downloading by itself.</b> It installs the next time you leave the app (not while a class plays). Your progress stays.`}}else{const el=$('updBar');if(el&&!el.querySelector('#updOnce'))el.insertAdjacentHTML('beforeend','<span id="updOnce" class="small" style="width:100%">Tap Update now once, then Update on the next screen. After this one, new versions install by themselves.</span>')}return}
   if(window.mtsDesktop&&mtsDesktop.update&&!appBusy()){_autoTried=Date.now();updNow()}}catch(e){}}
 {const _du=drawUpd;drawUpd=function(){const r=_du.apply(this,arguments);try{autoUpd()}catch(e){}return r}}
-setInterval(()=>{try{checkUpd(false)}catch(e){}},60*60000);
+setInterval(()=>{try{checkUpd(false)}catch(e){}},20*60000);
+document.addEventListener('visibilitychange',()=>{try{if(!document.hidden)checkUpd(false)}catch(e){}});
 setInterval(()=>{try{autoUpd()}catch(e){}},5*60000);
 
 /* Error test, 24 Dec 2026: (1) a mock part that comes out short (first start with no internet) is filled from the other questions
@@ -3585,22 +3586,22 @@ const REL='https://api.github.com/repos/amal-mani/amal-ssc-mts/releases/latest';
 function appVer(){try{if(window.AndroidApp&&AndroidApp.version)return +AndroidApp.version()||0;if(window.mtsDesktop&&mtsDesktop.version)return +(String(mtsDesktop.version()).split('.')[1])||0}catch(e){}return 0}
 let UPD=null,updMsg='';
 async function checkUpd(force){const v=appVer();if(!v)return;let c={};try{c=JSON.parse(localStorage.getItem('mtsUpd')||'{}')}catch(e){}
-  if(!force&&c.t&&Date.now()-c.t<3*3600e3){UPD=c.n>v&&c.url?c:null;drawUpd();return}
+  if(!force&&c.t&&Date.now()-c.t<20*60000){UPD=c.n>v&&c.url?c:null;drawUpd();return}
   try{const r=await fetch(REL,{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json(),n=+(((j.tag_name||'').match(/v1\.(\d+)/)||[])[1])||0,
     a=(j.assets||[]).find(x=>x.name===(window.AndroidApp?'MTS-Study.apk':'MTS-Study-Setup.exe'));
     c={t:Date.now(),n,url:a?a.browser_download_url:null};try{localStorage.setItem('mtsUpd',JSON.stringify(c))}catch(e){}
     UPD=n>v&&c.url?c:null;updMsg=force&&!UPD?'You have the newest version.':''}catch(e){if(force)updMsg='Could not check. Are you online?'}
   drawUpd()}
 function drawUpd(){let el=$('updBar');
-  if(UPD){if(!el){el=document.createElement('div');el.id='updBar';el.className='note';el.style.cssText='border-left:4px solid #15803d;color:var(--ink);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px';const t=$('today');t.insertBefore(el,t.firstChild)}
-    if(!el.dataset.busy){el.innerHTML=`<span><b>A new version of the app is ready</b> (v1.${UPD.n}). Your progress stays.</span><span id="updPct" class="small"></span><button class="btn" id="updGo">Update now</button>`;$('updGo').onclick=updNow}}
+  if(UPD){if(!el){el=document.createElement('div');el.id='updBar';el.className='note';el.style.cssText='border-left:4px solid #15803d;color:var(--ink);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px;position:sticky;top:0;z-index:30;background:var(--card,#fff)';const t=document.querySelector('main')||$('today');t.insertBefore(el,t.firstChild)}
+    if(!el.dataset.busy){el.innerHTML=`<span><b>🆕 New update is ready</b> (v1.${UPD.n}). Tap Update now. Your progress stays.</span><span id="updPct" class="small"></span><button class="btn" id="updGo">Update now</button>`;$('updGo').onclick=updNow}}
   else if(el)el.remove();
   drawVer()}
 function updNow(){const el=$('updBar');if(el)el.dataset.busy='1';const b=$('updGo');if(b)b.disabled=true;mtsUpdProgress(0,'');
   try{if(window.AndroidApp)AndroidApp.update(UPD.url);else mtsDesktop.update(UPD.url).catch(e=>mtsUpdProgress(-1,String(e.message||e)))}catch(e){mtsUpdProgress(-1,String(e))}}
 window.mtsUpdProgress=(p,msg)=>{const el=$('updPct');if(!el)return;
   if(p<0){el.textContent='Update failed ('+msg+'). Check the internet and try again.';const b=$('updGo');if(b)b.disabled=false;const bar=$('updBar');if(bar)delete bar.dataset.busy;return}
-  el.textContent=msg==='installing'?(window.AndroidApp?'Downloaded. Tap "Update" on the next screen.':'Installing… the app will close and open again.'):'Downloading… '+p+'%'};
+  el.textContent=msg==='waiting'?'Getting the update ready… please wait, no need to tap again.':msg==='installing'?(window.AndroidApp?'Downloaded. Tap "Update" on the next screen.':'Installing… the app will close and open again.'):'Downloading… '+p+'%'};
 if(window.mtsDesktop&&mtsDesktop.onProgress)mtsDesktop.onProgress(p=>mtsUpdProgress(p,p>=100?'installing':''));
 drawVer=function(){const el=$('verBox');if(!el)return;const v=appVer();if(!v){el.innerHTML='';return}
   el.innerHTML=`<div class="panel" style="margin-top:18px"><h2>App version</h2><p>You have <b>v1.${v}</b>.${UPD?` <b style="color:#15803d">v1.${UPD.n} is ready</b>: tap <b>Update now</b> at the top of Today.`:''}</p>

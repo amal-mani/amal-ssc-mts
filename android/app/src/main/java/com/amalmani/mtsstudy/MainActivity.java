@@ -117,7 +117,7 @@ public class MainActivity extends Activity {
         try {
             final java.io.File f = Updater.readyFile;
             if (f != null && f.exists() && Updater.silentOk(this) && !ListenService.isPlaying()) {
-                Updater.readyFile = null;
+                Updater.readyFile = null; Updater.readyUrl = null;
                 final android.content.Context ctx = getApplicationContext();
                 new Thread(() -> { try { Updater.install(ctx, f); } catch (Exception e) { } }).start();
             }
