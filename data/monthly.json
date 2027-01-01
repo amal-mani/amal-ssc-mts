@@ -1,10 +1,103 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Monthly current affairs revision (last 6 months). Video buttons open YouTube search results for that month.",
  "months": [
   {
+   "month": "2027-01",
+   "name": "January 2027 (till 1 Jan)",
+   "items": [
+    {
+     "cat": "National",
+     "title": "New Delimitation Commission set up under Justice Satish Chandra Sharma",
+     "text": "The Centre set up a new Delimitation Commission on 30 December 2026, chaired by Justice Satish Chandra Sharma. Its term is two years and it will use the 2011 Census figures. Its work is linked to the 33% reservation for women in the Lok Sabha and State Assemblies. It has the powers of a civil court to call people and ask for records.",
+     "ml": "ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ്മ അധ്യക്ഷനായി പുതിയ ഡീലിമിറ്റേഷൻ കമ്മീഷൻ. കാലാവധി രണ്ട് വർഷം. 2011 സെൻസസ് കണക്ക്.",
+     "gk": "Delimitation means redrawing the boundaries of Lok Sabha and Assembly seats. Article 82 provides for readjustment after each census. Earlier Delimitation Commissions were set up in 1952, 1963, 1973 and 2002."
+    },
+    {
+     "cat": "Economy",
+     "title": "8th Economic Census: States and UTs will run it",
+     "text": "The 8th Economic Census will be run by State and Union Territory governments, with about nine months of door-to-door fieldwork on a mobile app. The outlay is ₹1,563.83 crore. It is approved under the VISTAR scheme for 2026-27 to 2030-31, Minister Rao Inderjit Singh told the Rajya Sabha. The Centre (MoSPI) trains the master trainers.",
+     "ml": "എട്ടാം സാമ്പത്തിക സെൻസസ് സംസ്ഥാനങ്ങൾ നടത്തും. ചെലവ് ₹1,563.83 കോടി. VISTAR പദ്ധതി പ്രകാരം.",
+     "gk": "VISTAR = Viksit Bharat Initiative for Statistical Transformation, Analytics & Research. The Economic Census counts all business units. The first was held in 1977. MoSPI = Ministry of Statistics and Programme Implementation."
+    },
+    {
+     "cat": "Sports",
+     "title": "Astana to host the 48th Chess Olympiad in 2030",
+     "text": "Astana, Kazakhstan, will host the 48th FIDE Chess Olympiad in 2030, along with the Chess Olympiad for People with Disabilities and the FIDE Congress. FIDE chose it on 27 December 2026 with 113 votes for and 48 against. The 2026 Olympiad was in Samarkand, Uzbekistan.",
+     "ml": "നാൽപ്പത്തിയെട്ടാം ചെസ് ഒളിമ്പ്യാഡ് 2030-ൽ കസാഖിസ്ഥാനിലെ അസ്താനയിൽ.",
+     "gk": "FIDE was founded on 20 July 1924 and its headquarters is in Lausanne, Switzerland. 20 July is International Chess Day."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who chairs the new Delimitation Commission set up on 30 December 2026?",
+     "o": [
+      "Justice Satish Chandra Sharma",
+      "Justice Sanjiv Khanna",
+      "Justice Ranjana Desai",
+      "Justice B R Gavai"
+     ],
+     "a": 0,
+     "e": "Justice Satish Chandra Sharma chairs it; its term is two years.",
+     "t": "Current affairs",
+     "ml": "ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ്മ.",
+     "w": [
+      "",
+      "Not him.",
+      "Not her.",
+      "Not him."
+     ]
+    },
+    {
+     "q": "Which city will host the 48th FIDE Chess Olympiad in 2030?",
+     "o": [
+      "Astana",
+      "Samarkand",
+      "Budapest",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "Astana, Kazakhstan, won the vote on 27 December 2026.",
+     "t": "Current affairs",
+     "ml": "അസ്താന, കസാഖിസ്ഥാൻ.",
+     "w": [
+      "",
+      "Samarkand hosted in 2026.",
+      "Budapest hosted in 2024.",
+      "Chennai hosted in 2022."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ambitious Baba, Current Affairs 30 and 31 December 2026",
+     "url": "https://ambitiousbaba.com/current-affairs-today-30th-and-31st-december-daily-gk-update/"
+    },
+    {
+     "name": "Kerala PSC GK, Daily Current Affairs in Malayalam 31 December 2026",
+     "url": "https://www.keralapscgk.com/2026/12/daily-current-affairs-in-malayalam-31-dec-2026.html"
+    },
+    {
+     "name": "The Week (PTI), 8th Economic Census, 28 December 2026",
+     "url": "https://www.theweek.in/wire-updates/business/2026/12/28/mospi-responsible-for-training-master-trainers-for-8th-economic-census-rao-inderjit-singh.html"
+    }
+   ],
+   "videos": [
+    {
+     "lang": "Malayalam",
+     "title": "January 2027 current affairs in Malayalam",
+     "url": "https://www.youtube.com/results?search_query=January+2027+current+affairs+malayalam"
+    },
+    {
+     "lang": "English",
+     "title": "January 2027 current affairs for SSC",
+     "url": "https://www.youtube.com/results?search_query=January+2027+current+affairs+SSC+MTS"
+    }
+   ]
+  },
+  {
    "month": "2026-12",
-   "name": "December 2026 (till 31 Dec)",
+   "name": "December 2026",
    "items": [
     {
      "cat": "Polity",

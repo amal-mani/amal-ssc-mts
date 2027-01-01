@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -31196,6 +31196,236 @@
    "id": "bk-20261231-k61",
    "added": "2026-12-31",
    "src": "Kerala PSC practice (app-made, answers checked)"
+  },
+  {
+   "s": "GA",
+   "t": "Art and culture",
+   "q": "Bihu is a famous folk dance of which state?",
+   "o": [
+    "Assam",
+    "Odisha",
+    "Manipur",
+    "West Bengal"
+   ],
+   "e": "Bihu is the folk dance of Assam.",
+   "ml": "ബിഹു – അസം.",
+   "w": [
+    "",
+    "Odisha's classical dance is Odissi.",
+    "Manipur's classical dance is Manipuri.",
+    "West Bengal's folk dances include Chhau (Purulia)."
+   ],
+   "a": 0,
+   "id": "bk-20270101-1",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: folk dances)"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Under which Article of the Constitution is the National Commission for Scheduled Tribes set up?",
+   "o": [
+    "Article 338A",
+    "Article 338",
+    "Article 340",
+    "Article 324"
+   ],
+   "e": "Article 338A (added by the 89th Amendment, 2003) provides for the National Commission for Scheduled Tribes.",
+   "ml": "NCST – Article 338A.",
+   "w": [
+    "",
+    "Article 338 is for the National Commission for Scheduled Castes.",
+    "Article 340 is about a commission for backward classes.",
+    "Article 324 is about the Election Commission."
+   ],
+   "a": 0,
+   "id": "bk-20270101-2",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: constitutional commissions)"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "Sound waves cannot travel through:",
+   "o": [
+    "Vacuum",
+    "Water",
+    "Iron",
+    "Air"
+   ],
+   "e": "Sound needs a medium; it cannot travel through a vacuum.",
+   "ml": "ശബ്ദം vacuum-ൽ സഞ്ചരിക്കില്ല.",
+   "w": [
+    "",
+    "Sound travels through water, faster than in air.",
+    "Sound travels fastest in solids like iron.",
+    "Sound travels through air."
+   ],
+   "a": 0,
+   "id": "bk-20270101-3",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: waves)"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "How many players from one side are on the court in a game of volleyball?",
+   "o": [
+    "6",
+    "5",
+    "7",
+    "11"
+   ],
+   "e": "Each volleyball team has six players on the court.",
+   "ml": "Volleyball – ഒരു ടീമിൽ 6 പേർ.",
+   "w": [
+    "",
+    "5 is basketball.",
+    "7 is kabaddi or kho-kho.",
+    "11 is football or cricket."
+   ],
+   "a": 0,
+   "id": "bk-20270101-4",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: sports)"
+  },
+  {
+   "s": "English",
+   "t": "Narration",
+   "q": "Select the correct indirect form of: He said, 'I am busy.'",
+   "o": [
+    "He said that he was busy.",
+    "He said that I was busy.",
+    "He said that he is busy.",
+    "He told that he was busy."
+   ],
+   "e": "'Said' in the past changes 'am' to 'was', and 'I' becomes 'he'.",
+   "ml": "am → was, I → he.",
+   "w": [
+    "",
+    "'I' must change to 'he'.",
+    "'Is' must change to 'was' after 'said'.",
+    "'Told' needs an object (told me)."
+   ],
+   "a": 0,
+   "id": "bk-20270101-5",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: direct and indirect speech)"
+  },
+  {
+   "s": "English",
+   "t": "Idioms",
+   "q": "Select the most appropriate meaning of the idiom: To burn the midnight oil",
+   "o": [
+    "To work late into the night",
+    "To waste money",
+    "To start a fire",
+    "To be very angry"
+   ],
+   "e": "To burn the midnight oil means to study or work late at night.",
+   "ml": "രാത്രി വൈകിയും പഠിക്കുക / ജോലി ചെയ്യുക.",
+   "w": [
+    "",
+    "Not wasting money.",
+    "It is not about fire.",
+    "It is not about anger."
+   ],
+   "a": 0,
+   "id": "bk-20270101-6",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: idioms)"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word.",
+   "o": [
+    "Accommodation",
+    "Acommodation",
+    "Accomodation",
+    "Acomodation"
+   ],
+   "e": "The correct spelling has double c and double m: accommodation.",
+   "ml": "cc, mm – accommodation.",
+   "w": [
+    "",
+    "One c is missing.",
+    "One m is missing.",
+    "One c and one m are missing."
+   ],
+   "a": 0,
+   "id": "bk-20270101-7",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: spelling)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Calendar",
+   "q": "If today is Monday, what day of the week will it be after 61 days?",
+   "o": [
+    "Saturday",
+    "Sunday",
+    "Friday",
+    "Monday"
+   ],
+   "e": "61 ÷ 7 leaves remainder 5. Monday + 5 days = Saturday.",
+   "ml": "61 ÷ 7 ശിഷ്ടം 5. Monday + 5 = Saturday.",
+   "w": [
+    "",
+    "Sunday is 6 days ahead.",
+    "Friday is 4 days ahead.",
+    "Monday would need a remainder of 0."
+   ],
+   "a": 0,
+   "id": "bk-20270101-8",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: day-based arrangement)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Select the option that is related to the third term in the same way as the second term is related to the first term. Pen : Write :: Knife : ?",
+   "o": [
+    "Cut",
+    "Sharp",
+    "Kitchen",
+    "Steel"
+   ],
+   "e": "A pen is used to write; a knife is used to cut.",
+   "ml": "Pen-ന്റെ ഉപയോഗം write; knife-ന്റെ ഉപയോഗം cut.",
+   "w": [
+    "",
+    "'Sharp' is a quality, not the use.",
+    "'Kitchen' is a place.",
+    "'Steel' is a material."
+   ],
+   "a": 0,
+   "id": "bk-20270101-9",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: analogy)"
+  },
+  {
+   "s": "Quant",
+   "t": "Mensuration",
+   "q": "What is the volume of a sphere of radius 3 cm? (Take the answer in terms of π.)",
+   "o": [
+    "36π cm³",
+    "27π cm³",
+    "12π cm³",
+    "108π cm³"
+   ],
+   "e": "Volume = 4/3 × π × r³ = 4/3 × π × 27 = 36π cm³.",
+   "ml": "4/3 × π × 27 = 36π.",
+   "w": [
+    "",
+    "27π leaves out 4/3.",
+    "12π uses r² instead of r³.",
+    "108π uses 4 instead of 4/3."
+   ],
+   "a": 0,
+   "id": "bk-20270101-10",
+   "added": "2027-01-01",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: 3D mensuration (sphere))"
   }
  ],
  "vocab": [

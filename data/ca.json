@@ -1,6 +1,318 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "days": [
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "cat": "National",
+     "title": "New Delimitation Commission set up under Justice Satish Chandra Sharma",
+     "text": "The Centre set up a new Delimitation Commission on 30 December 2026, chaired by Justice Satish Chandra Sharma. Its term is two years and it will use the 2011 Census figures. Its work is linked to the 33% reservation for women in the Lok Sabha and State Assemblies. It has the powers of a civil court to call people and ask for records.",
+     "ml": "ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ്മ അധ്യക്ഷനായി പുതിയ ഡീലിമിറ്റേഷൻ കമ്മീഷൻ. കാലാവധി രണ്ട് വർഷം. 2011 സെൻസസ് കണക്ക്.",
+     "gk": "Delimitation means redrawing the boundaries of Lok Sabha and Assembly seats. Article 82 provides for readjustment after each census. Earlier Delimitation Commissions were set up in 1952, 1963, 1973 and 2002."
+    },
+    {
+     "cat": "Economy",
+     "title": "8th Economic Census: States and UTs will run it",
+     "text": "The 8th Economic Census will be run by State and Union Territory governments, with about nine months of door-to-door fieldwork on a mobile app. The outlay is ₹1,563.83 crore. It is approved under the VISTAR scheme for 2026-27 to 2030-31, Minister Rao Inderjit Singh told the Rajya Sabha. The Centre (MoSPI) trains the master trainers.",
+     "ml": "എട്ടാം സാമ്പത്തിക സെൻസസ് സംസ്ഥാനങ്ങൾ നടത്തും. ചെലവ് ₹1,563.83 കോടി. VISTAR പദ്ധതി പ്രകാരം.",
+     "gk": "VISTAR = Viksit Bharat Initiative for Statistical Transformation, Analytics & Research. The Economic Census counts all business units. The first was held in 1977. MoSPI = Ministry of Statistics and Programme Implementation."
+    },
+    {
+     "cat": "Health",
+     "title": "Nadda, Yogi and Governor open 'Hiraba Bhawan' at BHU, Varanasi",
+     "text": "Union Health Minister J P Nadda, UP Chief Minister Yogi Adityanath and Governor Anandiben Patel were to open the four-storey 'Hiraba Bhawan' at the Banaras Hindu University (BHU) Trauma Centre in Varanasi on 30 December. It is a food facility for patients' families, named after PM Narendra Modi's late mother Hiraben. A foundation stone was also to be laid for a rest house for 1,100 people in the Sir Sundar Lal Hospital complex.",
+     "ml": "വാരാണസിയിലെ BHU ട്രോമ സെന്ററിൽ 'ഹീരാബ ഭവൻ'. ജെ പി നഡ്ഡ, യോഗി ആദിത്യനാഥ്, ഗവർണർ ആനന്ദിബെൻ പട്ടേൽ.",
+     "gk": "BHU was founded in 1916 by Madan Mohan Malaviya. J P Nadda is the Union Minister of Health and Family Welfare.",
+     "state": "Uttar Pradesh"
+    },
+    {
+     "cat": "States",
+     "title": "Delhi starts 'Vayo Anand' scheme for senior citizen centres",
+     "text": "Delhi Chief Minister Rekha Gupta launched the 'Vayo Anand' scheme on 26 December 2026 at Thyagaraj Stadium. Each eligible senior citizen centre gets ₹2.40 lakh a year (₹20,000 a month) for wellness, cultural and health activities, paid in two instalments of ₹1.20 lakh.",
+     "ml": "ഡൽഹിയിൽ 'വയോ ആനന്ദ്' പദ്ധതി. മുതിർന്ന പൗരന്മാരുടെ കേന്ദ്രങ്ങൾക്ക് വർഷം ₹2.40 ലക്ഷം.",
+     "gk": "Rekha Gupta is the Chief Minister of Delhi. 1 October is the International Day of Older Persons.",
+     "state": "Delhi"
+    },
+    {
+     "cat": "States",
+     "title": "Tripura ties up with IIT Madras and Google for AI in schools",
+     "text": "Tripura's School Education Department signed an MoU with IIT Madras for 'Project Vidya Shakti' and a Statement of Intent with Google for an 'AI Educator Series', at no cost to the State. Vidya Shakti gives live online extra classes in maths, science and English, also in Bengali and Kokborok.",
+     "ml": "ത്രിപുര സ്കൂളുകളിൽ AI: IIT മദ്രാസുമായി 'വിദ്യാ ശക്തി', ഗൂഗിളുമായി അധ്യാപക പരിശീലനം.",
+     "gk": "Kokborok is a language of Tripura. Tripura's capital is Agartala.",
+     "state": "Tripura"
+    },
+    {
+     "cat": "Kerala",
+     "title": "Kerala starts 'Operation Weed Out' against cannabis farming",
+     "text": "Kerala begins 'Operation Weed Out' from 1 January 2027 to find and destroy illegal cannabis farms, using drones and field checks. The focus is on the forest areas of Idukki, Palakkad and Attappadi. It continues the State's anti-drug drive 'Operation Thoofan'.",
+     "ml": "കേരളത്തിൽ 'ഓപ്പറേഷൻ വീഡ് ഔട്ട്' ജനുവരി ഒന്ന് മുതൽ. ഡ്രോൺ നിരീക്ഷണം. ഇടുക്കി, പാലക്കാട്, അട്ടപ്പാടി.",
+     "gk": "Attappadi is in Palakkad district. 26 June is the International Day against Drug Abuse.",
+     "state": "Kerala"
+    },
+    {
+     "cat": "Economy",
+     "title": "SBI Funds International to manage India's 200 million dollar Social Impact Fund",
+     "text": "The Ministry of Electronics and IT (MeitY) picked SBI Funds International (IFSC) Ltd on 28 December 2026 to manage India's proposed USD 200 million Social Impact Fund for digital public infrastructure in the Global South. India has pledged the first USD 25 million.",
+     "ml": "ഗ്ലോബൽ സൗത്തിന് ഡിജിറ്റൽ സഹായം: 200 മില്യൺ ഡോളർ ഫണ്ട് SBI ഫണ്ട്സ് ഇന്റർനാഷണൽ നോക്കും.",
+     "gk": "MeitY = Ministry of Electronics and Information Technology. India's first IFSC is GIFT City, Gandhinagar, Gujarat."
+    },
+    {
+     "cat": "Banking",
+     "title": "IRDAI registers Jio Allianz General Insurance",
+     "text": "IRDAI gave registration to Jio Allianz General Insurance Ltd, a 50:50 joint venture of Jio Financial Services and Germany's Allianz Group. India now has 30 general insurers.",
+     "ml": "ജിയോ അലയൻസ് ജനറൽ ഇൻഷുറൻസിന് IRDAI അനുമതി. ഇന്ത്യയിൽ ഇനി 30 ജനറൽ ഇൻഷുറൻസ് കമ്പനികൾ.",
+     "gk": "IRDAI (Insurance Regulatory and Development Authority of India) was set up in 1999 and is headquartered in Hyderabad."
+    },
+    {
+     "cat": "Banking",
+     "title": "Japan's SMBC to become promoter of YES Bank",
+     "text": "Japan's Sumitomo Mitsui Banking Corporation (SMBC) will invest about ₹69,928 crore in YES Bank. Its stake will rise to 62% and it will become the promoter. YES Bank will stay listed on the stock market.",
+     "ml": "ജപ്പാനിലെ SMBC യെസ് ബാങ്കിൽ ₹69,928 കോടി നിക്ഷേപിക്കും. ഓഹരി 62%, പ്രൊമോട്ടർ ആകും.",
+     "gk": "YES Bank's headquarters is in Mumbai. The RBI regulates all banks in India."
+    },
+    {
+     "cat": "Railways",
+     "title": "Bilkis Naz Mirza: Gujarat's first woman bullet train pilot",
+     "text": "Bilkis Naz Mirza is the first woman from Gujarat selected as a high-speed rail pilot for the Mumbai–Ahmedabad bullet train. She started in 2021 as a station controller and train operator at Ahmedabad Metro. The project uses Japan's Shinkansen technology.",
+     "ml": "ബിൽക്കീസ് നാസ് മിർസ: ബുള്ളറ്റ് ട്രെയിൻ ഓടിക്കാൻ ഗുജറാത്തിൽ നിന്നുള്ള ആദ്യ വനിത.",
+     "gk": "The Mumbai–Ahmedabad High Speed Rail is built by NHSRCL with Japan's help. Shinkansen is Japan's bullet train.",
+     "state": "Gujarat"
+    },
+    {
+     "cat": "International",
+     "title": "António Guterres ends 10 years as UN Secretary-General",
+     "text": "António Guterres retired on 31 December 2026 after 10 years as UN Secretary-General. He took office on 1 January 2017 as the 9th Secretary-General. Earlier he was UN High Commissioner for Refugees and Prime Minister of Portugal (1995–2002).",
+     "ml": "അന്റോണിയോ ഗുട്ടറസ് പത്ത് വർഷത്തിന് ശേഷം UN സെക്രട്ടറി ജനറൽ സ്ഥാനത്ത് നിന്ന് വിരമിച്ചു. ഒമ്പതാമത്തെ സെക്രട്ടറി ജനറൽ.",
+     "gk": "The UN Secretary-General is appointed under Article 97 of the UN Charter. The UN headquarters is in New York."
+    },
+    {
+     "cat": "Sports",
+     "title": "Carlsen wins 10th World Blitz title; Bodhana, 11, youngest finalist",
+     "text": "Magnus Carlsen won his 10th World Blitz title, beating Turkey's Edis Gürel 2.5–0.5 in the final. China's Shu Jinier won the women's title. Indian-origin Bodhana Sivanandan of England, aged 11, became the youngest finalist in the event's history.",
+     "ml": "കാൾസന് പത്താം ലോക ബ്ലിറ്റ്സ് കിരീടം. വനിതകളിൽ ചൈനയുടെ ഷു ജിനിയർ. പതിനൊന്നുകാരി ബോധന ഫൈനലിൽ.",
+     "gk": "Magnus Carlsen is from Norway. Blitz chess gives each player only a few minutes for the whole game."
+    },
+    {
+     "cat": "Sports",
+     "title": "Astana to host the 48th Chess Olympiad in 2030",
+     "text": "Astana, Kazakhstan, will host the 48th FIDE Chess Olympiad in 2030, along with the Chess Olympiad for People with Disabilities and the FIDE Congress. FIDE chose it on 27 December 2026 with 113 votes for and 48 against. The 2026 Olympiad was in Samarkand, Uzbekistan.",
+     "ml": "നാൽപ്പത്തിയെട്ടാം ചെസ് ഒളിമ്പ്യാഡ് 2030-ൽ കസാഖിസ്ഥാനിലെ അസ്താനയിൽ.",
+     "gk": "FIDE was founded on 20 July 1924 and its headquarters is in Lausanne, Switzerland. 20 July is International Chess Day."
+    },
+    {
+     "cat": "Sports",
+     "title": "Kane Williamson knighted in New Zealand's New Year Honours",
+     "text": "Cricketer Kane Williamson became a Knight Companion of the New Zealand Order of Merit (KNZM) in the 2027 New Year Honours, announced on 31 December 2026. He led New Zealand to the first ICC World Test Championship title in 2021, beating India in the final.",
+     "ml": "കെയ്ൻ വില്യംസണിന് ന്യൂസിലാൻഡിന്റെ നൈറ്റ്ഹുഡ്. 2021-ൽ ആദ്യ ടെസ്റ്റ് ചാമ്പ്യൻഷിപ്പ് നേടിയ ക്യാപ്റ്റൻ.",
+     "gk": "The first World Test Championship final (2021) was played in Southampton, England."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who chairs the new Delimitation Commission set up on 30 December 2026?",
+     "o": [
+      "Justice Satish Chandra Sharma",
+      "Justice Sanjiv Khanna",
+      "Justice Ranjana Desai",
+      "Justice B R Gavai"
+     ],
+     "a": 0,
+     "e": "Justice Satish Chandra Sharma chairs it; its term is two years.",
+     "t": "Current affairs",
+     "ml": "ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ്മ.",
+     "w": [
+      "",
+      "Not him.",
+      "Not her.",
+      "Not him."
+     ]
+    },
+    {
+     "q": "The 8th Economic Census is approved under which scheme?",
+     "o": [
+      "VISTAR",
+      "PRAGATI",
+      "SVAMITVA",
+      "PM-DAKSH"
+     ],
+     "a": 0,
+     "e": "It is approved under VISTAR for 2026-27 to 2030-31.",
+     "t": "Current affairs",
+     "ml": "VISTAR പദ്ധതി.",
+     "w": [
+      "",
+      "PRAGATI is a project review platform.",
+      "SVAMITVA maps village land.",
+      "PM-DAKSH is a skill scheme."
+     ]
+    },
+    {
+     "q": "'Hiraba Bhawan' was opened at the trauma centre of which university?",
+     "o": [
+      "Banaras Hindu University",
+      "Aligarh Muslim University",
+      "University of Delhi",
+      "Allahabad University"
+     ],
+     "a": 0,
+     "e": "It is at the BHU Trauma Centre in Varanasi.",
+     "t": "Current affairs",
+     "ml": "BHU, വാരാണസി.",
+     "w": [
+      "",
+      "Not AMU.",
+      "Not Delhi University.",
+      "Not Allahabad University."
+     ]
+    },
+    {
+     "q": "The 'Vayo Anand' scheme for senior citizen centres was launched by:",
+     "o": [
+      "Delhi",
+      "Kerala",
+      "Gujarat",
+      "Punjab"
+     ],
+     "a": 0,
+     "e": "Delhi CM Rekha Gupta launched it on 26 December 2026.",
+     "t": "Current affairs",
+     "ml": "ഡൽഹി.",
+     "w": [
+      "",
+      "Not Kerala.",
+      "Not Gujarat.",
+      "Not Punjab."
+     ]
+    },
+    {
+     "q": "Which State started 'Operation Weed Out' against cannabis farming from 1 January 2027?",
+     "o": [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka",
+      "Odisha"
+     ],
+     "a": 0,
+     "e": "Kerala, with focus on Idukki, Palakkad and Attappadi.",
+     "t": "Current affairs",
+     "ml": "കേരളം.",
+     "w": [
+      "",
+      "Not Tamil Nadu.",
+      "Not Karnataka.",
+      "Not Odisha."
+     ]
+    },
+    {
+     "q": "Which city will host the 48th FIDE Chess Olympiad in 2030?",
+     "o": [
+      "Astana",
+      "Samarkand",
+      "Budapest",
+      "Chennai"
+     ],
+     "a": 0,
+     "e": "Astana, Kazakhstan, won the vote on 27 December 2026.",
+     "t": "Current affairs",
+     "ml": "അസ്താന, കസാഖിസ്ഥാൻ.",
+     "w": [
+      "",
+      "Samarkand hosted in 2026.",
+      "Budapest hosted in 2024.",
+      "Chennai hosted in 2022."
+     ]
+    },
+    {
+     "q": "António Guterres, who retired on 31 December 2026, was which UN Secretary-General?",
+     "o": [
+      "9th",
+      "8th",
+      "10th",
+      "7th"
+     ],
+     "a": 0,
+     "e": "He was the 9th UN Secretary-General, from 1 January 2017.",
+     "t": "Current affairs",
+     "ml": "ഒമ്പതാമത്.",
+     "w": [
+      "",
+      "Ban Ki-moon was the 8th.",
+      "There was no 10th before him.",
+      "Kofi Annan was the 7th."
+     ]
+    },
+    {
+     "q": "Magnus Carlsen, who won the World Blitz title again, plays for which country?",
+     "o": [
+      "Norway",
+      "Sweden",
+      "Netherlands",
+      "Denmark"
+     ],
+     "a": 0,
+     "e": "Carlsen is from Norway; this was his 10th Blitz title.",
+     "t": "Sports",
+     "ml": "നോർവേ.",
+     "w": [
+      "",
+      "Not Sweden.",
+      "Not the Netherlands.",
+      "Not Denmark."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ambitious Baba, Current Affairs 30 and 31 December 2026",
+     "url": "https://ambitiousbaba.com/current-affairs-today-30th-and-31st-december-daily-gk-update/"
+    },
+    {
+     "name": "Kerala PSC GK, Daily Current Affairs in Malayalam 31 December 2026",
+     "url": "https://www.keralapscgk.com/2026/12/daily-current-affairs-in-malayalam-31-dec-2026.html"
+    },
+    {
+     "name": "The Week (PTI), 8th Economic Census, 28 December 2026",
+     "url": "https://www.theweek.in/wire-updates/business/2026/12/28/mospi-responsible-for-training-master-trainers-for-8th-economic-census-rao-inderjit-singh.html"
+    },
+    {
+     "name": "UNI India, Hiraba Bhawan at BHU, 29 December 2026",
+     "url": "https://www.uniindia.com/north-india/event-bhu-jp-nadda/292745"
+    },
+    {
+     "name": "Adda247, Astana to host 48th FIDE Chess Olympiad",
+     "url": "https://currentaffairs.adda247.com/astana-to-host-48th-fide-chess-olympiad-in-2030/"
+    }
+   ],
+   "episode": [
+    "ആനക്കുഴിയിലെ പ്രണയപരീക്ഷ. ഇന്നത്തെ പത്രം, ജനുവരി ഒന്ന്, പുതിയ വർഷത്തിന്റെ ആദ്യ ദിവസം.",
+    "രാവിലെ കവലയിൽ നല്ല മഞ്ഞ്. ചിന്നു ഇന്നലത്തെ വാക്ക് പാലിച്ചു. ഉണ്ണിയുടെ മഫ്ലർ നന്നായി മടക്കി അവന്റെ കൈയ്യിൽ വെച്ചു. ഹാപ്പി ന്യൂ ഇയർ. ഉണ്ണി ചിരിച്ചു. ഇനി നാളെ കാണാൻ എന്ത് കാരണം? ചിന്നു: കാരണം വേണോ? പത്രം ഉണ്ടല്ലോ.",
+    "സാജന്റെ ബുള്ളറ്റ് ഇന്ന് നാലാം ഗിയറിൽ എത്തി. പുതിയ വർഷം, പുതിയ ഗിയർ, സാജൻ പ്രഖ്യാപിച്ചു. പിന്നിൽ ആരും കയറിയില്ല.",
+    "ബസ് വന്നു. ചിന്നു പത്രം നിവർത്തി. നിയമം അറിയാമല്ലോ. ഞാൻ വായിക്കും, നീ ഉത്തരം പറയണം. എട്ടിൽ എട്ട് കിട്ടിയാലേ ഇന്നലത്തെ ചോദ്യം ഞാൻ ചോദിക്കൂ.",
+    "ആദ്യ വാർത്ത. പുതിയ ഡീലിമിറ്റേഷൻ കമ്മീഷൻ. അധ്യക്ഷൻ ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ്മ. കാലാവധി രണ്ട് വർഷം. രണ്ടായിരത്തി പതിനൊന്നിലെ സെൻസസ് കണക്ക് ഉപയോഗിക്കും. മണ്ഡലങ്ങളുടെ അതിർത്തി വീണ്ടും വരയ്ക്കുന്ന പണിയാണ് ഡീലിമിറ്റേഷൻ.",
+    "ചോദ്യം ഒന്ന്. കമ്മീഷന്റെ അധ്യക്ഷൻ? ഉണ്ണി: ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ്മ. ഒന്ന്.",
+    "രണ്ടാം വാർത്ത. എട്ടാം സാമ്പത്തിക സെൻസസ് ഇത്തവണ സംസ്ഥാനങ്ങൾ തന്നെ നടത്തും. ഒമ്പത് മാസം വീടുവീടാന്തരം, മൊബൈൽ ആപ്പ് വഴി. ചെലവ് ആയിരത്തി അഞ്ഞൂറ്റി അറുപത്തിമൂന്ന് കോടി. പദ്ധതിയുടെ പേര് വിസ്താർ.",
+    "ചോദ്യം രണ്ട്. ഏത് പദ്ധതി പ്രകാരം? ഉണ്ണി: വിസ്താർ. വികസിത് ഭാരത് ഇനിഷ്യേറ്റീവ് ഫോർ സ്റ്റാറ്റിസ്റ്റിക്കൽ ട്രാൻസ്ഫോർമേഷൻ. രണ്ട്. ചിന്നു പുരികം ഉയർത്തി. മുഴുവൻ പേരും പഠിച്ചോ?",
+    "മൂന്നാം വാർത്ത. ആര് ഉദ്ഘാടനം ചെയ്തു എന്ന ചോദ്യം. വാരാണസിയിലെ ബനാറസ് ഹിന്ദു സർവകലാശാലയുടെ ട്രോമ സെന്ററിൽ ഹീരാബ ഭവൻ. രോഗികളുടെ കൂടെ വരുന്നവർക്ക് ഭക്ഷണം കഴിക്കാനുള്ള നാല് നില കെട്ടിടം. പ്രധാനമന്ത്രിയുടെ അമ്മ ഹീരാബെന്നിന്റെ ഓർമ്മയ്ക്ക്. ഉദ്ഘാടനം കേന്ദ്ര ആരോഗ്യമന്ത്രി ജെ പി നഡ്ഡ, മുഖ്യമന്ത്രി യോഗി ആദിത്യനാഥ്, ഗവർണർ ആനന്ദിബെൻ പട്ടേൽ.",
+    "ചോദ്യം മൂന്ന്. ഹീരാബ ഭവൻ ഏത് സർവകലാശാലയിൽ? ഉണ്ണി: ബി എച്ച് യു, വാരാണസി. മദൻ മോഹൻ മാളവ്യ ആയിരത്തി തൊള്ളായിരത്തി പതിനാറിൽ തുടങ്ങിയത്. മൂന്ന്.",
+    "നാലാം വാർത്ത. ഡൽഹിയിൽ വയോ ആനന്ദ് പദ്ധതി. മുഖ്യമന്ത്രി രേഖ ഗുപ്ത തുടങ്ങി. മുതിർന്ന പൗരന്മാരുടെ ഓരോ കേന്ദ്രത്തിനും വർഷം രണ്ട് ലക്ഷത്തി നാൽപ്പതിനായിരം രൂപ. മാസം ഇരുപതിനായിരം.",
+    "ചോദ്യം നാല്. വയോ ആനന്ദ് ഏത് സംസ്ഥാനം? ഉണ്ണി: ഡൽഹി. നാല്. സാജൻ പിന്നിൽ നിന്ന്: എന്റെ അമ്മൂമ്മയ്ക്ക് ഡൽഹിയിൽ പോകാൻ പറ്റുമോ?",
+    "അഞ്ചാം വാർത്ത, നമ്മുടെ കേരളം. ജനുവരി ഒന്ന് മുതൽ ഓപ്പറേഷൻ വീഡ് ഔട്ട്. കാട്ടിലെ കഞ്ചാവ് കൃഷി ഡ്രോൺ വെച്ച് കണ്ടുപിടിച്ച് നശിപ്പിക്കും. ഇടുക്കി, പാലക്കാട്, അട്ടപ്പാടി. നേരത്തെയുള്ള ഓപ്പറേഷൻ തൂഫാന്റെ തുടർച്ച.",
+    "ചോദ്യം അഞ്ച്. ഓപ്പറേഷൻ വീഡ് ഔട്ട് ഏത് സംസ്ഥാനം? ഉണ്ണി: കേരളം. അഞ്ച്.",
+    "പിന്നെ ത്രിപുര. ഐ ഐ ടി മദ്രാസുമായി വിദ്യാ ശക്തി, ഗൂഗിളുമായി അധ്യാപകർക്ക് എ ഐ പരിശീലനം. ക്ലാസുകൾ ബംഗാളിയിലും കോക്ബൊറോക്കിലും. ബാങ്ക് വാർത്തകൾ: ജിയോ അലയൻസ് ജനറൽ ഇൻഷുറൻസിന് ഐ ആർ ഡി എ ഐ അനുമതി, ഇന്ത്യയിൽ ഇനി മുപ്പത് ജനറൽ ഇൻഷുറൻസ് കമ്പനികൾ. ജപ്പാനിലെ എസ് എം ബി സി യെസ് ബാങ്കിന്റെ അറുപത്തിരണ്ട് ശതമാനം ഓഹരി എടുത്ത് പ്രൊമോട്ടർ ആകും.",
+    "ഗുജറാത്തിൽ നിന്ന് ഒരു നല്ല വാർത്ത. ബിൽക്കീസ് നാസ് മിർസ, ബുള്ളറ്റ് ട്രെയിൻ ഓടിക്കാൻ തിരഞ്ഞെടുത്ത ഗുജറാത്തിലെ ആദ്യ വനിത. മുംബൈ അഹമ്മദാബാദ് പാത, ജപ്പാന്റെ ഷിൻകാൻസെൻ സാങ്കേതികവിദ്യ. സാജൻ ബുള്ളറ്റിൽ തട്ടി: ഇതും ഒരു ബുള്ളറ്റ് തന്നെ. ബസിലെ എല്ലാവരും ചിരിച്ചു.",
+    "ലോക വാർത്ത. അന്റോണിയോ ഗുട്ടറസ് പത്ത് വർഷത്തിന് ശേഷം ഐക്യരാഷ്ട്രസഭയുടെ സെക്രട്ടറി ജനറൽ സ്ഥാനത്ത് നിന്ന് വിരമിച്ചു. മുമ്പ് പോർച്ചുഗലിന്റെ പ്രധാനമന്ത്രി ആയിരുന്നു.",
+    "ചോദ്യം ആറ്. ഗുട്ടറസ് എത്രാമത്തെ സെക്രട്ടറി ജനറൽ? ഉണ്ണി: ഒമ്പതാമത്. എട്ടാമത് ബാൻ കി മൂൺ. ആറ്.",
+    "കായിക വാർത്ത. ചെസ് ഒളിമ്പ്യാഡ് രണ്ടായിരത്തി മുപ്പതിൽ കസാഖിസ്ഥാനിലെ അസ്താനയിൽ. നാൽപ്പത്തിയെട്ടാമത്തേത്. ഫിഡെയുടെ ആസ്ഥാനം സ്വിറ്റ്സർലൻഡിലെ ലൊസാൻ.",
+    "ചോദ്യം ഏഴ്. നാൽപ്പത്തിയെട്ടാം ചെസ് ഒളിമ്പ്യാഡ് എവിടെ? ഉണ്ണി: അസ്താന. ഏഴ്.",
+    "ലോക ബ്ലിറ്റ്സ് ചെസിൽ മാഗ്നസ് കാൾസന് പത്താം കിരീടം. ഫൈനലിൽ തുർക്കിയുടെ എഡിസ് ഗുറൽ. വനിതകളിൽ ചൈനയുടെ ഷു ജിനിയർ. പതിനൊന്ന് വയസ്സുള്ള ബോധന ശിവാനന്ദൻ ഫൈനലിൽ എത്തിയ ഏറ്റവും ചെറിയ കുട്ടി. ക്രിക്കറ്റിൽ കെയ്ൻ വില്യംസണിന് ന്യൂസിലാൻഡിന്റെ നൈറ്റ്ഹുഡ്.",
+    "ചോദ്യം എട്ട്. കാൾസൺ ഏത് രാജ്യക്കാരൻ? ഉണ്ണി: നോർവേ. എട്ട്.",
+    "ടൗൺ എത്തി. ചിന്നു പത്രം മടക്കി. എട്ടിൽ എട്ട്, മൂന്നാം ദിവസവും. എങ്കിൽ ഇനി എന്റെ ചോദ്യം. ഉണ്ണി ശ്വാസം പിടിച്ചു നിന്നു.",
+    "ചിന്നു പറഞ്ഞു. ചോദ്യം ഇതാണ്. ഗവൺമെന്റ് ജോലി കിട്ടിയാൽ, ആദ്യത്തെ ശമ്പളം കൊണ്ട് നീ എന്ത് ചെയ്യും? ഉത്തരം ഇന്ന് വേണ്ട. പരീക്ഷ കഴിഞ്ഞിട്ട് മതി. ശരിയായ ഉത്തരം ആണെങ്കിൽ മാത്രം മാർക്ക്.",
+    "ഉണ്ണി ചിരിച്ചു. ഇതിന് പത്രത്തിൽ ഉത്തരമില്ലല്ലോ. ചിന്നു ബസിൽ നിന്ന് ഇറങ്ങി, തിരിഞ്ഞുനോക്കി. ചില ഉത്തരങ്ങൾ പത്രത്തിൽ ഉണ്ടാവില്ല, ഉണ്ണീ. സാജൻ ബുള്ളറ്റിൽ നിന്ന് വിളിച്ചുപറഞ്ഞു. എനിക്കറിയാം ഉത്തരം! രണ്ടുപേരും ഒരുമിച്ച്: മിണ്ടരുത്!",
+    "ഇന്നത്തെ പത്രം ഇവിടെ തീരുന്നു. ഓർക്കാൻ: ഡീലിമിറ്റേഷൻ, ജസ്റ്റിസ് സതീഷ് ചന്ദ്ര ശർമ്മ. സാമ്പത്തിക സെൻസസ് എട്ടാമത്, വിസ്താർ. ഹീരാബ ഭവൻ, ബി എച്ച് യു. വയോ ആനന്ദ്, ഡൽഹി. ഓപ്പറേഷൻ വീഡ് ഔട്ട്, കേരളം. ഗുട്ടറസ് ഒമ്പതാമത്. ചെസ് ഒളിമ്പ്യാഡ് അസ്താന. കാൾസൺ നോർവേ. നാളെ കാണാം."
+   ]
+  },
   {
    "date": "2026-12-31",
    "items": [

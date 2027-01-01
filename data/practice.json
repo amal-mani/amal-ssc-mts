@@ -1,6 +1,412 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "days": [
+  {
+   "date": "2027-01-01",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "q": "What will be the simple interest on ₹6,000 at 8% per annum for 3 years?",
+     "o": [
+      "₹1,440",
+      "₹1,200",
+      "₹1,560",
+      "₹480"
+     ],
+     "a": 0,
+     "e": "SI = P × R × T ÷ 100 = 6000 × 8 × 3 ÷ 100 = ₹1,440.",
+     "t": "Simple interest",
+     "ml": "SI = 6000 × 8 × 3 ÷ 100 = ₹1,440.",
+     "w": [
+      "",
+      "₹1,200 uses 2.5 years.",
+      "₹1,560 is not right.",
+      "₹480 is the interest for one year only."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "A sum becomes ₹7,800 in 4 years at 7.5% per annum simple interest. What is the sum?",
+     "o": [
+      "₹6,000",
+      "₹5,850",
+      "₹6,500",
+      "₹7,215"
+     ],
+     "a": 0,
+     "e": "Amount = P(1 + RT/100) = P × 1.3. P = 7800 ÷ 1.3 = ₹6,000.",
+     "t": "Simple interest",
+     "ml": "P × 130 ÷ 100 = 7800, P = ₹6,000.",
+     "w": [
+      "",
+      "₹5,850 takes 25% off the amount.",
+      "₹6,500 uses 5% a year.",
+      "₹7,215 takes 7.5% off once."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "Two successive discounts of 20% and 10% are equal to a single discount of:",
+     "o": [
+      "28%",
+      "30%",
+      "25%",
+      "32%"
+     ],
+     "a": 0,
+     "e": "Single discount = 20 + 10 − (20 × 10 ÷ 100) = 28%.",
+     "t": "Discount",
+     "ml": "20 + 10 − 2 = 28%.",
+     "w": [
+      "",
+      "30% just adds them.",
+      "25% is not right.",
+      "32% is not right."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "By selling an article for ₹960, a man loses 20%. At what price should he sell it to gain 10%?",
+     "o": [
+      "₹1,320",
+      "₹1,200",
+      "₹1,056",
+      "₹1,152"
+     ],
+     "a": 0,
+     "e": "CP = 960 ÷ 0.8 = ₹1,200. SP for 10% gain = 1200 × 1.1 = ₹1,320.",
+     "t": "Profit and loss",
+     "ml": "CP 1200. 10% gain: ₹1,320.",
+     "w": [
+      "",
+      "₹1,200 is the cost price.",
+      "₹1,056 adds 10% to ₹960.",
+      "₹1,152 adds 20% to ₹960."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "The cost price of 15 pens is equal to the selling price of 12 pens. What is the profit percent?",
+     "o": [
+      "25%",
+      "20%",
+      "15%",
+      "3%"
+     ],
+     "a": 0,
+     "e": "Profit = (15 − 12) ÷ 12 × 100 = 25%.",
+     "t": "Profit and loss",
+     "ml": "(15 − 12) ÷ 12 × 100 = 25%.",
+     "w": [
+      "",
+      "20% divides by 15.",
+      "15% is not right.",
+      "3 is the number of pens, not the percent."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Pointing to a man, Rekha said, 'He is the son of my grandfather's only son.' How is the man related to Rekha?",
+     "o": [
+      "Brother",
+      "Cousin",
+      "Uncle",
+      "Father"
+     ],
+     "a": 0,
+     "e": "Her grandfather's only son is her father. The man is her father's son, so he is her brother.",
+     "t": "Blood relation",
+     "ml": "Grandfather-ന്റെ ഏക മകൻ = അച്ഛൻ. അച്ഛന്റെ മകൻ = brother.",
+     "w": [
+      "",
+      "A cousin would be an uncle's son, but there is only one son.",
+      "The uncle would be the grandfather's other son.",
+      "The father is the grandfather's son, not his son."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "P is the husband of Q. R is the only daughter of Q. S is the brother of P. How is S related to R?",
+     "o": [
+      "Uncle",
+      "Father",
+      "Brother",
+      "Grandfather"
+     ],
+     "a": 0,
+     "e": "R is the daughter of P and Q. S is P's brother, so S is R's uncle (father's brother).",
+     "t": "Blood relation",
+     "ml": "S = അച്ഛന്റെ സഹോദരൻ = uncle.",
+     "w": [
+      "",
+      "P is R's father, not S.",
+      "S is one generation above R.",
+      "A grandfather would be P's father."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Ravi walks 8 km north, turns right and walks 6 km. How far is he from the starting point?",
+     "o": [
+      "10 km",
+      "14 km",
+      "2 km",
+      "12 km"
+     ],
+     "a": 0,
+     "e": "North 8 and east 6 make a right angle. Distance = √(8² + 6²) = √100 = 10 km.",
+     "t": "Direction",
+     "ml": "√(64 + 36) = 10 km.",
+     "w": [
+      "",
+      "14 km just adds the two walks.",
+      "2 km subtracts them.",
+      "12 km is not right."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "In a certain code, MOTHER is written as OMHTRE. How will FATHER be written in that code?",
+     "o": [
+      "AFHTRE",
+      "AFTHRE",
+      "FAHTER",
+      "AFHTER"
+     ],
+     "a": 0,
+     "e": "Each pair of letters is swapped: MO→OM, TH→HT, ER→RE. So FA→AF, TH→HT, ER→RE gives AFHTRE.",
+     "t": "Coding-decoding",
+     "ml": "ഓരോ രണ്ട് അക്ഷരവും തിരിച്ചിടുക: AF HT RE.",
+     "w": [
+      "",
+      "TH is not swapped here.",
+      "FA is not swapped here.",
+      "ER is not swapped here."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Select the number that will come next in the series: 3, 7, 15, 31, 63, ?",
+     "o": [
+      "127",
+      "125",
+      "126",
+      "129"
+     ],
+     "a": 0,
+     "e": "Each term is double the previous term plus 1: 63 × 2 + 1 = 127.",
+     "t": "Series",
+     "ml": "× 2 + 1: 63 × 2 + 1 = 127.",
+     "w": [
+      "",
+      "125 is not right.",
+      "126 is only 63 × 2.",
+      "129 is not right."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Select the correct sentence.",
+     "o": [
+      "Each of the boys has a bag.",
+      "Each of the boys have a bag.",
+      "Each of the boys are having a bag.",
+      "Each of the boys have bags."
+     ],
+     "a": 0,
+     "e": "'Each' is singular, so it takes the singular verb 'has'.",
+     "t": "Subject-verb agreement",
+     "ml": "Each = singular, verb 'has'.",
+     "w": [
+      "",
+      "'Have' is plural; 'each' needs 'has'.",
+      "'Are having' is plural and wrong for possession.",
+      "'Have' is plural."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Fill in the blank with the correct verb. Neither the teacher nor the students ______ present.",
+     "o": [
+      "were",
+      "was",
+      "is",
+      "has been"
+     ],
+     "a": 0,
+     "e": "With 'neither…nor', the verb agrees with the nearer subject, 'students' (plural), so 'were'.",
+     "t": "Subject-verb agreement",
+     "ml": "nor-ന് അടുത്തുള്ള subject 'students' (plural) – 'were'.",
+     "w": [
+      "",
+      "'Was' would fit only a singular nearer subject.",
+      "'Is' is singular and present.",
+      "'Has been' is singular."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the correct form of the verb. She ______ the letter before I reached home.",
+     "o": [
+      "had written",
+      "has written",
+      "wrote",
+      "writes"
+     ],
+     "a": 0,
+     "e": "An action completed before another past action takes the past perfect: had written.",
+     "t": "Verbs",
+     "ml": "ആദ്യം നടന്ന past action – past perfect 'had written'.",
+     "w": [
+      "",
+      "'Has written' is present perfect.",
+      "'Wrote' does not show which happened first.",
+      "'Writes' is present tense."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Select the correct passive voice of: The police caught the thief.",
+     "o": [
+      "The thief was caught by the police.",
+      "The thief is caught by the police.",
+      "The thief has been caught by the police.",
+      "The thief was being caught by the police."
+     ],
+     "a": 0,
+     "e": "Simple past active becomes 'was/were + past participle' in the passive.",
+     "t": "Active and passive voice",
+     "ml": "Simple past → was + V3: was caught.",
+     "w": [
+      "",
+      "'Is caught' is simple present.",
+      "'Has been caught' is present perfect.",
+      "'Was being caught' is past continuous."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Select the most appropriate antonym of the given word. ANCIENT",
+     "o": [
+      "Modern",
+      "Old",
+      "Antique",
+      "Historic"
+     ],
+     "a": 0,
+     "e": "Ancient means very old; its opposite is modern.",
+     "t": "Antonyms",
+     "ml": "Ancient × Modern.",
+     "w": [
+      "",
+      "'Old' is a synonym.",
+      "'Antique' is a synonym.",
+      "'Historic' is close in meaning."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who led the Revolt of 1857 at Lucknow?",
+     "o": [
+      "Begum Hazrat Mahal",
+      "Rani Lakshmibai",
+      "Nana Saheb",
+      "Kunwar Singh"
+     ],
+     "a": 0,
+     "e": "Begum Hazrat Mahal led the revolt at Lucknow (Awadh).",
+     "t": "Revolt of 1857",
+     "ml": "ലഖ്നൗ – ബീഗം ഹസ്രത്ത് മഹൽ.",
+     "w": [
+      "",
+      "Rani Lakshmibai led at Jhansi.",
+      "Nana Saheb led at Kanpur.",
+      "Kunwar Singh led in Bihar (Arrah)."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who founded the Brahmo Samaj in 1828?",
+     "o": [
+      "Raja Ram Mohan Roy",
+      "Swami Dayanand Saraswati",
+      "Swami Vivekananda",
+      "Jyotiba Phule"
+     ],
+     "a": 0,
+     "e": "Raja Ram Mohan Roy founded the Brahmo Sabha (Brahmo Samaj) in 1828.",
+     "t": "Social reformers",
+     "ml": "ബ്രഹ്മസമാജം – രാജാ റാം മോഹൻ റോയ്, 1828.",
+     "w": [
+      "",
+      "Dayanand Saraswati founded the Arya Samaj (1875).",
+      "Vivekananda founded the Ramakrishna Mission (1897).",
+      "Phule founded the Satyashodhak Samaj (1873)."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who presided over the first session of the Indian National Congress in 1885?",
+     "o": [
+      "W C Bonnerjee",
+      "A O Hume",
+      "Dadabhai Naoroji",
+      "Surendranath Banerjee"
+     ],
+     "a": 0,
+     "e": "W C Bonnerjee presided over the first session at Bombay in 1885.",
+     "t": "Indian National Congress",
+     "ml": "ആദ്യ സമ്മേളനം 1885, ബോംബെ – W C ബാനർജി.",
+     "w": [
+      "",
+      "A O Hume founded the Congress but did not preside.",
+      "Dadabhai Naoroji presided in 1886.",
+      "Surendranath Banerjee presided in 1895 and 1902."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "In which year was the Congress split into Moderates and Extremists at Surat?",
+     "o": [
+      "1907",
+      "1905",
+      "1911",
+      "1916"
+     ],
+     "a": 0,
+     "e": "The Surat split took place in 1907.",
+     "t": "Indian National Congress",
+     "ml": "സൂറത്ത് പിളർപ്പ് 1907.",
+     "w": [
+      "",
+      "1905 was the Partition of Bengal.",
+      "1911 was the cancelling of the Partition.",
+      "1916 was the Lucknow Pact."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Which gas is mainly responsible for the depletion of the ozone layer?",
+     "o": [
+      "Chlorofluorocarbons",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Methane"
+     ],
+     "a": 0,
+     "e": "CFCs release chlorine that breaks down ozone.",
+     "t": "Environment and ecology",
+     "ml": "ഓസോൺ നശിപ്പിക്കുന്നത് CFC.",
+     "w": [
+      "",
+      "CO₂ is mainly a greenhouse gas.",
+      "Nitrogen does not harm ozone.",
+      "Methane is mainly a greenhouse gas."
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "title": "Daily mock (this week's classes)",
