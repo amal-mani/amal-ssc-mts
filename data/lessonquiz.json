@@ -15292,6 +15292,1066 @@
      "The Biological Diversity Act is of 2002; 2010 is the National Green Tribunal Act."
     ]
    }
+  ],
+  "Reasoning15": [
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "text",
+    "q": "In a mirror image (mirror placed on the right of the figure), which of these changes?",
+    "o": [
+     "Top and bottom",
+     "Left and right",
+     "Both top-bottom and left-right",
+     "Nothing changes"
+    ],
+    "a": 1,
+    "e": "A vertical mirror swaps left and right; top and bottom stay the same.",
+    "ml": "Mirror: ഇടതും വലതും മാറും. മുകളും താഴെയും മാറില്ല.",
+    "w": [
+     "Top and bottom change in a water image, not in a mirror image.",
+     "",
+     "Both change together only when mirror and water images are combined (a 180 degree turn).",
+     "Left and right do change in a mirror."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "text",
+    "q": "Which of the following capital letters looks the same in a vertical mirror?",
+    "o": [
+     "B",
+     "K",
+     "T",
+     "E"
+    ],
+    "a": 2,
+    "e": "T is symmetric about its vertical line; B, K and E face the other way in a mirror.",
+    "ml": "കണ്ണാടിയിൽ മാറാത്തവ: A H I M O T U V W X Y.",
+    "w": [
+     "B faces the other way in a mirror (it is unchanged in water).",
+     "K faces the other way in a mirror (it is unchanged in water).",
+     "",
+     "E faces the other way in a mirror (it is unchanged in water)."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "text",
+    "q": "Which of the following capital letters looks the same in its water image?",
+    "o": [
+     "A",
+     "D",
+     "M",
+     "W"
+    ],
+    "a": 1,
+    "e": "D has the same top half and bottom half, so it is unchanged in water.",
+    "ml": "വെള്ളത്തിൽ മാറാത്തവ: B C D E H I K O X.",
+    "w": [
+     "A turns upside down in water.",
+     "",
+     "M turns into a W-like shape upside down.",
+     "W turns into an M-like shape upside down."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "ssc",
+    "q": "A clock shows 3:40. What time does its mirror image show?",
+    "o": [
+     "8:20",
+     "9:20",
+     "8:40",
+     "7:20"
+    ],
+    "a": 0,
+    "e": "Mirror time = 11:60 − 3:40 = 8:20. Check: 3:40 + 8:20 = 12:00.",
+    "ml": "11:60-ൽ നിന്ന് 3:40 കുറച്ചാൽ 8:20.",
+    "w": [
+     "",
+     "9:20 + 3:40 is 13:00, not 12:00.",
+     "8:40 + 3:40 is 12:20, not 12:00.",
+     "7:20 + 3:40 is 11:00, not 12:00."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "ssc",
+    "q": "The mirror image of a clock shows 4:35. What is the actual time?",
+    "o": [
+     "7:35",
+     "7:25",
+     "8:25",
+     "6:25"
+    ],
+    "a": 1,
+    "e": "Actual time = 11:60 − 4:35 = 7:25, because a time and its mirror time add up to 12:00.",
+    "ml": "4:35 + 7:25 = 12:00.",
+    "w": [
+     "7:35 + 4:35 is 12:10.",
+     "",
+     "8:25 + 4:35 is 13:00.",
+     "6:25 + 4:35 is 11:00."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "ssc",
+    "q": "Which of the following words will look exactly the same in a vertical mirror?",
+    "o": [
+     "NOON",
+     "TOMATO",
+     "WOW",
+     "DEED"
+    ],
+    "a": 2,
+    "e": "W and O are symmetric letters and WOW reads the same backwards, so its mirror image is WOW.",
+    "ml": "എല്ലാ അക്ഷരവും A HIM TO UV WXY-ൽ നിന്ന്, തിരിച്ച് വായിച്ചാലും ഒന്ന്: WOW.",
+    "w": [
+     "N is not a symmetric letter, so NOON changes.",
+     "TOMATO does not read the same backwards.",
+     "",
+     "D and E face the other way in a mirror."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "ssc",
+    "q": "Which of the following numbers will look the same in its water image?",
+    "o": [
+     "3830",
+     "2552",
+     "6996",
+     "1771"
+    ],
+    "a": 0,
+    "e": "3, 8 and 0 have matching top and bottom halves, and the order of digits does not change in water.",
+    "ml": "വെള്ളത്തിൽ മാറാത്ത അക്കങ്ങൾ 0, 3, 8.",
+    "w": [
+     "",
+     "2 and 5 turn upside down in water.",
+     "6 and 9 turn upside down in water.",
+     "7 turns upside down in water."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "series",
+    "q": "A clock shows 11:15. What time will its mirror image show?",
+    "o": [
+     "0:45",
+     "12:45",
+     "1:45",
+     "12:15"
+    ],
+    "a": 1,
+    "e": "For times between 11:00 and 12:59 subtract from 23:60: 23:60 − 11:15 = 12:45.",
+    "ml": "11-നും 1-നും ഇടയിൽ 23:60-ൽ നിന്ന് കുറയ്ക്കുക.",
+    "w": [
+     "Subtracting from 11:60 gives 0:45, which is not a clock time; use 23:60.",
+     "",
+     "1:45 + 11:15 is 13:00, not 24:00.",
+     "12:15 + 11:15 is 23:30, not 24:00."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "series",
+    "q": "A clock shows 4:10. Using the water-image rule (subtract from 18:30), what does its water image show?",
+    "o": [
+     "1:50",
+     "7:50",
+     "2:20",
+     "8:20"
+    ],
+    "a": 2,
+    "e": "18:30 − 4:10 = 14:20, that is 2:20.",
+    "ml": "18:30-ൽ നിന്ന് 4:10: 14:20, അതായത് 2:20.",
+    "w": [
+     "1:50 is the mirror image of 10:10, not the water image of 4:10.",
+     "7:50 is the mirror image of 4:10.",
+     "",
+     "8:20 is the mirror image of 3:40."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Mirror and water image",
+    "lv": "series",
+    "q": "Which of the following letters look the same in BOTH a vertical mirror and a water image?",
+    "o": [
+     "A, M, T",
+     "B, C, D",
+     "H, I, X",
+     "U, V, W"
+    ],
+    "a": 2,
+    "e": "H, I, O and X are symmetric left-right and top-bottom, so they are unchanged in both.",
+    "ml": "രണ്ടിലും മാറാത്തവ H, I, O, X.",
+    "w": [
+     "A, M and T turn upside down in water.",
+     "B, C and D face the other way in a mirror.",
+     "",
+     "U, V and W turn upside down in water."
+    ]
+   }
+  ],
+  "Quant24": [
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "text",
+    "q": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+    "o": [
+     "10%",
+     "12%",
+     "12.5%",
+     "8%"
+    ],
+    "a": 2,
+    "e": "Doubling means SI = P, so R × T = 100 and R = 100/8 = 12.5%.",
+    "ml": "ഇരട്ടി: R × T = 100. 100 ÷ 8 = 12.5.",
+    "w": [
+     "At 10% a sum doubles in 10 years.",
+     "At 12% a sum doubles in 8 1/3 years.",
+     "",
+     "At 8% a sum doubles in 12.5 years."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "text",
+    "q": "Rahul borrows ₹20,000 at 6% simple interest and lends it at 9% simple interest. What is his gain in 2 years?",
+    "o": [
+     "₹600",
+     "₹1,200",
+     "₹1,800",
+     "₹3,600"
+    ],
+    "a": 1,
+    "e": "Gain = 20000 × (9 − 6) × 2/100 = ₹1,200.",
+    "ml": "ലാഭം: റേറ്റിന്റെ വ്യത്യാസം മാത്രം, 3% × 2 വർഷം.",
+    "w": [
+     "₹600 is the gain for 1 year only.",
+     "",
+     "₹1,800 is 9% of 20000, the interest received in 1 year.",
+     "₹3,600 is 9% for 2 years, the whole interest received."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "text",
+    "q": "Find the simple interest on ₹7,300 at 5% per annum from 12 January to 24 March 2027.",
+    "o": [
+     "₹71",
+     "₹73",
+     "₹60",
+     "₹75"
+    ],
+    "a": 0,
+    "e": "Days: 19 + 28 + 24 = 71. SI = 7300 × 5 × 71/(100 × 365) = ₹71.",
+    "ml": "ആദ്യ ദിവസം വിടുക, അവസാന ദിവസം എണ്ണുക: 71 ദിവസം.",
+    "w": [
+     "",
+     "₹73 counts 73 days, including the first day and a wrong February.",
+     "₹60 uses 2 months as 60 days.",
+     "₹75 uses 75 days."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "ssc",
+    "q": "A sum of money becomes 3 times itself in 10 years at simple interest. In how many years will it become 5 times itself?",
+    "o": [
+     "15 years",
+     "20 years",
+     "25 years",
+     "30 years"
+    ],
+    "a": 1,
+    "e": "3 times: R × T = 200 → R = 20%. 5 times: R × T = 400 → T = 400/20 = 20 years.",
+    "ml": "n ഇരട്ടി: R × T = (n − 1) × 100.",
+    "w": [
+     "15 years would give R × T = 300, that is 4 times.",
+     "",
+     "25 years would give 6 times.",
+     "30 years would give 7 times."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "ssc",
+    "q": "The simple interest on a sum is 4/9 of the sum, and the rate of interest per annum equals the number of years. What is the rate?",
+    "o": [
+     "6%",
+     "6 2/3%",
+     "7 1/3%",
+     "4 4/9%"
+    ],
+    "a": 1,
+    "e": "P × R × R/100 = 4P/9 → R² = 400/9 → R = 20/3 = 6 2/3%.",
+    "ml": "R² = 400/9, R = 20/3.",
+    "w": [
+     "6% for 6 years gives 36% = 9/25 of the sum.",
+     "",
+     "7 1/3% for 7 1/3 years gives more than 4/9.",
+     "4 4/9 is 400/9 ÷ 10, not the square root."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "ssc",
+    "q": "The difference between the simple interest on a sum at 4% for 3 years and at 5% for 4 years is ₹480. Find the sum.",
+    "o": [
+     "₹4,800",
+     "₹6,000",
+     "₹8,000",
+     "₹5,400"
+    ],
+    "a": 1,
+    "e": "20% − 12% = 8% of P = 480 → P = ₹6,000.",
+    "ml": "റേറ്റ്-വർഷങ്ങളുടെ വ്യത്യാസം 8%.",
+    "w": [
+     "₹4,800 would give a difference of ₹384.",
+     "",
+     "₹8,000 would give a difference of ₹640.",
+     "₹5,400 would give a difference of ₹432."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "ssc",
+    "q": "A sum amounts to ₹7,020 in 3 years at 10% per annum simple interest. Find the sum.",
+    "o": [
+     "₹5,400",
+     "₹5,600",
+     "₹4,914",
+     "₹6,318"
+    ],
+    "a": 0,
+    "e": "P = 7020 × 100/130 = ₹5,400.",
+    "ml": "തുക തന്നാൽ 100/(100 + RT) കൊണ്ട് ഗുണിക്കുക.",
+    "w": [
+     "",
+     "₹5,600 would amount to ₹7,280.",
+     "₹4,914 takes 30% off the amount instead of the principal.",
+     "₹6,318 takes 10% off the amount."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "series",
+    "q": "A sum amounts to ₹6,696 in 3 years at 8% and to ₹7,020 in 3 years at 10% simple interest. Find the sum.",
+    "o": [
+     "₹5,000",
+     "₹5,400",
+     "₹6,000",
+     "₹4,800"
+    ],
+    "a": 1,
+    "e": "Extra 2% for 3 years = 6% of P = 7020 − 6696 = 324 → P = ₹5,400.",
+    "ml": "അധിക 6% = 324.",
+    "w": [
+     "₹5,000 would amount to ₹6,200 at 8%.",
+     "",
+     "₹6,000 would amount to ₹7,440 at 8%.",
+     "₹4,800 would amount to ₹5,952 at 8%."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "series",
+    "q": "A man borrowed at 8% and lent the same sum at 11% simple interest. He gained ₹900 in 2 years. What was the sum?",
+    "o": [
+     "₹10,000",
+     "₹12,000",
+     "₹15,000",
+     "₹18,000"
+    ],
+    "a": 2,
+    "e": "Gain = P × 3 × 2/100 = 6% of P = 900 → P = ₹15,000.",
+    "ml": "3% × 2 = 6% = 900.",
+    "w": [
+     "₹10,000 gives a gain of ₹600.",
+     "₹12,000 gives a gain of ₹720.",
+     "",
+     "₹18,000 gives a gain of ₹1,080."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Simple interest",
+    "lv": "series",
+    "q": "If the rate of simple interest on a sum is increased by 2%, the interest for 3 years increases by ₹360. Find the sum.",
+    "o": [
+     "₹5,000",
+     "₹6,000",
+     "₹7,200",
+     "₹18,000"
+    ],
+    "a": 1,
+    "e": "2% for 3 years = 6% of P = 360 → P = ₹6,000.",
+    "ml": "2% × 3 = 6%.",
+    "w": [
+     "₹5,000 gives ₹300 more.",
+     "",
+     "₹7,200 gives ₹432 more.",
+     "₹18,000 is 360 × 100/2, forgetting the 3 years."
+    ]
+   }
+  ],
+  "GA16": [
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "text",
+    "q": "Which of the following incidents took place on 13 April 1919?",
+    "o": [
+     "Chauri Chaura incident",
+     "Jallianwala Bagh massacre",
+     "Kakori train action",
+     "Rowlatt Satyagraha hartal"
+    ],
+    "a": 1,
+    "e": "On 13 April 1919 (Baisakhi) General Dyer fired on an unarmed crowd at Jallianwala Bagh, Amritsar.",
+    "ml": "ജാലിയൻവാലാബാഗ്, 13 ഏപ്രിൽ 1919, അമൃത്സർ.",
+    "w": [
+     "Chauri Chaura was on 5 February 1922.",
+     "",
+     "Kakori was on 9 August 1925.",
+     "The Rowlatt hartal was on 6 April 1919."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "text",
+    "q": "Which revolutionary freedom fighter is popularly remembered as \"Shaheed-e-Azam\"?",
+    "o": [
+     "Chandra Shekhar Azad",
+     "Bhagat Singh",
+     "Ram Prasad Bismil",
+     "Udham Singh"
+    ],
+    "a": 1,
+    "e": "Bhagat Singh, hanged on 23 March 1931, is remembered as Shaheed-e-Azam.",
+    "ml": "ഷഹീദ്-ഇ-അസം: ഭഗത് സിംഗ്.",
+    "w": [
+     "Azad died in Alfred Park, Allahabad, in 1931.",
+     "",
+     "Bismil was hanged in the Kakori case.",
+     "Udham Singh shot Michael O'Dwyer in London in 1940."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "text",
+    "q": "The Vaikom Satyagraha of 1924 was held in which present-day state?",
+    "o": [
+     "Tamil Nadu",
+     "Karnataka",
+     "Kerala",
+     "Andhra Pradesh"
+    ],
+    "a": 2,
+    "e": "Vaikom is in Kottayam district, Kerala; the satyagraha began on 30 March 1924.",
+    "ml": "വൈക്കം, കോട്ടയം ജില്ല, കേരളം.",
+    "w": [
+     "Periyar came from Tamil Nadu, but Vaikom is in Kerala.",
+     "Vaikom is not in Karnataka.",
+     "",
+     "Vaikom is not in Andhra Pradesh."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "The Non-Cooperation Movement was withdrawn by Mahatma Gandhi after which incident?",
+    "o": [
+     "Jallianwala Bagh massacre",
+     "Chauri Chaura incident",
+     "Kakori train action",
+     "Arrest of Tilak"
+    ],
+    "a": 1,
+    "e": "After a crowd burnt the Chauri Chaura police station on 5 February 1922, Gandhi withdrew the movement on 12 February 1922.",
+    "ml": "ചൗരി ചൗര 1922, 22 പോലീസുകാർ; ബർദോളി തീരുമാനം.",
+    "w": [
+     "Jallianwala Bagh (1919) came before the movement began.",
+     "",
+     "Kakori (1925) came after the movement had ended.",
+     "Tilak died on 1 August 1920; he was not arrested then."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "Who founded the Swaraj Party in 1923 along with Motilal Nehru?",
+    "o": [
+     "C. R. Das",
+     "Lala Lajpat Rai",
+     "Bal Gangadhar Tilak",
+     "Madan Mohan Malaviya"
+    ],
+    "a": 0,
+    "e": "C. R. Das (president) and Motilal Nehru (secretary) formed the Swaraj Party on 1 January 1923.",
+    "ml": "സ്വരാജ് പാർട്ടി: ദാസും മോത്തിലാലും.",
+    "w": [
+     "",
+     "Lala Lajpat Rai presided over the 1920 Calcutta special session.",
+     "Tilak died in 1920.",
+     "Malaviya was not a founder of the Swaraj Party."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "Rabindranath Tagore renounced his knighthood in protest against which event?",
+    "o": [
+     "Partition of Bengal",
+     "Jallianwala Bagh massacre",
+     "Simon Commission",
+     "Rowlatt Act"
+    ],
+    "a": 1,
+    "e": "Tagore gave up his knighthood after the Jallianwala Bagh massacre of 1919.",
+    "ml": "ടാഗോർ സർ പദവി തിരിച്ചുകൊടുത്തു: ജാലിയൻവാലാബാഗ്.",
+    "w": [
+     "The Partition of Bengal was in 1905; Tagore was knighted only in 1915.",
+     "",
+     "The Simon Commission came in 1928.",
+     "The Rowlatt Act came before the massacre; his protest was against the massacre."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "Chittaranjan Das, fondly called \"Deshbandhu\", was born on 5 November 1870 in which city?",
+    "o": [
+     "Dhaka",
+     "Calcutta",
+     "Patna",
+     "Allahabad"
+    ],
+    "a": 1,
+    "e": "C. R. Das was born in Calcutta (Kolkata).",
+    "ml": "ദേശബന്ധു സി ആർ ദാസ്: കൽക്കട്ട, 1870.",
+    "w": [
+     "Dhaka is not his birthplace.",
+     "",
+     "Patna is not his birthplace.",
+     "Allahabad is the city of Motilal Nehru."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "series",
+    "q": "Which of the following pairs is correctly matched?",
+    "o": [
+     "Kakori train action : 1922",
+     "Chauri Chaura incident : 1925",
+     "Assembly bomb by Bhagat Singh : 1929",
+     "Jallianwala Bagh : 1920"
+    ],
+    "a": 2,
+    "e": "Bhagat Singh and Batukeshwar Dutt threw bombs in the Central Legislative Assembly on 8 April 1929.",
+    "ml": "അസംബ്ലി ബോംബ് 8 ഏപ്രിൽ 1929.",
+    "w": [
+     "Kakori was in 1925.",
+     "Chauri Chaura was in 1922.",
+     "",
+     "Jallianwala Bagh was in 1919."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "series",
+    "q": "Consider the statements:\n1. The Non-Cooperation Movement was launched on 1 August 1920.\n2. The Government of India Act 1919 introduced dyarchy at the Centre.\nWhich is/are correct?",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "The NCM began on 1 August 1920. The 1919 Act introduced dyarchy in the provinces, not at the Centre (dyarchy at the Centre came with the 1935 Act).",
+    "ml": "1 ശരി. 1919-ൽ dyarchy പ്രവിശ്യകളിൽ.",
+    "w": [
+     "",
+     "Statement 2 is wrong: dyarchy was in the provinces.",
+     "Statement 2 is wrong.",
+     "Statement 1 is correct."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "series",
+    "q": "Who among the following is known as \"Vaikom Veerar\"?",
+    "o": [
+     "K. Kelappan",
+     "T. K. Madhavan",
+     "E. V. Ramasamy (Periyar)",
+     "K. P. Kesava Menon"
+    ],
+    "a": 2,
+    "e": "Periyar E. V. Ramasamy joined the Vaikom Satyagraha and was jailed; he is called Vaikom Veerar.",
+    "ml": "വൈക്കം വീരർ: പെരിയോർ.",
+    "w": [
+     "Kelappan was a leader of Vaikom, but not called Vaikom Veerar.",
+     "T. K. Madhavan was a main organiser of Vaikom.",
+     "",
+     "Kesava Menon was a leader of Vaikom."
+    ]
+   }
+  ],
+  "Reasoning16": [
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "text",
+    "q": "A square paper is folded once and one hole is punched away from the fold. How many holes will there be when it is opened?",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1,
+    "e": "One fold makes 2 layers, so one punch makes 2 holes.",
+    "ml": "ഒരു മടക്ക്: രണ്ട് ദ്വാരം.",
+    "w": [
+     "1 hole only when the punch is on the fold line itself.",
+     "",
+     "3 holes is not possible with one punch.",
+     "4 holes need two folds."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "text",
+    "q": "A paper is folded three times and a single hole is punched through all layers away from the folds. How many holes appear when opened?",
+    "o": [
+     "3",
+     "6",
+     "8",
+     "9"
+    ],
+    "a": 2,
+    "e": "Three folds make 2 × 2 × 2 = 8 layers, so 8 holes.",
+    "ml": "മൂന്ന് മടക്ക്: എട്ട്.",
+    "w": [
+     "3 counts the folds, not the layers.",
+     "6 is 3 × 2, not 2 × 2 × 2.",
+     "",
+     "9 is 3 squared; layers double each time."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "text",
+    "q": "A paper is folded in half and a half-circle is cut touching the fold line. When opened, what do you see?",
+    "o": [
+     "Two half circles",
+     "One full circle",
+     "Two full circles",
+     "Four half circles"
+    ],
+    "a": 1,
+    "e": "A cut on the fold line opens into one shape twice as wide: one full circle.",
+    "ml": "മടക്കിന്റെ വരയിൽ മുറിച്ചാൽ ഒന്ന്.",
+    "w": [
+     "The two halves join at the fold, so they are not separate.",
+     "",
+     "Two circles need a cut away from the fold.",
+     "Four shapes need two folds."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "ssc",
+    "q": "A square paper is folded along its vertical middle line and then along its horizontal middle line. One hole is punched near the outer corner of the folded piece. When opened, where are the holes?",
+    "o": [
+     "Two holes near the top corners",
+     "Four holes near the centre",
+     "Four holes, one near each corner",
+     "Two holes near the left corners"
+    ],
+    "a": 2,
+    "e": "Two folds give 4 layers; the outer corner of the quarter is a corner of the square, so its twins are at all four corners.",
+    "ml": "അവസാന മടക്ക് ആദ്യം തുറക്കുക; നാല് മൂലയിലും.",
+    "w": [
+     "Two holes would need only one fold.",
+     "Holes near the centre come from a punch near the meeting point of the folds.",
+     "",
+     "Two holes would need only one fold."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "ssc",
+    "q": "A paper is folded twice and a cut is made exactly at the point where both folds meet. How many holes will appear when opened?",
+    "o": [
+     "1",
+     "2",
+     "4",
+     "8"
+    ],
+    "a": 0,
+    "e": "At the point where all folds meet, the cut opens into one single hole.",
+    "ml": "എല്ലാ മടക്കും ചേരുന്നിടത്ത് ഒന്ന്.",
+    "w": [
+     "",
+     "2 would be a cut on one fold line with 4 layers.",
+     "4 would be a cut away from the folds.",
+     "8 would need three folds and a cut away from them."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "ssc",
+    "q": "A paper is folded twice. One hole is punched away from the folds and one hole is punched on one fold line (not at the centre). How many holes are there when opened?",
+    "o": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ],
+    "a": 2,
+    "e": "Away from the folds: 4 holes. On one fold line: half the layers, 2 holes. Total 6.",
+    "ml": "4 + 2 = 6.",
+    "w": [
+     "4 counts only the first punch.",
+     "5 counts the fold-line punch as one hole.",
+     "",
+     "8 counts both punches as away from the folds."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "ssc",
+    "q": "In the exam, what is the fastest first step in a paper-punching question with four answer pictures?",
+    "o": [
+     "Draw the whole paper opened",
+     "Count the holes each option should have and strike out wrong counts",
+     "Look at the colours of the options",
+     "Choose the option with most holes"
+    ],
+    "a": 1,
+    "e": "Counting the expected holes first removes most options in seconds; then check one hole's position.",
+    "ml": "ആദ്യം എണ്ണുക, തെറ്റിയ എണ്ണമുള്ളത് വെട്ടുക.",
+    "w": [
+     "Drawing the whole paper is slow.",
+     "",
+     "Colour is not a clue in these questions.",
+     "More holes is not a rule."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "series",
+    "q": "A square sheet is folded in half, folded in half again, and then folded along the diagonal of the small square. A small triangle is cut from one open edge, away from all folds. How many triangle holes appear when opened?",
+    "o": [
+     "4",
+     "6",
+     "8",
+     "16"
+    ],
+    "a": 2,
+    "e": "Three folds make 8 layers, so a cut away from the folds makes 8 holes.",
+    "ml": "പകുതി, പകുതി, ഡയഗണൽ: എട്ട് പാളി.",
+    "w": [
+     "4 is for two folds.",
+     "6 is not a power of 2.",
+     "",
+     "16 needs four folds."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "series",
+    "q": "A square paper is folded along the diagonal from the top-left corner to the bottom-right corner. A hole is punched near the middle of the bottom side. Where is the second hole when opened?",
+    "o": [
+     "Near the middle of the top side",
+     "Near the middle of the left side",
+     "Near the middle of the right side",
+     "Near the top-left corner"
+    ],
+    "a": 2,
+    "e": "The diagonal acts as a mirror; the twin of a point near the middle of the bottom side is near the middle of the right side.",
+    "ml": "ഡയഗണൽ കണ്ണാടി: താഴെ നടുവിൽ നിന്ന് വലത് നടുവിലേക്ക്.",
+    "w": [
+     "The top side is the twin for a horizontal fold, not this diagonal.",
+     "The left side is the twin for the other diagonal.",
+     "",
+     "A corner is not the twin of a side middle."
+    ]
+   },
+   {
+    "s": "Reasoning",
+    "t": "Paper folding and cutting",
+    "lv": "series",
+    "q": "An opened paper shows exactly two holes that are mirror images of each other across the vertical middle line. How was the paper most likely folded?",
+    "o": [
+     "Along the horizontal middle line",
+     "Along the vertical middle line",
+     "Along a diagonal",
+     "It was folded twice"
+    ],
+    "a": 1,
+    "e": "Twins across the vertical middle line show one fold along that line.",
+    "ml": "തുറന്ന കടലാസിൽ നിന്ന് പിന്നോട്ട്: ലംബമായ നടുവര.",
+    "w": [
+     "A horizontal fold makes twins above and below.",
+     "",
+     "A diagonal fold makes twins across the diagonal.",
+     "Two folds would give four holes."
+    ]
+   }
+  ],
+  "Extra6": [
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "text",
+    "q": "Two straight lines AB and CD cut each other at O. If ∠AOD = 80°, what is ∠AOC?",
+    "o": [
+     "80°",
+     "100°",
+     "110°",
+     "90°"
+    ],
+    "a": 1,
+    "e": "∠AOD and ∠AOC form a linear pair: 180° − 80° = 100°.",
+    "ml": "ലീനിയർ പെയർ 180.",
+    "w": [
+     "80° is ∠BOC, vertically opposite to ∠AOD.",
+     "",
+     "110° does not add to 180 with 80.",
+     "90° only if the lines were perpendicular."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "text",
+    "q": "Which set of lengths can form a triangle?",
+    "o": [
+     "3 cm, 4 cm, 8 cm",
+     "2 cm, 3 cm, 5 cm",
+     "3 cm, 4 cm, 6 cm",
+     "1 cm, 2 cm, 4 cm"
+    ],
+    "a": 2,
+    "e": "3 + 4 = 7 > 6, so a triangle is possible.",
+    "ml": "ചെറിയ രണ്ടും ചേർന്നാൽ വലിയതിനേക്കാൾ കൂടുതൽ.",
+    "w": [
+     "3 + 4 = 7 is less than 8.",
+     "2 + 3 = 5 is equal to 5, not greater; it is a flat line.",
+     "",
+     "1 + 2 = 3 is less than 4."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "text",
+    "q": "Two angles of a triangle are 50° and 60°. What is the exterior angle at the third vertex?",
+    "o": [
+     "70°",
+     "110°",
+     "120°",
+     "130°"
+    ],
+    "a": 1,
+    "e": "Exterior angle = sum of the two interior opposite angles = 50° + 60° = 110°.",
+    "ml": "പുറംകോൺ = എതിർ അകംകോണുകളുടെ തുക.",
+    "w": [
+     "70° is the third interior angle.",
+     "",
+     "120° is the exterior angle at the 60° vertex.",
+     "130° is the exterior angle at the 50° vertex."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "ssc",
+    "q": "In triangle ABC, the bisector of angle A meets BC at D. If AB = 28 cm, AC = 42 cm and BC = 50 cm, find BD.",
+    "o": [
+     "20 cm",
+     "25 cm",
+     "30 cm",
+     "18 cm"
+    ],
+    "a": 0,
+    "e": "BD : DC = AB : AC = 2 : 3, so BD = 2/5 × 50 = 20 cm.",
+    "ml": "BD : DC = AB : AC.",
+    "w": [
+     "",
+     "25 cm assumes D is the midpoint.",
+     "30 cm is DC.",
+     "18 cm does not fit the ratio 2 : 3."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "ssc",
+    "q": "A rectangular sheet is 40 cm long and 25 cm wide. A right-angled triangle with base 12 cm and height 8 cm is cut off from one corner. Find the area of the remaining sheet.",
+    "o": [
+     "904 cm²",
+     "952 cm²",
+     "976 cm²",
+     "1000 cm²"
+    ],
+    "a": 1,
+    "e": "1000 − ½ × 12 × 8 = 1000 − 48 = 952 cm².",
+    "ml": "1000 − 48 = 952.",
+    "w": [
+     "904 subtracts 96, forgetting the half.",
+     "",
+     "976 subtracts only 24.",
+     "1000 is the whole sheet."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "ssc",
+    "q": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
+    "o": [
+     "60°",
+     "72°",
+     "80°",
+     "90°"
+    ],
+    "a": 2,
+    "e": "9 parts = 180°, 1 part = 20°, largest = 4 × 20 = 80°.",
+    "ml": "9 ഭാഗം 180, ഒരു ഭാഗം 20.",
+    "w": [
+     "60° is the middle angle.",
+     "72° uses 10 parts.",
+     "",
+     "90° would make it a right triangle."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "ssc",
+    "q": "In triangle ABC, ∠A = 70° and I is the incentre. What is ∠BIC?",
+    "o": [
+     "110°",
+     "125°",
+     "140°",
+     "145°"
+    ],
+    "a": 1,
+    "e": "∠BIC = 90° + A/2 = 90° + 35° = 125°.",
+    "ml": "ഇൻസെന്റർ: 90 + A/2.",
+    "w": [
+     "110° is 180 − A, the orthocentre angle.",
+     "",
+     "140° is 2A, the circumcentre angle.",
+     "145° is 90 + 55, a wrong half."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "series",
+    "q": "The supplement of an angle is four times its complement. What is the angle?",
+    "o": [
+     "30°",
+     "45°",
+     "60°",
+     "75°"
+    ],
+    "a": 2,
+    "e": "180 − x = 4(90 − x) → 3x = 180 → x = 60°.",
+    "ml": "180 − x = 4(90 − x).",
+    "w": [
+     "For 30°: supplement 150, complement 60; 150 is not 4 × 60.",
+     "For 45°: 135 is 3 times 45, not 4.",
+     "",
+     "For 75°: 105 is 7 times 15."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "series",
+    "q": "The two shorter sides of a right-angled triangle are 8 cm and 15 cm. What is the area and the hypotenuse?",
+    "o": [
+     "60 cm², 17 cm",
+     "120 cm², 17 cm",
+     "60 cm², 23 cm",
+     "120 cm², 16 cm"
+    ],
+    "a": 0,
+    "e": "Hypotenuse = 17 (triplet 8-15-17); area = ½ × 8 × 15 = 60 cm².",
+    "ml": "8-15-17; വിസ്തീർണം 60.",
+    "w": [
+     "",
+     "120 forgets the half.",
+     "23 is 8 + 15, not the hypotenuse.",
+     "120 forgets the half and 16 is wrong."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Geometry",
+    "lv": "series",
+    "q": "Each exterior angle of a regular polygon is 45°. What is the sum of its interior angles?",
+    "o": [
+     "900°",
+     "1080°",
+     "1260°",
+     "720°"
+    ],
+    "a": 1,
+    "e": "Sides = 360/45 = 8; sum = (8 − 2) × 180 = 1080°.",
+    "ml": "360 ÷ 45 = 8 വശം; 6 × 180.",
+    "w": [
+     "900° is for 7 sides.",
+     "",
+     "1260° is for 9 sides.",
+     "720° is for a hexagon."
+    ]
+   }
   ]
  }
 }
