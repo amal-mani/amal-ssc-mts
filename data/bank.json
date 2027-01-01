@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Question bank for full mocks and smart practice. Written fresh for this app in SSC MTS style. The 5 AM update adds new GA and English questions every day.",
  "q": [
   {
@@ -31426,6 +31426,236 @@
    "id": "bk-20270101-10",
    "added": "2027-01-01",
    "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL Dec 2026 exam analysis: 3D mensuration (sphere))"
+  },
+  {
+   "s": "GA",
+   "t": "Art and culture",
+   "q": "Kuchipudi is a classical dance form of which state?",
+   "o": [
+    "Andhra Pradesh",
+    "Tamil Nadu",
+    "Kerala",
+    "Odisha"
+   ],
+   "e": "Kuchipudi is named after a village in Andhra Pradesh.",
+   "ml": "കുച്ചിപ്പുടി – ആന്ധ്രപ്രദേശ്.",
+   "w": [
+    "",
+    "Tamil Nadu's is Bharatanatyam.",
+    "Kerala's are Kathakali and Mohiniyattam.",
+    "Odisha's is Odissi."
+   ],
+   "a": 0,
+   "id": "bk-20270102-1",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: dances)"
+  },
+  {
+   "s": "GA",
+   "t": "Sports",
+   "q": "How many players are there on the field in each team in a game of kabaddi?",
+   "o": [
+    "7",
+    "6",
+    "9",
+    "11"
+   ],
+   "e": "Each kabaddi team has seven players on the court.",
+   "ml": "കബഡി – ഒരു ടീമിൽ 7 പേർ.",
+   "w": [
+    "",
+    "6 is volleyball.",
+    "9 is baseball.",
+    "11 is football, cricket and hockey."
+   ],
+   "a": 0,
+   "id": "bk-20270102-2",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: sports)"
+  },
+  {
+   "s": "GA",
+   "t": "Polity",
+   "q": "Under which Article of the Constitution is the Union Public Service Commission established?",
+   "o": [
+    "Article 315",
+    "Article 324",
+    "Article 280",
+    "Article 148"
+   ],
+   "e": "Article 315 provides for Public Service Commissions for the Union and the States.",
+   "ml": "UPSC – Article 315.",
+   "w": [
+    "",
+    "Article 324 is the Election Commission.",
+    "Article 280 is the Finance Commission.",
+    "Article 148 is the CAG."
+   ],
+   "a": 0,
+   "id": "bk-20270102-3",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: constitutional commissions)"
+  },
+  {
+   "s": "GA",
+   "t": "Physics",
+   "q": "Which instrument is used to measure atmospheric pressure?",
+   "o": [
+    "Barometer",
+    "Hygrometer",
+    "Thermometer",
+    "Anemometer"
+   ],
+   "e": "A barometer measures air pressure.",
+   "ml": "വായുമർദ്ദം – ബാരോമീറ്റർ.",
+   "w": [
+    "",
+    "A hygrometer measures humidity.",
+    "A thermometer measures temperature.",
+    "An anemometer measures wind speed."
+   ],
+   "a": 0,
+   "id": "bk-20270102-4",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: physics)"
+  },
+  {
+   "s": "English",
+   "t": "One word substitution",
+   "q": "Select the word which means: A person who cannot read or write.",
+   "o": [
+    "Illiterate",
+    "Illegible",
+    "Ignorant",
+    "Innocent"
+   ],
+   "e": "An illiterate person cannot read or write.",
+   "ml": "എഴുത്തും വായനയും അറിയാത്തയാൾ – illiterate.",
+   "w": [
+    "",
+    "Illegible means handwriting that cannot be read.",
+    "Ignorant means lacking knowledge in general.",
+    "Innocent means not guilty."
+   ],
+   "a": 0,
+   "id": "bk-20270102-5",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: one word substitution)"
+  },
+  {
+   "s": "English",
+   "t": "Synonyms",
+   "q": "Select the most appropriate synonym of the given word. BRIEF",
+   "o": [
+    "Short",
+    "Long",
+    "Clear",
+    "Heavy"
+   ],
+   "e": "Brief means short.",
+   "ml": "Brief = short.",
+   "w": [
+    "",
+    "Long is the opposite.",
+    "Clear is a different meaning.",
+    "Heavy is a different meaning."
+   ],
+   "a": 0,
+   "id": "bk-20270102-6",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: synonyms)"
+  },
+  {
+   "s": "English",
+   "t": "Spelling",
+   "q": "Select the correctly spelt word that means 'needed'.",
+   "o": [
+    "Necessary",
+    "Neccessary",
+    "Necesary",
+    "Neccesary"
+   ],
+   "e": "Necessary has one c and double s.",
+   "ml": "one c, double s – necessary.",
+   "w": [
+    "",
+    "Double c is wrong.",
+    "Single s is wrong.",
+    "Double c and single s are wrong."
+   ],
+   "a": 0,
+   "id": "bk-20270102-7",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: spelling)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Classification",
+   "q": "Select the odd one out. 25, 36, 49, 63",
+   "o": [
+    "63",
+    "25",
+    "36",
+    "49"
+   ],
+   "e": "25, 36 and 49 are perfect squares; 63 is not.",
+   "ml": "63 പൂർണ്ണവർഗ്ഗമല്ല.",
+   "w": [
+    "",
+    "25 is 5 squared.",
+    "36 is 6 squared.",
+    "49 is 7 squared."
+   ],
+   "a": 0,
+   "id": "bk-20270102-8",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: odd one out)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Direction",
+   "q": "Meena faces east. She turns 90° clockwise and then 180°. Which direction is she facing now?",
+   "o": [
+    "North",
+    "South",
+    "West",
+    "East"
+   ],
+   "e": "East → 90° clockwise → South → 180° → North.",
+   "ml": "East → South → North.",
+   "w": [
+    "",
+    "South is only after the first turn.",
+    "West is not right.",
+    "East is where she started."
+   ],
+   "a": 0,
+   "id": "bk-20270102-9",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: direction)"
+  },
+  {
+   "s": "Reasoning",
+   "t": "Analogy",
+   "q": "Select the option related to the third term as the second is to the first. Eye : See :: Ear : ?",
+   "o": [
+    "Hear",
+    "Smell",
+    "Sound",
+    "Noise"
+   ],
+   "e": "The eye is used to see; the ear is used to hear.",
+   "ml": "Eye – see, Ear – hear.",
+   "w": [
+    "",
+    "The nose smells.",
+    "Sound is what is heard, not the action.",
+    "Noise is a kind of sound."
+   ],
+   "a": 0,
+   "id": "bk-20270102-10",
+   "added": "2027-01-02",
+   "src": "Daily new question (topic from SSC MTS 2026 papers and CHSL 2026 exam analysis: analogy)"
   }
  ],
  "vocab": [

@@ -1,6 +1,412 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "title": "Daily mock (this week's classes)",
+   "q": [
+    {
+     "s": "Quant",
+     "q": "At what rate per cent per annum simple interest will ₹2,500 amount to ₹3,100 in 4 years?",
+     "o": [
+      "6%",
+      "5%",
+      "7.5%",
+      "8%"
+     ],
+     "a": 0,
+     "e": "SI = 3100 − 2500 = 600. R = 600 × 100 ÷ (2500 × 4) = 6%.",
+     "t": "Simple interest",
+     "ml": "SI 600; R = 600 × 100 ÷ 10000 = 6%.",
+     "w": [
+      "",
+      "5% gives SI ₹500.",
+      "7.5% gives SI ₹750.",
+      "8% gives SI ₹800."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "In how many years will a sum of money double itself at 12.5% per annum simple interest?",
+     "o": [
+      "8 years",
+      "10 years",
+      "12.5 years",
+      "6 years"
+     ],
+     "a": 0,
+     "e": "To double, R × T = 100, so T = 100 ÷ 12.5 = 8 years.",
+     "t": "Simple interest",
+     "ml": "100 ÷ 12.5 = 8.",
+     "w": [
+      "",
+      "10 years is at 10%.",
+      "12.5 years is at 8%.",
+      "6 years would need 16⅔%."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "The simple interest on a sum for 5 years at 6% per annum is ₹1,650. What is the sum?",
+     "o": [
+      "₹5,500",
+      "₹5,000",
+      "₹6,500",
+      "₹4,950"
+     ],
+     "a": 0,
+     "e": "P = 1650 × 100 ÷ (6 × 5) = ₹5,500.",
+     "t": "Simple interest",
+     "ml": "1650 × 100 ÷ 30 = 5500.",
+     "w": [
+      "",
+      "₹5,000 gives ₹1,500.",
+      "₹6,500 gives ₹1,950.",
+      "₹4,950 subtracts instead of dividing."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "The marked price of a shirt is ₹1,200. After a discount, it is sold for ₹1,020. What is the discount percent?",
+     "o": [
+      "15%",
+      "18%",
+      "12%",
+      "20%"
+     ],
+     "a": 0,
+     "e": "Discount = 180. 180 ÷ 1200 × 100 = 15%.",
+     "t": "Discount",
+     "ml": "180 ÷ 1200 = 15%.",
+     "w": [
+      "",
+      "18% divides by 1000.",
+      "12% is not right.",
+      "20% would give ₹960."
+     ]
+    },
+    {
+     "s": "Quant",
+     "q": "A shopkeeper buys 20 pens for ₹160 and sells them at ₹10 each. What is his profit percent?",
+     "o": [
+      "25%",
+      "20%",
+      "10%",
+      "30%"
+     ],
+     "a": 0,
+     "e": "CP of 1 pen = ₹8, SP = ₹10. Profit = 2 ÷ 8 × 100 = 25%.",
+     "t": "Profit and loss",
+     "ml": "2 ÷ 8 = 25%.",
+     "w": [
+      "",
+      "20% divides the profit by SP.",
+      "10% is not right.",
+      "30% is not right."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Introducing a woman, Arun said, 'She is the only daughter of my mother's father.' How is the woman related to Arun?",
+     "o": [
+      "Mother",
+      "Aunt",
+      "Sister",
+      "Grandmother"
+     ],
+     "a": 0,
+     "e": "Arun's mother's father's only daughter is Arun's mother herself.",
+     "t": "Blood relation",
+     "ml": "അമ്മയുടെ അച്ഛന്റെ ഒരേയൊരു മകൾ = അമ്മ.",
+     "w": [
+      "",
+      "An aunt would mean the father had another daughter.",
+      "A sister is not the daughter of the grandfather.",
+      "The grandmother is the wife, not the daughter."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "A is the brother of B. B is the sister of C. C is the father of D. How is A related to D?",
+     "o": [
+      "Uncle",
+      "Father",
+      "Brother",
+      "Grandfather"
+     ],
+     "a": 0,
+     "e": "A is C's brother (B and C are siblings too). C is D's father, so A is D's uncle.",
+     "t": "Blood relation",
+     "ml": "അച്ഛന്റെ സഹോദരൻ = uncle.",
+     "w": [
+      "",
+      "C is the father, not A.",
+      "A is a generation above D.",
+      "A is not two generations above D."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "A clock shows 2:25. What time will its mirror image show?",
+     "o": [
+      "9:35",
+      "10:35",
+      "9:25",
+      "8:35"
+     ],
+     "a": 0,
+     "e": "Mirror time = 11:60 − 2:25 = 9:35. Check: 2:25 + 9:35 = 12:00.",
+     "t": "Mirror image",
+     "ml": "11:60 − 2:25 = 9:35.",
+     "w": [
+      "",
+      "10:35 adds to 13:00.",
+      "9:25 adds to 11:50.",
+      "8:35 adds to 11:00."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "If in a certain code CAT is written as DBU, how will DOG be written in that code?",
+     "o": [
+      "EPH",
+      "CNF",
+      "EOH",
+      "FQI"
+     ],
+     "a": 0,
+     "e": "Each letter moves one step forward: D→E, O→P, G→H.",
+     "t": "Coding-decoding",
+     "ml": "ഓരോ അക്ഷരവും +1.",
+     "w": [
+      "",
+      "CNF moves one step back.",
+      "EOH does not change O.",
+      "FQI moves two steps."
+     ]
+    },
+    {
+     "s": "Reasoning",
+     "q": "Select the number that comes next: 2, 6, 12, 20, 30, ?",
+     "o": [
+      "42",
+      "40",
+      "36",
+      "44"
+     ],
+     "a": 0,
+     "e": "Differences are 4, 6, 8, 10, 12. So 30 + 12 = 42.",
+     "t": "Series",
+     "ml": "+4, +6, +8, +10, +12.",
+     "w": [
+      "",
+      "40 adds 10 again.",
+      "36 adds only 6.",
+      "44 adds 14."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Select the correct sentence about the mangoes.",
+     "o": [
+      "The quality of these mangoes is good.",
+      "The quality of these mangoes are good.",
+      "The quality of these mangoes were good.",
+      "The quality of these mangoes have been good."
+     ],
+     "a": 0,
+     "e": "The subject is 'quality' (singular), not 'mangoes', so 'is'.",
+     "t": "Subject-verb agreement",
+     "ml": "Subject 'quality' – singular.",
+     "w": [
+      "",
+      "'are' agrees wrongly with 'mangoes'.",
+      "'were' is plural.",
+      "'have been' is plural."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Fill in the blank. Bread and butter ______ my usual breakfast.",
+     "o": [
+      "is",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 0,
+     "e": "'Bread and butter' is one dish, so it takes a singular verb.",
+     "t": "Subject-verb agreement",
+     "ml": "ഒറ്റ വിഭവം – singular.",
+     "w": [
+      "",
+      "'are' treats it as two things.",
+      "'were' is plural past.",
+      "'have been' is plural."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Identify the segment with an error. The number of students / in our class / are / forty.",
+     "o": [
+      "are",
+      "The number of students",
+      "in our class",
+      "forty"
+     ],
+     "a": 0,
+     "e": "'The number of' is singular, so it should be 'is', not 'are'.",
+     "t": "Subject-verb agreement",
+     "ml": "The number of … is.",
+     "w": [
+      "",
+      "This part is correct.",
+      "This part is correct.",
+      "This part is correct."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Choose the correct verb form. If it rains tomorrow, we ______ the match.",
+     "o": [
+      "will cancel",
+      "would cancel",
+      "cancelled",
+      "had cancelled"
+     ],
+     "a": 0,
+     "e": "First conditional: if + present simple, will + verb.",
+     "t": "Verbs",
+     "ml": "If + present → will.",
+     "w": [
+      "",
+      "'would cancel' is for unreal situations.",
+      "'cancelled' is past.",
+      "'had cancelled' is past perfect."
+     ]
+    },
+    {
+     "s": "English",
+     "q": "Select the grammatically correct sentence: He ___ here since 2020.",
+     "o": [
+      "He has been working here since 2020.",
+      "He is working here since 2020.",
+      "He works here since 2020.",
+      "He was working here since 2020."
+     ],
+     "a": 0,
+     "e": "With 'since' for an action that continues till now, use the present perfect continuous.",
+     "t": "Verbs",
+     "ml": "since + has been working.",
+     "w": [
+      "",
+      "'is working' does not go with 'since'.",
+      "'works' does not go with 'since'.",
+      "'was working' is past."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Indian National Congress was founded in 1885 by:",
+     "o": [
+      "A O Hume",
+      "W C Bonnerjee",
+      "Dadabhai Naoroji",
+      "Gopal Krishna Gokhale"
+     ],
+     "a": 0,
+     "e": "A O Hume, a retired British civil servant, founded the Congress in 1885.",
+     "t": "Indian National Congress",
+     "ml": "സ്ഥാപകൻ A O Hume.",
+     "w": [
+      "",
+      "W C Bonnerjee was the first president.",
+      "Naoroji was president three times.",
+      "Gokhale joined later."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "The Lucknow Pact between the Congress and the Muslim League was signed in:",
+     "o": [
+      "1916",
+      "1906",
+      "1911",
+      "1919"
+     ],
+     "a": 0,
+     "e": "The Lucknow Pact was signed in 1916.",
+     "t": "Indian National Congress",
+     "ml": "ലഖ്നൗ കരാർ 1916.",
+     "w": [
+      "",
+      "1906 is when the Muslim League was founded.",
+      "1911 is when the partition of Bengal was annulled.",
+      "1919 is the year of Jallianwala Bagh."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who inspired the Young Bengal Movement at Hindu College, Calcutta?",
+     "o": [
+      "Henry Louis Vivian Derozio",
+      "Keshab Chandra Sen",
+      "Debendranath Tagore",
+      "Syed Ahmad Khan"
+     ],
+     "a": 0,
+     "e": "Henry Louis Vivian Derozio, a teacher at Hindu College, inspired the Young Bengal Movement.",
+     "t": "Social reformers",
+     "ml": "യംഗ് ബംഗാൾ – ഡെറോസിയോ.",
+     "w": [
+      "",
+      "Keshab Chandra Sen led the Brahmo Samaj of India.",
+      "Debendranath Tagore led the Adi Brahmo Samaj.",
+      "Syed Ahmad Khan led the Aligarh Movement."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "Who led the Revolt of 1857 at Jhansi?",
+     "o": [
+      "Rani Lakshmibai",
+      "Begum Hazrat Mahal",
+      "Tantia Tope",
+      "Bahadur Shah Zafar"
+     ],
+     "a": 0,
+     "e": "Rani Lakshmibai led the revolt at Jhansi.",
+     "t": "Revolt of 1857",
+     "ml": "ഝാൻസി – റാണി ലക്ഷ്മിബായ്.",
+     "w": [
+      "",
+      "Begum Hazrat Mahal led at Lucknow.",
+      "Tantia Tope fought with Nana Saheb and later at Gwalior.",
+      "Bahadur Shah Zafar was at Delhi."
+     ]
+    },
+    {
+     "s": "GA",
+     "q": "In a food chain, green plants are called:",
+     "o": [
+      "Producers",
+      "Primary consumers",
+      "Decomposers",
+      "Secondary consumers"
+     ],
+     "a": 0,
+     "e": "Green plants make their own food by photosynthesis, so they are producers.",
+     "t": "Environment and ecology",
+     "ml": "സസ്യങ്ങൾ – producers.",
+     "w": [
+      "",
+      "Herbivores are primary consumers.",
+      "Bacteria and fungi are decomposers.",
+      "Animals that eat herbivores are secondary consumers."
+     ]
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "title": "Daily mock (this week's classes)",

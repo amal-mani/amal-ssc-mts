@@ -1,6 +1,317 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": [
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "cat": "International",
+     "title": "Five new non-permanent members join the UN Security Council",
+     "text": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, and Zimbabwe began their two-year terms (2027–28) as non-permanent members of the UN Security Council on 1 January 2027. Portugal holds the Council's presidency for January 2027.",
+     "ml": "UN സുരക്ഷാ സമിതിയിൽ അഞ്ച് പുതിയ താൽക്കാലിക അംഗങ്ങൾ: ഓസ്ട്രിയ, കിർഗിസ്ഥാൻ, പോർച്ചുഗൽ, ട്രിനിഡാഡ് ആൻഡ് ടൊബാഗോ, സിംബാബ്‌വെ. ജനുവരിയിലെ അധ്യക്ഷ സ്ഥാനം പോർച്ചുഗലിന്.",
+     "gk": "The UN Security Council has 15 members: 5 permanent (USA, UK, France, Russia, China) with veto power, and 10 non-permanent members elected for two years."
+    },
+    {
+     "cat": "Appointments",
+     "title": "Sunil Kumar Singh takes over as CBDT Chairman",
+     "text": "Indian Revenue Service officer Sunil Kumar Singh takes over as Chairman of the Central Board of Direct Taxes (CBDT) from 1 January 2027, succeeding Ravi Agrawal. He was serving as a CBDT Member.",
+     "ml": "സുനിൽ കുമാർ സിംഗ് CBDT ചെയർമാൻ. രവി അഗർവാളിന്റെ പിൻഗാമി.",
+     "gk": "CBDT (Central Board of Direct Taxes) handles income tax. It works under the Department of Revenue, Ministry of Finance. CBIC handles GST and customs."
+    },
+    {
+     "cat": "Economy",
+     "title": "GST collection in December 2026 rises 24% to ₹2.16 lakh crore",
+     "text": "India's gross GST collection in December 2026 rose 24% to ₹2,16,363 crore. Net collection, after refunds, rose 19.9% to ₹1,74,568 crore. President Droupadi Murmu also gave assent to three GST amendment bills passed in the Winter Session.",
+     "ml": "ഡിസംബറിലെ GST പിരിവ് 24% കൂടി ₹2.16 ലക്ഷം കോടി.",
+     "gk": "GST came into force on 1 July 2017 through the 101st Constitutional Amendment. The GST Council is chaired by the Union Finance Minister."
+    },
+    {
+     "cat": "Banking",
+     "title": "UPI records 25.85 billion transactions in December 2026",
+     "text": "UPI handled 25.85 billion transactions worth ₹32.37 lakh crore in December 2026, about 834 million a day. NPCI has again put off the 30% market-share cap for UPI apps, now to 31 December 2027. PhonePe holds about 45% and Google Pay about 31% of UPI volume.",
+     "ml": "ഡിസംബറിൽ UPI വഴി 2585 കോടി ഇടപാടുകൾ. 30% പരിധി NPCI 2027 ഡിസംബർ 31 വരെ നീട്ടി.",
+     "gk": "UPI (Unified Payments Interface) was launched in 2016 by NPCI (National Payments Corporation of India), headquartered in Mumbai."
+    },
+    {
+     "cat": "Banking",
+     "title": "RBI to issue new ₹10 and ₹20 notes with better security features",
+     "text": "The RBI announced new ₹10 and ₹20 notes in the same design, with a clearer Gandhi watermark and three-colour UV fibres. The ₹100 note will get a transparent protective varnish so that it lasts longer. All old notes remain legal tender.",
+     "ml": "പുതിയ ₹10, ₹20 നോട്ടുകൾ RBI ഇറക്കും. പഴയ നോട്ടുകളും തുടരും.",
+     "gk": "The RBI was set up on 1 April 1935 and nationalised in 1949. Its headquarters is in Mumbai. The RBI issues all notes except the ₹1 note, which the Ministry of Finance issues."
+    },
+    {
+     "cat": "Schemes",
+     "title": "SAHAS scheme for green hydrogen launched by MNRE",
+     "text": "Union Minister Pralhad Joshi's Ministry of New and Renewable Energy (MNRE) launched the SAHAS scheme worth ₹1,206 crore on 30 December 2026. It aims at one lakh tonnes a year of green hydrogen with assured buyers. SECI will implement it, with incentives of ₹50, ₹40 and ₹30 per kg over three years.",
+     "ml": "ഗ്രീൻ ഹൈഡ്രജന് 'സാഹസ്' പദ്ധതി: ₹1,206 കോടി. നടപ്പാക്കുന്നത് SECI.",
+     "gk": "The National Green Hydrogen Mission was launched in January 2023. SECI = Solar Energy Corporation of India."
+    },
+    {
+     "cat": "Environment",
+     "title": "IMD: 2026 was India's warmest year since 1901",
+     "text": "The India Meteorological Department (IMD) said 2026 was India's warmest year since records began in 1901, at 0.67°C above the 1991–2020 average. Rainfall was 86% of normal. IMD chief Mrutyunjay Mohapatra partly blamed a very strong El Niño.",
+     "ml": "1901-ന് ശേഷം ഇന്ത്യയിലെ ഏറ്റവും ചൂടേറിയ വർഷം 2026: IMD.",
+     "gk": "IMD was set up in 1875 and works under the Ministry of Earth Sciences. El Niño is the warming of the central Pacific Ocean; it usually weakens the Indian monsoon."
+    },
+    {
+     "cat": "Sports",
+     "title": "National Anti-Doping (Amendment) Act, 2026 becomes law",
+     "text": "Parliament passed the National Anti-Doping (Amendment) Bill, 2026 on 29 December 2026 and the President gave assent. It punishes trafficking and giving banned substances to athletes, with up to 10 years in jail and a ₹5 lakh fine in serious cases. It is in line with the World Anti-Doping Agency (WADA) code from January 2027.",
+     "ml": "ദേശീയ ഉത്തേജക വിരുദ്ധ (ഭേദഗതി) നിയമം 2026 നിലവിൽ വന്നു.",
+     "gk": "NADA (National Anti-Doping Agency) was set up in 2005. WADA was founded in 1999 and its headquarters is in Montreal, Canada."
+    },
+    {
+     "cat": "Important days",
+     "title": "DRDO marks its 69th Foundation Day",
+     "text": "DRDO celebrated its 69th Foundation Day on 1 January 2027. It was set up on 1 January 1958 under the Ministry of Defence, with 10 laboratories at the start. Its Chairman is Dr Jagannath Nayak.",
+     "ml": "DRDO-യുടെ 69-ാം സ്ഥാപക ദിനം. 1958 ജനുവരി 1-ന് സ്ഥാപിച്ചു.",
+     "gk": "1 January is also the foundation day of NITI Aayog (2015, replaced the Planning Commission) and the WTO (1995, Geneva)."
+    },
+    {
+     "cat": "Schemes",
+     "title": "Pradhan Mantri Matru Vandana Yojana completes 10 years",
+     "text": "PMMVY completed 10 years on 1 January 2027; it took effect on 1 January 2017. It gives ₹5,000 for the first child, and ₹6,000 for a second child if it is a girl. About ₹22,148 crore has been paid to 4.76 crore beneficiaries (till 15 December 2026).",
+     "ml": "പ്രധാനമന്ത്രി മാതൃ വന്ദന യോജനയ്ക്ക് 10 വർഷം. ആദ്യ കുഞ്ഞിന് ₹5,000.",
+     "gk": "PMMVY is run by the Ministry of Women and Child Development. The money is paid directly into the mother's bank account (DBT)."
+    },
+    {
+     "cat": "National",
+     "title": "Government of India Calendar 2027 unveiled by Ashwini Vaishnaw",
+     "text": "Union Minister Ashwini Vaishnaw unveiled the Government of India Calendar 2027. Its theme is \"From People's Aspirations to People's Development\".",
+     "ml": "ഭാരത സർക്കാരിന്റെ 2027 കലണ്ടർ അശ്വിനി വൈഷ്ണവ് പുറത്തിറക്കി.",
+     "gk": "Ashwini Vaishnaw is the Union Minister of Railways, of Information and Broadcasting, and of Electronics and IT."
+    },
+    {
+     "cat": "Sports",
+     "title": "President Murmu opens the 25th Janjati National Sports Competition",
+     "text": "President Droupadi Murmu opened the 25th Janjati (tribal) National Sports Competition at Bhubaneswar, Odisha. The Eklavya Sports Project runs in over 2,200 tribal villages.",
+     "ml": "25-ാം ജൻജാതി ദേശീയ കായിക മത്സരം ഭുവനേശ്വറിൽ രാഷ്ട്രപതി ഉദ്ഘാടനം ചെയ്തു.",
+     "gk": "Droupadi Murmu is the 15th President of India and the first from a tribal community. Bhubaneswar is the capital of Odisha.",
+     "state": "Odisha"
+    },
+    {
+     "cat": "States",
+     "title": "Telangana: 700 MW solar, wind and storage project by SECI",
+     "text": "SECI will build a ₹5,000 crore, 700 MW solar, wind and storage project at Asupaka in Bhadradri Kothagudem district, Telangana. It is linked to Tata data centres, and power is targeted from mid-2028.",
+     "ml": "തെലങ്കാനയിൽ SECI-യുടെ 700 MW സൗര-കാറ്റ് ഊർജ പദ്ധതി.",
+     "gk": "Telangana was formed on 2 June 2014. Its capital is Hyderabad.",
+     "state": "Telangana"
+    },
+    {
+     "cat": "States",
+     "title": "Bihar's 'CM Biogas Didi' scheme: one lakh biogas units",
+     "text": "Bihar's Mukhyamantri Biogas Didi scheme will set up one lakh biogas units over three years. A 2 cubic metre plant costs ₹35,000: ₹25,000 from VB-G RAM G and ₹10,000 from the beneficiary.",
+     "ml": "ബിഹാറിൽ 'ബയോഗ്യാസ് ദീദി': മൂന്ന് വർഷം കൊണ്ട് ഒരു ലക്ഷം ബയോഗ്യാസ് പ്ലാന്റ്.",
+     "gk": "Viksit Bharat–G RAM G replaced MGNREGA from 1 July 2026 and guarantees 125 days of work. Patna is the capital of Bihar.",
+     "state": "Bihar"
+    },
+    {
+     "cat": "Railways",
+     "title": "Rail Parcel App 'Ghar Se Ghar Tak' from 15 January",
+     "text": "Indian Railways will start a door-to-door parcel service, 'Ghar Se Ghar Tak', through the Rail Parcel App from 15 January 2027 in eight cities.",
+     "ml": "റെയിൽവേയുടെ 'ഘർ സേ ഘർ തക്' പാഴ്സൽ സേവനം ജനുവരി 15 മുതൽ എട്ട് നഗരങ്ങളിൽ.",
+     "gk": "Indian Railways began on 16 April 1853 with the first train from Bombay (Bori Bunder) to Thane."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which country holds the presidency of the UN Security Council for January 2027?",
+     "o": [
+      "Portugal",
+      "Austria",
+      "Zimbabwe",
+      "Kyrgyzstan"
+     ],
+     "a": 0,
+     "e": "Portugal holds the UNSC presidency for January 2027.",
+     "t": "Current affairs",
+     "ml": "പോർച്ചുഗൽ.",
+     "w": [
+      "",
+      "Austria is a new member, not the January president.",
+      "Zimbabwe is a new member, not the January president.",
+      "Kyrgyzstan is a new member, not the January president."
+     ]
+    },
+    {
+     "q": "Who took over as Chairman of the CBDT from 1 January 2027?",
+     "o": [
+      "Sunil Kumar Singh",
+      "Ravi Agrawal",
+      "Sanjay Malhotra",
+      "Nitin Gupta"
+     ],
+     "a": 0,
+     "e": "Sunil Kumar Singh succeeded Ravi Agrawal.",
+     "t": "Current affairs",
+     "ml": "സുനിൽ കുമാർ സിംഗ്.",
+     "w": [
+      "",
+      "Ravi Agrawal was the previous Chairman.",
+      "Sanjay Malhotra is the RBI Governor.",
+      "Nitin Gupta was an earlier CBDT Chairman."
+     ]
+    },
+    {
+     "q": "The SAHAS scheme launched by MNRE is related to:",
+     "o": [
+      "Green hydrogen",
+      "Solar pumps for farmers",
+      "Electric buses",
+      "Rooftop solar"
+     ],
+     "a": 0,
+     "e": "SAHAS (₹1,206 crore) supports green hydrogen production; SECI implements it.",
+     "t": "Current affairs",
+     "ml": "ഗ്രീൻ ഹൈഡ്രജൻ.",
+     "w": [
+      "",
+      "Solar pumps come under PM-KUSUM.",
+      "Electric buses come under PM e-Bus Sewa.",
+      "Rooftop solar comes under PM Surya Ghar."
+     ]
+    },
+    {
+     "q": "According to IMD, 2026 was India's warmest year since:",
+     "o": [
+      "1901",
+      "1951",
+      "1875",
+      "1947"
+     ],
+     "a": 0,
+     "e": "Records began in 1901; 2026 was 0.67°C above the 1991–2020 average.",
+     "t": "Current affairs",
+     "ml": "1901 മുതൽ.",
+     "w": [
+      "",
+      "1951 is not the start of the record.",
+      "1875 is the year IMD was set up.",
+      "1947 is the year of Independence."
+     ]
+    },
+    {
+     "q": "DRDO was set up on 1 January of which year?",
+     "o": [
+      "1958",
+      "1948",
+      "1962",
+      "1969"
+     ],
+     "a": 0,
+     "e": "DRDO was set up on 1 January 1958; it marked its 69th Foundation Day in 2027.",
+     "t": "Current affairs",
+     "ml": "1958.",
+     "w": [
+      "",
+      "1948 is not right.",
+      "1962 is not right.",
+      "1969 is the year ISRO was set up."
+     ]
+    },
+    {
+     "q": "Under PMMVY, how much money is given for the first child?",
+     "o": [
+      "₹5,000",
+      "₹6,000",
+      "₹3,000",
+      "₹10,000"
+     ],
+     "a": 0,
+     "e": "PMMVY gives ₹5,000 for the first child and ₹6,000 for a second girl child.",
+     "t": "Current affairs",
+     "ml": "₹5,000.",
+     "w": [
+      "",
+      "₹6,000 is for a second child who is a girl.",
+      "₹3,000 is not right.",
+      "₹10,000 is not right."
+     ]
+    },
+    {
+     "q": "Where did President Droupadi Murmu open the 25th Janjati National Sports Competition?",
+     "o": [
+      "Bhubaneswar",
+      "Ranchi",
+      "Raipur",
+      "Guwahati"
+     ],
+     "a": 0,
+     "e": "It was opened at Bhubaneswar, Odisha.",
+     "t": "Sports",
+     "ml": "ഭുവനേശ്വർ.",
+     "w": [
+      "",
+      "Not Ranchi.",
+      "Not Raipur.",
+      "Not Guwahati."
+     ]
+    },
+    {
+     "q": "Who unveiled the Government of India Calendar 2027?",
+     "o": [
+      "Ashwini Vaishnaw",
+      "Nirmala Sitharaman",
+      "Pralhad Joshi",
+      "Kiren Rijiju"
+     ],
+     "a": 0,
+     "e": "Ashwini Vaishnaw unveiled it; the theme is 'From People's Aspirations to People's Development'.",
+     "t": "Current affairs",
+     "ml": "അശ്വിനി വൈഷ്ണവ്.",
+     "w": [
+      "",
+      "Nirmala Sitharaman released the ICAS stamp.",
+      "Pralhad Joshi's ministry launched SAHAS.",
+      "Not Kiren Rijiju."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Bankers Adda, Daily Current Affairs and GK Updates, 1 January 2027",
+     "url": "https://bankersadda.com/daily-current-affairs-and-gk-updates-1st-january-2027"
+    },
+    {
+     "name": "Crack Target, Current Affairs 1 January 2027",
+     "url": "https://cracktarget.com/current-affairs-1-january-2027/"
+    },
+    {
+     "name": "Ambitious Baba, Current Affairs 30 and 31 December 2026 (CBDT Chairman)",
+     "url": "https://ambitiousbaba.com/current-affairs-today-30th-and-31st-december-daily-gk-update"
+    },
+    {
+     "name": "Testbook, 1 January Current Affairs 2027 (UN Security Council members)",
+     "url": "https://testbook.com/prep/current-affairs-1-january-2027/"
+    }
+   ],
+   "episode": [
+    "ആനക്കുഴിയിലെ പ്രണയപരീക്ഷ. ഇന്നത്തെ പത്രം, ജനുവരി രണ്ട്, ശനിയാഴ്ച.",
+    "രാവിലെ കവലയിൽ ചായക്കടയുടെ മുന്നിൽ ചിന്നു ഒരു പുതിയ കലണ്ടർ തൂക്കി. ഇന്നലത്തെ ചോദ്യം ഉണ്ണി മറന്നിട്ടില്ലെന്ന് അവൾക്കറിയാം: ആദ്യത്തെ ശമ്പളം കൊണ്ട് എന്ത് ചെയ്യും. ഉത്തരം പരീക്ഷ കഴിഞ്ഞിട്ട്. അതുവരെ പത്രം.",
+    "സാജൻ ബുള്ളറ്റ് നിർത്തി, ഹോൺ അടിക്കാതെ. ഇന്ന് ഞാൻ മിണ്ടില്ല, ഇന്നലെ രണ്ടുപേരും എന്നെ വഴക്കു പറഞ്ഞതല്ലേ. ഒരു മിനിറ്റ് കഴിഞ്ഞ് അവൻ തന്നെ മിണ്ടി.",
+    "ബസ് വന്നു. ചിന്നു പത്രം നിവർത്തി. ആദ്യം ലോകം. ഐക്യരാഷ്ട്രസഭയുടെ സുരക്ഷാ സമിതിയിൽ അഞ്ച് പുതിയ താൽക്കാലിക അംഗങ്ങൾ: ഓസ്ട്രിയ, കിർഗിസ്ഥാൻ, പോർച്ചുഗൽ, ട്രിനിഡാഡ് ആൻഡ് ടൊബാഗോ, സിംബാബ്‌വെ. രണ്ട് വർഷത്തേക്ക്. ജനുവരിയിൽ അധ്യക്ഷൻ പോർച്ചുഗൽ.",
+    "ചോദ്യം ഒന്ന്. ജനുവരിയിൽ സുരക്ഷാ സമിതിയുടെ അധ്യക്ഷ സ്ഥാനം? ഉണ്ണി: പോർച്ചുഗൽ. സമിതിയിൽ പതിനഞ്ച് അംഗങ്ങൾ, അഞ്ച് സ്ഥിരം, പത്ത് താൽക്കാലികം. ഒന്ന്.",
+    "രണ്ടാം വാർത്ത, നിയമനം. ആദായനികുതി വകുപ്പിന്റെ തലപ്പത്ത്, സി ബി ഡി ടി ചെയർമാൻ ആയി സുനിൽ കുമാർ സിംഗ്. രവി അഗർവാളിന് പകരം. ജനുവരി ഒന്ന് മുതൽ.",
+    "ചോദ്യം രണ്ട്. പുതിയ സി ബി ഡി ടി ചെയർമാൻ? ഉണ്ണി: സുനിൽ കുമാർ സിംഗ്. ആരുടെ പിൻഗാമി? രവി അഗർവാൾ. രണ്ട്.",
+    "മൂന്നാം വാർത്ത, പണം. ഡിസംബറിലെ ജി എസ് ടി പിരിവ് ഇരുപത്തിനാല് ശതമാനം കൂടി, രണ്ട് ലക്ഷത്തി പതിനാറായിരം കോടി. യു പി ഐ വഴി ഒരു മാസം രണ്ടായിരത്തി അഞ്ഞൂറ്റി എൺപത്തിയഞ്ച് കോടി ഇടപാടുകൾ. സാജൻ: അതിൽ ഒന്ന് എന്റേതാ, ഇന്നലത്തെ പെട്രോൾ.",
+    "നാലാം വാർത്ത. റിസർവ് ബാങ്ക് പുതിയ പത്ത് രൂപ, ഇരുപത് രൂപ നോട്ടുകൾ ഇറക്കും. വാട്ടർമാർക്ക് കൂടുതൽ തെളിഞ്ഞത്. പഴയ നോട്ടുകളും തുടരും. നൂറ് രൂപ നോട്ടിന് ഒരു തിളങ്ങുന്ന ആവരണം.",
+    "അഞ്ചാം വാർത്ത, ആര് തുടങ്ങി എന്ന ചോദ്യം. കേന്ദ്രമന്ത്രി പ്രൾഹാദ് ജോഷിയുടെ പുതിയ ഊർജ മന്ത്രാലയം സാഹസ് എന്ന പദ്ധതി തുടങ്ങി. ഗ്രീൻ ഹൈഡ്രജന്. ആയിരത്തി ഇരുനൂറ്റിയാറ് കോടി. നടപ്പാക്കുന്നത് എസ് ഇ സി ഐ.",
+    "ചോദ്യം മൂന്ന്. സാഹസ് ഏതിന്? ഉണ്ണി: ഗ്രീൻ ഹൈഡ്രജൻ. മൂന്ന്. സാജൻ: സാഹസം എന്റെ പേരിലുള്ള പദ്ധതിയാണെന്ന് വിചാരിച്ചു.",
+    "ആറാം വാർത്ത. കാലാവസ്ഥാ വകുപ്പ്, ഐ എം ഡി, പറഞ്ഞു: രണ്ടായിരത്തി ഇരുപത്തിയാറ്, ആയിരത്തി തൊള്ളായിരത്തി ഒന്നിന് ശേഷം ഇന്ത്യയിലെ ഏറ്റവും ചൂടുള്ള വർഷം. എൽ നിനോ ഒരു കാരണം.",
+    "ചോദ്യം നാല്. ഏത് വർഷം മുതലുള്ള കണക്കിൽ? ഉണ്ണി: ആയിരത്തി തൊള്ളായിരത്തി ഒന്ന്. നാല്.",
+    "ഏഴാം വാർത്ത, പിറന്നാൾ. ഡി ആർ ഡി ഒയ്ക്ക് അറുപത്തിയൊമ്പതാം സ്ഥാപക ദിനം. ആയിരത്തി തൊള്ളായിരത്തി അമ്പത്തിയെട്ട് ജനുവരി ഒന്നിന് തുടങ്ങി. ചെയർമാൻ ഡോക്ടർ ജഗന്നാഥ് നായക്. നീതി ആയോഗിന് പന്ത്രണ്ട്, ലോക വ്യാപാര സംഘടനയ്ക്ക് മുപ്പത്തിരണ്ട്.",
+    "ചോദ്യം അഞ്ച്. ഡി ആർ ഡി ഒ സ്ഥാപിച്ച വർഷം? ഉണ്ണി: ആയിരത്തി തൊള്ളായിരത്തി അമ്പത്തിയെട്ട്. അഞ്ച്.",
+    "എട്ടാം വാർത്ത. പ്രധാനമന്ത്രി മാതൃ വന്ദന യോജനയ്ക്ക് പത്ത് വയസ്സ്. ആദ്യ കുഞ്ഞിന് അയ്യായിരം രൂപ. രണ്ടാമത്തേത് പെൺകുഞ്ഞാണെങ്കിൽ ആറായിരം. ചിന്നു ഒരു നിമിഷം നിർത്തി, പിന്നെ വേഗം അടുത്ത വാർത്തയിലേക്ക്.",
+    "ചോദ്യം ആറ്. ആദ്യ കുഞ്ഞിന് എത്ര? ഉണ്ണി: അയ്യായിരം. ആറ്. സാജൻ പിന്നിൽ നിന്ന് ചിരിച്ചു. ചിന്നു തിരിഞ്ഞു നോക്കി. സാജൻ ജനലിലൂടെ മലയിലേക്ക് നോക്കി.",
+    "ഒമ്പതാം വാർത്ത, കായികം. ഒഡീഷയിലെ ഭുവനേശ്വറിൽ ഇരുപത്തിയഞ്ചാം ജൻജാതി ദേശീയ കായിക മത്സരം, രാഷ്ട്രപതി ദ്രൗപതി മുർമു ഉദ്ഘാടനം ചെയ്തു. പിന്നെ ഉത്തേജക മരുന്നിനെതിരെ പുതിയ നിയമവും വന്നു.",
+    "ചോദ്യം ഏഴ്. ജൻജാതി കായിക മത്സരം എവിടെ? ഉണ്ണി: ഭുവനേശ്വർ. ഏഴ്.",
+    "പത്താം വാർത്ത. ഭാരത സർക്കാരിന്റെ രണ്ടായിരത്തി ഇരുപത്തിയേഴിലെ കലണ്ടർ അശ്വിനി വൈഷ്ണവ് പുറത്തിറക്കി. ചിന്നു ചായക്കടയിൽ തൂക്കിയ കലണ്ടർ ഓർത്ത് ചിരിച്ചു. അതല്ല, അത് സഹകരണ ബാങ്കിന്റേതാ.",
+    "ചോദ്യം എട്ട്. സർക്കാർ കലണ്ടർ ആര് പുറത്തിറക്കി? ഉണ്ണി: അശ്വിനി വൈഷ്ണവ്. എട്ടിൽ എട്ട്.",
+    "പിന്നെ ചെറുതായി: തെലങ്കാനയിൽ എഴുനൂറ് മെഗാവാട്ട് സൗര കാറ്റ് പദ്ധതി. ബിഹാറിൽ ബയോഗ്യാസ് ദീദി, ഒരു ലക്ഷം പ്ലാന്റ്. റെയിൽവേയുടെ ഘർ സേ ഘർ തക് പാഴ്സൽ, ജനുവരി പതിനഞ്ച് മുതൽ.",
+    "ടൗൺ എത്തി. ചിന്നു പത്രം മടക്കി. നാലാം ദിവസവും എട്ടിൽ എട്ട്. ഇന്ന് എന്റെ ചോദ്യം ഇല്ല. ഉണ്ണി അത്ഭുതപ്പെട്ടു. ഇല്ലേ? ഇല്ല, ചിന്നു പറഞ്ഞു. മറ്റന്നാൾ നിനക്ക് റെയിൽവേ പരീക്ഷ. തല ഒഴിഞ്ഞിരിക്കണം. അഡ്മിറ്റ് കാർഡ് ഇന്നുതന്നെ എടുത്ത് വെക്ക്.",
+    "ഇന്നത്തെ പത്രം ഇവിടെ തീരുന്നു. ഓർക്കാൻ: സുരക്ഷാ സമിതി ജനുവരി, പോർച്ചുഗൽ. സി ബി ഡി ടി, സുനിൽ കുമാർ സിംഗ്. സാഹസ്, ഗ്രീൻ ഹൈഡ്രജൻ. ഏറ്റവും ചൂടുള്ള വർഷം, ആയിരത്തി തൊള്ളായിരത്തി ഒന്നിന് ശേഷം. ഡി ആർ ഡി ഒ ആയിരത്തി തൊള്ളായിരത്തി അമ്പത്തിയെട്ട്. മാതൃ വന്ദന അയ്യായിരം. ജൻജാതി കായികം ഭുവനേശ്വർ. സർക്കാർ കലണ്ടർ അശ്വിനി വൈഷ്ണവ്. നാളെ കാണാം."
+   ]
+  },
   {
    "date": "2027-01-01",
    "items": [
