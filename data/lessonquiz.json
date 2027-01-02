@@ -16352,6 +16352,1066 @@
      "720° is for a hexagon."
     ]
    }
+  ],
+  "English16": [
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "text",
+    "q": "Fill in the blank. One of my friends ______ coming today.",
+    "o": [
+     "are",
+     "is",
+     "were",
+     "have"
+    ],
+    "a": 1,
+    "e": "The subject is \"one\", which is singular, so \"is\".",
+    "ml": "Subject: one → is.",
+    "w": [
+     "\"are\" agrees wrongly with \"friends\".",
+     "",
+     "\"were\" is plural and past.",
+     "\"have\" does not fit with \"coming\" here."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "text",
+    "q": "Fill in the blank. The captain, along with his players, ______ arrived.",
+    "o": [
+     "have",
+     "has",
+     "are",
+     "were"
+    ],
+    "a": 1,
+    "e": "Words after \"along with\" are not counted; the subject \"captain\" is singular.",
+    "ml": "Along with → first subject.",
+    "w": [
+     "\"have\" treats the subject as plural.",
+     "",
+     "\"are arrived\" is wrong grammar.",
+     "\"were arrived\" is wrong grammar."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "text",
+    "q": "Fill in the blank. The news ______ very good today.",
+    "o": [
+     "are",
+     "were",
+     "is",
+     "have been"
+    ],
+    "a": 2,
+    "e": "\"News\" ends in s but is singular.",
+    "ml": "News → singular.",
+    "w": [
+     "\"are\" treats news as plural.",
+     "\"were\" is plural.",
+     "",
+     "\"have been\" is plural."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "ssc",
+    "q": "Identify the segment that contains a grammatical error. Neither the principal nor the teachers / was present / at the meeting / yesterday.",
+    "o": [
+     "was present",
+     "Neither the principal nor the teachers",
+     "at the meeting",
+     "yesterday"
+    ],
+    "a": 0,
+    "e": "With neither…nor the verb agrees with the nearer subject \"teachers\", so \"were present\".",
+    "ml": "Nearer subject: teachers → were.",
+    "w": [
+     "",
+     "This part is correct.",
+     "This part is correct.",
+     "This part is correct."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "ssc",
+    "q": "Select the most appropriate option to fill in the blank. The number of students in the class ______ forty.",
+    "o": [
+     "are",
+     "is",
+     "were",
+     "have been"
+    ],
+    "a": 1,
+    "e": "\"The number of\" means a count, which is singular.",
+    "ml": "The number of → is.",
+    "w": [
+     "\"are\" would fit \"a number of\".",
+     "",
+     "\"were\" is plural.",
+     "\"have been\" is plural."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "ssc",
+    "q": "Select the grammatically correct sentence.",
+    "o": [
+     "Bread and butter are my breakfast.",
+     "Bread and butter is my breakfast.",
+     "Bread and butter were my breakfast.",
+     "Bread and butter have been my breakfast."
+    ],
+    "a": 1,
+    "e": "\"Bread and butter\" is one dish, so it takes a singular verb.",
+    "ml": "ഒരു വിഭവം → singular.",
+    "w": [
+     "\"are\" treats it as two things.",
+     "",
+     "\"were\" is plural.",
+     "\"have been\" is plural."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "ssc",
+    "q": "Identify the segment that contains a grammatical error. Ten kilometres / are a long distance / to walk / every day.",
+    "o": [
+     "are a long distance",
+     "Ten kilometres",
+     "to walk",
+     "every day"
+    ],
+    "a": 0,
+    "e": "A distance as one amount takes a singular verb: \"is a long distance\".",
+    "ml": "ദൂരം ഒരു തുക → is.",
+    "w": [
+     "",
+     "This part is correct.",
+     "This part is correct.",
+     "This part is correct."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "series",
+    "q": "Select the most appropriate option to fill in the blank. Either he or I ______ going to buy the tickets.",
+    "o": [
+     "is",
+     "are",
+     "am",
+     "were"
+    ],
+    "a": 2,
+    "e": "With either…or the verb agrees with the nearer subject \"I\", so \"am\".",
+    "ml": "Nearer subject: I → am.",
+    "w": [
+     "\"is\" agrees with \"he\", the farther subject.",
+     "\"are\" is plural.",
+     "",
+     "\"were\" is plural and past."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "series",
+    "q": "Select the grammatically correct sentence.",
+    "o": [
+     "He is one of those men who works hard.",
+     "He is one of those men who work hard.",
+     "He are one of those men who work hard.",
+     "He is one of those man who work hard."
+    ],
+    "a": 1,
+    "e": "\"Who\" stands for \"those men\" (plural), so \"work\".",
+    "ml": "who = men → work.",
+    "w": [
+     "\"works\" wrongly agrees with \"one\".",
+     "",
+     "\"He are\" is wrong.",
+     "\"those man\" should be \"those men\"."
+    ]
+   },
+   {
+    "s": "English",
+    "t": "Subject-verb agreement",
+    "lv": "series",
+    "q": "Identify the segment that contains a grammatical error. Many a student / have failed / in this / difficult exam.",
+    "o": [
+     "have failed",
+     "Many a student",
+     "in this",
+     "difficult exam"
+    ],
+    "a": 0,
+    "e": "\"Many a\" takes a singular noun and a singular verb: \"has failed\".",
+    "ml": "Many a → has.",
+    "w": [
+     "",
+     "This part is correct.",
+     "This part is correct.",
+     "This part is correct."
+    ]
+   }
+  ],
+  "GA17": [
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "text",
+    "q": "Who presided over the Lahore session of the Indian National Congress in 1929, where Purna Swaraj was declared?",
+    "o": [
+     "Motilal Nehru",
+     "Jawaharlal Nehru",
+     "Subhas Chandra Bose",
+     "Sardar Vallabhbhai Patel"
+    ],
+    "a": 1,
+    "e": "Jawaharlal Nehru presided; Purna Swaraj was declared and 26 January 1930 was celebrated as Independence Day.",
+    "ml": "ലാഹോർ 1929 – ജവഹർലാൽ നെഹ്റു.",
+    "w": [
+     "Motilal Nehru prepared the Nehru Report of 1928.",
+     "",
+     "Bose was president at Haripura (1938) and Tripuri (1939).",
+     "Patel presided at Karachi in 1931."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "text",
+    "q": "The Dandi March began on 12 March 1930 from which place?",
+    "o": [
+     "Sabarmati Ashram",
+     "Sevagram Ashram",
+     "Wardha",
+     "Bardoli"
+    ],
+    "a": 0,
+    "e": "Gandhiji walked from Sabarmati Ashram, Ahmedabad, to Dandi, and broke the salt law on 6 April 1930.",
+    "ml": "സബർമതി ആശ്രമം.",
+    "w": [
+     "",
+     "Sevagram became his ashram later, in 1936.",
+     "Wardha is in Maharashtra, not the start of the march.",
+     "Bardoli is known for the 1928 satyagraha under Patel."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "text",
+    "q": "Who is known as \"Kerala Gandhi\"?",
+    "o": [
+     "K. Kelappan",
+     "T. K. Madhavan",
+     "A. K. Gopalan",
+     "K. P. Kesava Menon"
+    ],
+    "a": 0,
+    "e": "K. Kelappan led the Payyanur salt satyagraha (1930) and the Guruvayur Satyagraha.",
+    "ml": "കേരള ഗാന്ധി – കെ കേളപ്പൻ.",
+    "w": [
+     "",
+     "T. K. Madhavan led the Vaikom Satyagraha.",
+     "A. K. Gopalan was volunteer captain at Guruvayur.",
+     "Kesava Menon was a Vaikom leader."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "The Simon Commission was boycotted by Indians mainly because:",
+    "o": [
+     "It had no Indian member",
+     "It came during the war",
+     "It was headed by an Indian",
+     "It supported Purna Swaraj"
+    ],
+    "a": 0,
+    "e": "All seven members were British; not one Indian was included.",
+    "ml": "ഒരു ഇന്ത്യക്കാരൻ പോലുമില്ല.",
+    "w": [
+     "",
+     "It came in 1928, not during a war.",
+     "Sir John Simon was British.",
+     "It did not support Purna Swaraj."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "The Poona Pact of 1932 was signed between:",
+    "o": [
+     "Gandhiji and Dr B. R. Ambedkar",
+     "Gandhiji and Lord Irwin",
+     "Nehru and Jinnah",
+     "Gandhiji and Ramsay MacDonald"
+    ],
+    "a": 0,
+    "e": "The Poona Pact (24 Sept 1932) between Gandhiji and Dr Ambedkar gave reserved seats in a joint electorate.",
+    "ml": "പൂന ഉടമ്പടി – ഗാന്ധി, അംബേദ്കർ.",
+    "w": [
+     "",
+     "The Gandhi–Irwin Pact was in 1931.",
+     "Nehru and Jinnah signed no such pact.",
+     "MacDonald announced the Communal Award."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "In which year was the Quit India Movement launched?",
+    "o": [
+     "1940",
+     "1942",
+     "1945",
+     "1930"
+    ],
+    "a": 1,
+    "e": "Quit India began on 8 August 1942 at Gowalia Tank, Bombay, with the call \"Do or Die\".",
+    "ml": "ക്വിറ്റ് ഇന്ത്യ – 1942.",
+    "w": [
+     "1940 was the Individual Satyagraha.",
+     "",
+     "1945 was the end of World War II.",
+     "1930 was the Civil Disobedience Movement."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "ssc",
+    "q": "The Temple Entry Proclamation of Travancore was issued in:",
+    "o": [
+     "1924",
+     "1931",
+     "1936",
+     "1947"
+    ],
+    "a": 2,
+    "e": "Sree Chithira Thirunal issued it on 12 November 1936.",
+    "ml": "ക്ഷേത്രപ്രവേശന വിളംബരം – 1936.",
+    "w": [
+     "1924 was the Vaikom Satyagraha.",
+     "1931 was the Guruvayur Satyagraha.",
+     "",
+     "1947 was independence."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "series",
+    "q": "Who was chosen by Gandhiji as the first individual satyagrahi in 1940?",
+    "o": [
+     "Jawaharlal Nehru",
+     "Vinoba Bhave",
+     "Sardar Patel",
+     "Rajendra Prasad"
+    ],
+    "a": 1,
+    "e": "Vinoba Bhave was the first and Jawaharlal Nehru the second individual satyagrahi.",
+    "ml": "ആദ്യം വിനോബ ഭാവേ.",
+    "w": [
+     "Nehru was the second.",
+     "",
+     "Patel was not the first.",
+     "Rajendra Prasad was not the first."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "series",
+    "q": "Which of the following pairs is correctly matched?",
+    "o": [
+     "Cripps Mission – 1946",
+     "Azad Hind Government – Singapore, 1943",
+     "Karachi session – Jawaharlal Nehru",
+     "Communal Award – Lord Irwin"
+    ],
+    "a": 1,
+    "e": "Bose formed the Azad Hind Government in Singapore on 21 October 1943.",
+    "ml": "ആസാദ് ഹിന്ദ് – സിംഗപ്പൂർ 1943.",
+    "w": [
+     "The Cripps Mission came in 1942.",
+     "",
+     "The Karachi session (1931) was under Sardar Patel.",
+     "The Communal Award was announced by Ramsay MacDonald."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Modern Indian history",
+    "lv": "series",
+    "q": "Consider the statements:\n1. Gandhiji attended the Second Round Table Conference.\n2. The Government of India Act 1935 introduced dyarchy in the provinces.\nWhich is/are correct?",
+    "o": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "e": "Gandhiji attended only the Second RTC (1931). The 1935 Act ended dyarchy in the provinces and brought it to the Centre (dyarchy in provinces came in 1919).",
+    "ml": "1 ശരി; 2 തെറ്റ്.",
+    "w": [
+     "",
+     "Statement 2 is wrong.",
+     "Statement 2 is wrong.",
+     "Statement 1 is correct."
+    ]
+   }
+  ],
+  "CA8": [
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "text",
+    "q": "Who received the Dadasaheb Phalke Award at the 71st National Film Awards in September 2025?",
+    "o": [
+     "Mammootty",
+     "Mohanlal",
+     "Amitabh Bachchan",
+     "Rajinikanth"
+    ],
+    "a": 1,
+    "e": "Mohanlal received it on 23 September 2025 from President Droupadi Murmu.",
+    "ml": "ഫാൽക്കെ – മോഹൻലാൽ.",
+    "w": [
+     "Mammootty did not get it in 2025.",
+     "",
+     "Amitabh Bachchan got it for 2018.",
+     "Rajinikanth got it for 2019."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "text",
+    "q": "Which team won the Asia Cup 2025 cricket tournament?",
+    "o": [
+     "Pakistan",
+     "Sri Lanka",
+     "India",
+     "Bangladesh"
+    ],
+    "a": 2,
+    "e": "India beat Pakistan by five wickets in the final in Dubai on 28 September 2025.",
+    "ml": "ഏഷ്യാ കപ്പ് 2025 – ഇന്ത്യ.",
+    "w": [
+     "Pakistan lost the final.",
+     "Sri Lanka did not win.",
+     "",
+     "Bangladesh did not win."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "text",
+    "q": "Who was elected the 15th Vice President of India in September 2025?",
+    "o": [
+     "Jagdeep Dhankhar",
+     "C. P. Radhakrishnan",
+     "B. Sudershan Reddy",
+     "Om Birla"
+    ],
+    "a": 1,
+    "e": "C. P. Radhakrishnan was elected on 9 September 2025 and took oath on 12 September.",
+    "ml": "പതിനഞ്ചാം ഉപരാഷ്ട്രപതി – സി പി രാധാകൃഷ്ണൻ.",
+    "w": [
+     "Dhankhar resigned in July 2025.",
+     "",
+     "Justice B. Sudershan Reddy lost the election.",
+     "Om Birla is the Lok Sabha Speaker."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "ssc",
+    "q": "Which film won the National Film Award for the Best Malayalam Film at the 71st National Film Awards?",
+    "o": [
+     "Ullozhukku",
+     "Aadujeevitham",
+     "2018",
+     "Aattam"
+    ],
+    "a": 0,
+    "e": "Ullozhukku was the Best Malayalam Film.",
+    "ml": "മികച്ച മലയാള ചിത്രം – ഉള്ളൊഴുക്ക്.",
+    "w": [
+     "",
+     "Aadujeevitham did not win this award.",
+     "2018 did not win this award.",
+     "Aattam won in the previous year."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "ssc",
+    "q": "Who became the first woman Prime Minister of Nepal in September 2025?",
+    "o": [
+     "Sushila Karki",
+     "Bidya Devi Bhandari",
+     "Pushpa Kamal Dahal",
+     "Sita Dahal"
+    ],
+    "a": 0,
+    "e": "Sushila Karki, a former Chief Justice, became interim Prime Minister on 12 September 2025.",
+    "ml": "നേപ്പാൾ – സുശീല കാർക്കി.",
+    "w": [
+     "",
+     "Bidya Devi Bhandari was the first woman President.",
+     "Dahal is a man and was Prime Minister earlier.",
+     "Not Sita Dahal."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "ssc",
+    "q": "Which organisation became the first Indian organisation to win the Ramon Magsaysay Award (announced in 2025)?",
+    "o": [
+     "Educate Girls",
+     "Pratham",
+     "SEWA",
+     "Akshaya Patra"
+    ],
+    "a": 0,
+    "e": "Educate Girls, founded by Safeena Husain, won it.",
+    "ml": "എജ്യുക്കേറ്റ് ഗേൾസ്.",
+    "w": [
+     "",
+     "Not Pratham.",
+     "Not SEWA.",
+     "Not Akshaya Patra."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "ssc",
+    "q": "The MiG-21 fighter jet was retired with a farewell ceremony in September 2025 at:",
+    "o": [
+     "Chandigarh",
+     "Pune",
+     "Jodhpur",
+     "Bengaluru"
+    ],
+    "a": 0,
+    "e": "The farewell ceremony was held in Chandigarh on 26 September 2025.",
+    "ml": "മിഗ്-21 – ചണ്ഡീഗഢ്.",
+    "w": [
+     "",
+     "Not Pune.",
+     "Not Jodhpur.",
+     "Not Bengaluru."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "series",
+    "q": "Under the GST changes effective from 22 September 2025, which two main slabs were kept?",
+    "o": [
+     "5% and 12%",
+     "5% and 18%",
+     "12% and 18%",
+     "18% and 28%"
+    ],
+    "a": 1,
+    "e": "GST was simplified mainly into 5% and 18%, with a special higher rate for a few goods.",
+    "ml": "5%, 18%.",
+    "w": [
+     "12% was mostly removed.",
+     "",
+     "12% was mostly removed.",
+     "28% was mostly removed."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "series",
+    "q": "Who was named Player of the Match in the Asia Cup 2025 final?",
+    "o": [
+     "Abhishek Sharma",
+     "Kuldeep Yadav",
+     "Tilak Varma",
+     "Shubman Gill"
+    ],
+    "a": 2,
+    "e": "Tilak Varma scored 69 not out in the final.",
+    "ml": "ഫൈനൽ – തിലക് വർമ്മ.",
+    "w": [
+     "Abhishek Sharma was Player of the Tournament.",
+     "Kuldeep Yadav was not Player of the Final.",
+     "",
+     "Not Shubman Gill."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Current affairs",
+    "lv": "series",
+    "q": "Which day was observed on a fixed date for the first time on 23 September 2025?",
+    "o": [
+     "Ayurveda Day",
+     "Hindi Diwas",
+     "Engineers' Day",
+     "World Ozone Day"
+    ],
+    "a": 0,
+    "e": "Ayurveda Day was held on a fixed date, 23 September, with the theme \"Ayurveda for People and Planet\".",
+    "ml": "ആയുർവേദ ദിനം – സെപ്റ്റംബർ 23.",
+    "w": [
+     "",
+     "Hindi Diwas is on 14 September.",
+     "Engineers' Day is on 15 September.",
+     "World Ozone Day is on 16 September."
+    ]
+   }
+  ],
+  "Quant25": [
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "text",
+    "q": "Find the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually.",
+    "o": [
+     "₹2,000",
+     "₹2,100",
+     "₹2,210",
+     "₹1,100"
+    ],
+    "a": 1,
+    "e": "A = 10000 × 1.1 × 1.1 = 12,100; CI = ₹2,100.",
+    "ml": "12,100 − 10,000 = 2,100.",
+    "w": [
+     "₹2,000 is the simple interest.",
+     "",
+     "₹2,210 is not right.",
+     "₹1,100 is the second year's interest only."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "text",
+    "q": "What is the difference between the compound interest and the simple interest on ₹5,000 at 10% per annum for 2 years?",
+    "o": [
+     "₹50",
+     "₹100",
+     "₹500",
+     "₹25"
+    ],
+    "a": 0,
+    "e": "Difference = P(R/100)² = 5000 × 1/100 = ₹50.",
+    "ml": "P × (R/100)².",
+    "w": [
+     "",
+     "₹100 is for ₹10,000.",
+     "₹500 is one year's SI.",
+     "₹25 is for ₹2,500."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "text",
+    "q": "A sum at 10% compound interest grows by what percent in 2 years?",
+    "o": [
+     "20%",
+     "21%",
+     "22%",
+     "10.25%"
+    ],
+    "a": 1,
+    "e": "10 + 10 + (10 × 10)/100 = 21%.",
+    "ml": "a + b + ab/100.",
+    "w": [
+     "20% is for simple interest.",
+     "",
+     "22% is not right.",
+     "10.25% is for 5% over 2 years."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "ssc",
+    "q": "What will ₹8,000 amount to in 3 years at 5% per annum compound interest?",
+    "o": [
+     "₹9,200",
+     "₹9,261",
+     "₹9,000",
+     "₹9,341"
+    ],
+    "a": 1,
+    "e": "8000 × 21/20 × 21/20 × 21/20 = ₹9,261.",
+    "ml": "8000 × (21/20)³.",
+    "w": [
+     "₹9,200 is the simple interest amount.",
+     "",
+     "₹9,000 is not right.",
+     "₹9,341 is not right."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "ssc",
+    "q": "The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is ₹60. Find the sum.",
+    "o": [
+     "₹6,000",
+     "₹600",
+     "₹3,000",
+     "₹12,000"
+    ],
+    "a": 0,
+    "e": "P × (10/100)² = 60 → P/100 = 60 → P = ₹6,000.",
+    "ml": "P/100 = 60.",
+    "w": [
+     "",
+     "₹600 gives a difference of ₹6.",
+     "₹3,000 gives ₹30.",
+     "₹12,000 gives ₹120."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "ssc",
+    "q": "Find the amount on ₹16,000 at 5% per annum compound interest for 2 years.",
+    "o": [
+     "₹17,600",
+     "₹17,640",
+     "₹17,680",
+     "₹18,000"
+    ],
+    "a": 1,
+    "e": "16000 × 1.05 × 1.05 = ₹17,640.",
+    "ml": "16000 × 1.1025.",
+    "w": [
+     "₹17,600 is the SI amount.",
+     "",
+     "₹17,680 is not right.",
+     "₹18,000 is not right."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "ssc",
+    "q": "Find the compound interest on ₹10,000 at 10% per annum for 1 year, compounded half-yearly.",
+    "o": [
+     "₹1,000",
+     "₹1,025",
+     "₹1,050",
+     "₹1,100"
+    ],
+    "a": 1,
+    "e": "5% for 2 half-years: 10000 × 1.05² = 11,025; CI = ₹1,025.",
+    "ml": "R/2, 2n.",
+    "w": [
+     "₹1,000 is yearly compounding.",
+     "",
+     "₹1,050 is not right.",
+     "₹1,100 is not right."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "series",
+    "q": "A sum doubles itself in 3 years at compound interest. In how many years will it become 8 times itself?",
+    "o": [
+     "6 years",
+     "9 years",
+     "12 years",
+     "24 years"
+    ],
+    "a": 1,
+    "e": "2 → 4 → 8: it doubles every 3 years, so 3 × 3 = 9 years.",
+    "ml": "കൂട്ടുപലിശ – ഗുണിക്കുക.",
+    "w": [
+     "6 years makes it 4 times.",
+     "",
+     "12 years makes it 16 times.",
+     "24 years is the simple interest style answer."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "series",
+    "q": "What is the difference between CI and SI on ₹5,000 at 10% per annum for 3 years?",
+    "o": [
+     "₹150",
+     "₹155",
+     "₹160",
+     "₹50"
+    ],
+    "a": 1,
+    "e": "P(R/100)²(3 + R/100) = 50 × 3.1 = ₹155.",
+    "ml": "50 × 3.1.",
+    "w": [
+     "₹150 leaves out R/100.",
+     "",
+     "₹160 is not right.",
+     "₹50 is the 2-year difference."
+    ]
+   },
+   {
+    "s": "Quant",
+    "t": "Compound interest",
+    "lv": "series",
+    "q": "At what rate percent per annum will ₹1,000 amount to ₹1,331 in 3 years at compound interest?",
+    "o": [
+     "10%",
+     "11%",
+     "9%",
+     "12%"
+    ],
+    "a": 0,
+    "e": "1331/1000 = (1.1)³, so R = 10%.",
+    "ml": "1.1³ = 1.331.",
+    "w": [
+     "",
+     "11% gives about ₹1,368.",
+     "9% gives about ₹1,295.",
+     "12% gives about ₹1,405."
+    ]
+   }
+  ],
+  "Extra24": [
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "text",
+    "q": "Where is the headquarters of ISRO?",
+    "o": [
+     "Thiruvananthapuram",
+     "Bengaluru",
+     "Sriharikota",
+     "Ahmedabad"
+    ],
+    "a": 1,
+    "e": "ISRO, set up on 15 August 1969, has its headquarters in Bengaluru.",
+    "ml": "ISRO – ബെംഗളൂരു.",
+    "w": [
+     "Thiruvananthapuram has VSSC.",
+     "",
+     "Sriharikota is the launch centre.",
+     "Ahmedabad has the Space Applications Centre."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "text",
+    "q": "Which was India's first satellite?",
+    "o": [
+     "Rohini",
+     "Aryabhata",
+     "Bhaskara",
+     "INSAT-1A"
+    ],
+    "a": 1,
+    "e": "Aryabhata was launched on 19 April 1975 with Soviet help.",
+    "ml": "ആദ്യ ഉപഗ്രഹം – ആര്യഭട്ട.",
+    "w": [
+     "Rohini was launched by SLV-3 in 1980.",
+     "",
+     "Bhaskara came in 1979.",
+     "INSAT-1A came in 1982."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "text",
+    "q": "The first rocket in India was launched in 1963 from:",
+    "o": [
+     "Sriharikota",
+     "Thumba",
+     "Balasore",
+     "Chandipur"
+    ],
+    "a": 1,
+    "e": "It was launched from Thumba, near Thiruvananthapuram, on 21 November 1963.",
+    "ml": "തുമ്പ – 1963.",
+    "w": [
+     "Sriharikota came later.",
+     "",
+     "Balasore is in Odisha, a missile range.",
+     "Chandipur is a missile test range in Odisha."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "ssc",
+    "q": "Chandrayaan-3 landed near which part of the Moon on 23 August 2023?",
+    "o": [
+     "North pole",
+     "South pole",
+     "Equator",
+     "Far side"
+    ],
+    "a": 1,
+    "e": "Vikram landed near the south pole; India was the first country to do so.",
+    "ml": "ദക്ഷിണധ്രുവം.",
+    "w": [
+     "Not the north pole.",
+     "",
+     "Not the equator.",
+     "Not the far side."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "ssc",
+    "q": "What is the name of the rover of Chandrayaan-3?",
+    "o": [
+     "Vikram",
+     "Pragyan",
+     "Aditya",
+     "Mangal"
+    ],
+    "a": 1,
+    "e": "The lander was Vikram and the rover was Pragyan.",
+    "ml": "റോവർ – പ്രഗ്യാൻ.",
+    "w": [
+     "Vikram was the lander.",
+     "",
+     "Aditya-L1 is the Sun mission.",
+     "Mangalyaan is the Mars mission."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "ssc",
+    "q": "India's first mission to study the Sun is:",
+    "o": [
+     "Aditya-L1",
+     "Surya-1",
+     "Chandrayaan-2",
+     "NISAR"
+    ],
+    "a": 0,
+    "e": "Aditya-L1 was launched on 2 September 2023 and reached the L1 point on 6 January 2024.",
+    "ml": "സൂര്യൻ – ആദിത്യ എൽ1.",
+    "w": [
+     "",
+     "There is no mission named Surya-1.",
+     "Chandrayaan-2 went to the Moon.",
+     "NISAR watches the Earth."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "ssc",
+    "q": "BrahMos missile has been developed jointly by India and:",
+    "o": [
+     "France",
+     "Russia",
+     "Israel",
+     "USA"
+    ],
+    "a": 1,
+    "e": "BrahMos is an India–Russia supersonic cruise missile; its name comes from the Brahmaputra and Moskva rivers.",
+    "ml": "ബ്രഹ്മോസ് – റഷ്യ.",
+    "w": [
+     "Not France.",
+     "",
+     "Not Israel.",
+     "Not USA."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "series",
+    "q": "Which of the following statements about Mangalyaan is correct?",
+    "o": [
+     "India reached Mars orbit in its first attempt.",
+     "It was launched by GSLV.",
+     "It reached Mars in 2013.",
+     "It landed on Mars."
+    ],
+    "a": 0,
+    "e": "Launched by PSLV on 5 November 2013, it entered Mars orbit on 24 September 2014 in the first attempt; it was an orbiter, not a lander.",
+    "ml": "ആദ്യ ശ്രമത്തിൽ മാർസ് ഭ്രമണപഥം.",
+    "w": [
+     "",
+     "It was launched by PSLV.",
+     "It was launched in 2013 and reached Mars in 2014.",
+     "It was an orbiter; it did not land."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "series",
+    "q": "INS Vikrant, India's first indigenous aircraft carrier, was built at:",
+    "o": [
+     "Mazagon Dock, Mumbai",
+     "Cochin Shipyard, Kochi",
+     "Garden Reach, Kolkata",
+     "Hindustan Shipyard, Visakhapatnam"
+    ],
+    "a": 1,
+    "e": "It was built at Cochin Shipyard and commissioned on 2 September 2022.",
+    "ml": "വിക്രാന്ത് – കൊച്ചിൻ ഷിപ്പ്‌യാർഡ്.",
+    "w": [
+     "Mazagon Dock builds submarines and destroyers.",
+     "",
+     "Garden Reach builds smaller warships.",
+     "Not Hindustan Shipyard."
+    ]
+   },
+   {
+    "s": "GA",
+    "t": "Science and technology",
+    "lv": "series",
+    "q": "Who was the first Indian astronaut to visit the International Space Station?",
+    "o": [
+     "Rakesh Sharma",
+     "Shubhanshu Shukla",
+     "Kalpana Chawla",
+     "Sunita Williams"
+    ],
+    "a": 1,
+    "e": "Group Captain Shubhanshu Shukla went to the ISS on the Axiom-4 mission in 2025.",
+    "ml": "ISS – ശുഭാംശു ശുക്ല.",
+    "w": [
+     "Rakesh Sharma went to space in 1984, before the ISS existed.",
+     "",
+     "Kalpana Chawla flew on the Space Shuttle and was a US astronaut.",
+     "Sunita Williams is a US astronaut of Indian origin."
+    ]
+   }
   ]
  }
 }
